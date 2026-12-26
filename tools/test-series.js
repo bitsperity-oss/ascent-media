@@ -8,7 +8,12 @@ import { fieldnotes } from "../shared/together/fieldnotes.js";
 
 const series = Object.keys(fieldnotes);
 assert.deepEqual([...series].sort(), readdirSync("src").filter((name) => existsSync(`src/${name}/spoken.json`)).sort());
-const names = process.argv.length > 2 ? process.argv.slice(2) : series;
+const requested = process.argv.slice(2);
+const onlyPhone = requested.includes("--phone");
+const onlyDesktop = requested.includes("--desktop");
+assert(!(onlyPhone && onlyDesktop));
+const selected = requested.filter(name => !["--phone", "--desktop"].includes(name));
+const names = selected.length ? selected : series;
 for (const name of names) assert(series.includes(name), `Unknown film: ${name}`);
 
 function addressOf(server) {
@@ -24,7 +29,7 @@ function addressOf(server) {
   });
 }
 
-async function checkTranscript(reader, name, language) {
+async function checkTranscript(reader, name, language, view) {
   const spoken = JSON.parse(readFileSync(`src/${name}/spoken.json`, "utf8"))[language];
   const times = JSON.parse(readFileSync(`src/${name}/voice.json`, "utf8"))[language];
   const keys = Object.keys(times);
@@ -55,8 +60,11 @@ async function checkTranscript(reader, name, language) {
   });
   await lines.first().click();
   assert.equal(await lines.first().getAttribute("aria-pressed"), "true");
+  await view.waitForFunction(() => !globalThis.testPhone ||
+    (mediaMix.paused && globalThis.mediaLine?.currentTime > 0 && !mediaLine.error), null, { timeout: 5000 });
   await reader.locator("#together-notes").click();
   await lines.first().waitFor({ state: "hidden" });
+  assert(await reader.evaluate(() => !globalThis.mediaLine || mediaLine.paused));
 }
 
 // A real frame and audio clock are used here. Chromium headless cannot
@@ -69,7 +77,9 @@ async function interruptions(page, work) {
     else delete document.hidden;
     document.dispatchEvent(new Event("visibilitychange"));
   }, hidden);
-  const state = held => view.waitForFunction(value => outputClock.state === (value ? "suspended" : "running"), held, { timeout: 10000 });
+  const state = held => view.waitForFunction(value =>
+    outputClock.state === (value ? "suspended" : "running") && (!globalThis.mediaMix || mediaMix.paused === value),
+    held, { timeout: 10000 });
   const now = () => view.evaluate(() => [film.time, outputClock.currentTime]);
   const cc = work.locator("#together-captions");
   await cc.click();
@@ -105,6 +115,7 @@ async function play(page, address, name, languages) {
   await work.locator("#together-tools").waitFor({ timeout: 60_000 });
   await paused(false);
   await interruptions(page, work);
+  assert(await pause.evaluate(() => globalThis.testPhone === Boolean(globalThis.mediaMix)), "Unexpected audio output");
   const view = await (await page.waitForSelector("iframe")).contentFrame();
   await view.waitForFunction(() => {
     const line = document.getElementById("together-line");
@@ -137,7 +148,7 @@ async function play(page, address, name, languages) {
       assert.equal(current.text, written(expected, language), "current caption did not translate");
       assert(current.visible.trim().length <= 65, "entire translated paragraph shown at once");
     }
-    await checkTranscript(reader, name, language);
+    await checkTranscript(reader, name, language, view);
   }
   await page.keyboard.press("Escape");
   await reader.waitFor({ state: "hidden" });
@@ -159,13 +170,26 @@ if (process.platform === "linux") args.push("--use-angle=gl-egl");
 const browser = await chromium.launch({ channel: "chromium", args });
 try {
   for (const [index, name] of names.entries()) {
-    const phone = index % 2 === 1;
+    const phone = onlyPhone || (!onlyDesktop && index % 2 === 1);
     const viewport = phone ? { width: 390, height: 844 } : { width: 960, height: 540 };
     const page = await browser.newPage({ viewport, isMobile: phone, hasTouch: phone });
-    await page.addInitScript(() => {
+    await page.addInitScript(phone => {
+      // Model a host that retains control of the audio session. The mix,
+      // media elements, playback promises and device clock are all real.
+      globalThis.testPhone = phone;
+      if (phone) {
+        Object.defineProperty(navigator, "audioSession", { value: { get type() { return "auto"; }, set type(value) {} } });
+        const play = HTMLMediaElement.prototype.play;
+        HTMLMediaElement.prototype.play = function (...args) {
+          if (this.srcObject) globalThis.mediaMix = this;
+          else if (this instanceof HTMLAudioElement) globalThis.mediaLine = this;
+          return play.apply(this, args);
+        };
+      }
       const connect = AudioNode.prototype.connect;
       AudioNode.prototype.connect = function (node, ...ports) {
-        if (node instanceof AudioDestinationNode && this.context instanceof AudioContext) globalThis.outputClock ??= this.context;
+        if ((node instanceof AudioDestinationNode || node instanceof MediaStreamAudioDestinationNode) &&
+            this.context instanceof AudioContext) globalThis.outputClock ??= this.context;
         if (this instanceof AudioBufferSourceNode && this.context === globalThis.outputClock &&
             node instanceof GainNode && Math.abs(node.gain.value - .98) < .001) {
           const key = document.getElementById("together-line")?.dataset.key;
@@ -176,7 +200,7 @@ try {
         }
         return connect.call(this, node, ...ports);
       };
-    });
+    }, phone);
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });

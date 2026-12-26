@@ -1,3 +1,5 @@
+import { NARRATION } from "./balance.js";
+
 // The film waits while people read or listen again. The only other sound source
 // here is a single line from this work, independent of the suspended score.
 const labels = {
@@ -112,6 +114,7 @@ export function createReader(film, sound, words, times, buffer) {
   function stop() {
     if (!playing) return;
     playing.source?.stop();
+    playing.player?.pause();
     playing = undefined;
     active.setAttribute("aria-pressed", "false");
     icon(active.firstElementChild, "play", text.listen);
@@ -123,12 +126,21 @@ export function createReader(film, sound, words, times, buffer) {
     error.textContent = sound.muted ? text.muted : "";
     if (sound.muted) return;
     active = one;
-    const { context, voice } = sound.review();
     const requested = playing = {};
     one.setAttribute("aria-pressed", "true");
     icon(one.firstElementChild, "stop", text.stop);
     try {
-      const take = await buffer(words.language, key);
+      // On phones with a restricted audio session this is also a way
+      // to hear the recording independently of the Web Audio graph.
+      if (sound.usePlayer) {
+        const player = requested.player = new Audio(`voice/${words.language}/${key}.mp3`);
+        player.volume = NARRATION;
+        player.onended = () => playing === requested && stop();
+        await player.play();
+        return;
+      }
+      const { context, voice, ready } = sound.review();
+      const [take] = await Promise.all([buffer(words.language, key), ready]);
       if (playing !== requested) return;
       if (!take) throw new Error("Missing speech");
       const source = requested.source = new AudioBufferSourceNode(context, { buffer: take });

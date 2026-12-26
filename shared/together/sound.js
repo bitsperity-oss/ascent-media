@@ -7,6 +7,7 @@
 //   seabed: gong                drop: deep           flash: string          hers: bell        pencil: pluck
 //   gravity: organ              dont-read: piano     morning: all of them, one after the other and then together
 import { isCalm } from "./film.js";
+import { needsMediaPlayer, playback } from "./playback.js";
 
 export const THEME = [62, 69, 71, 66];
 export const ANSWER = [67, 69, 64, 62];
@@ -27,13 +28,13 @@ export const CHORDS = {
 export const hertz = (note) => 440 * 2 ** ((note - 69) / 12);
 
 // The mono masters are measured at −18 LUFS. This identical, fixed route
-// feeds both speakers during the film AND when revisiting a sentence.
+// feeds both speakers. Native sentence playback uses the same master.
 import { NARRATION, MUSIC } from "./balance.js";
 
 let audio, all, out, mix, music, dry, hall, noise, isMuted = false;
-let replay;
+let replay, transport;
+const usePlayer = needsMediaPlayer();
 const recordings = new Map();
-let held = false;
 let pad = [];
 let mood = { chord: "alone", loud: 0, open: 500 };
 const plucked = new Map();
@@ -57,13 +58,14 @@ function bus(context) {
   const master = new GainNode(context, { gain: isMuted ? 0 : 1, channelCount: 2, channelCountMode: "explicit" });
   const voice = new GainNode(context, { gain: NARRATION });
   voice.connect(master);
-  master.connect(new GainNode(context, { gain: 0.5 })).connect(bend).connect(context.destination);
+  master.connect(new GainNode(context, { gain: 0.5 })).connect(bend);
   return { master, voice, output: bend };
 }
 
 function start() {
   audio = new AudioContext({ latencyHint: "interactive" });
   ({ master: all, voice: out, output: mix } = bus(audio));
+  transport = playback(audio, mix, usePlayer);
   // Only live instruments enter the orchestral compressor. The recorded
   // music, atmosphere and speech keep their measured balance throughout.
   music = gain(MUSIC, all);
@@ -166,17 +168,9 @@ function output(at, loud, pan, wet) {
 }
 
 export const sound = {
-  /** Runs when the film begins and at every touch: Ascent lets a work sound at once, other places only after a touch. */
-  wake() {
-    if (!audio) start();
-    if (!held && audio.state !== "running" && !document.hidden) void audio.resume();
-  },
-  hold(value) {
-    held = value;
-    if (!audio) return;
-    if (held || document.hidden) void audio.suspend();
-    else void audio.resume();
-  },
+  get playback() { return transport; },
+  get usePlayer() { return usePlayer; },
+  hold(value) { transport.hold(value); },
   /** The river joins the two ends of the story. */
   async shore(returning = false) {
     const began = audio.currentTime;
@@ -238,9 +232,9 @@ export const sound = {
     if (!replay) {
       const context = new AudioContext({ latencyHint: "interactive" });
       replay = { context, ...bus(context) };
+      replay.output.connect(context.destination);
     }
-    void replay.context.resume();
-    return replay;
+    return { ...replay, ready: replay.context.resume() };
   },
   finishReview() {
     if (replay) void replay.context.close();
@@ -408,6 +402,5 @@ export const sound = {
   },
 };
 
-for (const kind of ["pointerdown", "pointerup", "keydown"]) addEventListener(kind, () => sound.wake(), { capture: true });
-sound.wake();
-document.addEventListener("visibilitychange", () => sound.hold(held));
+start();
+transport.wake();

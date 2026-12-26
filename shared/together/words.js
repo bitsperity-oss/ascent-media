@@ -1,6 +1,7 @@
 // The spoken line, the sound switch, the languages and the last page.
 // const words = createWords(film, sound, { en: { title, hello: "..." }, de: { ... } }); words.say("hello");
 import { closing } from "./star.js";
+import { soundControl } from "./playback.js";
 import { captions } from "./timing.js";
 import { written } from "./figures.js";
 
@@ -29,26 +30,7 @@ export function createWords(film, sound, spoken, onLanguage = () => {}) {
   let shown = 0;
   const changes = [];
   let turn = 0;
-  let isLoud = true;
-
-  const label = () => {
-    speaker.setAttribute("aria-label", isLoud ? lines.soundOff : lines.soundOn);
-    speaker.setAttribute("aria-pressed", String(isLoud));
-  };
-  // Where the browser waits for a touch before it lets anything sound, say so, until there is sound.
-  const silent = setInterval(() => {
-    const waits = !sound.isAwake && isLoud && !document.hidden;
-    if (waits) speaker.dataset.tap = lines.tap;
-    else delete speaker.dataset.tap;
-    if (sound.isAwake) clearInterval(silent);
-  }, 1500);
-  speaker.onclick = () => {
-    // The touch itself has just woken it.
-    if (speaker.dataset.tap) return void delete speaker.dataset.tap;
-    sound.wake();
-    isLoud = sound.toggle();
-    label();
-  };
+  const label = soundControl(speaker, sound, () => lines);
 
   function advance(time) {
     elapsed = time;

@@ -40,7 +40,8 @@ node tools/test-library.js
 
 - A tour checks the particular story and takes pictures under `.look/<name>/`. Look at these
   on a small screen too. The tests in `test:examples` use the arithmetic and state transitions
-  that drive the pictures. `test:sync` exercises paused, held and mismatched clocks.
+  that drive the pictures. `test:sync` exercises paused, held and mismatched clocks, browser
+  permission to play audio, interruptions and the speaker button.
   `test:dialogue` checks both scripts, the delivered voice files, word marks, scene cues and
   subtitle wrapping at 25 fps before a print is ready. The proof checks the actual times.
 - The matrix checks every work in two languages, two layouts and two motion settings. It fast
@@ -49,6 +50,22 @@ node tools/test-library.js
   the first appearance of each line for the selected layouts.
 - The playback checks use a local browser. Allow local sockets and WebGL 2. Run long captures
   in sequence on a machine with headroom. Avoid a concurrent build of the same work.
+
+### Check phone audio
+
+`npm run test:series -- --phone` plays all 18 works in the locked window with the host
+retaining its audio session. The browser plays the finished stereo mix through a local
+audio element. Each sentence in the transcript plays from the original MP3 while the
+film is paused. `npm run test:series -- --desktop` checks the direct Web Audio path.
+Both runs cover the two languages. Append a work name for a single film.
+
+Check on an actual iPhone as well. In Ascent, open the draft of
+`https://github.com/bitsperity-oss/ascent-media/tree/main/works/moonstone` in Safari
+and from the Home Screen. Listen for the opening question about passwords. If the
+browser asks for a tap, one tap on the speaker should start sound. Try mute, unmute,
+a sentence in the transcript and a return from the background. Listen for a single
+voice each time. The speaker icon reports playback state. Only the listener can
+confirm that sound reaches the device's speakers.
 
 ## Measure the real player
 
