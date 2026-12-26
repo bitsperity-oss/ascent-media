@@ -1,10 +1,14 @@
-# Working on the Ascent films
+# Working on the Ascent works of bitsperity
 
-The eighteen bilingual works in `works/` form a single series. Their order and source notes
+Everything bitsperity publishes in Ascent lies here. Eighteen bilingual films form a single series. Their order and source notes
 are in `shared/together/fieldnotes.js`. See [the film guide](vision/Stand.md) and
 [production notes](tools/PRINTS.md) for the story, measurements and export procedure.
 
-Edit `src/<name>/` and `shared/together/`. Every file in `works/<name>/` is built.
+Eleven other works stand alone: `aurora`, `bottle`, `canoe`, `hair`, `heart`, `last-boat`, `pythagoras`, `rain`,
+`starlings`, `street` and `trembling`. They use nothing from `shared/`. `aurora`, `rain`, `starlings` and `trembling`
+have no build: edit those four in `works/<name>/`.
+
+For all others edit `src/<name>/`, and for the films `shared/together/` as well. Every file in their `works/<name>/` is built.
 Never edit it by hand. Keep each source change and its rebuilt films together.
 A shared change can affect several films.
 

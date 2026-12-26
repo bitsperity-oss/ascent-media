@@ -1,3 +1,8 @@
+# bitsperity für Ascent · bitsperity for Ascent
+
+Alles, was bitsperity in Ascent veröffentlicht: die Filmreihe *Die 39 Minuten* und [elf weitere Werke](#elf-weitere-werke--eleven-more-works).
+Everything bitsperity publishes in Ascent: the film series *The 39 Minutes* and [eleven more works](#elf-weitere-werke--eleven-more-works).
+
 # Die 39 Minuten · The 39 Minutes
 
 **18 Kurzfilme von bitsperity für Ascent · Deutsch und Englisch · Pass It On**
@@ -45,15 +50,35 @@ Run the commands above. Open the printed address and choose **EN**. The films pl
 with English narration, transcripts and sources. Films 13 and 18 contain bright flashes.
 The Ascent edition uses a gradual glow when your device requests reduced motion.
 
+## Elf weitere Werke · Eleven more works
+
+They do not belong to the series. Each one stands on its own, in English and German.
+
+| Work | What you do |
+| --- | --- |
+| [What the Rain Plays](works/rain) | The roof leaks in six places. Put a bucket, a glass and a bell underneath, and the storm becomes your band. |
+| [It Was Never About Squares](works/pythagoras) | Lift a rope, pour sand into a heart, fly close to the speed of light. |
+| [Don’t Stop](works/heart) | A heart stands still, and your thumb has to beat for it. |
+| [Sing to the Sky](works/aurora) | Hum into the polar night. Your tune hangs in the sky as a northern light. |
+| [It Never Holds Still](works/trembling) | Hold the Earth in your hand while every earthquake of a day comes to your finger. |
+| [The Island Comes to You](works/canoe) | Steer a canoe by the stars, the swell and a bird. |
+| [The Sun Goes Down Our Street](works/street) | Pull the sun through a whole year, and the street follows. |
+| [While You Were Away](works/bottle) | A garden in a closed bottle that goes on growing without you. |
+| [Pick One](works/starlings) | You are the falcon in front of thousands of starlings. |
+| [A Hair’s Breadth](works/hair) | Two pendulums in the same place. Let go and watch them part. |
+| [The Last Boat](works/last-boat) | Turn the lamp of the lighthouse until the last boat finds home. |
+
+Open one with `npm run show works/rain`.
+
 ## Production
 
 [Finished Ascent works](works/) · [Sources](src/) · [Sound, artwork and credits](ASSETS.md) · [Rebuilds, screenings and MP4 exports](tools/PRINTS.md)
 
-After `npm ci`, run `npm run ci` to rebuild the series and verify all eighteen films.
-Each folder in `works/` contains a complete Ascent film. The separate MP4 editions and
+After `npm ci`, run `npm run ci` to rebuild and verify all works and to test the series.
+Each folder in `works/` contains a complete Ascent work. The separate MP4 editions and
 the two continuous cuts are local exports. The [template for making your own works](https://github.com/bitsperity-oss/ascent-content)
 and the [Ascent checker and player](https://github.com/bitsperity-oss/ascent-work) live in their own repositories.
 
-[Code license](LICENSE) · [Content license](LICENSE-CONTENTS). Each film lists its licenses in
-`work.json`. Film 10 specifies CC BY 4.0 for its content. The other seventeen specify CC BY-SA 4.0.
+[Code license](LICENSE) · [Content license](LICENSE-CONTENTS). Each work lists its licenses in
+`work.json`. Film 10 and the eleven other works specify CC BY 4.0 for their content. The other seventeen films specify CC BY-SA 4.0.
 See [ASSETS.md](ASSETS.md) for individual credits and licenses.
