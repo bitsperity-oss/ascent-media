@@ -1,4 +1,5 @@
 // The hand: a surface out of hand.bin that bends around its bones, made of something between marble and skin. And the snow it lies in.
+import { asset } from "../../../shared/together/assets.js";
 import { HANDS } from "./bones.js";
 import { scene, solid, THREE } from "./stage.js";
 
@@ -68,7 +69,7 @@ float snowAt(vec2 p){
 }`;
 
 export async function buildHand() {
-  const data = await (await fetch("hand.bin")).arrayBuffer();
+  const data = await (await asset("hand.bin")).arrayBuffer();
   let at = 16;
   const [points, corners, w, h] = new Uint32Array(data, 0, 4);
   const take = (Kind, count) => {

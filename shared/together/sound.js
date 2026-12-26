@@ -6,6 +6,7 @@
 //   silence: voice (a choir)    moonstone: bowl      sand: whistle          trade: wood       hold: ice
 //   seabed: gong                drop: deep           flash: string          hers: bell        pencil: pluck
 //   gravity: organ              dont-read: piano     morning: all of them, one after the other and then together
+import { asset } from "./assets.js";
 import { isCalm } from "./film.js";
 import { needsMediaPlayer, playback } from "./playback.js";
 
@@ -174,7 +175,7 @@ export const sound = {
   /** The river joins the two ends of the story. */
   async shore(returning = false) {
     const began = audio.currentTime;
-    water ??= fetch("shore.mp3").then((response) => response.arrayBuffer())
+    water ??= asset("shore.mp3").then((response) => response.arrayBuffer())
       .then((bytes) => audio.decodeAudioData(bytes)).catch(() => undefined);
     const buffer = await water;
     const duration = returning ? 8 : 3.8;
@@ -191,7 +192,7 @@ export const sound = {
   },
   load(name) {
     if (!recordings.has(name)) {
-      recordings.set(name, fetch("sound/" + name + ".mp3").then((response) => {
+      recordings.set(name, asset("sound/" + name + ".mp3").then((response) => {
         if (!response.ok) throw new Error("Missing cue " + name);
         return response.arrayBuffer();
       }).then((bytes) => audio.decodeAudioData(bytes)));

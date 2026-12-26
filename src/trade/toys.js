@@ -1,9 +1,10 @@
 // Unpacks what bake/ has carved: toys.bin holds the corners of every thing, as differences between neighbours, squeezed.
+import { asset } from "../../shared/together/assets.js";
 import * as THREE from "three";
 
 /** `rest` is asked between the things, so that the page can breathe. */
 export async function loadToys(rest) {
-  return unpack(new Uint8Array(await new Response((await fetch("toys.bin")).body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()), rest);
+  return unpack(new Uint8Array(await new Response((await asset("toys.bin")).body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()), rest);
 }
 /** `bytes`: what bake/ has packed. `userData.far` is the same thing with the fewest corners, for when it is small in the picture and for its shadow. */
 export async function unpack(bytes, rest = () => {}) {

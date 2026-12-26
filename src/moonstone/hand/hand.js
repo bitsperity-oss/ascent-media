@@ -1,5 +1,6 @@
 // Hands as drawings of gold: a black lacquered body that hides what is behind it, and on it only lines. The outline comes from the
 // angle to the eye and gets thicker where it is dark, as with a pen; the lines of the palm are drawn on a map; the light of the stone wakes a fine engraving.
+import { asset } from "../../../shared/together/assets.js";
 import { Matrix4 } from "three/src/math/Matrix4.js";
 import { Vector3 } from "three/src/math/Vector3.js";
 
@@ -159,7 +160,7 @@ o=vec4(c,clamp(fade*2.2,0.,1.));}`;
 
 export async function createHands(g) {
   const { gl } = g;
-  const data = await (await fetch("hand.bin")).arrayBuffer();
+  const data = await (await asset("hand.bin")).arrayBuffer();
   const [n0, f0, n1, f1] = new Uint32Array(data, 0, 4);
   let at = 16;
   const take = (Kind, count) => {

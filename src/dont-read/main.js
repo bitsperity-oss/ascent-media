@@ -1,4 +1,5 @@
 // A schoolbook opens into a sky. An observation in the margin joins a mountain of works.
+import { asset } from "../../shared/together/assets.js";
 import { clamp, createFilm, follow, isCalm, mix, smooth, smoother } from "../../shared/together/film.js";
 import { opening, place as placeStar, skip } from "../../shared/together/star.js";
 import { createTeller } from "../../shared/together/tell.js";
@@ -22,7 +23,7 @@ import { createSeed } from "./film/worlds/seed.js";
 import { createStar } from "./film/worlds/star.js";
 import { createStarlings } from "./film/worlds/starlings.js";
 
-const [, buffer] = await Promise.all([cut(JSON.stringify([known, pages])), fetch("heart.bin").then((response) => response.arrayBuffer()), printBird()]);
+const [, buffer] = await Promise.all([cut(JSON.stringify([known, pages])), asset("heart.bin").then((response) => response.arrayBuffer()), printBird()]);
 const mine = document.querySelector("#mine");
 
 let isTall;

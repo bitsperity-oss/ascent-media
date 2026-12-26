@@ -1,4 +1,5 @@
 // Take a Number: an account that is locked turns into sand, and out of the sand comes one that nobody can lock.
+import { asset } from "../../shared/together/assets.js";
 import * as THREE from "three";
 import { clamp, createFilm, follow, isCalm, mix, outBack, outCubic, smooth, smoother } from "../../shared/together/film.js";
 import { opening, skip } from "../../shared/together/star.js";
@@ -38,7 +39,7 @@ const isLow = () => film.H < 500 && !film.isTall;
 
 // ---------------------------------------------------------------- the heap
 
-const settled = new Int16Array(await (await fetch("heap.bin")).arrayBuffer());
+const settled = new Int16Array(await (await asset("heap.bin")).arrayBuffer());
 for (let i = 0; i < COUNT; i++) heap.lay(i, settled[i * 3] / 512, settled[i * 3 + 1] / 512, settled[i * 3 + 2] / 512);
 heap.step(1 / 60);
 heap.openUp([...Array(COUNT).keys()]);

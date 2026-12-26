@@ -1,7 +1,8 @@
 // The real thing: 70 headers of May 2010, and the payment that is pulled out of one of them.
+import { asset } from "../../../shared/together/assets.js";
 import { isEnough, read, sha256, START, stir, twice, write } from "./sha256.js";
 
-const [chain, payment] = await Promise.all([fetch("chain.json").then((r) => r.json()), fetch("pizza.bin").then(async (r) => new Uint8Array(await r.arrayBuffer()))]);
+const [chain, payment] = await Promise.all([asset("chain.json").then((r) => r.json()), asset("pizza.bin").then(async (r) => new Uint8Array(await r.arrayBuffer()))]);
 export const PIZZA = 57043;
 export const COINS = 10000;
 const raw = read(chain.headers);

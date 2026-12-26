@@ -1,6 +1,7 @@
 // The narrator, the numbered steps and the sentence to take home. For people who hear of all this for the first time.
 // const teller = createTeller(film, sound, words, times); await teller.tell("problem"); teller.step(1, "stepAsk");
 // `times` is voice.json, written by shared/together/speak.py: seconds per line and language. The sound of a line is voice/<language>/<line>.mp3.
+import { asset } from "./assets.js";
 import { createReader } from "./reader.js";
 import { cue } from "./timing.js";
 
@@ -17,7 +18,7 @@ export function createTeller(film, sound, words, times) {
     const file = `voice/${language}/${key}.mp3`;
     if (!heard.has(file)) {
       heard.set(file, (async () => {
-        const answer = await fetch(file);
+        const answer = await asset(file);
         if (!answer.ok) throw new Error(`${file} is missing`);
         return sound.inside.audio.decodeAudioData(await answer.arrayBuffer());
       })().catch((error) => console.warn(error.message)));

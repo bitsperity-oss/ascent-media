@@ -1,4 +1,5 @@
 // The band. The voices were sung before and lie in small files, everything else happens now. It keeps the time, lets voices in and out, and lays every touch of the hand on the next eighth: whoever hits as he likes, drums.
+import { asset } from "../../../shared/together/assets.js";
 import { clamp } from "../../../shared/together/film.js";
 import { sound } from "../../../shared/together/sound.js";
 import { makeDrums } from "./drums.js";
@@ -16,7 +17,7 @@ const FILES = ["tune", ...VOICES.map(({ name }) => name).filter((name) => name !
 const VALLEY_LOUD = 2; // pressed at half its loudness, so that it does not clip
 /** Opens a file, before anybody has touched anything. `from`: where its sound begins, found by the click that lies before it. */
 async function listenTo(file) {
-  const answer = await fetch(`song/${file}`);
+  const answer = await asset(`song/${file}`);
   const rate = 48000;
   const buffer = await new OfflineAudioContext(1, 1, rate).decodeAudioData(await answer.arrayBuffer());
   const start = buffer.getChannelData(0).subarray(0, Math.round((LEAD - 0.05) * rate));

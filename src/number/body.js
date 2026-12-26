@@ -1,4 +1,5 @@
 // The open hand and the one it belongs to. Shape, shadow and hollows come finished out of bake/skin.mjs and bake/hand.mjs.
+import { asset } from "../../shared/together/assets.js";
 import * as THREE from "three";
 import { SHADOWS, sands } from "./crystals.js";
 import { palmMap } from "./palm.js";
@@ -6,7 +7,7 @@ import { GLSL } from "./stage.js";
 
 /** `wide`: how many bytes a corner has. The hand brings four more: where it lies on the map of the palm. */
 async function skin(address, unit, wide = 12) {
-  const data = await (await fetch(address)).arrayBuffer();
+  const data = await (await asset(address)).arrayBuffer();
   const [corners, count] = new Uint32Array(data, 0, 2);
   const all = new THREE.InterleavedBuffer(new Uint8Array(data, 8, corners * wide), wide);
   const [short, byte] = [new Int16Array(data, 8, (corners * wide) / 2), new Int8Array(data, 8, corners * wide)];
@@ -107,7 +108,7 @@ void main(){
 
 export const handScene = new THREE.Scene();
 export const body = new THREE.Group();
-export const ready = Promise.all([skin("hand.bin", 1000, 16), skin("person.bin", 300), fetch("shadow.bin").then((r) => r.arrayBuffer())]).then(([hand, person, shadow]) => {
+export const ready = Promise.all([skin("hand.bin", 1000, 16), skin("person.bin", 300), asset("shadow.bin").then((r) => r.arrayBuffer())]).then(([hand, person, shadow]) => {
   const mine = material(0);
   body.add(new THREE.Mesh(hand, mine), new THREE.Mesh(resting(hand), mine));
   const one = new THREE.Mesh(person, material(1));

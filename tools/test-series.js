@@ -9,10 +9,11 @@ import { fieldnotes } from "../shared/together/fieldnotes.js";
 const series = Object.keys(fieldnotes);
 assert.deepEqual([...series].sort(), readdirSync("src").filter((name) => existsSync(`src/${name}/spoken.json`)).sort());
 const requested = process.argv.slice(2);
-const onlyPhone = requested.includes("--phone");
+const missingReply = requested.includes("--missing-reply");
+const onlyPhone = missingReply || requested.includes("--phone");
 const onlyDesktop = requested.includes("--desktop");
 assert(!(onlyPhone && onlyDesktop));
-const selected = requested.filter(name => !["--phone", "--desktop"].includes(name));
+const selected = requested.filter(name => !["--phone", "--desktop", "--missing-reply"].includes(name));
 const names = selected.length ? selected : series;
 for (const name of names) assert(series.includes(name), `Unknown film: ${name}`);
 
@@ -122,6 +123,7 @@ async function play(page, address, name, languages) {
     return line?.classList.contains("shown") && line.hasAttribute("data-voiced") &&
       globalThis.narration?.key === line.dataset.key && !narration.ended;
   }, null, { timeout: 95000 });
+  if (missingReply) assert(await view.evaluate(() => globalThis.failedReads > 0), "No simulated WebKit failure");
   await pause.click();
   await paused(true);
   await view.waitForFunction(() => outputClock.state === "suspended", null, { timeout: 10000 });
@@ -173,7 +175,7 @@ try {
     const phone = onlyPhone || (!onlyDesktop && index % 2 === 1);
     const viewport = phone ? { width: 390, height: 844 } : { width: 960, height: 540 };
     const page = await browser.newPage({ viewport, isMobile: phone, hasTouch: phone });
-    await page.addInitScript(phone => {
+    await page.addInitScript(({ phone, missingReply }) => {
       // Model a host that retains control of the audio session. The mix,
       // media elements, playback promises and device clock are all real.
       globalThis.testPhone = phone;
@@ -184,6 +186,19 @@ try {
           if (this.srcObject) globalThis.mediaMix = this;
           else if (this instanceof HTMLAudioElement) globalThis.mediaLine = this;
           return play.apply(this, args);
+        };
+      }
+      if (missingReply && window !== top) {
+        // Fail local window reads from the loading star through the first
+        // spoken line. After that the test decodes every MP3 independently.
+        globalThis.failedReads = 0;
+        const read = window.fetch;
+        window.fetch = function (url, ...args) {
+          if (!globalThis.narration && String(url).startsWith("blob:")) {
+            globalThis.failedReads++;
+            return Promise.reject(new Error("WKWebView API client did not respond to this postMessage"));
+          }
+          return read.call(this, url, ...args);
         };
       }
       const connect = AudioNode.prototype.connect;
@@ -200,7 +215,7 @@ try {
         }
         return connect.call(this, node, ...ports);
       };
-    }, phone);
+    }, { phone, missingReply });
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });

@@ -59,6 +59,12 @@ audio element. Each sentence in the transcript plays from the original MP3 while
 film is paused. `npm run test:series -- --desktop` checks the direct Web Audio path.
 Both runs cover the two languages. Append a work name for a single film.
 
+`npm run test:series -- --missing-reply` reproduces the iOS browser error on local
+file reads during startup. The film must reach the first spoken line and open the
+transcript. On this specific failure a worker reads the files from the same Ascent
+parcel. Other errors still reach the caller. The test uses Chromium with the failure
+injected, so also try the real draft in Brave on iOS with normal settings.
+
 Check on an actual iPhone as well. In Ascent, open the draft of
 `https://github.com/bitsperity-oss/ascent-media/tree/main/works/moonstone` in Safari
 and from the Home Screen. Listen for the opening question about passwords. If the
