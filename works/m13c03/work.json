@@ -1,0 +1,32 @@
+{
+  "name": "m13c03",
+  "title": {
+    "de": "Zwei Uhren"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Differential Equations"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.5166666666666666,
+  "summary": {
+    "de": "Zwei Uhren starten mit 10. Vergleiche Tageszuwachs und momentane Rate, dann bringe die Uhren zur Deckung."
+  },
+  "description": {
+    "de": "Ein Übungsblatt mit Rechenfeld und gekoppeltem Diagramm. Rechne zwei Tagesbilanzen, prüfe die Lösung der Differentialgleichung und bestimme eine stetige Rate mit genau demselben Tagesfaktor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

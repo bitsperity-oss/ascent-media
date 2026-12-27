@@ -651,7 +651,8 @@
     "m13b07": "src/m13b07/tour.js · Drei Fälle mit freier Reihenfolge unabhängiger Schlüsse sowie eigenem Beweis. Bei a = 0,501 liegt die halbe Füllung erst bei 2 hoch 500. Exakte Bruch- und Potenzprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-13B": "tools/math/playlist-tour.js 13B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Blattlösungen ausgearbeitet. Innenquerschnitte, Kegelprobe, logarithmischer Grenzfall und getrennte ebene Fläche belegt.",
     "m13c01": "src/m13c01/main.js · Gleicher Anfang und gleicher erster Zuwachs, dann exakte getrennte Jahresfolgen. Radius nach Flächenanteil, gerundete Anzeigen und Scheitern des festen Faktors an der Flächengrenze geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13c02": "src/m13c02/main.js · Anfangswert, Einheiten, Halbtagsschritt, Verfeinerung bis 256 Schritte und Eindeutigkeit geprüft. Pfeilsteigungen auch bei ungleichen Maßstäben getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m13c02": "src/m13c02/main.js · Anfangswert, Einheiten, Halbtagsschritt, Verfeinerung bis 256 Schritte und Eindeutigkeit geprüft. Pfeilsteigungen auch bei ungleichen Maßstäben getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m13c03": "src/m13c03/tour.js · Tagesbilanz 14,4 g, 10e^0,4, gerundeter Vorsprung und exakter Abgleich k = ln(1,2). Alternative Terme und getrennte Rechenfelder erprobt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
