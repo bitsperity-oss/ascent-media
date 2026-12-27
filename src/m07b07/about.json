@@ -1,0 +1,32 @@
+{
+  "name": "m07b07",
+  "title": {
+    "de": "Die verblasste Skala"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Nur die Marke bei 450 ml ist noch lesbar. Reicht das, um die verlorene Zweidrittelmarke zurückzugewinnen?"
+  },
+  "description": {
+    "de": "Bestimme den Inhalt einer alten Messkanne, setze einen neuen Strich und überprüfe seine Lage. Dann wechselt die Gefäßform. Entscheide, wann gleiche Höhenabschnitte für gleiche Mengen stehen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

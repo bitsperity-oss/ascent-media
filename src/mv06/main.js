@@ -5,7 +5,7 @@ import { polynomial } from "../../shared/math/core/expression.js";
 import { box,line,label,dot } from "../../shared/math/view/draw.js";
 
 function bend(sum,base){
-  return pointer({min:1,max:sum-1,start:base,label:"Breite rechts in Zentimetern",
+  return pointer({min:1,max:sum-1,start:base,label:"Breite rechts in Zentimetern",pick:false,
     describe:w=>"Rechts "+w+" cm breit und "+(sum-w)+" cm hoch",paper:"dusk",
     alt:"Zwei geschlossene Drähte zu je "+(sum*2)+" cm. Links "+base+" mal "+(sum-base)+" cm.",
     paint({ctx,p,model}){

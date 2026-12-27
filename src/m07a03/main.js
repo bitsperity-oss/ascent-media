@@ -7,7 +7,7 @@ import { divisor } from "../../shared/math/models/groups.js";
 import { box,line,label,group } from "../../shared/math/view/draw.js";
 
 const target=divisor(30,18);
-const field=pointer({key:"side",label:"Kantenlänge",min:1,max:18,start:7,paper:"meadow",
+const field=pointer({key:"side",label:"Kantenlänge",min:1,max:18,start:7,paper:"meadow",pick:false,
   describe:n=>"Kante "+n+" · Rest in der Länge "+(30%n)+" · Rest in der Breite "+(18%n),
   alt:"Ein Hof von 30 mal 18 Längeneinheiten wird von links oben beginnend mit quadratischen Platten gefüllt.",
   paint({ctx,p,model}){
