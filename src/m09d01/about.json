@@ -1,0 +1,32 @@
+{
+  "name": "m09d01",
+  "title": {
+    "de": "Brücken aus Tinte"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Quadratic Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Zieh einen Bogen mit Tinte über den Bach. Am Wasser entsteht sein Spiegelbild. Welche Griffe verändern die Spannweite?"
+  },
+  "description": {
+    "de": "Versetze den Scheitel einer Parabel und ändere ihre Öffnung am Ufer. An der Wasserlinie kannst du die beiden gleich weit entfernten Enden vergleichen. Entdecke die Achse, an der der Bogen symmetrisch bleibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

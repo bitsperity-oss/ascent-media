@@ -252,7 +252,8 @@
     "m09c07": "src/m09c07/tour.js · Verschachtelung, Wurzelfaktor, Quotient, Vereinfachung zu a³√a und numerische Probe bei a = 4 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09c08": "src/m09c08/tour.js · Fehlversuche mit Division und negativem Wert, vierte Wurzel, positiver Rückweg und Probe durch das Produkt eins geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09c09": "src/m09c09/tour.js · Gleicher Maßstab, 125 Teilwürfel, Kanten- und Flächenverhältnis, Oberfläche und 27 Liter im Modell geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-9C": "tools/math/playlist-tour.js 9C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von acht Größenordnungen bis zur Volumenprobe, Potenzgesetze und Begleitblatt geprüft."
+    "review-9C": "tools/math/playlist-tour.js 9C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von acht Größenordnungen bis zur Volumenprobe, Potenzgesetze und Begleitblatt geprüft.",
+    "m09d01": "src/m09d01/tour.js · Griffe für Scheitel und Öffnung, Symmetrie, konstante Spannweite beim Verschieben, Randlagen und Rücksetzen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
