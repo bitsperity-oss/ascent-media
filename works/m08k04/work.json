@@ -1,0 +1,33 @@
+{
+  "name": "m08k04",
+  "title": {
+    "de": "Der Mantel am Ufer"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Was verbindet eine runde Dose mit einem geraden Prisma? Verfolge die Grundkante beim Aufklappen und beim Abrollen bis zum flachen Netz."
+  },
+  "description": {
+    "de": "Am Ufer eines Bergsees werden zwei Behälter zu flachen Zuschnitten. Erst zerlegen wir beim Prisma die Mantelfläche in Rechtecke. Dann verfolgen wir am Zylinder, wie aus einer Kreislinie eine gerade Strecke wird. Das Netz erklärt den Materialbedarf. Zum Schluss stapeln wir Querschnitte und bestimmen den Rauminhalt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
