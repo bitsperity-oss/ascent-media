@@ -1,0 +1,32 @@
+{
+  "name": "m10d06",
+  "title": {
+    "de": "Ein Wechsel oder zwei?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Polynomial Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Eine Kurve trifft die Achse zweimal. Wie oft ändert sie dabei ihr Vorzeichen? Trenne Nullstellen und Durchgänge."
+  },
+  "description": {
+    "de": "Zwei getrennte Proben zu geraden und ungeraden Vielfachheiten. Prüfe jede Vermutung an einem neuen Produkt mit negativem Leitkoeffizienten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
