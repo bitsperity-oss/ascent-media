@@ -84,7 +84,7 @@ sequence([
     [7,["f′(x) > 0"],"für jedes x in I"],
     [15,["a < b   ⇒   f(a) < f(b)"],"für alle a, b in I"]
   ]);},lines:[
-    [36,"Der Monotoniesatz stellt eine Verbindung zur Tangente her. Wir nehmen eine differenzierbare Funktion auf einem offenen Intervall I."],
+    [36,"Was sagt die Tangente über die Monotonie? Unsere Funktion ist auf dem offenen Intervall I differenzierbar."],
     [43,"Die Steigung sei an jeder einzelnen Stelle positiv. Die Ableitungswerte dürfen verschieden klein sein."],
     [51,"Dann wächst die Funktion auf I streng. Wie gelangen wir von der Steigung an jedem Punkt zu zwei weit entfernten Höhen?"]
   ]},
