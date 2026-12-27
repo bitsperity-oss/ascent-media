@@ -92,7 +92,7 @@ sequence([
    [67,"Nur der Zuwachs ist proportional zur Zeit. Wenn wir die Zeit verdoppeln, wird das bereits vorhandene Wasser nicht noch einmal eingefüllt."]
  ]},
  {paper:"meadow",paint:layer,lines:[
-   [76,"Wie hoch stehen vier Liter? Die Grundfläche des Zylinders beträgt fünf Quadratdezimeter. Wir stellen uns dieselbe Wasserschicht in einem Kasten mit gleich großer Grundfläche vor."],
+   [76,"Wie hoch stehen vier Liter im Zylinder mit 5 dm² Grundfläche? Denk dir dieselbe Wassermenge in einem Kasten mit gleich großer Grundfläche."],
    [85,"Bei senkrechten Wänden bleibt die Querschnittsfläche gleich. Teile das Volumen durch die Grundfläche. Vier Liter sind vier Kubikdezimeter.","h = V : G"],
    [94,"Der Anfangspegel beträgt acht Zentimeter. Eine Minute später verteilen sich sechs Liter auf dieselbe Grundfläche.","6 dm³ : 5 dm² = 1,2 dm = 12 cm"],
    [103,"In dieser Minute steigt der Pegel um vier Zentimeter. Jede weitere Portion von zwei Litern bildet eine ebenso dicke Schicht."]
