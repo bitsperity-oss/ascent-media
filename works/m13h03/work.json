@@ -1,0 +1,32 @@
+{
+  "name": "m13h03",
+  "title": {
+    "de": "Zwei Bewegungen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Complex Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 3.3666666666666667,
+  "summary": {
+    "de": "Setze die Spitzen von z, z+w und z·w selbst. Wie groß sind die Drehung und der Längenfaktor vom ersten Pfeil zum Produkt?"
+  },
+  "description": {
+    "de": "Drei Konstruktionen in derselben Zahlenebene trennen das Verschieben vom Drehen und Strecken. Miss den Drehwinkel über das Skalarprodukt oder ein rechtwinkliges Dreieck. Prüfe den Faktor am Verhältnis der Längen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
