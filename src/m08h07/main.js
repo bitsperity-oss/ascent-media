@@ -1,10 +1,10 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,multi } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { clearing } from "../../shared/math/scenes/shadows.js";
 import { group,label,line } from "../../shared/math/view/draw.js";
 const wood=clearing();
-exercise({decoration:false,lead:"Ein senkrechter Stab ist 1,5 m hoch. Sein Schatten misst 2 m. Zur gleichen Zeit ist der Schatten einer Fichte daneben 12 m lang.",
+shortTest({decoration:false,lead:"Ein senkrechter Stab ist 1,5 m hoch. Sein Schatten misst 2 m. Zur gleichen Zeit ist der Schatten einer Fichte daneben 12 m lang.",
   steps:[{title:"Miss bis zur Spitze",question:"Vergleiche Baum mit Stab. Rechne im Modell zweier rechtwinkliger Schattendreiecke und markiere seine Voraussetzungen.",
     widget:reveal({paper:"linen",duration:3.6,
       alt:"Stab und Fichte auf der Lichtung. Der Schatten des Stabs ist 2 m lang, der Baumschatten 12 m.",
@@ -32,4 +32,9 @@ exercise({decoration:false,lead:"Ein senkrechter Stab ist 1,5 m hoch. Sein Schat
         {wrong:"Welche Bedingungen sichern gleiche Winkel am Fuß und an der Schattenspitze? Die Breite der Krone geht nicht in die Rechnung ein."})],
     hint:"Welche Winkel stimmen in beiden Dreiecken überein? Betrachte die Lichtstrahlen und die senkrechten Strecken zum Boden.",
     solution:"Der Boden ist waagerecht und die beiden Höhen stehen senkrecht darauf. Die parallelen Sonnenstrahlen liefern ein zweites gleiches Winkelpaar. Daher ist das Baumdreieck ähnlich mit Faktor 12/2 = 6. Die Höhe ist 6 · 1,5 m = 9 m."}],
-  ending:"An einem Hang müsstest du zuerst klären, wie die Schatten gemessen wurden und ob beide Dreiecke noch dieselben Winkel haben."});
+  ending:"An einem Hang müsstest du zuerst klären, wie die Schatten gemessen wurden und ob beide Dreiecke noch dieselben Winkel haben."}, {title:"Diesmal ist der Schatten gesucht",
+  question:"Ein senkrechter Stab ist 2 m hoch. Sein Schatten auf waagerechtem Boden misst 3 m. Gleichzeitig misst ein senkrechter Mast daneben 5 m in der Höhe. Wie lang ist der Schatten des Masts und um welchen Faktor ist sein Dreieck größer?",
+  fields:[number("scale","Faktor für die Seitenlängen","5/2",{wrong:"Vergleiche gleichartige Seiten. Teile die Höhe des Masts durch die Höhe des Stabs."}),
+    number("shadow","Schattenlänge","15/2",{unit:"m",wrong:"Der Schatten wird im gleichen Verhältnis wie die Höhe verlängert. Zwei zu drei gehört zum kleinen Dreieck."})],
+  hint:"Im Modell mit parallelen Sonnenstrahlen ist das Verhältnis Schattenlänge zu Höhe in beiden Dreiecken gleich.",
+  solution:"Der Mast ist 5/2 = 2,5 Mal so hoch wie der Stab. Bei gleichem Sonnenstand und waagerechtem Boden ergibt sich eine Schattenlänge von 2,5 · 3 m = 7,5 m."});

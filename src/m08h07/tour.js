@@ -1,5 +1,6 @@
+import { nextCase } from "../../tools/math/next-case.js";
 import { worksheet } from "../../tools/math/worksheet.js";
-export default context=>worksheet(context,[
+const initial=context=>worksheet(context,[
   {
     "mistake": {
       "scale": "1/6",
@@ -20,3 +21,14 @@ export default context=>worksheet(context,[
     }
   }
 ]);
+
+export default nextCase(initial,{
+  "mistake": {
+    "scale": "2/5",
+    "shadow": "6/5"
+  },
+  "answer": {
+    "scale": "5/2",
+    "shadow": "7,5"
+  }
+});
