@@ -78,7 +78,8 @@ function restricted({ctx,p,m,index}){
   const values=closed?"5 · 3 = 15":special?"2 · 3 + 3 · 4 = 18":"5 · 4 = 20";
   group(ctx,{opacity:m.range(1,2)},()=>notation(ctx,p,values,380,356,{size:38}));
 }
-function rules({ctx,p,m}){
+function rules({ctx,p,m,index}){
+  if(index===2)return restricted({ctx,p,m,index:1});
   for(const [i,[what,how,sum]] of [["entweder – oder","getrennte Möglichkeiten","2 + 3 = 5"],["zuerst – danach","je gleich viele Fortsetzungen","5 · 4 = 20"]].entries()){
     const u=195+370*i;
     group(ctx,{opacity:m.range(i*8,i*8+1.7)},()=>{
@@ -114,5 +115,5 @@ sequence([
  {paint:rules,paper:"linen",lines:[
   [152,"Frage bei Alternativen zuerst, ob du etwas doppelt zählst. Haben die Gruppen keine gemeinsamen Fälle, darfst du ihre Größen addieren."],
   [160,"Frage bei mehreren Schritten, wie viele Möglichkeiten nach jeder Wahl noch offen sind. Bei gleich vielen passt das Produkt."],
-  [168,"Wechselt die Anzahl, zähle die Fortsetzungen in jedem Ast und addiere die Anzahlen. So bleibt jede Route genau einmal erhalten."]]}
+  [168,"Wie bei der Sperre nach A und B. Zähle pro Ast und addiere. Jede Route zählt genau einmal."]]}
 ],{cover:41});
