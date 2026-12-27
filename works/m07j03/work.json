@@ -1,0 +1,32 @@
+{
+  "name": "m07j03",
+  "title": {
+    "de": "Welcher Garten war nasser?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Drei von fünf oder fünf von zehn Regentagen? Vergleiche Anteile und baue ein Gegenbeispiel zur vermuteten Wassermenge."
+  },
+  "description": {
+    "de": "Zwei Kalender mit unterschiedlich vielen beobachteten Tagen. Rechne relative Häufigkeiten aus. Verändere anschließend die Niederschlagshöhe pro Regentag, bis der kleinere Anteil mit der größeren Wassersumme zusammenfällt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
