@@ -1,0 +1,32 @@
+{
+  "name": "m08a03",
+  "title": {
+    "de": "Die gerade Nachbarreihe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 1.6666666666666667,
+  "summary": {
+    "de": "Im Nachbarbeet beginnen die Reihen mit zwei Pflanzen. Finde den nächsten Wert und zwei verschiedene Wege zur gleichen Folge."
+  },
+  "description": {
+    "de": "Startwert und Zuwachs beschreiben den Weg von Reihe zu Reihe. Ein Term in der Reihennummer liefert jede Anzahl sofort. Die Aufgabe prüft beide Darstellungen und lässt gleichwertige Terme zu."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
