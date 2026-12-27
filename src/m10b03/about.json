@@ -1,0 +1,32 @@
+{
+  "name": "m10b03",
+  "title": {
+    "de": "Zwei Wege auf derselben Skala"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Logarithmic Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.75,
+  "summary": {
+    "de": "Welche Rechenoperationen bleiben beim Wechsel von einer Zahl zu ihrem Exponenten erhalten? Beweise die drei Logarithmengesetze."
+  },
+  "description": {
+    "de": "Gehe vom Zahlbeispiel über die Darstellung als Potenz zum allgemeinen Beweis. Ordne Argumente oder verfasse den Beweis selbst. Prüfe anschließend die Regeln mit einer Basis zwischen null und eins."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
