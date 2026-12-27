@@ -1,0 +1,32 @@
+{
+  "name": "m09j04",
+  "title": {
+    "de": "Was beim Tauschen gleich bleibt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Drei von fünf Bäumen sollen ein Band tragen. Wie werden aus 60 geordneten Wegen genau zehn Baumgruppen?"
+  },
+  "description": {
+    "de": "Beobachte sechs Reihenfolgen derselben drei Markierungen. Eine vollständige Liste zeigt, dass jede Dreiergruppe gleich häufig gezählt wird. Das führt zum Binomialkoeffizienten und zur Frage, wann durch eine Fakultät geteilt werden darf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
