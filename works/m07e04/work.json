@@ -1,0 +1,32 @@
+{
+  "name": "m07e04",
+  "title": {
+    "de": "Vom Teil zurück zum Ganzen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2.933333333333333,
+  "summary": {
+    "de": "24 Liter sind drei Viertel. Wie groß ist das ganze Gefäß? Eine verlorene Skala führt zur Umkehrung der Prozentrechnung."
+  },
+  "description": {
+    "de": "Ein Anteil wird in vier gleich große Streifen zerlegt. Ein Bild, zwei Rechenwege und ein leerer Tank erklären die Formel für den Grundwert und ihre Grenze bei null Prozent."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

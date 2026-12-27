@@ -24,7 +24,7 @@ export function reference(ctx,p,{x=68,w=624,y=158,h=72,share,parts=4,whole,part,
     line(ctx,[[u,y],[u,y+h]],divider,3);
   }
   box(ctx,x,y,w,h,null,3,p.ink);
-  brace(ctx,x,x+w,y-10,-24,p.ink,2.4);
+  if(whole!==false)brace(ctx,x,x+w,y-10,-24,p.ink,2.4);
   if(whole)label(ctx,whole,x+w/2,y-65,{size:32,color:p.ink,max:w});
   if(share>0&&tip){
     brace(ctx,x,end,y+h+9,21,p.mark,2.5);
