@@ -560,7 +560,8 @@
     "m12d03": "src/m12d03/tour.js · Fünferteilung berechnet, n = 100 und 102 mit unterschiedlicher Rückmeldung. 101 für die Spanne und 51 für die Mittelpunktgarantie geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12d04": "src/m12d04/tour.js · Quadratsumme als Teleskopsumme, Beitrag 8k²/n³, Grenzwert 8/3 und b³/3. Freier Beweis mit Kriterien und geordnete Karten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12d05": "src/m12d05/main.js · Gemeinsame Wechselzeiten, Verdopplung, negatives Vorzeichen und Grenzübergang. 6 l hinein, 5 l hinaus und 11 l Gesamtbewegung getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m12d06": "src/m12d06/tour.js · Vorhersage, Gegenbeispiel und Streifenkonstruktion geprüft. Auch nach Rückmeldung bleibt die Zeichenfläche beim Ziehen stehen. Schnelles Loslassen in 11C01 und 45 bisherige Werke erneut geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12d06": "src/m12d06/tour.js · Vorhersage, Gegenbeispiel und Streifenkonstruktion geprüft. Auch nach Rückmeldung bleibt die Zeichenfläche beim Ziehen stehen. Schnelles Loslassen in 11C01 und 45 bisherige Werke erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12d07": "src/m12d07/tour.js · Einzelne Streifen vor dem Addieren im Betrag geprüft. Neue Aufgabe mit negativem Saldo und Bestandsprobe unabhängig bewertet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
