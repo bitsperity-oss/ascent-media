@@ -1,0 +1,32 @@
+{
+  "name": "m08l05",
+  "title": {
+    "de": "Die zweite Leitung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Zwei Leitungen laufen gleichzeitig an. Der anfangs fast leere Tank bekommt mehr Wasser pro Minute. Wann holt er den anderen ein?"
+  },
+  "description": {
+    "de": "Beschreibe zwei Vorräte mit linearen Termen und löse die Gleichung für den Gleichstand. Die Geraden zeigen dir, wo beide Messungen zusammenfallen. Eine weitere Frage prüft, welche Information für einen Vergleich der Wasserhöhen noch fehlt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
