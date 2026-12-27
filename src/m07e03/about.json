@@ -1,0 +1,32 @@
+{
+  "name": "m07e03",
+  "title": {
+    "de": "Ein Wort leert den Tank"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "„Auf 80 Prozent“ oder „um 80 Prozent“? Lege zwei Marken fest, bevor Wasser aus den Tanks abfließt."
+  },
+  "description": {
+    "de": "Zwei Tanks enthalten anfangs je 50 Liter. Ordne jeder Formulierung den passenden Satz zu und setze beide Pegel. Erst dann zeigt der Abfluss die Folgen deiner Vorhersage."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -63,7 +63,8 @@
     "m07d08": "src/m07d08/tour.js · Zweifacher Einzelwert und fehlende fünf Liter, anschließend offene Nachricht am Kriterienraster. Acht Ascent-Ansichten, strict bestanden.",
     "review-7D": "tools/math/playlist-tour.js 7D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Fünf Schriftaufgaben zu Schatten, Karte, Graph und Volumen sowie zeitversetzte Webstuhlfrage.",
     "m07e01": "src/m07e01/tour.js · Null, Mitte und Endanschläge, Rinde und Wassermenge getrennt, Pause, reduzierte Bewegung, schneller Wechsel und Reset. Acht Ascent-Ansichten, strict bestanden.",
-    "m07e02": "src/m07e02/main.js · 21 Marken, Wechsel von 48 zu 24, 25 und 50 Hundertstel, lesbare Zwischenbilder. Bruchmodelle mit Nullfällen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07e02": "src/m07e02/main.js · 21 Marken, Wechsel von 48 zu 24, 25 und 50 Hundertstel, lesbare Zwischenbilder. Bruchmodelle mit Nullfällen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07e03": "src/m07e03/tour.js · Sätze und Pegel getrennt vertauscht, dann beide Marken gesetzt. Nach dem Prüfen Abfluss bis 40 l und 10 l. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
