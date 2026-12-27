@@ -3,7 +3,8 @@ import { group,label,line,dot,box } from "../../shared/math/view/draw.js";
 import { diceTable } from "../../shared/math/view/dice-table.js";
 import { die } from "../../shared/math/material/die.js";
 import { pairs,sum,frequency } from "../../shared/math/models/outcomes.js";
-import { track,toss } from "../../shared/math/core/motion.js";
+import { track,linear } from "../../shared/math/core/motion.js";
+import { lanes } from "../../shared/math/core/lanes.js";
 import { mix } from "../../shared/math/core/numbers.js";
 
 const table=diceTable();
@@ -56,12 +57,18 @@ function diagonal({ctx,p,m}){
   for(let i=0;i<n;i++)dot(ctx,575+(i-(n-1)/2)*39,214,11,p.other);
   title(ctx,p,"P = "+n+"/36",300,p.ink,36);
 }
+const x=s=>70+62*(s-2);
+// First shear the table until each diagonal occupies its own column. Then
+// compact each column from below, retaining the original top-to-bottom order.
+const columnPosition=lanes(space.map(pair=>table.at(...pair)),space.map(([a,b])=>{
+  const s=a+b;
+  return [x(s),292-38*(Math.min(6,s-1)-a)];
+}),{extent:[51,38],delay:.4});
 function rebuild({ctx,p,m}){
-  const x=s=>70+62*(s-2);
   const a=m.range(0,3);
   group(ctx,{opacity:1-a},()=>table.paint(ctx,p,{}));
-  const all=m.range(19,23);
-  group(ctx,{opacity:a},()=>{
+  const all=m.range(19,22);
+  group(ctx,{opacity:m.range(17,19)},()=>{
     label(ctx,"Anzahl der Paare",380,33,{color:p.ink,size:25});
     line(ctx,[[31,312],[727,312]],p.ink,2.4);
     for(const [s,n] of counts){
@@ -70,14 +77,10 @@ function rebuild({ctx,p,m}){
     }
     label(ctx,"Augensumme",380,377,{color:p.ink,size:24});
   });
-  const stack=new Map();
-  for(const pair of space){
-    const s=sum(pair),k=stack.get(s)??0;
-    stack.set(s,k+1);
-    const t=m.stagger((s-2)*1.3+k*.25,1,3,3.8);
-    const start=table.at(...pair);
-    const [u,v]=toss(start,[x(s),292-38*k],30,t);
-    const w=mix(49,45,t),h=mix(49,35,t);
+  const t=m.range(3,10,linear)+m.range(11,17,linear);
+  const w=mix(49,45,a),h=mix(49,35,a);
+  for(const [i,pair] of space.entries()){
+    const s=sum(pair),[u,v]=columnPosition(i,t);
     group(ctx,{opacity:a},()=>{
       box(ctx,u-w/2,v-h/2,w,h,s===7?p.glow:p.soft,5,p.other);
       label(ctx,s,u,v,{size:21,color:s===7?"#402b1e":p.ink});
@@ -108,8 +111,8 @@ sequence([
    [130,"Jenseits der sieben werden die Streifen wieder kürzer. Für zwölf bleibt nur die doppelte Sechs."]
  ]},
  {paper:"night",paint:rebuild,lines:[
-   [140,"Lass jedes Feld unter seiner Summe Platz nehmen. Kein Paar verschwindet, keines kommt hinzu."],
-   [149,"Aus den schrägen Streifen werden Säulen. Ein Baustein bedeutet immer ein Paar mit der Wahrscheinlichkeit ein Sechsunddreißigstel."],
+   [140,"Behalte die Siebener im Blick. Die Zeilen verschieben sich, bis gleiche Summen genau übereinanderstehen."],
+   [149,"Die Spalten richten sich an einer Grundlinie aus. Jeder Stein steht weiter für ein Paar mit der Wahrscheinlichkeit 1/36."],
    [160,"Lies oben die Anzahl der Paare ab. Ihre Summe ist 36. Elf mögliche Summen bedeuten also keineswegs elf gleiche Chancen.","P(Summe s) = Anzahl passender Paare ÷ 36"]
  ]}
 ],{cover:124});
