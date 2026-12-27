@@ -129,7 +129,7 @@ sequence([
  ]},
  {paper:"linen",paint:pair,lines:[
    [66,"Nun zurück zum Zapfen nach dem ersten Winkel β. Wir erreichen ihn über eine waagerechte und eine senkrechte Strecke."],
-   [74,"Gehe zuerst cos β Einheiten in der ersten Richtung. Dann sin β Einheiten in der zweiten. Der schwarze Pfeil verbindet Anfang und Ende."],
+   [74,"Gehe cos β Einheiten in der ersten Richtung, dann sin β in der zweiten. Schwarz verbindet Anfang und Ende."],
    [81,"Drehe diesen ganzen Weg um α. Die Längen und der rechte Winkel zwischen den beiden Teilstrecken bleiben erhalten."],
    [89,"Der Endpunkt liegt jetzt beim Winkel α + β. Sein Ort ist zugleich das Ergebnis der beiden nacheinander gedrehten Strecken."]
  ]},
