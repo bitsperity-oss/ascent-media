@@ -1,6 +1,7 @@
+import { nextCase } from "../../tools/math/next-case.js";
 import { attempt } from "../../tools/math/worksheet.js";
 import { viewDrawing } from "../../tools/math/board.js";
-export default async function(ctx){
+const initial=async function(ctx){
   const {frame,size,assert,bounds}=ctx;
   const cells=frame.locator(".blocks-tray button");
   const raise=async i=>{
@@ -20,3 +21,14 @@ export default async function(ctx){
   assert.match(await frame.locator(".result").innerText(),/gezeigt/);
   await viewDrawing(ctx,"wuerfel");await bounds();
 }
+
+export default nextCase(initial,{
+  "mistake": {
+    "o": 120,
+    "v": 36
+  },
+  "answer": {
+    "o": "40*3²",
+    "v": "12*3³"
+  }
+});
