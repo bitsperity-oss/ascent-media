@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13C":[
+    ["Eine Algenfläche von 20 m² vergrößert sich einmal täglich um 10 %. Eine zweite Fläche startet gleich groß, für sie gilt A′ = 0,1 A mit der Zeit in Tagen. Berechne beide Flächen nach zwei Tagen. Welche stetige Rate führt zu denselben Tageswerten wie das erste Modell?",
+     "Diskret 20 · 1,1² = 24,2 m². Stetig 20 · e^0,2 ≈ 24,43 m². Für den exakten Gleichlauf muss der stetige Tagesfaktor eᵏ gleich 1,1 sein, also k = ln(1,1) ≈ 0,09531 pro Tag. Dann sind die Flächen für alle ganzen Tage gleich. Über Zwischenzeiten sagt die diskrete Regel nichts aus.",["12A","10F"]],
+    ["Die Menge B in Litern erfüllt B′ = 0,5(60 − B) mit B(0) = 20, die Zeit ist in Stunden angegeben. Rechne vier Stunden als einen Euler-Schritt, danach in vier einzelnen Stundenschritten. Welche Aussage über eine Überschreitung der 60 l ist belastbar?",
+     "Ein großer Schritt ergibt 20 + 4 · 0,5 · 40 = 100 l. Mit Stundenschritten erhältst du 40, 50, 55 und 57,5 l. Beide Rechnungen sind Näherungen an das stetige Modell. Die exakte Lösung ist B(t) = 60 − 40e^(−0,5t), also B(4) ≈ 54,59 l. Für jede endliche Zeit bleibt die Lücke positiv. Der große Schritt überschießt, weil er die hohe Anfangsrate zu lange festhält.",["12B","10F"]],
+    ["Eine Wiese folge B′ = 0,2 B(1 − B/120) mit B in kg und t in Wochen. Zeichne Pfeile bei B = 0, 30, 60, 90, 120 und 150. Wo ist der Zuwachs pro Woche am größten? Begründe die Antwort auch für Bestände zwischen den Zeilen.",
+     "Die Pfeile haben Steigungen 0, 4,5, 6, 4,5, 0 und −7,5 in kg pro Woche. Die Rate lässt sich als 6 − (B − 60)²/600 schreiben. Das Quadrat ist nie negativ und nur bei B = 60 null. Also ist 6 kg pro Woche das Maximum. Bei 0 und 120 ist die Rate null.",["11E","10F"]],
+    ["Beide Modelle r(B) = 0,1(80 − B) und s(B) = 0,1 B(1 − B/80) haben bei 80 die Rate null. Entscheide, ob auch die Vorhersagen für 20 übereinstimmen. Welche zusätzliche Annahme ist bei einem positiven Zuwachs auf einer völlig leeren Fläche nötig?",
+     "r(20) = 6 und s(20) = 1,5. Bei null liefert das erste Modell 8, das zweite 0. Für Wachstum ohne Anfangsbestand braucht es eine Quelle außerhalb des Bestands, etwa eine regelmäßige Ansaat. Der gemeinsame Gleichgewichtswert allein unterscheidet die Modelle nicht.",["10F"]]
+  ],
   "12J":[
     ["Eine Baumschule sät unabhängige Samen mit p = 0,64. Wie verändern sich Erwartungswert und Standardabweichung des Anteils, wenn statt 36 nun 144 Samen in jede Schale kommen? Was bewirken bei gleichbleibenden 36 Samen viermal so viele Schalen?",
      "Für H = X/n gilt E(H) = p = 0,64. Aus Var(X) = np(1 − p) folgt σ(H) = √(p(1 − p)/n). Wegen √(0,64 · 0,36) = 0,48 sind das 0,48/6 = 0,08 und 0,48/12 = 0,04. Viermal so viele Schalen bei unverändertem n zeigen dieselbe Verteilung von H mit mehr Beobachtungen. Die Modellstreuung pro Schale bleibt 0,08.",["11I","11H"]],

@@ -1,0 +1,32 @@
+{
+  "name": "m13c07",
+  "title": {
+    "de": "Das Wachstum verrät sich"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Differential Equations"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 5.95,
+  "summary": {
+    "de": "Zwei Modelle, derselbe Zielwert. Mit welchem Anfangsbestand kannst du die Regeln trotz Messfehler unterscheiden?"
+  },
+  "description": {
+    "de": "Ein Versuch auf zwei Modellwiesen. Du prüfst, woher Zuwachs auf leerem Boden kommen könnte, vergleichst die Raten algebraisch und begründest eine Wahl der Messstelle mit Unsicherheitsintervallen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
