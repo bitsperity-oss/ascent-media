@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { proof } from "../../shared/math/tasks/proof.js";
 import { board } from "../../shared/math/tasks/board.js";
 import { choice } from "../../shared/math/tasks/answer.js";
@@ -20,7 +20,7 @@ const map=board({base,operations:["angle","median","mid","cross","circle"],paper
     const {center}=checkCenter(base,record.values.steps);
     spokes(ctx,p,center,Object.values(base),{disk:1});
   }});
-exercise({decoration:false,lead:"Ein Brunnen für die drei Häuser aus dem Abendfilm. Wir messen gerade Strecken im ebenen Plan. Die Häuser liegen nicht auf einer Geraden.",
+shortTest({decoration:false,lead:"Ein Brunnen für die drei Häuser aus dem Abendfilm. Wir messen gerade Strecken im ebenen Plan. Die Häuser liegen nicht auf einer Geraden.",
  steps:[{tag:"Lageplan",title:"Gleiche Luftlinie",widget:map,
     question:"Wähle passende Hilfslinien und bestimme ihren Schnitt. Gesucht ist ein Punkt, von dem alle drei Häuser gleich weit entfernt sind.",
     fields:[choice("model","Warum reicht dieser Plan für echte Gehzeiten noch nicht?",{
@@ -42,4 +42,9 @@ exercise({decoration:false,lead:"Ein Brunnen für die drei Häuser aus dem Abend
     hint:"Schreibe die beiden Gleichheiten mit dem gemeinsamen Abstand PB auf. Benutze die Ortslinie anschließend auch in der umgekehrten Richtung.",
     solution:"Weil die Häuser nicht auf einer Geraden liegen, schneiden sich die Mittelsenkrechten von AB und BC genau einmal. Dort gilt PA = PB und PB = PC. Aus PA = PC folgt, dass auch die Mittelsenkrechte von AC durch P geht. Jede Lösung muss am ersten Schnitt liegen.",
     criteria:["Ich begründe, warum sich die Hilfsgeraden genau einmal schneiden.","Beide Abstandsgleichheiten liefern auch PA = PC.","Aus der Umkehrung folgere ich die dritte Mittelsenkrechte und schließe einen zweiten Ort aus."]})],
- ending:"Der Kreis um P mit dem Radius PA geht durch alle drei Häuser. P ist der Umkreismittelpunkt."});
+ ending:"Der Kreis um P mit dem Radius PA geht durch alle drei Häuser. P ist der Umkreismittelpunkt."}, {title:"Eine Straße, drei Eingänge",
+  question:"Die Eingänge A, B und C liegen auf einer Geraden. B liegt genau in der Mitte zwischen A und C. Kann ein Punkt irgendwo in der Ebene zu allen dreien denselben Abstand haben?",
+  fields:[choice("place","Gibt es einen Treffpunkt?",{mid:"Ja, B selbst.",many:"Ja, jeder Punkt auf der Mittelsenkrechten von AC.",none:"Nein, es gibt keinen solchen Punkt."},"none",{wrong:"Prüfe auch den Abstand zu B. In B ist er null, die beiden anderen Abstände sind positiv."}),
+    choice("reason","Welche Beobachtung entscheidet?",{parallel:"Die Mittelsenkrechten von AB und BC sind verschieden und parallel.",split:"Die Mittelsenkrechten fallen zusammen, weil die Straßenstücke gleich lang sind.",off:"Ein Treffpunkt darf nie außerhalb eines Dreiecks liegen."},"parallel",{wrong:"Die Mittelpunkte von AB und BC sind verschieden. Zeichne durch beide eine Senkrechte zur Straße."})],
+  hint:"Ein gleicher Abstand zu A und B zwingt den Punkt auf die Mittelsenkrechte von AB. Wiederhole die Überlegung für B und C.",
+  solution:"Es gibt keinen solchen Punkt. Die beiden Mittelsenkrechten stehen an verschiedenen Stellen senkrecht zur selben Geraden und schneiden sich nie."});
