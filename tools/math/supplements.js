@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13J":[
+    ["Eine stetige Funktion ist bei −2 positiv und bei 4 negativ. Die ersten drei Mitten liefern nacheinander negative, positive und negative Werte. Gib jede behaltene Klammer an. Wann garantiert ihre Breite einen Fehler der Mitte von höchstens 0,006, falls zuvor kein Treffer gelingt?",
+     "Die erste Mitte 1 liefert die Klammer von −2 bis 1. Die zweite Mitte −0,5 ersetzt die linke Grenze. Die dritte Mitte 0,25 ersetzt die rechte Grenze. Der Fehler ist jetzt höchstens 0,375. Allgemein muss 3/2ⁿ ≤ 0,006 gelten, also 2ⁿ ≥ 500. 256 ist zu klein, 512 reicht. Insgesamt sind neun Halbierungen erforderlich.",["11A","11B"]],
+    ["Vergleiche f(x) = 1/(x−1), g(x) = (x−1)² und h(x) = (x−1)(x−0,5)(x−1,5) auf dem Intervall von 0 bis 2. Welche Randwerte haben entgegengesetzte Vorzeichen? Wann garantiert der Zwischenwertsatz eine Nullstelle und wie viele gibt es wirklich?",
+     "f hat die Randwerte −1 und 1. Bei 1 ist f undefiniert, der Satz ist nicht anwendbar, es gibt keine Nullstelle. g ist stetig mit Randwerten 1 und 1. Aus ihnen folgt keine Garantie, bei 1 liegt eine doppelte Nullstelle. Die stetige Funktion h wechselt von −0,75 zu 0,75. Der Satz sichert mindestens einen Treffer. Ihre drei verschiedenen Nullstellen sind 0,5 und 1 und 1,5.",["10B","11B"]],
+    ["Für x² − 3 beginne bei 2. Zeige, dass Newton der Mittelwert aus x und 3/x ist. Berechne zwei Schritte und sichere die zweite Näherung durch einen Bruch für den maximalen Fehler ab, ganz ohne Dezimalwert von √3.",
+     "x − (x²−3)/(2x) = (x + 3/x)/2 für x > 0. Die Folge beginnt mit 2, 7/4 und 97/56. Zur letzten Zahl gehört die zweite Rechteckseite 168/97. Beide sind positiv und ihr Produkt ist 3. Daher liegt √3 zwischen ihnen. Der Abstand der Grenzen ist (97² − 168 · 56)/(56 · 97) = 1/5432. Dieser begrenzt den Fehler der Näherung 97/56.",["8F","12C"]],
+    ["Ein Vorschlag darf nur zwischen dem ersten und dem dritten Viertelpunkt der Klammer liegen. Sonst nimmt man die Mitte. Begründe bei Stetigkeit und Vorzeichenwechsel eine Schranke für die Breite nach n Entscheidungen. Was fehlt, wenn jeder innere Punkt erlaubt ist?",
+     "Jeder gewählte Punkt hat mindestens ein Viertel der bisherigen Breite Abstand zu beiden Enden. Bei einem Treffer endet die Suche. Sonst behält man die Seite mit Wechsel, also höchstens drei Viertel der Breite. Durch Induktion gilt Lₙ ≤ L₀ · (3/4)ⁿ. Beliebige innere Punkte sichern das nicht. Bei f(x) = x − 3/4 auf [0, 1] könnten die linken Grenzen nach n Schritten 1/2 − 1/2ⁿ⁺¹ für n = 0, 1, 2, … sein. Sie starten bei 0 und bleiben unter 1/2. Mit rechtem Rand 1 schrumpft die Breite nur gegen 1/2.",["11A","12C"]]
+  ],
   "13I":[
     ["Ein Gitter hat die Pfeile b₁ = (2 | 1) und b₂ = (1 | 2). Ist es eine Basis von ℝ²? Gib die Koordinaten von (4 | 5) an. Ist (1 | 0) auch mit ganzen Schritten erreichbar?",
      "Die Determinante 4 − 1 = 3 ist ungleich null, also sind beide Spalten unabhängig. (4 | 5) = b₁ + 2b₂. Für (1 | 0) erhält man eindeutig 2/3 und −1/3. Es gibt keine zweite Lösung mit ganzen Schritten. Eine reelle Basis erlaubt alle reellen Gewichte.",["11J","13D"]],

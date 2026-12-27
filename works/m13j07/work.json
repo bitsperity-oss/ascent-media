@@ -1,0 +1,32 @@
+{
+  "name": "m13j07",
+  "title": {
+    "de": "Ein scheinbar guter Start"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Newton's Method"
+  ],
+  "tags": [
+    "msc2020-97n40"
+  ],
+  "minutes": 5.3,
+  "summary": {
+    "de": "Die Tangenten eines Messprogramms scheinen zu funktionieren, doch der Rechner kehrt zum Start zurück. Finde den Zyklus und entwirf einen sicheren Ausweg."
+  },
+  "description": {
+    "de": "Untersuche x³ − 2x + 2. Berechne zwei Newton-Schritte, lege selbst eine Klammer mit Vorzeichenwechsel und prüfe eine Sicherung, die zweifelhafte Tangentenschritte durch die Intervallmitte ersetzt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

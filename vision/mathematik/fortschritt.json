@@ -715,7 +715,9 @@
     "m13j03": "src/m13j03/tour.js · Drei Fälle mit und ohne Nullstelle, leere Menge in zwei Schreibweisen und geänderten Einzelwert geprüft. Kein gezeichneter Übergang an der Polstelle. Acht Ascent-Ansichten, strict bestanden.",
     "m13j04": "src/m13j04/tour.js · Umgekehrte Vorzeichen, vorzeitiger Treffer, Karten mit vertauschbaren Beweisteilen und eigener Beweis geprüft. Kleinste sichere Schrittzahl und Vorgänger verglichen. Acht Ascent-Ansichten, strict bestanden.",
     "m13j05": "src/m13j05/main.js · Gleicher Anfangswert, exakte Schritte, gleichbleibende Rechteckfläche, Rundungsbeleg nach drei Schritten, quadratische Fehlergleichung, waagrechte Tangente und gesicherte Mitte geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13j06": "src/m13j06/tour.js · Breite und Fehler nach zehn Halbierungen als Bruch und Potenz, Stetigkeitsannahme, fallender Verlauf und erster sicherer Index samt Vorgänger geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13j06": "src/m13j06/tour.js · Breite und Fehler nach zehn Halbierungen als Bruch und Potenz, Stetigkeitsannahme, fallender Verlauf und erster sicherer Index samt Vorgänger geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13j07": "src/m13j07/tour.js · Zyklus 0 → 1 → 0, verstellbare Klammer, abhängige Werte, verworfener und angenommener Vorschlag mit Breitenkontrolle und eigenem Gutachten geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13J": "tools/math/playlist-tour.js 13J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Stetigkeit, Schachtelung, Fehlergrenze und Newton samt vier neuen Papieraufgaben und BW-Aufgabe geprüft."
   },
   "resume": null
 }
