@@ -56,7 +56,7 @@ sequence([
   {paper:"linen",paint:dial(cubic),lines:[
     [0,"Befestige eine kurze Tangente am Graphen von x³. Die Messingnadel rechts zeigt dieselbe Richtung, immer von links nach rechts gelesen."],
     [8,"Links vom Ursprung steigt die Kurve. Trotzdem nimmt ihre Steigung ab. Die Tangente dreht sich im Uhrzeigersinn."],
-    [18,"Fast waagerecht. Die Zahl f′ beschreibt die aktuelle Steigung. Das Vorzeichen von f″ verrät, in welche Richtung sich die Steigung verändert."],
+    [18,"f′ gibt die Steigung an. Das Vorzeichen von f″ zeigt, wie sie sich ändert."],
     [23,"Genau bei null ist f′ null. Die Tangente liegt waagerecht. Auch f″ ist jetzt null."],
     [31,"Auf der rechten Seite nimmt die Steigung wieder zu. Die Nadel dreht in die andere Richtung."],
     [40,"Das ist der Wechsel, den wir suchen. Der Graph steigt auf beiden Seiten, aber seine Tangente ändert den Drehsinn."]
