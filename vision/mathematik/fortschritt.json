@@ -318,7 +318,8 @@
     "m09k01": "src/m09k01/main.js · Vom Durchmesser zur festen Sehne. Fehlende Richtung am Anleger und Bogenwechsel von 50° auf 130° geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09k02": "src/m09k02/tour.js · Drei unterschiedliche Messungen je Bogen, fehlende Blickrichtungen, Dubletten und Vorhersage bei 76° geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09k03": "src/m09k03/main.js · Sieben Tausend Kreispositionen und alle drei Fälle getestet. Großer Gegenbogen und Übergang zu Thales geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09k04": "src/m09k04/tour.js · Drei unterschiedliche Lagen, Fallbeweis mit Karten und eigener Formulierung sowie ein Gegenbogen von 252° geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09k04": "src/m09k04/tour.js · Drei unterschiedliche Lagen, Fallbeweis mit Karten und eigener Formulierung sowie ein Gegenbogen von 252° geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09k05": "src/m09k05/tour.js · Umkehrung des Thales, schräger Durchmesser, Koordinaten und unabhängige Radiuskontrolle geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

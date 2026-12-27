@@ -1,0 +1,33 @@
+{
+  "name": "m09k05",
+  "title": {
+    "de": "Wenn der Blick rechtwinklig wird"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Vom rechten Blickwinkel zurück zur Kreismitte. Erkenne die richtige Schlussrichtung und setze den Mittelpunkt in ein Raster."
+  },
+  "description": {
+    "de": "Drei Punkte auf einer Kreislinie bilden einen rechten Winkel bei C. Bestimme, welche Seite der Durchmesser sein muss, konstruiere den Mittelpunkt und prüfe den Radius mit dem Satz des Pythagoras."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
