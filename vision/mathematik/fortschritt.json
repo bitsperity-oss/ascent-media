@@ -260,7 +260,8 @@
     "m09d05": "src/m09d05/tour.js · Form und Termwert getrennt, zwei Nullstellen in beliebiger Reihenfolge, fehlender Leitkoeffizient und drei im Raster gesetzte Punkte geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09d06": "src/m09d06/tour.js · Rechteck 8 × 4 und fehlende Ecke, Maximierung und Ausschluss einer unvollständigen Tabellenbegründung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09d07": "src/m09d07/tour.js · Intervall mit beiden Rändern, Flächenmaximum, zwei Lagen des Minimums und lückenlose Begründung geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-9D": "tools/math/playlist-tour.js 9D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Bogen, Fliese, Formen und Garten, mathematische Modelle und Grenzen sowie Begleitblatt geprüft."
+    "review-9D": "tools/math/playlist-tour.js 9D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Bogen, Fliese, Formen und Garten, mathematische Modelle und Grenzen sowie Begleitblatt geprüft.",
+    "m09e01": "src/m09e01/tour.js · Drei Schnittzahlen, Animation nach Prognose, Zehntelpegel oberhalb und genau am Minimum sowie Quadratbegründung geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

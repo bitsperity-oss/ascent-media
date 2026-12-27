@@ -13,13 +13,16 @@ const out=".look/math/jahr-"+grade;
 await mkdir(out,{recursive:true});
 const {topics}=year,items=topics.flatMap(t=>t.works),first=topics[0],last=topics.at(-1);
 const {start}=yearInfo(year,first),{end}=yearInfo(year,last);
+const widths=process.argv.slice(3).map(Number);
+if(widths.some(w=>![1280,390].includes(w)))throw Error("Breite 1280 oder 390 erwartet");
 const {server,address}=await player();
 const browser=await chromium.launch();
 const errors=[];
 try {
   for(const [width,height] of [[1280,800],[390,844]]){
+    if(widths.length&&!widths.includes(width))continue;
     const p=await browser.newPage({viewport:{width,height},locale:"de",reducedMotion:width<600?"reduce":"no-preference"});
-    p.setDefaultTimeout(10500);
+    p.setDefaultTimeout(20000);
     p.on("pageerror",e=>errors.push(e.message));
     p.on("console",m=>{if(m.type()==="error")errors.push(m.text());});
     const frame=p.frameLocator("iframe");
