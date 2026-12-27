@@ -1,0 +1,33 @@
+{
+  "name": "m08l04",
+  "title": {
+    "de": "Zwei Messlatten"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Markiere den erwarteten Wasserstand für je zwölf Liter in zwei Kästen. Prüfe deine Rechnung, wenn das Wasser die Marke erreicht."
+  },
+  "description": {
+    "de": "Du rechnest mit Quadratdezimetern, Litern und Zentimetern. Zeichne zwei Pegel ein und begründe, was die halbierte Grundfläche bewirkt. Wenn Rechnung und Marken zusammenpassen, läuft das Wasser in beide Kästen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

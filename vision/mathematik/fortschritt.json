@@ -219,7 +219,8 @@
     "review-8K": "tools/math/playlist-tour.js 8K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Rindenhaus, Flächenzerlegung, zwei Netze, Maßstab, Würfelbau und der Zuschnitt eines Zelts. Abrufaufgabe zum offenen Pflanzkasten mit Einheiten.",
     "m08l01": "src/m08l01/main.js · Gleicher Vorrat, doppelte Bodenfläche, halbe Füllhöhe auf gleicher Skala. Modell mit exakten Brüchen für Zulauf, Entnahme, Überlauf und Umkehrung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08l02": "src/m08l02/tour.js · Momentaufnahme und Rückfrage mit zwei Kästen. Vertauschte Einheiten und falsche dm-Umrechnung getestet. Beide Kästen zeigen maßstäblich 5 cm. Acht Ascent-Ansichten, strict bestanden.",
-    "m08l03": "src/m08l03/main.js · Zwei beschriftete Skalen mit gemeinsamer Nulllinie, 8 cm Startpegel, 4 cm Zuwachs je Minute und Modellgrenze bei 20 l. Rückrechnung für 28 cm geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08l03": "src/m08l03/main.js · Zwei beschriftete Skalen mit gemeinsamer Nulllinie, 8 cm Startpegel, 4 cm Zuwachs je Minute und Modellgrenze bei 20 l. Rückrechnung für 28 cm geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08l04": "src/m08l04/tour.js · Direkte Pegelwahl auf beiden Geräten, rückgerechnetes Volumen bei Einheitenfehler und Füllprobe an 20 bzw. 40 cm geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
