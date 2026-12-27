@@ -532,7 +532,8 @@
     "m12a02": "src/m12a02/main.js · Jahresfaktoren, exakte Schritte mit unveränderter Summe, steigende Unterfolge und fallende obere Schranken sowie die verschwindende Lücke geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12a03": "src/m12a03/tour.js · Rechenfeld mit Fehlermeldung und Rückkehr, drei gerundete Werte, exakte Faktoren und Nachweis durch nach außen gerundete Schranken geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12a04": "src/m12a04/main.js · Faktorisierung, Kehrwertintervalle für beliebige kleine h, Grenzwert von links, Basis 1 und Tangentendreieck geprüft. Sehr kurze Sekanten numerisch getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m12a05": "src/m12a05/main.js · Spiegelkoordinaten, Asymptoten und Kehrwerte der Steigungen mit positivem Definitionsbereich und Stetigkeitsargument geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12a05": "src/m12a05/main.js · Spiegelkoordinaten, Asymptoten und Kehrwerte der Steigungen mit positivem Definitionsbereich und Stetigkeitsargument geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12a06": "src/m12a06/tour.js · Koordinaten per Touch und Eingabe, asymptotische Achsen und Beweis durch Umkehrung und Nullfolge geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
