@@ -657,7 +657,8 @@
     "m13c05": "src/m13c05/tour.js · Zeilen über Feld und Tasten gewählt. Pfeil steigend, waagerecht und fallend gezeichnet. Beide Gleichgewichte und Maximum per Ableitung getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13c06": "src/m13c06/tour.js · Äquivalenz der Ableitung und Lücke als Exponentialterme, neuer Start oberhalb von 50 sowie Faktor 1/e ohne Rundung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13c07": "src/m13c07/tour.js · Raten am leeren und halbvollen Feld, Differenzpolynom und trennscharfe Messintervalle einzeln geprüft. Eigene Empfehlung mit Kriterien als Selbstprüfung. Acht Ascent-Ansichten, strict bestanden.",
-    "review-13C": "tools/math/playlist-tour.js 13C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier zusätzliche Aufgaben mit Lösungen zu Euler, stetigem Tagesfaktor, logistischem Maximum und Versuchsplanung. Daten als Beispielwerte gekennzeichnet."
+    "review-13C": "tools/math/playlist-tour.js 13C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier zusätzliche Aufgaben mit Lösungen zu Euler, stetigem Tagesfaktor, logistischem Maximum und Versuchsplanung. Daten als Beispielwerte gekennzeichnet.",
+    "m13d01": "src/m13d01/tour.js · Zwei Wechselanteile, gleichzeitiger Austausch, vollständiger Tausch und Stillstand erprobt. Merkliste, Verzweigung nach Rückgängig, Löschen und Reset. Masse für alle Zehntelpaare geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

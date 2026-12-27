@@ -1,0 +1,5 @@
+.log-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:11px 9px}
+.log-pins{list-style:none;padding:0 12px 12px;margin:0;font:500 16px/1.35 var(--sans);font-variant-numeric:tabular-nums}
+.log-pins li{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:4px}
+.log-pins button{flex-shrink:0}
+@media(max-width:550px){.log-actions button{padding-inline:10px;font-size:15px}.log-actions{gap:6px}}

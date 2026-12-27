@@ -1,0 +1,32 @@
+{
+  "name": "m13d01",
+  "title": {
+    "de": "Zwei Wiesen im Abendlicht"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Markov Chains"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 2.033333333333333,
+  "summary": {
+    "de": "Lenke den Lichtwechsel zwischen zwei Wiesen. Halte einzelne Abende fest und vergleiche verschiedene Regeln."
+  },
+  "description": {
+    "de": "Zwei frei einstellbare Wechselanteile bestimmen den nächsten Abend. Jeder Übergang übernimmt beide alten Bestände gleichzeitig. Eine Leiste zeigt die Verteilung der 300 Lichteinheiten. Halte drei Zustände zum Vergleich fest."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
