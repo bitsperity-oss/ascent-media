@@ -1,0 +1,45 @@
+import { adjust } from "./adjust.js";
+
+// Add touch and mouse to the same exact, keyboard-operable controls. The handle
+// chooses its variables once on press, even when two handles later cross.
+export function handles({points,width=760,height=400,axes="xy",...options}){
+  const build=adjust({...options,width,height});
+  return args=>{
+    const view=build(args);
+    const canvas=args.container.querySelector("canvas");
+    const inputs=[...args.container.querySelectorAll('input[type="range"]')];
+    const fields=Object.fromEntries(options.controls.map(({key},i)=>[key,inputs[i]]));
+    const read=()=>Object.fromEntries(Object.entries(fields).map(([k,input])=>[k,input.valueAsNumber]));
+    const local=e=>{
+      const b=canvas.getBoundingClientRect();
+      const scale=Math.min(b.width/width,b.height/height);
+      return [width/2+(e.clientX-b.left-b.width/2)/scale,height/2+(e.clientY-b.top-b.height/2)/scale];
+    };
+    let active;
+    canvas.style.touchAction=axes==="x"?"pan-y":axes==="y"?"pan-x":"none";
+    canvas.style.cursor=axes==="x"?"ew-resize":axes==="y"?"ns-resize":"crosshair";
+    function move(e){
+      if(!canvas.hasPointerCapture(e.pointerId)||!active)return;
+      const coords=active.pick(...local(e),read());
+      for(const [key,n] of Object.entries(coords)){
+        const field=fields[key];
+        if(!field||!Number.isFinite(n))continue;
+        const before=field.value;
+        field.value=String(Math.round(n));
+        if(before!==field.value)field.dispatchEvent(new Event("input",{bubbles:true}));
+      }
+    }
+    canvas.onpointerdown=e=>{
+      if(!e.isPrimary||e.button!==0)return;
+      const [x,y]=local(e);
+      const distance=({at})=>Math.hypot(at[0]-x,at[1]-y);
+      active=points(read()).sort((a,b)=>distance(a)-distance(b))[0];
+      if(!active)return;
+      canvas.setPointerCapture(e.pointerId);
+      move(e);
+    };
+    canvas.onpointermove=move;
+    canvas.onlostpointercapture=()=>{active=null;};
+    return view;
+  };
+}

@@ -1,0 +1,32 @@
+{
+  "name": "m07d04",
+  "title": {
+    "de": "Eine Karte aus Schilf"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Scale Factors"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Zeichne den fünfzehn Meter langen Steg am Schilfufer in einen Plan. Wo sitzt der zweite Pfosten?"
+  },
+  "description": {
+    "de": "Die Endpunkte lassen sich direkt greifen oder mit der Tastatur versetzen. Von Maßstab und Einheitenwechsel führt der Weg zur Lage des Stegs auf dem Kartenlineal."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
