@@ -444,7 +444,8 @@
     "m11b02": "src/m11b02/main.js · Messpaar, ε und δ, Schließen der Lücke, Sprungversuche und zweistufiger Maßstabswechsel bei 1/x. Acht Ascent-Ansichten, strict bestanden.",
     "m11b03": "src/m11b03/tour.js · Treffer am Graphen und Tastatur, ungültige Konstruktion trotz passender Eingaben, Korrektur und erneutes Verstellen. Sekanten links und rechts. Acht Ascent-Ansichten, strict bestanden.",
     "m11b04": "src/m11b04/tour.js · Individueller Einsatz von 1/3 und −1, exakte Abstände und allgemeiner Widerspruch über ±1/n. Acht Ascent-Ansichten, strict bestanden.",
-    "m11b05": "src/m11b05/main.js · Drei Pegelverläufe, springende Anzeige, Intervallhalbierung und Stetigkeitsargument. Vorzeichenmodell bis zur 45. Halbierung exakt geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11b05": "src/m11b05/main.js · Drei Pegelverläufe, springende Anzeige, Intervallhalbierung und Stetigkeitsargument. Vorzeichenmodell bis zur 45. Halbierung exakt geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11b06": "src/m11b06/tour.js · Pol als Gegenfall, zwei verschiebbare Zehntelgrenzen, Zurückweisung gleicher Vorzeichen und exakte Halbierung bei 0,65. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m11b06",
+  "title": {
+    "de": "Zwei Vorzeichenwechsel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 6.333333333333333,
+  "summary": {
+    "de": "Zwei Funktionen wechseln zwischen −1 und 1 das Vorzeichen. Entscheide, welche eine Nullstelle haben muss, und schließe sie immer genauer ein."
+  },
+  "description": {
+    "de": "Vergleiche 1/x mit x³ + x − 1. Trenne den Stetigkeitsnachweis vom Vorzeichenvergleich, verschiebe die Intervallgrenzen und halbiere. Kläre, welche zusätzliche Eigenschaft genau eine Nullstelle sichert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
