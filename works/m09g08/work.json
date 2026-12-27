@@ -1,0 +1,33 @@
+{
+  "name": "m09g08",
+  "title": {
+    "de": "Zwei Körper aus demselben Stamm"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Ein Zylinder und ein Kegel passen in dasselbe Stück Holz. Berechne Mantel, Oberfläche und Volumen. Wie viel bleibt beim Drechseln übrig?"
+  },
+  "description": {
+    "de": "Stelle dir vor, du drehst aus einem Zylinder einen Kegel mit gleicher Höhe und gleicher Grundfläche. Prüfe, wie unterschiedlich sich die zu versiegelnde Fläche und die Menge des verbleibenden Holzes ändern."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

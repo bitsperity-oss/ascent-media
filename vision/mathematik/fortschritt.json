@@ -284,7 +284,8 @@
     "m09g04": "src/m09g04/main.js · Drei kongruente Raumteile, vollständige Überdeckung per Strahl und Schnittflächen vor und nach Scherung am Modell geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09g05": "src/m09g05/tour.js · Ebenenlage und Term u²G geprüft, Deckungsgleichheit verworfen, freie und geführte Begründung und Wechsel der Höhenreferenz erprobt. Acht Ascent-Ansichten, strict bestanden.",
     "m09g06": "src/m09g06/main.js · Halbkugel und Restzylinder geometrisch geschnitten. Gleiche Scheiben- und Ringinhalte in 404 Querschnitten samt Randfällen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09g07": "src/m09g07/main.js · Geschlossene Netze mit 8 bis 2048 Dreiecken einschließlich gemeinsamer Kanten, Höhen, Oberflächen- und Volumenschranken getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m09g07": "src/m09g07/main.js · Geschlossene Netze mit 8 bis 2048 Dreiecken einschließlich gemeinsamer Kanten, Höhen, Oberflächen- und Volumenschranken getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m09g08": "src/m09g08/tour.js · Gesamtfläche, Mantel, Volumen und Höhe für Zylinder und Kegel, animierte Netze und exaktes Restverhältnis 4/7 geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
