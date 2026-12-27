@@ -1,0 +1,32 @@
+{
+  "name": "m12c06",
+  "title": {
+    "de": "Die Tangente als Wegweiser"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Newton's Method"
+  ],
+  "tags": [
+    "msc2020-97n40"
+  ],
+  "minutes": 3.816666666666667,
+  "summary": {
+    "de": "Die Tangente trifft die Achse. Was hat dieser Punkt mit der Nullstelle zu tun? Verfolge auch einen Schritt ins Leere und einen im Kreis."
+  },
+  "description": {
+    "de": "Erarbeite Newtons Verfahren am Beispiel x³ − 5. Aus der Punkt-Steigungs-Form folgt die nächste Näherung. Die Zeichnung trennt Tangentenschnitt und Funktionswert. Eine waagerechte Tangente und ein Zweierzyklus zeigen zwei verschiedene Grenzen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
