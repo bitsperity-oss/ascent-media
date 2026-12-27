@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ascent · Bausteine für Mathematik</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../shared/math/stage/style.css">
+<style>
+main{width:min(93%,1320px);margin:auto;padding:28px 0 56px}
+a{color:var(--pine);text-underline-offset:3px;text-decoration-color:#174d4180}
+a:hover{text-decoration-color:currentColor}
+header,.row,.counts,.tools,.cross,.paths{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.counts{justify-content:space-between}
+header,.tools{margin-bottom:20px}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#sample{display:flex;align-items:center;padding-right:2%;isolation:isolate}
+#sample a{width:clamp(72px,8vw,95px);aspect-ratio:1;display:block;border:4px solid var(--milk);
+  border-radius:50%;overflow:hidden;box-shadow:0 3px 11px #1c3c2d25;flex:none}
+#sample a+a{margin-left:-13px;transform:translateY(-5px)}
+#sample a:focus-visible,#sample a:hover{position:relative;z-index:1}
+#sample img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.9)}
+h1{font-size:clamp(34px,4vw,48px);margin-top:5px}
+h2{font-size:clamp(26px,3vw,38px);overflow-wrap:anywhere;letter-spacing:-.02em}
+small,summary,.tools,.cross,.row a,.counts{font-size:16px}
+summary{cursor:pointer;padding:7px 0}
+.tools{padding:14px 0;border-block:1px solid var(--line);margin-top:16px}
+input,select{border:1px solid var(--line);background:var(--milk);border-radius:8px;min-height:44px;padding:8px 13px}
+input[type=search]{flex:1 1 270px}select{flex:0 1 auto}
+input[type=checkbox]{width:20px;min-height:20px;accent-color:var(--pine);margin:0}
+label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.layout{display:grid;grid-template-columns:minmax(265px,28%) minmax(0,1fr);gap:clamp(20px,3vw,48px)}
+aside{position:sticky;top:15px;align-self:start}
+.counts{padding:0 8px 14px;font-variant-numeric:tabular-nums;color:var(--quiet)}
+nav{max-height:calc(100svh - 88px);overflow:auto;overscroll-behavior:contain;scrollbar-color:#87988c50 transparent;scrollbar-width:thin}
+nav button{width:100%;display:flex;justify-content:space-between;align-items:center;
+  text-align:left;padding:9px 13px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;overflow-wrap:anywhere}
+nav button[aria-current=true],nav button[aria-current=true]:hover{border-radius:9px;background:var(--pine);color:var(--milk)}
+nav button:focus-visible{outline-offset:-3px}
+nav span{font-variant-numeric:tabular-nums;opacity:.85}
+.eyebrow{color:var(--rust);font-size:13px;letter-spacing:.11em;text-transform:uppercase;font-weight:650;margin-bottom:3px}
+code,.paths{font-family:ui-monospace,monospace;font-size:14px;overflow-wrap:anywhere}
+code{display:block;color:#fffbef;background:#183c34;border-radius:10px;padding:14px 18px;line-height:1.55;margin-top:16px;user-select:all;white-space:pre-wrap}
+p{max-width:76ch;font-size:16px}
+.note{padding:15px 18px;background:#d7e5d49c;border-radius:10px;margin-top:12px}
+.note p{margin-top:4px}
+.related{margin:12px 0 22px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+.paths{gap:6px;line-height:1.75;color:var(--quiet)}
+.paths a{overflow-wrap:anywhere}
+#results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:26px 18px;margin:14px auto}
+article{min-width:0}
+article img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 3px 8px #73553d0c;margin-bottom:14px}
+article h3{margin:5px 0 10px}
+.cross{margin-top:11px;gap:15px}
+.cross button,.plain{padding:4px 0;border:none;background:none;min-height:40px;text-decoration:underline;text-underline-offset:3px}
+.helper{margin-top:19px;color:var(--quiet)}
+@media(max-width:790px){
+  main{padding-top:16px}header,.tools{gap:8px;margin-bottom:14px}
+  header a{font-size:15px}.intro{position:relative}#sample{position:absolute;top:-9px;right:0}
+  #sample a{width:56px}#sample a+a{transform:none}
+  .lead{margin-top:19px;font-size:16px}input[type=search]{flex-basis:100%}
+  select{padding-inline:6px;flex:1 1 36%}
+  .layout{display:block}aside{position:static;margin-bottom:24px}
+  .counts{padding-bottom:4px}nav{max-height:158px}
+  .tools{padding-block:10px}label{min-height:32px}
+}
+</style>
+<main>
+<header>
+  <a class="brand" href="gallery.html"><span class="summit"></span>Ascent · Atelier</a>
+  <a href="gallery.html">Bewegungsstudien</a>
+</header>
+<div class="intro">
+  <div><h1>Bausteine</h1><p id="info" class="lead"></p></div>
+  <div id="sample"></div>
+</div>
+<div class="tools" role="search">
+  <input id="query" type="search" aria-label="Baustein, Lernziel, Thema oder Werk" placeholder="Funktion, Lernziel, Thema oder Werk-ID" autocomplete="off">
+  <select id="group" aria-label="Bereich"><option value="">Alle Bereiche</option></select>
+  <select id="year" aria-label="Jahrgang"><option value="">Alle Jahrgänge</option></select>
+  <label><input id="direct" type="checkbox">Nur direkte Verwendung</label>
+  <button id="reset" type="button">Alle zeigen</button>
+</div>
+<div class="layout">
+<aside>
+  <div class="counts"><span id="count" role="status"></span> <span>Werke</span></div>
+  <nav aria-label="Gefundene Bausteine" id="list"></nav>
+</aside>
+<section id="detail" aria-label="Ausgewählter Baustein"></section>
+</div>
+</main>
+<script type="module" src="./components.js"></script>
+</html>

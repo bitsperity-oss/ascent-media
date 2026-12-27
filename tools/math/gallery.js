@@ -22,7 +22,8 @@ range.oninput=()=>{
   renderers.forEach(view=>view.request());
 };
 main.append(el("span",{class:"brand"},"Ascent · Mathematics"),el("h1",{},"Das Atelier"),
-  el("div",{class:"tools"},control,range,el("a",{href:"studio.html"},"Kiesel ausprobieren →")));
+  el("div",{class:"tools"},control,range,el("a",{href:"studio.html"},"Kiesel ausprobieren →"),
+    el("a",{href:"components.html"},"Bausteine finden →")));
 const grid=el("section");
 main.append(grid);
 scenes.forEach(([title,paper,paint,offset],index)=>{

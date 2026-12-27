@@ -18,7 +18,7 @@ Mit Node.js ab 22.16 zuerst `npm ci`, dann `npm run mathematics` ausführen.
 Die lokale Adresse im Terminal öffnen. Angehängtes `#7F` führt zum Piloten,
 `#jahr/m07a01` startet Klasse 7 im Ascent-Fenster und `#13L` öffnet das letzte Thema.
 Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft.
-Mit `npm run math:studio` öffnet sich der Weg zur [Animationsgalerie und Kieselbank](shared/math/README.md).
+`npm run math:studio` erzeugt die [Animationsgalerie, Kieselbank und Bausteinsuche](shared/math/README.md).
 
 Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
 Open the printed address with `#7F` to start at the pilot.

@@ -1,5 +1,6 @@
 import { chromium } from "playwright";
 import { atelier } from "./atelier.js";
+import { tourComponents } from "./component-tour.js";
 import assert from "node:assert/strict";
 const path=await atelier();
 const root = new URL("studio.html",path).href;
@@ -12,6 +13,7 @@ try {
   await gallery.goto(new URL("gallery.html",path).href);
   await gallery.evaluate(()=>document.fonts.ready);
   assert.equal(await gallery.locator("canvas").count(),6);
+  assert.ok(await gallery.locator('a[href="components.html"]').isVisible());
   await gallery.waitForTimeout(200);
   await gallery.screenshot({path:out+"/gallery.png",fullPage:true});
   await gallery.locator("button").click();
@@ -61,6 +63,7 @@ try {
       const msg=await p.evaluate(()=>[document.body.scrollHeight,document.body.scrollWidth]);
       if(!reduced) console.log(width,height,msg);
       assert.ok(msg[1]<=width);
+      if(width!==844&&width!==680)await tourComponents(p,path,width+(reduced?"-calm":""));
       await context.close();
     }
   }

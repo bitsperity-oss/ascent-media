@@ -1,6 +1,21 @@
 # Gemeinsame Mathematikbühne
 
-Nach `npm ci` erzeugt `npm run math:studio` die lokale Galerie `.look/math/gallery.html` und die interaktive Kieselbank `.look/math/studio.html`. Beides läuft direkt im Browser. Der Regler der Galerie setzt alle Szenen an eine bestimmte Zeit. Zum Prüfen `npm run test:math` und mit installiertem Chromium `npm run math:tour` aufrufen.
+Nach `npm ci` erzeugt `npm run math:studio` drei Seiten im lokalen Ordner `.look/math/`. Sie laufen im Browser ohne Server. In `gallery.html` lassen sich sechs Szenen mit einem gemeinsamen Regler vor- und zurückspulen. In `studio.html` liegen die Kiesel zum Ausprobieren. **`components.html` ist das Verzeichnis der Bausteine**. Zum Prüfen `npm run test:math` und mit installiertem Chromium `npm run math:tour` aufrufen.
+
+## Vorhandene Bausteine finden
+
+- Suche nach einer Lernhandlung wie „Etwas konstruieren“, einer Funktion wie `track`, einem Thema, einer Werk-ID oder einem MSC-Code wie `97I50`. Bereich und Jahrgang grenzen die Ergebnisse ein. „Nur direkte Verwendung“ zeigt, welche Werke den Baustein selbst einbinden.
+- Wähle eine Datei. Die Importzeile ist für `src/<id>/main.js` gedacht. Entferne alle Namen, die du nicht brauchst. Die Vorschaubilder verlinken auf die vollständigen Titelbilder. Über die Werk-ID gelangst du zum Quelltext. „Bausteine des Werks“ zeigt alle verwendeten Dateien einer Produktion.
+- Beispiel für zwei Bildwelten mit demselben Material ist `components.html#material/crystal.js`. Die Glasoberfläche taucht im [Kugelschnitt](../../src/m13e04/main.js) und im [Wassertropfen](../../src/m13l01/main.js) auf. Der optische Brechungsindex gehört zum Material, der Schnittkreis zur Geometrie, die Kamerafahrt zur Szene.
+- Vor einer Änderung die Importwege ansehen. Nach der Änderung erzeugt der zweite Aufruf alle betroffenen Pakete neu. Bei mehreren Eingabedateien genügt ein gemeinsamer Aufruf.
+
+```sh
+npm run math:uses -- material/crystal.js
+npm run math:uses -- --build material/crystal.js
+node tools/math/dependencies.js --json core/motion.js tasks/handles.js
+```
+
+Der [Index](../../tools/math/dependencies.js) verwendet die aufgelösten Importe von esbuild vor dem Entfernen ungenutzten Codes. Er berücksichtigt Stylesheets und die vom Build eingefügten Grunddateien. Pro Werk zeigt er einen kürzesten Weg zu einer der angegebenen Dateien. Ein geänderter Export kann unbenutzt sein und das Paket dadurch bytegleich bleiben. Bei Änderungen am Build, an Metadaten oder beim Entfernen von Importen den vollständigen Build ausführen. Nach Änderungen am Quelltext das Atelier neu erzeugen.
 
 ## Ein Werk bauen
 

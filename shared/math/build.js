@@ -7,7 +7,6 @@ import { readWorkJson } from "@bitsperity/ascent-work";
 import { load,catalog } from "../../vision/mathematik/plan.mjs";
 
 const root=fileURLToPath(new URL("../../",import.meta.url));
-const dir=join(root,"shared/math");
 const plan=load();
 const metadata=new Map(catalog(plan).works.map(w=>[w.name,w]));
 const pad=n=>String(n).padStart(2,"0");
@@ -18,7 +17,10 @@ for (const topic of [...plan.bridges,...plan.years.flatMap(y=>y.topics)]) {
     items.set(w.id,{topic:topic.id,number:pad(i+1),total:pad(topic.works.length),kind:format.name,seconds:w.seconds,format:w.format});
   });
 }
-const fontFiles=["fraunces.woff2","plex-sans.woff2","OFL-Fraunces.txt","OFL-IBM-Plex.txt"];
+// Copied outside esbuild. The workshop uses this list for dependency tracing.
+export const commonStyle="shared/math/stage/style.css";
+export const fontFiles=["fraunces.woff2","plex-sans.woff2","OFL-Fraunces.txt","OFL-IBM-Plex.txt"]
+  .map(name=>"shared/together/public/fonts/"+name);
 function escape(s) {
   return String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll('"',"&quot;");
 }
@@ -54,9 +56,9 @@ export async function bundle(id,{draft=false}={}) {
     minify:true,write:false,outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"});
   const script=result.outputFiles.find(f=>f.path.endsWith("main.js"));
   const css=result.outputFiles.find(f=>f.path.endsWith("main.css"));
-  const style=await readFile(join(dir,"stage/style.css"),"utf8");
+  const style=await readFile(join(root,commonStyle),"utf8");
   const files=new Map([["index.html",html],["work.json",about],["main.js",script.contents],["style.css",style+(css?.text??"")]]);
-  for(const name of fontFiles) files.set("fonts/"+name,await readFile(join(root,"shared/together/public/fonts",name)));
+  for(const path of fontFiles) files.set("fonts/"+path.split("/").at(-1),await readFile(join(root,path)));
   if(!draft) files.set(checked.preview,await readFile(join(from,checked.preview)));
   for(const [name,data] of files) {
     const path=join(to,name);
