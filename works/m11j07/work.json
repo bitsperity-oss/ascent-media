@@ -1,0 +1,32 @@
+{
+  "name": "m11j07",
+  "title": {
+    "de": "Ein Tal voller Lösungen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Gaussian Elimination"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 7.166666666666667,
+  "summary": {
+    "de": "Drei Gesteinsgrenzen im Tal. Verschiebe die dritte, begründe alle lösbaren Fälle und grenze die gemeinsame Spur auf den vermessenen Raum ein."
+  },
+  "description": {
+    "de": "Unterscheide die Lagezahl a von einem freien Parameter auf der Geraden. Beweise Notwendigkeit und Hinreichendsein. Erst der räumliche Ausschnitt macht aus einer unendlichen Geraden eine Strecke mit zwei messbaren Endpunkten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

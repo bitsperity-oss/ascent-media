@@ -509,7 +509,9 @@
     "m11j03": "src/m11j03/tour.js · Zwei Wege mit Tausch oder Bruch, Faktor null, identische Quell- und Zielzeile, Rücknahme, Wiederholung, eigene Stufenform und eindeutige Probe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11j04": "src/m11j04/tour.js · Widerspruch durch Subtraktion und Skalierung, falsche Streichregel, Kantenansicht und Variante mit echter Nullzeile geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11j05": "src/m11j05/main.js · Pivotargument, eine freie Spalte und echte Raumgerade, Rangvergleich bei geänderter rechter Seite und konsistente Parameteranzeige geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m11j06": "src/m11j06/tour.js · Entscheidung vor der Parametrisierung, alternative Stützpunkte, Richtung und Skalierung, falsche Richtung, Einzelpunkt und neuer Widerspruch geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11j06": "src/m11j06/tour.js · Entscheidung vor der Parametrisierung, alternative Stützpunkte, Richtung und Skalierung, falsche Richtung, Einzelpunkt und neuer Widerspruch geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11j07": "src/m11j07/tour.js · Kantenmodell per Touch und Maus, notwendige und hinreichende Bedingung, zwei Parametrisierungen, Messwürfel und exakte Länge 2√3 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-11J": "tools/math/playlist-tour.js 11J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Matrixaufgaben mit Protokoll und Rückweg. Dreifachschnitt und Grenze des Messmodells getrennt geprüft."
   },
   "resume": null
 }
