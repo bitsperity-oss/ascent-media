@@ -1,0 +1,32 @@
+{
+  "name": "m07e02",
+  "title": {
+    "de": "Das wandernde Ganze"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Zwölf blühende Pflanzen, zwei richtige Prozentangaben. Erst der Rahmen verrät, was das Ganze ist."
+  },
+  "description": {
+    "de": "Ein Beet mit 48 Plätzen hat 24 Pflanzen. Wir vergleichen die zwölf blühenden Pflanzen mit allen Plätzen und mit den bepflanzten Plätzen. Der bewegliche Rahmen führt über Bruch und Hunderterfeld zum Prozentsatz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
