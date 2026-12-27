@@ -694,7 +694,8 @@
     "m13g08": "src/m13g08/tour.js · Ein- und zweiseitiges Extrem 1/32 und 1/16, vorherige Festlegung und neue Probe mit sechs Samen trotz voriger Hilfe eigenständig geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13g09": "src/m13g09/tour.js · Vier exakte Binomialränder und die Güte für 100, Gegenprobe bei 21, Rundung kleiner positiver Werte, Tabellenwechsel ohne Fortschrittsgutschrift und begründete Empfehlung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-13G": "tools/math/playlist-tour.js 13G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Fehlerarten, Güte, diskrete Nachbargrenzen, p-Werte und Zeitpunkte der Testwahl. Begleitblatt mit Lösungen und methodischen Verweisen.",
-    "m13h01": "src/m13h01/tour.js · Exakte Perioden, Vierteldrehungen und offene Spiralen, Startpunkt per Touch, Einzelschritt, Pause, Maßstab, drei abrufbare Spuren und Raster geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13h01": "src/m13h01/tour.js · Exakte Perioden, Vierteldrehungen und offene Spiralen, Startpunkt per Touch, Einzelschritt, Pause, Maßstab, drei abrufbare Spuren und Raster geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13h02": "src/m13h02/main.js · Zahlbereichswechsel, Paritätsargument, Paarprodukt, Einbettung, Kehrwert und genau zwei Wurzeln geprüft. Bewegte Produkte stimmen mit den exakten Potenzen überein. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

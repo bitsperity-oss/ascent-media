@@ -1,0 +1,32 @@
+{
+  "name": "m13h02",
+  "title": {
+    "de": "Hinter dem Zahlenstrahl"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Complex Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 4.45,
+  "summary": {
+    "de": "Welche Zahl hat als Quadrat −1? Aus einer Drehung am Bach entsteht eine Rechenregel für die gesamte Ebene."
+  },
+  "description": {
+    "de": "Vom Zählen über die Quadratdiagonale bis zur komplexen Ebene. Verfolge, warum neue Zahlen gebraucht werden, wie sich Zahlenpaare addieren und multiplizieren und weshalb x² = −1 genau zwei Lösungen hat."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
