@@ -1,0 +1,33 @@
+{
+  "name": "m11e01",
+  "title": {
+    "de": "Der Grat vor dem Gipfel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Curve Analysis"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 1.25,
+  "summary": {
+    "de": "Zwei weiße Lichter liegen waagerecht auf einem Grat. Eines markiert den Gipfel. Woher kennt man den Unterschied?"
+  },
+  "description": {
+    "de": "Ein wandernder Lichtpunkt entlang eines idealisierten Bergprofils. Gold markiert den Anstieg, ein kühles Türkis den Abstieg. Die Tangente richtet sich zweimal waagerecht aus. Der Blick auf beide Seiten jeder Stelle ändert die Bedeutung dieser kurzen Ruhe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
