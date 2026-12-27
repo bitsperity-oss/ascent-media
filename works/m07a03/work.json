@@ -1,0 +1,32 @@
+{
+  "name": "m07a03",
+  "title": {
+    "de": "Alle gleich lang"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Greatest Common Divisor"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Ein Hof soll ohne Zuschnitt gepflastert werden. Welche quadratische Platte ist die größte, die überall passt?"
+  },
+  "description": {
+    "de": "Wähle die Kantenlänge für quadratische Platten. Randstreifen zeigen, wo dein Vorschlag scheitert. Bestimme die Anzahl der Platten und begründe mit zwei Differenzen, weshalb es keine größere Lösung gibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
