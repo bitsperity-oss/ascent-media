@@ -68,7 +68,29 @@ function intro(year){
     label("p",year.entry),fold("Nach dem eigenen Versuch",year.solution),nav);
   return section;
 }
-function shelf(topic) {
+function ending(topic) {
+  const {proof,hint,solution,zoom,paths}=topic.year.end;
+  const section=label("section","");
+  section.className="closing";
+  section.tabIndex=-1;
+  const nav=label("nav","");
+  const available=topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works);
+  for(const [i,id] of paths.entries()){
+    const ref=available.find(w=>w.id===id);
+    if(ref)nav.append(button((i?"Vertiefen":"Im Bild ansehen")+" · "+ref.title,()=>route("beweis/"+topic.id+"/"+id)));
+  }
+  const next=topics.find(t=>t.id===Number(topic.grade)+1+"A");
+  section.append(label("small","Zum Abschluss der "+topic.grade+". Klasse"),label("h3","Dein Jahresbeweis"),
+    label("p",proof),fold("Ein erster Gedanke",hint),fold("Den eigenen Beweis vergleichen",solution),nav,
+    fold("Blick auf das ganze Jahr",zoom));
+  if(next){
+    const onward=button("Weiter in Klasse "+next.grade+" · "+next.year.start.title,()=>route(next.id));
+    onward.className="new-year";
+    section.append(onward);
+  }
+  return section;
+}
+function shelf(topic,returning=false) {
   get("show").hidden=true;
   get("library").hidden=false;
   get("grades").replaceChildren(...grades.map(g=>button(idOf(g),()=>route(topics.find(t=>t.grade===g).id),g===topic.grade)));
@@ -79,6 +101,7 @@ function shelf(topic) {
   const count=year.flatMap(t=>t.works).length;
   const complete=topic.year?.count===count;
   const all=button(complete?"Jahresplaylist starten":"Jahresplaylist · "+count+" von "+topic.year?.count+" Werken",()=>route("jahr/"+year[0].works[0].id));
+  all.className="annual";
   const links=label("nav","");
   links.append(play);
   if(year.length>1&&topic.grade!=="Brücken") links.append(all);
@@ -90,6 +113,7 @@ function shelf(topic) {
     cards.append(item);
   }
   const requires=label("nav","");
+  requires.className="requires";
   for(const id of topic.requires){
     const t=topics.find(t=>t.id===id);
     if(t) requires.append(button("Rückgriff auf "+id+" · "+t.title,()=>route(id)));
@@ -98,9 +122,16 @@ function shelf(topic) {
   if(topic.year?.start)get("shelf").prepend(intro(topic.year.start));
   if(topic.paper&&(topic.paper.recall||topic.paper.tasks.length)) get("shelf").append(sheet(topic));
   if(topic.year?.end&&complete){
-    const {proof,zoom}=topic.year.end;
-    get("shelf").append(label("h3","Dein Jahresbeweis"),label("p",proof),fold("Blick auf das ganze Jahr",zoom));
+    const closing=ending(topic);
+    get("shelf").append(closing);
+    if(returning){
+      closing.focus({preventScroll:true});
+      closing.scrollIntoView({block:"start"});
+    }
   }
+  const active=get("topics").querySelector('[aria-pressed=true]');
+  if(active)get("topics").scrollLeft+=active.getBoundingClientRect().left-get("topics").getBoundingClientRect().left;
+  if(!returning)window.scrollTo(0,0);
 }
 
 async function render() {
@@ -110,17 +141,26 @@ async function render() {
   if(!topics.length) { get("error").textContent="Noch keine fertigen Werke vorhanden.";return; }
   const hash=location.hash.slice(1);
   const annual=hash.startsWith("jahr/");
-  const id=annual?hash.slice(5):hash;
+  const [,yearEnd,detour]=hash.split("/");
+  const closing=hash.startsWith("beweis/")&&topics.find(t=>t.id===yearEnd&&t.year?.end);
+  if(closing&&!closing.year.end.paths.includes(detour))return shelf(closing,true);
+  const id=closing?detour:annual?hash.slice(5):hash;
   const topic=topics.find(t=>t.works.some(w=>w.id===id));
   if(!topic) return shelf(topics.find(t=>t.id===id)??topics[0]);
-  const list=annual?topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works):topic.works;
+  const list=annual?topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works)
+    :closing?topic.works.filter(w=>w.id===id):topic.works;
   const pos=list.findIndex(w=>w.id===id), work=list[pos], next=list[pos+1];
-  const exit=()=>route(topic.id);
-  const advance=()=>next?route((annual?"jahr/":"")+next.id):exit();
+  const exit=()=>route(closing?"beweis/"+closing.id:topic.id);
+  function advance(){
+    if(next)return route((annual?"jahr/":"")+next.id);
+    if(annual&&topic.year?.end&&list.length===topic.year.count)return route("beweis/"+topic.id);
+    exit();
+  }
   get("library").hidden=true;
   get("show").hidden=false;
   get("bar").hidden=single;
   get("current").textContent=topic.id+" · "+work.title+" · "+(pos+1)+"/"+list.length;
+  get("leave").textContent=closing?"← Jahresbeweis":"← Übersicht";
   get("leave").onclick=exit;
   get("skip").onclick=advance;
   get("skip").textContent=next?"Weiter →":"Ende";
@@ -135,7 +175,7 @@ async function render() {
       document.body.dataset.finished=work.id;
       if(!single&&ticket===sequence) advance();
     },
-    onclose(){ if(!single) exit(); },
+    onclose(){ if(!single&&ticket===sequence) exit(); },
     onerror(message){ get("error").textContent=message;console.error(message); },
   });
 }

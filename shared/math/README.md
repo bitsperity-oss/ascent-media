@@ -37,6 +37,22 @@ Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrol
 | Erst vorhersagen, dann beobachten | [Wasserstand](../../src/m07e03/main.js) | `afterAnswer` spielt eine Folge der bestätigten Konstruktion ab. Eine Änderung der Werte nimmt die Bestätigung zurück. `reveal` kann schon nach einem fachlichen Fehlversuch visuell helfen. |
 | Eigene Zahlen miteinander vergleichen | [Quotient oder Produkt](../../src/m07d06/main.js) | `columns` kombiniert `table` mit einer Prüfzeile aus den eingegebenen Brüchen. Ein leerer Eintrag hat keinen Zahlenwert. |
 | Einen Beweis legen oder formulieren | [Fünf gute Beispiele](../../src/m07f06/main.js) | `proof` speichert Abhängigkeiten zwischen Schritten. Offene Texte bleiben der Auswertung am Kriterienraster vorbehalten. |
+| Einen Wertebereich begründen | [Letzter zulässiger Wert](../../src/m07g07/main.js) | `interval`, `ray` und `segment` unterscheiden Grenze, Zugehörigkeit, Richtung und gegebenenfalls das diskrete Sachproblem. |
+| Exakte Winkel mit Bewegung verknüpfen | [Gefalteter Flügel](../../src/m07h04/main.js) | `angles` leitet die Markierungen aus den Strahlen ab. Vorzeichen und Innenwinkel in den mathematischen Koordinaten prüfen, dann erst auf die Zeichenfläche projizieren. |
+| Ein Objekt aus Bedingungen konstruieren | [Brunnen](../../src/m07i06/main.js), [Außerhalb](../../src/m07i07/main.js) | `sketch` und `board` speichern den Konstruktionsweg. `commitment` übernimmt eine eigene Entscheidung in den nächsten Versuch. |
+| Aus Messwerten eine Aussage ableiten | [Achse](../../src/m07j05/main.js) | `bars` und `bar-entry` übersetzen die angegebene Messskala in dieselbe Höhe für Zeichnung, Berührung und Tastatur. |
+| Möglichkeiten vollständig erfassen | [Zwei Farben](../../src/m07k04/main.js) | `outcomes`, `pair-grid` und `matrix` trennen ein geordnetes Paar von seiner Summe. `trials` zeigt Einzelversuch und Häufigkeiten. |
+| Den Übergang von einer Einheit zur anderen zeigen | [Ein Millimeter](../../src/m07l02/main.js) | `stack` liefert Körper zu jeder Filmzeit. `solid` projiziert die Kanten und Flächen. Tests prüfen Volumenerhalt und Kollisionen während des Umbaus. |
+| Eine Entscheidung durch Gegenbeispiel kippen | [Beet](../../src/m07l06/main.js) | `catchment` trennt Regen, Sammelverlust, Vorrat und Überlauf. `budget` hält die Einheit für alle Streifen konstant. Das Gegenbeispiel wird mit der eigenen Messung geprüft. |
+
+### Bildfolgen gestalten
+
+Eine Szene darf eine eigene Kamera, Lichtstimmung und Zeit erhalten. Das mathematische Modell bleibt wiederverwendbar. Im [Gewächshaus](../../src/m07l01/main.js) gehören die Wolken, die Dachhaut und das Gewächs zu einer einmal gezeichneten Schicht. Regen, Rohr und Füllstand folgen der Zeit. Auf der [Fensterbank](../../src/m07l07/main.js) erscheinen dieselben Beziehungen als stille Nahaufnahme. Für den Rückgriff in späteren Jahren zeichnen `staff` und `glass` die Kerbe und die Innenform erneut aus den tatsächlichen Maßen.
+
+1. Skizziere für jeden Schnitt zuerst den Gegenstand, die unveränderte Größe und die Veränderung. Der Text benennt den Zusammenhang, das Bild macht ihn nachprüfbar.
+2. Benutze `layer` für unbewegliche Strukturen und eine feste Zufallsfolge für Maserung, Blätter oder Stichproben. Eine neue Bildwiederholung darf weder die Aufgabe ändern noch eine neue Stichprobe ziehen.
+3. Lege jeden Übergang mit `track`, `range` oder `stagger` fest. Eine zeitversetzte Bewegung braucht auch bei einem Sprung im Transkript ein eindeutiges Bild. Bei reduzierter Bewegung die wesentlichen Zustände und Beschriftungen erhalten.
+4. Bei einer offenen Erkundung darf die Ansicht auf jeden Versuch reagieren. Bei einer Vorhersage trenne Eingabe und Auflösung. Zahlenwert und Begründung dürfen unterschiedliche Rückmeldungen brauchen. Eine Selbstkontrolle bleibt erkennbar.
 
 ### Eine Darstellung mit einer anderen verbinden
 
@@ -46,6 +62,6 @@ Mathematisch wesentliche Größen haben eigene Tests. Beispiele sind alle 64 Weh
 
 ### Im Ascent-Fenster prüfen
 
-`npm run mathematics` startet lokal den nach Jahrgang und Thema geordneten Player. Ein einzelnes Werk prüft `node tools/math/look.js m07e03`. Mit `--cover` schreibt die Desktopansicht nach dem Laden der lokalen Schriften ein neues Vorschaubild. `node tools/math/playlist-tour.js 7E` prüft die Folge bis zum Ende, die Rückkehr, das Begleitblatt und das Verhalten beim Drucken. Die Testdateien liegen unter `.look/`. Die deutsche Fassung bleibt auch bei englischer Hostsprache deutsch.
+`npm run mathematics` startet lokal den nach Jahrgang und Thema geordneten Player. Ein einzelnes Werk prüft `node tools/math/look.js m07e03`. Mit `--cover` schreibt die Desktopansicht nach dem Laden der lokalen Schriften ein neues Vorschaubild. `node tools/math/playlist-tour.js 7E` prüft die Folge bis zum Ende, die Rückkehr, das Begleitblatt und das Verhalten beim Drucken. `node tools/math/year-tour.js 7` öffnet die zwölf Listen und jedes Werk im Jahreslauf, wechselt an allen Themengrenzen automatisch und prüft Jahresbeweis, Rückwege und gegebenenfalls den Anschluss an das nächste Jahr. Die Testdateien liegen unter `.look/`. Die deutsche Fassung bleibt auch bei englischer Hostsprache deutsch.
 
 Vor der Produktion die [Bildsprache und mathematischen Verträge](../../vision/mathematik/Bibliothek.md) und die [Abnahmeregeln](../../AGENTS.md) lesen.
