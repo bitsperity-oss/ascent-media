@@ -1,0 +1,32 @@
+{
+  "name": "m13h05",
+  "title": {
+    "de": "Vier Lichter am Kreis"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Complex Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 3.85,
+  "summary": {
+    "de": "Welche Lichter treffen bei der vierten Potenz die 1? Finde sie am Bach, rechne nach und beweise, dass in der ganzen Ebene keines fehlt."
+  },
+  "description": {
+    "de": "Markiere die vierten Einheitswurzeln, prüfe jede durch zweimaliges Quadrieren und schließe weitere Lösungen durch Betrag und Winkel aus. Beim zweiten Kreis wechselt neben dem Exponenten auch das Ziel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
