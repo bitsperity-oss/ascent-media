@@ -632,7 +632,8 @@
     "m12l05": "src/m12l05/tour.js · Zentimeter und Kubikzentimeter, alternative Terme, Füllhöhe im Zylinder und Kegel, Schichtenintegral bei halber Höhe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12l06": "src/m12l06/tour.js · Höchststand 13 l, Endstand 11 l, Scheitelform, interne Tiefstelle und Maximum am Rand im unabhängigen zweiten Fall geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12l07": "src/m12l07/tour.js · Parameterterm, wandernde Hochpunkte, Stetigkeitsargument samt freier Begründung und tatsächlich verbleibende Menge mit Überlauf geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-12L": "tools/math/playlist-tour.js 12L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Anfangswert, Vorzeichenbilanz, Messfehler, Querschnitt und garantierte Kapazität durch sieben Werke und zwei Aufgaben im Blatt verbunden."
+    "review-12L": "tools/math/playlist-tour.js 12L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Anfangswert, Vorzeichenbilanz, Messfehler, Querschnitt und garantierte Kapazität durch sieben Werke und zwei Aufgaben im Blatt verbunden.",
+    "jahr-12": "tools/math/year-tour.js 12 · 93 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Verbindung von Änderungsrate und Vorrat, zwei verschiedene Anfangsstände und Überlauf als Modellgrenze überprüft."
   },
   "resume": null
 }
