@@ -1,0 +1,32 @@
+{
+  "name": "m12l03",
+  "title": {
+    "de": "Ein Teich im Zeitraffer"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.1,
+  "summary": {
+    "de": "Trenne die Zu- und Abnahme eines Teichs. Konstruiere aus zwei Flächen und dem Startwert die gesamte Vorratskurve."
+  },
+  "description": {
+    "de": "Die Rate 6 − 2t bestimmt die Richtung. Eine verstellbare Zeitgrenze, eine Rechnung mit Vorzeichen und drei Stützpunkte greifen ineinander. Zum Schluss prüfst du, wie oft der Teich denselben Wasserstand erreicht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

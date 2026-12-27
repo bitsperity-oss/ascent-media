@@ -8,7 +8,7 @@ import { dot,line } from "../view/draw.js";
 // Each adjustable ordinate is an actual interpolation condition, never
 // a Bezier control point. Fit exactly in model space. The UI shares a
 // single integer lattice with the solution check and screen reader.
-export function polynomialSketch({grid,axes,parts=1,nodes,alt,paper="linen",background,overlay}){
+export function polynomialSketch({grid,axes,parts=1,nodes,alt,paper="linen",background,overlay,drawAxes=coordinateWindow}){
   if(!Number.isSafeInteger(parts)||parts<1||nodes.length<2||nodes.length>5||
     new Set(nodes.map(v=>v.x)).size!==nodes.length||new Set(nodes.map(v=>v.key)).size!==nodes.length)
     throw Error("Zwei bis fünf verschiedene Stützstellen und Schlüssel angeben");
@@ -27,7 +27,7 @@ export function polynomialSketch({grid,axes,parts=1,nodes,alt,paper="linen",back
     describe:v=>read(v).map(({x,y})=>"Bei "+decimal(x)+" die Höhe "+decimal(y.number())+".").join(" "),
     paint(frame){
       const {ctx,p,model}=frame,f=fit(model.positions);
-      coordinateWindow(ctx,p,grid,axes);
+      drawAxes(ctx,p,grid,axes);
       background?.(frame,f);
       curve(ctx,grid,f.value,p.mark,{width:4.7});
       for(const {x,y} of read(model.positions)){
