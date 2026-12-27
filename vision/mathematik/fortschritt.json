@@ -164,7 +164,8 @@
     "m08e06": "src/m08e06/tour.js · Sperrwert mit !=, richtiger Faktor, fehlende Höhe und möglicher Irrtum zur negativen Eins auf beiden Geräten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08e07": "src/m08e07/tour.js · Eigene Gegenbeispiele mit −6/7 und 1. Null und 3/2 als ungeeignete Gegenfälle geprüft. Ausnahme anschließend anhand der Gleichung und des Graphen bestätigt. Acht Ascent-Ansichten, strict bestanden.",
     "review-8E": "tools/math/playlist-tour.js 8E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Becken mit Einzelhähnen und begrenztem Rohr, Fortsetzung der Hyperbel, Asymptoten, Lücken und zulässiges Kürzen. Begleitblatt mit verbotener Lösung und Abrufaufgabe zum Fotoarchiv.",
-    "m08f01": "src/m08f01/main.js · Gleich große Hälften, vier rechte Winkel, Drehung ohne Maßstabsänderung und Längenvergleich 1, √2, 2 am Schluss geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08f01": "src/m08f01/main.js · Gleich große Hälften, vier rechte Winkel, Drehung ohne Maßstabsänderung und Längenvergleich 1, √2, 2 am Schluss geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08f02": "src/m08f02/main.js · Flächen 64, 68 und 81 im selben Maßstab, zwei Lösungen auf der Zahlengeraden und 27 Einzelwürfel in drei Lagen geprüft. Exakte Tests zu Intervallen und Rundung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

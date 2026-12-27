@@ -1,0 +1,33 @@
+{
+  "name": "m08f02",
+  "title": {
+    "de": "Vom Inhalt zur Kante"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers",
+    "Radicals"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Eine Fläche von 68 cm², ein Würfel aus 27 kleinen Würfeln. Wie kommt man vom Inhalt zurück zur Kante?"
+  },
+  "description": {
+    "de": "Bestimme eine unbekannte Länge aus dem Flächeninhalt, grenze eine Quadratwurzel ein und unterscheide sie von den beiden Lösungen einer quadratischen Gleichung. Drei auseinandergleitende Würfelschichten führen zur Kubikwurzel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
