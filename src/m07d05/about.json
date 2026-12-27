@@ -1,0 +1,32 @@
+{
+  "name": "m07d05",
+  "title": {
+    "de": "Mehr Hände, weniger Zeit?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.2,
+  "summary": {
+    "de": "Die Hähne laufen, die Minuten schrumpfen. Zwölf kleine Wasserfelder zeigen, welche Größe gleich bleibt."
+  },
+  "description": {
+    "de": "Wir füllen zwölf Liter mit unterschiedlich vielen gleich starken Hähnen. Aus dem Umlegen der Felder folgt eine umgekehrte Proportionalität. Eine enge Leitung liefert die Gegenprobe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
