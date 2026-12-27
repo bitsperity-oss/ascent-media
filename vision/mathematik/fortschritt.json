@@ -458,7 +458,8 @@
     "review-11C": "tools/math/playlist-tour.js 11C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Pfad über beide Grenzseiten, Wurzelbeweis und Normale zur Toleranzentscheidung. Zwei Aufgaben auf dem Blatt.",
     "m11d01": "src/m11d01/main.js · Pinselbahnen mit fester Tinte, gemeinsame Abszisse und vier Nullstellen der zweiten Spur. Acht Ascent-Ansichten, strict bestanden.",
     "m11d02": "src/m11d02/main.js · Gleichgerichtete und gegenläufige Änderungen, beide Regeln und synchroner Steigungsgraph. Acht Ascent-Ansichten, strict bestanden.",
-    "m11d03": "src/m11d03/tour.js · Teleskopieren der Potenzdifferenz, Indizes aller n Glieder, n = 1 und Ursprung gesondert behandelt. Acht Ascent-Ansichten, strict bestanden."
+    "m11d03": "src/m11d03/tour.js · Teleskopieren der Potenzdifferenz, Indizes aller n Glieder, n = 1 und Ursprung gesondert behandelt. Acht Ascent-Ansichten, strict bestanden.",
+    "m11d04": "src/m11d04/main.js · Bogenmaß aus Fläche, beide Seiten des Sinusquotienten, Halbwinkelschranke und beide Additionstheoreme. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

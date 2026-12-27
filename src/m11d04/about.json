@@ -1,0 +1,33 @@
+{
+  "name": "m11d04",
+  "title": {
+    "de": "Die Geschwindigkeit des Schattens"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.916666666666667,
+  "summary": {
+    "de": "Ein Mühlrad wirft einen wandernden Schatten. Zwei Dreiecke am Einheitskreis verraten, wie schnell er sich gerade bewegt."
+  },
+  "description": {
+    "de": "Wir vergleichen innere und äußere Dreiecksfläche mit einem Kreissektor. Daraus folgen zwei Grenzwerte im Bogenmaß. Die Additionstheoreme verbinden diese lokale Rechnung mit allen Stellen der Sinus- und Kosinuskurven."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
