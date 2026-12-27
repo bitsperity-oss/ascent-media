@@ -37,8 +37,18 @@ export const multi=(id,label,options,answer,settings={})=>({id,label,options,ans
 export const writing=(id,label,options={})=>({id,label,type:"open",...options});
 
 export function evaluate(fields,values){
-  const evidence=fields.map(f=>checkAnswer(f,values[f.id],values));
+  // Feedback belongs to the values used in this particular attempt. Custom
+  // checks and error messages may read a sibling field or a widget position.
+  const reads=fields.map(f=>new Set([f.id]));
+  const evidence=fields.map((f,i)=>{
+    const answers=new Proxy(values,{
+      get(target,key){reads[i].add(key);return target[key];},
+      has(target,key){reads[i].add(key);return key in target;},
+      getOwnPropertyDescriptor(target,key){reads[i].add(key);return Reflect.getOwnPropertyDescriptor(target,key);}
+    });
+    return checkAnswer(f,values[f.id],answers);
+  });
   const pending=evidence.findIndex(v=>!["ok","review"].includes(v.state));
   const manual=evidence.some(v=>v.state==="review");
-  return {evidence,pending,manual,accepted:pending===-1&&!manual};
+  return {evidence,reads,pending,manual,accepted:pending===-1&&!manual};
 }

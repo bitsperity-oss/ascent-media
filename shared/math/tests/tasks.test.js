@@ -16,6 +16,20 @@ test("the number, rule and argument are different evidence",()=>{
   assert.ok(review.manual);
   assert.ok(!review.accepted);
 });
+test("each attempt records only the answers used to give each piece of feedback",()=>{
+  const f=[number("x","x",5),number("y","y",7),
+    number("copy","",null,{check:(s,v)=>s===v[v.axis],wrong:(_,v)=>v.tip}),
+    number("extra","",null,{check:(_,v)=>"grip" in v||Object.hasOwn(v,"mark")})];
+  const values={x:"5",y:"7",axis:"x",copy:"5",tip:"A",extra:"1",mark:true};
+  const first=evaluate(f,values);
+  assert.ok(first.accepted);
+  assert.deepEqual(first.reads.map(s=>[...s]),[["x"],["y"],["copy","axis","x"],["extra","grip","mark"]]);
+  const next=evaluate(f,{...values,axis:"y",grip:0});
+  assert.equal(next.evidence[2].message,"A");
+  assert.deepEqual([...next.reads[2]],["copy","axis","y","tip"]);
+  assert.deepEqual([...next.reads[3]],["extra","grip"]);
+  assert.ok(!first.reads[2].has("y"));
+});
 test("unsupported and incomplete evidence are never silent successes",()=>{
   const f=term("expr","Wert","x","2x");
   assert.equal(checkAnswer(f,"x+x").state,"ok");

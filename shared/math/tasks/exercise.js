@@ -72,11 +72,13 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     const controls=el("div",{class:"actions"});
     const helpText=el("p",{class:"hint"});
     const answers=()=>({...record.values,...Object.fromEntries(inputs.map((f,i)=>[step.fields[i].id,f.read()]))});
+    let reads=[];
     function update(key,value){
       if(value!==undefined) record.values[key]=value;
       record.values=answers();
-      const id=step.fields.findIndex(f=>f.id===key);
-      if(id>=0) inputs[id].mark();
+      reads.forEach((keys,i)=>{
+        if(key===undefined||keys.has(key))inputs[i].mark();
+      });
       record.last=null;
       note.classList.remove("issue");
       note.replaceChildren();
@@ -159,6 +161,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       record.values=answers();
       record.attempts++;
       const result=evaluate(step.fields,record.values);
+      reads=result.reads;
       record.last=result;
       inputs.forEach((input,i)=>input.mark(result.evidence[i]));
       if(step.validate){

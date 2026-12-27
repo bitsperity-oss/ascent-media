@@ -3,7 +3,8 @@ import { Fraction as Q } from "../core/numbers.js";
 import { multiple } from "../models/triple.js";
 import { spaceLine } from "../models/space-line.js";
 
-export function readFamily(input,variable="t"){
+export function readParametric(input,dimension,variable="t"){
+  if(!Number.isInteger(dimension)||dimension<1)throw RangeError("Dimension prüfen.");
   let s=input.trim();
   if(s.length>160)throw SyntaxError("Bitte kürze die Eingabe.");
   if(s.startsWith("[")&&s.endsWith("]"))s=s.slice(1,-1);
@@ -16,11 +17,16 @@ export function readFamily(input,variable="t"){
     }
   }
   const parts=s.split(/[|;]/);
-  if(parts.length!==3||!parts.every(x=>x.trim()))
-    throw SyntaxError("Trenne die drei Koordinatenterme durch |. Das Komma gehört zur Dezimalzahl.");
+  if(parts.length!==dimension||!parts.every(x=>x.trim()))
+    throw SyntaxError("Trenne die "+dimension+" Koordinatenterme durch |. Das Komma gehört zur Dezimalzahl.");
   const terms=parts.map(x=>polynomial(x,variable));
   if(terms.some(q=>q.length>2))throw SyntaxError("Gib die Gerade mit linearen Termen in "+variable+" an.");
   const A=terms.map(p=>p[0]),u=terms.map(p=>p[1]??new Q(0));
+  return {A,u};
+}
+
+export function readFamily(input,variable="t"){
+  const {A,u}=readParametric(input,3,variable);
   return {A,u,line:u.some(v=>v.n)?spaceLine(A,u):null};
 }
 
