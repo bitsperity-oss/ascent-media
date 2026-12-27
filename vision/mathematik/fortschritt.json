@@ -421,7 +421,9 @@
     "m10k03": "src/m10k03/tour.js · Vier bewegliche Höhen und drei gerichtete Geschwindigkeiten. Auf eine Antwort folgt die maßstäbliche Modellfahrt mit Halt. Acht Ascent-Ansichten, strict bestanden.",
     "m10k04": "src/m10k04/tour.js · Streckenzähler und Ort trennen sich bei der Rückfahrt. Zweite Fahrt ohne Pause mit eigenständiger Deutung. Acht Ascent-Ansichten, strict bestanden.",
     "m10k05": "src/m10k05/main.js · Sekante an 2t², Kürzen für h ≠ 0, beidseitige Näherung und Vergrößerung mit 2h² als Ortsfehler. Acht Ascent-Ansichten, strict bestanden.",
-    "m10k06": "src/m10k06/tour.js · Zeitdifferenzen 1 und 0,1. Eigenständige zweite Probe mit negativen Raten und Vergleich der Beträge. Acht Ascent-Ansichten, strict bestanden."
+    "m10k06": "src/m10k06/tour.js · Zeitdifferenzen 1 und 0,1. Eigenständige zweite Probe mit negativen Raten und Vergleich der Beträge. Acht Ascent-Ansichten, strict bestanden.",
+    "m10k07": "src/m10k07/tour.js · Die Hangraten −1 und +3 bleiben bei verkürzten Fenstern verschieden. Die irreführende symmetrische Rate 1 wird gesondert geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-10K": "tools/math/playlist-tour.js 10K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben Werke. Vom Messstreifen zu Sekante, Tangente und Knick. Raten auf Papier mitsamt ausgewiesenem Ausblick auf 11C."
   },
   "resume": null
 }

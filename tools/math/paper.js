@@ -2,6 +2,7 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.4.4/3-5":"Für h ≠ 0 und 1 + h im Zeitbereich gilt [2(1 + h)² − 2]/h = (4h + 2h²)/h = 4 + 2h. Für h → 0 geht dies von beiden Seiten gegen 4. Die Tangente durch (1 | 2) hat die Steigung 4 und die Gleichung s = 2 + 4(t − 1). Die momentane gerichtete Geschwindigkeit beträgt +4 m/s, das Tempo ist der Betrag 4 m/s. In den ursprünglichen Bruch darf h = 0 nie eingesetzt werden.",
   "3.3.5/4-5":"Jeder Platz hat Gegenchance 0,2. P(X = 0) = 0,2² = 0,04, P(X = 1) = 2 · 0,2 · 0,8 = 0,32 und P(X = 2) = 0,8² = 0,64. Mindestens ein Keimling bedeutet X = 1 oder X = 2. Zusammen sind das 96 %. Die Produkte setzen Unabhängigkeit voraus.",
   "3.3.5/6-8":"μ = Σ x · P(X = x) = 0 · 0,1 + 1 · 0,3 + 2 · 0,6 = 1,5 Früchte je Pflanze als langfristiges Mittel. Die mittlere quadratische Abweichung ist 0,1 · 2,25 + 0,3 · 0,25 + 0,6 · 0,25 = 0,45 Früchte². Die Standardabweichung σ = √0,45 ≈ 0,671 Früchte beschreibt die Streuung wieder auf der Skala der Ernte. Keine einzelne Pflanze muss genau den Mittelwert tragen.",
   "3.3.5/1-3":"Tafel in der Reihenfolge mit Moos, ohne Moos, Summe. Am Bach 10, 10, 20. Abseits 5, 35, 40. Summen 15, 45, 60. P(Moos | Bach) ist der Moosanteil unter den Bäumen am Bach. Mit 10/20 = 1/2 weicht er von 15/60 = 1/4 insgesamt ab. Bei gleich wahrscheinlicher Wahl eines dieser Bäume sind die Merkmale abhängig.",
