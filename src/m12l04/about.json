@@ -1,0 +1,32 @@
+{
+  "name": "m12l04",
+  "title": {
+    "de": "Ein leiser Messfehler"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Estimation and Error"
+  ],
+  "tags": [
+    "msc2020-97n20"
+  ],
+  "minutes": 3.466666666666667,
+  "summary": {
+    "de": "Bei geschlossenem Ventil zeigt der Sensor noch +0,2 l/min. Entscheide, ob sechzig Messungen die Sechsminutenbilanz retten."
+  },
+  "description": {
+    "de": "Ein Nullabgleich macht einen konstanten Messfehler sichtbar. Du sagst seine Wirkung auf die Bilanz voraus, prüfst den Vorschlag öfter zu messen und korrigierst ein Protokoll mit negativem Nettofluss."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
