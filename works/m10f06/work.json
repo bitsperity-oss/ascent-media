@@ -1,0 +1,32 @@
+{
+  "name": "m10f06",
+  "title": {
+    "de": "Die Kammer am Quellhaus"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Recurrence Relations"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Ein leerer Speicher verliert täglich die Hälfte seines Inhalts und bekommt danach sechs Liter. Wie nah kommt er einem festen Stand?"
+  },
+  "description": {
+    "de": "Berechne vier Füllstände. Belege die Annäherung mit dem Abstand zum Fixpunkt. Eine zweite, unabhängige Probe führt zu einer Folge, die bei jedem Schritt auf die andere Seite ihres Fixpunkts wechselt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
