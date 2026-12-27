@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10I":[
+    ["Ein Streifen am Weg hat vier Felder mit 8, 7, 9 und 6 Blüten. Vier gleich große Felder am Hang haben 4, 1, 3 und 2. Wie stark überschätzt die Wegauswahl das Mittel der acht Felder? Schlage einen Auswahlplan für zwei Felder vor.",
+     "Am Weg liegen 30/4 = 7,5 Blüten je Feld. Alle acht ergeben 40/8 = 5. Die Wegauswahl liegt um 2,5 Blüten je Feld oder 50 % zu hoch. Lose aus jeder Hälfte unabhängig je ein Feld. Beide Hälften erhalten damit das richtige Gewicht, auch wenn eine einzelne Schätzung abweichen kann.",["8J","10H"]],
+    ["Paare aus Blüten und Besuchen lauten (2 | 4), (3 | 4), (5 | 6), (7 | 9). Zeichne die Punktwolke und die Gerade y = x + 1. Bestimme die Residuen. Beweisen die Paare einen Einfluss der Blüten auf Besuche? Wie könntest du den Einfluss prüfen?",
+     "Vorhersagen 3, 4, 6 und 8. Beobachtet minus vorhergesagt ergibt +1, 0, 0 und +1. Mehr Blüten und Besuche gehen hier tendenziell zusammen. Für eine Wirkung reicht das nicht. Licht könnte beides beeinflussen. Verteile verschiedene Blütenangebote zufällig auf vergleichbare Flächen, wiederhole unabhängig und zähle Besuche gleich lange.",["8C","10G"]]
+  ],
   "10G":[
     ["Ein Gerät zählt Sternschnuppen. In 5 % der betrachteten Minuten gibt es eine. Das Gerät meldet 80 % dieser Minuten und 2 % der übrigen. In welchem Anteil der gemeldeten Minuten gab es eine Sternschnuppe? Zeichne beide Bäume für 1 000 Modellminuten.",
      "50 Minuten mit Sternschnuppe ergeben 40 Meldungen und 10 ohne Meldung. 950 Minuten ohne Sternschnuppe ergeben 19 Meldungen und 931 ohne Meldung. Rückwärts hat der Baum 59 Minuten mit Meldung, darunter 40 mit Sternschnuppe, und 941 Minuten ohne Meldung, darunter 10 mit Sternschnuppe. Gesucht sind 40/59 ≈ 67,8 %.",["8I","9J"]],

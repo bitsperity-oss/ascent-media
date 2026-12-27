@@ -1,0 +1,32 @@
+{
+  "name": "m10i06",
+  "title": {
+    "de": "Der Versuch im nächsten Sommer"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 7.5,
+  "summary": {
+    "de": "Plane einen Versuch, der den Einfluss des Bienenzugangs auf den Fruchtansatz von anderen Einflüssen trennt."
+  },
+  "description": {
+    "de": "Vom beschrifteten Käfigpaar bis zum eigenen Versuchsplan. Du legst die Zuteilung fest, vergleichst Anteile statt Rohzahlen und prüfst deinen freien Entwurf anhand fachlicher Kriterien."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
