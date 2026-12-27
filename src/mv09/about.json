@@ -1,0 +1,33 @@
+{
+  "name": "mv09",
+  "title": {
+    "de": "Zwei Arten von Mitte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics",
+    "Measures of Center"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Drei Haufen, zwei Arten von Mitte. Bleibt die Mitte gleich, wenn wir die Kiesel neu verteilen?"
+  },
+  "description": {
+    "de": "Erst wandern die ganzen Haufen an ihren Platz in der Reihenfolge. Dann werden dieselben Kiesel gerecht verteilt. Ordne den beiden Handlungen die richtigen Kennzahlen zu und prüfe sie an einer zweiten Sammlung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -25,7 +25,9 @@
     "mv07": "src/mv07/tour.js · 9 statt 24, 5 statt 3 im Kern. Richtige Rechnungen 4·3·2 und 5−2. Schrägbild und Draufsicht geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-V7": "tools/math/playlist-tour.js V7 · Desktop und Mobil, Rückkehr und Begleitblatt. Sechs neue Heftwege zu Körpern, Netzen und Ansichten. Übereinstimmung von Grundriss und Schicht, Zusatzfrage zum inneren Stab.",
     "mv08": "src/mv08/tour.js · 12 statt 7 sowie 30 statt 15, Summanden und Werte beider Seiten nach Positionswechsel geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V8": "tools/math/playlist-tour.js V8 · Desktop und Mobil, Rückkehr und Begleitblatt. Stellenwechsel des Platzhalters und Rückgriff aus 7F. Fünf neue Heftwege zu Geraden, Tabellen, Mustern und Hochrechnen, Potenzen aus V1."
+    "review-V8": "tools/math/playlist-tour.js V8 · Desktop und Mobil, Rückkehr und Begleitblatt. Stellenwechsel des Platzhalters und Rückgriff aus 7F. Fünf neue Heftwege zu Geraden, Tabellen, Mustern und Hochrechnen, Potenzen aus V1.",
+    "mv09": "src/mv09/tour.js · Median und Mittelwert vertauscht, 15 mit dem Mittelwert verwechselt und die korrigierten Antworten beider Datensätze getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V9": "tools/math/playlist-tour.js V9 · Desktop und Mobil, Rückkehr und Begleitblatt. Sieben zusätzliche Heftwege zu Häufigkeit, Verteilung, Diagrammen und Spannweite. Sortieren erhält die Anzahlen, Verteilen die Summe."
   },
   "resume": null
 }
