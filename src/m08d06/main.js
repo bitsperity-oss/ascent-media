@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { solvePair } from "../../shared/math/models/system.js";
 import { plane } from "../../shared/math/models/plane.js";
@@ -8,7 +8,7 @@ import { label } from "../../shared/math/view/draw.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 const a=[-3,1,5],b=[-1,1,13],answer=solvePair(a,b);
 const g=plane([0,6],[0,24],[63,56,406,269]);
-exercise({lead:"Zwei Pegel steigen gleichmäßig. In den ersten sechs Stunden zeigt A die Höhe 3t + 5, B die Höhe t + 13. Die Zeit t zählt in Stunden, die Höhe in Zentimetern.",
+shortTest({lead:"Zwei Pegel steigen gleichmäßig. In den ersten sechs Stunden zeigt A die Höhe 3t + 5, B die Höhe t + 13. Die Zeit t zählt in Stunden, die Höhe in Zentimetern.",
   decoration:false,steps:[{tag:"Schnittpunkt",title:"Gleiche Höhe zur gleichen Zeit",
     question:"Wann treffen sich die Anzeigen? Wie hoch stehen sie dann? Welchen Abstand hatten sie genau eine Stunde zuvor?",
     widget:reveal({paper:"tide",alt:"Zwei Pegel A und B nach den Regeln A = 3t + 5 und B = t + 13. Die zweite Gerade ist vorerst verdeckt.",
@@ -25,4 +25,9 @@ exercise({lead:"Zwei Pegel steigen gleichmäßig. In den ersten sechs Stunden ze
       choice("order","Wer liegt eine Stunde vorher höher?",{a:"Pegel A",b:"Pegel B",tie:"Beide sind schon gleichauf."},"b",{wrong:"B beginnt mit acht Zentimetern Vorsprung. Welcher Pegel holt den anderen ein?"})],
     hint:"Lies den Schnittpunkt als gemeinsame Lösung. Am Anfang beträgt der Abstand 13 − 5 Zentimeter.",
     solution:"Aus 3t + 5 = t + 13 folgt 2t = 8, also t = 4. Beide Höhen sind 17 cm. Bei t = 3 steht A bei 14 cm und B bei 16 cm. Der Vorsprung von B beträgt noch 2 cm."}],
-  ending:"Das Paar (4 | 17) gibt beides an. Vier Stunden vergehen bis zum Treffen bei siebzehn Zentimetern."});
+  ending:"Das Paar (4 | 17) gibt beides an. Vier Stunden vergehen bis zum Treffen bei siebzehn Zentimetern."}, {title:"Ein Tank sinkt, einer steigt",
+  question:"Tank A enthält 26 l und verliert 2 l pro Minute. Tank B startet gleichzeitig mit 2 l und gewinnt 4 l pro Minute. Nach wie vielen Minuten enthalten beide gleich viel? Wie viele Liter sind es je Tank?",
+  fields:[number("t","Zeit",4,{unit:"min",wrong:"Die Differenz der Füllstände beträgt anfangs 24 l. Um wie viel schrumpft sie jede Minute?"}),
+    number("v","Füllstand je Tank",18,{unit:"l",wrong:"Setze die Zeit in beide Formeln ein. Bei Tank A wird der Abfluss abgezogen."})],
+  hint:"Löse 26 − 2t = 2 + 4t und überprüfe beide Seiten.",
+  solution:"26 − 2t = 2 + 4t ergibt 24 = 6t, also t = 4. Beide Rechnungen führen zu 18 l. Die Füllstände nähern sich um 6 l pro Minute an."});
