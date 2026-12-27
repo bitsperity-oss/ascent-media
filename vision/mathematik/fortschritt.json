@@ -19,7 +19,9 @@
     "mv04": "src/mv04/tour.js · Erster Fall 1,5/(1/4), zweite Probe 4 · 3/8, wertgleiches Produkt mit falschen Faktoren verworfen. Acht Ascent-Ansichten, strict bestanden.",
     "review-V4": "tools/math/playlist-tour.js V4 · Desktop und Mobil, Rückkehr und Begleitblatt. Kanne in Vierteln und Achteln. Skript und Heft verbinden Grundoperationen, Klammern und Gegenrechnung.",
     "mv05": "src/mv05/tour.js · 10 l und falsche Grundschicht korrigiert, 1000/1000 angenommen. Würfel und flacher Quader in gleicher Volumeneinheit. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V5": "tools/math/playlist-tour.js V5 · Desktop und Mobil, Rückkehr und Begleitblatt. Acht neue Heftwege zu Maßstab, Größen, Runden und Messen. Die Raumdarstellung zeigt Faktoren in drei Dimensionen."
+    "review-V5": "tools/math/playlist-tour.js V5 · Desktop und Mobil, Rückkehr und Begleitblatt. Acht neue Heftwege zu Maßstab, Größen, Runden und Messen. Die Raumdarstellung zeigt Faktoren in drei Dimensionen.",
+    "mv06": "src/mv06/tour.js · Drehung abgelehnt, 2 × 4 und zwei mögliche Gegenbeispiele bei 16 cm getestet. Die Fläche gehört jeweils zur Konstruktion. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V6": "tools/math/playlist-tour.js V6 · Desktop und Mobil, Rückkehr und Begleitblatt. Zwei Umfangsmodelle und 15 zusätzliche Heftwege zu Winkel, Achsen, Symmetrie, Figuren, Umfang und Fläche."
   },
   "resume": null
 }
