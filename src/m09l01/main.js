@@ -58,6 +58,6 @@ sequence([
   [38,"Du kannst den Film anhalten. Auf welcher Seite würde der nächste Liter die größere Strecke zurücklegen?"],
   [47,"Vier Liter haben links bis zur Kerbe gereicht. Rechts steht das Wasser jetzt weit darüber."],
   [56,"Oben wird das rechte Glas breit. Dieselbe Menge hebt die Oberfläche nur noch um ein kleines Stück."],
-  [65,"Beide erreichen gleichzeitig den Rand. Wie kann ein Achtel des Inhalts eine halbe Höhe ergeben?"]
+  [65,"Beide sind zugleich voll. Wie kann ein Achtel bis zur halben Höhe reichen?"]
  ]}
 ],{cover:42});
