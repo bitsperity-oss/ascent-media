@@ -1,0 +1,32 @@
+{
+  "name": "m10b05",
+  "title": {
+    "de": "Wie lange bis zur Hälfte?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponential and Logarithmic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.55,
+  "summary": {
+    "de": "Die Streifen tragen verschieden viel Farbe. Wann erreicht jeder seine eigene Mitte? Wir leiten den Basiswechsel ab und prüfen den Zeitpunkt."
+  },
+  "description": {
+    "de": "Der tägliche Restfaktor verbindet einen Farbversuch mit dem Graphen der Exponentialfunktion. Die Rechnung führt über die Potenzregel zum natürlichen Logarithmus und zur Halbwertszeit."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
