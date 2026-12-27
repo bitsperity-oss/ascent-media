@@ -53,25 +53,25 @@ sequence([
   {paint:rows([[0,[power,"=",pow("x","−1"),"=",recip],"n = −1"],
     [7,["(ln x)′ =",recip],"x > 0"],[14,["(ln(−x))′ =",frac("−1","−x"),"=",recip],"x < 0"],
     [22,["(ln |x|)′ =",recip],"x ≠ 0"]],38),paper:"linen",lines:[
-    [81,"Jetzt der ausgeschlossene Exponent. Die gesuchte Ableitung ist der Kehrwert von x. Suche in den Ableitungen, die wir schon kennen."],
+    [81,"Jetzt zum ausgeschlossenen Exponenten. Von welcher bekannten Funktion ist 1/x die Ableitung?"],
     [88,"Auf der positiven Seite liefert der natürliche Logarithmus genau diesen Kehrwert."],
-    [95,"Ist x negativ, ist minus x positiv. Leite den Logarithmus von minus x ab. Die innere Ableitung ist minus eins. Die beiden Minuszeichen kürzen sich."],
+    [95,"Für x < 0 ist −x positiv. Leite ln(−x) ab. Die innere Ableitung −1 hebt das Minus im Nenner auf."],
     [103,"Beide Formeln lassen sich als Logarithmus des Betrags schreiben. Die Betragsstriche stehen im Argument, also innerhalb des Logarithmus."]
   ]},
   {paint:card([-3,3],1,[recip,x=>1/x,[-3,3]],[log,x=>Math.log(Math.abs(x)),[-2,2]],
     track([0,-2.9],[11,-.39],[12,.39,"cut"],[24,2.9]),{wait:0,exclude:[0]}),paper:"meadow",lines:[
     [111,"Verfolge links den Kehrwert auf der negativen Seite. Er ist negativ. Der Logarithmus des Betrags fällt dort immer steiler zur Lücke hin."],
     [119,"Die Marke springt auf die andere Seite. Für positive x steigt der Logarithmus. Kein Teil der Zeichnung verbindet die Äste durch die Null."],
-    [127,"Auf den beiden Intervallen sind unabhängige Konstanten möglich. Für ein gewöhnliches Integral durch die Polstelle dürfen wir diese Formel nicht einfach an den beiden äußeren Grenzen auswerten."]
+    [127,"Jeder Ast darf seine eigene Konstante haben. Über die Polstelle bei null hinweg ergibt das Einsetzen der äußeren Grenzen kein gewöhnliches Integral."]
   ]},
   {paint:rows([[0,["F(x) = ln |x| +",sub("C","−")],"x < 0"],[6,["F(x) = ln |x| +",sub("C","+")],"x > 0"],
     [13,["ln |−1| = 0 = ln |1|"],"nur Randwerte"]],38),paper:"clay",lines:[
     [137,"Die Höhe des linken Astes kann frei gewählt werden. Der Kehrwert bleibt seine Ableitung."],
-    [143,"Dasselbe gilt rechts. Diese Freiheit erklärt, warum eine Differenz zwischen beiden Ästen keine Flächenbilanz über die Lücke bestimmt."],
+    [143,"Auch rechts bleibt die Konstante frei. Die Differenz zwischen den Ästen liefert also keine Bilanz über die Lücke."],
     [150,"Bei minus eins und eins steht zwar derselbe Logarithmuswert. Zum Anwenden des Hauptsatzes fehlt die Stetigkeit auf dem ganzen Stück."]
   ]},
   {paint:card(period,1,[sin,Math.sin,trigLine],["−cos x",x=>-Math.cos(x),trigLine],walk(-3.14,3.14,23)),paper:"tide",lines:[
-    [159,"Eine neue Seite. Winkel stehen im Bogenmaß. Links ist der Sinus. Welche Welle hat genau dort ihre tiefste Stelle, wo der Sinus von negativ zu positiv wechselt?"],
+    [159,"Winkel im Bogenmaß. Links siehst du den Sinus. Welche Welle hat ein Tief, wo der Sinus von negativ zu positiv wechselt?"],
     [167,"Bei null liegt rechts ein Tal. Die Ableitung von Kosinus ist minus Sinus. Das zusätzliche Minus vor dem Kosinus gibt die richtige Steigung."],
     [175,"Bei π halbe erreicht der Sinus eins. Dort steigt der negative Kosinus mit Steigung eins durch die Nulllinie."]
   ]},
@@ -89,7 +89,7 @@ sequence([
     [23,["G(x) = F(x) + C"]]],35),paper:"linen",lines:[
     [215,"Kombiniere jetzt drei Einträge. Gesucht ist eine Stammfunktion von vier x hoch drei minus zweimal Kosinus x plus e hoch x."],
     [222,"Jeden Summanden einzeln zurückverfolgen. Die festen Faktoren bleiben. Beim ersten kürzt sich die Vier mit dem neuen Teiler."],
-    [230,"Die Probe läuft in Leserichtung der Ableitung. x hoch vier liefert vier x hoch drei. Minus zweimal Sinus liefert minus zweimal Kosinus. Die Exponentialfunktion bleibt."],
+    [230,"Leite zur Probe ab. Aus x⁴ wird 4x³, aus −2 sin x wird −2 cos x. Die natürliche Exponentialfunktion bleibt gleich."],
     [238,"Eine einzige Konstante am Ende reicht auf einem Intervall aus. Drei einzeln gewählte Konstanten würden sich zu einer einzigen Zahl addieren."]
   ]},
   {paint:rows([[0,["f(x) =",frac(3,"x"),"− 2 sin x"]],
@@ -99,7 +99,7 @@ sequence([
     [261,"Zur Kontrolle entsteht beim Ableiten des Kosinus selbst ein Minus. Die Ableitung des Logarithmus des Betrags gilt auf beiden Seiten der Null."]
   ]},
   {paint:contents,paper:"meadow",lines:[
-    [269,"Überdecke gedanklich die rechte Spalte. Sage für jede linke Funktion eine Stammfunktion voraus. Die erste Zeile gilt hier für ganzzahlige Exponenten im jeweiligen Definitionsbereich."],
+    [269,"Decke rechts ab. Finde links zu jeder Funktion eine Stammfunktion. Die erste Zeile gilt hier für ganze Exponenten im jeweiligen Definitionsbereich."],
     [278,"Lies jetzt von rechts nach links. So prüfst du jeden Eintrag direkt durch Ableiten."],
     [286,"Jeder Eintrag steht für eine ganze Familie. Ein vorgegebener Funktionswert wählt auf dem zugehörigen Intervall ein bestimmtes Mitglied aus."]
   ]}
