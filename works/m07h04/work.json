@@ -1,0 +1,33 @@
+{
+  "name": "m07h04",
+  "title": {
+    "de": "Der gefaltete Flügel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Congruence"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.95,
+  "summary": {
+    "de": "Eine Papierfalte vertauscht die Enden einer Grundseite. Weshalb liegt die Spitze genau auf der Falte?"
+  },
+  "description": {
+    "de": "Der Basiswinkelsatz entsteht aus einer Spiegelung. Ein absichtlich versetzter Punkt erklärt mithilfe eines Umwegs, weshalb die Spitze eines gleichschenkligen Dreiecks auf der Mittelsenkrechten liegt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
