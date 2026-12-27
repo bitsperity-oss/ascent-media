@@ -1,0 +1,32 @@
+{
+  "name": "m10g06",
+  "title": {
+    "de": "Das Wetterbuch"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Conditional Probability"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Decke alle windstillen Tage ab. Wechsle zwischen beiden bedingten Anteilen und dem Anteil aller nassen Tage."
+  },
+  "description": {
+    "de": "Ein Wetterbuch mit 100 Tagen liefert drei verschiedene Bezugsgrößen. Eine neue Probe fragt nach den Rückwegen zwischen zwei Gruppen von Wandernden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

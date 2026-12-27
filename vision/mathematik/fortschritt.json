@@ -389,7 +389,8 @@
     "m10g02": "src/m10g02/main.js · 24 Blätter in vier disjunkte Felder geordnet. Bezugsmenge, Schnitt, Tausch der Bedingung sowie der nicht definierte Fall bei Null im Nenner geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10g03": "src/m10g03/tour.js · Sechzig Bäume in Karte und Tafel aus denselben Daten. Vier Zellen, beide fehlenden Ränder, beide Bedingungsrichtungen und hypothetische Schnittmenge für Unabhängigkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10g04": "src/m10g04/main.js · Beide Baumreihenfolgen, die Breiten aller vier Gruppen und die gleiche Pfadmasse geprüft. Die totale Wahrscheinlichkeit ergibt den Nenner beim Umkehren. Acht Ascent-Ansichten, strict bestanden.",
-    "m10g05": "src/m10g05/tour.js · Vollständige Summenmarkierung, Schnitt und Produkt gegen alle 36 Paare geprüft. Der Wechsel zur Summe acht verlangt ein neues Urteil. Acht Ascent-Ansichten, strict bestanden."
+    "m10g05": "src/m10g05/tour.js · Vollständige Summenmarkierung, Schnitt und Produkt gegen alle 36 Paare geprüft. Der Wechsel zur Summe acht verlangt ein neues Urteil. Acht Ascent-Ansichten, strict bestanden.",
+    "m10g06": "src/m10g06/tour.js · Bedingung in der Tafel per Touch und Tastatur ein- und ausgeblendet. 60, 75 und 20 Prozent sowie unabhängige Anschlussprobe am Grat mit getrennten Bezugsgruppen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
