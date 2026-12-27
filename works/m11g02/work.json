@@ -1,0 +1,33 @@
+{
+  "name": "m11g02",
+  "title": {
+    "de": "Wie Zeit zur Koordinate wird"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Lines in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.783333333333333,
+  "summary": {
+    "de": "Eine Uhr läuft zwei Sekunden. Ein zweiter Zeiger läuft von null bis eins. Beide zeigen denselben Flug."
+  },
+  "description": {
+    "de": "Aus einem Startpunkt und einem Richtungsvektor entsteht eine Gerade. Schränke den Parameter auf Strahl und Strecke ein, prüfe einen Ort in allen Koordinaten und wechsle den Maßstab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
