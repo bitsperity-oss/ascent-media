@@ -1,0 +1,32 @@
+{
+  "name": "m07a08",
+  "title": {
+    "de": "Der Gleichklang"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Least Common Multiple"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 0.9666666666666667,
+  "summary": {
+    "de": "Die Räder halten an. Im Sand läuft ihre Spur weiter."
+  },
+  "description": {
+    "de": "Ein stiller Abend am Bach. Die Schläge der beiden Räder werden zu einer Spur aus Punkten und Quadraten. Als die Räder langsamer werden, zeigen offene Zeichen, wann sie sich bei gleichbleibendem Lauf wieder getroffen hätten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
