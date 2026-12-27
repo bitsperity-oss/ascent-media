@@ -522,7 +522,8 @@
     "review-11K": "tools/math/playlist-tour.js 11K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Blattaufgaben mit Summengrenzwert und Herleitung der Quadratsumme. Freie Kurve und Fehlerbeweis getrennt.",
     "m11l01": "src/m11l01/main.js · Glas aus 10L, Literstand, Tangente und orientierte Flächen mit einer Zeitachse. Zweimal 9 l bei entgegengesetzten Raten sowie Bilanz geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11l02": "src/m11l02/tour.js · Drei Messzeilen, Gauß-Tafel, Scheitelform, Prognose und zweite passende Kurve mit W(3) = 6 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m11l03": "src/m11l03/main.js · Sekantengrenze, einseitige Randraten und Vorzeichen beim Achsenschnitt geprüft. Trapezgleichung für beliebige Teilintervalle hergeleitet. Acht Ascent-Ansichten, strict bestanden."
+    "m11l03": "src/m11l03/main.js · Sekantengrenze, einseitige Randraten und Vorzeichen beim Achsenschnitt geprüft. Trapezgleichung für beliebige Teilintervalle hergeleitet. Acht Ascent-Ansichten, strict bestanden.",
+    "m11l04": "src/m11l04/tour.js · Messmarken per Taste und Berührung, Beweis mit den Rändern und verschiedene gleich große Gegenströme geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
