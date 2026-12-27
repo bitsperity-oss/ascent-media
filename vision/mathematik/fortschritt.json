@@ -201,7 +201,8 @@
     "m08i07": "src/m08i07/tour.js · Zehn Rasterfelder, beide Pfade zu je 5/36, 25 Gegenfälle, 11/36 und Sechserpasch als Differenz geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-8I": "tools/math/playlist-tour.js 8I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Begleitblatt mit vollständigem Zweifarbenbaum und Ausblick auf Bernoulli-Versuche geprüft.",
     "m08j01": "src/m08j01/main.js · 16 zählbare Felder, mittlere Positionen, beide Mediane 4, unterschiedliche Spannweiten und Alternativansichten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08j02": "src/m08j02/main.js · Geordnete Plätze und Werteskala, beide Hälften, fünf Kennwerte, Quartilsabstand und Endpunktkonvention geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08j02": "src/m08j02/main.js · Geordnete Plätze und Werteskala, beide Hälften, fünf Kennwerte, Quartilsabstand und Endpunktkonvention geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08j03": "src/m08j03/tour.js · Reihenfolge der Griffe, falsch platziertes Quartil, alle fünf Kennwerte und Verwechslung von Spannweite und Quartilsabstand geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

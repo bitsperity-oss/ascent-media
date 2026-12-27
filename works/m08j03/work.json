@@ -1,0 +1,32 @@
+{
+  "name": "m08j03",
+  "title": {
+    "de": "Acht kleine Felder"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Data Visualization"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Zeichne den Boxplot der acht Felder. Verschiebe Minimum, Quartile, Median und Maximum auf einer gemeinsamen Skala."
+  },
+  "description": {
+    "de": "Verwende die Mediane der beiden Hälften als Quartile und lege die Enden auf Minimum und Maximum. Vergleiche anschließend die Breite deiner Box mit der Spannweite aller Beobachtungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
