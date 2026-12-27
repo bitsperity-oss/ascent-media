@@ -1,0 +1,32 @@
+{
+  "name": "m09l05",
+  "title": {
+    "de": "Die Uhr läuft weiter"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Die Uhr tickt gleichmäßig. Die Wasserlinie steigt immer langsamer. Verfolge beide Spuren bis zum Rand."
+  },
+  "description": {
+    "de": "Ein leeres Achtlitergefäß füllt sich mit einem Liter pro Minute. Zwei gleichzeitige Messungen führen zu einer Geraden und einer Wurzelkurve. Gleich dicke Schichten machen den Unterschied verständlich."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
