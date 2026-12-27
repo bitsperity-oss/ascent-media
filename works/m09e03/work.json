@@ -1,0 +1,32 @@
+{
+  "name": "m09e03",
+  "title": {
+    "de": "Eine Formel für alle Parabeln"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Quadratic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 4.666666666666667,
+  "summary": {
+    "de": "Baue die Lösungsformel aus einem vollständigen Quadrat auf. Warum gibt es zwei Vorzeichen, und was verrät die Zahl unter der Wurzel?"
+  },
+  "description": {
+    "de": "Ergänze zuerst ein Beispiel ohne Brüche. Beweise danach die allgemeine Formel mit Karten oder einem eigenen Text. Prüfe an einem negativen Leitkoeffizienten, was die beiden Wurzelzweige wirklich bedeuten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
