@@ -1,6 +1,13 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.5/3-4":"Voll sind es 80 · 50 · 40 cm³ = 160 000 cm³ = 160 l. 75 % sind drei Viertel davon. Es bleiben 120 l im Becken und 40 l Platz. Auch mit der Füllhöhe von 30 cm erhältst du 120 l.",
+  "3.1.1/1-2":"Die linke Eins steht für 2² = 4 oder für 10² = 100. Insgesamt sind es fünf bzw. einhunderteins. Lies die große Zahl von rechts in Dreiergruppen. Eine Billion, zwei Milliarden und vierzig. Partnerdiktat zum Abdecken der Zahl auf dem Blatt, etwa „fünf Milliarden, sieben Millionen und zwei“ ergibt 5 007 000 002.",
+  "3.1.1/12-13":"Grob rechnet man mit 1 200 und 24 oder mit 12 und 2,4. In der genannten Reihenfolge erhältst du genau 1 272, 1 224, 29 952 und 52. Im zweiten Fall sind es 14,88, 10,08, 29,952 und 5,2. Bei der Division helfen die Proben 52 · 24 = 1 248 und 5,2 · 2,4 = 12,48.",
+  "3.1.1/15":"3⁴ bedeutet vier gleiche Faktoren 3 und ergibt 81. Die Quadrate in Reihenfolge lauten 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400. Weil 14² < 215 < 15² gilt, ist 215 keine Quadratzahl.",
+  "3.1.1/21-22":"Schreibe 42 · 10⁵ geteilt durch 3 · 10¹, mit Klammern um den gesamten Divisor. Das ergibt (42 ÷ 3) · 10⁴ = 140 000. Rückwärts ergeben 140 000 · 30 wieder 4 200 000.",
+  "3.1.1/24":"Die Potenz mit Basis 5 und Exponent 2 ergibt 25. Die Summanden 25 und 3 ergeben die Summe 28. Minuend 8 minus Subtrahend 2 ergibt die Differenz 6. Beide Klammerwerte sind Faktoren des Produkts 168. Dividend 168 geteilt durch Divisor 4 ergibt den Quotienten 42.",
+  "3.1.1/25-27":"Die Summe besteht aus einem Produkt und einem Quotienten. Der erste Faktor des Produkts ist die Differenz aus einer Potenz und eins. Rechne 99 · 7 als 700 − 7. Der Quotient 28 ÷ 4 bringt genau die 7 zurück. Ergebnis 700.",
   "2.1/1-2":"Für drei aufeinanderfolgende ganze Zahlen ist die Summe stets durch drei teilbar. Auch bei −3, −2, −1 oder −1, 0, 1 halten die Versuche stand. Den Beweis liefert (n−1)+n+(n+1)=3n mit n aus ℤ. Das testet alle Mitten auf einmal.",
   "2.3/4-5":"Bei senkrechtem Regen und ohne Verlust gilt V = A · h. Mit h in m und A in m² ergibt sich V in m³. Ein Millimeter auf einem Quadratmeter ergibt 0,001 m³, also einen Liter. Beispiel mit 7 mm auf 4 m² ergibt 28 l.",
   "2.5/1-2":"Teile beide Seiten in a und b. Neben zwei Quadraten mit a² und b² entstehen zwei Rechtecke mit je ab. Also (a+b)² = a²+2ab+b². Für x²+6x+9 passen a=x und b=3. Geometrisch sind die Längen nichtnegativ. Das Ausmultiplizieren beweist die Gleichung auch für negative Zahlen.",

@@ -1,0 +1,32 @@
+{
+  "name": "mv01",
+  "title": {
+    "de": "Kisten für die Ernte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Eine Ernte, viele Kisten. Schätze erst die Größenordnung und prüfe dann deine Rechnung."
+  },
+  "description": {
+    "de": "Eine Kiste fasst 24 Nüsse. Wie viele Kisten gehen bei der Ernte voll auf? Die bewegte Zerlegung zeigt, was eine Zehnergruppe ausmacht. Eine zweite Lieferung prüft deine Strategie mit neuen Zahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

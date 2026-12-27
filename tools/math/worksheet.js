@@ -21,18 +21,28 @@ export async function selfCheck(frame) {
   for(const c of await checks.all()) await c.check();
   await panel.locator(".result .actions .primary").click();
 }
-export async function worksheet({frame,assert,snap},steps) {
+export async function worksheet({frame,assert,snap,page,bounds},steps) {
   for(const [i,s] of steps.entries()){
+    await bounds();
     if(s.mistake){
       await attempt(frame,s.mistake);
       assert.ok(await frame.locator(".workpad:visible [data-check=retry],.workpad:visible [data-check=syntax]").count()>0);
       await snap("versuch"+i);
+      if(await frame.getByRole("button",{name:"Noch einmal ansehen"}).count()){
+        await page.emulateMedia({reducedMotion:"reduce"});
+        const pane=frame.locator(".illustration");
+        await pane.scrollIntoViewIfNeeded();
+        await frame.getByRole("button",{name:"Noch einmal ansehen"}).waitFor({state:"hidden"});
+        await snap("erklaerung"+i);
+        await page.emulateMedia({reducedMotion:"no-preference"});
+      }
     }
     await attempt(frame,s.answer);
     if(s.self) await selfCheck(frame);
     const result=frame.locator(".workpad:visible .result:visible");
     await result.waitFor();
     assert.match(await result.innerText(),/gezeigt|Selbst geprüft/);
+    await bounds();
     if(i===steps.length-1) await snap("beleg");
     else await proceed(frame);
   }

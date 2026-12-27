@@ -9,7 +9,9 @@
     "m07f06": "src/m07f06/tour.js · Falsches Beispiel, Reihenfolge, Korrektur und freier Weg mit Selbstprüfung. Acht Ansichten und strikte Prüfung.",
     "m07f07": "src/m07f07/tour.js · Freier Beleg mit Selbstkontrolle, Gegenbeispiel zur geraden Summe, −96 und −97. Acht Ansichten und strikte Prüfung.",
     "m07f08": "src/m07f08/tour.js · Positives und negatives Gegenbeispiel, allgemeiner Fünferbeweis, Rest zwei und Übergang zur Waage. Acht Ansichten und strikte Prüfung.",
-    "review-7F": "tools/math/playlist-tour.js 7F · Desktop und Mobil, alle acht Wechsel und Rückkehr. Termaufbau 02–03, Verteilung 04–05, Rollen 05, Begründung 06, Übertragung 07–08. Fünf Heftaufgaben mit Wegen, Quadrat als Vorgriff auf 8B. Späterer Beweis 6k auch für negative k, Druck ohne Lösungen. Keine Lernerhebung."
+    "review-7F": "tools/math/playlist-tour.js 7F · Desktop und Mobil, alle acht Wechsel und Rückkehr. Termaufbau 02–03, Verteilung 04–05, Rollen 05, Begründung 06, Übertragung 07–08. Fünf Heftaufgaben mit Wegen, Quadrat als Vorgriff auf 8B. Späterer Beweis 6k auch für negative k, Druck ohne Lösungen. Keine Lernerhebung.",
+    "mv01": "src/mv01/tour.js · Vier statt vierzig, 40+2, Rest 144 und 46 Kisten mit neuer Hilfe. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V1": "tools/math/playlist-tour.js V1 · Desktop und Mobil, Rückkehr und Begleitblatt. Sieben Aufgaben zu Stellenwert und Rechengesetzen. Die Zerlegung in Zehner begründet den schriftlichen Quotienten."
   },
   "resume": null
 }
