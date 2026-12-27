@@ -63,19 +63,23 @@ function interval({ctx,p,m}){
   locate(ctx,p,t,[-1+k,2-u]);
   if((!k||k===1)&&(!u||u===1))label(ctx,["Gerade","Strahl ab A","Strecke AB"][u===1?2:k===1?1:0],540,272,{size:29,color:p.other});
 }
-function sample({ctx,p,m}){
-  const bad=m.t>=26;
+function sample({ctx,p,m,index}){
+  const fixed=index===5,bad=index===4;
   const row=bad?[3,4,7]:[3,4,8];
-  arrayMath(ctx,p,[col(A),"+ t ·",col(u),"=",col(row,{ink:p.mark})],380,80,{size:39});
-  for(const [i,s] of ["2t = 3","1 + 2t = 4","2 + 4t = "+row[2]].entries()){
+  const direction=fixed?[2,0,4]:u;
+  arrayMath(ctx,p,[col(A),"+ t ·",col(direction),"=",col(row,{ink:p.mark})],380,80,{size:39});
+  for(const [i,s] of ["2t = 3",fixed?"1 + 0t = 4":"1 + 2t = 4","2 + 4t = "+row[2]].entries()){
     const k=m.range(4+7*i,7+7*i);
     const x=139+238*i;
     group(ctx,{opacity:k},()=>{
       label(ctx,s,x,218,{size:27,color:p.ink});
-      label(ctx,bad&&i===2?"t = 1,25":"t = 1,5",x,289,{size:33,color:bad&&i===2?p.mark:p.other,face:"Fraunces"});
+      const conflict=bad&&i===2||fixed&&i===1;
+      const text=fixed&&i===1?"1 ≠ 4":bad&&i===2?"t = 1,25":"t = 1,5";
+      label(ctx,text,x,289,{size:33,color:conflict?p.mark:p.other,face:"Fraunces"});
     });
   }
-  if(m.t>21)label(ctx,bad?"Kein gemeinsames t":"Auf der Geraden, außerhalb der Strecke",380,358,{size:28,color:p.ink});
+  if(fixed)label(ctx,"Auf dieser Geraden ist y immer 1",380,358,{size:28,color:p.ink});
+  else if(m.t>21)label(ctx,bad?"Kein gemeinsames t":"Auf der Geraden, außerhalb der Strecke",380,358,{size:28,color:p.ink});
 }
 function newUnits({ctx,p,m}){
   const t=m.at(track([0,0],[9,1,linear],[14,1],[20,.5],[24,.5],[31,0,linear]));
@@ -97,7 +101,7 @@ sequence([
   ]},
   {paper:"linen",paint:form,lines:[
     [29,"In Metern sei A = (0 | 1 | 2) und B = (2 | 3 | 6). Der ganze Schritt ist Ziel minus Start.","u = B − A"],
-    [36,"Zwei Meter in x, zwei in y und vier nach oben. Der Vektor ist ungleich null, denn A und B sind verschieden."],
+    [36,"Zwei in x, zwei in y, vier nach oben. A ≠ B, also ist u ≠ 0."],
     [40,"Für einen Anteil t multiplizieren wir den ganzen Schritt mit t. Den neuen Ort erhalten wir erst durch Addition zum Start.","X(t) = A + t·u"],
     [50,"Der Ortsvektor von A ist der Stützvektor. Der Schritt u heißt Richtungsvektor. In jeder Zeile wirkt derselbe Parameter t."],
     [57,"Nun kann t jede reelle Zahl annehmen. Jeder Wert beschreibt einen Ort auf der Geraden und jeder Ort darauf gehört zu einem einzigen t.","g(t) = A + t·u"]
@@ -113,8 +117,8 @@ sequence([
   {paper:"tide",paint:interval,lines:[
     [121,"Wir schließen alle negativen t aus. Vom ganzen Weg bleibt der Strahl mit Anfangspunkt A.","t ≥ 0"],
     [130,"Nun fallen auch alle Werte über eins weg. Die Strecke reicht von A bis B und enthält beide Endpunkte.","0 ≤ t ≤ 1"],
-    [140,"Jeder Zwischenwert trifft einen Zwischenort. Beim hier gewählten Schritt B − A ist t auf der Strecke genau der zurückgelegte Anteil.","X(t) = (1 − t)·A + t·B"],
-    [147,"Der Anteil ist kein Abstand in Metern. Die Länge von A bis X(t) ist der Betrag des Faktors mal der Länge des Richtungsvektors.","|X(t) − A| = |t| · |u|"]
+    [140,"Mit dem Schritt B − A gibt t auf der Strecke an, welchen Anteil des Weges wir zurückgelegt haben.","X(t) = (1 − t)·A + t·B"],
+    [147,"Für den Abstand in Metern multipliziere den Betrag von t mit der Länge des Richtungsvektors.","|X(t) − A| = |t| · |u|"]
   ]},
   {paper:"linen",paint:sample,lines:[
     [154,"Drehen wir die Frage um. Liegt P(3 | 4 | 8) auf der Geraden? Wir setzen den gesuchten Punkt rechts ein."],
@@ -122,7 +126,7 @@ sequence([
     [166,"Auch die zweite Zeile verlangt dieselbe Zahl. Jetzt fehlt die Höhe."],
     [173,"Die dritte Zeile passt ebenfalls. P liegt auf der Geraden. Weil t größer als eins ist, liegt P hinter dem Ende der Strecke."],
     [180,"Jetzt senken wir P um einen Meter. Die ersten zwei Zeilen bleiben gleich, die dritte verlangt 1,25. Kein t erfüllt alle drei Gleichungen."],
-    [188,"Bei einer Null im Richtungsvektor bleibt die entsprechende Koordinate fest. Prüfe dann, ob sie passt. Eine Division durch null ist ausgeschlossen."]
+    [188,"Andere Gerade. Die Null im Schritt hält y bei 1. Für P ist y = 4. Prüfe direkt, ohne durch null zu teilen."]
   ]},
   {paper:"meadow",paint:newUnits,lines:[
     [195,"Wir legen zwei Maßstäbe an dieselbe Strecke. Unten gehen wir doppelt so große Schritte. Beide Markierungen stehen für denselben Ort."],
