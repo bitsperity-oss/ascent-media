@@ -1,0 +1,32 @@
+{
+  "name": "m12j04",
+  "title": {
+    "de": "Nur am warmen Rand"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.9,
+  "summary": {
+    "de": "Am Sonnenrand keimen 18 von 20 Samen. Entlarve die Verzerrung, finde ein Gegenbeispiel und plane eine Auswahl mit gleicher Chance für alle Plätze."
+  },
+  "description": {
+    "de": "Eine Probe nur aus der Sonne kann den Anteil im ganzen Beet verfehlen. Prüfe an hundert festen Plätzen, welche Auswahlchancen die Verdoppelung verändert und wie eine proportional geschichtete Zufallsauswahl funktioniert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
