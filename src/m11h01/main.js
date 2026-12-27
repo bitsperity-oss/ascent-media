@@ -60,13 +60,13 @@ sequence([
   {paper:"night",paint:branch,lines:[
     [13,"Wir öffnen alle Möglichkeiten. Platz eins bleibt ein Korn oder trägt einen Keimling. Die drei Fragezeichen warten noch."],
     [20,"Auch am zweiten Platz gibt es zwei Ausgänge. Jeder bisherige Fall teilt sich in zwei.","2 · 2 = 4"],
-    [27,"Der dritte Platz verdoppelt die Zahl der Muster erneut. In manchen Reihen liegen gleich viele grüne Spitzen an verschiedenen Stellen.","4 · 2 = 8"],
+    [27,"Der dritte Platz verdoppelt die Zahl der Muster. Gleich viele grüne Spitzen können verschieden liegen.","4 · 2 = 8"],
     [34,"Mit dem letzten Platz sind alle Muster vollständig. Jedes steht für eine mögliche Geschichte desselben Beets.","8 · 2 = 16"]
   ]},
   {paper:"linen",paint:gather,lines:[
     [41,"Jetzt wandert jedes Muster in die Spalte seiner Keimzahl. Kein Platz im Kasten wechselt dabei seine Nummer."],
     [49,"Links bleibt ein einziges Beet ohne Keimling. Rechts gibt es genau eines mit vier Keimlingen.","1 + 4 + 6 + 4 + 1 = 16"],
     [55,"Sechs verschiedene Beete zeigen genau zwei grüne Spitzen. Schau auf die wechselnden Paare in der Mitte."],
-    [62,"Sind alle sechzehn Muster gleich wahrscheinlich, dann beträgt die Chance auf genau zwei Keimlinge sechs Sechzehntel. Wann dürfen wir das annehmen?","P(X = 2) = 6/16 = 3/8"]
+    [62,"Bei gleichen Chancen für alle Muster entfallen 6 von 16 auf zwei Keimlinge. Wann sind die Chancen gleich?","P(X = 2) = 6/16 = 3/8"]
   ]}
 ],{cover:56});
