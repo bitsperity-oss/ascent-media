@@ -1,0 +1,33 @@
+{
+  "name": "m12g02",
+  "title": {
+    "de": "Wie viel zeigt nach v?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Dot Product"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.45,
+  "summary": {
+    "de": "Was bleibt von einem Pfeil in Richtung eines anderen? Verfolge seinen Lotfuß über die Null und leite die Koordinatenformel des Skalarprodukts her."
+  },
+  "description": {
+    "de": "Die Projektion bekommt ein Vorzeichen. Zwei Anwendungen des Satzes von Pythagoras verbinden das Bild mit der Summe der Koordinatenprodukte. Ein dreidimensionales Beispiel unterscheidet Skalarprodukt, gerichtete Länge und Projektionsvektor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
