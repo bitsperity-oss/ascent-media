@@ -40,11 +40,11 @@ function lake({ctx,p,m}){
   });
 }
 sequence([{paint:lake,paper:"night",lines:[
-  [0,"Wieder liegen zwei Lichter einander genau gegenüber. Zwischen den Sichtlinien vom Boot bleibt der rechte Winkel."],
+  [0,"Die Lichter liegen sich im Kreis genau gegenüber. Der Blickwinkel bleibt bei 90°."],
   [5,"Die Lichter rücken zusammen. Die Sehne zwischen ihnen rückt vom Mittelpunkt weg."],
   [12,"Die Lichter stehen still. Das Boot gleitet weiter, die Sichtlinien werden länger und kürzer."],
   [19,"Fünfzig Grad. Die goldene Spur am Ufer zeigt den Bogen zwischen den Lichtern, auf dem das Boot gerade nicht liegt."],
   [27,"Auch nah am ersten Licht bleiben es fünfzig Grad. Was geschieht direkt am Anleger?"],
-  [35,"Jetzt fallen Boot und Licht A zusammen. Die Richtung zu A fehlt. An dieser Stelle gibt es keinen Blickwinkel."],
+  [35,"Boot und A fallen zusammen. Ohne Richtung zu A fehlt der Winkel."],
   [39,"Gleich dahinter öffnet sich der Blick. Jetzt liegt der große Bogen dem Boot gegenüber."],
   [46,"Hundertdreißig Grad. Dieselben Lichter, dieselbe Sehne. Auf der anderen Seite bleibt ein anderer Winkel fest."]]}],{cover:20});
