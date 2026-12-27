@@ -1,0 +1,33 @@
+{
+  "name": "m09a04",
+  "title": {
+    "de": "Der Fußpunkt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Eine Vierteldrehung macht zwei ähnliche Dreiecke vergleichbar. Die Höhe wechselt dabei ihre Rolle und taucht im selben Verhältnis zweimal auf."
+  },
+  "description": {
+    "de": "Der Fußpunkt teilt die Hypotenuse in p und q. Wir legen die beiden Teildreiecke in dieselbe Richtung, ordnen ihre Katheten zu und erhalten h² = pq. Ein Flächenbild und eine Zahlenprobe erklären den Höhen- und den Kathetensatz im Zusammenhang."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
