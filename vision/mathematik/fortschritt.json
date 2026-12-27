@@ -731,7 +731,9 @@
     "m13l03": "src/m13l03/tour.js · Quader, Schicht, Kehrwert, Teilung der ganzen Skala und eigene Marke mit Touch oder Tastatur sowie 40 ml durch Rundung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13l04": "src/m13l04/tour.js · Vorrat in Scheitelform, beide Wurzeln inklusive √8/2, Ratenvorzeichen und Trennung der zweiten Lösung vom wirklichen Bestand geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13l05": "src/m13l05/tour.js · Spitzen beider Fälle, erwarteter Höchststand, gleiches Risiko bei veränderten Verlustmengen und reine Berührung bei 13 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13l06": "src/m13l06/tour.js · Flächen und Überlauf im Ursprungsfall, Erklärung zur falschen Endbilanz und unabhängige Probe mit Nettoänderung null in beiden Hilfepfaden geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13l06": "src/m13l06/tour.js · Flächen und Überlauf im Ursprungsfall, Erklärung zur falschen Endbilanz und unabhängige Probe mit Nettoänderung null in beiden Hilfepfaden geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13l07": "src/m13l07/tour.js · Familie und Extremalbeweis auf zwei Wegen, Raster, Doppellupe für 8 ml Verlust und 4 ml Reserve, Toleranz, alternatives Bodenmaß und Gutachten bis zur Rückkehr des Tropfens geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13L": "tools/math/playlist-tour.js 13L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vorrat, äußere Rate, Maximum und Überlauf in 7 Werken, beide Wetterszenarien, begründete Dimensionierung und vier Papieraufgaben einschließlich Bauabweichung geprüft."
   },
   "resume": null
 }

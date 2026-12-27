@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13L":[
+    ["Ein rechteckiger Speicher ist innen 50 cm lang, 20 cm breit und 16 cm hoch. Zeichne einen Maßstab, trage 7,5 l ein und berechne den Zusatzraum bei einer Erhöhung der Wände um 4 cm. Erläutere, was bei einer Kegelform scheitert.",
+     "Die Grundfläche ist 1 000 cm². Ein Liter bildet eine 1 cm hohe Schicht. Die Marke steht bei 7,5 cm. 4 cm bringen 4 l zusätzlichen Raum. Beim Kegel wächst die Querschnittsfläche mit der Höhe über der Spitze. Die Literstriche hätten dort ungleiche Abstände.",["7L","9L"]],
+    ["Ein 10-l-Speicher beginnt mit 2,5 l. Sechs Minuten lang gilt q(t) = 4 − t in l/min vor freiem Überlauf. Skizziere die theoretische und die wirkliche Bestandskurve. Wann wird der Rand erreicht? Wie viel läuft über, wie viel bleibt?",
+     "W(t) = 2,5 + 4t − t²/2. Aus W(t) = 10 folgt (t − 4)² = 1. Erster Kontakt bei Minute 3. W(4) = 10,5. Bis Minute 3 gilt B = W, dann B = 10 bis Minute 4, danach B = W − 0,5. Der Überlauf beträgt 0,5 l, am Ende bleiben 8 l. Bei der zweiten Wurzel t = 5 ist nur W wieder 10.",["11L","12L"]],
+    ["Zwei gleich wahrscheinliche Regengüsse liefern ohne Rand Spitzen von 8 l und 12 l. Das Becken fasst 10 l und ist anfangs nicht voll. Vor der jeweiligen Spitze steigt der Bestand, danach fällt er ohne weitere Zuflüsse. Berechne die mittlere Spitze, das Risiko positiven Überlaufs und dessen erwartete Menge. Welche Information ginge beim Rechnen nur mit dem Mittel verloren?",
+     "Die gedachte Spitze hat Mittelwert 10 l. Die Überläufe der beiden Fälle sind 0 und 2 l. Also beträgt das Risiko 1/2, die erwartete Menge 1 l. Die mittlere Spitze selbst erreicht nur den Rand. Eine sichere Spitze von 10 l hätte denselben Mittelwert, aber Risiko und erwartete Überlaufmenge null.",["10H","12L"]],
+    ["Eine Wanne mit 800 cm² Boden startet mit 2 l. Für 0 ≤ t ≤ 5 min gilt q(t) = a − t in l/min mit einem festen a zwischen 3 und 3,5. Bestimme die minimale Innenhöhe ohne Verlust bei einem Raster von 0,1 cm. Die Bauhöhe kann um 0,2 cm unterschritten werden. Welche Nennhöhe genügt dann?",
+     "Die gedachte Spitze 2 + a²/2 wächst mit a. Bei 3,5 sind es 8,125 l, also 8 125/800 = 10,15625 cm. Ohne Toleranz genügen 10,2 cm. Mit Toleranz muss die Nennhöhe mindestens 10,35625 cm betragen, auf dem Raster also 10,4 cm. Eine Wahrscheinlichkeit für die einzelnen a folgt aus dem Intervall allein nicht.",["12L","13K"]]
+  ],
   "13K":[
     ["Eine Wetterstation meldet für 7, 8 und 9 Uhr 12,0 °C, 12,2 °C und 12,4 °C. Skizziere die Punkte von Hand einmal mit einer Achse von 0 bis 15 und einmal von 11,9 bis 12,5 °C. Beide Zeichenfelder sind gleich hoch. Vergleiche die dargestellten Anstiege und ergänze drei nötige Angaben zur Herkunft.",
      "In beiden Fällen steigt die Anzeige um 0,4 °C. Die Anteile an der Zeichenhöhe sind 0,4/15 und 0,4/0,6. Im Ausschnitt ist der Anstieg 25-mal so lang. Nenne etwa Station und Messhöhe, Datum und Zeitzone, Sensor und Rundungsverfahren. Eine Verbindungslinie wäre bereits ein Modell.",["7J","12J"]],

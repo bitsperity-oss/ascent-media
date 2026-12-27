@@ -1,0 +1,32 @@
+{
+  "name": "m13l07",
+  "title": {
+    "de": "Ein Entwurf für das Tal"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 8.566666666666666,
+  "summary": {
+    "de": "Wie hoch muss das Becken für jeden erlaubten Zufluss sein? Verteidige einen Entwurf bis auf den letzten Milliliter und prüfe seine Grenzen."
+  },
+  "description": {
+    "de": "Aus Rate, Anfangsbestand und Grundfläche entsteht ein Entwurf. Nutze Integrale, Extremwerte und einen Beweis für alle Parameter. Vergleiche zwei fast identische Wandhöhen und begründe, was dein Modell garantieren kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
