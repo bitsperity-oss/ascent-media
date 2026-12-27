@@ -1,0 +1,33 @@
+{
+  "name": "m12g07",
+  "title": {
+    "de": "Drei Aufhängepunkte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Cross Product"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 5.366666666666666,
+  "summary": {
+    "de": "Zwischen drei Pfosten am See soll ein dreieckiges Segel hängen. Reicht die im Grundriss gemessene Fläche für den Stoff?"
+  },
+  "description": {
+    "de": "Erstelle eine Flächenrechnung aus drei räumlichen Ankern. Vergleiche Kreuzprodukt und rechtwinklige Seiten, kürze die Quadratwurzel und prüfe eine Materialschätzung. Das Modell trennt die ebene Segelfläche von ihrem waagerechten Schatten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
