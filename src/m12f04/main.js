@@ -63,7 +63,7 @@ const second=integral(1,5,"cos u","u");
 sequence([
   {paint:translate,paper:"tide",lines:[
     [0,"Oben siehst du einen engen Ausschnitt von cos(4x + 1) zwischen null und eins. Unten liegt eine Kopie. Alle Winkel sind im Bogenmaß."],
-    [8,"Unten ändern wir die waagerechte Koordinate zu u gleich vier x plus eins. Die Höhen bleiben dieselben. Die Welle wird breiter und rückt nach rechts."],
+    [8,"Unten nehmen wir u = 4x + 1 als waagerechte Koordinate. Die Höhen bleiben. Die Welle wird breiter und rückt nach rechts."],
     [16,"Wandere mit der Marke durch beide Bilder. Über zusammengehörigen Stellen liest du dieselbe Höhe ab. Oben heißt sie cos(4x + 1), unten cos u."],
     [24,"Beide Achsen haben denselben Maßstab. Das ganze Stück und jedes einzelne Teilstück sind unten viermal so breit."]
   ]},
@@ -86,32 +86,32 @@ sequence([
   ]},
   {paint:print([[0,[first]],[7,["=",a,second]],[14,["=",a,evaluateAt(1,5,"sin u"),"=",a,parens("sin 5 − sin 1")]]]),paper:"tide",lines:[
     [102,"Oben steht die Rechnung in x. Jetzt wechseln wir gleichzeitig den Ausdruck, die Breite und beide Grenzen."],
-    [109,"Auf der neuen Achse bleibt der gewöhnliche Kosinus von eins bis fünf. Ein Viertel vor dem Integral gleicht die vierfache Breite aus."],
+    [109,"Jetzt integrieren wir den Kosinus von eins bis fünf. Ein Viertel davor gleicht die vierfache Breite aus."],
     [116,"Eine Stammfunktion zum Kosinus ist der Sinus. Setze fünf und eins ein. Die Argumente bleiben im Bogenmaß."],
-    [124,"Eine häufige Falle sind die alten Grenzen null und eins neben dem neuen Buchstaben u. Dann würdest du ein ganz anderes Stück der Welle auswerten."]
+    [124,"Achte auf die Grenzen. Mit der neuen Variablen u und den alten Grenzen 0 und 1 würdest du ein anderes Stück der Welle erfassen."]
   ]},
   {paint:row([[0,["F(x) =",a,"sin(4x + 1)"]],[7,["F′(x) =",a,"cos(4x + 1) · 4"]],
     [14,"F′(x) = cos(4x + 1)"]]),paper:"linen",lines:[
-    [132,"Prüfe den Faktor unabhängig davon am ursprünglichen Ausdruck. Eine mögliche Stammfunktion ist ein Viertel mal Sinus von vier x plus eins."],
+    [132,"Prüfe den Faktor durch Ableiten. Eine Stammfunktion im ursprünglichen x ist ein Viertel mal sin(4x + 1)."],
     [139,"Die Kettenregel liefert außen den Kosinus und innen die Vier. Der feste Faktor bleibt stehen."],
     [146,"Das Viertel und die innere Vier heben einander auf. Ohne das Viertel hättest du das Vierfache der geforderten Ableitung."]
   ]},
   {paint:row([[0,"u = kx + c,     k ≠ 0"],[7,"H′(u) = h(u)"],[14,["F(x) =",b,"H(kx + c)"]],
     [21,["F′(x) =",b,"h(kx + c) · k = h(kx + c)"]]]),paper:"meadow",lines:[
-    [153,"Allgemein sei k eine feste Zahl ungleich null. Bei k gleich null wäre der innere Ausdruck konstant. Diesen Fall integrierst du wie jede konstante Höhe."],
+    [153,"Sei k fest und ungleich null. Bei k = 0 wäre der innere Ausdruck konstant. Dann genügt Höhe mal Breite."],
     [160,"Sei h auf dem betrachteten u-Intervall stetig, H eine Stammfunktion von h."],
     [167,"Setze den linearen Ausdruck in H ein und teile durch k. Das liefert eine Stammfunktion in der ursprünglichen Variablen."],
     [174,"Denn beim Ableiten entsteht der Faktor k wieder. Diese Begründung gilt auch für eine fallende neue Koordinate."]
   ]},
   {paint:({ctx,p,m})=>back(ctx,p,{at:m.range(0,14,linear),caption:"u = 3 − 2x"}),paper:"tide",lines:[
-    [181,"Nimm u gleich drei minus zweimal x und die Höhe h(u) gleich u. Wenn x von null bis eins läuft, startet u bei drei und endet bei eins."],
+    [181,"Setze u = 3 − 2x und h(u) = u. Während x von null bis eins läuft, sinkt u von drei auf eins."],
     [188,"Die Marke läuft unten rückwärts. Die geometrische Breite ist positiv. Der gerichtete Schritt Delta u hat das entgegengesetzte Vorzeichen."]
   ]},
   {paint:print([[0,[integral(0,1,"(3 − 2x)"),"= −",frac(1,2),integral(3,1,"u","u")]],
     [7,["=",frac(1,2),integral(1,3,"u","u"),"=",frac(1,2),"· 4 = 2"]],
     [14,[integral("a","b","h(kx + c)"),"=",b,integral("ka + c","kb + c","h(u)","u")]]]),paper:"linen",lines:[
     [196,"Der Faktor ist minus ein Halb. Die Grenzen bleiben in der Reihenfolge der Bewegung, von drei nach eins."],
-    [203,"Erst wenn du die Grenzen tauschst, entsteht ein zweites Minus. Das Ergebnis zwei stimmt mit der mittleren Höhe der ursprünglichen Geraden über der Breite eins überein."],
-    [211,"Bei jeder linearen Substitution gehören drei Änderungen zusammen. Übersetze den Ausdruck, die gerichtete Breite und beide Grenzen."]
+    [203,"Erst das Tauschen der Grenzen liefert das zweite Minus. Das Ergebnis 2 passt zur mittleren Höhe 2 bei Breite 1."],
+    [211,"Bei einer linearen Substitution ändern sich Ausdruck, gerichtete Breite und beide Grenzen gemeinsam."]
   ]}
 ],{cover:20});
