@@ -1,0 +1,33 @@
+{
+  "name": "m12b07",
+  "title": {
+    "de": "Drei Schichten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 5.55,
+  "summary": {
+    "de": "Leite ein Produkt mit Sinus und einen Kehrwert ab. Markiere in deiner Lösung die Faktoren, die aus den inneren Ableitungen stammen."
+  },
+  "description": {
+    "de": "Baue zwei Ableitungen aus Zwischenschritten auf. Im zweiten Term muss der Nenner überall von null verschieden bleiben. In einer abschließenden Markierung trennst du gleiche Zeichen mit verschiedenen Aufgaben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
