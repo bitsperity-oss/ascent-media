@@ -1,0 +1,32 @@
+{
+  "name": "m11i03",
+  "title": {
+    "de": "Warum die Breite langsamer wächst"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.1,
+  "summary": {
+    "de": "Viermal so viele Samen, nur die doppelte Standardabweichung. Wo bleibt der Rest?"
+  },
+  "description": {
+    "de": "Zerlege die Trefferzahl in einzelne Anzeigen. Aus gewichteten Abweichungsquadraten entsteht die Varianz. Eine Multiplikationstafel zeigt, welche gemischten Produkte sich im Mittel aufheben und warum dafür Unabhängigkeit genügt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
