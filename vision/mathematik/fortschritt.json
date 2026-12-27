@@ -507,7 +507,8 @@
     "m11j01": "src/m11j01/main.js · Schnitte über echte Raumkoordinaten, Flächenerhalt beim Teilen und Endansicht längs (1 | −1 | 1) geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11j02": "src/m11j02/main.js · Tausch, Faktor und Addition samt Umkehrung, zusätzlicher Punkt bei Faktor null, rotierende Ebene und Rückwärtseinsetzen. Exakte Rechtecksysteme mit freien Spalten und Widersprüchen getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m11j03": "src/m11j03/tour.js · Zwei Wege mit Tausch oder Bruch, Faktor null, identische Quell- und Zielzeile, Rücknahme, Wiederholung, eigene Stufenform und eindeutige Probe geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m11j04": "src/m11j04/tour.js · Widerspruch durch Subtraktion und Skalierung, falsche Streichregel, Kantenansicht und Variante mit echter Nullzeile geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11j04": "src/m11j04/tour.js · Widerspruch durch Subtraktion und Skalierung, falsche Streichregel, Kantenansicht und Variante mit echter Nullzeile geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11j05": "src/m11j05/main.js · Pivotargument, eine freie Spalte und echte Raumgerade, Rangvergleich bei geänderter rechter Seite und konsistente Parameteranzeige geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
