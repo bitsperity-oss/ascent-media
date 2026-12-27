@@ -685,7 +685,8 @@
     "m13f09": "src/m13f09/tour.js · Exakte Untergrenze und Nachbarprobe 61/62, Zusatzbedarf zu 16 und Gegenrechnung bei 99 % geprüft. Zeitbudget und Kopien per Kriterien beurteilt. Acht Ascent-Ansichten, strict bestanden.",
     "review-13F": "tools/math/playlist-tour.js 13F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier eigene Aufgaben mit Lösungen, Rückgriff auf die Halbierung der Breite und zwei sichtbare NIST-Quellen auch im Druck. Prognose, Konfidenz und tatsächliche Wilson-Überdeckung getrennt.",
     "m13g01": "src/m13g01/tour.js · Erst bei passendem Testplan wird die tatsächliche Zählung sichtbar, auch in der Bildbeschreibung. 27 von 30 und die Grenze 28 im zweiten Schritt beurteilt. Acht Ascent-Ansichten, strict bestanden.",
-    "m13g02": "src/m13g02/main.js · Für dieselben Zufallszahlen 23 und 28, Schwellen ab 27, 28, 29 und 30 sowie tatsächliches Risiko und beobachteten p-Wert getrennt geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13g02": "src/m13g02/main.js · Für dieselben Zufallszahlen 23 und 28, Schwellen ab 27, 28, 29 und 30 sowie tatsächliches Risiko und beobachteten p-Wert getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13g03": "src/m13g03/tour.js · 20 und 14 als unpassende Grenzen getestet. 15 per Pfeiltaste gesetzt, 16 per Wischgeste gewählt. 2,07 %, 5,77 % und p-Wert 0,59 % auseinandergehalten. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

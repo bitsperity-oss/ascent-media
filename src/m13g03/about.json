@@ -1,0 +1,32 @@
+{
+  "name": "m13g03",
+  "title": {
+    "de": "Sechzehnmal Kopf"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 5.3,
+  "summary": {
+    "de": "Finde im Histogramm die erste zulässige Kopfzahl. Vergleiche die Nachbargrenze und entscheide dann über zwanzig Münzwürfe."
+  },
+  "description": {
+    "de": "Konstruiere den rechtsseitigen Verwerfungsbereich zum Niveau von fünf Prozent. Prüfe, welche Grenze das Risiko begrenzt, und lasse die Regel über eine gezählte Folge entscheiden. Ermittle den p-Wert getrennt vom tatsächlichen Risiko."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

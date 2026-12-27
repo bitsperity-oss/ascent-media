@@ -1,0 +1,30 @@
+import { attempt,proceed,worksheet } from "../../tools/math/worksheet.js";
+import { dial } from "../../tools/math/scale.js";
+import { drag } from "../../tools/math/drag.js";
+export default async function(ctx){
+  const {frame,assert,snap,bounds}=ctx;
+  const x=k=>83+(k+.5)*617/21;
+  const result=frame.locator(".result:visible");
+  const slider=frame.getByRole("slider",{name:"Verwerfen ab r"});
+  await attempt(frame,{actual:5,before:6,direction:"single"});
+  assert.match(await result.innerText(),/dazunehmen/);
+  await drag(ctx,[x(20),334],[x(14),334]);
+  assert.equal(await slider.inputValue(),"14");
+  await attempt(frame,{actual:"5,77",before:10,direction:"middle"});
+  assert.match(await result.innerText(),/zu groß/);
+  await slider.press("ArrowRight");
+  await attempt(frame,{actual:"21700*100/1048576",before:"5,77",direction:"more"});
+  assert.match(await result.innerText(),/gezeigt/);
+  await frame.locator(".illustration").scrollIntoViewIfNeeded();
+  await bounds();await snap("grenze");await proceed(frame);
+  await worksheet(ctx,[{mistake:{x:4,verdict:"certain"},answer:{x:16,verdict:"reject"}}]);
+  await proceed(frame);
+  const mark="Ab dieser Kopfzahl zählen";
+  await dial(frame,mark,15);
+  await attempt(frame,{tail:"2,07",why:"alpha"});
+  assert.match(await result.innerText(),/beobachteten/);
+  await drag(ctx,[x(15),334],[x(16),334]);
+  await attempt(frame,{tail:"0,59",why:"less"});
+  assert.match(await result.innerText(),/gezeigt/);
+  await bounds();await snap("pwert");
+}
