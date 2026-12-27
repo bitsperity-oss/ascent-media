@@ -1,0 +1,32 @@
+{
+  "name": "m07b02",
+  "title": {
+    "de": "Eine Eins aus Glas"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Teile einen Liter in Drittel und Viertel. Finde eine Einteilung, mit der sich beide Mengen direkt vergleichen lassen."
+  },
+  "description": {
+    "de": "Eine feste Litermarke verbindet Messglas, Bruchstreifen und Zahlengerade. Verfolge, wie sich Zähler und Nenner beim Erweitern verändern. Zum Schluss geht die Skala über den ersten ganzen Liter hinaus."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
