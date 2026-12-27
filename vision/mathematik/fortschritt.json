@@ -213,7 +213,8 @@
     "m08k03": "src/m08k03/tour.js · Fünf Außenpunkte, D(5|3) und beide Schnittendpunkte durch Eingabe sowie Zeigen geprüft. Falsche Pfähle trotz richtiger Summen erkannt. Acht Ascent-Ansichten, strict bestanden.",
     "m08k04": "src/m08k04/main.js · Kanten- und Längentreue durch die Faltung, Zylindermaße unabhängig von der Auflösung, Netz und Schichtstapel. Kreisformel als Vorgriff ausgewiesen. Acht Ascent-Ansichten, strict bestanden.",
     "m08k05": "src/m08k05/tour.js · G, M, O und V für beide Körper mit Netzhilfe nach einem Versuch. Prüfung erkennt π und pi, äquivalente Terme sowie verfrühte Rundung. Acht Ascent-Ansichten, strict bestanden.",
-    "m08k06": "src/m08k06/tour.js · k² und k³ symbolisch, unabhängige Reihenfolgen im Beweis, frei geschriebene Alternative und Gegenprobe mit k = ½. Acht Ascent-Ansichten, strict bestanden."
+    "m08k06": "src/m08k06/tour.js · k² und k³ symbolisch, unabhängige Reihenfolgen im Beweis, frei geschriebene Alternative und Gegenprobe mit k = ½. Acht Ascent-Ansichten, strict bestanden.",
+    "m08k07": "src/m08k07/tour.js · Falsches und richtiges Modell mit je acht Steinen gebaut. Form, Fläche, Volumen und Begründung separat geprüft. Innenflächenzählung im Modell getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

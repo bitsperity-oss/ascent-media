@@ -1,0 +1,32 @@
+{
+  "name": "m08k07",
+  "title": {
+    "de": "Das große Modell"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 1.6666666666666667,
+  "summary": {
+    "de": "Baue zu einem kleinen Würfel ein doppelt so hohes, breites und tiefes Modell. Wie viele kleine Würfel passen hinein?"
+  },
+  "description": {
+    "de": "Auf dem Bauplan trägst du Stapelhöhen ein. Daneben siehst du das räumliche Modell. Nach dem Bauen bestimmst du die Veränderung von Oberfläche und Volumen. Auch bei acht Bausteinen muss die Form stimmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
