@@ -1,0 +1,32 @@
+{
+  "name": "m13g01",
+  "title": {
+    "de": "Das Versprechen der Gärtnerei"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.433333333333333,
+  "summary": {
+    "de": "30 Samen liegen bereit. Sage vor der Aussaat, was gegen die Nullhypothese sprechen würde. Erst dann öffnet sich die Versuchsnotiz."
+  },
+  "description": {
+    "de": "Eine Gärtnerei möchte für eine neue Sorte eine Keimchance von über 80 Prozent belegen. Ordne den Grenzwert zu, wähle die Testrichtung und wende eine vorher vereinbarte Entscheidungsregel auf das verdeckte Ergebnis an."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
