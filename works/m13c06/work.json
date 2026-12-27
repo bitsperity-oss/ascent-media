@@ -1,0 +1,32 @@
+{
+  "name": "m13c06",
+  "title": {
+    "de": "Die verbleibende Lücke"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Differential Equations"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.45,
+  "summary": {
+    "de": "Besteht die vorgeschlagene Kurve die Anfangs- und die Ableitungsprobe? Untersuche das Vorzeichen der Lücke."
+  },
+  "description": {
+    "de": "Vergleiche eine Ableitung mit der vorgegebenen rechten Seite und entscheide, ob ein Gleichgewicht in endlicher Zeit erreicht wird. In der zweiten Probe startet der Bestand oberhalb des Ziels."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

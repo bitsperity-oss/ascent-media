@@ -654,7 +654,8 @@
     "m13c02": "src/m13c02/main.js · Anfangswert, Einheiten, Halbtagsschritt, Verfeinerung bis 256 Schritte und Eindeutigkeit geprüft. Pfeilsteigungen auch bei ungleichen Maßstäben getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m13c03": "src/m13c03/tour.js · Tagesbilanz 14,4 g, 10e^0,4, gerundeter Vorsprung und exakter Abgleich k = ln(1,2). Alternative Terme und getrennte Rechenfelder erprobt. Acht Ascent-Ansichten, strict bestanden.",
     "m13c04": "src/m13c04/main.js · Zielwert unter physischer Kapazität. Vorzeichen der Lücke, gegenläufige Ströme bei konstantem Pegel und Richtungsfeld auf beiden Seiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13c05": "src/m13c05/tour.js · Zeilen über Feld und Tasten gewählt. Pfeil steigend, waagerecht und fallend gezeichnet. Beide Gleichgewichte und Maximum per Ableitung getrennt geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13c05": "src/m13c05/tour.js · Zeilen über Feld und Tasten gewählt. Pfeil steigend, waagerecht und fallend gezeichnet. Beide Gleichgewichte und Maximum per Ableitung getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13c06": "src/m13c06/tour.js · Äquivalenz der Ableitung und Lücke als Exponentialterme, neuer Start oberhalb von 50 sowie Faktor 1/e ohne Rundung geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
