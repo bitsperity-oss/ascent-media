@@ -1,0 +1,32 @@
+{
+  "name": "m07g04",
+  "title": {
+    "de": "Drei Türen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 5.166666666666667,
+  "summary": {
+    "de": "Eine Gleichung lässt genau eine Zahl hindurch. Was passiert an den beiden anderen Türen?"
+  },
+  "description": {
+    "de": "Untersuche drei lineare Gleichungen über den rationalen Zahlen. Gib die Lösungsmengen an und prüfe jede mit einem Rechenweg. Eine leere Menge wird von der Lösung null unterschieden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
