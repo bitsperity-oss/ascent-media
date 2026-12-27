@@ -1,0 +1,32 @@
+{
+  "name": "m12k02",
+  "title": {
+    "de": "Die Fläche entscheidet"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Probability Densities"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.916666666666667,
+  "summary": {
+    "de": "Eine Zahl kann ein Treffer sein oder eine Stelle auf einem Lineal. Erkunde, warum ein einzelner Wert bei einer Dichte die Wahrscheinlichkeit null hat."
+  },
+  "description": {
+    "de": "Vom Münzwurf über Klassen unterschiedlicher Breite zur stetigen Dichte. Eine Messskala trennt Position und gerundete Anzeige. Ein berechenbares Beispiel verbindet die Prognose mit dem bestimmten Integral."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
