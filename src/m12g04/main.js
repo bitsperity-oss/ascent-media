@@ -96,7 +96,7 @@ sequence([
     [16,"Wir wollen seine Fläche und zugleich die Richtung festhalten, in die diese Seite des Tuchs zeigt. Beides passt in einen einzigen Pfeil."]
   ]},
   {paint:surface,paper:"linen",lines:[
-    [25,"Schau senkrecht auf den Rahmen. Die erste Seite hat Länge zwei. Für die Fläche multiplizieren wir sie mit der Höhe h der anderen Spitze über der Grundlinie."],
+    [25,"Blick senkrecht auf den Rahmen. Die erste Seite ist zwei Einheiten lang. Für die Fläche multiplizieren wir 2 mit der Höhe h."],
     [33,"Jetzt klappen wir das Gelenk zu. Beide Seitenlängen bleiben gleich. Die Höhe und damit auch die Fläche nehmen ab."],
     [41,"Ist α der Winkel zwischen u und v, ergibt sich die Höhe aus der Länge von v mal Sinus von α. Auch beim stumpfen Winkel bleibt diese Höhe positiv."]
   ]},
@@ -120,7 +120,7 @@ sequence([
     [115,"Wie rechnet man diesen Pfeil aus? Im rechtshändigen räumlichen Koordinatensystem bilden die y- und z-Koordinaten die erste Komponente."],
     [123,"Nimm u zwei mal v drei minus u drei mal v zwei. Für die zweite Komponente wandern die Indizes im Kreis weiter. Jetzt kommen drei und eins."],
     [131,"Für die dritte Koordinate folgen eins und zwei. Achte auf die Reihenfolge in jeder Differenz. Sie hält die Orientierung fest."],
-    [139,"Die dritte Zeile ist die gerichtete Fläche in der xy-Projektion. Die ersten beiden gehören entsprechend zu yz und zx. An den Einheitsvektoren ergibt x Kreuz y die positive z-Richtung."]
+    [139,"Die Zeilen liefern die gerichteten Flächen für yz, zx und xy. Bei den Einheitsvektoren zeigt x kreuz y in positive z-Richtung."]
   ]},
   {paint:orthogonal,paper:"tide",lines:[
     [148,"Prüfen wir zuerst das Lot. Schreibe u als a, b, c und v als p, q, r. Multipliziere den neuen Vektor skalar mit u."],
@@ -134,13 +134,13 @@ sequence([
     [25,["=",ulen,vlen,"−",square(parens("u · v")),"=",square("A")]]],31),paper:"linen",lines:[
     [181,"Jetzt die Länge. Addiere die Quadrate der drei Komponenten. Schon das erste Quadrat liefert zwei reine Quadrate und ein gemischtes Produkt."],
     [189,"Aus allen drei Klammern entstehen sechs reine Quadrate, etwa b Quadrat mal r Quadrat, und drei gemischte Terme wie minus zwei b c q r."],
-    [197,"Genau dasselbe liefert diese Differenz. Das erste Produkt enthält neun Quadrate. Beim Abziehen fallen die drei mit passenden Indizes weg. Dazu kommen die drei negativen gemischten Terme."],
-    [206,"Wir erhalten das Produkt der Längenquadrate minus das Quadrat des Skalarprodukts. Das war die Formel für A Quadrat. Da beide Längen nichtnegativ sind, stimmt auch die Länge selbst."]
+    [197,"Von den neun Quadraten im ersten Produkt fallen drei mit gleichen Indizes weg. Dazu kommen wieder drei gemischte Terme mit Minus davor."],
+    [206,"Das Produkt der Längenquadrate minus das Quadrat des Skalarprodukts ergibt A². Betrag und Flächeninhalt sind beide nichtnegativ. Also sind sie gleich."]
   ]},
   {paint:coordinates,paper:"meadow",lines:[
-    [216,"Zurück zum Rahmen. Die erste Kante zeigt zwei Einheiten in x-Richtung. Die zweite geht eine Einheit nach rechts und eine in positive y-Richtung."],
+    [216,"Am Rahmen verläuft Kante eins zwei Einheiten in x-Richtung. Kante zwei geht je eine Einheit in positive x- und y-Richtung."],
     [224,"In den ersten beiden Komponenten kommt jeweils eine Null aus der z-Zeile vor. Beide Ergebnisse sind null."],
-    [232,"In z-Richtung bleibt zwei mal eins minus null. Das Kreuzprodukt ist also null, null, zwei. Grundseite zwei mal Höhe eins ergibt genau die Länge zwei."],
+    [232,"In z-Richtung bleibt 2 · 1 − 0. Das Kreuzprodukt (0 | 0 | 2) hat den Betrag 2. Das passt zur Grundseite 2 und zur Höhe 1."],
     [240,"Werden die Seiten in Metern gemessen, steht der Betrag des Flächenvektors für zwei Quadratmeter. Ein Dreieck aus den beiden Seiten hätte die halbe Fläche."]
   ]},
   {paint:closing,paper:"linen",lines:[
