@@ -1,0 +1,32 @@
+{
+  "name": "m10b01",
+  "title": {
+    "de": "Eine Uhr aus Schatten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1.0833333333333333,
+  "summary": {
+    "de": "Ein Farbstoff verblasst im Modell alle zwei Stunden um die Hälfte. Eine vierte Aufnahme zeigt einen Wert zwischen zwei Messungen. Wann entstand das Bild?"
+  },
+  "description": {
+    "de": "Ein kurzer Film über die Frage nach der Zeit. Gefäße, Schatten und Messzahlen verbinden das Halbieren mit einer Umkehrung. Am Ende ist die Menge bekannt, die Uhr fehlt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
