@@ -635,7 +635,8 @@
     "review-12L": "tools/math/playlist-tour.js 12L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Anfangswert, Vorzeichenbilanz, Messfehler, Querschnitt und garantierte Kapazität durch sieben Werke und zwei Aufgaben im Blatt verbunden.",
     "jahr-12": "tools/math/year-tour.js 12 · 93 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Verbindung von Änderungsrate und Vorrat, zwei verschiedene Anfangsstände und Überlauf als Modellgrenze überprüft.",
     "m13a01": "src/m13a01/tour.js · Zwei Punkte mit Maus und Finger platziert, Ast per Tastatur und physischer Trefferfläche gewählt, eingeschlossene Ränder und äquivalente Wurzelvorschrift geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13a02": "src/m13a02/main.js · Talprofil, Differenz der Quadrate, Stetigkeit der Bewegung, Spiegelung im gleich skalierten Fenster, Mengenwechsel und Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13a02": "src/m13a02/main.js · Talprofil, Differenz der Quadrate, Stetigkeit der Bewegung, Spiegelung im gleich skalierten Fenster, Mengenwechsel und Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13a03": "src/m13a03/tour.js · Beide Asymptoten gesetzt, Vorzeichen bei ±0,01 Abstand, unerreichbare Höhe und Ergänzung am veränderten Zähler geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m13a03",
+  "title": {
+    "de": "Der Pol bleibt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Rational Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.15,
+  "summary": {
+    "de": "Lässt die Division nur die Zwei übrig? Setze beide Asymptoten, verfolge das Vorzeichen am Pol und finde die entscheidende Änderung am Zähler."
+  },
+  "description": {
+    "de": "Zwei Quotienten mit demselben Nenner führen zu ganz verschiedenen Bildern. Die Rechnung mit dem Rest, zwei Werte nahe der verbotenen Stelle und eine veränderte Funktion trennen Pol, Nullstelle und behebbare Lücke."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
