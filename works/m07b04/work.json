@@ -1,0 +1,32 @@
+{
+  "name": "m07b04",
+  "title": {
+    "de": "Wie oft passt es hinein?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.566666666666667,
+  "summary": {
+    "de": "Wie misst man sechs Fünftelliter mit einem Becher, der zwei Fünftelliter fasst?"
+  },
+  "description": {
+    "de": "Ein Becher wandert an der Skala entlang. Verfolge, wie drei gleich große Schritte die Division erklären. Ein halber letzter Schritt trennt die Zahl voller Becher vom mathematischen Quotienten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

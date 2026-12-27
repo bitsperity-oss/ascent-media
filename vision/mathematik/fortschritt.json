@@ -39,7 +39,8 @@
     "review-7A": "tools/math/playlist-tour.js 7A · Acht Wechsel und Rückkehr mobil und am Desktop. Jahresprobe mit getrennten V3- und V8-Wegen, Primfaktoren 02/05, ggT und Euklid 03/04, kgV 01/05/07/08, Gegenbeispiel 06. Heft mit Vorgriff auf √2, spätere Schnurprobe mit 14 cm und acht Stücken.",
     "m07b01": "src/m07b01/main.js · 62 s, Spiegelbild und Wellen, gleicher Maßstab. Doppelter Radius, vierfache Grundfläche und Viertel der Höhe. Beide Wasserlinien fallen bei gleicher Form zusammen. Acht Ascent-Ansichten, strict bestanden.",
     "m07b02": "src/m07b02/tour.js · 215 s. Alle Schnitte und vier Prüfbilder. Einheitsmarken 0, 1, 2 und 5/4, Drittel und Viertel in Zwölfteln, Summe 7/12. Positionen zusätzlich als Modultest. Acht Ascent-Ansichten, strict bestanden.",
-    "m07b03": "src/m07b03/tour.js · Teilung 11 verworfen und 48 anerkannt. Markierung 15/24 bleibt trotz richtiger Differenz offen. 16/24 und 2/48 angenommen. Acht Ascent-Ansichten, strict bestanden."
+    "m07b03": "src/m07b03/tour.js · Teilung 11 verworfen und 48 anerkannt. Markierung 15/24 bleibt trotz richtiger Differenz offen. 16/24 und 2/48 angenommen. Acht Ascent-Ansichten, strict bestanden.",
+    "m07b04": "src/m07b04/main.js · 154 s, alle Schnitte. Drei Füllungen zu je 2/5 l, Vergrößern beider Mengen und Rest 1/5 l als halber Becher. Gleiche Grundfläche im Bild. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
