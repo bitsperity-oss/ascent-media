@@ -250,7 +250,17 @@ const forecast={
   url:"https://www.dwd.de/DE/fachnutzer/landwirtschaft/dokumentationen/isabel/niederschlagswahrscheinlichkeiten_dokumentation.pdf?__blob=publicationFile&v=4",
   text:"Prüfe für die Hütte, auf welchen Ort und Zeitraum sich die Wettervorhersage bezieht und ab welcher Menge Niederschlag als Treffer zählt."
 };
-const sources={"7J":[rain],"7K":[forecast],"7L":[rain],"8J":[rain]};
+const meanCI={
+  label:"NIST/SEMATECH · 7.1.4 · Konfidenzintervalle",
+  url:"https://itl.nist.gov/div898/handbook/prc/section1/prc14.htm",
+  text:"Vergleiche bei bekanntem σ die Formel für den Mittelwert mit der Deutung des Niveaus bei wiederholter Stichprobenziehung."
+};
+const wilsonCI={
+  label:"NIST/SEMATECH · 7.2.4.1 · Wilson-Intervall",
+  url:"https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+  text:"Die Grenzen für den unbekannten Anteil erhältst du durch Umkehren einer Prüfbedingung. Achte beim Vergleich auf den Unterschied zwischen beobachtetem Anteil und geprüftem Modellwert."
+};
+const sources={"7J":[rain],"7K":[forecast],"7L":[rain],"8J":[rain],"13F":[meanCI,wilsonCI]};
 // Shared prompts sometimes require a method introduced on a later
 // visit. A mere link to a later chapter does not make a task advanced.
 const taughtIn={

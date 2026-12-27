@@ -56,6 +56,16 @@ try {
       assert.equal(await p.locator(".paper details:visible").count(),0);
       await p.emulateMedia({media:"screen"});
     }
+    if(chapter==="13F"){
+      const links=p.locator(".paper .source a");
+      assert.deepEqual(await links.evaluateAll(nodes=>nodes.map(node=>node.href)),[
+        "https://itl.nist.gov/div898/handbook/prc/section1/prc14.htm",
+        "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+      ]);
+      await p.emulateMedia({media:"print"});
+      assert.equal(await p.locator(".paper .source:visible").count(),2);
+      await p.emulateMedia({media:"screen"});
+    }
     if(topic.recall){
       assert.equal(await p.locator(".recall>p").innerText(),topic.recall.task);
       assert.equal(await p.locator(".recall details p:visible").count(),0);

@@ -1,0 +1,32 @@
+{
+  "name": "m13f09",
+  "title": {
+    "de": "Wie viele Messungen fehlen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 5.1,
+  "summary": {
+    "de": "Plane einen Sensorversuch mit höchstens einem halben Grad Unsicherheit je Seite. Beweise das Minimum und prüfe das Budget für ein höheres Niveau."
+  },
+  "description": {
+    "de": "Schätze den Aufwand vor der Messung ab. Belege die kleinste zulässige ganze Anzahl durch Vergleich zweier benachbarter Versuchsgrößen. Beurteile dann ein begrenztes Messzeitbudget und den Vorschlag, fehlende Werte durch Kopien zu ersetzen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

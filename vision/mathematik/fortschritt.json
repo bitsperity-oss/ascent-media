@@ -681,7 +681,9 @@
     "m13f05": "src/m13f05/tour.js · Beide Marken per Wischgeste bewegt, vertauschte Enden und falsche Breite abgefangen, per Taste und ± auf Hundertstel justiert. Zwei Fallgrößen und Einzelwertdeutung getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m13f06": "src/m13f06/main.js · Wilson-Ränder mit der quadrierten Bedingung abgeglichen, Randtreffer und leere Bereiche geprüft. Die Binomialsumme ergibt 94,05 % für p = 0,8 und 95,13 % für p = 0,75. Acht Ascent-Ansichten, strict bestanden.",
     "m13f07": "src/m13f07/tour.js · Vorzeichenfehler, Wurzelterm, Rundung und offene Grenzen geprüft. Zehn gekoppelte Zehnergruppen mit eigener Varianzbegründung und Kriterien verglichen. Acht Ascent-Ansichten, strict bestanden.",
-    "m13f08": "src/m13f08/tour.js · 18 von 20 am Sensor, sieben von acht im neuen Längenversuch und erwartete Fehlschläge. Unabhängige Probe nach Hilfe und auf Anhieb geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13f08": "src/m13f08/tour.js · 18 von 20 am Sensor, sieben von acht im neuen Längenversuch und erwartete Fehlschläge. Unabhängige Probe nach Hilfe und auf Anhieb geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13f09": "src/m13f09/tour.js · Exakte Untergrenze und Nachbarprobe 61/62, Zusatzbedarf zu 16 und Gegenrechnung bei 99 % geprüft. Zeitbudget und Kopien per Kriterien beurteilt. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13F": "tools/math/playlist-tour.js 13F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier eigene Aufgaben mit Lösungen, Rückgriff auf die Halbierung der Breite und zwei sichtbare NIST-Quellen auch im Druck. Prognose, Konfidenz und tatsächliche Wilson-Überdeckung getrennt."
   },
   "resume": null
 }

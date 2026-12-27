@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13F":[
+    ["Ein Labor kennt für die Masse von Samenpäckchen σ = 3 g. 36 unabhängige Messungen aus derselben Normalverteilung ergeben im Mittel 51 g. Bilde mit 1,96 ein 95-%-Konfidenzintervall für μ und erkläre, für welche Größe es gilt.",
+     "Der Standardfehler des Mittels beträgt 3/√36 = 0,5 g. Die Halbbreite ist 1,96 · 0,5 g = 0,98 g. Beide Grenzen sind eingeschlossen. Der Bereich von 50,02 bis 51,98 g bezieht sich auf den festen, unbekannten Mittelwert der Verteilung. Ein einzelnes Päckchen streut mit 3 g wesentlich stärker.",["12K"]],
+    ["Bei demselben Messmodell darf das gesamte Intervall höchstens 1,2 g breit sein. Wie viele unabhängige Messungen sind nötig? Wie viele fehlen zu den 36, wenn die Endzahl vor der Aufnahme fest geplant war?",
+     "Die halbe Breite darf höchstens 0,6 g betragen. Es muss √n ≥ 1,96 · 3/0,6 = 9,8 sein. Quadratisch folgt n ≥ 96,04. 96 reichen knapp nicht. 97 sind die erste zulässige ganze Anzahl, also fehlen 61. Die Rechnung setzt weiterhin eine feste Einzelstreuung und unabhängige Messungen voraus.",["9H","12K"]],
+    ["Von 100 unabhängig und mit gleicher unbekannter Chance p ausgesäten Samen keimen 50. Zeige ohne quadratische Lösungsformel, dass die Wilson-Grenzen zur Zahl 0,5 symmetrisch sind. Bestimme sie für z = 1,96.",
+     "Setze u = p − 0,5. Dann gilt p(1 − p) = 0,25 − u². Die Ungleichung wird zu 100u² ≤ 1,96²(0,25 − u²). Damit |u| ≤ 0,98/√(100 + 1,96²) ≈ 0,09617. Das ergibt etwa 0,4038 bis 0,5962. Die Symmetrie folgt aus dem Quadrat von u. Die tatsächliche Überdeckung hängt von p und n ab.",["9D","12J"]],
+    ["In einem Versuch wird ein einzelner Messwert fünfmal gespeichert. In einem zweiten Versuch werden fünf unabhängige Messungen gemittelt. Die Einzelstreuung beträgt jeweils σ > 0. Vergleiche die Standardfehler und begründe den Unterschied.",
+     "Das Mittel aus fünf Kopien ist die ursprüngliche Zufallsgröße selbst. Seine Standardabweichung bleibt σ. Bei unabhängigen Messungen mit gleichem Mittelwert verschwinden die gemischten Produkte der Abweichungen im Erwartungswert. Die Varianz des Mittels ist 5σ²/25 und der Standardfehler σ/√5.",["10H","12K"]]
+  ],
   "13E":[
     ["A = (0 | 0), B = (6 | 0) und C = (0 | 3) werden alle um t = (−3 | 6) verschoben. Vergleiche die Punkte mit den Ortsvektoren (a + b + c)/3 und (b + c)/3 vor und nach der Verschiebung. Beweise das allgemeine Kriterium dafür, dass ein gewichteter Punkt immer mitwandert.",
      "Beide starten bei (2 | 1). Nach der Verschiebung steht der erste bei (−1 | 7), der zweite bei (0 | 5). Die erste Formel addiert t, die zweite nur 2t/3. Allgemein wird aus αa + βb + γc nach dem Verschieben der ursprüngliche Vektor plus (α + β + γ)t. Das ist bei jedem t genau dann die geforderte Änderung t, wenn die Summe der Gewichte eins ist. Für die Notwendigkeit genügt ein einziges t ungleich null.",["11F"]],
