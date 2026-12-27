@@ -177,7 +177,8 @@
     "review-8F": "tools/math/playlist-tour.js 8F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zehn Werke verbinden Quadrat- und Kubikwurzel, Rechenregeln, zwei Näherungsverfahren, Paritätsargument und irrationalen Größenbegriff. Begleitblatt mit Heron und Mosaik.",
     "m08g01": "src/m08g01/tour.js · Freie Kreisbahn mit Zeiger und Tastatur, beide Anleger ohne Winkel und unterer Halbkreis überprüft. Modellsweep über vier Umläufe und Tangentenfälle. Acht Ascent-Ansichten, strict bestanden.",
     "m08g02": "src/m08g02/main.js · Mittelpunkt und drei Radien, beide Winkelpaare, Winkelsumme und Spiegelung auf den zweiten Halbkreis mit ausgeschlossenen Endpunkten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08g03": "src/m08g03/tour.js · Drehung, falsche Beweisrichtung, freie Begründung und feste Mastlänge bei veränderter Segelform geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08g03": "src/m08g03/tour.js · Drehung, falsche Beweisrichtung, freie Begründung und feste Mastlänge bei veränderter Segelform geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08g04": "src/m08g04/tour.js · Mittelsenkrechte, fehlender Kreis, noch offene Schnitte, beide möglichen Radiuspunkte und Abstand 6 m geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
