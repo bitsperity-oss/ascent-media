@@ -98,5 +98,5 @@ sequence([
   [159,"Teste den Anfang. Bei n = 0 addieren wir null oder multiplizieren mit 2⁰ = 1. Auf beiden Feldern liegen zwei Kiesel."],
   [168,"Das fünfte aufgeschriebene Glied trägt hier den Index 4. Würden die Indizes bei 1 beginnen, bräuchten wir bis zur Stelle n nur n − 1 Schritte."],
   [178,"Mit der Annahme eines festen Unterschieds oder eines festen Faktors kannst du direkt weiterspringen.","a₁₀₀ = 202     und     b₁₀₀ = 2¹⁰¹"],
-  [187,"Der Anfang allein verrät die Regel nicht. Bei den Baumringen entscheidet dieselbe Frage. Bleibt die Breite gleich oder ihr Anteil am bisherigen Radius?"]]}
+  [187,"Am Anfang passt beides. Was bleibt bei den Baumringen gleich, die Breite oder ihr Anteil am bisherigen Radius?"]]}
 ],{cover:35});
