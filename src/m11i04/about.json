@@ -1,0 +1,32 @@
+{
+  "name": "m11i04",
+  "title": {
+    "de": "Zwölf Münzen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Zeichne μ und beide Grenzen exakt in die Verteilung der Kopfzahl ein. Welche ganzen Werte liegen tatsächlich im Band?"
+  },
+  "description": {
+    "de": "Zwölf unabhängige Würfe mit einer fairen Münze. Übersetze Abstände in exakte Wurzelterme und prüfe an den Balkenmitten, welche Ereignisse zum Intervall gehören. Ihr Gewicht folgt aus dem Zählen von Münzfolgen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
