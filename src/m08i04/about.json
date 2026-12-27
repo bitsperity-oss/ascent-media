@@ -1,0 +1,32 @@
+{
+  "name": "m08i04",
+  "title": {
+    "de": "Zwei Wege zu derselben Farbe"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Zweimal hell oder zweimal dunkel. Wie werden die Chancen der beiden Wege zusammengezählt? Ein Baum und ein Raster zeigen dieselben 16 Fälle."
+  },
+  "description": {
+    "de": "Drei helle und ein dunkler Stein werden vor jedem der zwei Griffe neu gemischt. Der Film verbindet die Multiplikation auf einem Pfad mit der Addition unvereinbarer Wege. Zum Schluss prüft das Gegenereignis die Rechnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
