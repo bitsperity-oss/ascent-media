@@ -1,0 +1,32 @@
+{
+  "name": "m10d03",
+  "title": {
+    "de": "Die verschwundene dritte Lösung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Polynomial Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.833333333333333,
+  "summary": {
+    "de": "Ein Polynom dritten Grades und nur zwei verschiedene Nullstellen. Wo ist der dritte Faktor geblieben?"
+  },
+  "description": {
+    "de": "Teile durch einen Linearfaktor, zerlege den Quotienten und vergleiche die Lösungsmenge mit den Vielfachheiten. Nach dem eigenen Versuch lässt sich die Rechnung Spalte für Spalte verfolgen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
