@@ -1,0 +1,33 @@
+{
+  "name": "m11a02",
+  "title": {
+    "de": "Ein Band um die Grenze"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 4.066666666666666,
+  "summary": {
+    "de": "Wann bleibt das Becken für immer nahe genug an der vollen Marke? Ein wanderndes Toleranzband trennt einen Treffer von einem ganzen Folgenschwanz."
+  },
+  "description": {
+    "de": "Vom Füllschritt zur Grenzwertaussage. Das Becken liefert eine streng wachsende, beschränkte Folge. Wir prüfen immer engere Abstände zu 20 Litern, bauen ein Gegenbeispiel zur bloßen Nähe und beweisen mit der schrumpfenden Restmenge die Konvergenz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
