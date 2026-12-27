@@ -142,7 +142,8 @@
     "m08c01": "src/m08c01/tour.js · 2.000 Teilstücke ergeben 400 m Weg auf weniger als 400 m horizontaler Projektion. Gipfel, beide Stellen in 40 m Höhe, Endpunkt und Zurücksetzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08c02": "src/m08c02/tour.js · 100 und 300 Meter gehören zu 40 m Höhe. Beide Leserichtungen geprüft, eindeutige Umkehrung auf den Anstieg beschränkt. Acht Ascent-Ansichten, strict bestanden.",
     "m08c03": "src/m08c03/main.js · Ablauf bis Minute sechs und Zwischenwert (2,5 | 10,5) geprüft. Keine implizite Verlängerung. Tests unterscheiden einzelne Treffer und waagerechte Abschnitte. Acht Ascent-Ansichten, strict bestanden.",
-    "m08c04": "src/m08c04/tour.js · Achsenwahl, Start, Ende und Probe bei vier Minuten getrennt geprüft. Kurze Klicks und Touch korrigiert, alle sieben weiteren abhängigen Werke in acht Ansichten nachgeprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08c04": "src/m08c04/tour.js · Achsenwahl, Start, Ende und Probe bei vier Minuten getrennt geprüft. Kurze Klicks und Touch korrigiert, alle sieben weiteren abhängigen Werke in acht Ansichten nachgeprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08c05": "src/m08c05/main.js · Becken und Graph bei zwölf Litern synchron angehalten. Dreieck, Zeichenmaßstab, Einheitenwechsel und Steigung null im Film geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

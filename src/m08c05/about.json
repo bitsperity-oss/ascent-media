@@ -1,0 +1,32 @@
+{
+  "name": "m08c05",
+  "title": {
+    "de": "Stufen aus Wasser"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Affine Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Das Steigungsdreieck wird größer, doch sein Quotient bleibt gleich. Entdecke, welche Zahl die Bewegung beschreibt und welche den Anfang festhält."
+  },
+  "description": {
+    "de": "Am gleichmäßigen Zufluss eines Beckens entstehen Steigung und Achsenabschnitt. Der Film unterscheidet den Maßstab einer Zeichnung vom Wechsel der Zeiteinheit und zeigt auch eine fallende Gerade."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
