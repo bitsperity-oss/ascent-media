@@ -1,0 +1,32 @@
+{
+  "name": "m11b02",
+  "title": {
+    "de": "Von beiden Seiten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.116666666666666,
+  "summary": {
+    "de": "Was verraten die Nachbarwerte über eine fehlende Stelle? Folge zwei Messpunkten zur Lücke, zum Sprung und zum Pol von 1/x."
+  },
+  "description": {
+    "de": "Wir unterscheiden einseitige Grenzwerte, den zweiseitigen Grenzwert und den tatsächlichen Funktionswert. Eine lineare Funktion macht den Zusammenhang zwischen der Toleranz in der Höhe und dem Abstand auf der x-Achse sichtbar."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
