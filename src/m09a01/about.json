@@ -1,0 +1,33 @@
+{
+  "name": "m09a01",
+  "title": {
+    "de": "Das Seil hebt ab"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 1,
+  "summary": {
+    "de": "Zwischen zwei Pfählen hängt ein Seil. Wenn wir seine Mitte hochziehen, wie weit kommt sie über die Befestigungen hinaus?"
+  },
+  "description": {
+    "de": "Im Licht über einer Bergwiese wird eine kleine Längenreserve sichtbar. Die Kamera dreht sich aus der Schrägsicht zur Seite. Aus dem gespannten Seil, der Verbindung der Pfähle und einem Lot entstehen zwei rechtwinklige Dreiecke."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
