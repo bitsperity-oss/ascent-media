@@ -114,7 +114,7 @@ sequence([
     [35,"Stopp. Eine halbe Umdrehung. Im Gefäß stehen zwei Liter.","30 s    →    2 l"]
   ]},
   {paint:tile,paper:"tide",lines:[
-    [42,"Jetzt tragen wir die Zeit waagerecht und die Rate senkrecht auf. Die Höhe vier bleibt fest."],
+    [42,"Zeit waagerecht, Rate senkrecht. Die Höhe bleibt bei vier."],
     [47,"Wir spielen die halbe Minute schneller ab. Während die Zeit verstreicht, wächst die Breite des Rechtecks."],
     [55,"Nach einer halben Minute ist die Fläche ein halbes Mal vier. Dieselbe Zwei wie im Messgefäß."],
     [62,"Aber warum liefert eine Fläche aus Zeit und Rate ausgerechnet Liter?"]
@@ -131,7 +131,7 @@ sequence([
     [116,"Ein direktes Produkt vier mal dreißig hätte den Umrechnungsfaktor unterschlagen. Beide richtigen Wege liefern zwei Liter."]
   ]},
   {paint:steps,paper:"tide",lines:[
-    [124,"Jetzt verstellen wir den Hahn zweimal. Zuerst eine halbe Minute mit vier Litern pro Minute. Das gibt zwei Liter."],
+    [124,"Wir verstellen den Hahn zweimal. Zuerst eine halbe Minute lang 4 l/min. Das gibt zwei Liter."],
     [130,"Dann eine ganze Minute mit drei Litern pro Minute. Die Höhe ist kleiner, aber das Rechteck ist breiter. Drei Liter kommen hinzu."],
     [139,"Zuletzt eine halbe Minute mit sechs Litern pro Minute. Noch einmal drei Liter. Zwei verschiedene Formen liefern dieselbe Menge."],
     [148,"Jeder Streifen gehört zu seinem eigenen Zeitabschnitt. Die Beiträge addieren sich im gemeinsamen Becken."],
