@@ -1,0 +1,32 @@
+{
+  "name": "m12a01",
+  "title": {
+    "de": "Grün unter Glas"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Ziehe einen Farn aus dem Moos, teile sein Modelljahr und bewahre zwei Schatten unter Glas. Wie hoch kann die Spitze kommen?"
+  },
+  "description": {
+    "de": "Jeder Abschnitt vergrößert den letzten Stand um denselben Bruchteil. Lass vom Jahresende zwei Umrisse im Glas und probiere eine feinere Uhr aus. Die gerade Mittelrippe ist ein Maßstab für ein Rechenmodell. Ein echter Farn folgt keiner solchen Vorschrift."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

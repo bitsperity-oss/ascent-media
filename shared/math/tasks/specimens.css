@@ -1,0 +1,7 @@
+.specimen-view{touch-action:pan-x;cursor:ns-resize}
+.specimen-pad{padding:9px clamp(9px,2vw,27px) 15px}
+.specimen-pad label{display:grid;grid-template-columns:6em minmax(48px,1fr) minmax(6em,auto);align-items:center;gap:12px}
+.specimen-pad label output{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.specimen-pad input{min-width:0;width:100%;height:44px;accent-color:var(--pine)}
+.specimen-pad>div{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;padding-top:5px}
+@media(max-width:500px){.specimen-pad{font-size:15px}.specimen-pad label{gap:7px;grid-template-columns:4.7em minmax(36px,1fr) auto}.specimen-pad button{font-size:14px;padding-inline:10px}}
