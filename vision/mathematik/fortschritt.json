@@ -116,7 +116,8 @@
     "m07l01": "src/m07l01/main.js · Wasserwege und Pegel im Zeitverlauf geprüft. Erste Eichenlatte. Exakte Tests trennen Niederschlag, Sammelverlust, Vorrat und Überlauf. Acht Ascent-Ansichten, strict bestanden.",
     "m07l02": "src/m07l02/main.js · 100 reale Modellschichten in zwei Stapelvorgängen. 351 Zeitpunkte auf Durchdringung, Volumen, Projektionsanker und Einheiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07l03": "src/m07l03/tour.js · Am Handy den Pegel angetippt, mit Tastatur nachgestellt. 6 · 10³, 30 · 20, Rückrechnung und Zunahme auf 7,2 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07l04": "src/m07l04/tour.js · Vorhersage mit gleichem Anteil, Gegenfall mit je 2 l Verlust. 8 l und 18 l, Verhältnis 9/4 in zwei Darstellungen. Acht Ascent-Ansichten, strict bestanden."
+    "m07l04": "src/m07l04/tour.js · Vorhersage mit gleichem Anteil, Gegenfall mit je 2 l Verlust. 8 l und 18 l, Verhältnis 9/4 in zwei Darstellungen. Acht Ascent-Ansichten, strict bestanden.",
+    "m07l05": "src/m07l05/tour.js · 6/24 und 6/18 im selben Bild geprüft. Wechsel der Bezugsgröße und Fehlschluss zur Ursache getrennt rückgemeldet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
