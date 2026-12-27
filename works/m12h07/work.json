@@ -1,0 +1,32 @@
+{
+  "name": "m12h07",
+  "title": {
+    "de": "Die dritte Bedingung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Gaussian Elimination"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 3.683333333333333,
+  "summary": {
+    "de": "Machen drei Bedingungen einen Punkt? Finde die verborgene Summe, führe selbst Gauß aus und ändere zuletzt nur eine einzige Zahl."
+  },
+  "description": {
+    "de": "Eine Vorhersage zur dritten Gleichung führt in die Zeilenwerkstatt. Gib sämtliche Lösungen mit einem freien Parameter an und grenze eine entbehrliche Gleichung von einem Widerspruch ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
