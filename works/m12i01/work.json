@@ -1,0 +1,32 @@
+{
+  "name": "m12i01",
+  "title": {
+    "de": "Unter der Wasserhaut"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Isometries"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 1.1833333333333333,
+  "summary": {
+    "de": "An einem See nähert sich eine Libelle ihrem Spiegelbild. Verfolge die Spitze des Hinterleibs, bis der erste Ring entsteht."
+  },
+  "description": {
+    "de": "Ein stiller Auftakt zu Lot, Spiegelung und Abstand. Beide Libellen werden aus denselben räumlichen Gelenken gezeichnet. Vor und nach der Berührung zeigen gleich lange Markierungen den Abstand zur ruhenden Wasserfläche."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

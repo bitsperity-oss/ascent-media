@@ -4,7 +4,7 @@ import { random } from "../core/numbers.js";
 
 // Local axes: head along +x. The wing base stays on the thorax. Each
 // pair rotates about its own longitudinal hinge, seen from above.
-function wingPlate(hind,shade){
+export function wingPlate(hind,shade){
   return layer(113,44,ctx=>{
     const seed=random(hind?92:183);
     const tip=hind?99:109;
