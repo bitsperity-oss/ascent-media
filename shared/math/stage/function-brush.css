@@ -1,0 +1,15 @@
+.function-brush .content{margin:18px auto 16px;width:min(100%,880px)}
+.function-brush canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair;border-radius:20px;box-shadow:0 6px 21px #3b472524}
+.brush-panel{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin-top:16px}
+.brush-panel label{flex:1 1 270px;min-width:0}
+.brush-panel span{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brush-panel strong{font-variant-numeric:tabular-nums;color:var(--blue)}
+.brush-panel input{display:block;width:100%;margin:0;height:44px;accent-color:var(--pine)}
+.brush-report{display:block;font-weight:550;font-size:17px}
+.brush-pos{color:var(--rust);min-height:1.55em;font-size:16px;font-variant-numeric:tabular-nums}
+#brush-help{font-size:15px;color:var(--quiet)}
+@media(max-width:600px){
+  .function-brush .content{margin-top:14px}
+  .brush-panel{gap:4px}
+  .brush-panel button{width:100%;margin-bottom:13px}
+}
