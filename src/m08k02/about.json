@@ -1,0 +1,32 @@
+{
+  "name": "m08k02",
+  "title": {
+    "de": "Das Beet mit der Kerbe"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Ein Blumenbeet hat sechs Ecken. Bestimme seine Fläche mit zwei Rechtecken, mit vier Dreiecken und mit der Ecke, die fehlt."
+  },
+  "description": {
+    "de": "Wir gehen vom Beet zum Grundriss und zurück. Die Flächenstücke wandern auseinander und fügen sich wieder zusammen. Eine senkrechte Höhe erklärt, wie eine schräge Dreiecksseite in die Rechnung eingeht. Drei unabhängige Rechnungen prüfen denselben Flächeninhalt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
