@@ -1,0 +1,32 @@
+{
+  "name": "m09j02",
+  "title": {
+    "de": "Über die Brücke oder durch den Wald"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Zwei Brückenwege, drei Waldwege und danach vier Pfade. Wann addiert man die Möglichkeiten, wann multipliziert man sie?"
+  },
+  "description": {
+    "de": "Eine Wanderkarte wird zur Tabelle und zum Baumdiagramm. Entscheidend ist, ob sich Alternativen überschneiden und wie viele Fortsetzungen zu jeder ersten Wahl möglich sind. Eine Sperrung zeigt die Grenze der einfachen Produktregel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
