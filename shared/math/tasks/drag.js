@@ -7,7 +7,7 @@ export function drag(build,{index=0,axis="x",toValue,width=760,height=400}){
     canvas.style.touchAction=axis==="x"?"pan-y":"pan-x";
     canvas.style.cursor=axis==="x"?"ew-resize":"ns-resize";
     function move(e){
-      if(!canvas.hasPointerCapture(e.pointerId))return;
+      if(e.type!=="pointerdown"&&!canvas.hasPointerCapture(e.pointerId))return;
       const b=canvas.getBoundingClientRect();
       const scale=Math.min(b.width/width,b.height/height);
       const n=toValue(width/2+(e.clientX-b.left-b.width/2)/scale,height/2+(e.clientY-b.top-b.height/2)/scale);

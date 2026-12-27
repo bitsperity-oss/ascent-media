@@ -19,7 +19,9 @@ export function handles({points,width=760,height=400,axes="xy",...options}){
     canvas.style.touchAction=axes==="x"?"pan-y":axes==="y"?"pan-x":"none";
     canvas.style.cursor=axes==="x"?"ew-resize":axes==="y"?"ns-resize":"crosshair";
     function move(e){
-      if(!canvas.hasPointerCapture(e.pointerId)||!active)return;
+      // Apply a tap even if the pointer was released before the browser
+      // could grant capture. Only a continuing drag requires capture.
+      if(!active||(e.type!=="pointerdown"&&!canvas.hasPointerCapture(e.pointerId)))return;
       const coords=active.pick(...local(e),read());
       for(const [key,n] of Object.entries(coords)){
         const field=fields[key];

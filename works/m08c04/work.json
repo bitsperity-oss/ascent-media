@@ -1,0 +1,32 @@
+{
+  "name": "m08c04",
+  "title": {
+    "de": "Wo der Strich endet"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Affine Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Ziehe die Endpunkte des Graphen an ihre Stellen und beschrifte beide Achsen. Entscheide, welche Zeiten und Volumina zur Entleerung gehören."
+  },
+  "description": {
+    "de": "Die Pumpe entnimmt aus 18 Litern gleichmäßig drei Liter pro Minute. Lege den Anfang und das Ende der Strecke fest. Begründe den Zeitbereich und den zugehörigen Wertebereich einschließlich der Endpunkte."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
