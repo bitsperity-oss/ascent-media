@@ -1,0 +1,32 @@
+{
+  "name": "m13f03",
+  "title": {
+    "de": "Zwei Briefe aus der Gärtnerei"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Statistical Inference"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.8666666666666667,
+  "summary": {
+    "de": "Zwei Briefe nennen 50 Samen und 80 Prozent. Finde heraus, welche Zahl jeweils feststeht, und prüfe eine zu sichere Antwort."
+  },
+  "description": {
+    "de": "Unterscheide den Erwartungswert einer künftigen Keimzahl von der Schätzung einer unbekannten Chance aus einem Versuch. Korrigiere danach eine Behauptung, die beide Fälle verwechselt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
