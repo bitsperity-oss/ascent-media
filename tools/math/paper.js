@@ -1,6 +1,7 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.3.1/4-6":"Zu −3 und 2 passen x + 3 und x − 2. (x + 3)(x − 2) = 0 hat nach dem Nullprodukt genau diese Lösungen. Ausmultipliziert entsteht x² + x − 6 = 0. Die Diskriminante ist 1² − 4 · 1 · (−6) = 25. Die Formel liefert (−1 ± 5)/2, also −3 und 2. Auch jedes von null verschiedene Vielfache der Gleichung ist möglich.",
   "3.3.1/8-10":"x² − 2x = (x − 1)² − 1. Zeichne S(1 | −1), die Punkte (0 | 0), (2 | 0) und die waagerechte Gerade auf Höhe c. Unter −1 gibt es keinen Schnittpunkt, bei −1 einen, darüber zwei. Bei c = 1 liegt x bei 1 ± √2, rund −0,414 und 2,414. Zwischen beiden Grenzen ist der Parabelwert kleiner als 1. Also 1 − √2 < x < 1 + √2.",
   "3.3.4/1-3":"A(x) = (x + 1)² cm². Bei x = 0, 1, 2, 3 sind die Seiten 1, 2, 3, 4 cm und die Flächen 1, 4, 9, 16 cm². Der vollständige Graph hat S(−1 | 0) und die Achse x = −1. Zeichne die Strecke des Graphen für x > −1 kräftig und den Scheitel als offenen Rand des Modells. Bei x = −1 wäre die Seitenlänge null.",
   "3.3.4/4":"Drei nach rechts liefert (x − 3)². Verdopple die y-Werte, spiegle an der x-Achse, verschiebe um eins aufwärts. Die Punkte laufen von (0 | 0) über (3 | 0) zu (3 | 1) und von (1 | 1) über (4 | 1), (4 | 2), (4 | −2) zu (4 | −1). Der Graph ist y = −2(x − 3)² + 1.",

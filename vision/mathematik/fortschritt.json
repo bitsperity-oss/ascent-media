@@ -267,7 +267,9 @@
     "m09e04": "src/m09e04/main.js · Pegel, zugehörige Diskriminante, Differenzgraph und doppelte Nullstelle beim Springen durch die Kapitel geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09e05": "src/m09e05/tour.js · Ausmultiplizierten Term als Produkt zurückgewiesen, Faktorfolge und Wurzelreihenfolge vertauscht, normierte Koeffizienten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09e06": "src/m09e06/tour.js · Zehntelmarken erprobt, Näherungswerte abgewiesen, (2−√8)/2 und 1+sqrt(2) angenommen. Offene Ränder und unabhängige Vorzeichentests geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09e07": "src/m09e07/tour.js · Offene Grenzen konstruiert und Vorzeichen geprüft. Unabhängige Probe mit ≤ und neuem Produkt nach Hilfe getrennt gewertet. Acht Ascent-Ansichten, strict bestanden."
+    "m09e07": "src/m09e07/tour.js · Offene Grenzen konstruiert und Vorzeichen geprüft. Unabhängige Probe mit ≤ und neuem Produkt nach Hilfe getrennt gewertet. Acht Ascent-Ansichten, strict bestanden.",
+    "m09e08": "src/m09e08/tour.js · Drehung durch P, Steigung 4, Diskriminante, vollständige Lösungsmenge und beide Berührpunkte geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9E": "tools/math/playlist-tour.js 9E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von der Pegelprognose über beide Wurzelzweige und Intervallgrenzen bis zum freien Parameter k. Neue Probe und Drucklösung zum Methodenvergleich."
   },
   "resume": null
 }

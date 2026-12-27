@@ -1,0 +1,32 @@
+{
+  "name": "m09e08",
+  "title": {
+    "de": "Nur ein Berührpunkt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Quadratic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Drehe eine Gerade um den Punkt (0 | −4). Welche Steigungen erzeugen genau einen gemeinsamen Punkt mit der Parabel y = x²?"
+  },
+  "description": {
+    "de": "Bestimme sämtliche Tangenten der Form y = mx − 4, markiere die Berührpunkte und beweise ihre Vollständigkeit mit der Diskriminante. Übertrage das Argument auf einen beliebigen Punkt unterhalb des Ursprungs."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
