@@ -89,7 +89,7 @@ sequence([
  ]},
  {paint:alternate,paper:"meadow",lines:[
   [126,"Lass nur die zwei inneren Winkel auf verschiedenen Seiten der Lichtlinie stehen. Sie bilden ein Paar von Wechselwinkeln."],
-  [136,"Der untere Winkel ist Stufenwinkel zum oberen äußeren. Dieser wiederum ist Scheitelwinkel zum oberen inneren. Deshalb sind beide markierten Winkel gleich."],
+  [136,"Der untere Winkel ist so groß wie sein Stufenwinkel oben. Dessen Scheitelwinkel ist markiert. Alle drei sind gleich."],
   [144,"Was ändert sich, wenn wir nur den unteren Steg drehen? Die beiden Stege sind jetzt nicht mehr parallel."],
   [155,"Unten messen wir nun 73 Grad. Dort sind die beiden Scheitelwinkel weiter gleich. Die Wechselwinkel oben und unten sind verschieden."],
   [167,"Sobald die Stege wieder parallel sind, stimmen auch die Wechselwinkel wieder überein.","Parallelität ⇒ gleich große Wechselwinkel"]
