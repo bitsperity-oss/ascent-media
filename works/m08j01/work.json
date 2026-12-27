@@ -1,0 +1,32 @@
+{
+  "name": "m08j01",
+  "title": {
+    "de": "Wo die Glockenblumen stehen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 0.9166666666666666,
+  "summary": {
+    "de": "Zwischen Halmen und violetten Glockenblumen. Aus sechzehn kleinen Feldern werden zwei Punktreihen mit derselben Mitte und ganz verschiedenen Rändern."
+  },
+  "description": {
+    "de": "Ein stummer Auftakt auf zwei Modellwiesen. Du siehst jede Blütenzahl vom gezählten Feld bis zu ihrer Stelle im Punktdiagramm. Eine Frage bleibt offen. Wie viel von einer Verteilung geht verloren, wenn nur die Mitte bleibt?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

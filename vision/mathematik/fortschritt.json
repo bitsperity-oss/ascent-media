@@ -199,7 +199,8 @@
     "m08i05": "src/m08i05/tour.js · Sechs selbst gezeichnete Äste, fehlende und fehlerhafte Fortsetzungen, Korrektur eines Nenners, beide Mischpfade und ihre Summe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08i06": "src/m08i06/tour.js · Unzulässige Diagonale, zwei günstige Paare von zwanzig und beide Astwahrscheinlichkeiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08i07": "src/m08i07/tour.js · Zehn Rasterfelder, beide Pfade zu je 5/36, 25 Gegenfälle, 11/36 und Sechserpasch als Differenz geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-8I": "tools/math/playlist-tour.js 8I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Begleitblatt mit vollständigem Zweifarbenbaum und Ausblick auf Bernoulli-Versuche geprüft."
+    "review-8I": "tools/math/playlist-tour.js 8I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Begleitblatt mit vollständigem Zweifarbenbaum und Ausblick auf Bernoulli-Versuche geprüft.",
+    "m08j01": "src/m08j01/main.js · 16 zählbare Felder, mittlere Positionen, beide Mediane 4, unterschiedliche Spannweiten und Alternativansichten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
