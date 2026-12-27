@@ -1,0 +1,32 @@
+{
+  "name": "m09c08",
+  "title": {
+    "de": "Ein Bruch im Exponenten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 1.6666666666666667,
+  "summary": {
+    "de": "Ein Minus, eine Drei und eine Vier im Exponenten. Welche Aufgabe hat jedes dieser Zeichen bei der Basis 16?"
+  },
+  "description": {
+    "de": "Lies den Nenner als Wurzelgrad und den Zähler als Potenz. Prüfe, wie das Minus die Richtung ändert und woran man ein falsches Vorzeichen im Ergebnis erkennt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
