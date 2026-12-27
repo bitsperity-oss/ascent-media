@@ -1,0 +1,33 @@
+{
+  "name": "m08g03",
+  "title": {
+    "de": "Der Rückweg zum Kreis"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Vom rechten Winkel zurück zum Kreis. Eine halbe Drehung ergänzt das Dreieck zum Rechteck. Begründe, warum sein Mittelpunkt den Umkreis trägt."
+  },
+  "description": {
+    "de": "In der Umkehrung ist der rechte Winkel gegeben. Sage die Wirkung einer Drehung voraus, beobachte die Ergänzung und führe den Beweis mit Karten oder in eigenen Worten. Der Kreis erscheint erst nach deiner Begründung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
