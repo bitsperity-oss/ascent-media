@@ -72,7 +72,7 @@ sequence([
  {paper:"night",paint:boat,lines:[
    [0,"Eine Boje markiert die Mitte einer runden Schutzzone. Schau auf den goldenen Weg der Bootsmitte. Zunächst verfehlt er die Kreislinie ganz."],
    [8,"Die zweite Fahrt schneidet die Grenze zweimal. Diese Gerade heißt Sekante."],
-   [17,"Auf der dritten Fahrt fällt der Eintritt mit dem Austritt zusammen. Die Gerade hat genau einen Punkt mit der Kreislinie gemeinsam."],
+   [17,"Auf der dritten Fahrt fallen Ein- und Austritt zusammen. Die Gerade trifft den Kreis in genau einem Punkt."],
    [24,"Eine solche Gerade heißt Tangente. Wie findet man den Berührpunkt ohne Probieren?"]
  ]},
  {paper:"linen",paint:mirror,lines:[
@@ -85,7 +85,7 @@ sequence([
    [80,"Das Lot müsste dann die Verbindung der beiden Punkte halbieren. Es kann nicht zugleich durch ihr Ende T gehen. Also bleibt es bei einem Punkt."]
  ]},
  {paper:"tide",paint:construction,lines:[
-   [90,"Jetzt soll die Fahrt durch den Außenpunkt P gehen. Stell dir vor, wir hätten eine passende Gerade mit Berührpunkt T schon gefunden."],
+   [90,"Die Tangente soll durch den Außenpunkt P gehen. Stell dir vor, du kennst ihren Berührpunkt T schon."],
    [97,"Zeichnen wir den Radius MT, entsteht bei T ein rechter Winkel. Der zweite Schenkel führt nach P."],
    [104,"Verbinde M und P. Die neue Strecke ist die Hypotenuse des rechtwinkligen Dreiecks MTP."],
    [111,"Nach der Umkehrung von Thales muss T auf dem Kreis über MP liegen. Das gibt uns eine Konstruktion."],
@@ -93,7 +93,7 @@ sequence([
    [123,"Ziehe den Hilfskreis durch M und P. Achtung, sein Mittelpunkt ist H. Die Mitte des ursprünglichen Kreises ist M."],
    [134,"Der erste Kreis sichert den Abstand zu M. Der zweite sichert den rechten Winkel. Gesucht sind die gemeinsamen Punkte."],
    [141,"Beide Schnittpunkte T und U erfüllen die Abstandsbedingung. Zeichne die Radien zu ihnen."],
-   [149,"Nach dem Satz des Thales sind die Winkel MTP und MUP recht. Jetzt benutzen wir die andere Richtung des Satzes."],
+   [149,"Jetzt gilt Thales in Vorwärtsrichtung. Die Winkel MTP und MUP sind recht."],
    [154,"Die Gerade durch P und T steht senkrecht auf MT. Damit berührt sie den ersten Kreis genau in T."],
    [161,"Durch P und U verläuft die zweite Tangente. Jeder weitere Berührpunkt müsste auf beiden Kreisen liegen. Mehr Schnittpunkte gibt es nicht."]
  ]},
