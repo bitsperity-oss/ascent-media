@@ -94,7 +94,9 @@
     "m07i03": "src/m07i03/tour.js · Zwei Radienfolgen und beide Spiegelbilder konstruiert. Unvollständige Verbindungen abgelehnt, 2+3=5 als Grenzfall anerkannt. Verlauf und Wiederherstellung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07i04": "src/m07i04/main.js · Radiusänderung, Klappung und Umkehrung über SSS sowie gleiche Lotlängen am spitzen Winkel über SsW. Rechte Winkel in der Umkehrung erst nach der Begründung markiert. Acht Ascent-Ansichten, strict bestanden.",
     "m07i05": "src/m07i05/tour.js · Drei mögliche Linienpaare sowie verschiedene Lotfüße geprüft. Verwechslung mit Seitenhalbierender und Kreis durch Ecke abgewiesen. Fußpunkt-Beschriftung und 7I03 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07i06": "src/m07i06/tour.js · Winkelhalbierende als Irrweg, zwei Mittelsenkrechtenpaare, freie Erklärung und Beweiskarten einschließlich Eindeutigkeit geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07i06": "src/m07i06/tour.js · Winkelhalbierende als Irrweg, zwei Mittelsenkrechtenpaare, freie Erklärung und Beweiskarten einschließlich Eindeutigkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07i07": "src/m07i07/tour.js · Spitz und recht abgelehnt, zwei verschiedene stumpfe Dreiecke gebaut, Wechsel des Beispiels und Beleg für die andere Halbebene geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-7I": "tools/math/playlist-tour.js 7I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben neue Schriftlösungen inklusive SsW, Thales und Konstruktion mit Zirkel und Lineal. Bank an zwei Wegen als zeitversetzte Aufgabe."
   },
   "resume": null
 }
