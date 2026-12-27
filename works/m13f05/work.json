@@ -1,0 +1,32 @@
+{
+  "name": "m13f05",
+  "title": {
+    "de": "Der Wärmesensor"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Ziehe auf einer Messingskala beide Grenzen um einen gemessenen Mittelwert. Welche Temperaturen gehören ins Konfidenzintervall?"
+  },
+  "description": {
+    "de": "Konstruiere aus 16 unabhängigen Messungen ein Intervall für den unbekannten Mittelwert. Prüfe Standardfehler, Halbbreite und eine Deutung für den nächsten Messwert. Ändere danach Umfang und Mittelwert der Messreihe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

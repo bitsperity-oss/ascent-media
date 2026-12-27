@@ -677,7 +677,8 @@
     "m13f01": "src/m13f01/main.js · 23 unabhängige simulierte Messreihen mit je 16 Werten. Offene Bögen 13 und 18, geschlossene Intervallgrenzen und feste Parameterposition auf beiden Geräten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13f02": "src/m13f02/main.js · Originale 23 Messreihen erneut verwendet. Senkrechter und waagerechter Schnitt bei Treffer und Fehlschlag sowie Zähler, Skala und Lesbarkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13f03": "src/m13f03/tour.js · 40 als Erwartungswert und 40 als Beobachtung, Fehlentscheidungen, 50 Keimplätze und eine eigene Antwort mit Kriterien getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m13f04": "src/m13f04/main.js · Einzelmessung, Kopien und gemischte Reihe getestet, Randflächen, Inversion und Breiten bei n = 4, 16, 64 auch im Zwischenbild geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13f04": "src/m13f04/main.js · Einzelmessung, Kopien und gemischte Reihe getestet, Randflächen, Inversion und Breiten bei n = 4, 16, 64 auch im Zwischenbild geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13f05": "src/m13f05/tour.js · Beide Marken per Wischgeste bewegt, vertauschte Enden und falsche Breite abgefangen, per Taste und ± auf Hundertstel justiert. Zwei Fallgrößen und Einzelwertdeutung getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

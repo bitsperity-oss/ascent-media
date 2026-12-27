@@ -1,0 +1,40 @@
+import { attempt,proceed } from "../../tools/math/worksheet.js";
+import { dial } from "../../tools/math/scale.js";
+import { drag } from "../../tools/math/drag.js";
+export default async function(ctx){
+  const {frame,assert,snap,bounds}=ctx;
+  const result=frame.locator(".result:visible");
+  const a="Untere Grenze a",b="Obere Grenze b";
+  const set=async (l,r)=>{
+    await dial(frame,a,l);
+    await dial(frame,b,r);
+  };
+  const x=v=>62+(v-1000)*636/400;
+  const read=async s=>Number(await frame.getByRole("slider",{name:s,exact:true}).inputValue());
+  await drag(ctx,[x(1050),280],[x(1300),280]);
+  assert.ok(Math.abs(await read(a)-1300)<=2);
+  await drag(ctx,[x(1350),356],[x(1190),356]);
+  assert.ok(Math.abs(await read(b)-1190)<=2);
+  await attempt(frame,{se:"1/8",half:"1,96"});
+  assert.match(await result.innerText(),/untere Grenze liegt über/);
+  await set(1100,1300);
+  await attempt(frame,{se:"1/2",half:"0,98"});
+  assert.match(await result.innerText(),/Deine Halbbreite/);
+  await frame.getByRole("button",{name:a+" erhöhen"}).click();
+  assert.equal(await read(a),1101);
+  await set(1102,1298);
+  await attempt(frame,{se:"2/4",half:"1,96/2"});
+  assert.match(await result.innerText(),/gezeigt/);
+  await frame.locator(".illustration").scrollIntoViewIfNeeded();
+  await bounds();await snap("marken");await proceed(frame);
+  await attempt(frame,{width:"0,98",goal:"one"});
+  assert.ok(await frame.locator(".workpad:visible [data-check=retry]").count()>=2);
+  await attempt(frame,{width:"12,98-11,02",goal:"model"});
+  await proceed(frame);
+  await attempt(frame,{factor:"1/2",reason:"change"});
+  assert.match(await result.innerText(),/Mitte stimmt/);
+  await set(1054,1446);
+  await attempt(frame,{factor:2,reason:"variance"});
+  assert.match(await result.innerText(),/gezeigt/);
+  await bounds();await snap("beleg");
+}
