@@ -1,5 +1,6 @@
+import { nextCase } from "../../tools/math/next-case.js";
 import { attempt } from "../../tools/math/worksheet.js";
-export default async function({assert,frame,snap,bounds}){
+const initial=async function({assert,frame,snap,bounds}){
   const btn=name=>frame.getByRole("button",{name,exact:true});
   const result=frame.locator(".result:visible");
   await attempt(frame,{litres:"1/2"});
@@ -19,3 +20,14 @@ export default async function({assert,frame,snap,bounds}){
   await bounds();
   await snap("achtel");
 }
+
+export default nextCase(initial,{
+  "mistake": {
+    "one": "1/3",
+    "both": "2/3"
+  },
+  "answer": {
+    "one": "0,2",
+    "both": "2/5"
+  }
+});

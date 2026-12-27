@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number } from "../../shared/math/tasks/answer.js";
 import { portion } from "../../shared/math/tasks/portion.js";
 import { strip } from "../../shared/math/view/amount.js";
@@ -24,7 +24,7 @@ const pieces=portion({paper:"tide",start:2,limit:8,unit:"ausgewählt",
     }
   }});
 
-exercise({lead:"Stelle deine Lösung als Bild her. Die Strecke oben bleibt ein ganzer Liter.",
+shortTest({lead:"Stelle deine Lösung als Bild her. Die Strecke oben bleibt ein ganzer Liter.",
  steps:[{title:"Ein Anteil vom Vorrat",question:"Du hast 2/3 l Saft. Wie viel sind 3/4 davon? Teile den unteren Streifen mit − oder +. Wähle die passenden Stücke über ihre Nummern aus.",
    widget:pieces,
    validate:({parts=2,selected=[]})=>{
@@ -34,4 +34,9 @@ exercise({lead:"Stelle deine Lösung als Bild her. Die Strecke oben bleibt ein g
    fields:[number("litres","Menge der gewählten Stücke","1/2",{unit:"l",wrong:"Deine Anteile beziehen sich auf den Vorrat von 2/3 l. Ein Viertel dieses Vorrats ist ein Sechstelliter."})],
    hint:"Was gehört hier zum Ganzen? Teile nur den gefüllten Teil in vier. Lege drei dieser Stücke nebeneinander und vergleiche mit einem Liter.",
    solution:"Vier gleiche Stücke aus 2/3 l sind je 1/6 l groß. Drei davon ergeben 3/6 l = 1/2 l. Auch sechs von acht Stücken ergeben dieselbe Menge."}],
- ending:"Ein Viertel des Vorrats bleibt übrig. Dieses Viertel entspricht einem Sechstel des ganzen Liters."});
+ ending:"Ein Viertel des Vorrats bleibt übrig. Dieses Viertel entspricht einem Sechstel des ganzen Liters."}, {title:"Zwei von drei Schalen",
+  question:"Verteile 3/5 l Saft gleichmäßig auf drei Schalen. Zwei davon werden für ein Sorbet verwendet. Wie viel Saft ist in einer Schale und wie viel kommt insgesamt ins Sorbet?",
+  fields:[number("one","Eine Schale","1/5",{unit:"l",wrong:"Denke an drei gleich große Fünftelliter. Jede Schale erhält eines davon."}),
+    number("both","Zwei Schalen","2/5",{unit:"l",wrong:"Du brauchst zweimal den Inhalt einer Schale. Das Ergebnis muss kleiner als der gesamte Vorrat sein."})],
+  hint:"Der Vorrat umfasst drei Fünftel eines Liters. Markiere je ein Fünftel für jede der drei Schalen.",
+  solution:"Die drei Fünftel verteilen sich als 1/5 l pro Schale. Zwei Schalen enthalten 2/5 l, also 0,4 l. Das sind zwei Drittel des Vorrats."});
