@@ -33,7 +33,9 @@ export function sectionView(ctx,p,v,u,{ratio=0,labels=0,marks=0,ink=p.other,fill
     label(ctx,"H",x-w-18,(rim.Y+tip.Y)/2,{size:27,color:p.ink});
     if(u>.22&&u<.8){
       label(ctx,"r",(s.right[0]+x)/2,s.Y-22,{size:26,color:ink});
-      label(ctx,"h",x-18,(s.Y+tip.Y)/2,{size:26,color:p.ink});
+      const at=s.left[0]-13;
+      line(ctx,[[at+6,tip.Y],[at,tip.Y],[at,s.Y],[at+6,s.Y]],ink,2.1);
+      label(ctx,"h",at-15,(s.Y+tip.Y)/2,{size:26,color:p.ink});
     }
   });
   group(ctx,{opacity:marks},()=>{for(const pt of [tip.mid,s.mid,s.right])dot(ctx,...pt,5,p.glow,p.ink,2);});
