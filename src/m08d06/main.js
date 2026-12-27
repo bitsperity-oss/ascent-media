@@ -1,0 +1,28 @@
+import { exercise } from "../../shared/math/tasks/exercise.js";
+import { number,choice } from "../../shared/math/tasks/answer.js";
+import { solvePair } from "../../shared/math/models/system.js";
+import { plane } from "../../shared/math/models/plane.js";
+import { pairPlot,lineKey } from "../../shared/math/view/system.js";
+import { chart } from "../../shared/math/view/chart.js";
+import { label } from "../../shared/math/view/draw.js";
+import { reveal } from "../../shared/math/tasks/reveal.js";
+const a=[-3,1,5],b=[-1,1,13],answer=solvePair(a,b);
+const g=plane([0,6],[0,24],[63,56,406,269]);
+exercise({lead:"Zwei Pegel steigen gleichmäßig. In den ersten sechs Stunden zeigt A die Höhe 3t + 5, B die Höhe t + 13. Die Zeit t zählt in Stunden, die Höhe in Zentimetern.",
+  decoration:false,steps:[{tag:"Schnittpunkt",title:"Gleiche Höhe zur gleichen Zeit",
+    question:"Wann treffen sich die Anzeigen? Wie hoch stehen sie dann? Welchen Abstand hatten sie genau eine Stunde zuvor?",
+    widget:reveal({paper:"tide",alt:"Zwei Pegel A und B nach den Regeln A = 3t + 5 und B = t + 13. Die zweite Gerade ist vorerst verdeckt.",
+      explain:"Die Linien schneiden sich bei vier Stunden und siebzehn Zentimetern.",
+      paint({ctx,p,m,model}){
+        chart(ctx,p,g,{yTitle:"Höhe in cm",xTitle:"Zeit in h",dy:4,dx:1,size:22});
+        pairPlot(ctx,p,g,a,b,{solution:answer,progress:m.range(.1,2.1),show:m.range(2,2.6)});
+        lineKey(ctx,p,507,89,"A = 3t + 5","B = t + 13",{span:243,size:28});
+        label(ctx,model.show&&m.t>=2.6?"S (4 | 17)":"S (? | ?)",619,260,{size:35,color:p.ink,face:"Fraunces"});
+      }}),
+    fields:[number("time","Gemeinsamer Zeitpunkt",answer.x,{unit:"h",wrong:"Stelle 3t + 5 = t + 13 auf. Wie viel holt A pro Stunde auf?"}),
+      number("level","Höhe beider Anzeigen",answer.y,{unit:"cm",wrong:"Die Zeit ist die Eingabe. Setze sie in beide Modelle ein und vergleiche die Ausgaben."}),
+      number("gap","Abstand eine Stunde vorher",2,{unit:"cm",wrong:"In einer Stunde steigt A um drei, B um einen Zentimeter. Um wie viel schrumpft der Vorsprung?"}),
+      choice("order","Wer liegt eine Stunde vorher höher?",{a:"Pegel A",b:"Pegel B",tie:"Beide sind schon gleichauf."},"b",{wrong:"B beginnt mit acht Zentimetern Vorsprung. Welcher Pegel holt den anderen ein?"})],
+    hint:"Lies den Schnittpunkt als gemeinsame Lösung. Am Anfang beträgt der Abstand 13 − 5 Zentimeter.",
+    solution:"Aus 3t + 5 = t + 13 folgt 2t = 8, also t = 4. Beide Höhen sind 17 cm. Bei t = 3 steht A bei 14 cm und B bei 16 cm. Der Vorsprung von B beträgt noch 2 cm."}],
+  ending:"Das Paar (4 | 17) gibt beides an. Vier Stunden vergehen bis zum Treffen bei siebzehn Zentimetern."});

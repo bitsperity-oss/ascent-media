@@ -1,0 +1,32 @@
+{
+  "name": "m08d06",
+  "title": {
+    "de": "Am gleichen Pegel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.5833333333333333,
+  "summary": {
+    "de": "Zwei Pegel steigen. Bestimme Zeit und gemeinsame Höhe und erkläre, was kurz vor dem Treffen mit ihrem Abstand geschieht."
+  },
+  "description": {
+    "de": "Im kurzen Test vergleichst du zwei Anzeigen mit unterschiedlichen Anfangswerten und Anstiegen. Das Ergebnis braucht zwei Koordinaten und passende Einheiten. Prüfe deinen Schnittpunkt eine Stunde früher."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

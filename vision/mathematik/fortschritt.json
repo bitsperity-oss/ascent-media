@@ -152,7 +152,8 @@
     "m08d02": "src/m08d02/main.js · Vorzeichen im Steigungsdreieck, Achsenabschnitt und Schnitt (1 | 5) samt Doppelprobe. Vier Modelltests mit senkrechten und entarteten Fällen sowie Zeilenersatz. Acht Ascent-Ansichten, strict bestanden.",
     "m08d03": "src/m08d03/tour.js · Steigung und Achsenabschnitt in drei Fällen verglichen. Eindeutiger Schnitt als Brüche, parallele und identische Geraden nach Antwort eingeblendet. Acht Ascent-Ansichten, strict bestanden.",
     "m08d04": "src/m08d04/main.js · Ersatz des ganzen Terms, zwei reversible Wege bis zur gleichen Zwischenzeile, Schnitt und Einsetzen in beide Ausgangsgleichungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08d05": "src/m08d05/tour.js · Falsches Vielfaches, falsche rechte Seite, erhaltene Gleichung und Gegenbeispiel (4 | 0) mit Karten und Animation nachgeprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08d05": "src/m08d05/tour.js · Falsches Vielfaches, falsche rechte Seite, erhaltene Gleichung und Gegenbeispiel (4 | 0) mit Karten und Animation nachgeprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08d06": "src/m08d06/tour.js · Vertauschte Koordinaten, Anfangsabstand statt Vorstundendifferenz und korrektes Paar mit Einheiten überprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
