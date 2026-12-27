@@ -1,0 +1,32 @@
+{
+  "name": "m08b05",
+  "title": {
+    "de": "Zurück zum Bauplan"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Polynomial Identities"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Drei ausmultiplizierte Terme liegen vor dir. Stelle die Klammern wieder her und erkläre, woran sich die beiden Minusfälle unterscheiden."
+  },
+  "description": {
+    "de": "Ein Übungsblatt zur Umkehrung der drei binomischen Formeln. Vertauschte Faktoren, Produkte und Quadratschreibweisen sind möglich. Eine abschließende Gegenprobe zeigt, woher der mittlere Term kommt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
