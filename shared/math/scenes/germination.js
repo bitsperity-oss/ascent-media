@@ -2,7 +2,8 @@ import { bench,shadow } from "../material/bench.js";
 import { sapling } from "../material/sapling.js";
 import { seedbed } from "../material/seedbed.js";
 import { gradient,ellipse } from "../view/surface.js";
-import { box,line,group,label,polygon } from "../view/draw.js";
+import { box,dot,line,group,label,polygon,trace } from "../view/draw.js";
+import { ease } from "../core/numbers.js";
 import { scaleBars,barAxes } from "../view/bars.js";
 import { decimal } from "../view/plot.js";
 
@@ -57,9 +58,21 @@ export function seedLaw({rows,law}){
       const top=s.Y(levels[x]+mass),h=s.Y(levels[x])-top;
       const t=progress[j];
       if(t>0&&mass>0){
-        const xx=(s.X(x)-39)*t+267*(1-t),yy=top*t+(y-h/2)*(1-t);
-        box(ctx,xx,yy,78,h,ink,0,p.paper);
-        if(h>30)label(ctx,decimal(mass,2),xx+39,yy+h/2,{size:24,color:p.paper});
+        // Route the cue above previous columns. Never drag a probability
+        // through a different outcome or show it at an intermediate height.
+        const center=s.X(x);
+        if(t<1){
+          const thread=trace([[335,y],[335,12],[center,12],[center,top]],Math.min(1,t/.68));
+          group(ctx,{opacity:1-ease((t-.68)/.31)},()=>{
+            line(ctx,thread,ink,2.4,[4,5]);
+            dot(ctx,...thread.at(-1),7,ink,p.paper,2.3);
+          });
+        }
+        const u=ease((t-.62)/.28);
+        if(u>0)box(ctx,center-39*u,top,78*u,h,ink,0,p.paper);
+        if(h>30)group(ctx,{opacity:ease((t-.86)/.13)},()=>{
+          label(ctx,decimal(mass,2),center,top+h/2,{size:24,color:p.paper});
+        });
       }
       levels[x]+=mass;
     }

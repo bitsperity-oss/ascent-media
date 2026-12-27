@@ -60,6 +60,9 @@ Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrol
 | Möglichkeiten vollständig erfassen | [Zwei Farben](../../src/m07k04/main.js) | `outcomes`, `pair-grid` und `matrix` trennen ein geordnetes Paar von seiner Summe. `trials` zeigt Einzelversuch und Häufigkeiten. |
 | Den Übergang von einer Einheit zur anderen zeigen | [Ein Millimeter](../../src/m07l02/main.js) | `stack` liefert Körper zu jeder Filmzeit. `solid` projiziert die Kanten und Flächen. Tests prüfen Volumenerhalt und Kollisionen während des Umbaus. |
 | Eine Entscheidung durch Gegenbeispiel kippen | [Beet](../../src/m07l06/main.js) | `catchment` trennt Regen, Sammelverlust, Vorrat und Überlauf. `budget` hält die Einheit für alle Streifen konstant. Das Gegenbeispiel wird mit der eigenen Messung geprüft. |
+| Felder in Säulen überführen | [Paare zweier Würfel](../../src/m07k04/main.js) | `lanes` verschiebt in zwei Schritten ganze Zeilen, dann ganze Spalten. Vorab Start- und Zielmitten sowie Mindestabstand einschließlich Rand angeben. Zwischenstände sind zu jeder Zeit in beiden Richtungen abrufbar. |
+| Messwerte sichtbar sortieren | [Glockenblumen](../../src/m08j01/main.js) | `rankPaths` lässt nur direkte Nachbarn auf gegenläufigen Halbkreisen tauschen. Gleiche Werte behalten ihre Reihenfolge. Eine Einheit ist der Platzabstand. In beiden Richtungen gleich skalieren und eine halbe Einheit über und unter jeder Reihe freilassen. |
+| Einen Pfad seinem Ergebnis zuordnen | [Keimlinge](../../src/m10h02/main.js) | `seedLaw` führt eine Spur von der Zeile zur passenden Säule. Überdeckungen mit anderen Säulen vermeiden. Segmente immer an der berechneten Höhe erscheinen lassen. |
 
 ### Bildfolgen gestalten
 
