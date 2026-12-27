@@ -91,7 +91,7 @@ sequence([
    [65,"Vergleiche die gewonnene Höhe mit dem Weg. Von je fünf Metern Weg entfallen drei Meter auf den Höhengewinn.","3 m / 5 m = 3/5"],
    [74,"Gehen wir doppelt so weit, gewinnen wir sechs Meter auf zehn Metern Weg. Der gekürzte Bruch bleibt derselbe.","6/10 = 3/5"],
    [82,"Der Quotient hat keine Einheit. Verwendest du für beide Strecken Zentimeter, erhältst du wieder denselben Wert.","600/1000 = 0,6"],
-   [90,"Auch eine Vergrößerung mit Faktor 1,5 ändert daran nichts. Für jedes rechtwinklige Dreieck mit diesem spitzen Winkel kommt derselbe Wert heraus."],
+   [90,"Auch Faktor 1,5 ändert daran nichts. Der Wert gilt für jedes rechtwinklige Dreieck mit diesem spitzen Winkel."],
    [98,"Deshalb können wir diese Zahl dem Winkel zuordnen. Das funktioniert bei jedem spitzen Winkel."]
  ]},
  {paper:"linen",paint:ratios,lines:[
