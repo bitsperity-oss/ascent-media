@@ -1,0 +1,32 @@
+{
+  "name": "m07f08",
+  "title": {
+    "de": "Der vierte Stapel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Proof"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 6.333333333333333,
+  "summary": {
+    "de": "Die Mitte verschwindet. Gilt die Regel auch für vier aufeinanderfolgende Zahlen? Und für fünf?"
+  },
+  "description": {
+    "de": "Finde einen Gegenfall oder begründe eine Regel für alle ganzen Zahlen. Setze bei vier Stapeln eine eigene Startzahl ein. Bei fünf Stapeln entscheidest du, was ein allgemeines Argument trägt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

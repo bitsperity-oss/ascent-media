@@ -7,7 +7,8 @@
     "m07f04": "src/m07f04/main.js · 25 Szenen in 208 Sekunden. 3(4+2), x, zwei fehlende Paare, Subtraktion. Acht Playeransichten, Zeitsprünge, strikte Prüfung.",
     "m07f05": "src/m07f05/tour.js · Falschansätze, 6+3x, Einsetzen, eigene Probe, unabhängiger Hilfestatus. Acht Ansichten und strikte Prüfung.",
     "m07f06": "src/m07f06/tour.js · Falsches Beispiel, Reihenfolge, Korrektur und freier Weg mit Selbstprüfung. Acht Ansichten und strikte Prüfung.",
-    "m07f07": "src/m07f07/tour.js · Freier Beleg mit Selbstkontrolle, Gegenbeispiel zur geraden Summe, −96 und −97. Acht Ansichten und strikte Prüfung."
+    "m07f07": "src/m07f07/tour.js · Freier Beleg mit Selbstkontrolle, Gegenbeispiel zur geraden Summe, −96 und −97. Acht Ansichten und strikte Prüfung.",
+    "m07f08": "src/m07f08/tour.js · Positives und negatives Gegenbeispiel, allgemeiner Fünferbeweis, Rest zwei und Übergang zur Waage. Acht Ansichten und strikte Prüfung."
   },
   "resume": null
 }
