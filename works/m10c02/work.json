@@ -1,0 +1,32 @@
+{
+  "name": "m10c02",
+  "title": {
+    "de": "Der Kreis schreibt zwei Kurven"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Trigonometric Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.4,
+  "summary": {
+    "de": "Das Holz verschwindet. Ein Zapfen bleibt. Wie entstehen aus seinen beiden Koordinaten Sinus, Kosinus und das Bogenmaß?"
+  },
+  "description": {
+    "de": "Vom Mühlrad zum Einheitskreis und von dort zu zwei Funktionsgraphen. Eine Schnur misst den Winkel, gerichtete Strecken erklären die Vorzeichen. Vergleiche die Bewegung nach ganzen und halben Umdrehungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
