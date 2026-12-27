@@ -1,0 +1,33 @@
+{
+  "name": "m11g07",
+  "title": {
+    "de": "Dieselbe Stelle, andere Zeit"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Lines in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Die Wege zweier Tiere kreuzen sich. Reicht das für ein Treffen, wenn für beide dieselbe Uhr läuft?"
+  },
+  "description": {
+    "de": "Bestimme den gemeinsamen Ort und beide Ankunftszeiten. Schließe eine Begegnung aus oder belege sie mit allen Koordinaten. Ein zweites Paar bewegt sich in anderer Höhe und mit anderem Tempo."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
