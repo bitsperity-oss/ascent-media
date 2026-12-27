@@ -1,0 +1,32 @@
+{
+  "name": "m08i03",
+  "title": {
+    "de": "Der falsche Nenner"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 1.8333333333333333,
+  "summary": {
+    "de": "Nach einem roten Stein steht am nächsten Ast noch 3/7 für Gelb. Finde den Denkfehler und bestimme auch die Chance für den ganzen Weg."
+  },
+  "description": {
+    "de": "Du prüfst einen einzelnen Ast, vergleichst den Griff mit und ohne Zurücklegen und berechnest anschließend die Wahrscheinlichkeit der geordneten Folge Rot, dann Gelb."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -193,7 +193,8 @@
     "m08h08": "src/m08h08/tour.js · Hilfspunkt, Mittelsenkrechte, Vierteldrehung und exakte Unterscheidung von Satz und Umkehrung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-8H": "tools/math/playlist-tour.js 8H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Lösungen zu allen drei Druckaufgaben ergänzt. Rückfrage zum parallelen Schnitt am Dreiecksfenster.",
     "m08i01": "src/m08i01/tour.js · Zwei echte Zufallsversuche, Rückgabe, Protokoll nach Rückkehr und die verschiedenen Möglichkeiten für WW geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08i02": "src/m08i02/main.js · Astbrüche, drei Wege ohne Zurücklegen, sicherer Anschluss nach Weiß und Multiplikation der Anteile geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08i02": "src/m08i02/main.js · Astbrüche, drei Wege ohne Zurücklegen, sicherer Anschluss nach Weiß und Multiplikation der Anteile geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08i03": "src/m08i03/tour.js · Nenner 6 nach Rot, Fall mit Zurücklegen, Unterschied zwischen 3/6 und 2/7 samt ungekürzter Eingabe geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
