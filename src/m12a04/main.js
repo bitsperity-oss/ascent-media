@@ -174,7 +174,7 @@ sequence([
     [263,"Damit ist L für die Basis e gleich eins. Die Ableitung von e hoch x ist an jeder Stelle wieder e hoch x."]
   ]},
   {paint:anyBase,paper:"tide",lines:[
-    [272,"Ist e die einzige solche Basis? Jede positive Zahl b hat die Form e hoch c. Den passenden Exponenten kennen wir als Logarithmus."],
+    [272,"Ist e die einzige solche Basis? Jede Zahl b > 0 lässt sich als eᶜ schreiben. Der Exponent c ist ln b."],
     [279,"Für c ungleich null forme den Startquotienten um. Multipliziere mit c und teile zugleich durch c."],
     [287,"Der kleine Schritt heißt jetzt c mal h. Auch wenn c negativ ist, greift der beidseitige Grenzwert. Der Startfaktor ist genau c."],
     [296,"Bei zwei ist er rund 0,6931. Bei eins ist die ganze Funktion konstant, also hat sie Steigung null."],
