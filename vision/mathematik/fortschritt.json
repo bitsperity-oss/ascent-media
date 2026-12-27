@@ -328,7 +328,9 @@
     "m09l03": "src/m09l03/tour.js · Beide Marken per Tastatur und Berührung, Fehlhöhen als exakte Brüche, Erfolg durch Animation, Einheiten und Radiuscheck. Maßklammer in 9L02 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09l04": "src/m09l04/tour.js · Drei unabhängige Anteile, Diagnose der Messgröße und Mehrdeutigkeit an den Randwerten überprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09l05": "src/m09l05/main.js · Maßstäbliche Füllhöhe, gleichmäßiger Vorrat, Schichtverhältnis 1 zu 7 zu 19 und Definitionsbereich überprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09l06": "src/m09l06/tour.js · Prozentanteile, Begründung und unabhängige Rückrichtung bei 27 l mit 45 cm Höhe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09l06": "src/m09l06/tour.js · Prozentanteile, Begründung und unabhängige Rückrichtung bei 27 l mit 45 cm Höhe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09l07": "src/m09l07/tour.js · Achsenschnitt und Füllkurve bis 13,5 und 32 min sowie Überlauf von 56 l geprüft. 9L05 erneut geprüft. Zusätzliche Tests mit nicht ganzzahligen Raten und Endzeiten. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9L": "tools/math/playlist-tour.js 9L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Drei weitere Aufgaben verbinden Ähnlichkeit, wechselnde Querschnitte und die Voraussetzungen des Modells."
   },
   "resume": null
 }

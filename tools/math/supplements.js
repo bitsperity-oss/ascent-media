@@ -1,6 +1,14 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "9L":[
+    ["Eine gerade kegelförmige Schale mit Spitze unten fasst 54 l. Ihr oberer Radius beträgt 30 cm. Wie groß sind der Radius an der Wasseroberfläche und der Inhalt bei zwei Dritteln der Gesamthöhe?",
+     "Wegen der ähnlichen Achsenschnitte ist r = 30 · 2/3 = 20 cm. V = 54 · (2/3)³ = 16 l.",["9G","8H"]],
+    ["Ein leerer 40 cm hoher Kegel mit unterer Spitze fasst 24 l. Er bekommt 3 l/min. Nach welcher Zeit steht das Wasser bei 20 cm? Wie viel Zeit benötigt die obere Hälfte?",
+     "Bei halber Höhe ist ein Achtel des Volumens erreicht. Für 3 l braucht es 1 min. Es fehlen 21 l, also weitere 7 min. Die beiden Schichten sind gleich hoch und unterschiedlich breit.",["8L","9G"]],
+    ["Die Füllhöhe wächst bei konstantem Zufluss proportional zur Zeit. Welches Gefäß passt dazu, ein stehender Zylinder oder ein Kegel mit Spitze unten? Begründe und nenne zwei Voraussetzungen für dein Modell.",
+     "Beim Zylinder ist die waagerechte Querschnittsfläche A konstant. Pro Zeiteinheit kommt dasselbe Volumen hinzu und damit dieselbe Höhe. Für direkte Proportionalität ab dem Start muss er anfangs leer sein. Bis zum Rand darf etwa kein Wasser abfließen. Beim Kegel wird jede neue Schicht breiter.",["8L"]]
+  ],
   "9K":[
     ["A und B begrenzen einen kurzen Kreisbogen von 148°. Bestimme den Umfangswinkel für je einen Standort auf dem langen und auf dem kurzen Bogen. Weshalb muss der Standort angegeben werden?",
      "Vom langen Bogen aus ist der Gegenbogen 148° groß. Der Winkel ist 74°. Vom kurzen Bogen aus sind es (360° − 148°)/2 = 106°. Die Lage entscheidet, welchen Bogen man halbiert.",["8G","9F"]],

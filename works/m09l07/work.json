@@ -1,0 +1,32 @@
+{
+  "name": "m09l07",
+  "title": {
+    "de": "Die letzte Stunde im Tal"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Die Regenrinne liefert noch eine Stunde lang Wasser. Plane, wann du im Tal zurück sein musst, und rette den Überlauf."
+  },
+  "description": {
+    "de": "Ein Kegel mit der Spitze nach unten soll zu einem bestimmten Pegel umgeleitet werden. Begründe den Volumenanteil, lies die Zeit aus der Zuflussregel ab und kontrolliere am Ende die ganze Wasserbilanz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
