@@ -1,0 +1,32 @@
+{
+  "name": "m09d04",
+  "title": {
+    "de": "Eine Ecke ergänzen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Polynomial Identities"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Ziehe aus einem Quadrat zwei Streifen ab. Warum fehlt in der Rechnung eine Ecke? Finde sie im Scheitel einer Parabel wieder."
+  },
+  "description": {
+    "de": "Zwei gekreuzte Schraffuren machen die doppelt abgezogene Fläche sichtbar. Mit einer Ergänzung um neun wird aus x² − 6x ein vollständiges Quadrat. Das Bild führt zum Term und vom Term zum tiefsten Punkt des Graphen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
