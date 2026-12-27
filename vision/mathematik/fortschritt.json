@@ -620,7 +620,8 @@
     "m12k01": "src/m12k01/main.js · Windbiegung mit konstanter Länge, 160 zugeordnete Messspitzen, vier Klassenbreiten und Übergänge mit Flächenerhalt geprüft. 11 zusätzliche Schnittbilder und Modelltests bis in schmale Randintervalle. Acht Ascent-Ansichten, strict bestanden.",
     "m12k02": "src/m12k02/main.js · Gezählte Köpfe, verschieden breite Klassen, Dichte 2 pro cm, Band bis Breite null, Integral und Anzeige auf Messingmaßstab geprüft. Anzeige und Zeiger runden aus derselben Position. Acht Ascent-Ansichten, strict bestanden.",
     "m12k03": "src/m12k03/tour.js · Freigabe nach begründeter Vorhersage, zwei identische Achsenpositionen, 252/1024, Einzelpunkt und Rundungshalbintervall geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12k04": "src/m12k04/main.js · Gipfel, Wendepunkte, Ableitungen und Gauß-Integral im Bild geprüft. Erhalt der schraffierten Wahrscheinlichkeit von 37 bis 46 cm in 61 Schritten numerisch bestätigt. Acht Ascent-Ansichten, strict bestanden."
+    "m12k04": "src/m12k04/main.js · Gipfel, Wendepunkte, Ableitungen und Gauß-Integral im Bild geprüft. Erhalt der schraffierten Wahrscheinlichkeit von 37 bis 46 cm in 61 Schritten numerisch bestätigt. Acht Ascent-Ansichten, strict bestanden.",
+    "m12k05": "src/m12k05/tour.js · Gipfel und Wendepunkt, zwei getrennte Intervallgriffe mit Touch und Maus, vertauschte z-Grenzen, Termberechnung und 81,86 % geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

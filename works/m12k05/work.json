@@ -1,0 +1,32 @@
+{
+  "name": "m12k05",
+  "title": {
+    "de": "Das mittlere Band"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Normal Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.016666666666667,
+  "summary": {
+    "de": "Forme aus Gipfel und Wendepunkt eine Normalglocke für Halmlängen. Markiere ein Band, standardisiere beide Grenzen und bestimme seine Fläche."
+  },
+  "description": {
+    "de": "Konstruktion mit zwei unabhängigen Griffen für Zentrum und Streuung. Die digitale Tabelle zur Standardnormalverteilung rechnet mit selbst gewählten Grenzen. Bewertet werden Skizze, Schraffur, standardisierte Grenzen und Anteil."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
