@@ -580,7 +580,8 @@
     "m12f06": "src/m12f06/main.js · Erste Schätzungen, Einheitenrechnung, Ausgleichsflächen und Zwischenwertsatz. Modelltest für fünf Profile. Tiefenmarke in beiden Bildschirmgrößen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12f07": "src/m12f07/tour.js · Schnittstellenmenge, faktorisierter Abstand und exakte Fläche. Neue Probe mit oberer Parabel und negativer Bilanz geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12f08": "src/m12f08/tour.js · Zwei Achsenbeiträge, Vorzeichen per Klick und Tastatur, sechs exakte Tabellenfelder und Fehlbetrag im Gutachten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-12F": "tools/math/playlist-tour.js 12F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Freies Flussbett, Stammfunktionen, Substitution, Querschnitt und Anwendung. Beide Aufgaben auf dem Blatt mit exakten Lösungen geprüft."
+    "review-12F": "tools/math/playlist-tour.js 12F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Freies Flussbett, Stammfunktionen, Substitution, Querschnitt und Anwendung. Beide Aufgaben auf dem Blatt mit exakten Lösungen geprüft.",
+    "m12g01": "src/m12g01/main.js · Senkrechte Projektion aus derselben Astgeometrie, Kamerafahrt und Translation ins 3-4-5-Dreieck geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

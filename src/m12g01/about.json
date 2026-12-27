@@ -1,0 +1,33 @@
+{
+  "name": "m12g01",
+  "title": {
+    "de": "Im Schatten der Fichte"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Dot Product"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 1.2,
+  "summary": {
+    "de": "Ein Ast, sein Schatten und zwei Lichtstrahlen. Betrachte dieselbe Strecke von der Seite und zerlege sie in eine Höhe und einen Weg am Boden."
+  },
+  "description": {
+    "de": "Senkrechtes Licht schickt die beiden Enden eines idealisierten geraden Astes zum Weg. Eine Kamerafahrt legt das Lotdreieck frei. Der Abstand der Endpunkte bleibt beim Verschieben erhalten. Ein Ast von fünf Längeneinheiten hat hier einen Schatten von vier."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
