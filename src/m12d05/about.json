@@ -1,0 +1,33 @@
+{
+  "name": "m12d05",
+  "title": {
+    "de": "Zwei Bäche, ein Teich"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Integral Calculus",
+    "Definite Integrals"
+  ],
+  "tags": [
+    "msc2020-97i50"
+  ],
+  "minutes": 3.1166666666666667,
+  "summary": {
+    "de": "Die beiden Leitungen wechseln zu verschiedenen Zeiten ihre Rate. Erst gemeinsame Streifen machen aus zwei Zeitplänen eine Bilanz."
+  },
+  "description": {
+    "de": "Zerlege die Zeit an jedem Wechsel. Sieh, wie sich Beiträge addieren, verdoppeln und beim Umkehren das Vorzeichen wechseln. Der Weg von einer endlichen Summe zur Linearität des bestimmten Integrals erklärt auch negative Faktoren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
