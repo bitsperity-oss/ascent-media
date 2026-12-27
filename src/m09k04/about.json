@@ -1,0 +1,33 @@
+{
+  "name": "m09k04",
+  "title": {
+    "de": "Innen, außen, genau darauf"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4.333333333333333,
+  "summary": {
+    "de": "Liegt der Mittelpunkt im Blickwinkel, auf einem seiner Schenkel oder außerhalb? Baue den Beweis für alle drei Fälle auf."
+  },
+  "description": {
+    "de": "Ein Durchmesser durch C zerlegt das Problem. Entscheide jeweils, ob die Winkel addiert oder subtrahiert werden. Begründe den allgemeinen Satz mit einer Beweiskette oder einem eigenen Text und prüfe den großen Gegenbogen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
