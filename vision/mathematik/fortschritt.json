@@ -688,7 +688,8 @@
     "m13g02": "src/m13g02/main.js · Für dieselben Zufallszahlen 23 und 28, Schwellen ab 27, 28, 29 und 30 sowie tatsächliches Risiko und beobachteten p-Wert getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13g03": "src/m13g03/tour.js · 20 und 14 als unpassende Grenzen getestet. 15 per Pfeiltaste gesetzt, 16 per Wischgeste gewählt. 2,07 %, 5,77 % und p-Wert 0,59 % auseinandergehalten. Acht Ascent-Ansichten, strict bestanden.",
     "m13g04": "src/m13g04/main.js · Zusammenhang der Spiegelbilder bei 20 Würfen, ungleiche Säulenzahlen bei p = 0,6 und leere Bereiche bei fünf Würfen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13g05": "src/m13g05/tour.js · Gezielt überlappende und zu breite Bereiche erprobt, je eine Grenze mit Touch bewegt. Entscheidungsbereich, Gesamtrisiko und zwei p-Wert-Ränder geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13g05": "src/m13g05/tour.js · Gezielt überlappende und zu breite Bereiche erprobt, je eine Grenze mit Touch bewegt. Entscheidungsbereich, Gesamtrisiko und zwei p-Wert-Ränder geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13g06": "src/m13g06/main.js · Wahre Situation und Entscheidung in vier Feldern, wechselndes p bei fester Grenze 15, α bei p = 0,5 und β bei mehreren Alternativen sowie Vergleich der Grenzen 14 bis 16 geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
