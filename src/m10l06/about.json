@@ -1,0 +1,32 @@
+{
+  "name": "m10l06",
+  "title": {
+    "de": "Ein neues Modell für den Farn"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 9,
+  "summary": {
+    "de": "Die Zuwächse sinken von vier auf drei. Entwirf eine neue Wachstumsregel für den Farn und lege die Kontrolle für Tag drei fest."
+  },
+  "description": {
+    "de": "Drei als exakt gesetzte Flächen bestimmen in einer ausgewählten Modellfamilie die freie Restfläche und den täglich verbrauchten Anteil. Leite die Regel ab, rechne die Prognose auf zwei Wegen aus und plane eine unabhängige Messung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

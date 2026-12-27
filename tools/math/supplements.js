@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10L":[
+    ["Eine Fläche wächst von 6 auf 10 cm² in einem Tag. Notiere für morgen je eine lineare und eine exponentielle Vorhersage. Erst danach kommt die Kontrolle mit 13 ± 0,3 cm². Was folgt bei exakten Startwerten?",
+     "Linear 10 + 4 = 14 cm². Exponentiell 10 · 10/6 = 50/3 cm². Beide Vorhersagen liegen oberhalb von 13,3 cm². Unter den Annahmen passt keine von beiden. Der neue Zuwachs liegt zwischen 2,7 und 3,3 cm².",["10A","10I"]],
+    ["Ein Modellbecken enthält an drei Tagen nacheinander exakt 4, 10 und 13 l. Es füllt täglich denselben Anteil der noch freien Kapazität. Bestimme Kapazität, Anteil und nächsten Bestand. Wie prüfst du deine Vorhersage?",
+     "Die Zuwächse sind 6 und 3 l. Es bleibt jeweils die Hälfte der Lücke. Die anfängliche Lücke war 12 l, die Kapazität also 16 l. Der nächste Bestand ist 13 + 1,5 = 14,5 l. Prognose vor der Messung notieren, nach genau einem Tag unter gleichen Bedingungen messen, mit dem Messbereich vergleichen und bei Bedarf an einer weiteren neuen Messung prüfen.",["10F","10I"]]
+  ],
   "10J":[
     ["Negiere die Behauptung, für alle ganzen x gelte x² > x. Widerlege sie und beweise anschließend die abgeschwächte Aussage x² ≥ x für alle ganzen x.",
      "Es gibt eine ganze Zahl x mit x² ≤ x. Zum Beispiel x = 1. Für x ≥ 1 sind x und x − 1 beide nichtnegativ. Für ganzes x ≤ 0 sind beide nichtpositiv. Also gilt immer x(x − 1) ≥ 0. Bei reellen x zwischen 0 und 1 wäre das anders.",["8B","9H"]],
