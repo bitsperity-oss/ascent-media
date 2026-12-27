@@ -1,0 +1,32 @@
+{
+  "name": "m13i04",
+  "title": {
+    "de": "Was im Schatten fehlt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Linear Maps"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Im Pavillon verschwindet die Höhe. Welche Vektoren verschwinden vollständig, und wie viele unabhängige Richtungen behält das Bild?"
+  },
+  "description": {
+    "de": "Verfolge eine Projektion von ℝ³ nach ℝ² bis zu ihrer Matrix. Unterscheide den Kern von den übrigen Urbildgeraden. Eine ergänzte Basis erklärt die Dimensionsformel auch für andere lineare Abbildungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
