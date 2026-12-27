@@ -126,7 +126,7 @@ function restore({ctx,p,m}){
 sequence([
  {paper:"meadow",paint:opening,lines:[
   [0,"Für die Blumen brauchen wir Erde. Wie groß ist das Beet? Folge dem Rand einmal bis zum Startpunkt."],
-  [8,"An der sechseckigen Form fällt eine Ecke nach innen. Wir betrachten das Beet genau von oben. Die benachbarten Seiten stehen senkrecht aufeinander."],
+  [8,"Blick von oben. Das Beet hat sechs Ecken. Eine springt nach innen. Benachbarte Seiten stehen senkrecht aufeinander."],
   [16,"Ein Kästchen ist einen Meter lang und einen Meter breit. Sein Inhalt ist unsere Einheit.","1 m · 1 m = 1 m²"],
   [24,"Darfst du zwei beliebige Ecken verbinden, um das Beet zu zerlegen? Die gestrichelte Strecke führt über den Weg außerhalb. Dieser Schnitt hilft uns nicht."]
  ]},
@@ -144,7 +144,7 @@ sequence([
   [100,"Von dort führen drei innere Diagonalen zu den übrigen nicht benachbarten Ecken. Sie bilden vier Dreiecke."],
   [108,"Oben liegt ein halbes Rechteck. Beim linken Dreieck wählen wir die sechs Meter lange linke Außenkante als Grundseite.","5 · 3 : 2 = 7,5"],
   [115,"Die zugehörige Höhe steht senkrecht auf der Grundseite. Sie läuft hier waagerecht von der Kerbe nach links.","6 · 5 : 2 = 15"],
-  [122,"Zum unteren Rand sind es senkrecht drei Meter. Mit der ganzen Breite als Grundseite ergibt das dreizehneinhalb Quadratmeter.","9 · 3 : 2 = 13,5"],
+  [122,"Die ganze Breite ist die Grundseite. Die Höhe misst senkrecht dazu drei Meter. Das ergibt 13,5 m².","9 · 3 : 2 = 13,5"],
   [129,"Das kleine Dreieck rechts hat die halbe Fläche eines vier mal drei Meter großen Rechtecks.","4 · 3 : 2 = 6"],
   [137,"Die vier Inhalte addieren sich zum selben Ergebnis. Bei einem anderen Vieleck prüfst du zuerst, ob jede Diagonale innen bleibt.","7,5 + 15 + 13,5 + 6 = 42"]
  ]},
