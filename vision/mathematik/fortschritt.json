@@ -327,7 +327,8 @@
     "m09l02": "src/m09l02/main.js · Gemeinsame Schnittebene für Radien und Höhe, maßstäbliche Draufsicht, Ähnlichkeit, Flächen- und Volumengesetz im Film geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09l03": "src/m09l03/tour.js · Beide Marken per Tastatur und Berührung, Fehlhöhen als exakte Brüche, Erfolg durch Animation, Einheiten und Radiuscheck. Maßklammer in 9L02 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09l04": "src/m09l04/tour.js · Drei unabhängige Anteile, Diagnose der Messgröße und Mehrdeutigkeit an den Randwerten überprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09l05": "src/m09l05/main.js · Maßstäbliche Füllhöhe, gleichmäßiger Vorrat, Schichtverhältnis 1 zu 7 zu 19 und Definitionsbereich überprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09l05": "src/m09l05/main.js · Maßstäbliche Füllhöhe, gleichmäßiger Vorrat, Schichtverhältnis 1 zu 7 zu 19 und Definitionsbereich überprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09l06": "src/m09l06/tour.js · Prozentanteile, Begründung und unabhängige Rückrichtung bei 27 l mit 45 cm Höhe geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
