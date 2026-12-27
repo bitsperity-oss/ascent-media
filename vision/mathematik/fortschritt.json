@@ -512,7 +512,8 @@
     "m11j06": "src/m11j06/tour.js · Entscheidung vor der Parametrisierung, alternative Stützpunkte, Richtung und Skalierung, falsche Richtung, Einzelpunkt und neuer Widerspruch geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11j07": "src/m11j07/tour.js · Kantenmodell per Touch und Maus, notwendige und hinreichende Bedingung, zwei Parametrisierungen, Messwürfel und exakte Länge 2√3 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-11J": "tools/math/playlist-tour.js 11J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Matrixaufgaben mit Protokoll und Rückweg. Dreifachschnitt und Grenze des Messmodells getrennt geprüft.",
-    "m11k01": "src/m11k01/tour.js · Eigene Tageskurve per Touch, Maus und Tastatur, Änderung zurück und erneut, Reststreifen, feinste Teilung, Pause und reduzierte Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11k01": "src/m11k01/tour.js · Eigene Tageskurve per Touch, Maus und Tastatur, Änderung zurück und erneut, Reststreifen, feinste Teilung, Pause und reduzierte Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11k02": "src/m11k02/main.js · Uhr, Wasserstrahl und Skala gekoppelt. Zwei Einheitenwege, ungleiche Breiten, konstante und gekrümmte Raten sowie Abfluss verglichen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

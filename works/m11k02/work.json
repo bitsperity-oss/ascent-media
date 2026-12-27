@@ -1,0 +1,32 @@
+{
+  "name": "m11k02",
+  "title": {
+    "de": "Die Einheit des Rechtecks"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Units and Conversions"
+  ],
+  "tags": [
+    "msc2020-97f70"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Was steckt in einem Rechteck aus 30 Sekunden und vier Litern pro Minute? Verfolge dieselbe Menge auf der Uhr, im Gefäß und im Graphen."
+  },
+  "description": {
+    "de": "Von der konstanten Rate zum wechselnden Zufluss. Rechne Minuten und Sekunden auf zwei Wegen um, addiere Streifen unterschiedlicher Breite und unterscheide eine genaue Bilanz von der Schätzung an einer Kurve."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
