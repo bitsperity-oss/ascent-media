@@ -1,0 +1,32 @@
+{
+  "name": "m07b06",
+  "title": {
+    "de": "Drei Viertel von was?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Welches Ganze ist gemeint, wenn du drei Viertel von zwei Drittellitern abmisst?"
+  },
+  "description": {
+    "de": "Stelle eine Teilung ein, wähle Stücke eines Vorrats und gib ihr gemeinsames Volumen an. Die Literstrecke bleibt darüber sichtbar. Jede passende Auswahl gleich großer Stücke zählt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

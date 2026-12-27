@@ -1,0 +1,6 @@
+.partition,.pieces{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:8px 10px 12px}
+.partition{padding:10px 10px 0}
+.partition output{min-width:145px;text-align:center;font-size:16px}
+.pieces button{padding:5px;min-width:46px;border-radius:12px}
+.pieces button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+.pieces button[aria-pressed=true]::before{content:"✓"}
