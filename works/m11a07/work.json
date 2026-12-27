@@ -1,0 +1,33 @@
+{
+  "name": "m11a07",
+  "title": {
+    "de": "Der letzte helle Streifen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 6.166666666666667,
+  "summary": {
+    "de": "Acht Sekunden, vier, zwei, eine. Bestimme die gesamte Leuchtzeit und den ersten Zeitpunkt, ab dem zusammen weniger als eine Zehntelsekunde Licht fehlt."
+  },
+  "description": {
+    "de": "Ein Leuchtturm führt zur unendlichen geometrischen Reihe. Unterscheide Einzelblitz, Teilsumme und Rest, begründe die Grenzzeit und entscheide, was eine reale Uhr mit festen Pausen messen würde."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

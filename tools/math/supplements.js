@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "11A":[
+    ["Ein Signal weicht im Schritt n ≥ 1 um (−1)ⁿ · 4/(n + 1) cm von der Mitte ab. Liegen alle Werte ab n = 15 im offenen Band mit Radius 0,25 cm? Bestimme den ersten sicheren Index und begründe, ob ein Grenzwert existiert.",
+     "Bei n = 15 ist der Betrag 4/16 = 0,25 cm. Er liegt noch auf dem Rand. Ab n = 16 gilt 4/(n + 1) ≤ 4/17 < 0,25. Für jedes ε > 0 genügt N > 4/ε. Für n ≥ N ist der Betrag dann kleiner als ε. Trotz wechselnder Vorzeichen konvergiert die Abweichung gegen null.",["9I","10J"]],
+    ["Lege 9 cm, 3 cm, 1 cm und immer weiter ein Drittel des vorigen Streifens aneinander. Wie lang sind die ersten n Streifen insgesamt? Begründe die Grenzlänge und finde die kleinste Anzahl mit einem Rest unter 1 mm.",
+     "Der dritte Teil der Summe lässt sich um einen Platz verschieben. Durch Subtraktion folgt (1 − 1/3)Sₙ = 9(1 − (1/3)ⁿ). Damit ist Sₙ = 13,5(1 − (1/3)ⁿ) cm. Wegen 3ⁿ ≥ 1 + 2n geht der Rest 13,5/3ⁿ gegen null. Die Grenzlänge beträgt 13,5 cm. Nach vier Streifen fehlen 1/6 cm, nach fünf 1/18 cm. Fünf genügen erstmals für weniger als 0,1 cm.",["9I","10F"]]
+  ],
   "10L":[
     ["Eine Fläche wächst von 6 auf 10 cm² in einem Tag. Notiere für morgen je eine lineare und eine exponentielle Vorhersage. Erst danach kommt die Kontrolle mit 13 ± 0,3 cm². Was folgt bei exakten Startwerten?",
      "Linear 10 + 4 = 14 cm². Exponentiell 10 · 10/6 = 50/3 cm². Beide Vorhersagen liegen oberhalb von 13,3 cm². Unter den Annahmen passt keine von beiden. Der neue Zuwachs liegt zwischen 2,7 und 3,3 cm².",["10A","10I"]],

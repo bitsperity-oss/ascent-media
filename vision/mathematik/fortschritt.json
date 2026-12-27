@@ -437,7 +437,9 @@
     "m11a03": "src/m11a03/tour.js · Gegenbeispiel zur Konvergenz, engste Schranken und Vorzeichen der Differenz. Punktfolgen nach der Festlegung. Acht Ascent-Ansichten, strict bestanden.",
     "m11a04": "src/m11a04/tour.js · Holzstreifen und Subtraktion, Karten und eigener Beweis mit Kriterien, q = −2 und q = 1. Acht Ascent-Ansichten, strict bestanden.",
     "m11a05": "src/m11a05/main.js · Offene Messlehre, wechselnde Startindizes und Umkehrung der Quantoren. Exakter Grenzfall 3/30 = 0,1. Acht Ascent-Ansichten, strict bestanden.",
-    "m11a06": "src/m11a06/tour.js · Rand bei 100, strikte Wahl und Abschätzung für alle n ≥ N. Neue Probe mit 5/(2n + 1) und Vorzeichenwechsel. Acht Ascent-Ansichten, strict bestanden."
+    "m11a06": "src/m11a06/tour.js · Rand bei 100, strikte Wahl und Abschätzung für alle n ≥ N. Neue Probe mit 5/(2n + 1) und Vorzeichenwechsel. Acht Ascent-Ansichten, strict bestanden.",
+    "m11a07": "src/m11a07/tour.js · Einzeldauer, endliche Summe, Grenzwert, Rest nach sieben und acht Signalen sowie Pausen getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-11A": "tools/math/playlist-tour.js 11A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Offene Bänder, Vorzeichenwechsel und Summenbeweis bis zum Transfer am Leuchtturm. Zwei ergänzende Rechenwege auf dem Blatt."
   },
   "resume": null
 }
