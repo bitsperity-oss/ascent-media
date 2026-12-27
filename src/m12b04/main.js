@@ -75,16 +75,16 @@ sequence([
   ]},
   {paint:pair,paper:"meadow",lines:[
     [49,"Schreibe die beiden Schritte nebeneinander. In der oberen Zeile laufen die Werte von links nach rechts."],
-    [57,"Darunter notieren wir die lokalen Änderungsfaktoren. Der erste ist immer zwei. Eine kleine Winkeldifferenz links wird verdoppelt."],
+    [57,"Darunter stehen die Änderungsfaktoren. Der erste verdoppelt jede kleine Winkeldifferenz."],
     [63,"Die Steigung des Sinus beim Winkel u am zweiten Rad ist cos u. Zu Beginn beträgt dieser zweite Faktor eins."],
-    [69,"Beide Wirkungen zusammen ergeben bei null zweimal eins. Ändert sich x ein wenig, so kommt bei der Höhe ungefähr das Doppelte an."],
+    [69,"Bei null wirken die Faktoren 2 und 1. Eine kleine Änderung von x bewirkt etwa die doppelte Höhenänderung."],
     [76,"Am höchsten Punkt läuft der Winkel weiter. Die Höhe ändert sich in diesem Moment mit Rate null."],
   ]},
   {paint:end,paper:"night",lines:[
     [86,"Beim Durchgang nach unten ist der zweite Faktor minus eins. Die Gesamtsteigung wird minus zwei.","y′(x) = 2 cos(2x)"]
   ]},
   {paint:identify,paper:"linen",lines:[
-    [96,"Warum multiplizieren wir die Faktoren? Nimm g differenzierbar bei x und f differenzierbar am zugehörigen Zwischenwert u gleich g von x."],
+    [96,"Warum multiplizieren wir? Sei g bei x differenzierbar und f beim zugehörigen Zwischenwert u = g(x)."],
     [103,"Ein Schritt h bei der Eingabe erzeugt einen Schritt z bei der Zwischenzahl."],
     [111,"Den endgültigen Zuwachs teilen wir wie gewohnt durch den ersten Schritt. Der Nenner h darf dabei nie null sein."],
     [119,"Für z ungleich null können wir durch z teilen und mit z multiplizieren. So entstehen zwei bekannte Quotienten."],
