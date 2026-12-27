@@ -1,0 +1,33 @@
+{
+  "name": "m09a07",
+  "title": {
+    "de": "Wenn zehn Meter nicht reichen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Zwanzig Zentimeter Seilreserve. Reicht das, um die Mitte einen ganzen Meter über die Befestigungen zu heben?"
+  },
+  "description": {
+    "de": "Das Seil vom Beginn der Playlist kehrt zurück. Rechne mit den halben Längen, bestimme die maximal mögliche Höhe im idealisierten Modell und runde erst am Ende. Die Messung bezieht sich auf die waagerechte Linie zwischen den beiden Befestigungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
