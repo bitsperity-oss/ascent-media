@@ -1,0 +1,32 @@
+{
+  "name": "m08l06",
+  "title": {
+    "de": "Die Marke bei 23 Litern"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Affine Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Eine Marke bei 23 Litern. Bestimme den Zeitpunkt und prüfe, ob das Fass nach doppelter Zeit die doppelte Wassermenge enthält."
+  },
+  "description": {
+    "de": "In einem kurzen Test rechnest du vom Zielwert zur Zeit zurück. Für die doppelte Zeit unterscheidest du Zuwachs und Gesamtvorrat. Ein Blick auf Minute null prüft die Behauptung über Proportionalität."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
