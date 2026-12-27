@@ -1,0 +1,32 @@
+{
+  "name": "m09f06",
+  "title": {
+    "de": "Ein Stück vom Kreis"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 1.5833333333333333,
+  "summary": {
+    "de": "Ein Kreisausschnitt hat den Winkel π/3 und den Radius 6 cm. Bestimme seine Maße und erschließe beim zweiten Ausschnitt den Radius rückwärts."
+  },
+  "description": {
+    "de": "Welche Längen und Flächen passen zu derselben Drehung? Berechne im ersten Fall den Bogen und die Sektorfläche. Prüfe an einem neuen Sektor, wie du aus Fläche und Bogen den Radius rekonstruierst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

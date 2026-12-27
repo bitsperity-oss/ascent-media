@@ -274,7 +274,8 @@
     "m09f02": "src/m09f02/main.js · Beide Halbdreiecke, Sehnen- und Tangentenumfang, Schranken für die Lücke und Flächenargument in 25 Zeitmarken geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09f03": "src/m09f03/tour.js · Drei Schließbedingungen und sechs Umfänge mit trigonometrischen Eingaben und Rundung geprüft. Probe zu sicheren π-Schranken bestanden. Acht Ascent-Ansichten, strict bestanden.",
     "m09f04": "src/m09f04/main.js · Schnur bei mehreren Krümmungen auf konstante Länge geprüft, Bogenmaß, Reststück und Flächenskalierung im Film gesichtet. Acht Ascent-Ansichten, strict bestanden.",
-    "m09f05": "src/m09f05/tour.js · Winkel, Bogen, ganzer Umfang und Sektorfläche getrennt geprüft. Trockenes Zentrum und Aussagegrenzen des Modells einbezogen. Acht Ascent-Ansichten, strict bestanden."
+    "m09f05": "src/m09f05/tour.js · Winkel, Bogen, ganzer Umfang und Sektorfläche getrennt geprüft. Trockenes Zentrum und Aussagegrenzen des Modells einbezogen. Acht Ascent-Ansichten, strict bestanden.",
+    "m09f06": "src/m09f06/tour.js · Kreisanteil und exakte π-Terme geprüft. Zweite unabhängige Probe aus Bogen und Fläche mit Winkel über π bestanden. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
