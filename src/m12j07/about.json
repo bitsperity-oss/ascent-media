@@ -1,0 +1,32 @@
+{
+  "name": "m12j07",
+  "title": {
+    "de": "Der unterste Balken"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 3.9833333333333334,
+  "summary": {
+    "de": "Welche untere Grenze macht die Prognose für zehn Samen möglichst eng? Bestimme die Einzelchancen, lege die Balken fest und prüfe 95 Prozent."
+  },
+  "description": {
+    "de": "Ein Übungsblatt zur Binomialverteilung verbindet die Rechnung in einer Tabelle mit der interaktiven Wahl der unteren Intervallgrenze und einer unabhängigen Kontrolle über die Verteilungsfunktion."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

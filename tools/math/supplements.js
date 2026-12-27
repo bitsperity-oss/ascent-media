@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "12J":[
+    ["Eine Baumschule sät unabhängige Samen mit p = 0,64. Wie verändern sich Erwartungswert und Standardabweichung des Anteils, wenn statt 36 nun 144 Samen in jede Schale kommen? Was bewirken bei gleichbleibenden 36 Samen viermal so viele Schalen?",
+     "Für H = X/n gilt E(H) = p = 0,64. Aus Var(X) = np(1 − p) folgt σ(H) = √(p(1 − p)/n). Wegen √(0,64 · 0,36) = 0,48 sind das 0,48/6 = 0,08 und 0,48/12 = 0,04. Viermal so viele Schalen bei unverändertem n zeigen dieselbe Verteilung von H mit mehr Beobachtungen. Die Modellstreuung pro Schale bleibt 0,08.",["11I","11H"]],
+    ["Auf einem Hang stehen 60 junge Bäume in einer trockenen und 140 in einer feuchten Zone. Ein Team untersucht nur 40 Bäume am Bach in der feuchten Zone. Entwirf eine Auswahl von 40 Bäumen mit gleicher Auswahlchance und fester Vertretung beider Zonen. Was bleibt ungewiss?",
+     "In jeder Zone nummerieren und gleichwahrscheinlich ohne Zurücklegen 12 von 60 und 28 von 140 ziehen. Der Auswahlsatz beträgt in beiden Fällen 1/5. Der Bachplan schließt einen Teil des Hanges aus. Seine Verzerrungsrichtung ist ohne weitere Angaben unklar. Auch ein fair gezogener Anteil kann zufällig vom Anteil auf dem ganzen Hang abweichen.",["10I"]],
+    ["Sechs Lampen leuchten im Modell unabhängig mit Wahrscheinlichkeit 1/2. Reicht das Prognoseintervall von zwei bis vier leuchtenden Lampen für 80 %? Ergänze gegebenenfalls nur einen Nachbarwert und gib die neue Abdeckung an.",
+     "Zwei, drei und vier haben die Gewichte 15, 20 und 15 unter 64 gleich wahrscheinlichen Mustern. 50/64 = 78,125 % verfehlt das Ziel. Sowohl die Eins als auch die Fünf bringen 6/64 hinzu. [1, 4] und [2, 5] erreichen je 56/64 = 87,5 %. Bei ganzen Trefferzahlen springt die Abdeckung über das Ziel hinaus.",["11H","11I"]],
+    ["Von sechs Lampen leuchten vier. Gib die Punktschätzung für p an. Beweist diese Beobachtung, dass die Modellchance 1/2 falsch ist? Begründe rechnerisch.",
+     "Der Anteil 4/6 = 2/3 ist die Punktschätzung. Bei p = 1/2 hat dieses Ergebnis die positive Wahrscheinlichkeit 15/64. Es widerspricht der Chance 1/2 also nicht logisch. Eine Beobachtung legt den unbekannten Parameter nicht eindeutig fest.",["11H"]]
+  ],
   "11L":[
     ["Ein Becken enthält bei Minute 0, 1, 2 genau 4, 9, 12 Liter. Bestimme das quadratische Modell V(t) = at² + bt + c. Reichen die Messungen aus, um den Wert bei Minute 3 unter allen denkbaren Funktionen eindeutig festzulegen?",
      "c = 4, a + b = 5, 4a + 2b = 8. Subtraktion der doppelten zweiten Gleichung von der dritten liefert 2a = −2. Daher b = 6. V(t) = 4 + 6t − t² liefert V(3) = 13 l. Auch V(t) − t(t−1)(t−2)/6 trifft alle drei Messungen und liefert bei 3 nur 12 l. Die Eindeutigkeit hängt an der Wahl der Modellklasse.",["11J","10D"]],
