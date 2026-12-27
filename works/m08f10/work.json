@@ -1,0 +1,32 @@
+{
+  "name": "m08f10",
+  "title": {
+    "de": "Eine zweite irrationale Länge"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Aus acht Quadratmetern werden vier gleiche Felder. Kann die große Seitenlänge in Metern ein Bruch sein? Begründe deinen Schluss."
+  },
+  "description": {
+    "de": "Ein geometrischer Schnitt übersetzt ein Problem über √8 in eines über √2. Finde den Wurzelterm, forme eine hypothetische Bruchdarstellung um und schreibe deinen eigenen Widerspruchsbeweis mit Selbstkontrolle."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

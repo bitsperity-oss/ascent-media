@@ -172,7 +172,9 @@
     "m08f06": "src/m08f06/main.js · Vier Halbierungen mit Quadrattest, konstante Rechteckfläche sieben und exakte Grenzen nach Schritt zwei geprüft. Beim Zoom bleiben beide Brüche unverändert. Acht Ascent-Ansichten, strict bestanden.",
     "m08f07": "src/m08f07/tour.js · Zwei äquivalente Tabellenformeln und individuelle Schranken geprüft. Richtiger erster Wert bei falscher Folgeregel abgewiesen. Zinsblatt 8A05 erneut getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m08f08": "src/m08f08/tour.js · Paare am Rand und allgemeiner Term 2k(k+1), unzulässige Umkehrung abgefangen. Kartenbeweis und freie Begründung geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08f09": "src/m08f09/tour.js · Wahl eines teilerfremden Paares, Quadrieren beider Bruchteile und Widerspruch geprüft. Dezimalanzeige als Scheinbeweis abgefangen, eigener Beweis mit Kriterien. Acht Ascent-Ansichten, strict bestanden."
+    "m08f09": "src/m08f09/tour.js · Wahl eines teilerfremden Paares, Quadrieren beider Bruchteile und Widerspruch geprüft. Dezimalanzeige als Scheinbeweis abgefangen, eigener Beweis mit Kriterien. Acht Ascent-Ansichten, strict bestanden.",
+    "m08f10": "src/m08f10/tour.js · Zerlegung, 2√2 und p/(2q) exakt geprüft. Freien Widerspruchsbeweis nur mit expliziter Selbstkontrolle belegt. Acht Ascent-Ansichten, strict bestanden.",
+    "review-8F": "tools/math/playlist-tour.js 8F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zehn Werke verbinden Quadrat- und Kubikwurzel, Rechenregeln, zwei Näherungsverfahren, Paritätsargument und irrationalen Größenbegriff. Begleitblatt mit Heron und Mosaik."
   },
   "resume": null
 }
