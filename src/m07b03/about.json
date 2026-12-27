@@ -1,0 +1,32 @@
+{
+  "name": "m07b03",
+  "title": {
+    "de": "Der größere Rest"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.4166666666666665,
+  "summary": {
+    "de": "Fünf Achtel oder zwei Drittel? Lege dich fest, setze die größere Menge auf der Skala und bestimme ihren Vorsprung."
+  },
+  "description": {
+    "de": "Zwei Reste sehen fast gleich aus. Wähle eine gemeinsame Unterteilung und begründe deine Vorhersage. Auf der Skala ohne Dezimalanzeige zählt, wo deine Marke sitzt und wie weit der andere Rest davon entfernt ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
