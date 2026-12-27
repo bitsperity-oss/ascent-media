@@ -479,7 +479,8 @@
     "m11f05": "src/m11f05/tour.js · Rang und Lösbarkeit separat geprüft, Ziel in allen drei Komponenten und Fall mit unerreichbarer Höhe. Acht Ascent-Ansichten, strict bestanden.",
     "m11f06": "src/m11f06/tour.js · Exakte Länge mit Wurzel, Richtungsfehler und neue Probe zum Rückflug mit getrennter Hilfewertung. Acht Ascent-Ansichten, strict bestanden.",
     "m11f07": "src/m11f07/tour.js · Faktor ab A und Zusatz ab B, Ziel als Bruch oder Dezimalzahl, gleich lange Wege mit Knick und Rückkehr. Acht Ascent-Ansichten, strict bestanden.",
-    "review-11F": "tools/math/playlist-tour.js 11F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Geradenparameter als Vorschau auf 11G. Drei Musterlösungen samt Schrägbild, Komponenten und Gegenrichtung."
+    "review-11F": "tools/math/playlist-tour.js 11F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Geradenparameter als Vorschau auf 11G. Drei Musterlösungen samt Schrägbild, Komponenten und Gegenrichtung.",
+    "m11g01": "src/m11g01/main.js · Gleiche Uhr, Schatten in senkrechtem Licht, Seitenansicht und synchronisierte Wiederholung im geteilten Bild. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
