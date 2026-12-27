@@ -1,0 +1,33 @@
+{
+  "name": "m12a03",
+  "title": {
+    "de": "Drei Jahresringe"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Trage drei Wachstumsfaktoren und Jahreshöhen ein. Wie viele Dezimalstellen der Grenze sind damit wirklich gesichert?"
+  },
+  "description": {
+    "de": "Mit dem eingebauten Rechenfeld lassen sich die Potenzen auswerten. Drei fast gleiche Radien werden auf der Zahlengeraden unterscheidbar. Nutze untere und obere Schranken, um zu beurteilen, wie weit du dem gerundeten Ergebnis vertrauen kannst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

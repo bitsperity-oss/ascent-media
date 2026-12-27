@@ -529,7 +529,8 @@
     "review-11L": "tools/math/playlist-tour.js 11L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Extra-Aufgaben zu Gauß, Rand und Bilanz, Anschlüssen und dem ersten Überlauf mit Lösungen. Das Modell wird mit neuer Pumpenrate und neuem Tank überprüft.",
     "jahr-11": "tools/math/year-tour.js 11 · 83 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Lokale Rate am Quadrat, Knick beim Betrag und Übergang vom Pegel zur Bilanz erfasst.",
     "m12a01": "src/m12a01/tour.js · Jahresteilung bis 10000, Ziehen mit Maus und Finger, festgehaltene Höhen, Schrittgrenzen und Rücksetzen geprüft. Tests für die Folge und die exakte Rundung bestanden. Acht Ascent-Ansichten, strict bestanden.",
-    "m12a02": "src/m12a02/main.js · Jahresfaktoren, exakte Schritte mit unveränderter Summe, steigende Unterfolge und fallende obere Schranken sowie die verschwindende Lücke geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12a02": "src/m12a02/main.js · Jahresfaktoren, exakte Schritte mit unveränderter Summe, steigende Unterfolge und fallende obere Schranken sowie die verschwindende Lücke geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12a03": "src/m12a03/tour.js · Rechenfeld mit Fehlermeldung und Rückkehr, drei gerundete Werte, exakte Faktoren und Nachweis durch nach außen gerundete Schranken geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
