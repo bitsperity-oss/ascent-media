@@ -1,0 +1,33 @@
+{
+  "name": "m12i06",
+  "title": {
+    "de": "Stege auf zwei Höhen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.683333333333333,
+  "summary": {
+    "de": "Zwei Stege kreuzen sich nur im Bild. Finde die kürzeste Verbindung ihrer Mittellinien und begründe die Formel für windschiefe Geraden."
+  },
+  "description": {
+    "de": "Von einer Täuschung in der Draufsicht zum gemeinsamen Lot. Das Kreuzprodukt liefert die Richtung, die Projektion den Abstand. Ein schräges Zahlenbeispiel und zwei Lotproben zeigen außerdem, wo die kürzeste Strecke beginnt und endet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
