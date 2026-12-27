@@ -1,0 +1,33 @@
+{
+  "name": "m08g05",
+  "title": {
+    "de": "Berührung im Vorbeifahren"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Wann streift eine gerade Fahrspur einen Kreis genau einmal? Spiegelung und Thaleskreis liefern die beiden Tangenten durch einen Außenpunkt."
+  },
+  "description": {
+    "de": "Aus einer Fahrt an einer kreisförmigen Schutzzone wird eine Konstruktion. Du siehst, warum der Radius an der Berührstelle senkrecht steht, weshalb die Umkehrung gilt und welche verschiedenen Aufgaben die zwei Kreise übernehmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
