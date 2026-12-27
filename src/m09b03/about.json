@@ -1,0 +1,32 @@
+{
+  "name": "m09b03",
+  "title": {
+    "de": "Blick vom anderen Ende"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Am Hang wandert dein Blick von A nach B. Welche Kathete wechselt den Namen? Prüfe die Brüche für beide Winkel."
+  },
+  "description": {
+    "de": "Im 3-4-5-Dreieck markierst du zu jedem spitzen Winkel die gegenüberliegende und die anliegende Kathete. Eine animierte Sichtlinie erklärt die Zuordnung nach deinem Versuch. Setze Sinus und Kosinus für beide Standorte zusammen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
