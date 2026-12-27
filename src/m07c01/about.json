@@ -1,0 +1,32 @@
+{
+  "name": "m07c01",
+  "title": {
+    "de": "Unter dem Eis"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Verschiebe die Null von der Eisfläche zum Grund. Welche Zahl gehört jetzt zum Stein?"
+  },
+  "description": {
+    "de": "Ein Stein ruht drei Meter unter dem Eis. Du bewegst den Nullpunkt der Skala und beobachtest, wann sein Messwert negativ, null oder positiv ist. Die Richtung nach oben bleibt positiv."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

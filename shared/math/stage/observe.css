@@ -1,0 +1,5 @@
+.observe .content{display:grid;grid-template-columns:minmax(0,3fr) minmax(205px,1fr);align-items:center;gap:26px}
+.observe .illustration{overflow:hidden;border-radius:20px;box-shadow:0 6px 21px #3b472512,0 1px 5px #172a1718;background:#fffcf2aa}
+.observe .illustration canvas{display:block;width:100%;height:auto;aspect-ratio:1.9}
+.observe .remark{font:460 clamp(21px,2.1vw,30px)/1.35 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+@media(max-width:760px){.observe .content{display:flex;flex-direction:column;align-items:stretch;gap:18px}}
