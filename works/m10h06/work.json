@@ -1,0 +1,32 @@
+{
+  "name": "m10h06",
+  "title": {
+    "de": "Zwei Sorten für die Obstwiese"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 5.916666666666667,
+  "summary": {
+    "de": "Zwei Sorten liefern im Mittel je eine Frucht. Erfinde die Wahrscheinlichkeiten so, dass sich ihre Ernten unterschiedlich stark streuen."
+  },
+  "description": {
+    "de": "Konstruiere zwei Verteilungen selbst. Brüche, Dezimalzahlen und Rechenausdrücke sind erlaubt. Prüfe für deine eigenen Reihen Mittelwert und Varianz und begründe, welche Sorte die größere Streuung hat."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
