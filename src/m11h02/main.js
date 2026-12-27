@@ -83,7 +83,7 @@ sequence([
     [22,"Die Null verrät nicht mehr, welche der fünf übrigen Seiten oben lag. Sie sagt nur, dass die Antwort auf unsere Frage nein war."]
   ]},
   {paper:"linen",paint:coin,lines:[
-    [30,"Diese Einteilung heißt Bernoulli-Versuch. Die Eins nennen wir Treffer, die Null Niete. Auch ein unerwünschtes Ereignis könnte als Treffer zählen."],
+    [30,"Ein Bernoulli-Versuch hat zwei Ausgänge. Die 1 steht für einen Treffer. Auch Unerwünschtes kann so zählen."],
     [37,"Wir nennen die Trefferwahrscheinlichkeit p. Hier trifft genau eine der sechs Seiten.","P(T) = p = 1/6"],
     [44,"Das Gegenereignis erhält den ganzen Rest. Die zwei Antworten schließen sich aus und decken alle Fälle ab.","P(N) = 1 − p = 5/6"],
     [53,"Zwei Ausgänge bedeuten also keineswegs gleiche Chancen. Bei welcher anderen Frage an diesen Würfel wäre p genau ein Halb?"],
@@ -91,8 +91,8 @@ sequence([
   ]},
   {paper:"meadow",paint:rolls,lines:[
     [70,"Wir bleiben bei der Frage nach der Sechs und planen zwei unabhängige Würfe. Im Baum steht T für Treffer und N für Niete."],
-    [78,"Nach jeder möglichen Vorgeschichte bleibt beim nächsten Wurf die Trefferchance ein Sechstel. Die Zahlen an der zweiten Gabelung sind bedingte Wahrscheinlichkeiten."],
-    [87,"Die Breite eines Zweiges zeigt das Gewicht des ganzen Wegs bis dorthin. Seine Wahrscheinlichkeit ist das Produkt der Zweigchancen."],
+    [78,"Nach jeder möglichen Vorgeschichte bleibt die Chance beim nächsten Wurf 1/6. An der zweiten Gabel stehen bedingte Wahrscheinlichkeiten."],
+    [87,"Die Breite zeigt die Wahrscheinlichkeit des Wegs bis hierher. Multipliziere dafür die Chancen seiner Zweige."],
     [94,"Erst keine Sechs, dann eine Sechs. Fünf Sechstel der Masse erreichen den unteren Knoten. Davon nimmt ein Sechstel den Weg zum Treffer.","P(NT) = 5/6 · 1/6 = 5/36"],
     [102,"Das ist genauso wahrscheinlich wie ein Treffer mit anschließender Niete. Die zwei Folgen bleiben verschiedene Ergebnisse."]
   ]},
