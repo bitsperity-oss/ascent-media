@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,multi,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { diameter } from "../../shared/math/models/thales.js";
@@ -8,7 +8,7 @@ import { segmentMarks } from "../../shared/math/view/geometry.js";
 const s=diameter([133,314],[627,314]).at(112);
 const {O:M,A,B,C}=s;
 const segments={MA:[M,A],AC:[A,C],MB:[M,B],BC:[B,C],MC:[M,C]};
-exercise({decoration:false,lead:"AB ist ein Durchmesser. M ist der Mittelpunkt. C darf überall auf der Kreislinie liegen, außer in A oder B.",
+shortTest({decoration:false,lead:"AB ist ein Durchmesser. M ist der Mittelpunkt. C darf überall auf der Kreislinie liegen, außer in A oder B.",
   steps:[{tag:"Strecken",title:"Was ist sicher gleich lang?",question:"Markiere die drei Radien. Deine Auswahl wird in der Zeichnung hervorgehoben.",
     paint({ctx,p,model}){
       thales(ctx,p,s,{helper:1,ticks:model.done?1:0});
@@ -35,4 +35,10 @@ exercise({decoration:false,lead:"AB ist ein Durchmesser. M ist der Mittelpunkt. 
       choice("limit","Warum sind die Endpunkte ausgeschlossen?",{same:"Dort sind die Radien nicht mehr gleich lang.",flat:"Dort verschwindet einer der Schenkel und damit der Blickwinkel."},"flat",
         {wrong:"Setze zum Beispiel C = A. Gibt es dann eine Richtung von C nach A?"})],
     hint:"Markiere drei gleiche Radien. Zähle für jedes der beiden gleichschenkligen Dreiecke die gleichen Basiswinkel.",
-    solution:"Zu α und β gehören wegen der Radien je gleich große Basiswinkel an C. Im großen Dreieck gilt 2α + 2β = 180°. Also misst α + β genau 90°. Die Begründung gilt auf beiden Bögen ohne A und B."}]});
+    solution:"Zu α und β gehören wegen der Radien je gleich große Basiswinkel an C. Im großen Dreieck gilt 2α + 2β = 180°. Also misst α + β genau 90°. Die Begründung gilt auf beiden Bögen ohne A und B."}]}, {title:"Auf der anderen Seite des Durchmessers",
+  question:"A und B sind die Endpunkte eines Durchmessers eines Kreises mit Mittelpunkt M. C liegt auf dem unteren Halbkreis, verschieden von A und B. Der Winkel BAC misst 34°. Bestimme ACB und ABC.",
+  fields:[number("c","Winkel ACB",90,{unit:"°",wrong:"Thales gilt auf beiden Halbkreisen. Welche Strecke ist der Durchmesser?"}),
+    number("b","Winkel ABC",56,{unit:"°",wrong:"Nutze die Winkelsumme im Dreieck ABC."}),
+    choice("radii","Was bleibt im Beweis beim Wechsel des Halbkreises erhalten?",{length:"MA, MB und MC sind gleich lange Radien.",side:"AC und BC sind immer gleich lang.",centre:"Der Mittelpunkt wird zum Punkt C."},"length",{wrong:"Zeichne die drei Strecken vom Mittelpunkt zum Kreis. Welche Gleichheiten folgen aus der Kreisdefinition?"})],
+  hint:"C sieht den Durchmesser unter einem rechten Winkel. Die beiden übrigen Innenwinkel ergänzen einander zu 90°.",
+  solution:"Die gleichen Radien erzeugen wieder zwei gleichschenklige Teildreiecke. Nach Thales ist ACB ein rechter Winkel. Es bleibt ABC = 180° − 90° − 34° = 56°."});
