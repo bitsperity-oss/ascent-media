@@ -65,15 +65,15 @@ function audit({ctx,p,m}){
 }
 sequence([
   {paper:"night",paint:opening,lines:[
-    [0,"Aus zehn Saatplätzen sollen wir vier Jungpflanzen abgeben können. Nimm unabhängig voneinander eine Keimchance von 30 % je Platz an.","X ∼ B(10, 0,3)"],
+    [0,"Wir brauchen vier Pflanzen aus zehn Saatplätzen. Jeder Samen keimt unabhängig mit 30 % Wahrscheinlichkeit.","X ∼ B(10, 0,3)"],
     [7,"Drei würden nicht reichen. Was passiert, wenn mehr als vier wachsen?"],
     [14,"Sobald die vierte Pflanze wächst, ist das Ziel erreicht. Jede größere Keimzahl reicht ebenfalls.","X ≥ 4"],
-    [21,"Wir brauchen also die Wahrscheinlichkeit einer ganzen Gruppe von Ausgängen. Das einzelne Beet zeigt nur ein mögliches Ergebnis."]
+    [21,"Das Beet zeigt einen Fall. Gesucht ist die Wahrscheinlichkeit für eine ganze Gruppe von Ergebnissen."]
   ]},
   {paper:"linen",paint:exact,lines:[
     [28,"Die elf Säulen zeigen die Wahrscheinlichkeiten für null bis zehn Keimlinge. Ihre Breite ist eins."],
-    [34,"Wir legen die Wahrscheinlichkeiten nebeneinander in einen Streifen der Länge eins. Die Länge jedes Stücks entspricht der Fläche seiner Säule."],
-    [39,"Genau vier bedeutet nur diese eine Säule mit ungefähr 20 Prozent Wahrscheinlichkeit.","P(X = 4) ≈ 0,2001"],
+    [34,"Ein Streifen der Länge eins. Jede Stücklänge entspricht einer Säulenfläche."],
+    [39,"Für genau vier zählt nur diese Säule. Das sind rund 20 Prozent.","P(X = 4) ≈ 0,2001"],
     [44,"Auch bei fünf Keimlingen gelingt die Lieferung. Die Fälle vier und fünf schließen einander aus. Ihre Wahrscheinlichkeiten dürfen wir addieren.","P(X = 5) ≈ 0,1029"]
   ]},
   {paper:"meadow",paint:collect,lines:[
@@ -89,11 +89,11 @@ sequence([
     [98,"Für einen näheren Blick nehmen wir vier Plätze mit p = 1/2. Über jeder Grenze x tragen wir F(x) = P(X ≤ x) auf.","X ∼ B(4, 1/2)"],
     [106,"Zwischen zwei aufeinanderfolgenden ganzen Zahlen ändert sich die Summe nicht. Die Verteilungsfunktion ist eine Treppe."],
     [114,"Hinter eins und vor zwei zählen weiterhin nur die Muster mit null oder einem Keimling. Ihr Gewicht ist 5/16."],
-    [121,"Direkt bei zwei kommt die Wahrscheinlichkeit 6/16 hinzu. Der ausgefüllte Punkt gehört zur Treppe, der offene Punkt darunter bleibt ausgeschlossen.","F(2) = 11/16"],
+    [121,"Bei zwei kommen 6/16 hinzu. Der ausgefüllte Punkt zählt mit. Der offene Punkt darunter gehört nicht zur Treppe.","F(2) = 11/16"],
     [129,"Die Sprunghöhe ist die Einzelwahrscheinlichkeit. Eine schräge Verbindung würde fälschlich Masse zwischen zwei Keimzahlen verteilen."]
   ]},
   {paper:"linen",paint:tail,lines:[
-    [137,"Zurück zu zehn Plätzen mit p = 0,3. Wenn wir weniger als vier Pflanzen haben, reicht es nicht. Der letzte erlaubte Wert für diesen Misserfolg ist drei.","X < 4  ⇔  X ≤ 3"],
+    [137,"Bei zehn Plätzen mit p = 0,3 reichen weniger als vier Pflanzen nicht. Dann sind es höchstens drei.","X < 4  ⇔  X ≤ 3"],
     [144,"Die Trennlinie liegt zwischen den Balken drei und vier. Ihr linker Teil hat Gewicht F(3)."],
     [150,"Was rechts übrig bleibt, ist genau die Chance auf mindestens vier Pflanzen. Wir ziehen die linke Summe von eins ab.","P(X ≥ 4) = 1 − F(3) ≈ 0,3504"],
     [161,"Wer stattdessen 1 − F(4) rechnet, entfernt auch die vier. Übrig bleiben nur Fälle mit mehr als vier Pflanzen.","P(X > 4) ≈ 0,1503"],
