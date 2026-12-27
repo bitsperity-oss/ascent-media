@@ -1,0 +1,33 @@
+{
+  "name": "m11e05",
+  "title": {
+    "de": "Auf welcher Seite kippt der Hang?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Curve Analysis"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Die Hangkante x³ − 3x fällt auf beiden Seiten des Ursprungs. Warum wendet sie trotzdem? Markiere die Krümmung und zeichne die Wendetangente."
+  },
+  "description": {
+    "de": "Finde die Wende durch einen Vorzeichenvergleich der zweiten Ableitung. Trage den Punkt ein und bestimme die Tangente durch einen frei gewählten zweiten Punkt und eine Gleichung. Der Abstand zum Graphen liefert eine weitere Kontrolle."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
