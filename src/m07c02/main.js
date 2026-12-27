@@ -50,12 +50,12 @@ function travel({ctx,p,m}){
   const at=baseline(ctx,p,{from:-5,to:2,y:211});
   const f=m.range(1,6),g=m.range(15,20);
   walk(ctx,p,at,{a:-3,b:-1,lane:99,y:211,color:p.mark,progress:f});
-  if(m.t>14)walk(ctx,p,at,{a:-1,b:-3,lane:302,y:211,color:p.other,progress:g});
+  if(m.t>14)walk(ctx,p,at,{a:-1,b:-3,lane:294,y:211,color:p.other,progress:g});
   const x=at(-3+2*(f-g));
   dot(ctx,x,211,12,p.paper,p.ink,4);
   if(m.t>25){
     group(ctx,{opacity:m.range(25,28)},()=>{
-      label(ctx,"2 m in beiden Richtungen",486,353,{...face,size:27,color:p.ink});
+      label(ctx,"2 m in beiden Richtungen",380,374,{...face,size:27,color:p.ink});
     });
   }
 }
@@ -73,36 +73,36 @@ function compare({ctx,p,m}){
 }
 sequence([
   {paint:station,paper:"night",lines:[
-    [0,"Durch eine klare Stelle im Eis siehst du einen hellen Punkt auf einem Stein."],
-    [5,"Wir messen Höhen in Metern. Die Eisfläche ist null. Die positive Richtung zeigt nach oben."],
-    [11,"Der Punkt liegt drei Meter unter dem Eis. Die Drei gibt die Entfernung zur Nulllinie an. Das Minus sagt, auf welcher Seite er liegt.","−3 m"],
+    [0,"Unter dem Eis leuchtet ein Punkt auf einem Stein."],
+    [5,"Wir messen in Metern. Die Eisfläche ist die Null. Nach oben ist positiv."],
+    [11,"Drei Meter unter dem Eis. Die Drei sagt, wie weit der Punkt von der Null entfernt ist. Das Minus heißt hier „unterhalb“.","−3 m"],
     [19,"Senke nur den Maßstab. Wenn seine Null am hellen Punkt ankommt, ist dessen Koordinate null.","−3 m → 0 m"],
     [27,"Schiebe die Null bis zum Grund. Der See ist fünf Meter tief. Wo liegt der Stein relativ zum neuen Bezugspunkt?"],
     [35,"Jetzt liegt er zwei Meter darüber. Die Zahl hat sich geändert. Der Stein liegt noch auf genau demselben Felsen.","+2 m"]
   ]},
   {paint:anchor,paper:"night",lines:[
     [44,"Jetzt folgt die Kamera der Null. Sie bleibt im Bild auf der gestrichelten Linie."],
-    [51,"Wir heben den Nullpunkt um fünf Meter. Im Bild rutscht der ganze See nach unten. Die Zahlen an festen Punkten werden um fünf kleiner.","2 − 5 = −3"],
+    [51,"Hebe die Null um fünf Meter. Die Kamera folgt ihr nach oben. Für den Stein liest du jetzt fünf Meter weniger ab.","2 − 5 = −3"],
     [60,"Der Abstand zwischen Stein und Grund hat sich dabei nicht geändert. Er bleibt zwei Meter."],
     [66,"Und zurück. Senkst du die Null um fünf Meter, werden alle Koordinaten um fünf größer.","−3 + 5 = 2"]
   ]},
   {paint:distance,paper:"tide",lines:[
-    [75,"Lege die Skala auf die Seite. Jetzt zeigt die positive Richtung nach rechts. Drei Schritte links von null liegt minus drei."],
+    [75,"Drehe die Skala. Jetzt ist rechts positiv. Drei Schritte links von null liegt −3."],
     [82,"Auf der anderen Seite findest du plus drei. Beide sind gleich weit von null entfernt. Die Orte sind verschieden."],
     [91,"Den Abstand einer Zahl von der Null nennen wir ihren Betrag. Die senkrechten Striche um die Zahl meinen diesen Abstand.","|−3| = |3| = 3"],
     [100,"Ein Abstand kann null oder positiv sein. Das Vorzeichen verrät die Seite. Am Betrag allein erkennst du sie nicht." ]
   ]},
   {paint:travel,paper:"linen",lines:[
-    [109,"Nun ist der Maßstab fest. Von minus drei geht es zu minus eins. Wie viele Schritte und in welche Richtung?"],
-    [116,"Zwei Schritte nach rechts. Die Änderung ist positiv, obwohl beide Positionen negativ sind. Rechne Ziel minus Start.","−1 − (−3) = +2"],
+    [109,"Von −3 zu −1. Wie viele Schritte sind es? In welche Richtung gehst du?"],
+    [116,"Zwei Schritte nach rechts. Beide Koordinaten sind negativ. Die Änderung ist positiv. Rechne Ziel minus Start.","−1 − (−3) = +2"],
     [124,"Kehre um. Die zwei Schritte führen nach links. Beim Vertauschen von Start und Ziel kehrt sich das Vorzeichen der Änderung um.","−3 − (−1) = −2"],
     [134,"Die Länge beider Wege ist gleich. Der Betrag der Differenz liefert den Abstand der beiden Punkte.","|−2| = |+2| = 2"]
   ]},
   {paint:compare,paper:"night",lines:[
-    [143,"Zurück am See markiert ein zweiter Punkt eine Stelle einen Meter unter dem Eis. Der Pfeil führt vom Stein zu dieser Stelle.","−1 − (−3) = +2"],
+    [143,"Ein zweiter Punkt liegt einen Meter unter dem Eis. Verfolge den Pfeil vom Stein zu diesem Punkt.","−1 − (−3) = +2"],
     [151,"Verschiebe die Null. Beide Punkte erhalten gleichzeitig neue Zahlen. Der Pfeil behält seine Länge und seine Richtung."],
     [160,"Vom Grund aus liegen die Punkte zwei und vier Meter hoch. Endwert minus Anfangswert ergibt wieder plus zwei.","4 − 2 = +2"],
-    [169,"Die gleiche Verschiebung beider Zahlen hebt sich beim Subtrahieren auf. Das erklärt den unveränderten Pfeil.","(−1 + 5) − (−3 + 5) = 2"],
+    [169,"Beide Zahlen wachsen um fünf. Beim Subtrahieren fällt die gemeinsame Verschiebung weg.","(−1 + 5) − (−3 + 5) = 2"],
     [177,"Frage beim nächsten Messwert zuerst, wo die Null liegt und welche Richtung positiv ist."]
   ]}
 ],{cover:37});
