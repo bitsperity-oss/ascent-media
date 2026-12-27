@@ -1,0 +1,32 @@
+{
+  "name": "m07a01",
+  "title": {
+    "de": "Die Glocken am Bach"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Least Common Multiple"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Öffne den Bachlauf und verändere zwei Wasserräder. Wann schlagen die kleinen Glocken gemeinsam an?"
+  },
+  "description": {
+    "de": "Zwei Räder starten an derselben Stelle. Du stellst die Zeit für jede Umdrehung ein und beobachtest die Spuren unter dem Wasser. Probiere einen kurzen und einen langen Umlauf, halte zwischendurch an oder gehe Sekunde für Sekunde vor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
