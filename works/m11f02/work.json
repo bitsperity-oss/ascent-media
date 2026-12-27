@@ -1,0 +1,33 @@
+{
+  "name": "m11f02",
+  "title": {
+    "de": "Ein Ort und ein Schritt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.8833333333333333,
+  "summary": {
+    "de": "Ein Punkt über dem Tal und ein Pfeil tragen je drei Zahlen. Finde heraus, warum die Zahlen verschiedene Dinge bedeuten."
+  },
+  "description": {
+    "de": "Vom Standort zum Flugschritt. Zeichne einen Ort über seine Koordinaten, bilde die Differenz zweier Punkte und versetze einen Pfeil parallel. Eine zweite Kamera zeigt, was sich an der Projektion ändert und welche Angaben erhalten bleiben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

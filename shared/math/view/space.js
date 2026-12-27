@@ -25,7 +25,7 @@ export function axes3(ctx,p,c,{steps=[1,1,1],inks=[p.ink,p.ink,p.ink],names=["x"
     const at=v=>c.project(scale3(basis[i],v));
     if(Math.hypot(...c.directions[i])<1e-5)continue;
     const [u,v]=unit3(c.directions[i]);
-    const normal=shifts[i]??(i===2?[-1,0]:[u<0?-v:v,Math.abs(u)]);
+    const normal=shifts[i]??(i===2?[-1,0]:[u<0?v:-v,Math.abs(u)]);
     const to=move3(at(b),[u,v],heads*.92);
     arrow(ctx,at(a),to,col,axisWidth,heads);
     if(steps)for(const x of ticks(a,b,steps[i])){
