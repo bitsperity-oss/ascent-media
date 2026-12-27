@@ -1,0 +1,32 @@
+{
+  "name": "m13k07",
+  "title": {
+    "de": "Bleibt die Marke trocken?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 6.433333333333334,
+  "summary": {
+    "de": "Bleibt eine Marke am Steg zwei Stunden lang trocken? Berücksichtige die Messfehler, suche den Grenzfall und schreibe ein begründetes Urteil."
+  },
+  "description": {
+    "de": "Wenn du Höhenintervalle und Änderungsgrenzen verbinden kannst, prüfe einen Pegelbericht. Verteidige deine Entscheidung gegen eine geänderte Annahme und entwirf einen besseren Messplan."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

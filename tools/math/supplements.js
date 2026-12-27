@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13K":[
+    ["Eine Wetterstation meldet für 7, 8 und 9 Uhr 12,0 °C, 12,2 °C und 12,4 °C. Skizziere die Punkte von Hand einmal mit einer Achse von 0 bis 15 und einmal von 11,9 bis 12,5 °C. Beide Zeichenfelder sind gleich hoch. Vergleiche die dargestellten Anstiege und ergänze drei nötige Angaben zur Herkunft.",
+     "In beiden Fällen steigt die Anzeige um 0,4 °C. Die Anteile an der Zeichenhöhe sind 0,4/15 und 0,4/0,6. Im Ausschnitt ist der Anstieg 25-mal so lang. Nenne etwa Station und Messhöhe, Datum und Zeitzone, Sensor und Rundungsverfahren. Eine Verbindungslinie wäre bereits ein Modell.",["7J","12J"]],
+    ["Eine Anzeige rundet auf Zentimeter, halbe Zentimeter nach oben. Der Pegel steigt laut Anzeige von 1,98 m auf 2,01 m. Welche Änderungen der ungerundeten Ablesungen kommen infrage? Sind 2 cm und 4 cm dabei?",
+     "In cm gilt 197,5 ≤ A < 198,5 und 200,5 ≤ B < 201,5. Deshalb ist 2 < B − A < 4. Beide Randwerte scheiden aus. Jede Zahl dazwischen ist möglich, wenn die beiden Rundungsabweichungen passend entgegengesetzt gewählt werden. Andere Messfehler sind hier ausgeklammert.",["7G","7L"]],
+    ["Ein Bach steht zu Beginn bei 2 m, nach drei Stunden bei 2,3 m. Beide Werte sind exakt. Jede Höhenänderung ist im Betrag höchstens 0,3 m je Stunde mal der verstrichenen Zeit. Wann ist die schärfste obere Grenze am höchsten? Zeichne beide Geraden und prüfe, ob die Grenze erreichbar ist.",
+     "Für t in Stunden ist h(t) höchstens das Minimum von 2 + 0,3t und 2,3 + 0,3(3 − t). Die Geraden schneiden sich bei t = 2 und h = 2,6 m. Bis dahin mit 0,3 m/h steigen und dann eine Stunde gleich schnell fallen trifft beide Messpunkte. Bei ungleichen Höhen liegt die Spitze hier außerhalb der Mitte.",["8C","11E"]],
+    ["Eine Quelle meldet für 0, 1 und 2 h die exakten Höhen 2,0 m, 2,5 m und 2,0 m. Laut Modell gilt in jedem Zeitstück eine Grenze von 0,3 m/h für den Betrag der mittleren Änderung. Prüfe den Bericht und schlage eine Untersuchung vor.",
+     "Für die erste Stunde ist der Anstieg 0,5 m und für die zweite der Rückgang ebenfalls 0,5 m. Schon eine dieser Strecken widerspricht der Grenze. Die Randwerte allein hätten den Widerspruch verdeckt. Zeitbasis, Nullmarke, Gerät und Datenübernahme prüfen und die Herkunft der Schranke klären. Aus dem Widerspruch folgt noch keine eindeutige Fehlerursache.",["11C","12L"]]
+  ],
   "13J":[
     ["Eine stetige Funktion ist bei −2 positiv und bei 4 negativ. Die ersten drei Mitten liefern nacheinander negative, positive und negative Werte. Gib jede behaltene Klammer an. Wann garantiert ihre Breite einen Fehler der Mitte von höchstens 0,006, falls zuvor kein Treffer gelingt?",
      "Die erste Mitte 1 liefert die Klammer von −2 bis 1. Die zweite Mitte −0,5 ersetzt die linke Grenze. Die dritte Mitte 0,25 ersetzt die rechte Grenze. Der Fehler ist jetzt höchstens 0,375. Allgemein muss 3/2ⁿ ≤ 0,006 gelten, also 2ⁿ ≥ 500. 256 ist zu klein, 512 reicht. Insgesamt sind neun Halbierungen erforderlich.",["11A","11B"]],

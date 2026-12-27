@@ -723,7 +723,9 @@
     "m13k03": "src/m13k03/tour.js · 7 cm größere Ablesung gegen 10 cm tiefere Nullmarke, Einheitenwechsel, Differenz und Verschieben des gemeinsamen Nullpunkts geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13k04": "src/m13k04/tour.js · Handskizze mit eigener Prüfung, Maus und Touch sowie Tastatur, Scheitelform und expandierter Term, Beweis und dritte Ablesung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13k05": "src/m13k05/main.js · Vorwärts- und Rückwärtsfächer, Mittelschnitt, Knick, Ableitungsschranke und dichtere Messreihe geprüft. Exakte Tests auch für verschobene Spitzen und unvereinbare Angaben. Acht Ascent-Ansichten, strict bestanden.",
-    "m13k06": "src/m13k06/tour.js · Zwei eigene Scheitel, äquivalente Terme, erfolgloser Gegenversuch nach unten und unabhängige Frostprobe mit Zeitgrenzen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13k06": "src/m13k06/tour.js · Zwei eigene Scheitel, äquivalente Terme, erfolgloser Gegenversuch nach unten und unabhängige Frostprobe mit Zeitgrenzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13k07": "src/m13k07/tour.js · Beide Randfehler, Abstand zur nächsten Messung, scharfe Obergrenze, Berührung am verstellbaren Grenzwert und Bericht mit eigener Messplanung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13K": "tools/math/playlist-tour.js 13K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Datenherkunft, Bezug und Skalierung, Konstruktion von Hand und digital, Modellkritik, Sensitivität und vier Druckaufgaben mit Lösungen geprüft."
   },
   "resume": null
 }
