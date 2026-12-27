@@ -1,6 +1,11 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.4/1-3":"Von Minute 2 bis Minute 5 kommen 6 l dazu, also 2 l pro Minute. Zwei Minuten rückwärts führen auf 9 l − 4 l = 5 l. Im linearen Modell ist V(t) = 5 + 2t mit t in min und V in l. Eine Tabelle für Minute 0, 1, 2 und 5 enthält 5, 7, 9 und 15 l. Der Startwert setzt voraus, dass die Rate schon vor Minute 2 galt.",
+  "2.7/3-4":"Schreibe 100 in A1 und =A1*1,1+5 in A2, bei englischer Dezimalschreibweise mit Punkt. Kopiere nach unten. Die Werte nach fünf und sechs Schritten sind 191,5765 und 215,73415. Erstmals über 200 also beim sechsten Schritt. Die Reihenfolge ist wichtig, weil die 5 erst nach dem Prozentzuwachs hinzukommt.",
+  "3.1.1/28":"Gehe in umgekehrter Reihenfolge vor. 35 − 8 = 27. Anschließend 27 ÷ 3 = 9. Die Probe 3 · 9 + 8 = 35 führt wieder genau zum Ausgangswert.",
+  "3.1.4/1-2":"Ein mögliches Muster besteht aus einem Dreieck mit einer immer längeren unteren Reihe. Ergänze zur 10 die fünfte Reihe von fünf und zur 15 die sechste Reihe von sechs Steinen. So entstehen 15 und 21. Die ersten vier Anzahlen allein legen den Aufbau nicht eindeutig fest.",
+  "3.1.4/5":"Bei gleichmäßiger, unabhängiger Förderung schafft eine Pumpe 20 l in 10 min, also 2 l pro Minute. Fünf fördern in 10 min insgesamt 100 l. Für 60 l brauchen sie bei 10 l pro Minute genau 6 min. Mehr Pumpen erhöhen die Menge und verkürzen die Zeit für dasselbe Ziel.",
   "2.7/8-9":"Halte in einer Bildfolge den Maßstab fest. Zeige erst einen Würfel, dann zwei nebeneinander, vier in einer Schicht und schließlich zwei solcher Schichten. Beschrifte die drei Verdopplungen. 2 · 2 · 2 = 8. Alle acht Würfel sind gleich groß.",
   "3.1.2/14-15":"Der Quader enthält zwei Schichten zu 12 cm³, der Würfel zwei weitere zu 4 cm³. Insgesamt 32 cm³. Der Quader hat 2 · (12+8+6) = 52 cm² Oberfläche, der Würfel 24 cm². Beide verlieren außen je die Kontaktfläche von 4 cm². 52 + 24 − 8 = 68 cm².",
   "3.1.3/7":"Ein Haus kann aus Quader und Dreiecksprisma bestehen, ein Turm aus Zylinder und Kegel. Ergänze einen Würfel mit Pyramidendach und eine Kugel. Zum Erkennen helfen Form und Zahl der Grundflächen, ebene oder gekrümmte Mantelflächen und Spitzen.",

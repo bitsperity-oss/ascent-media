@@ -1,0 +1,32 @@
+{
+  "name": "mv08",
+  "title": {
+    "de": "Beide Seiten sehen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Auf beiden Seiten des Gleichheitszeichens liegen Summen. Welche Zahl fehlt, damit sie denselben Wert haben?"
+  },
+  "description": {
+    "de": "Zwei Reihen von Flusskieseln machen den Unterschied zwischen einem Summanden und der ganzen Summe sichtbar. Im zweiten Beispiel wechselt die Lücke den Platz. Prüfe deinen Vorschlag auf beiden Seiten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
