@@ -612,7 +612,8 @@
     "m12j01": "src/m12j01/tour.js · Neue Reihe bei Wechsel von n oder p, eins und zwölf weitere Schalen, beide Randwahrscheinlichkeiten, Seriengrenze und Rücksetzen geprüft. Tests für empirische Streuung und stabile Stapelränge. Acht Ascent-Ansichten, strict bestanden.",
     "m12j02": "src/m12j02/main.js · Dieselben Schalen wiedererkannt, diskrete Werte, 25/100 neben 6/10, Nichtmonotonie der Annäherung, Skalierung der Varianz sowie beide Versuchsreihen zu 500 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12j03": "src/m12j03/tour.js · Beide Stichprobenumfänge, Teiler 500, gerichtete Rundungen, Rechenfeld und Erhalt von Zähler und Beleg nach Rückkehr getestet. Auch Grüne Inseln erneut in acht Ansichten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12j04": "src/m12j04/tour.js · Schatten erst nach begründeter Prognose aufgedeckt. 50 von 100 statt ungegewichteter 65 Prozent und Auswahl von vier plus sechzehn zufälligen Plätzen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12j04": "src/m12j04/tour.js · Schatten erst nach begründeter Prognose aufgedeckt. 50 von 100 statt ungegewichteter 65 Prozent und Auswahl von vier plus sechzehn zufälligen Plätzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12j05": "src/m12j05/main.js · Gleiche Nachbarn links zuerst, Zielüberschreitung 119/128 und 91 von 100 im simulierten Kontrolllauf geprüft. Tests für Randfälle, Gleichheit am Ziel und maximale nächste Masse. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

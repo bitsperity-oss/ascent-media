@@ -1,0 +1,32 @@
+{
+  "name": "m12j05",
+  "title": {
+    "de": "Der nächste Kasten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Statistical Inference"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 3.6333333333333333,
+  "summary": {
+    "de": "Acht Samen und eine Prognose mit mindestens 90 % Trefferchance. Beobachte, wie ganze Balken ins Intervall wandern und warum wir über das Ziel hinausspringen."
+  },
+  "description": {
+    "de": "Aus einer vorgegebenen Keimchance entsteht ein Prognoseintervall für eine künftige Trefferzahl. Die diskrete Rechnung, ein Gegenereignis und einhundert simulierte Kästen trennen Modellwahrscheinlichkeit und beobachtete Trefferquote."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
