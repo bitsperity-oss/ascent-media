@@ -1,0 +1,32 @@
+{
+  "name": "m10a03",
+  "title": {
+    "de": "Was sich mitvermehrt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.35,
+  "summary": {
+    "de": "Zwei Felder wachsen von 10 auf 15 Quadratmeter. Warum ist eines am zweiten Tag schon zweieinhalb Quadratmeter größer?"
+  },
+  "description": {
+    "de": "Vergleiche festen Zuwachs und festen Faktor vom Sonnenuntergang bis zu den Funktionsgraphen. Ein halber Tag führt zu einer Wurzel und zeigt, welche Annahme man für die Zeiten zwischen Messungen benötigt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

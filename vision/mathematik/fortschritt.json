@@ -333,7 +333,8 @@
     "review-9L": "tools/math/playlist-tour.js 9L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Drei weitere Aufgaben verbinden Ähnlichkeit, wechselnde Querschnitte und die Voraussetzungen des Modells.",
     "jahr-9": "tools/math/year-tour.js 9 · 93 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Die beiden Rückwege zum Satz des Pythagoras verknüpfen die Flächenzerlegung und das Höhenlot. Die Skala im Tal führt Ähnlichkeit, Volumen und Zufluss zusammen.",
     "m10a01": "src/m10a01/tour.js · Kettengeometrie des Wedels, zwei Auslöser, Verlauf, Regelwechsel, Blattgrenze, Rücknahme und Neustart geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m10a02": "src/m10a02/main.js · Vor- und Rücklauf, Kapazitätsgrenze und alle Tagesflächen am unregelmäßigen Teich mit Polygonflächen nachgerechnet. Acht Ascent-Ansichten, strict bestanden."
+    "m10a02": "src/m10a02/main.js · Vor- und Rücklauf, Kapazitätsgrenze und alle Tagesflächen am unregelmäßigen Teich mit Polygonflächen nachgerechnet. Acht Ascent-Ansichten, strict bestanden.",
+    "m10a03": "src/m10a03/main.js · Zuwächse, Quotienten, Tagesabstände, Wurzelfaktor und Modellgrenze geprüft. Adaptive Kurve mit Begrenzung, Spiegelung und Verschiebungen numerisch getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
