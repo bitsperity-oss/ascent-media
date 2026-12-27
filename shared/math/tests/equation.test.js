@@ -9,7 +9,7 @@ test("compare a complete affine equation up to rearrangement and scaling",()=>{
     assert.equal(check(text),"ok",text);
   for(const text of ["x+y=5","3x+7y=24","3=3","9+7y=23","x=3","7x+3y=23"])
     assert.equal(check(text),"retry",text);
-  for(const text of ["x+","5=x+y=5","3xy=23","=0","x^2 + y=23"])
+  for(const text of ["x+","5=x+y=5","3xy=23","=0","x^2 + y=23","3(x+7y/3=23)","3x+7(y=23)"])
     assert.equal(check(text),"syntax",text);
   assert.equal(check("23/x=y"),"unsupported");
   assert.deepEqual(affineRow("x+2y=7-z",["x","y","z"]).map(String),["1","2","1","7"]);

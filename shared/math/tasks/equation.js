@@ -1,13 +1,11 @@
-import { monomials } from "../core/formula.js";
+import { equationTerms } from "../core/equation-terms.js";
 import { Fraction } from "../core/numbers.js";
 import { number } from "./answer.js";
 
 // Reduce an affine equation to a projective row, up to a nonzero constant
 // factor. A single correct example is never proof of an equation.
 export function affineRow(raw,symbols){
-  const pair=raw.split("=");
-  if(pair.length!==2||pair.some(v=>!v.trim()))throw new SyntaxError("Schreibe eine Gleichung mit einer linken und einer rechten Seite.");
-  const parts=monomials("("+pair[0]+")-("+pair[1]+")",{symbols});
+  const parts=equationTerms(raw,symbols);
   const result=Array.from({length:symbols.length+1},()=>new Fraction(0));
   for(const [powers,value] of parts){
     const degree=powers.reduce((a,b)=>a+b,0);

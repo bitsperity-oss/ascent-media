@@ -1,22 +1,10 @@
-import { monomials } from "../core/formula.js";
-import { Fraction as Q } from "../core/numbers.js";
+import { affineRow } from "./equation.js";
 import { spacePlane } from "../models/space-plane.js";
 import { multiple } from "../models/triple.js";
 import { tripleField } from "./triple.js";
 
-// Parse the two sides independently. A missing bracket cannot span the
-// equals sign. Collect after subtraction to allow cancelling expressions.
 export function readPlane(text){
-  const sides=text.split("=").map(s=>s.trim());
-  if(sides.length!==2||sides.some(s=>!s))throw SyntaxError("Schreibe eine Gleichung mit genau einem Gleichheitszeichen.");
-  const parts=new Map(),symbols=["x","y","z"],zero=new Q(0);
-  for(const [i,s] of sides.entries())for(const [powers,value] of monomials(s,{symbols})){
-    const k=powers.join(",");
-    parts.set(k,(parts.get(k)??zero).add(value.mul(i?-1:1)));
-  }
-  const names=["1,0,0","0,1,0","0,0,1","0,0,0"];
-  for(const [key,q] of parts)if(q.n&&!names.includes(key))throw SyntaxError("Nach dem Vereinfachen dürfen x, y und z nur linear vorkommen.");
-  const row=names.map((k,i)=>(parts.get(k)??zero).mul(i===3?-1:1));
+  const row=affineRow(text,["x","y","z"]);
   if(!row.slice(0,3).some(q=>q.n))throw SyntaxError(row[3].n?
     "Die Gleichung ist ein Widerspruch. Prüfe, welche Koordinaten verschwunden sind.":
     "Die Gleichung gilt für den ganzen Raum. Eine Ebene braucht eine Normale ungleich null.");
