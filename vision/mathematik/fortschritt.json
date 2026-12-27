@@ -91,7 +91,8 @@
     "review-7H": "tools/math/playlist-tour.js 7H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier neue Schriftlösungen zu Thales, Winkelsummen, Parallelwinkeln und Basiswinkeln. Außenwinkel zeitversetzt geprüft.",
     "m07i01": "src/m07i01/main.js · Im dunkler werdenden Tal schneiden sich drei gleich große Kreise am berechneten Umkreismittelpunkt. Berührung, zwei Lösungen und SsW im Modell getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m07i02": "src/m07i02/main.js · Zirkel, Klappung und Winkelbilder an den Schnitten geprüft. Bei 4 cm zwei Treffer des Strahls, bei 7 cm einer. Acht Ascent-Ansichten, strict bestanden.",
-    "m07i03": "src/m07i03/tour.js · Zwei Radienfolgen und beide Spiegelbilder konstruiert. Unvollständige Verbindungen abgelehnt, 2+3=5 als Grenzfall anerkannt. Verlauf und Wiederherstellung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07i03": "src/m07i03/tour.js · Zwei Radienfolgen und beide Spiegelbilder konstruiert. Unvollständige Verbindungen abgelehnt, 2+3=5 als Grenzfall anerkannt. Verlauf und Wiederherstellung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07i04": "src/m07i04/main.js · Radiusänderung, Klappung und Umkehrung über SSS sowie gleiche Lotlängen am spitzen Winkel über SsW. Rechte Winkel in der Umkehrung erst nach der Begründung markiert. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

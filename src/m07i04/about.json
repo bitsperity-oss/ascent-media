@@ -1,0 +1,33 @@
+{
+  "name": "m07i04",
+  "title": {
+    "de": "Alle Punkte, die passen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.3,
+  "summary": {
+    "de": "Eine Mittelsenkrechte, eine Winkelhalbierende. Warum entsteht die eine aus Abständen zu Punkten und die andere aus Loten auf Geraden?"
+  },
+  "description": {
+    "de": "Konstruiere im Kopf alle Orte mit derselben Entfernung. Zwei gleich große Kreise liefern zunächst nur zwei Punkte. Mit Kongruenz begründen wir die vollständige Ortslinie und wechseln danach von zwei Häusern zu zwei geraden Wegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
