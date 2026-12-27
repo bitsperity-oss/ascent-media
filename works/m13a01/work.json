@@ -1,0 +1,32 @@
+{
+  "name": "m13a01",
+  "title": {
+    "de": "Zwei Wege zum selben Stein"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Inverse Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.2666666666666666,
+  "summary": {
+    "de": "Finde zwei Orte auf derselben Höhenlinie, sperre einen Hang und baue den eindeutigen Rückweg vom Messwert zum Ort."
+  },
+  "description": {
+    "de": "Auf dem Talprofil einer verschobenen Parabel markierst du zwei Punkte. Mit einem Schloss schränkst du die Eingaben ein. Die Umkehrvorschrift, ihre beiden Mengen und eine Probe am gesperrten Ast zeigen, wie die Eindeutigkeit entsteht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
