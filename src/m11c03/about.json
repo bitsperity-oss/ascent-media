@@ -1,0 +1,33 @@
+{
+  "name": "m11c03",
+  "title": {
+    "de": "Die Wurzel im Nenner"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 5.083333333333333,
+  "summary": {
+    "de": "Bei √x entsteht am Punkt (4 | 2) ein Bruch, der sich nicht direkt kürzen lässt. Finde den passenden Gegenfaktor und begründe den Grenzübergang."
+  },
+  "description": {
+    "de": "Vom Flächenunterschied zweier Quadrate zum Differenzenquotienten. Erweitere mit der Summe der Seitenlängen, sichere die erlaubten Schritte und zeige, weshalb die Steigung bei vier genau ein Viertel ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

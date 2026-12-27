@@ -449,7 +449,8 @@
     "m11b07": "src/m11b07/tour.js · Lücke bei 1 sowie falsch gesetzter Wert bei −2 als unangetastete zweite Probe. Acht Ascent-Ansichten, strict bestanden.",
     "review-11B": "tools/math/playlist-tour.js 11B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Konstruktion der Naht, allgemeines Sprungargument und Einschließung der Nullstelle. Begleitblatt samt zwei Ausarbeitungen.",
     "m11c01": "src/m11c01/tour.js · Ziehen mit Touch-Geste und Maus, Tastatur, beide Ränder, Maßstabsbalken bei 1× bis 64×. Orthogonales Bezugssystem separat geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m11c02": "src/m11c02/main.js · Sekante von beiden Seiten, Lücke bei h = 0, ε-Nachweis und Abgleich mit der Feder bei 1,1 s. Polynomdivision und Ableitung exakt gegengeprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11c02": "src/m11c02/main.js · Sekante von beiden Seiten, Lücke bei h = 0, ε-Nachweis und Abgleich mit der Feder bei 1,1 s. Polynomdivision und Ableitung exakt gegengeprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11c03": "src/m11c03/tour.js · Erweiterung als Flächendifferenz, erlaubte Division, Schranke für beide Seiten. Karten und eigener Beweis, Zusatz an 9 und Rand 0. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
