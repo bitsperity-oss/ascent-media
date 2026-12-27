@@ -1,0 +1,32 @@
+{
+  "name": "m09d03",
+  "title": {
+    "de": "Eine Parabel auf Reisen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Graph Transformations"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Verschiebe, strecke und spiegle die Normalparabel. Wo landen der Scheitel und ein Punkt rechts davon?"
+  },
+  "description": {
+    "de": "Baue den Graphen von −2(x − 3)² + 1 und protokolliere die Veränderungen. Zeige mit zwei Bildpunkten, warum die Reihenfolge von Streckung und Verschiebung in der Höhe eine Rolle spielt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
