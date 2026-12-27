@@ -1,0 +1,32 @@
+{
+  "name": "m13k03",
+  "title": {
+    "de": "Zwei Nullpunkte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Units and Conversions"
+  ],
+  "tags": [
+    "msc2020-97f70"
+  ],
+  "minutes": 3.283333333333333,
+  "summary": {
+    "de": "Welche der beiden Wasserflächen liegt höher? Eine kleine Diagnose über Zentimeter, Bezugspunkte und eine verschobene Skala."
+  },
+  "description": {
+    "de": "Du kannst Längen umrechnen und Werte vergleichen. Rechne zwei örtliche Ablesungen auf eine gemeinsame Höhe um. Überprüfe, was sich ändert, wenn der Bezugspunkt wandert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
