@@ -1,0 +1,33 @@
+{
+  "name": "m11d05",
+  "title": {
+    "de": "Die verlorene Höhe"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.583333333333333,
+  "summary": {
+    "de": "Die Höhe einer Welle ging verloren. Konstruiere aus der Steigung zwei verschiedene Originale und finde heraus, welcher Messpunkt die Entscheidung bringt."
+  },
+  "description": {
+    "de": "Vier bewegliche Punkte spannen eine periodische Zeichnung auf. Zeichne erst die Ableitung des Sinus und dann zwei eigene Kurven mit dieser Ableitung. Mit einer einzelnen bekannten Höhe kannst du die verlorene Verschiebung wiederfinden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
