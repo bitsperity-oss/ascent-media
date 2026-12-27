@@ -1,0 +1,32 @@
+{
+  "name": "m10i02",
+  "title": {
+    "de": "Vier Fenster ins Gras"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 5.083333333333333,
+  "summary": {
+    "de": "Welche Fenster lagen am Weg? Rekonstruiere eine Auswahl und miss, wie stark sie den Eindruck der Wiese verschiebt."
+  },
+  "description": {
+    "de": "Markiere die beiden zugänglichen Felder einer Modellwiese und berechne den Mittelwert erst dort und dann über alle vier. Im zweiten Teil planst du eine Stichprobe, die beide Lagen einbezieht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
