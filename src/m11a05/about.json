@@ -1,0 +1,33 @@
+{
+  "name": "m11a05",
+  "title": {
+    "de": "Eine Grenze für jede Toleranz"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Die Öffnung einer Messlehre wird schmaler. An der Folge 2 + 3/n wird aus „nahe bei zwei“ ein Versprechen mit genauer Reihenfolge."
+  },
+  "description": {
+    "de": "Vertiefung zur Definition von Konvergenz. Erst kommt die Toleranz ε, dann ein passender Index N, dann jeder beliebige spätere Index n. Eine vertauschte Reihenfolge liefert eine stärkere Forderung, die an derselben Folge scheitert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
