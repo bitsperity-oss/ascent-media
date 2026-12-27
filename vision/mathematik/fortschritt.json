@@ -642,7 +642,8 @@
     "m13a06": "src/m13a06/tour.js · Zwei Stichproben als Scheinbeweis verworfen, freie Begründung und Beweiskarten verglichen, neue Probe für ln(1+x) mit vertauschter Differenz geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13a07": "src/m13a07/tour.js · Algebraische Vorfaktoren und Koordinaten, Grenzwert durch Einschließung, falscher Produktschluss und widersprüchliche Zeitmarken geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-13A": "tools/math/playlist-tour.js 13A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Umkehrbarkeit, Asymptoten, Richtungsfehler der Tangente und Parameterschar einschließlich aller drei Blattaufgaben abgedeckt.",
-    "m13b01": "src/m13b01/tour.js · Virtuelle Drechselbank, Rand, Wölbung, Schnitt und Innenvolumen. Gesten, Pause, Einzelschritt, Tastatur und Rücksetzen geprüft. Die Anzeige verschiebt beim Zeilenumbruch den Schnitt nicht mehr. Instrument auch in 10C und 10K erneut geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13b01": "src/m13b01/tour.js · Virtuelle Drechselbank, Rand, Wölbung, Schnitt und Innenvolumen. Gesten, Pause, Einzelschritt, Tastatur und Rücksetzen geprüft. Die Anzeige verschiebt beim Zeilenumbruch den Schnitt nicht mehr. Instrument auch in 10C und 10K erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13b02": "src/m13b02/main.js · Kegel, Achse, Querschnitt und Dicke bis zur Riemannsumme. Beide Schranken, Kameradrehung, Einheiten und Kegelprobe mit zusätzlichen Zwischenbildern kontrolliert. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
