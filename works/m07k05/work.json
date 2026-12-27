@@ -1,0 +1,32 @@
+{
+  "name": "m07k05",
+  "title": {
+    "de": "Das Gesetz des nächsten Wurfs"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Independence"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Sechs gerade Zahlen hintereinander. Ist jetzt eine ungerade Zahl „dran“? Vergleiche einen Würfel mit einer Ziehung ohne Zurücklegen."
+  },
+  "description": {
+    "de": "Rekonstruiere den Unterschied zwischen einer auffälligen Serie und der Chance beim nächsten unabhängigen Wurf. Ein Versuch ohne Zurücklegen zeigt, wann die Vorgeschichte wirklich zählt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
