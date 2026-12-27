@@ -109,8 +109,8 @@ sequence([
    [168,"Nach jeder Entscheidung liegt das neue Zeitfenster im alten. Beide Ränder rücken immer näher zusammen."]
  ]},
  {paper:"linen",paint:proof,lines:[
-   [176,"Die geschachtelten geschlossenen Intervalle enthalten einen gemeinsamen Zeitpunkt. Das sichert die Vollständigkeit der reellen Zahlen, wie bei den Intervallschachtelungen zu Wurzeln."],
-   [185,"Nach n Halbierungen beträgt die Länge sechs durch zwei hoch n. Sie geht gegen null. Darum gibt es nur einen gemeinsamen Zeitpunkt dieser Schachtelung. Beide Ränder streben dorthin."],
+   [176,"Die Vollständigkeit der reellen Zahlen sichert den geschachtelten geschlossenen Intervallen einen gemeinsamen Punkt. So war es bei den Wurzeln."],
+   [185,"Nach n Halbierungen ist das Intervall 6/2ⁿ lang. Die Länge geht gegen null. Darum bleibt genau ein Zeitpunkt. Beide Ränder streben dorthin."],
    [194,"An jedem linken Rand ist die Höhe höchstens vier, an jedem rechten mindestens vier. Das bleibt für die Grenzwerte der Höhen so."],
    [203,"Hier brauchen wir Stetigkeit. Beide Folgen von Höhen streben gegen die Höhe am gemeinsamen Zeitpunkt. Sie ist also zugleich höchstens und mindestens vier."],
    [212,"Damit hat die Höhe dort den Wert vier. Die Schachtelung findet einen Treffer. Andere Treffer können außerhalb der gewählten Hälften liegen."]
