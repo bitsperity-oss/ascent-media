@@ -119,7 +119,7 @@ sequence([
     [120,"Übertrage v minus M auf u. Ein weiterer Faktor sitzt jetzt genau auf der Ziellinie. Die Summe bleibt erhalten."],
     [128,"Vergleiche das neue und das alte Produkt der beiden Faktoren. Alle übrigen Faktoren sind positiv und bleiben unverändert."],
     [136,"Multipliziere die Klammern zur Probe aus. Der Unterschied ist positiv. Jeder Ausgleich macht das gesamte Produkt größer."],
-    [145,"Lass erreichte Mittelwerte stehen. Mit jedem Schritt kommt mindestens einer dazu. Nach endlich vielen Schritten sind alle gleich."]
+    [145,"Erreichte Mittelwerte bleiben. Je Schritt kommt mindestens einer dazu. Nach endlich vielen sind alle gleich."]
   ]},
   {paint:increase,paper:"linen",lines:[
     [152,"Zurück zum Jahr. Ergänze die n gleichen Faktoren um eine Eins. So bekommen wir n plus eins Faktoren."],
