@@ -1,6 +1,11 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.4/9-10":"Nummeriere die Steine von 1 bis 5. Zeichne fünf Zeilen für den ersten Zug und fünf Spalten für den zweiten. Streiche die Diagonale von (1,1) bis (5,5), da kein Stein zweimal vorkommt. Trage jede der folgenden Kombinationen auch in umgekehrter Reihenfolge ein. Summe 3 ergibt (1,2), 4 ergibt (1,3), 5 ergibt (1,4) und (2,3), 6 ergibt (1,5) und (2,4), 7 ergibt (2,5) und (3,4), 8 ergibt (3,5) und 9 ergibt (4,5). Insgesamt sind es 5 · 4 = 20 geordnete Paare.",
+  "3.2.5/3":"Die Wahrscheinlichkeit von 30 % bezieht sich auf das Ereignis, dass es im genannten Zeitraum an der Hütte nach dem Kriterium der Vorhersage regnet. Bei gut kalibrierten Prognosen dieser Art trifft das ungefähr in drei von zehn vergleichbaren Fällen zu. Daraus folgen weder 30 % der Tagesdauer noch eine bestimmte Regenmenge.",
+  "3.2.5/4-5":"Das Ergebnis des einzelnen Wurfs ist die Zahl 4. Die Ergebnismenge ist Ω = {1, 2, 3, 4, 5, 6}. Zum Ereignis E „gerade Augenzahl“ gehören 2, 4 und 6. Weil 4 ∈ E gilt, ist E eingetreten. Die Menge {4} beschreibt das engere Ereignis „genau vier Augen“.",
+  "3.2.5/6-7":"Notiere für deine eigenen 20 Würfe Kopf oder Zahl und teile die Kopfanzahl durch 20. Drei Simulationen einer fairen Münze zum Vergleichen lieferten nach 20 Würfen 8, 11 und 12 Köpfe. Nach 200 waren es 93, 100 und 93, nach 2 000 dann 977, 1 031 und 1 000. Die letzten Anteile sind 48,85 %, 51,55 % und 50 %. Längere Folgen streuen typischerweise weniger. Eine einzelne Folge muss sich der Hälfte nicht bei jeder Verlängerung nähern.",
+  "3.2.5/8-10":"Im 6-mal-6-Raster liegen fünf Felder mit genau einer Sechs in der letzten Zeile und fünf weitere in der letzten Spalte. Die Dopplung (6,6) entfällt. Das ergibt 10/36. Für mindestens eine Sechs kommt (6,6) hinzu. Alternativ bleiben 5 · 5 = 25 Paare ohne Sechs, also 1 − 25/36 = 11/36.",
   "2.2/1-3":"Gesucht ist zunächst das Volumen, das in einem Monat auf die waagerechte Projektion des Dachs fällt. Zeichne die Draufsicht mit Länge und Breite. Zeichne daneben einen senkrechten Regenpfeil mit Niederschlagshöhe h. Bei gleichmäßigem, senkrechtem Regen und ohne Verluste gilt V = Länge · Breite · h. Die schräge Ziegelfläche wäre hier zu groß. Für den Tank wäre zusätzlich der abfließende Anteil nötig.",
   "2.3/1-3":"Beispiel für ein Schuldach in Stuttgart-Hohenheim. Die angenommene Draufsicht misst 20 m mal 10 m. Die Station Hohenheim meldete im Juli 2021 eine Monatssumme von 69,3 mm (Hohenheimer Gärten, Index Seminum 2021, Tabelle 1). Die 200 m² erhalten damit ungefähr 200 · 69,3 l = 13 860 l. Das ist der Bruttozufluss bei gleichmäßigem Regen. Überlauf und Verdunstung können den nutzbaren Ertrag verringern.",
   "2.7/6-7":"Bei 200 m² und rund 70 mm erwarte ich ungefähr 14 000 l. Der genaue Beispielwert 13 860 l liegt nahe daran. 13,86 ist die Angabe in Kubikmetern. Prüfe Stationsnamen, Monat, Jahr und Messgröße. Die Monatssumme der Station Hohenheim im Juli 2021 ist für ein nahegelegenes Dach eine Schätzung, kein Messwert am Dach. Eine Tageshöhe wäre für diese Rechnung ungeeignet.",
@@ -104,7 +109,12 @@ const rain={
   url:"https://gaerten.uni-hohenheim.de/fileadmin/einrichtungen/gartenbau/pdf_dateien/HOH_Index_Seminum_2021.pdf#page=3",
   text:"Die Wetterstation Hohenheim in Stuttgart meldete 2021 für Juni 107,9 mm, für Juli 69,3 mm und für August 103,3 mm Niederschlag. Nutze diese Monatssummen als Beispiel, wenn du keine eigene Messreihe hast."
 };
-const sources={"7J":[rain],"7L":[rain],"8J":[rain]};
+const forecast={
+  label:"Deutscher Wetterdienst · Niederschlagswahrscheinlichkeit",
+  url:"https://www.dwd.de/DE/fachnutzer/landwirtschaft/dokumentationen/isabel/niederschlagswahrscheinlichkeiten_dokumentation.pdf?__blob=publicationFile&v=4",
+  text:"Prüfe für die Hütte, auf welchen Ort und Zeitraum sich die Wettervorhersage bezieht und ab welcher Menge Niederschlag als Treffer zählt."
+};
+const sources={"7J":[rain],"7K":[forecast],"7L":[rain],"8J":[rain]};
 export function paper(plan,topic){
   const tasks=plan.standards.prompts.filter(q=>q.topics.includes(topic.id)).map(q=>{
     const ref=q.section+"/"+q.numbers;

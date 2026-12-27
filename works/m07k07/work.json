@@ -1,0 +1,32 @@
+{
+  "name": "m07k07",
+  "title": {
+    "de": "Ein Spiel für zwei"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Events"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Entwirf mit zwei Würfeln ein faires Spiel. Elf Summen lassen sich nicht gleich aufteilen. Findest du trotzdem zwei gleich große Chancen?"
+  },
+  "description": {
+    "de": "Ordne jede Summe genau einer Person zu. Das Raster zeigt sofort, welche Würfelpaare dazugehören. Begründe an deinen eigenen Gewinnchancen, warum die Regel fair ist und was das für zehn Partien bedeutet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

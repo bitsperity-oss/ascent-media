@@ -110,7 +110,9 @@
     "m07k03": "src/m07k03/tour.js · Die ausgeschlossene Fünf gezielt korrigiert, 5/6 und 1/6 geprüft. Tatsächliche 3/12 und 46/60 der Simulation ausgewertet. Acht Ascent-Ansichten, strict bestanden.",
     "m07k04": "src/m07k04/main.js · Geordnete Paare, abhängiger Gegenfall sowie vollständige Verteilung von Summe 2 bis 12 in der Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07k05": "src/m07k05/tour.js · Nach sechs geraden Würfen weiterhin 1/2, bei zwei entfernten geraden Steinen 3/4. Beide typischen Fehlschlüsse geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07k06": "src/m07k06/tour.js · Falsches Feld und fehlende Spiegelpaare mit Rückmeldung. 6/36, 1/36 und Sechsfaches durch eigene Markierungen gezeigt. Acht Ascent-Ansichten, strict bestanden."
+    "m07k06": "src/m07k06/tour.js · Falsches Feld und fehlende Spiegelpaare mit Rückmeldung. 6/36, 1/36 und Sechsfaches durch eigene Markierungen gezeigt. Acht Ascent-Ansichten, strict bestanden.",
+    "m07k07": "src/m07k07/tour.js · Alle 2048 möglichen Zuteilungen gegen die 36 Paare geprüft. Im Player Teilung nach Parität und eine weitere faire Aufteilung mit sieben gegen vier Summen bestanden. Acht Ascent-Ansichten, strict bestanden.",
+    "review-7K": "tools/math/playlist-tour.js 7K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Fünf Schriftlösungen inklusive zwei Ziehungen ohne Zurücklegen und reproduzierbarer Münzserien, DWD-Quelle ergänzt."
   },
   "resume": null
 }
