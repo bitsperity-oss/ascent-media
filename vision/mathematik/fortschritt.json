@@ -4,7 +4,8 @@
     "m07f01": "src/m07f01/tour.js · Zwei Steine als Gruppe, Rückgängig, Ausgleich, Reset. Acht Playeransichten einschließlich Touch und reduzierter Bewegung. Strikte Ascent-Prüfung bestanden.",
     "m07f02": "src/m07f02/tour.js · 161 Sekunden, 20 Schnittmarken, Transkriptsprung, Geschwindigkeitswechsel und negatives Beispiel. Acht Ascent-Ansichten und strikte Prüfung.",
     "m07f03": "src/m07f03/tour.js · Lücken, Fläche statt Umfang, variable Breite und gleichwertige Terme. Acht Ascent-Ansichten, strikte Prüfung.",
-    "m07f04": "src/m07f04/main.js · 25 Szenen in 208 Sekunden. 3(4+2), x, zwei fehlende Paare, Subtraktion. Acht Playeransichten, Zeitsprünge, strikte Prüfung."
+    "m07f04": "src/m07f04/main.js · 25 Szenen in 208 Sekunden. 3(4+2), x, zwei fehlende Paare, Subtraktion. Acht Playeransichten, Zeitsprünge, strikte Prüfung.",
+    "m07f05": "src/m07f05/tour.js · Falschansätze, 6+3x, Einsetzen, eigene Probe, unabhängiger Hilfestatus. Acht Ansichten und strikte Prüfung."
   },
   "resume": null
 }

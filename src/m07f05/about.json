@@ -1,0 +1,32 @@
+{
+  "name": "m07f05",
+  "title": {
+    "de": "Drei Rollen für x"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Erst steht x für eine beliebige Anzahl, dann für vier. Zuletzt suchst du selbst den passenden Wert."
+  },
+  "description": {
+    "de": "Vereinfache einen Term, setze eine Zahl ein und prüfe eine eigene Lösung. In drei Schritten ändert der Buchstabe seine Rolle. Jeder Schritt hat seine eigene Rückmeldung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

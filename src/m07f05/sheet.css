@@ -1,0 +1,5 @@
+.sheet .workpad{padding:clamp(16px,2.4vw,25px);background:#fffdfa;border-radius:4px 17px 5px 9px;
+  box-shadow:0 6px 21px #40290d0b,0 1px 5px #311b0617}
+.sheet .entry input{border-radius:0;border:none;border-bottom:1px solid var(--pine);background:#f9f6ec}
+.sheet .illustration{border-radius:14px}
+.sheet .lead{max-width:100%}
