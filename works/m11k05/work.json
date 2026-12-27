@@ -1,0 +1,32 @@
+{
+  "name": "m11k05",
+  "title": {
+    "de": "Die Richtung zählt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Nach fünf Minuten steht das Wasser wieder an derselben Marke. Wie viel ist durch die Rohre geflossen?"
+  },
+  "description": {
+    "de": "Bestimme Bilanz, Endbestand und gesamten Durchsatz. Ein animiertes Becken macht den Unterschied sichtbar. Prüfe danach, was bei demselben Pumpenplan in einem zu kleinen Becken geschieht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
