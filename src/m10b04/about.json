@@ -1,0 +1,32 @@
+{
+  "name": "m10b04",
+  "title": {
+    "de": "Eine verführerische Summe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Counterexamples"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Darf ein Logarithmus über ein Pluszeichen wandern? Wähle selbst zwei Zahlen und baue ein Gegenbeispiel."
+  },
+  "description": {
+    "de": "Eine Denkprobe zur Reichweite der Produktregel. Prüfe eigene positive Zahlen ohne Rundung. Entdecke auch Paare, bei denen der falsche Rechenweg zufällig das richtige Ergebnis liefert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
