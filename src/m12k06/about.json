@@ -1,0 +1,32 @@
+{
+  "name": "m12k06",
+  "title": {
+    "de": "Genau auf der Marke"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Probability Densities"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 1.7166666666666666,
+  "summary": {
+    "de": "Ziehe ein Band bis auf die einzelne Messmarke zusammen. Entscheide, was exakt null und was eine gerundete Nullanzeige bedeuten."
+  },
+  "description": {
+    "de": "Ein Kurztest mit zwei unabhängigen Fällen. Die Intervallgrenzen bleiben auch am selben Punkt getrennt bedienbar. Im zweiten Fall hat das Display eine andere Schrittweite als ein ganzzahliges Lineal."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
