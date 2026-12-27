@@ -1,0 +1,33 @@
+{
+  "name": "m12i09",
+  "title": {
+    "de": "Die Wege am Hang"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 6.483333333333333,
+  "summary": {
+    "de": "Zwischen zwei Stegen liegt ein Höhenunterschied. Begründe den kürzesten Übergang und ermittle, wie nah ein Messpunkt jedem Weg kommt."
+  },
+  "description": {
+    "de": "Übertrage die Lotbedingungen auf zwei Wege am Ufer. Stelle die Lotgerade frei auf, belege das Minimum für alle Punkte und unterscheide den Abstand zwischen Geraden von zwei Punktabständen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
