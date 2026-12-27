@@ -549,7 +549,8 @@
     "m12c01": "src/m12c01/tour.js · Beide Ufer und Scheitel per Berührung und Tastatur, Vergleich zweier Höhen, Grenze von drei gespeicherten Bögen, Entfernen und Neubeginn geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12c02": "src/m12c02/main.js · Vier Bedingungen am Bogen, exakte Interpolation, Weg zur Nullzeile, dritte unabhängige Messung, Scheitel und Tangentenprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12c03": "src/m12c03/tour.js · Punkt mit Touch und Maus getroffen. Nullfaktor ausgeschlossen, zweite Lösung und Fallbegründung auch jenseits der Skala geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12c04": "src/m12c04/main.js · Begrenzte Tiefe verändert das Optimum. Zulässige Ränder, Vergleich der Steigung, Spiegelung zu zwei Flächen und maximale Breite geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12c04": "src/m12c04/main.js · Begrenzte Tiefe verändert das Optimum. Zulässige Ränder, Vergleich der Steigung, Spiegelung zu zwei Flächen und maximale Breite geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12c05": "src/m12c05/tour.js · Zaunproblem, Scheitel per Berührung und funktionale Gleichheit der dimensionslosen Anteile 4t(1−t) geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
