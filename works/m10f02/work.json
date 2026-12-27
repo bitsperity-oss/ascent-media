@@ -1,0 +1,32 @@
+{
+  "name": "m10f02",
+  "title": {
+    "de": "Wächst die Lücke mit?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Recurrence Relations"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 4.283333333333333,
+  "summary": {
+    "de": "Pro Schritt ein Viertel mehr. Ein Glas mit 20 Litern Fassungsvermögen zeigt, warum die Bezugsgröße über das ganze Wachstum entscheidet."
+  },
+  "description": {
+    "de": "Zum Inhalt kommt ein Viertel des freien Volumens hinzu. Daraus leiten wir eine Rekursion, die geometrische Folge der Lücken und eine direkte Formel her. Am Fixpunkt schließen wir die Rechnung mit einer Probe ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
