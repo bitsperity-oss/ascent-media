@@ -109,7 +109,8 @@
     "m07k02": "src/m07k02/main.js · Würfelserie durchgehend identisch, 9 von 12, 29 von 60 und 314 von 600. Pfad, Ereignismenge und Gegenereignis geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07k03": "src/m07k03/tour.js · Die ausgeschlossene Fünf gezielt korrigiert, 5/6 und 1/6 geprüft. Tatsächliche 3/12 und 46/60 der Simulation ausgewertet. Acht Ascent-Ansichten, strict bestanden.",
     "m07k04": "src/m07k04/main.js · Geordnete Paare, abhängiger Gegenfall sowie vollständige Verteilung von Summe 2 bis 12 in der Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07k05": "src/m07k05/tour.js · Nach sechs geraden Würfen weiterhin 1/2, bei zwei entfernten geraden Steinen 3/4. Beide typischen Fehlschlüsse geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07k05": "src/m07k05/tour.js · Nach sechs geraden Würfen weiterhin 1/2, bei zwei entfernten geraden Steinen 3/4. Beide typischen Fehlschlüsse geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07k06": "src/m07k06/tour.js · Falsches Feld und fehlende Spiegelpaare mit Rückmeldung. 6/36, 1/36 und Sechsfaches durch eigene Markierungen gezeigt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

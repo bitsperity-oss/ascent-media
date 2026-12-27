@@ -1,0 +1,12 @@
+.matrix-scroll{background:#e8ecdf;overflow-x:auto;padding:7px}
+.matrix{width:100%;margin:auto;border-collapse:separate;border-spacing:3px;table-layout:fixed;max-width:510px}
+.matrix th,.matrix td{text-align:center;padding:0}
+.matrix caption{padding:10px 0;font-size:16px;line-height:1.35;color:#153932}
+.matrix th{line-height:1.3;font-weight:600;min-width:32px;font-size:19px;border-radius:8px;color:#fff4d6;background:#17546a}
+.matrix thead th{padding:6px 0}
+.matrix tbody th{background:#933d26}
+.matrix button{display:flex;width:100%;align-items:center;justify-content:center;padding:0;color:#21554a;
+ border:1px solid #21473629;min-height:44px;background:#fffdf2;border-radius:8px;font-size:20px}
+.matrix button[aria-pressed=true]{background:#245448;color:#fff6d8}
+.matrix-note{padding:12px 15px;background:var(--milk);margin:0;line-height:1.4;font-size:16px}
+@media(max-width:370px){.matrix-scroll{padding:4px}.matrix{border-spacing:2px}.matrix button{min-height:39px}}

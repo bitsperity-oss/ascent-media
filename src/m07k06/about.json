@@ -1,0 +1,32 @@
+{
+  "name": "m07k06",
+  "title": {
+    "de": "Sieben oder zwei?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Events"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Markiere auf dem Würfelbrett alle Paare mit der Summe 7 und alle mit der Summe 2. Wie unterscheiden sich ihre Chancen?"
+  },
+  "description": {
+    "de": "Ein roter und ein blauer Würfel legen Zeile und Spalte fest. Finde alle geordneten Paare, berechne die Wahrscheinlichkeiten und begründe, warum elf verschiedene Summen keine elf gleich großen Chancen bedeuten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
