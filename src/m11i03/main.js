@@ -116,7 +116,7 @@ sequence([
     [117,"Addiere die Abweichungen. Insgesamt haben wir genau n-mal p abgezogen. So entsteht X minus sein Mittelwert."]
   ]},
   {paper:"linen",paint:square,lines:[
-    [124,"Für die Varianz müssen wir die Summe der Abweichungen quadrieren. Schreibe sie je einmal an die Zeilen und die Spalten. Hier nehmen wir vier Plätze."],
+    [124,"Quadriere die Summe der vier Abweichungen. Schreibe die vier Terme an die Zeilen und an die Spalten."],
     [131,"Jede Zelle enthält das Produkt ihrer beiden Beschriftungen. Auf der Diagonalen stehen die vier Quadrate."],
     [139,"Die anderen zwölf Zellen mischen jeweils zwei verschiedene Anzeigen. Auch sie gehören zum Quadrat der Summe."],
     [147,"Zum Beispiel treten Z₁Z₂ und Z₂Z₁ beide auf. Warum dürfen wir die gemischten Produkte bei der Varianz am Ende weglassen?"]
