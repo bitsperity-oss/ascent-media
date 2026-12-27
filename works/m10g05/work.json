@@ -1,0 +1,32 @@
+{
+  "name": "m10g05",
+  "title": {
+    "de": "Zufällig oder unabhängig?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Independence"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Die erste Sechs und die Summe sieben teilen sich einen Würfel. Prüfe, ob das Wissen um die Sechs die Chance auf sieben verändert."
+  },
+  "description": {
+    "de": "Mit zwei fairen unabhängigen Würfeln markieren wir die Summenereignisse im Ergebnisraster. Die Produktprobe und die eingeschränkte Zeile liefern dasselbe Urteil. Ein Wechsel der Zielsumme fordert die Begründung heraus."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
