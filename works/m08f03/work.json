@@ -1,0 +1,33 @@
+{
+  "name": "m08f03",
+  "title": {
+    "de": "Im kleinen Maßstab"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers",
+    "Radicals"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Sechs Reihen aus Keramik und ein kleiner Würfel. Vereinfache eine Wurzel und prüfe eine Kantenlänge in Dezimetern."
+  },
+  "description": {
+    "de": "Das Mosaik liefert eine geometrische Abkürzung für √72. Prüfe deinen Term durch Quadrieren. Beim zweiten Auftrag brauchst du die Kubikwurzel und die Beziehung zwischen Litern und Kubikdezimetern."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
