@@ -72,7 +72,8 @@
     "m07e08": "src/m07e08/main.js · Sieben Filmstellen. Flächenfolge 80, 100, 125 cm² mit veränderter Bezugsfläche, Längen über die Quadratwurzel skaliert. Acht Ascent-Ansichten, strict bestanden.",
     "review-7E": "tools/math/playlist-tour.js 7E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Keimversuch und Jahreszinsen ergänzt. Verzögerter Abruf mit zwei aufeinanderfolgenden Bezugswechseln.",
     "m07g01": "src/m07g01/main.js · Neun Schnittmarken, feste Schalenlage, Wind und gleiche Änderungen. Auftakt in beiden Formaten vollständig im Bild. Acht Ascent-Ansichten, strict bestanden.",
-    "m07g02": "src/m07g02/main.js · 27 Schnittmarken, Rückweg und Probe, richtig und falsch vor der Nullmultiplikation. 6125 Mitgliedschaftstests unter Umformungen. Acht Ascent-Ansichten, strict bestanden."
+    "m07g02": "src/m07g02/main.js · 27 Schnittmarken, Rückweg und Probe, richtig und falsch vor der Nullmultiplikation. 6125 Mitgliedschaftstests unter Umformungen. Acht Ascent-Ansichten, strict bestanden.",
+    "m07g03": "src/m07g03/tour.js · Vier Einsetzungen geprüft. Zusatzlösung 0 getrennt vom zulässigen Rückweg für x ungleich 0. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

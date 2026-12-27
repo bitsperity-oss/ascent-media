@@ -1,0 +1,32 @@
+{
+  "name": "m07g03",
+  "title": {
+    "de": "Eine Lösung zu viel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Aus x = 2 wird x² = 2x. Ist die neue Gleichung noch dieselbe Frage? Prüfe die Null und die Zwei."
+  },
+  "description": {
+    "de": "Eine scheinbar harmlose Multiplikation fügt eine Lösung hinzu. Vergleiche vier Wahrheitswerte, finde den verlorenen Rückweg und begründe, wann das Teilen durch x erlaubt ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
