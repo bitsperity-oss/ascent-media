@@ -1,0 +1,32 @@
+{
+  "name": "m07e07",
+  "title": {
+    "de": "Mehr oder weniger als zuvor?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Die Keimquote steigt von 40 % auf 50 %. In der Gartenzeitung stehen zwei verschiedene Zahlen. Können beide stimmen?"
+  },
+  "description": {
+    "de": "Vergleiche die absolute Differenz in Prozentpunkten mit der relativen Veränderung. Erkläre die Bezugszahl in einem eigenen Text und prüfe zum Schluss den Weg zurück."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
