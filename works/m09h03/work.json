@@ -1,0 +1,32 @@
+{
+  "name": "m09h03",
+  "title": {
+    "de": "Zwei gesperrte Stellen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Rational Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Zwei Nenner, zwei Ausschlüsse und vier Schnittpunkte. Trenne Definitionsmenge und Lösung mit je einer eigenen Eingabe."
+  },
+  "description": {
+    "de": "Vor dem Bruchrechnen sperrst du die unzulässigen Stellen. Löse beide Aufgaben, prüfe die negativen Kandidaten und vergleiche mit den Graphen. Kann eine gesperrte Zahl in der anderen Gleichung eine Lösung sein?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
