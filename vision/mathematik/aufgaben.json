@@ -1,0 +1,2093 @@
+{
+  "edition": "Baden-Württemberg · Gymnasium · Mathematik V3.0",
+  "counts": {
+    "2.1": 13,
+    "2.2": 13,
+    "2.3": 13,
+    "2.4": 10,
+    "2.5": 8,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1.1": 28,
+    "3.1.2": 15,
+    "3.1.3": 15,
+    "3.1.4": 8,
+    "3.1.5": 8,
+    "3.2.1": 24,
+    "3.2.3": 16,
+    "3.2.4": 9,
+    "3.2.5": 12,
+    "3.3.1": 17,
+    "3.3.2": 8,
+    "3.3.3": 4,
+    "3.3.4": 19,
+    "3.3.5": 8,
+    "3.4.1": 3,
+    "3.4.2": 2,
+    "3.4.3": 7,
+    "3.4.4": 14,
+    "3.4.5": 7,
+    "3.5.1": 13,
+    "3.5.2": 10,
+    "3.5.3": 8,
+    "3.5.4": 22,
+    "3.5.5": 10,
+    "3.6.1": 10,
+    "3.6.2": 7,
+    "3.6.3": 8,
+    "3.6.4": 13,
+    "3.6.5": 3
+  },
+  "prompts": [
+    {
+      "section": "2.1",
+      "numbers": "1-2",
+      "topics": [
+        "V2",
+        "7A",
+        "7F"
+      ],
+      "task": "Vermute eine Regel für die Summe dreier Nachbarzahlen. Formuliere sie für alle ganzen Zahlen und suche gezielt ein Gegenbeispiel."
+    },
+    {
+      "section": "2.1",
+      "numbers": "3-6",
+      "topics": [
+        "V6",
+        "7H"
+      ],
+      "task": "Schreibe „Jedes Quadrat ist ein Rechteck“ als Wenn-dann-Satz. Markiere Bedingung und Folge. Kehre ihn um und erkläre den Unterschied am Bild."
+    },
+    {
+      "section": "2.1",
+      "numbers": "7-8",
+      "topics": [
+        "V3",
+        "V4",
+        "7B"
+      ],
+      "task": "Zeige am Messbecher und als Rechnung, warum man für die Zahl der Viertelliterportionen den Inhalt in Litern mit vier multipliziert."
+    },
+    {
+      "section": "2.1",
+      "numbers": "9-10",
+      "topics": [
+        "7A",
+        "8F"
+      ],
+      "task": "Gib den Widerspruchsbeweis für die Irrationalität von √2 wieder. Erkläre, welche Teilbarkeitsregel die beiden geraden Zahlen erzwingt."
+    },
+    {
+      "section": "2.1",
+      "numbers": "11-13",
+      "topics": [
+        "7H",
+        "8G"
+      ],
+      "task": "Gilt der Satz des Thales für jeden Punkt auf dem Halbkreis außer den Endpunkten? Leite ihn aus Basiswinkelsatz und Winkelsumme her."
+    },
+    {
+      "section": "2.2",
+      "numbers": "1-3",
+      "topics": [
+        "7J",
+        "7L"
+      ],
+      "task": "Wie viel Regen fängt das Dach auf? Formuliere das Problem neu. Wähle aus Wetterbericht und Dachplan nötige Angaben und ordne sie in einer Skizze."
+    },
+    {
+      "section": "2.2",
+      "numbers": "4-6",
+      "topics": [
+        "7H",
+        "8K"
+      ],
+      "task": "Zerlege konvexe Vier-, Fünf- und Sechsecke mit Diagonalen in Dreiecke. Vermute eine Regel für die Winkelsumme und prüfe sie am Achteck."
+    },
+    {
+      "section": "2.2",
+      "numbers": "7-8",
+      "topics": [
+        "7G",
+        "8L"
+      ],
+      "task": "Ein Fass enthält nach 6 min bei 3 l/min schon 23 l. Rechne zum Start zurück. Wie geht das für beliebige Zeiten und konstante Raten?"
+    },
+    {
+      "section": "2.2",
+      "numbers": "9-10",
+      "topics": [
+        "7D",
+        "8H"
+      ],
+      "task": "Nutze die Schatten von Stab und Baum. Was hat die Höhenbestimmung mit Maßstäben zu tun? Löse sie durch ähnliche Dreiecke und Dreisatz."
+    },
+    {
+      "section": "2.2",
+      "numbers": "11-13",
+      "topics": [
+        "7G",
+        "8D"
+      ],
+      "task": "Wann sind 5+3t und 13+t gleich? Vergleiche Zeichnung und Rechnung auf Genauigkeit. Prüfe Zwischenschritte, Ergebnis und Eindeutigkeit."
+    },
+    {
+      "section": "2.3",
+      "numbers": "1-3",
+      "topics": [
+        "7J",
+        "7L"
+      ],
+      "task": "Schätze den Regenertrag des Schuldachs. Ordne die Maße, beschaffe lokale Niederschlagsdaten mit Quelle und begründe deine Vereinfachungen."
+    },
+    {
+      "section": "2.3",
+      "numbers": "4-5",
+      "topics": [
+        "V5",
+        "7F",
+        "7L"
+      ],
+      "task": "Wie hängen Regenhöhe, waagerechte Auffangfläche und Wasservolumen zusammen? Wähle passende Einheiten und schreibe eine Formel."
+    },
+    {
+      "section": "2.3",
+      "numbers": "6-7",
+      "topics": [
+        "7D",
+        "8C"
+      ],
+      "task": "Drei Hähne füllen ein Fass. Wie wirkt ein vierter auf die Füllzeit? Wähle ein Modell, begründe die Rechenart und nenne deine Annahmen."
+    },
+    {
+      "section": "2.3",
+      "numbers": "8-9",
+      "topics": [
+        "7I"
+      ],
+      "task": "Finde auf einem Dorfplan einen Punkt mit gleicher Entfernung zu drei nicht auf einer Geraden liegenden Häusern. Wähle Werkzeuge und konstruiere."
+    },
+    {
+      "section": "2.3",
+      "numbers": "10-11",
+      "topics": [
+        "7C",
+        "8C",
+        "8L"
+      ],
+      "task": "Erfinde zu V(t)=18−2t eine Geschichte mit Wasser. Lege die Einheiten fest und deute die Nullstelle und die Werte danach."
+    },
+    {
+      "section": "2.3",
+      "numbers": "12-13",
+      "topics": [
+        "7L",
+        "8L"
+      ],
+      "task": "Teste mit einem Messbecher, ob der berechnete Zufluss das Fass wie vorhergesagt füllt. Bewerte Abweichungen und verbessere dein Modell."
+    },
+    {
+      "section": "2.4",
+      "numbers": "1-3",
+      "topics": [
+        "V8",
+        "8C"
+      ],
+      "task": "Zeichne die Gerade durch (2 min, 9 l) und (5 min, 15 l). Lies Start und Rate ab. Deute beide in Worten, in Tabelle und Term."
+    },
+    {
+      "section": "2.4",
+      "numbers": "4-6",
+      "topics": [
+        "8C",
+        "8D"
+      ],
+      "task": "Zwei Pegel folgen 2t+1 und t+4. Wähle eine Darstellung für den Gleichstand. Wechsle zu einer zweiten und zeige, wo die Lösung jeweils steckt."
+    },
+    {
+      "section": "2.4",
+      "numbers": "7-8",
+      "topics": [
+        "V9",
+        "7J"
+      ],
+      "task": "Regenmengen von 48 und 50 mm stehen als Säulen auf einer bei 46 mm beginnenden Achse. Welche falsche Aussage legt das Bild nahe? Prüfe sie."
+    },
+    {
+      "section": "2.4",
+      "numbers": "9-10",
+      "topics": [
+        "7K",
+        "8I"
+      ],
+      "task": "Ziehe zweimal aus fünf nummerierten Steinen ohne Zurücklegen. Zeige alle möglichen Paare in einem eigenen Bild und ordne sie nach ihrer Summe."
+    },
+    {
+      "section": "2.5",
+      "numbers": "1-2",
+      "topics": [
+        "7F",
+        "8B"
+      ],
+      "task": "Zeige am Quadrat, wofür die Teile von (a+b)² stehen. Schreibe den Term als Summe und verwandle x²+6x+9 zurück in ein Quadrat."
+    },
+    {
+      "section": "2.5",
+      "numbers": "3-4",
+      "topics": [
+        "V1",
+        "V5",
+        "V7",
+        "7E"
+      ],
+      "task": "Ein quaderförmiges Becken misst innen 80 cm mal 50 cm mal 40 cm. Berechne den Inhalt bei 75 % Füllung in Litern."
+    },
+    {
+      "section": "2.5",
+      "numbers": "5-6",
+      "topics": [
+        "7G",
+        "8E"
+      ],
+      "task": "Löse (x²−1)/(x−1)=2. Begründe deine Verfahrenswahl. Welche Zahl kommt nach dem Kürzen infrage und besteht sie die Probe?"
+    },
+    {
+      "section": "2.5",
+      "numbers": "7-8",
+      "topics": [
+        "V2",
+        "7A"
+      ],
+      "task": "Bestimme den ggT von 84 und 60 mit Euklid. Begründe jeden Restschritt. Wann lohnt sich das Verfahren? Übertrage es auf 391 und 299."
+    },
+    {
+      "section": "2.6",
+      "numbers": "1-3",
+      "topics": [
+        "7D",
+        "8H"
+      ],
+      "task": "Bestimme mit einem Stab die Höhe eines Baums. Notiere deinen Weg, erkläre die Idee in einem Satz und präsentiere Messung, Rechnung und Grenzen."
+    },
+    {
+      "section": "2.6",
+      "numbers": "4-5",
+      "topics": [
+        "7D",
+        "8C"
+      ],
+      "task": "„Die Linie geht immer gleich hoch.“ Präzisiere den Satz am Graphen von y=3x+5 mit den Begriffen Steigung und Achsenabschnitt."
+    },
+    {
+      "section": "2.6",
+      "numbers": "6-7",
+      "topics": [
+        "V9",
+        "7J",
+        "8J"
+      ],
+      "task": "Wiesenproben 4,4,4 und 1,4,10. Prüfe die Behauptung, gleicher Median bedeute gleiche Gesamtzahl. Formuliere eine faire Rückmeldung."
+    },
+    {
+      "section": "2.7",
+      "numbers": "1-2",
+      "topics": [
+        "V5",
+        "V6",
+        "7D"
+      ],
+      "task": "Vergleiche eine Strecke auf Papierkarte und digitaler Karte. Wähle Messwerkzeuge und ermittle mit beiden Maßstäben die Entfernung."
+    },
+    {
+      "section": "2.7",
+      "numbers": "3-4",
+      "topics": [
+        "V8",
+        "8A"
+      ],
+      "task": "Starte mit 100, erhöhe je Schritt um 10 % und addiere dann 5. Wann ist 200 erstmals überschritten? Vermute und prüfe per Tabellenkalkulation."
+    },
+    {
+      "section": "2.7",
+      "numbers": "5",
+      "topics": [
+        "7B",
+        "7E"
+      ],
+      "task": "Wähle im Lernangebot eine Übung zu deinem letzten Prozentfehler. Nutze eine Hilfe und zeige an einer neuen Aufgabe, was du jetzt allein kannst."
+    },
+    {
+      "section": "2.7",
+      "numbers": "6-7",
+      "topics": [
+        "7J",
+        "7L"
+      ],
+      "task": "Prüfe den digitalen Regenertrag für ein Dach mit einem Überschlag. Passen Ort, Zeitraum und Einheit der Wetterquelle zu deiner Aufgabe?"
+    },
+    {
+      "section": "2.7",
+      "numbers": "8-9",
+      "topics": [
+        "V7",
+        "8K"
+      ],
+      "task": "Wähle ein digitales Medium und zeige mit einer eigenen Bildfolge, warum doppelte Kantenlängen das Volumen eines Würfels verachtfachen."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "1-2",
+      "topics": [
+        "V1"
+      ],
+      "task": "Vergleiche den Wert der linken 1 in 101 im Zweier- und Zehnersystem. Lies 1 002 000 000 040 vor und schreibe eine zweite Zahl nach Gehör."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "3",
+      "topics": [
+        "V2",
+        "7A"
+      ],
+      "task": "Prüfe 29 und 270 mit den Teilbarkeitsregeln für 2, 3, 5, 6, 9 und 10. Welche Zahl ist prim? Zerlege die andere in Primfaktoren."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "4",
+      "topics": [
+        "7C"
+      ],
+      "task": "Am Morgen sind es −4 °C. Zeige den Anstieg um 7 °C und den Rückgang um 5 °C am Thermometer. Welche Zahlen sind Stände, welche Änderungen?"
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "5-6",
+      "topics": [
+        "V3",
+        "7B"
+      ],
+      "task": "Vier halbe Liter Saft stehen bereit. Zeige als Bild und am Streifen, wie viel 3/4 davon sind. In welchem Verhältnis stehen Portion und Rest?"
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "7-8",
+      "topics": [
+        "V3",
+        "7C"
+      ],
+      "task": "Trage −3/4, 0,5 und −1,2 auf einer Zahlengeraden ein. Lies ihre Spiegelpunkte an der Null ab. Ordne die Zahlen und danach ihre Beträge."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "9",
+      "topics": [
+        "V3",
+        "7B"
+      ],
+      "task": "Finde zwischen 0,2 und 0,21 einen Bruch. Erkläre, wie du zwischen zwei beliebigen verschiedenen Brüchen immer weitere findest."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "10-11",
+      "topics": [
+        "V3"
+      ],
+      "task": "Schreibe 3/8 und 2/3 als Dezimalzahl und in Prozent. Zeige die Periode. Verwandle 0,45 und 12 % jeweils in die beiden anderen Formen."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "12-13",
+      "topics": [
+        "V1",
+        "V4"
+      ],
+      "task": "Überschlage im Kopf und rechne schriftlich. Bilde für 1 248 und 24 sowie für 12,48 und 2,4 jeweils Summe, Differenz, Produkt und Quotient."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "14",
+      "topics": [
+        "V4"
+      ],
+      "task": "Berechne 1,25 · 0,4 und 1,25 ÷ 0,4 mit ganzen Zahlen als Zwischenschritt. Warum verschiebst du die Kommas unterschiedlich?"
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "15",
+      "topics": [
+        "V1",
+        "V8"
+      ],
+      "task": "Schreibe 3 · 3 · 3 · 3 kürzer und erkläre die Schreibweise. Ordne den Zahlen 1 bis 20 ihre Quadrate zu und prüfe, ob 215 dazugehört."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "16-17",
+      "topics": [
+        "V3",
+        "V4"
+      ],
+      "task": "Drei Kannen enthalten je 3/4 l. Wie viel bekommt jeder von sechs Gästen bei gleicher Verteilung? Erweitere auf 24stel und kürze wieder."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "18",
+      "topics": [
+        "V4",
+        "7C"
+      ],
+      "task": "Verknüpfe −3/4 und 1/2 in dieser Reihenfolge mit jeder der vier Grundrechenarten. Wiederhole mit Dezimalzahlen und vergleiche."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "19-20",
+      "topics": [
+        "V5",
+        "7L"
+      ],
+      "task": "Runde zwei Seile von 2,46 m und 1,46 m auf ganze Meter. Welche Längen passen zu den Angaben? Wie genau ist die Summe der gerundeten Längen?"
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "21-22",
+      "topics": [
+        "V1"
+      ],
+      "task": "Teile 4 200 000 durch 30. Nutze Zehnerpotenzen für die großen Zahlen und prüfe dein Ergebnis durch Rückwärtsrechnen."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "23",
+      "topics": [
+        "V8",
+        "V6"
+      ],
+      "task": "Lege vier gleich große Quadrate aus Stäben in eine Reihe mit gemeinsamen Seiten. Schreibe einen Zahlterm für den Bedarf bei zehn Quadraten."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "24",
+      "topics": [
+        "V1",
+        "V8"
+      ],
+      "task": "Lies (5² + 3) · (8 − 2) ÷ 4 als Rechenanweisung vor. Benenne bei jedem Schritt die Rechenart und die Rollen der beteiligten Zahlen."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "25-27",
+      "topics": [
+        "V1",
+        "V4",
+        "V8"
+      ],
+      "task": "Beschreibe (10² − 1) · 7 + 28 ÷ 4 von außen nach innen mit Fachbegriffen. Rechne geschickt und begründe den Vorteil deines Rechenwegs."
+    },
+    {
+      "section": "3.1.1",
+      "numbers": "28",
+      "topics": [
+        "V8"
+      ],
+      "task": "Ich verdreifache eine Zahl und lege 8 dazu. Jetzt habe ich 35. Finde die Zahl rückwärts und prüfe sie durch Einsetzen."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "1-3",
+      "topics": [
+        "V5",
+        "V7"
+      ],
+      "task": "Miss Länge, Bodenfläche, Volumen, Masse und Füllzeit einer Dose. Notiere Messwerte mit passenden Einheiten. Erkläre dein Vorgehen."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "4",
+      "topics": [
+        "V5"
+      ],
+      "task": "Wie viele Meter sind 1 mm, 1 cm, 1 dm, 1 km und 1 Mm? Erkläre die Vorsilben und warum hier ein Großbuchstabe so viel ausmacht."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "5",
+      "topics": [
+        "V5"
+      ],
+      "task": "Gib 1,2 kg, 1/4 h, 0,85 €, 3,4 m, 0,2 m² und 0,03 m³ in jeweils einer kleineren Einheit an. Erkläre die verschiedenen Faktoren."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "6",
+      "topics": [
+        "V5"
+      ],
+      "task": "Schätze die Höhe einer Tür mit deiner Handspanne. Kann die Angabe 20 m stimmen? Prüfe deine Schätzung mit einem Maßband."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "7",
+      "topics": [
+        "V6"
+      ],
+      "task": "Öffne eine Schere, schätze die Winkelweite zwischen den Klingen und kontrolliere mit dem Geodreieck. Wie weit lagst du daneben?"
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "8",
+      "topics": [
+        "V5"
+      ],
+      "task": "Ein Beet braucht täglich 750 ml Wasser. Wie viel bleibt nach fünf Tagen von 4 l übrig? Gib alle Zwischenschritte mit Einheiten an."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "9-10",
+      "topics": [
+        "V6"
+      ],
+      "task": "Miss an drei Deckeln Umfang und Durchmesser. Erkläre π. Wie lang ist der Rand eines 6 × 4 m großen Beets mit Halbkreis an einer kurzen Seite?"
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "11-12",
+      "topics": [
+        "V6",
+        "8K"
+      ],
+      "task": "Leite aus Kästchen die Rechteckfläche her. Führe Parallelogramm, Dreieck und einen in immer feinere Sektoren zerlegten Kreis darauf zurück."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "13",
+      "topics": [
+        "V6",
+        "8K"
+      ],
+      "task": "Zeichne einen Gartenplan aus Quadrat, Rechteck, Parallelogramm, Trapez, Dreieck und Kreis ohne Überlappungen. Berechne Teilflächen und Summe."
+    },
+    {
+      "section": "3.1.2",
+      "numbers": "14-15",
+      "topics": [
+        "V7"
+      ],
+      "task": "Setze einen 2-cm-Würfel ganz auf die Oberseite eines 4 × 3 × 2 cm großen Quaders. Erkläre das Volumen in Schichten und ermittle die Außenfläche."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "1-3",
+      "topics": [
+        "V6"
+      ],
+      "task": "Prüfe am Wegeplan mit dem Geodreieck, welche Ränder parallel oder senkrecht sind. Markiere Scheitel und Schenkel, benenne alle Winkelarten."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "4",
+      "topics": [
+        "V6"
+      ],
+      "task": "Welche Spiegelachsen und Symmetriezentren haben ein Quadrat, ein nicht quadratisches Rechteck und ein schiefes Parallelogramm mit ungleichen Nachbarseiten?"
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "5",
+      "topics": [
+        "V6",
+        "7H"
+      ],
+      "task": "Sortiere Dreiecke einmal nach Winkeln und einmal nach gleich langen Seiten. Kann ein Dreieck zugleich stumpfwinklig und gleichschenklig sein?"
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "6",
+      "topics": [
+        "V6",
+        "7H"
+      ],
+      "task": "Vergleiche Kreis, Quadrat, Rechteck, Raute, Drachen, Parallelogramm und Trapez. Welche Merkmale verraten die Form auch nach dem Drehen?"
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "7",
+      "topics": [
+        "V7",
+        "8K"
+      ],
+      "task": "Baue ein Dorf aus Würfel, Quader, Dreiecksprisma, Pyramide, Zylinder, Kegel und Kugel. Benenne die Körper eines zweiten Dorfs ohne Vorlage."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "8-10",
+      "topics": [
+        "V6"
+      ],
+      "task": "Zeichne mit Lineal und Geodreieck 65°, eine Parallele und ein Lot zu einem Schenkel. Ziehe mit dem Zirkel einen Kreis mit 6 cm Durchmesser."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "11",
+      "topics": [
+        "V6",
+        "7H"
+      ],
+      "task": "Zeichne alle Höhen in einem stumpfwinkligen Dreieck ABC. Vergleiche die Höhe von C auf AB mit dem Abstand der Parallelen durch C zu AB."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "12-13",
+      "topics": [
+        "V6",
+        "7H"
+      ],
+      "task": "Wähle die Achseneinteilung für ein Dreieck mit A(−20, 10), B(10, 0), C(0, 30). Spiegle es einmal an der x-Achse und einmal am Ursprung."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "14",
+      "topics": [
+        "V7"
+      ],
+      "task": "Zeichne für einen Würfel mit 3 cm Kante und eine Schachtel von 5 × 3 × 2 cm jeweils Netz, Schrägbild, Grundriss und Aufriss."
+    },
+    {
+      "section": "3.1.3",
+      "numbers": "15",
+      "topics": [
+        "V7",
+        "8K"
+      ],
+      "task": "Ordne Würfel, Quader, Prisma, Zylinder, Pyramide und Kegel ihren Netzen und Schrägbildern zu. Zeige am Modell, welche Kanten sich treffen."
+    },
+    {
+      "section": "3.1.4",
+      "numbers": "1-2",
+      "topics": [
+        "V8"
+      ],
+      "task": "Die ersten vier Steinmuster haben 1, 3, 6 und 10 Steine. Zeichne einen möglichen Aufbau, erkläre deine Regel und ergänze zwei Muster."
+    },
+    {
+      "section": "3.1.4",
+      "numbers": "3-4",
+      "topics": [
+        "V8",
+        "V6",
+        "8C"
+      ],
+      "task": "Ein Trieb wächst ab 0 cm täglich um 2 cm. Zeichne fünf Tagesbilder, Tabelle und Punkte im Koordinatensystem. Lies Tag 4 ab und deute ihn."
+    },
+    {
+      "section": "3.1.4",
+      "numbers": "5",
+      "topics": [
+        "V8",
+        "7D"
+      ],
+      "task": "Drei gleiche Pumpen fördern zusammen 60 l in 10 min. Wie viel fördern fünf in 10 min, wie lange brauchen sie für 60 l? Nutze den Dreisatz."
+    },
+    {
+      "section": "3.1.4",
+      "numbers": "6",
+      "topics": [
+        "V6",
+        "V7",
+        "8K"
+      ],
+      "task": "Verdopple die Kanten eines Würfels. Zeige am Modell, wie sich der Umfang der Grundfläche, ihr Inhalt und das Volumen verändern."
+    },
+    {
+      "section": "3.1.4",
+      "numbers": "7-8",
+      "topics": [
+        "V5",
+        "7D"
+      ],
+      "task": "Zeichne einen 24 × 16 m großen Teich passend auf ein A5-Blatt. Gib den Maßstab an. Wie lang ist ein im Plan 2 cm langer Steg in Wirklichkeit?"
+    },
+    {
+      "section": "3.1.5",
+      "numbers": "1",
+      "topics": [
+        "V9",
+        "7J"
+      ],
+      "task": "Wie viele Gänseblümchen wachsen pro m²? Wähle Stichprobe und Hilfsmittel. Zähle und erstelle Urliste, Strichliste und Häufigkeitstabelle."
+    },
+    {
+      "section": "3.1.5",
+      "numbers": "2-3",
+      "topics": [
+        "V9",
+        "7J"
+      ],
+      "task": "Von 20 Blättern sind 12 grün, 5 gelb, die übrigen rot. Zeige Anzahlen und Prozente im Tabellenprogramm als Balken, Säulen, Streifen und Kreis."
+    },
+    {
+      "section": "3.1.5",
+      "numbers": "4",
+      "topics": [
+        "V9"
+      ],
+      "task": "An fünf Tagen fielen 2, 0, 4, 2 und 17 mm Regen. Bestimme Minimum, Maximum, Spannweite, Median und Mittelwert. Welche Mitte liegt höher?"
+    },
+    {
+      "section": "3.1.5",
+      "numbers": "5-6",
+      "topics": [
+        "V9",
+        "7J"
+      ],
+      "task": "Lies aus dem Wetterbericht sieben Tageshöchstwerte ab. Beschreibe die Woche mit zwei Kennzahlen und erkläre, was jede verrät."
+    },
+    {
+      "section": "3.1.5",
+      "numbers": "7-8",
+      "topics": [
+        "V9",
+        "7J"
+      ],
+      "task": "Vergleiche im Tabellenprogramm zwei Wochen Schulwegzeiten als Tabelle und Balkendiagramm. Wie wirkt ein Achsenstart bei 10 statt 0 Minuten?"
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "1",
+      "topics": [
+        "7B",
+        "7C"
+      ],
+      "task": "Vereinfache (−1,5 + 3/4) ÷ (−0,25) − 2/3 erst mit Brüchen, dann mit Dezimalzahlen. An welcher Stelle wird Runden riskant?"
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "2",
+      "topics": [
+        "7E"
+      ],
+      "task": "Von 80 Samen keimen 56. Markiere Grundwert, Prozentwert und Prozentsatz im Streifen. Verdecke reihum einen Wert und berechne ihn neu."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "3",
+      "topics": [
+        "7E",
+        "8A"
+      ],
+      "task": "200 € zu 3 % jährlich. Zinsen bleiben auf dem Konto. Berechne jedes Jahr einzeln bis Jahr 3. Warum steigen die Zinsbeträge?"
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "4",
+      "topics": [
+        "8A"
+      ],
+      "task": "200 € Start, jährlich erst 3 %, dann 10 € dazu. Schätze im Tabellenblatt die Zeit bis 300 €. Welche Rate oder welcher Zins reicht für 4 Jahre?"
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "5-7",
+      "topics": [
+        "7F",
+        "8A"
+      ],
+      "task": "Zwei Beetreihen tragen im Lauf der Jahre 1, 3, 5 und 2, 4, 6 Pflanzen. Setze die Muster fort, finde Terme und setze Jahr 8 ein."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "8-9",
+      "topics": [
+        "7F"
+      ],
+      "task": "Formuliere und zeige Tausch-, Klammer- und Verteilungsgesetze an 3(x + 2) + 2(x + 3). Multipliziere aus, ordne und klammere aus."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "10",
+      "topics": [
+        "8B"
+      ],
+      "task": "Entwickle (x + 4)², (x − 4)² und (x + 4)(x − 4). Mische die drei Ergebnisse und zerlege sie wieder in Faktoren."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "11",
+      "topics": [
+        "7G"
+      ],
+      "task": "Ein quaderförmiger Teich erfüllt V = a · b · h. Stelle die Formel nach jeder Länge um. Welche Voraussetzung brauchst du dabei?"
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "12-13",
+      "topics": [
+        "8F"
+      ],
+      "task": "Ein Quadrat ist 68 cm² groß. Grenze die Seitenlänge mit bekannten Quadraten ein. Warum hat x² = 68 zwei Lösungen, das Beet nur eine Seitenlänge?"
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "14-15",
+      "topics": [
+        "8F"
+      ],
+      "task": "Ziehe aus √72 möglichst viel vor die Wurzel. Vergleiche bei 9 und 16 die Wurzel aus Summe und Produkt mit Summe und Produkt der Wurzeln."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "16",
+      "topics": [
+        "8F"
+      ],
+      "task": "Ein Würfel fasst 0,125 l. Bestimme seine innere Kantenlänge in Dezimetern. Prüfe mit der Definition der dritten Wurzel."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "17-18",
+      "topics": [
+        "8F"
+      ],
+      "task": "Warum lässt sich die Seite eines Quadrats mit 2 m² Fläche in Metern durch keinen Bruch angeben? Nenne eine weitere irrationale Länge."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "19",
+      "topics": [
+        "8F"
+      ],
+      "task": "Nähere √7 mit Heron ab 3 erst von Hand, dann im Tabellenblatt. Prüfe an den Quadraten, wann drei Nachkommastellen sicher sind."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "20",
+      "topics": [
+        "7G"
+      ],
+      "task": "Löse 7x − 4 = 3x + 6 zuerst mit einer Tabelle gezielter Versuche, dann durch Umformen beider Seiten. Erkläre die Probe."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "21",
+      "topics": [
+        "8D"
+      ],
+      "task": "Für 5 Beutel mit je 3 oder 7 Samen brauchst du 23 Samen. Wie viele Beutel jeder Größe hast du? Stelle ein Gleichungssystem auf und löse es."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "22-23",
+      "topics": [
+        "7G",
+        "8D"
+      ],
+      "task": "Schneide y = 2x + 1 mit y = 5 − x, y = 2x + 3 und y = 2x + 1. Lies Lösungen ab. Setze gleich und deute die drei Lösungsmengen."
+    },
+    {
+      "section": "3.2.1",
+      "numbers": "24",
+      "topics": [
+        "7G",
+        "8C"
+      ],
+      "task": "Zwei Fässer enthalten nach t Minuten 20 − 2t und 5 + t Liter. Zeichne beide Geraden. Wann ist im ersten mehr als im zweiten?"
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "1",
+      "topics": [
+        "7H"
+      ],
+      "task": "Eine Gerade schneidet zwei Parallelen unter 62°. Bestimme alle acht Winkel und begründe mit Scheitel-, Neben-, Stufen- und Wechselwinkeln."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "2-3",
+      "topics": [
+        "7H"
+      ],
+      "task": "Begründe die Winkelsumme im Dreieck mit einer Parallelen. In ABC gilt α = β = 53° und AC = 5 cm. Bestimme γ und BC samt Begründung."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "4",
+      "topics": [
+        "8G"
+      ],
+      "task": "AB ist ein Kreisdurchmesser, C ein weiterer Kreispunkt. Begründe mit Radien, warum AC und BC senkrecht sind. Wo darf C dafür noch liegen?"
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "5",
+      "topics": [
+        "7I"
+      ],
+      "task": "Prüfe Seiten 2, 3, 6 cm und Winkel 80°, 110°. Wie viele Dreiecke ergeben a = 4 cm, b = 6 cm und α = 30° bis auf Kongruenz?"
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "6",
+      "topics": [
+        "7D",
+        "7I",
+        "V7"
+      ],
+      "task": "Zeichne den Querschnitt eines 6 m breiten, 2 m hohen symmetrischen Satteldachs maßstäblich. Miss Sparrenlänge und Neigung."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "7",
+      "topics": [
+        "7I"
+      ],
+      "task": "Konstruiere mit Zirkel und Lineal die Mittelsenkrechte einer 7-cm-Strecke und die Winkelhalbierende eines selbst gezeichneten Winkels."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "8",
+      "topics": [
+        "7I",
+        "8G"
+      ],
+      "task": "Zwei Punkte A und B liegen 6 cm auseinander. Finde digital alle Punkte mit gleichen Abständen zu A und B und Sichtwinkel 90°. Erkläre."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "9",
+      "topics": [
+        "7I"
+      ],
+      "task": "Konstruiere am Dreieck mit Seiten 5, 6 und 7 cm In- und Umkreis mit Zirkel und Lineal. Warum liefern deine Hilfslinien die Mittelpunkte?"
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "10",
+      "topics": [
+        "8G"
+      ],
+      "task": "Zeichne um M einen Kreis mit Radius 3 cm. Konstruiere die Tangente in einem Kreispunkt und beide Tangenten von einem Punkt 5 cm von M entfernt."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "11",
+      "topics": [
+        "8H"
+      ],
+      "task": "Strecke ein Dreieck von einem außerhalb liegenden Zentrum aus mit 2 und mit −1/2. Wo landen die Eckpunkte? Prüfe die neuen Seitenlängen."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "12",
+      "topics": [
+        "8H"
+      ],
+      "task": "Ein 1,2 m hoher Stab wirft 1,8 m Schatten. Eine Fichte wirft daneben 15 m Schatten. Berechne ihre Höhe und benenne die Modellannahmen."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "13",
+      "topics": [
+        "8H"
+      ],
+      "task": "Zeichne S im Ursprung, A(5,0), B(2,1), C(10,0), D(12,6). Warum widerlegt CD = 2·AB bei SC = 2·SA die Umkehrung des zweiten Strahlensatzes?"
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "14-15",
+      "topics": [
+        "7I",
+        "8H"
+      ],
+      "task": "Vergleiche Dreiecke mit Seiten 3, 4, 5 und 6, 8, 10 sowie ein Spiegelbild des ersten. Prüfe Kongruenz und Ähnlichkeit über Seiten und Winkel."
+    },
+    {
+      "section": "3.2.3",
+      "numbers": "16",
+      "topics": [
+        "7I",
+        "8H"
+      ],
+      "task": "AB = AC und BC = 8 cm. Beweise mit Kongruenz, dass die Winkelhalbierende bei A auch Höhe ist. Wie breit ist das Dreieck auf halber Höhe?"
+    },
+    {
+      "section": "3.2.4",
+      "numbers": "1-2",
+      "topics": [
+        "8C"
+      ],
+      "task": "Erfinde zu y = 18 − 3x eine Geschichte am Bach. Erstelle Tabelle und Graph. Welche x-Werte sind in deiner Geschichte sinnvoll?"
+    },
+    {
+      "section": "3.2.4",
+      "numbers": "3",
+      "topics": [
+        "8C"
+      ],
+      "task": "Um 6, 8, 10 und 12 Uhr misst du 4, 9, 7 und 2 cm. Verbinde geradlinig. Finde die Extremwerte mit Uhrzeit im Modell. Wann fällt der Pegel?"
+    },
+    {
+      "section": "3.2.4",
+      "numbers": "4",
+      "topics": [
+        "7D",
+        "8E"
+      ],
+      "task": "Bei 1, 2 und 4 Hähnen liest du 3, 6 und 12 l/min sowie 8, 4 und 2 min Füllzeit ab. Ordne beide Beziehungen ein und rechne für 5 Hähne."
+    },
+    {
+      "section": "3.2.4",
+      "numbers": "5",
+      "topics": [
+        "8C"
+      ],
+      "task": "Ein Weg steigt und fällt wieder. Ist die Höhe je Wegmeter eindeutig? Ist es auch der Wegmeter zu jeder Höhe? Begründe am Höhenprofil."
+    },
+    {
+      "section": "3.2.4",
+      "numbers": "6-7",
+      "topics": [
+        "8C",
+        "8D"
+      ],
+      "task": "Zeichne y = −1,5x + 3 mit Steigungsdreieck. Bestimme für die Gerade durch (−1, 2) und (3, 8) erst Steigung, dann Achsenabschnitt und Gleichung."
+    },
+    {
+      "section": "3.2.4",
+      "numbers": "8-9",
+      "topics": [
+        "8C",
+        "8D"
+      ],
+      "task": "Vergleiche die Pegel 2t + 3, 2t + 5 und t + 6 in cm nach t Stunden. Deute jede Rate. Welche Geraden treffen sich wann?"
+    },
+    {
+      "section": "3.2.5",
+      "numbers": "1-2",
+      "topics": [
+        "7J",
+        "8J"
+      ],
+      "task": "Vergleiche zwei Monate im Regenarchiv einer Wetterstation. Formuliere eine belegte Aussage und prüfe die Behauptung, es werde trockener."
+    },
+    {
+      "section": "3.2.5",
+      "numbers": "3",
+      "topics": [
+        "7K"
+      ],
+      "task": "Für morgen gilt an der Hütte eine Regenwahrscheinlichkeit von 30 %. Was sagt das über die Dauer des Regens aus? Was bedeutet es tatsächlich?"
+    },
+    {
+      "section": "3.2.5",
+      "numbers": "4-5",
+      "topics": [
+        "7K"
+      ],
+      "task": "Beim Würfeln fällt eine 4. Unterscheide das Ergebnis vom Ereignis „gerade Augenzahl“ und schreibe dieses als Menge auf."
+    },
+    {
+      "section": "3.2.5",
+      "numbers": "6-7",
+      "topics": [
+        "7K"
+      ],
+      "task": "Wirf 20-mal eine Münze, simuliere danach mehrere Serien mit 200 und 2 000 Würfen. Wie gut schätzt der Kopfanteil die Wahrscheinlichkeit?"
+    },
+    {
+      "section": "3.2.5",
+      "numbers": "8-10",
+      "topics": [
+        "7K",
+        "8I"
+      ],
+      "task": "Zwei faire Würfel fallen unabhängig. Vergleiche „genau eine Sechs“ mit „mindestens eine Sechs“. Zähle Paare und nutze auch das Gegenereignis."
+    },
+    {
+      "section": "3.2.5",
+      "numbers": "11-12",
+      "topics": [
+        "8I"
+      ],
+      "task": "Ziehe blind zwei von vier roten und drei gelben Blättern ohne Zurücklegen. Zeichne den Baum und berechne die Chance auf zwei Farben."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "1",
+      "topics": [
+        "9C"
+      ],
+      "task": "Schreibe 0,000 073 m und 84 000 000 m in Normdarstellung. Wie ändert sich jeweils der Exponent beim Umrechnen in Millimeter?"
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "2-3",
+      "topics": [
+        "9C"
+      ],
+      "task": "Drücke 8^(−2/3) als Bruch mit Wurzel aus. Begründe und nutze die Potenzgesetze für (a²)³ · a^(1/2) ÷ a³ mit a > 0."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "4-6",
+      "topics": [
+        "9E"
+      ],
+      "task": "Bilde eine quadratische Gleichung mit den Lösungen −3 und 2. Löse sie in Produktform und nach Ausmultiplizieren mit der Lösungsformel."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "7",
+      "topics": [
+        "9H"
+      ],
+      "task": "Löse 6/(x − 2) = x − 1 und 8/x² = 2. Welche Werte musst du vor dem Beseitigen des Nenners ausschließen?"
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "8-10",
+      "topics": [
+        "9D",
+        "9E"
+      ],
+      "task": "Skizziere y = x² − 2x und y = c. Wann gibt es keinen, einen oder zwei Schnittpunkte? Schätze für c = 1 die Lösungen und löse x² − 2x < 1."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "11",
+      "topics": [
+        "9H"
+      ],
+      "task": "Löse √(x + 6) = x durch Quadrieren. Prüfe jede gefundene Zahl in der Ausgangsgleichung und erkläre, wie eine Scheinlösung entsteht."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "12",
+      "topics": [
+        "9H"
+      ],
+      "task": "Vergleiche die reellen Lösungen von x⁴ = 16, x³ = −8 und x⁴ = −16. Welche Rolle spielen Vorzeichen und Exponent?"
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "13-14",
+      "topics": [
+        "10A",
+        "10B"
+      ],
+      "task": "Ein Algenfeld wächst nach A(t) = 4 · 1,3ᵗ in m², t in Tagen. Wann sind 10 m² erreicht? Erkläre das Ergebnis als Logarithmus."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "15",
+      "topics": [
+        "10D",
+        "9H"
+      ],
+      "task": "Löse x⁴ − 13x² + 36 = 0 mit einer neuen Variablen. Zeige beim Rückweg, wie viele Lösungen jeder Zwischenwert liefert."
+    },
+    {
+      "section": "3.3.1",
+      "numbers": "16-17",
+      "topics": [
+        "8A",
+        "10A",
+        "10B"
+      ],
+      "task": "500 € wachsen in 2 Jahren bei 2 % pro Jahr auf 520,20 €. Erkläre den Zinseszins, leite die Formel her und rekonstruiere jede Angabe."
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "1",
+      "topics": [
+        "9F"
+      ],
+      "task": "Schreibe einem Kreis regelmäßige Sechs-, Zwölf- und 24-Ecke ein und um. Erkläre, wie ihre Umfänge und Flächen die Kreiswerte eingrenzen."
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "2-3",
+      "topics": [
+        "9F"
+      ],
+      "task": "Ein Rasensprenger überstreicht 135° bei 4 m Reichweite. Gib den Winkel im Bogenmaß an. Wie lang ist der äußere Bogen, wie groß die Fläche?"
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "4",
+      "topics": [
+        "9G"
+      ],
+      "task": "Rolle Zylinder- und Kegelmantel mit Radius 3 cm und Höhe 4 cm ab. Leite beide Flächenformeln her. Welche Länge wird beim Kegel zum Bogen?"
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "5",
+      "topics": [
+        "9G"
+      ],
+      "task": "Begründe Volumina mit drei Pyramiden im Würfel, einem Kegel als Grenzfall der Pyramide und der Halbkugel neben einem Zylinder ohne Innenkegel."
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "6",
+      "topics": [
+        "9G"
+      ],
+      "task": "Schiebe einen Stapel quadratischer Karten schräg. Begründe an gleich hohen Schnitten, warum die senkrechte Höhe in der Volumenformel steht."
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "7",
+      "topics": [
+        "9G"
+      ],
+      "task": "Bestimme Volumen und Oberfläche für gerades Prisma und gerade Pyramide auf 6 × 6 cm sowie Zylinder, Kegel und Kugel mit r = 3 cm. Sonst h = 4 cm."
+    },
+    {
+      "section": "3.3.2",
+      "numbers": "8",
+      "topics": [
+        "9G"
+      ],
+      "task": "Auf einem Zylinder mit Radius 3 m und Höhe 5 m sitzt eine passende Halbkugel. Bestimme Volumen und Außenfläche samt Boden. Was fällt innen weg?"
+    },
+    {
+      "section": "3.3.3",
+      "numbers": "1",
+      "topics": [
+        "9G"
+      ],
+      "task": "Zeichne Netze für ein Dreiecksprisma und eine Pyramide, Schrägbilder für Zylinder und Kegel. Tausche die Blätter und ergänze die andere Ansicht."
+    },
+    {
+      "section": "3.3.3",
+      "numbers": "2",
+      "topics": [
+        "9A"
+      ],
+      "task": "Prüfe ein Dreieck mit Seiten 5, 12, 13 m auf Rechtwinkligkeit. Decke zuerst die längste, dann eine kurze Seite ab und berechne sie neu."
+    },
+    {
+      "section": "3.3.3",
+      "numbers": "3",
+      "topics": [
+        "9B"
+      ],
+      "task": "Ein 18 m langer Weg steigt geradlinig um 12°. Bestimme Höhengewinn und horizontale Strecke. Gewinne aus beiden den Winkel zurück."
+    },
+    {
+      "section": "3.3.3",
+      "numbers": "4",
+      "topics": [
+        "9B"
+      ],
+      "task": "Leite am rechtwinkligen Dreieck die Quadratsumme von Sinus und Kosinus, die Beziehung für α und 90°−α und den Tangens als Quotient her."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "1-3",
+      "topics": [
+        "9D"
+      ],
+      "task": "Ein Quadrat hat Seitenlänge x + 1 in cm. Finde Term und Tabelle der Fläche. Zeichne die Parabel, markiere Scheitel, Achse und Modellbereich."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "4",
+      "topics": [
+        "9D"
+      ],
+      "task": "Verwandle y = x² Schritt für Schritt in y = −2(x − 3)² + 1. Zeige an zwei Punkten, was Streckung, Spiegelung und Verschiebung bewirken."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "5-6",
+      "topics": [
+        "9D",
+        "9E"
+      ],
+      "task": "Bringe 2x² − 8x + 6 in Scheitelform, ermittle die Nullstellen und bilde die Produktform. Wo bleibt der Faktor 2?"
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "7",
+      "topics": [
+        "9D",
+        "9E"
+      ],
+      "task": "Für einen rechteckigen Garten werden alle 24 m Zaun verwendet. Jede Seite ist mindestens 2 m lang. Welche Seiten liefern größte und kleinste Fläche?"
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "8",
+      "topics": [
+        "10E"
+      ],
+      "task": "Skizziere x², x³, x⁶, 1/x und 1/x² mit den Werten bei ±1. Erkläre Symmetrie, Verlauf nahe null und Unterschiede für große x."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "9-10",
+      "topics": [
+        "10E"
+      ],
+      "task": "Spiegle y = x² an y = x. Wann ergibt sich die Funktion y = √x? Erkläre Eindeutigkeit und vergleiche die Definitions- und Wertemengen."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "11",
+      "topics": [
+        "10A"
+      ],
+      "task": "Skizziere 3 · 2ˣ − 1 und −2 · 0,5ˣ + 4. Markiere je zwei Punkte und die waagerechte Asymptote. Warum steigen beide Graphen?"
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "12",
+      "topics": [
+        "10A",
+        "10B"
+      ],
+      "task": "Eine Fläche von 6 m² verdoppelt sich alle drei Tage, eine von 48 m² halbiert sich alle zwei. Stelle beide Modelle auf und deute Tag 6."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "13",
+      "topics": [
+        "10E",
+        "10A"
+      ],
+      "task": "Ersetze f(x) bei x³, √x und 2ˣ durch −2f(x − 1) + 3. Zeichne je einen Referenzpunkt mit und erläutere alle Veränderungen."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "14-15",
+      "topics": [
+        "10D"
+      ],
+      "task": "Finde alle Nullstellen samt Vielfachheiten von x³ − 3x + 2. Gib die Produktform an und erkläre, wo der Graph berührt oder schneidet."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "16",
+      "topics": [
+        "10C"
+      ],
+      "task": "Skizziere −2 sin(3(x − π/6)) + 1 durch Verändern des Sinusgraphen. Erkläre jeden Parameter und zeige, wie eine Verschiebung Kosinus ergibt."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "17",
+      "topics": [
+        "10C"
+      ],
+      "task": "Bestimme für 3 sin(2x) alle Nullstellen, Hoch- und Tiefpunkte. Schreibe sie so auf, dass auch negative x-Werte erfasst sind."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "18",
+      "topics": [
+        "10C"
+      ],
+      "task": "Ein Pegel schwankt sinusförmig alle 12 Stunden zwischen 1 und 5 m. Um 3 Uhr ist Hochwasser. Passe digital eine Sinuskurve an und prüfe 9 Uhr."
+    },
+    {
+      "section": "3.3.4",
+      "numbers": "19",
+      "topics": [
+        "10D",
+        "10E"
+      ],
+      "task": "Untersuche x⁴ − 3x², x³ − 3x und 1/x + 2 auf Symmetrie zur y-Achse oder zum Ursprung sowie auf ihr Verhalten weit links und rechts."
+    },
+    {
+      "section": "3.3.5",
+      "numbers": "1-3",
+      "topics": [
+        "10G"
+      ],
+      "task": "Von 60 Bäumen stehen 20 am Bach, 15 tragen Moos, davon 10 am Bach. Prüfe per Vierfeldertafel die Unabhängigkeit. Was heißt P(Moos gegeben Bach)?"
+    },
+    {
+      "section": "3.3.5",
+      "numbers": "4-5",
+      "topics": [
+        "10H"
+      ],
+      "task": "Zwei Samen keimen unabhängig mit je 80 % Chance. Gib die Verteilung der Keimzahl X an. Was bedeutet X ≥ 1 und wie wahrscheinlich ist das?"
+    },
+    {
+      "section": "3.3.5",
+      "numbers": "6-8",
+      "topics": [
+        "10H"
+      ],
+      "task": "Eine Pflanze trägt 0, 1 oder 2 Früchte mit 10 %, 30 %, 60 %. Berechne Erwartungswert mit Σ, Varianz und Standardabweichung. Deute alle drei."
+    },
+    {
+      "section": "3.4.1",
+      "numbers": "1",
+      "topics": [
+        "11F"
+      ],
+      "task": "Erreiche (5,4,1) mit Schritten u=(2,1,0) und v=(1,2,1). Bestimme a und b in au+bv und zeichne die Verschiebungen hintereinander."
+    },
+    {
+      "section": "3.4.1",
+      "numbers": "2-3",
+      "topics": [
+        "10C",
+        "11D"
+      ],
+      "task": "Leite 4x³−2x²+sin(x) und 3cos(x) ab. Benenne die Regeln und prüfe die Vorzeichen bei x=0 und x=π/2."
+    },
+    {
+      "section": "3.4.2",
+      "numbers": "1-2",
+      "topics": [
+        "9A",
+        "11F"
+      ],
+      "task": "Eine Biene fliegt gerade von (2,1,5) zu (5,5,17), alle Angaben in Metern. Deute den Betrag des Flugvektors und berechne den Abstand."
+    },
+    {
+      "section": "3.4.3",
+      "numbers": "1-3",
+      "topics": [
+        "11F"
+      ],
+      "task": "Zeichne A=(1,2,1) im 3D-Schrägbild. Verschiebe A um (4,0,2) nach B. Erkläre die Rollen der Tupel und markiere den berechneten Mittelpunkt."
+    },
+    {
+      "section": "3.4.3",
+      "numbers": "4-5",
+      "topics": [
+        "11F",
+        "11G"
+      ],
+      "task": "Verbinde A=(0,1,2) und B=(2,3,6). Gib Gerade und Strecke in Parameterform an. Ist (−1,−1,−2) kollinear zum Richtungsvektor?"
+    },
+    {
+      "section": "3.4.3",
+      "numbers": "6-7",
+      "topics": [
+        "11G"
+      ],
+      "task": "Zeichne g(t)=(1,2,3)+t(1,1,1) über ihre Spurpunkte im Schrägbild. Prüfe die Lage zu h(s)=(1,s,3) und bestimme einen möglichen Schnittpunkt."
+    },
+    {
+      "section": "3.4.4",
+      "numbers": "1-2",
+      "topics": [
+        "11E"
+      ],
+      "task": "Definiere streng wachsend. Zeige an x³−3x auf [−3,3] den Unterschied zwischen lokalen und globalen Hoch- und Tiefpunkten."
+    },
+    {
+      "section": "3.4.4",
+      "numbers": "3-5",
+      "topics": [
+        "10K",
+        "11C"
+      ],
+      "task": "Der Weg in Metern ist s(t)=2t², t in Sekunden. Bestimme die Sekantensteigung von 1 bis 1+h. Deute den Grenzwert als Steigung und Tempo."
+    },
+    {
+      "section": "3.4.4",
+      "numbers": "6-8",
+      "topics": [
+        "9B",
+        "11C"
+      ],
+      "task": "Bestimme für y=√x bei x=4 Tangente, Normale und Steigungswinkel. Schätze √4,1 mit der Tangente und prüfe das Ergebnis."
+    },
+    {
+      "section": "3.4.4",
+      "numbers": "9-10",
+      "topics": [
+        "11D"
+      ],
+      "task": "Zeige an f(x)=3x²+x mit Steigungsdreiecken, wie sich Steigungen skalieren und addieren. Was ordnet f′ jedem x zu?"
+    },
+    {
+      "section": "3.4.4",
+      "numbers": "11-12",
+      "topics": [
+        "11E"
+      ],
+      "task": "Erkläre, was f′>0 für f bedeutet. Widerlege die Umkehrung an x³. Bestimme für x³−3x Monotonie, Extrema, Krümmung und Wenden per Ableitung."
+    },
+    {
+      "section": "3.4.4",
+      "numbers": "13-14",
+      "topics": [
+        "10C",
+        "11D"
+      ],
+      "task": "Skizziere zu einer Sinuswelle aus den Tangentensteigungen die Kosinuskurve. Gehe grafisch den Weg zurück. Welche Angabe fehlt für Eindeutigkeit?"
+    },
+    {
+      "section": "3.4.5",
+      "numbers": "1",
+      "topics": [
+        "8I",
+        "11H"
+      ],
+      "task": "Vergleiche Augenzahl und Treffer „Sechs“ beim Würfeln. Was macht ein Bernoulli-Experiment aus? Wann bilden fünf Würfe eine Bernoulli-Kette?"
+    },
+    {
+      "section": "3.4.5",
+      "numbers": "2-3",
+      "topics": [
+        "9J",
+        "11H"
+      ],
+      "task": "Sechs Samen keimen unabhängig mit je 70 % Chance. Berechne die Chance auf genau vier Keimlinge und erkläre jeden Faktor der Bernoulli-Formel."
+    },
+    {
+      "section": "3.4.5",
+      "numbers": "4-5",
+      "topics": [
+        "11H",
+        "11I"
+      ],
+      "task": "Zeichne Histogramme für n=10 und p=0,3. Verdopple n oder p jeweils einzeln. Wie ändern sich Lage und Breite? Lies den häufigsten Wert ab."
+    },
+    {
+      "section": "3.4.5",
+      "numbers": "6",
+      "topics": [
+        "11I"
+      ],
+      "task": "Suche digital für P(X≥1)≥0,95 das kleinste n bei p=0,2 und kleinste p bei n=10. Für n=10 und p=0,2 suche das größte k mit P(X≥k)≥0,5."
+    },
+    {
+      "section": "3.4.5",
+      "numbers": "7",
+      "topics": [
+        "11I"
+      ],
+      "task": "Für zwölf faire Münzwürfe zählt X die Köpfe. Berechne Erwartungswert, Varianz und Standardabweichung. Zeige ihren Bezug zum Histogramm."
+    },
+    {
+      "section": "3.6.1",
+      "numbers": "1",
+      "topics": [
+        "10B",
+        "12A"
+      ],
+      "task": "Ein Modell liefert B(t)=12e^(−0,3t). Löse mit dem natürlichen Logarithmus nach der Zeit auf, zu der noch fünf Einheiten übrig sind."
+    },
+    {
+      "section": "3.6.1",
+      "numbers": "2-3",
+      "topics": [
+        "12B"
+      ],
+      "task": "Leite (x²+1)·e^(3−2x) ab. Markiere in deiner Rechnung, wo Produktregel und innere Ableitung wirken."
+    },
+    {
+      "section": "3.6.1",
+      "numbers": "4",
+      "topics": [
+        "12F"
+      ],
+      "task": "Finde eine Stammfunktion zu 4x³+3(2x−1)⁴. Zeige die lineare Substitution und prüfe beide Summanden durch Ableiten."
+    },
+    {
+      "section": "3.6.1",
+      "numbers": "5-6",
+      "topics": [
+        "12E",
+        "12F"
+      ],
+      "task": "Gib Stammfunktionen zu sin(x), cos(x) und eˣ an. Integriere sin(x)+cos(x)+eˣ mit dem Hauptsatz von 0 bis π."
+    },
+    {
+      "section": "3.6.1",
+      "numbers": "7-8",
+      "topics": [
+        "12G"
+      ],
+      "task": "Bilde zu u=(1,0,2) und v=(1,2,0) das Skalar- und das Kreuzprodukt. Berechne damit Winkel und Fläche des aufgespannten Parallelogramms."
+    },
+    {
+      "section": "3.6.1",
+      "numbers": "9-10",
+      "topics": [
+        "11J"
+      ],
+      "task": "Bringe x+y+z=6, x−y=0 und y+z=4 als Matrix mit Gauß in Stufenform. Bestimme Anzahl und Lösung. Was ändert sich bei x+y+z=5 als Zusatz?"
+    },
+    {
+      "section": "3.6.2",
+      "numbers": "1-3",
+      "topics": [
+        "12G",
+        "12H",
+        "12I"
+      ],
+      "task": "Eine Gerade hat Richtung (1,1,0). Prüfe die Orthogonalität zur Normalen von x+z=3. Berechne per Skalarprodukt Normalenwinkel und Schnittwinkel."
+    },
+    {
+      "section": "3.6.2",
+      "numbers": "4-5",
+      "topics": [
+        "12G",
+        "12I"
+      ],
+      "task": "Ein Dach in x+y+z=6 schneidet die drei Achsen. Bestimme seine Dreiecksfläche per Kreuzprodukt und den Abstand des Ursprungs zum Dach."
+    },
+    {
+      "section": "3.6.2",
+      "numbers": "6",
+      "topics": [
+        "11K",
+        "12D"
+      ],
+      "task": "Zeichne für y=x² von 0 bis 1 immer feinere ein- und umbeschriebene Rechtecke. Erkläre, welche Fläche ihr gemeinsamer Grenzwert misst."
+    },
+    {
+      "section": "3.6.2",
+      "numbers": "7",
+      "topics": [
+        "12F"
+      ],
+      "task": "Berechne auf [−1,2] die Fläche zwischen y=x und der x-Achse, dann zwischen y=x und y=x². Wo musst du die Integrale teilen?"
+    },
+    {
+      "section": "3.6.3",
+      "numbers": "1-2",
+      "topics": [
+        "12G"
+      ],
+      "task": "Deute Skalar- und Kreuzprodukt von (1,0,1) und (0,1,1) an einer Skizze. Bestimme eine gemeinsame Lotrichtung und prüfe sie rechnerisch."
+    },
+    {
+      "section": "3.6.3",
+      "numbers": "3-5",
+      "topics": [
+        "12H"
+      ],
+      "task": "Stelle die Ebene durch (2,0,0), (0,3,0) und (0,0,6) parametrisch dar. Rechne in Koordinatenform um und zeichne alle Spuren im Schrägbild."
+    },
+    {
+      "section": "3.6.3",
+      "numbers": "6-7",
+      "topics": [
+        "12H"
+      ],
+      "task": "Untersuche x+2y+z=4 auf Lage und Schnittpunkt mit g(t)=(t,1,0). Begründe die Lage der Ebene zu 2x+4y+2z=3."
+    },
+    {
+      "section": "3.6.3",
+      "numbers": "8",
+      "topics": [
+        "11G",
+        "12I"
+      ],
+      "task": "Ein Vogel fliegt ab t=0 gemäß (t,2,5−t) über Wasser bei z=0. Spiegle seine Bahn. Wann treffen sich beide? Skizziere den sinnvollen Zeitraum."
+    },
+    {
+      "section": "3.6.4",
+      "numbers": "1-3",
+      "topics": [
+        "12A",
+        "12E"
+      ],
+      "task": "Skizziere eˣ mit Achsenschnitt und Asymptote. Was unterscheidet e von der Basis 2? Gib Ableitung und eine Stammfunktion von eˣ an."
+    },
+    {
+      "section": "3.6.4",
+      "numbers": "4-5",
+      "topics": [
+        "12B",
+        "12C"
+      ],
+      "task": "Zerlege f(x)=1+x·e^(−2x) in Summe, Produkt und Verkettung. Bestimme innere Funktion, Extrema, Wende, Krümmung und waagrechte Asymptote."
+    },
+    {
+      "section": "3.6.4",
+      "numbers": "6-7",
+      "topics": [
+        "12C"
+      ],
+      "task": "Ein parabelförmiger Torbogen ist am Boden 8 m breit und in 2 m Abstand vom linken Fuß 3 m hoch. Bestimme Funktion und maximale Höhe."
+    },
+    {
+      "section": "3.6.4",
+      "numbers": "8-10",
+      "topics": [
+        "12E",
+        "12L"
+      ],
+      "task": "Der Nettozufluss beträgt 6−2t l/min für 0≤t≤5. Leite aus 4 l Startvorrat die Bestandsfunktion ab. Deute beide Flächenstücke samt Vorzeichen."
+    },
+    {
+      "section": "3.6.4",
+      "numbers": "11-12",
+      "topics": [
+        "12E"
+      ],
+      "task": "Zeichne zum Graphen von f(t)=2−t die Funktion F(x)=∫₀ˣ f(t)dt. Nutze den Hauptsatz. Wie gewinnst du den Graphen von f aus dem von F zurück?"
+    },
+    {
+      "section": "3.6.4",
+      "numbers": "13",
+      "topics": [
+        "12D"
+      ],
+      "task": "Auf [0,2] haben f und g die Integralwerte 5 und 3. Begründe mit Flächenstreifen, wie du das Integral von 2f−g direkt berechnen kannst."
+    },
+    {
+      "section": "3.6.5",
+      "numbers": "1-2",
+      "topics": [
+        "11H",
+        "12K"
+      ],
+      "task": "Vergleiche die binomiale Keimzahl mit normalverteilter Halmlänge. Was gilt für Einzelwerte? Zeige an der Glocke, was μ und σ ändern."
+    },
+    {
+      "section": "3.6.5",
+      "numbers": "3",
+      "topics": [
+        "12K"
+      ],
+      "task": "Halmlängen sind annähernd normalverteilt mit μ=45 cm und σ=4 cm. Berechne digital die Chance für 40 bis 48 cm und deute sie für 100 Halme."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "1",
+      "topics": [
+        "12A"
+      ],
+      "task": "Nähere e mit (1+1/n)ⁿ für n=10, 100 und 10 000 an. Vergleiche die ersten vier Nachkommastellen."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "2",
+      "topics": [
+        "12C",
+        "13J"
+      ],
+      "task": "Leite aus der Tangente einen Newton-Schritt für x³−5=0 her. Starte bei 2, rechne drei Schritte und prüfe das Ergebnis."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "3-4",
+      "topics": [
+        "12B"
+      ],
+      "task": "Leite x²·sin(3x+1) und 5/(1+x²) ab. Markiere für jede Regel, auf welchen Teil des Terms du sie anwendest."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "5-7",
+      "topics": [
+        "12E",
+        "12F"
+      ],
+      "task": "Finde Stammfunktionen zu sin x, cos x, eˣ und 1/x. Integriere 3x²+2cos(4x+1) von 0 bis 1. Erkläre den Faktor vor dem Sinus."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "8",
+      "topics": [
+        "13B"
+      ],
+      "task": "Vergleiche die Integrale von 1/x und 1/x² ab 1 bis R. Welche Größe bleibt für R gegen unendlich endlich? Begründe."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "9-10",
+      "topics": [
+        "12G"
+      ],
+      "task": "Zwei Kanten sind (2,1,0) und (1,0,2). Berechne und deute Skalar- und Kreuzprodukt. Bestimme Winkel und Parallelogrammfläche."
+    },
+    {
+      "section": "3.5.1",
+      "numbers": "11-13",
+      "topics": [
+        "11J",
+        "12H"
+      ],
+      "task": "Löse x+y=3, y+z=4, x+2y+z=7 mit Gauß in Matrixform. Erkläre das Verfahren als Folge fester Schritte und deute die Lösung räumlich."
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "1-2",
+      "topics": [
+        "12G"
+      ],
+      "task": "Prüfe (1,2,2) und (2,1,−2) per Skalarprodukt auf Orthogonalität. Welchen Winkel bildet der erste Vektor mit der positiven z-Achse?"
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "3",
+      "topics": [
+        "12G",
+        "12I"
+      ],
+      "task": "Die Gerade g(t)=(t,0,t) trifft die x-Achse und die Ebenen z=0 und x+2z=0. Berechne alle drei Schnittwinkel und den der Ebenen."
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "4",
+      "topics": [
+        "12I"
+      ],
+      "task": "Bringe 2x−y+2z=6 in Hesse-Normalform. Wie weit liegt die Spitze (3,1,2) von dieser Ebene entfernt?"
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "5",
+      "topics": [
+        "11G",
+        "12I"
+      ],
+      "task": "Finde alle paarweisen Abstände zwischen P=(1,1,1), g(t)=(t,0,0), h(s)=(0,s,3) und der Ebene z=5. Warum sind g und h windschief?"
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "6",
+      "topics": [
+        "12G"
+      ],
+      "task": "Ein dreieckiges Sonnensegel hängt an (0,0,2), (3,0,3) und (0,4,2) in Metern. Ermittle seine Fläche mit einem Kreuzprodukt."
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "7-8",
+      "topics": [
+        "11K",
+        "12D",
+        "12F"
+      ],
+      "task": "Leite für f(x)=x² auf [0,2] das Integral aus immer feineren Rechtecksummen her. Deute es als Fläche und berechne die mittlere Höhe."
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "9",
+      "topics": [
+        "12D",
+        "12F"
+      ],
+      "task": "Berechne für −1≤x≤2 die Fläche zwischen y=x und der x-Achse, dann die zwischen y=x und y=x². Wo musst du die Integrale teilen?"
+    },
+    {
+      "section": "3.5.2",
+      "numbers": "10",
+      "topics": [
+        "13B"
+      ],
+      "task": "Eine Schale hat den Innenradius √x cm in der Höhe x cm über dem Boden. Berechne ihr Volumen bis x=4 durch Rotation um die x-Achse."
+    },
+    {
+      "section": "3.5.3",
+      "numbers": "1-2",
+      "topics": [
+        "12G"
+      ],
+      "task": "Deute für u=(2,0,0) und v=(1,2,1) die Produkte u·v und u×v als Projektion mit Längenfaktor und Flächenvektor. Prüfe beide rechten Winkel."
+    },
+    {
+      "section": "3.5.3",
+      "numbers": "3",
+      "topics": [
+        "12H"
+      ],
+      "task": "Zeichne 3x+2y+z=6 im Schrägbild. Markiere die Achsenschnittpunkte und alle drei Schnittgeraden mit den Koordinatenebenen."
+    },
+    {
+      "section": "3.5.3",
+      "numbers": "4-5",
+      "topics": [
+        "12H"
+      ],
+      "task": "Stelle die Ebene durch (1,0,0), (0,2,0) und (0,0,3) in Parameterform dar. Gewinne daraus die Normalen- und Koordinatenform."
+    },
+    {
+      "section": "3.5.3",
+      "numbers": "6",
+      "topics": [
+        "12H"
+      ],
+      "task": "Untersuche die Lage der Ebene x+y+z=4 zu g(t)=(t,1,2t) und zur Ebene x−y=2. Berechne jeweils die Schnittmenge."
+    },
+    {
+      "section": "3.5.3",
+      "numbers": "7",
+      "topics": [
+        "11G",
+        "12I"
+      ],
+      "task": "Eine Libelle fliegt auf P(t)=(1+t,2t,3−t) in m bei t in s. Bestimme ihr Tempo, den Kontaktpunkt mit dem Wasser z=0 und ihre Spiegelbahn."
+    },
+    {
+      "section": "3.5.3",
+      "numbers": "8",
+      "topics": [
+        "12I",
+        "13E"
+      ],
+      "task": "Beweise mit Ortsvektoren, dass die Strecke zwischen den Mittelpunkten zweier Dreiecksseiten parallel zur dritten und halb so lang ist."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "1-3",
+      "topics": [
+        "12A"
+      ],
+      "task": "Warum stimmt gerade bei Basis e die Steigung mit dem Funktionswert überein? Skizziere eˣ und ln x mit Asymptoten und erkläre die Spiegelung."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "4-5",
+      "topics": [
+        "12A",
+        "12E"
+      ],
+      "task": "Gib Ableitung und eine Stammfunktion von eˣ an. Leite ln x mithilfe der Beziehung exp(ln x)=x ab. Wo gilt die Rechnung?"
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "6-8",
+      "topics": [
+        "10E",
+        "13A"
+      ],
+      "task": "Warum ist (x−2)² auf ℝ nicht umkehrbar? Zeige für x≥2 strenge Monotonie. Finde die Umkehrfunktion. Wie tauschen Definitions- und Wertemenge?"
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "9",
+      "topics": [
+        "12B"
+      ],
+      "task": "Verkette f(x)=x² und g(x)=x+1 in beiden Richtungen. Zerlege dann sin((x+1)²) in drei aufeinanderfolgende Schritte."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "10",
+      "topics": [
+        "10E",
+        "13A"
+      ],
+      "task": "Bestimme Nullstellen, waagerechte und senkrechte Asymptoten von (2x−4)/(x+1). Erkläre das Verhalten auf beiden Seiten des Pols."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "11",
+      "topics": [
+        "12B",
+        "13A"
+      ],
+      "task": "Untersuche f(x)=1+x·exp(−2x) auf Monotonie, Extrempunkte und Grenzverhalten. Skizziere den Graphen."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "12",
+      "topics": [
+        "11E",
+        "12C"
+      ],
+      "task": "Ein rechteckiger Garten grenzt an eine gerade Mauer. Für die drei freien Seiten bleiben 24 m Zaun. Welche Maße liefern die größte Fläche?"
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "13-14",
+      "topics": [
+        "12C"
+      ],
+      "task": "Finde alle Parabeln mit Scheitel (1,2). Welche geht durch (3,10)? Untersuche, wie die Anzahl der Nullstellen vom Streckfaktor abhängt."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "15-17",
+      "topics": [
+        "12D",
+        "12E",
+        "12L"
+      ],
+      "task": "Ein Teich startet mit 30 m³. Sein Nettozufluss ist 6−2t m³/h für 0≤t≤5. Leite V(t) her und deute beide Flächenanteile bis Stunde 5."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "18-19",
+      "topics": [
+        "12E"
+      ],
+      "task": "Formuliere den Hauptsatz für stetiges f. Ist jede Stammfunktion von f(x)=2x ein Integral von a bis x für einen festen Start a? Begründe."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "20",
+      "topics": [
+        "11D",
+        "12E"
+      ],
+      "task": "Skizziere zu einer steigenden Geraden durch (2,0) eine Stammfunktion. Verdecke die Gerade und zeichne sie aus den Steigungen erneut."
+    },
+    {
+      "section": "3.5.4",
+      "numbers": "21-22",
+      "topics": [
+        "12D",
+        "12E"
+      ],
+      "task": "Für stetige f, g begründe Linearität mit Streifen und Hauptsatz. Die Integrale über [0,1] sind 4 und 7. Integriere dort 3f−2g."
+    },
+    {
+      "section": "3.5.5",
+      "numbers": "1-2",
+      "topics": [
+        "13G"
+      ],
+      "task": "Eine Gärtnerei will zeigen, dass mehr als 80 % der Samen keimen. Wähle H₀ und erkläre, was eine ungewöhnlich hohe Keimzahl nahelegt."
+    },
+    {
+      "section": "3.5.5",
+      "numbers": "3-4",
+      "topics": [
+        "11I",
+        "13G"
+      ],
+      "task": "16-mal Kopf in 20 Würfen. Teste p=0,5 gegen p>0,5 und p≠0,5 bei 5 %. Markiere im Histogramm, wann du H₀ verwirfst. Bestimme das Risiko unter H₀."
+    },
+    {
+      "section": "3.5.5",
+      "numbers": "5-6",
+      "topics": [
+        "13G"
+      ],
+      "task": "10 Samen, H₀ mit p=0,5 gegen p>0,5. Verwirf ab 9 Keimlingen. Vergleiche das tatsächliche Fehlerrisiko mit dem 5-%-Niveau. Deute beide Fehlerarten."
+    },
+    {
+      "section": "3.5.5",
+      "numbers": "7",
+      "topics": [
+        "11I",
+        "13G"
+      ],
+      "task": "Teste p=0,5 gegen p=0,7. Ab 60 % Erfolgen verwirfst du H₀. Vergleiche die Risiken beider Fehlerarten bei 20 und 100 Versuchen."
+    },
+    {
+      "section": "3.5.5",
+      "numbers": "8",
+      "topics": [
+        "11H",
+        "12K"
+      ],
+      "task": "Bei zehn fairen Würfen zählt X die Köpfe. Y ist ein normalverteilter Messfehler in cm. Vergleiche P(X=5) und P(Y=5) mit Balken und Dichte."
+    },
+    {
+      "section": "3.5.5",
+      "numbers": "9-10",
+      "topics": [
+        "12K"
+      ],
+      "task": "Halmlängen sind annähernd normalverteilt mit μ=40 cm und σ=3 cm. Gib die Dichte an, skizziere sie und berechne den Anteil von 37 bis 46 cm."
+    }
+  ]
+}

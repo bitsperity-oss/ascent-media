@@ -1,0 +1,785 @@
+{
+  "natural": {
+    "path": [
+      "Arithmetic",
+      "Natural Numbers"
+    ],
+    "msc": "97F30"
+  },
+  "fraction": {
+    "path": [
+      "Arithmetic",
+      "Fractions"
+    ],
+    "msc": "97F40"
+  },
+  "signed": {
+    "path": [
+      "Arithmetic",
+      "Signed Numbers"
+    ],
+    "msc": "97F40"
+  },
+  "ratio": {
+    "path": [
+      "Arithmetic",
+      "Ratios and Proportions"
+    ],
+    "msc": "97F80"
+  },
+  "percent": {
+    "path": [
+      "Arithmetic",
+      "Percentages"
+    ],
+    "msc": "97F80"
+  },
+  "scale": {
+    "path": [
+      "Arithmetic",
+      "Scale Factors"
+    ],
+    "msc": "97F80"
+  },
+  "units": {
+    "path": [
+      "Measurement",
+      "Units and Conversions"
+    ],
+    "msc": "97F70"
+  },
+  "estimate": {
+    "path": [
+      "Measurement",
+      "Estimation and Error"
+    ],
+    "msc": "97N20"
+  },
+  "div": {
+    "path": [
+      "Number Theory",
+      "Divisibility"
+    ],
+    "msc": "97F60"
+  },
+  "prime": {
+    "path": [
+      "Number Theory",
+      "Prime Factorization"
+    ],
+    "msc": "97F60"
+  },
+  "gcd": {
+    "path": [
+      "Number Theory",
+      "Greatest Common Divisor"
+    ],
+    "msc": "97F60"
+  },
+  "lcm": {
+    "path": [
+      "Number Theory",
+      "Least Common Multiple"
+    ],
+    "msc": "97F60"
+  },
+  "real": {
+    "path": [
+      "Number Systems",
+      "Real Numbers"
+    ],
+    "msc": "97F50"
+  },
+  "root": {
+    "path": [
+      "Number Systems",
+      "Real Numbers",
+      "Radicals"
+    ],
+    "msc": "97F50"
+  },
+  "complex": {
+    "path": [
+      "Number Systems",
+      "Complex Numbers"
+    ],
+    "msc": "97F50"
+  },
+  "logic": {
+    "path": [
+      "Logic",
+      "Quantifiers and Implication"
+    ],
+    "msc": "97E30"
+  },
+  "proof": {
+    "path": [
+      "Mathematical Reasoning",
+      "Proof"
+    ],
+    "msc": "97E50"
+  },
+  "refute": {
+    "path": [
+      "Mathematical Reasoning",
+      "Counterexamples"
+    ],
+    "msc": "97E50"
+  },
+  "induct": {
+    "path": [
+      "Mathematical Reasoning",
+      "Mathematical Induction"
+    ],
+    "msc": "97E50"
+  },
+  "expr": {
+    "path": [
+      "Algebra",
+      "Expressions"
+    ],
+    "msc": "97H20"
+  },
+  "identity": {
+    "path": [
+      "Algebra",
+      "Polynomial Identities"
+    ],
+    "msc": "97H20"
+  },
+  "expand": {
+    "path": [
+      "Algebra",
+      "Distributive Law"
+    ],
+    "msc": "97H20"
+  },
+  "power": {
+    "path": [
+      "Algebra",
+      "Exponents"
+    ],
+    "msc": "97H20"
+  },
+  "rational": {
+    "path": [
+      "Algebra",
+      "Rational Expressions"
+    ],
+    "msc": "97H20"
+  },
+  "eq": {
+    "path": [
+      "Algebra",
+      "Equations"
+    ],
+    "msc": "97H30"
+  },
+  "ineq": {
+    "path": [
+      "Algebra",
+      "Inequalities"
+    ],
+    "msc": "97H30"
+  },
+  "system": {
+    "path": [
+      "Algebra",
+      "Systems of Linear Equations"
+    ],
+    "msc": "97H30"
+  },
+  "quadratic": {
+    "path": [
+      "Algebra",
+      "Quadratic Equations"
+    ],
+    "msc": "97H30"
+  },
+  "radical": {
+    "path": [
+      "Algebra",
+      "Radical Equations"
+    ],
+    "msc": "97H30"
+  },
+  "log": {
+    "path": [
+      "Algebra",
+      "Exponential and Logarithmic Equations"
+    ],
+    "msc": "97H30"
+  },
+  "function": {
+    "path": [
+      "Functions",
+      "Representations"
+    ],
+    "msc": "97I20"
+  },
+  "line": {
+    "path": [
+      "Functions",
+      "Affine Functions"
+    ],
+    "msc": "97I20"
+  },
+  "inverse": {
+    "path": [
+      "Functions",
+      "Inverse Functions"
+    ],
+    "msc": "97I20"
+  },
+  "hyper": {
+    "path": [
+      "Functions",
+      "Reciprocal Functions"
+    ],
+    "msc": "97I20"
+  },
+  "parabola": {
+    "path": [
+      "Functions",
+      "Quadratic Functions"
+    ],
+    "msc": "97I20"
+  },
+  "polynomial": {
+    "path": [
+      "Functions",
+      "Polynomial Functions"
+    ],
+    "msc": "97I20"
+  },
+  "rationalfn": {
+    "path": [
+      "Functions",
+      "Rational Functions"
+    ],
+    "msc": "97I20"
+  },
+  "transform": {
+    "path": [
+      "Functions",
+      "Graph Transformations"
+    ],
+    "msc": "97I20"
+  },
+  "wave": {
+    "path": [
+      "Functions",
+      "Trigonometric Functions"
+    ],
+    "msc": "97I20"
+  },
+  "exponential": {
+    "path": [
+      "Functions",
+      "Exponential Functions"
+    ],
+    "msc": "97I20"
+  },
+  "logfn": {
+    "path": [
+      "Functions",
+      "Logarithmic Functions"
+    ],
+    "msc": "97I20"
+  },
+  "sequence": {
+    "path": [
+      "Analysis",
+      "Sequences"
+    ],
+    "msc": "97I30"
+  },
+  "recurrence": {
+    "path": [
+      "Analysis",
+      "Recurrence Relations"
+    ],
+    "msc": "97I30"
+  },
+  "sum": {
+    "path": [
+      "Analysis",
+      "Finite Sums and Series"
+    ],
+    "msc": "97I30"
+  },
+  "limit": {
+    "path": [
+      "Analysis",
+      "Sequences",
+      "Limits"
+    ],
+    "msc": "97I30"
+  },
+  "continuity": {
+    "path": [
+      "Analysis",
+      "Continuity and Limits of Functions"
+    ],
+    "msc": "97I20"
+  },
+  "rate": {
+    "path": [
+      "Analysis",
+      "Differential Calculus",
+      "Rates of Change"
+    ],
+    "msc": "97I40"
+  },
+  "derivative": {
+    "path": [
+      "Analysis",
+      "Differential Calculus",
+      "Derivatives"
+    ],
+    "msc": "97I40"
+  },
+  "tangent": {
+    "path": [
+      "Analysis",
+      "Differential Calculus",
+      "Tangent Lines"
+    ],
+    "msc": "97I40"
+  },
+  "extrema": {
+    "path": [
+      "Analysis",
+      "Differential Calculus",
+      "Optimization"
+    ],
+    "msc": "97I40"
+  },
+  "curve": {
+    "path": [
+      "Analysis",
+      "Differential Calculus",
+      "Curve Analysis"
+    ],
+    "msc": "97I40"
+  },
+  "integral": {
+    "path": [
+      "Analysis",
+      "Integral Calculus",
+      "Definite Integrals"
+    ],
+    "msc": "97I50"
+  },
+  "primitive": {
+    "path": [
+      "Analysis",
+      "Integral Calculus",
+      "Antiderivatives"
+    ],
+    "msc": "97I50"
+  },
+  "fundamental": {
+    "path": [
+      "Analysis",
+      "Integral Calculus",
+      "Fundamental Theorem"
+    ],
+    "msc": "97I50"
+  },
+  "area": {
+    "path": [
+      "Analysis",
+      "Integral Calculus",
+      "Area Between Curves"
+    ],
+    "msc": "97I50"
+  },
+  "volume": {
+    "path": [
+      "Analysis",
+      "Integral Calculus",
+      "Volumes of Revolution"
+    ],
+    "msc": "97I50"
+  },
+  "improper": {
+    "path": [
+      "Analysis",
+      "Integral Calculus",
+      "Improper Integrals"
+    ],
+    "msc": "97I50"
+  },
+  "odes": {
+    "path": [
+      "Mathematical Modeling",
+      "Differential Equations"
+    ],
+    "msc": "97M10"
+  },
+  "growth": {
+    "path": [
+      "Mathematical Modeling",
+      "Growth Models"
+    ],
+    "msc": "97M10"
+  },
+  "finance": {
+    "path": [
+      "Mathematical Modeling",
+      "Financial Mathematics"
+    ],
+    "msc": "97M30"
+  },
+  "model": {
+    "path": [
+      "Mathematical Modeling",
+      "Model Selection and Validation"
+    ],
+    "msc": "97M10"
+  },
+  "flow": {
+    "path": [
+      "Mathematical Modeling",
+      "Flow and Accumulation"
+    ],
+    "msc": "97M10"
+  },
+  "bisect": {
+    "path": [
+      "Numerical Analysis",
+      "Bisection"
+    ],
+    "msc": "97N40"
+  },
+  "newton": {
+    "path": [
+      "Numerical Analysis",
+      "Newton's Method"
+    ],
+    "msc": "97N40"
+  },
+  "approx": {
+    "path": [
+      "Numerical Analysis",
+      "Approximation"
+    ],
+    "msc": "97N50"
+  },
+  "angles": {
+    "path": [
+      "Geometry",
+      "Plane Geometry",
+      "Angles"
+    ],
+    "msc": "97G40"
+  },
+  "congruent": {
+    "path": [
+      "Geometry",
+      "Plane Geometry",
+      "Congruence"
+    ],
+    "msc": "97G40"
+  },
+  "loci": {
+    "path": [
+      "Geometry",
+      "Plane Geometry",
+      "Geometric Loci"
+    ],
+    "msc": "97G40"
+  },
+  "circle": {
+    "path": [
+      "Geometry",
+      "Plane Geometry",
+      "Circle Theorems"
+    ],
+    "msc": "97G40"
+  },
+  "pyth": {
+    "path": [
+      "Geometry",
+      "Plane Geometry",
+      "Pythagorean Theorem"
+    ],
+    "msc": "97G40"
+  },
+  "similar": {
+    "path": [
+      "Geometry",
+      "Similarity"
+    ],
+    "msc": "97G50"
+  },
+  "isometry": {
+    "path": [
+      "Geometry",
+      "Isometries"
+    ],
+    "msc": "97G50"
+  },
+  "trig": {
+    "path": [
+      "Geometry",
+      "Trigonometry"
+    ],
+    "msc": "97G60"
+  },
+  "solid": {
+    "path": [
+      "Geometry",
+      "Solid Geometry"
+    ],
+    "msc": "97G40"
+  },
+  "length": {
+    "path": [
+      "Geometry",
+      "Length and Area"
+    ],
+    "msc": "97G30"
+  },
+  "space": {
+    "path": [
+      "Geometry",
+      "Solid Geometry",
+      "Surface Area and Volume"
+    ],
+    "msc": "97G30"
+  },
+  "vector": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Vectors"
+    ],
+    "msc": "97G70"
+  },
+  "lines": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Lines in Space"
+    ],
+    "msc": "97G70"
+  },
+  "planes": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Planes in Space"
+    ],
+    "msc": "97G70"
+  },
+  "distance": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Distance and Angle"
+    ],
+    "msc": "97G70"
+  },
+  "sphere": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Spheres"
+    ],
+    "msc": "97G70"
+  },
+  "dot": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Dot Product"
+    ],
+    "msc": "97G70"
+  },
+  "cross": {
+    "path": [
+      "Geometry",
+      "Analytic Geometry",
+      "Cross Product"
+    ],
+    "msc": "97G70"
+  },
+  "gauss": {
+    "path": [
+      "Linear Algebra",
+      "Gaussian Elimination"
+    ],
+    "msc": "97H60"
+  },
+  "matrices": {
+    "path": [
+      "Linear Algebra",
+      "Matrices"
+    ],
+    "msc": "97H60"
+  },
+  "linear": {
+    "path": [
+      "Linear Algebra",
+      "Linear Maps"
+    ],
+    "msc": "97H60"
+  },
+  "basis": {
+    "path": [
+      "Linear Algebra",
+      "Basis and Dimension"
+    ],
+    "msc": "97H60"
+  },
+  "data": {
+    "path": [
+      "Statistics",
+      "Descriptive Statistics"
+    ],
+    "msc": "97K40"
+  },
+  "median": {
+    "path": [
+      "Statistics",
+      "Descriptive Statistics",
+      "Measures of Center"
+    ],
+    "msc": "97K40"
+  },
+  "plots": {
+    "path": [
+      "Statistics",
+      "Data Visualization"
+    ],
+    "msc": "97K40"
+  },
+  "correlation": {
+    "path": [
+      "Statistics",
+      "Correlation and Regression"
+    ],
+    "msc": "97K40"
+  },
+  "sample": {
+    "path": [
+      "Statistics",
+      "Sampling and Study Design"
+    ],
+    "msc": "97K70"
+  },
+  "infer": {
+    "path": [
+      "Statistics",
+      "Statistical Inference"
+    ],
+    "msc": "97K70"
+  },
+  "interval": {
+    "path": [
+      "Statistics",
+      "Confidence Intervals"
+    ],
+    "msc": "97K70"
+  },
+  "test": {
+    "path": [
+      "Statistics",
+      "Hypothesis Testing"
+    ],
+    "msc": "97K70"
+  },
+  "chance": {
+    "path": [
+      "Probability",
+      "Events"
+    ],
+    "msc": "97K50"
+  },
+  "tree": {
+    "path": [
+      "Probability",
+      "Multistage Experiments"
+    ],
+    "msc": "97K50"
+  },
+  "conditional": {
+    "path": [
+      "Probability",
+      "Conditional Probability"
+    ],
+    "msc": "97K50"
+  },
+  "independent": {
+    "path": [
+      "Probability",
+      "Independence"
+    ],
+    "msc": "97K50"
+  },
+  "bayes": {
+    "path": [
+      "Probability",
+      "Bayes' Theorem"
+    ],
+    "msc": "97K50"
+  },
+  "combi": {
+    "path": [
+      "Combinatorics",
+      "Counting"
+    ],
+    "msc": "97K20"
+  },
+  "random": {
+    "path": [
+      "Probability",
+      "Random Variables"
+    ],
+    "msc": "97K60"
+  },
+  "moments": {
+    "path": [
+      "Probability",
+      "Expectation and Variance"
+    ],
+    "msc": "97K60"
+  },
+  "binomial": {
+    "path": [
+      "Probability",
+      "Binomial Distribution"
+    ],
+    "msc": "97K60"
+  },
+  "normal": {
+    "path": [
+      "Probability",
+      "Normal Distribution"
+    ],
+    "msc": "97K60"
+  },
+  "density": {
+    "path": [
+      "Probability",
+      "Probability Densities"
+    ],
+    "msc": "97K60"
+  },
+  "markov": {
+    "path": [
+      "Probability",
+      "Markov Chains"
+    ],
+    "msc": "97K60"
+  },
+  "heron": {
+    "path": [
+      "Numerical Analysis",
+      "Approximating Square Roots"
+    ],
+    "msc": "97N40"
+  }
+}

@@ -1,0 +1,987 @@
+{
+  "grade": 12,
+  "question": "Wie setzt sich das Ganze zusammen?",
+  "intro": "Schmale Streifen unter einem Graphen stehen je nach Achsen für Wasser, Weg oder Wahrscheinlichkeit. Der Hauptsatz erklärt, weshalb Ableiten und Aufsummieren zusammenpassen.",
+  "entry": "Erkläre die Einheit von (l/min) · min. Skizziere für einen steigenden Bestand mit abnehmender Steigung den Graphen der Rate. Bei Bedarf 11D und 11K.",
+  "proof": "Warum kann man aus einer Änderungsrate niemals den Anfangsbestand allein zurückgewinnen? Gib zwei mögliche Bestandskurven an.",
+  "zoom": "Die Fläche aus Klasse 7 ist eine Summe von Produkten. Die Stammfunktion ist ein zweiter Weg zum selben Ergebnis. Bei Dichten ergibt ein Integral eine Wahrscheinlichkeit. Dort bleiben Teilflächen nichtnegativ.",
+  "topics": [
+    {
+      "id": "12A",
+      "title": "Das natürliche Wachstum",
+      "requires": [
+        "10B",
+        "11D",
+        "11A",
+        "10E"
+      ],
+      "scope": "e durch Näherung, natürliche Exponentialfunktion, ln als Umkehrfunktion, Ableitungen und Definitionsbereiche",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12a01",
+          "title": "Grün unter Glas",
+          "format": "S",
+          "seconds": 135,
+          "field": "exponential",
+          "brief": "Ziehe kleine Farne aus dem Moos. Verteile dieselbe Wachstumsrate auf immer feinere Zeitschritte und lass die Umrisse als Schatten stehen."
+        },
+        {
+          "id": "m12a02",
+          "title": "Immer kürzere Sommer",
+          "format": "E",
+          "seconds": 266,
+          "field": "limit",
+          "brief": "Ein Jahr zerfällt in n Abschnitte mit dem Faktor 1+1/n. Die Höhen (1+1/n)ⁿ steigen gegen e. Der Film trennt Modellwachstum und echte Farnmessung."
+        },
+        {
+          "id": "m12a03",
+          "title": "Drei Jahresringe",
+          "format": "K",
+          "seconds": 215,
+          "field": "limit",
+          "brief": "Berechne (1+1/n)ⁿ für n=10, 100 und 10 000. Trage die Höhen auf vier Nachkommastellen ein. Erwartet sind 2,5937, 2,7048 und 2,7181."
+        },
+        {
+          "id": "m12a04",
+          "title": "Höhe und Hang",
+          "format": "E",
+          "seconds": 327,
+          "field": "derivative",
+          "brief": "Für b>0 zerfällt der Differenzenquotient von bˣ in bˣ mal den Quotienten bei null. Die Startsteigung 1 für b=e wird als Grenzwertsatz eingeführt. So ist (eˣ)′=eˣ."
+        },
+        {
+          "id": "m12a05",
+          "title": "Am Spiegel des Sees",
+          "format": "E",
+          "seconds": 246,
+          "field": "logfn",
+          "brief": "Die Spiegelung an y=x tauscht eˣ und ln x. Aus der waagerechten Asymptote wird eine senkrechte. Die Kehrwerte der Steigungen liefern (ln x)′=1/x für x>0."
+        },
+        {
+          "id": "m12a06",
+          "title": "Zwei Achsen, zwei Grenzen",
+          "format": "D",
+          "seconds": 168,
+          "field": "inverse",
+          "brief": "Ordne (0,1) dem Graphen von eˣ und (1,0) dem von ln x zu. Begründe die Lücke bei ln 0 damit, dass eˣ für alle reellen x positiv bleibt."
+        },
+        {
+          "id": "m12a07",
+          "title": "Eine besondere Tangente",
+          "format": "P",
+          "seconds": 108,
+          "field": "derivative",
+          "brief": "Welche auf ℝ definierte Funktion mit f(0)=1 erfüllt überall f′(x)=f(x)?",
+          "solution": "f(x)=eˣ. Bei x=0 gilt e⁰=1 und für jedes x stimmt die Ableitung von eˣ mit eˣ überein.",
+          "hint": "Welche Steigung braucht der Graph bei x=0?"
+        },
+        {
+          "id": "m12a08",
+          "title": "Die Farbe verblasst",
+          "format": "T",
+          "seconds": 295,
+          "field": "growth",
+          "brief": "Eine Farbstoffmenge folgt 12e^(−0,3t) in mg bei t in Stunden. Bestimme den Zeitpunkt für 5 mg und prüfe durch Einsetzen. t=ln(12/5)/0,3 ≈ 2,92 h."
+        }
+      ],
+      "recall": {
+        "task": "Ein Versuchssensor zeigt für einen positiven Intensitätsfaktor r den Wert ln r. Was zeigt er bei r=e² und bei halb so großem r? Gib beide Werte exakt an.",
+        "solution": "ln(e²)=2 und ln(e²/2)=2−ln 2. Die Halbierung zieht auf der logarithmischen Skala stets ln 2 ab.",
+        "hint": "Die Anzeige wird halbiert. Welcher Faktor müsste r teilen, damit ln r von 2 auf 1 sinkt?"
+      }
+    },
+    {
+      "id": "12B",
+      "title": "Verknüpfen und verketten",
+      "requires": [
+        "12A",
+        "11D",
+        "10E"
+      ],
+      "scope": "Komposition, Umkehrung, Produktregel und Kettenregel, Quotienten und einfache gebrochen-rationale Fälle",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12b01",
+          "title": "Zwei wachsende Ränder",
+          "format": "F",
+          "seconds": 83,
+          "field": "derivative",
+          "brief": "Eine rechteckige Lichtung wächst in zwei Richtungen. Zwei neue Säume und ein winziges Eckstück leuchten nacheinander auf."
+        },
+        {
+          "id": "m12b02",
+          "title": "Das letzte Eckstück",
+          "format": "E",
+          "seconds": 256,
+          "field": "derivative",
+          "brief": "Beim Produkt u·v zerfällt der Zuwachs in vΔu, uΔv und ΔuΔv. Für differenzierbare Faktoren geht (Δu/h)Δv gegen null. Übrig bleiben vu′ und uv′."
+        },
+        {
+          "id": "m12b03",
+          "title": "Erst strecken, dann biegen",
+          "format": "K",
+          "seconds": 205,
+          "field": "function",
+          "brief": "Lege x↦2x und x↦x² in beide Reihenfolgen. Gib beide Terme und die Ergebnisse für x=2 ein. Erst strecken ergibt (2x)²=16, erst quadrieren 2x²=8."
+        },
+        {
+          "id": "m12b04",
+          "title": "Räder am Mühlbach",
+          "format": "E",
+          "seconds": 291,
+          "field": "derivative",
+          "brief": "Zwei gekoppelte Skalen zeigen, wie sich lokale Änderungsfaktoren multiplizieren. Bei sin((x+1)²) bleibt die Reihenfolge der inneren Schritte sichtbar."
+        },
+        {
+          "id": "m12b05",
+          "title": "Der Weg zurück",
+          "format": "B",
+          "seconds": 252,
+          "field": "derivative",
+          "brief": "Leite e^(ln x)=x für x>0 mit der Kettenregel ab und löse nach der gesuchten Steigung auf. Aus x·(ln x)′=1 folgt (ln x)′=1/x."
+        },
+        {
+          "id": "m12b06",
+          "title": "Unter dem Bruchstrich",
+          "format": "E",
+          "seconds": 197,
+          "field": "derivative",
+          "brief": "Der Quotient wird zum Produkt mit dem Kehrwert des Nenners. Über dessen Ableitung −v′/v² ergibt sich (u′v−uv′)/v². Ausgeschlossen bleiben alle Stellen mit v=0."
+        },
+        {
+          "id": "m12b07",
+          "title": "Drei Schichten",
+          "format": "U",
+          "seconds": 333,
+          "field": "derivative",
+          "brief": "Leite x²sin(3x+1) und 5/(1+x²) ab. Kontrollterme sind 2x sin(3x+1)+3x²cos(3x+1) und −10x/(1+x²)². Markiere beide inneren Ableitungen."
+        },
+        {
+          "id": "m12b08",
+          "title": "Wo die Kurve innehält",
+          "format": "P",
+          "seconds": 132,
+          "field": "derivative",
+          "brief": "Wie schnell ändert sich f(x)=x·e^(−x) bei x=1?",
+          "solution": "f′(x)=(1−x)e^(−x), also f′(1)=0. Beide Faktoren verändern sich.",
+          "hint": "Halte je einen Faktor gedanklich kurz fest."
+        }
+      ],
+      "recall": {
+        "task": "Ein Deichprofil hat die Höhe h(x)=(x+1)sin(2x) in Modellkoordinaten. Welche Steigung hat es bei x=0? Zeige beide Ableitungsschritte.",
+        "solution": "h′(x)=sin(2x)+2(x+1)cos(2x). Produktregel und innere Ableitung 2 liefern h′(0)=2.",
+        "hint": "Die Steigung 1 übersieht die innere Ableitung. Wie schnell wächst der Winkel 2x, wenn x zunimmt?"
+      }
+    },
+    {
+      "id": "12C",
+      "title": "Ein Modell aus Spuren",
+      "requires": [
+        "12B",
+        "11J",
+        "11E"
+      ],
+      "scope": "Funktionsscharen, Randbedingungen, Steckbrief, Extremwert mit Nebenbedingung, Newton-Verfahren",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12c01",
+          "title": "Die Brücke im Nebel",
+          "format": "S",
+          "seconds": 125,
+          "field": "model",
+          "brief": "Verschiebe die Ufer und ziehe an der Krone eines Brückenbogens. Blende alte Entwürfe als dünne Kupferlinien im Morgennebel ein."
+        },
+        {
+          "id": "m12c02",
+          "title": "Was ein Punkt verrät",
+          "format": "E",
+          "seconds": 280,
+          "field": "polynomial",
+          "brief": "Ein Punkt des Bogens legt eine Gleichung fest, die Tangentensteigung eine weitere. Eine Bedingung, die aus den anderen folgt, liefert beim Eliminieren eine Nullzeile."
+        },
+        {
+          "id": "m12c03",
+          "title": "Ein Bogen unter vielen",
+          "format": "K",
+          "seconds": 238,
+          "field": "polynomial",
+          "brief": "Halte den Scheitel (1,2) fest. Bestimme a≠0 in a(x−1)²+2 durch (3,10) und ordne der Schar ihre Nullstellenzahlen zu. a=2 passt. Für a>0 keine, für a<0 zwei."
+        },
+        {
+          "id": "m12c04",
+          "title": "Ein Zaun am Waldrand",
+          "format": "E",
+          "seconds": 255,
+          "field": "extrema",
+          "brief": "Eine gerade Mauer ersetzt eine Zaunseite. Aus zwei Breiten und einer Länge wird bei 24 m Zaun die Fläche x(24−2x) auf [0,12]. Auch die Ränder zählen."
+        },
+        {
+          "id": "m12c05",
+          "title": "Zwei Baupläne",
+          "format": "U",
+          "seconds": 291,
+          "field": "extrema",
+          "brief": "Bestimme die maximale Gartenfläche bei 24 m Zaun an drei Seiten. Lege auch den Scheitel für y=x(8−x)/4 fest. Lösungen sind 72 m² bei 6 m × 12 m und (4,4)."
+        },
+        {
+          "id": "m12c06",
+          "title": "Die Tangente als Wegweiser",
+          "format": "E",
+          "seconds": 229,
+          "field": "newton",
+          "brief": "Für f(x)=x³−5 schneidet jede Tangente mit f′(x)≠0 die x-Achse bei x−f(x)/f′(x). An der waagerechten Tangente bei x=0 stoppt das Verfahren."
+        },
+        {
+          "id": "m12c07",
+          "title": "Drei Spuren im Fels",
+          "format": "P",
+          "seconds": 225,
+          "field": "polynomial",
+          "brief": "Finde ein Polynom vom Grad zwei mit f(0)=1, f(2)=1 und f′(2)=4.",
+          "solution": "f(x)=2x²−4x+1. Drei unabhängige Bedingungen legen drei Koeffizienten fest.",
+          "hint": "Übersetze die dritte Bedingung in eine Gleichung für die Koeffizienten."
+        },
+        {
+          "id": "m12c08",
+          "title": "Die dritte Wurzel",
+          "format": "T",
+          "seconds": 342,
+          "field": "newton",
+          "brief": "Rekonstruiere den Newton-Schritt für x³−5=0. Starte bei 2 und rechne dreimal. Prüfe x₃≈1,70997643 durch Einsetzen. Der Restbetrag liegt unter 0,000005."
+        }
+      ],
+      "recall": {
+        "task": "Ein rechteckiges Floß hat 20 m Umfang. An einer Seite bleibt ein 1 m breiter Gang frei. Welche Maße machen die übrige Fläche möglichst groß?",
+        "solution": "Bei Breite b und Länge 10−b ist die Nutzfläche (b−1)(10−b)=20,25−(b−5,5)². Das Maximum liegt bei 5,5 m Breite und 4,5 m Länge.",
+        "hint": "Ein Quadrat maximiert die volle Fläche. Welche Breite bleibt für die Ladung wirklich übrig?"
+      }
+    },
+    {
+      "id": "12D",
+      "title": "Was sich ansammelt",
+      "requires": [
+        "11K",
+        "11B"
+      ],
+      "scope": "Bestimmtes Integral aus Ober- und Untersummen, Linearität, Vorzeichen und Flächeninhalt",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12d01",
+          "title": "Wasser im Gegenlicht",
+          "format": "F",
+          "seconds": 76,
+          "field": "integral",
+          "brief": "Am Wehr kehrt der Strom um. Jede Minute erscheint als Streifen. Was den Teich verlässt, legt sich unter die Zeitachse."
+        },
+        {
+          "id": "m12d02",
+          "title": "Treppen aus Wasser",
+          "format": "E",
+          "seconds": 307,
+          "field": "integral",
+          "brief": "Für t² auf [0,1] liegen zwei Treppen unter und über der Kurve. Bei n gleichen Teilintervallen beträgt ihr Flächenunterschied 1/n. Ihr gemeinsamer Grenzwert ist das Integral."
+        },
+        {
+          "id": "m12d03",
+          "title": "Ein enger Korridor",
+          "format": "K",
+          "seconds": 218,
+          "field": "integral",
+          "brief": "Schließe die Fläche unter t² auf [0,1] mit gleich breiten Rechtecken ein. Wie viele braucht jede Treppe für einen Abstand unter 0,01? Mindestens 101."
+        },
+        {
+          "id": "m12d04",
+          "title": "Die Summe der Quadrate",
+          "format": "B",
+          "seconds": 306,
+          "field": "sum",
+          "brief": "Nutze 1²+…+n²=n(n+1)(2n+1)/6 für die Obersumme von x² auf [0,2]. Begründe den Faktor 8/n³ und zeige, dass der Grenzwert 8/3 ist."
+        },
+        {
+          "id": "m12d05",
+          "title": "Zwei Bäche, ein Teich",
+          "format": "E",
+          "seconds": 187,
+          "field": "integral",
+          "brief": "Bei gleicher Streifenbreite addieren sich die Höhen zweier Zuflüsse. Eine Verdopplung der Rate verdoppelt jeden Beitrag. Negative Höhen verbuchen den Abfluss."
+        },
+        {
+          "id": "m12d06",
+          "title": "Eine Leitung zu viel",
+          "format": "D",
+          "seconds": 135,
+          "field": "integral",
+          "brief": "Über dieselbe Zeit liefert f insgesamt 5 l, g insgesamt 3 l. Entwickle ein Streifenbild zur Bilanz von 2f−g. Zwei positive und ein negativer Beitrag ergeben 7 l."
+        },
+        {
+          "id": "m12d07",
+          "title": "Was der Zähler unterschlägt",
+          "format": "P",
+          "seconds": 104,
+          "field": "integral",
+          "brief": "Wasser fließt 2 min mit 4 l/min hinein, danach 3 min mit 2 l/min hinaus. Es gibt keinen weiteren Fluss. Bilanz und bewegte Menge?",
+          "solution": "Die Bilanz beträgt 8−6=2 l. Insgesamt bewegen sich 8+6=14 l durch den Messquerschnitt.",
+          "hint": "Was passiert mit den Vorzeichen, wenn nur die gesamte durchgeflossene Menge zählt?"
+        },
+        {
+          "id": "m12d08",
+          "title": "Was der Zähler verschweigt",
+          "format": "T",
+          "seconds": 245,
+          "field": "flow",
+          "brief": "Konstruiere zwei gleichzeitige Flüsse mit 2 l/min Nettozufluss, aber 10 l/min Gesamtbewegung. Prüfe Summe und Differenz. 6 l/min hinein, 4 l/min hinaus."
+        }
+      ],
+      "recall": {
+        "task": "Eine Windanlage steigert ihre Leistung in zwei Stunden linear von 1 auf 5 kW. Begrenze die Energie mit zwei Stundenstreifen und gib dann den genauen Wert an.",
+        "solution": "Die Stundenränder haben 1, 3 und 5 kW. Untersumme 4 kWh, Obersumme 8 kWh. Die Trapezfläche ergibt genau 6 kWh.",
+        "hint": "Nur die Endleistung wird gezählt. Zeichne zu jeder Stunde ein unteres und ein oberes Rechteck."
+      }
+    },
+    {
+      "id": "12E",
+      "title": "Warum sich beides aufhebt",
+      "requires": [
+        "12D",
+        "12B"
+      ],
+      "scope": "Hauptsatz anschaulich begründen, Integralfunktion, Stammfunktion und Konstante, grafisch ableiten und integrieren",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12e01",
+          "title": "Ein Rand wandert",
+          "format": "E",
+          "seconds": 275,
+          "field": "fundamental",
+          "brief": "Bei stetigem f liegt (F(x+h)−F(x))/h für die Integralfunktion F zwischen den Extremwerten von f im Streifen. Von beiden Seiten schrumpft das Band auf f(x)."
+        },
+        {
+          "id": "m12e02",
+          "title": "Vom Hang zur Mulde",
+          "format": "K",
+          "seconds": 235,
+          "field": "primitive",
+          "brief": "Zeichne für f(t)=2−t die Integralfunktion ab 0. Markiere ihren höchsten Punkt und leite sie grafisch zurück ab. F(x)=2x−x²/2 hat den Hochpunkt (2,2)."
+        },
+        {
+          "id": "m12e03",
+          "title": "Schneegrenzen",
+          "format": "F",
+          "seconds": 61,
+          "field": "primitive",
+          "brief": "Drei um feste Höhen versetzte Bergprofile ziehen vorbei. An gleichen Stellen decken sich die verschobenen Tangenten. Eine einzige Steigungskurve bleibt."
+        },
+        {
+          "id": "m12e04",
+          "title": "Was beim Ableiten verloren geht",
+          "format": "E",
+          "seconds": 264,
+          "field": "primitive",
+          "brief": "Alle Stammfunktionen auf einem Intervall unterscheiden sich um eine Konstante. Für stetiges f wird das Integral von a bis b zu F(b)−F(a)."
+        },
+        {
+          "id": "m12e05",
+          "title": "Ohne passenden Start",
+          "format": "D",
+          "seconds": 185,
+          "field": "fundamental",
+          "brief": "Entscheide, ob x²+1 die Integralfunktion von 2t ab einem reellen a sein kann. Begründe mit x²−a². Die nötige Bedingung a²=−1 ist unmöglich."
+        },
+        {
+          "id": "m12e06",
+          "title": "Ein Streifen von innen",
+          "format": "P",
+          "seconds": 166,
+          "field": "fundamental",
+          "brief": "Warum gilt für die orientierte Fläche F(x)=∫₀ˣ t² dt stets F′(x)=x²?",
+          "solution": "Für h≠0 liegt (F(x+h)−F(x))/h zwischen dem kleinsten und dem größten Wert von t² im Streifen. Wegen der Stetigkeit nähern sich beide für h→0 dem Wert x².",
+          "hint": "Betrachte einen schmalen Streifen und teile durch seine Breite."
+        },
+        {
+          "id": "m12e07",
+          "title": "Zwei Wege zur Bilanz",
+          "format": "B",
+          "seconds": 301,
+          "field": "fundamental",
+          "brief": "Beweise die Linearität für stetige f und g. Leite aF+bG mit Stammfunktionen F und G ab und werte an den Grenzen aus. Für a=3, b=−2 und Integrale 4 und 7 folgt −2."
+        }
+      ],
+      "recall": {
+        "task": "Eine Förderschnecke liefert zur Zeit t die Rate q(t) in kg/min, stetig für t≥0. Was misst die Ableitung von M(t)=7+∫₂ᵗ q(u)du bei t=5? Begründe.",
+        "solution": "M′(5)=q(5) in kg/min nach dem Hauptsatz. Die 7 kg bezeichnen den Bestand bei Minute 2 und ändern die Ableitung nicht.",
+        "hint": "Die 7 wird mitaddiert. Vergleiche M(5+h) mit M(5). Was bleibt von den gleichen Anfangsmengen?"
+      }
+    },
+    {
+      "id": "12F",
+      "title": "Zwischen zwei Kurven",
+      "requires": [
+        "12E"
+      ],
+      "scope": "Potenz- und Summenregel, Stammfunktionen von sin, cos, exp und 1/x, lineare Substitution, Flächen und Mittelwerte",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12f01",
+          "title": "Inseln im Fluss",
+          "format": "S",
+          "seconds": 148,
+          "field": "area",
+          "brief": "Ziehe zwei Uferlinien über das Kiesbett. Wo sie einander kreuzen, wechselt die obere Linie. Jede eingeschlossene Insel trägt eine eigene Schraffur."
+        },
+        {
+          "id": "m12f02",
+          "title": "Ein Atlas der Stammfunktionen",
+          "format": "E",
+          "seconds": 294,
+          "field": "primitive",
+          "brief": "Rückwärts gelesene Ableitungen verbinden Potenzen mit ihren Stammfunktionen. Für 1/x erscheint ln des Betrags auf jeder Seite von null. Summen und Faktoren bleiben."
+        },
+        {
+          "id": "m12f03",
+          "title": "Die Spur der Welle",
+          "format": "U",
+          "seconds": 237,
+          "field": "primitive",
+          "brief": "Gib Stammfunktionen von sin x, cos x und eˣ an. Integriere ihre Summe von 0 bis π. Mit −cos x, sin x und eˣ ergibt sich e^π+1."
+        },
+        {
+          "id": "m12f04",
+          "title": "Ein engeres Flussbett",
+          "format": "E",
+          "seconds": 218,
+          "field": "primitive",
+          "brief": "Die neue Achse u=4x+1 zieht die Streifen in die Breite. Der Faktor 1/4 gleicht die Dehnung aus. Für bestimmte Integrale wandern beide Grenzen mit."
+        },
+        {
+          "id": "m12f05",
+          "title": "Viermal schneller",
+          "format": "U",
+          "seconds": 284,
+          "field": "primitive",
+          "brief": "Integriere 3x²+2cos(4x+1) von 0 bis 1 und prüfe die Stammfunktion durch Ableiten. Ergebnis im Bogenmaß 1+(sin 5−sin 1)/2."
+        },
+        {
+          "id": "m12f06",
+          "title": "Durchschnittliche Tiefe",
+          "format": "E",
+          "seconds": 183,
+          "field": "integral",
+          "brief": "Das Rechteck mit gleicher Fläche und Breite macht die mittlere Höhe sichtbar. Bei x² auf [0,2] ergeben 8/3 Flächeneinheiten die Höhe 4/3."
+        },
+        {
+          "id": "m12f07",
+          "title": "Ein schmaler Streifen Land",
+          "format": "P",
+          "seconds": 155,
+          "field": "area",
+          "brief": "Welche Fläche liegt für 0≤x≤1 zwischen x und x²?",
+          "solution": "Integral von x−x² über [0,1] ergibt 1/2−1/3=1/6 Flächeneinheiten.",
+          "hint": "Welche Kurve liegt oben? An welchen Stellen treffen sie sich?"
+        },
+        {
+          "id": "m12f08",
+          "title": "Drei Abschnitte am Ufer",
+          "format": "T",
+          "seconds": 392,
+          "field": "area",
+          "brief": "Berechne auf [−1,2] die Fläche zwischen y=x und der x-Achse, dann zwischen y=x und y=x². Trenne bei 0 und 1. Die Flächen sind 5/2 und 11/6."
+        }
+      ],
+      "recall": {
+        "task": "Ein 3 m breiter Graben hat die Tiefe d(x)=x(3−x) in Metern für 0≤x≤3. Wie tief ist er über seine Breite gemittelt? Zeige den Rechenweg.",
+        "solution": "Die Querschnittsfläche ist 4,5 m² aus der Stammfunktion 3x²/2−x³/3. Division durch 3 m Breite ergibt 1,5 m mittlere Tiefe.",
+        "hint": "Die größte Tiefe wird als Mittel gewählt. Welche Höhe hätte ein gleich breites Rechteck mit derselben Fläche?"
+      }
+    },
+    {
+      "id": "12G",
+      "title": "Winkel im Raum",
+      "requires": [
+        "11F",
+        "9B"
+      ],
+      "scope": "Skalarprodukt, Projektion, Orthogonalität, Winkel, Kreuzprodukt als Normalen- und Flächenvektor",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12g01",
+          "title": "Im Schatten der Fichte",
+          "format": "F",
+          "seconds": 72,
+          "field": "dot",
+          "brief": "Ein gerader Ast liegt über dem Weg. Der Schatten des Astes fällt im senkrechten Licht auf den Boden. Eine zweite Ansicht zeigt die Verkürzung im Lotdreieck."
+        },
+        {
+          "id": "m12g02",
+          "title": "Wie viel zeigt nach v?",
+          "format": "E",
+          "seconds": 267,
+          "field": "dot",
+          "brief": "Der Lotfuß auf der Achse von v≠0 zeigt die Projektion von u samt Vorzeichen. Mit der Länge von v multipliziert ergibt sie u·v, die Summe der Koordinatenprodukte."
+        },
+        {
+          "id": "m12g03",
+          "title": "Zwei Äste",
+          "format": "U",
+          "seconds": 208,
+          "field": "dot",
+          "brief": "Prüfe (1,2,2) und (2,1,−2) auf Orthogonalität. Bestimme den Winkel des ersten zur positiven z-Achse. Das Skalarprodukt ist 0, der Winkel arccos(2/3)."
+        },
+        {
+          "id": "m12g04",
+          "title": "Eine Fläche bekommt Richtung",
+          "format": "E",
+          "seconds": 273,
+          "field": "cross",
+          "brief": "Das Kreuzprodukt steht senkrecht zu beiden Kanten des Rahmens. Seine Länge misst die Parallelogrammfläche. Die Rechte-Hand-Regel legt die Richtung fest."
+        },
+        {
+          "id": "m12g05",
+          "title": "Ein Segel über dem Steg",
+          "format": "K",
+          "seconds": 249,
+          "field": "cross",
+          "brief": "Spanne u=(2,1,0) und v=(1,0,2) auf. Gib u×v an und prüfe beide Lotbedingungen. (2,−4,−1) hat mit beiden Vektoren das Skalarprodukt null."
+        },
+        {
+          "id": "m12g06",
+          "title": "Der rechte Winkel",
+          "format": "P",
+          "seconds": 145,
+          "field": "dot",
+          "brief": "u=(1,1,0) und v=(1,−1,0). Welchen Winkel und welche Parallelogrammfläche bilden sie?",
+          "solution": "Skalarprodukt 0, also 90°. Kreuzprodukt (0,0,−2) mit Länge 2, also Fläche 2.",
+          "hint": "Prüfe zuerst, ob eine Höhe schon als Seite bekannt ist."
+        },
+        {
+          "id": "m12g07",
+          "title": "Drei Aufhängepunkte",
+          "format": "T",
+          "seconds": 322,
+          "field": "cross",
+          "brief": "Bestimme die Fläche eines Segels mit Ecken (0,0,2), (3,0,3) und (0,4,2) in Metern. Zeige den halben Betrag von (−4,0,12) als 2√10 m²."
+        }
+      ],
+      "recall": {
+        "task": "Ein Boot driftet um (4,1,0) m. Welche Strecke hat es in Richtung des Fahrwassers v=(3,4,0) gewonnen? Begründe mit einer Projektion.",
+        "solution": "Das Skalarprodukt beträgt 16. Der Vektor v hat Länge 5. Die gerichtete Strecke ist 16/5 m, also 3,2 m.",
+        "hint": "16 wird als Länge gelesen. Was passiert mit deiner Antwort, wenn die Richtung als 2v angegeben wird?"
+      }
+    },
+    {
+      "id": "12H",
+      "title": "Eine Ebene aus drei Punkten",
+      "requires": [
+        "12G",
+        "11G",
+        "11J"
+      ],
+      "scope": "Ebenen in Parameter-, Normalen- und Koordinatenform, Spuren, Lagebeziehungen und Schnitt",
+      "track": "A2",
+      "works": [
+        {
+          "id": "m12h01",
+          "title": "Schiefer im Licht",
+          "format": "S",
+          "seconds": 125,
+          "field": "planes",
+          "brief": "Kippe eine dünne Schieferplatte im durchsichtigen Koordinatenwürfel. Ihre Schnitte mit Boden und Seitenwänden hinterlassen helle Linien."
+        },
+        {
+          "id": "m12h02",
+          "title": "Drei Pflöcke",
+          "format": "E",
+          "seconds": 293,
+          "field": "planes",
+          "brief": "Drei Punkte bestimmen eine Ebene, sofern sie nicht auf einer Geraden liegen. Ein Stützvektor und zwei unabhängige Spannvektoren erschließen jeden Ort darauf."
+        },
+        {
+          "id": "m12h03",
+          "title": "An den drei Achsen",
+          "format": "K",
+          "seconds": 277,
+          "field": "planes",
+          "brief": "Zeichne die Ebene durch (2,0,0), (0,3,0), (0,0,6). Markiere die Achsenschnitte. Jede der drei Spurgeraden muss durch zwei dieser Punkte in einer Koordinatenebene verlaufen."
+        },
+        {
+          "id": "m12h04",
+          "title": "Die stille Senkrechte",
+          "format": "E",
+          "seconds": 246,
+          "field": "planes",
+          "brief": "Das Kreuzprodukt der Spannvektoren liefert eine Normale n. Aus n·(X−A)=0 entsteht eine Koordinatengleichung. Ein Prüfpfeil liegt in der Ebene."
+        },
+        {
+          "id": "m12h05",
+          "title": "Drei Sprachen für ein Dach",
+          "format": "U",
+          "seconds": 323,
+          "field": "planes",
+          "brief": "Übersetze X=(2,0,0)+s(−2,3,0)+t(−2,0,6) in Normalen- und Koordinatenform. Prüfe n=(3,2,1) an beiden Richtungen. Es folgt 3x+2y+z=6."
+        },
+        {
+          "id": "m12h06",
+          "title": "Eine Gerade in der Felswand",
+          "format": "E",
+          "seconds": 258,
+          "field": "gauss",
+          "brief": "Eine Gerade schneidet die Ebene, liegt in ihr oder läuft parallel vorbei. Im Gaußverfahren zeigen eine feste Lösung, freie Parameter oder ein Widerspruch die Fälle."
+        },
+        {
+          "id": "m12h07",
+          "title": "Die dritte Bedingung",
+          "format": "D",
+          "seconds": 221,
+          "field": "gauss",
+          "brief": "Löse x+y=3, y+z=4, x+2y+z=7 mit Gauß. Erkläre die Nullzeile als Summe der ersten beiden Bedingungen minus der dritten. Die Lösung ist (3−t,t,4−t)."
+        },
+        {
+          "id": "m12h08",
+          "title": "Mitten durchs Dach",
+          "format": "P",
+          "seconds": 121,
+          "field": "planes",
+          "brief": "Wo schneidet die Gerade g(t)=(t,t,t) die Ebene x+y+z=6?",
+          "solution": "Für t=2 ergibt sich der Schnittpunkt (2,2,2). Die Richtung der Geraden ist parallel zum Normalenvektor der Ebene.",
+          "hint": "Setze alle drei Koordinaten mit demselben Parameter ein."
+        },
+        {
+          "id": "m12h09",
+          "title": "Zwei Felsflächen",
+          "format": "T",
+          "seconds": 356,
+          "field": "planes",
+          "brief": "Bestimme den Schnitt von x+y+z=4 mit x−y=2 und die Durchstoßstelle von (t,1,2t) durch die erste Ebene. Erwartet sind (s+2,s,2−2s) und (1,1,2)."
+        }
+      ],
+      "recall": {
+        "task": "Eine Glasplatte liegt in 2x−y+z=4. Eine Schiene folgt (1,0,1)+t(1,3,1). Läuft sie in der Platte, schneidet sie sie oder verläuft sie daneben?",
+        "solution": "Einsetzen ergibt 3+t(2−3+1)=3 für alle t. Der Wert erreicht nie 4. Die Schiene verläuft echt parallel zur Platte.",
+        "hint": "Nur die Richtung wird geprüft. Liegt der Schienenpunkt bei t=0 überhaupt in der Ebene?"
+      }
+    },
+    {
+      "id": "12I",
+      "title": "Der kürzeste Weg",
+      "requires": [
+        "12H"
+      ],
+      "scope": "Winkel und Abstände, Lot, Hesse-Normalform, Spiegelung, Beweise mit Vektoren",
+      "track": "A2",
+      "works": [
+        {
+          "id": "m12i01",
+          "title": "Unter der Wasserhaut",
+          "format": "F",
+          "seconds": 71,
+          "field": "isometry",
+          "brief": "Eine Libelle sinkt zum stillen See. Flugbahn und Spiegelbild treffen sich genau in dem Augenblick, in dem sich der erste Ring auf dem Wasser bildet."
+        },
+        {
+          "id": "m12i02",
+          "title": "Der senkrechte Faden",
+          "format": "E",
+          "seconds": 298,
+          "field": "distance",
+          "brief": "Die kürzeste Verbindung zur Ebene steht lotrecht. Die normierte Normalengleichung misst den gerichteten Abstand. Der Lotfuß halbiert den Weg zum Spiegelpunkt."
+        },
+        {
+          "id": "m12i03",
+          "title": "Die Spitze des Zelts",
+          "format": "U",
+          "seconds": 222,
+          "field": "distance",
+          "brief": "Normiere 2x−y+2z=6 und bestimme den Abstand von (3,1,2). Die Normale hat Länge 3. Der Abstand ergibt sich als Betrag von (9−6)/3, also 1."
+        },
+        {
+          "id": "m12i04",
+          "title": "Drei Arten von Winkeln",
+          "format": "E",
+          "seconds": 224,
+          "field": "distance",
+          "brief": "Geraden und Ebenen liefern über ihre Richtungen bzw. Normalen den kleineren Winkel. Bei Gerade und Ebene ergänzt man den kleineren Winkel zur Normalen auf 90°."
+        },
+        {
+          "id": "m12i05",
+          "title": "Ein schräger Lichtstrahl",
+          "format": "K",
+          "seconds": 213,
+          "field": "distance",
+          "brief": "Lege einen Strahl der Richtung (1,1,0) durch den Ursprung. Ermittle zur Ebene x+z=3 den Normalenwinkel 60° und den Schnittwinkel 30°. Markiere beide."
+        },
+        {
+          "id": "m12i06",
+          "title": "Stege auf zwei Höhen",
+          "format": "E",
+          "seconds": 221,
+          "field": "distance",
+          "brief": "Bei windschiefen Geraden liegt das gemeinsame Lot in Richtung des Kreuzprodukts. Der Abstand folgt aus der Projektion eines Verbindungsvektors auf dieses Lot."
+        },
+        {
+          "id": "m12i07",
+          "title": "Ein Flug über dem Wasser",
+          "format": "U",
+          "seconds": 286,
+          "field": "isometry",
+          "brief": "Spiegle (1+t,2t,3−t) an z=0. Berechne Tempo und Kontaktpunkt bei Metern und Sekunden. Die Bildhöhe t−3 erreicht null bei (4,6,0). Das Tempo ist √6 m/s."
+        },
+        {
+          "id": "m12i08",
+          "title": "Unter der Spiegelfläche",
+          "format": "P",
+          "seconds": 128,
+          "field": "distance",
+          "brief": "Spiegle (1,2,5) an z=1. Wie groß ist der Abstand zur Ebene?",
+          "solution": "Bildpunkt (1,2,−3), Abstand 4. Der Lotfuß liegt in der Mitte.",
+          "hint": "Welche Koordinaten bleiben unverändert?"
+        },
+        {
+          "id": "m12i09",
+          "title": "Die Wege am Hang",
+          "format": "T",
+          "seconds": 389,
+          "field": "distance",
+          "brief": "Bestimme das gemeinsame Lot von g(t)=(t,0,0) und h(s)=(0,s,3). Zeige die Länge 3 auf der z-Achse und berechne die Abstände von (1,1,1) zu g und h. Sie sind √2 und √5."
+        }
+      ],
+      "recall": {
+        "task": "Eine Lampe hängt in (4,1,3) über einer schrägen Platte x+z=3. Wo endet der kürzeste Lichtweg auf der unbegrenzten Platte? Begründe geometrisch.",
+        "solution": "Die Lotrichtung ist (1,0,1). Subtrahiere von der Lampe zweimal diesen Vektor. Der Fußpunkt (2,1,1) erfüllt x+z=3.",
+        "hint": "Nur die Höhe z wird geändert. Zeigt die z-Achse senkrecht zur schrägen Platte?"
+      }
+    },
+    {
+      "id": "12J",
+      "title": "Vom Versuch zum Schluss",
+      "requires": [
+        "11I",
+        "10I"
+      ],
+      "scope": "Stichprobenverteilung, Schätzen, Prognoseintervalle, Simulation, Zufallsfehler und Verzerrung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12j01",
+          "title": "Grüne Inseln",
+          "format": "S",
+          "seconds": 131,
+          "field": "sample",
+          "brief": "Streue Samen mit frei gewählter Keimchance in gleich große Schalen. Staple die Schalen nach Anzahl der Keimlinge und ändere ihre Größe."
+        },
+        {
+          "id": "m12j02",
+          "title": "Hundert kleine Gärten",
+          "format": "E",
+          "seconds": 266,
+          "field": "infer",
+          "brief": "Je Schale keimen n Samen unabhängig mit gleicher Chance p. Ein Punkt je Schale zeigt den beobachteten Anteil X/n. Viele Wiederholungen zeichnen seine Verteilung nach."
+        },
+        {
+          "id": "m12j03",
+          "title": "Wie stark schwankt der Anteil?",
+          "format": "K",
+          "seconds": 250,
+          "field": "binomial",
+          "brief": "Simuliere bei p=0,5 je 500 Schalen mit 25 und 100 unabhängigen Samen. Gib beide empirischen Streuungen von X/n und die Abweichungen von 0,10 und 0,05 an."
+        },
+        {
+          "id": "m12j04",
+          "title": "Nur am warmen Rand",
+          "format": "D",
+          "seconds": 174,
+          "field": "sample",
+          "brief": "Ein Team prüft nur Samen vom sonnigen Rand und verdoppelt dort die Probenzahl. Erkläre das Auswahlrisiko. Entwirf eine Stichprobe mit gleichen Chancen für alle Samen."
+        },
+        {
+          "id": "m12j05",
+          "title": "Der nächste Kasten",
+          "format": "E",
+          "seconds": 218,
+          "field": "infer",
+          "brief": "Beim Binomialmodell mit bekanntem p wächst ein Prognoseintervall aus benachbarten Balken. Wegen der diskreten Sprünge kann seine Trefferchance über dem Ziel liegen."
+        },
+        {
+          "id": "m12j06",
+          "title": "Achtzig von hundert",
+          "format": "P",
+          "seconds": 129,
+          "field": "infer",
+          "brief": "80 von 100 untersuchten Samen keimen. Ist p=0,8 bewiesen?",
+          "solution": "Nein. Die relative Häufigkeit 0,8 ist eine Punktschätzung. Zufallsschwankungen und Auswahl der Samen beeinflussen das Ergebnis.",
+          "hint": "Simuliere viele Hundertergruppen mit demselben p."
+        },
+        {
+          "id": "m12j07",
+          "title": "Der unterste Balken",
+          "format": "U",
+          "seconds": 239,
+          "field": "binomial",
+          "brief": "Berechne für zehn unabhängige Samen mit p=0,8 die Chance auf 6 bis 10 Keimlinge. Prüfe auch 7 bis 10. Rund 96,72 % reichen für 95 %, rund 87,91 % nicht."
+        }
+      ],
+      "recall": {
+        "task": "Ein Bergbus fährt morgen viermal, jeweils unabhängig mit Chance 1/2 auf Verspätung. Wie wahrscheinlich sind ein bis drei Verspätungen?",
+        "solution": "Nur null und vier Verspätungen liegen außerhalb. Beide haben Chance 1/16. Die Prognose trifft mit 1−2/16=7/8 zu.",
+        "hint": "Drei von fünf Anzahlen werden gleich gewichtet. Auf wie viele Arten kann genau eine Verspätung auftreten?"
+      }
+    },
+    {
+      "id": "12K",
+      "title": "Wie breit ist eine Glocke?",
+      "requires": [
+        "12D",
+        "12A",
+        "11I"
+      ],
+      "scope": "Diskrete und stetige Modelle, Normalverteilung, Dichte, Fläche, μ und σ, Standardisieren",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m12k01",
+          "title": "Im Wind der Wiese",
+          "format": "F",
+          "seconds": 66,
+          "field": "normal",
+          "brief": "Ein Feld aus Halmen ordnet sich nach Höhe. Aus schmaleren Klassen werden feinere Balken, deren Gesamtfläche eins bleibt. Eine Modellkurve erscheint darüber."
+        },
+        {
+          "id": "m12k02",
+          "title": "Die Fläche entscheidet",
+          "format": "E",
+          "seconds": 295,
+          "field": "density",
+          "brief": "Bei diskreten Treffern trägt jeder Balken eine Wahrscheinlichkeit. Eine stetige Dichte weist sie Intervallen zu. Eine einzelne Messmarke hat Breite null."
+        },
+        {
+          "id": "m12k03",
+          "title": "Fünf auf zwei Skalen",
+          "format": "D",
+          "seconds": 167,
+          "field": "normal",
+          "brief": "Vergleiche fünf Köpfe bei zehn unabhängigen fairen Würfen mit genau 5 mm normalverteiltem Messfehler. Gib beide Chancen an. 252/1024 steht neben 0."
+        },
+        {
+          "id": "m12k04",
+          "title": "Der Atem der Kurve",
+          "format": "E",
+          "seconds": 262,
+          "field": "normal",
+          "brief": "Für σ>0 hat die Normalglocke die Dichte exp(−(x−μ)²/(2σ²))/(σ√(2π)). Beim Übergang zu z=(x−μ)/σ wird die Höhe mit σ multipliziert. Die Fläche bleibt gleich."
+        },
+        {
+          "id": "m12k05",
+          "title": "Das mittlere Band",
+          "format": "K",
+          "seconds": 241,
+          "field": "normal",
+          "brief": "Skizziere das Normalmodell für Halmlängen mit μ=40 cm und σ=3 cm. Schraffiere 37 bis 46 cm und berechne digital den Anteil. Von z=−1 bis 2 sind es rund 81,86 %."
+        },
+        {
+          "id": "m12k06",
+          "title": "Genau auf der Marke",
+          "format": "P",
+          "seconds": 103,
+          "field": "density",
+          "brief": "Ein Messfehler X folgt im Modell einer Normalverteilung mit μ=0 und σ=2. Wie groß ist P(X=0)?",
+          "solution": "0. Der einzelne Punkt hat keine Breite. Ein gerundeter Messwert 0 steht dagegen für ein Intervall.",
+          "hint": "Schiebe die Intervallgrenzen immer enger zusammen."
+        },
+        {
+          "id": "m12k07",
+          "title": "Ein Strich auf dem Lineal",
+          "format": "T",
+          "seconds": 302,
+          "field": "normal",
+          "brief": "Ein Fehler in mm ist normalverteilt mit μ=0 und σ=2. Runde auf ganze mm. Erkläre und berechne die Chance für die Anzeige 0. Zwischen −0,5 und 0,5 liegen etwa 19,74 %."
+        }
+      ],
+      "recall": {
+        "task": "Zwei Öfen schwanken im Normalmodell um 180 °C mit σ=2 bzw. 4 °C. Bei welchem liegt die Temperatur häufiger zwischen 178 und 182 °C? Zeige es ohne Tabelle.",
+        "solution": "Beim ersten. Nach Standardisierung reicht das Band dort von −1 bis 1, beim zweiten von −0,5 bis 0,5. Das erste schließt mehr Fläche ein.",
+        "hint": "Gleiche Mittelwerte täuschen. Wie viele Standardabweichungen trennen jeden Ofen von der Obergrenze?"
+      }
+    },
+    {
+      "id": "12L",
+      "title": "Jahresblick · Bilanz",
+      "requires": [
+        "12F",
+        "11L",
+        "12J"
+      ],
+      "scope": "Anfangsbestand, Integral und Messqualität in einer Vorhersage verbinden",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m12l01",
+          "title": "Ein Nachmittag am Speicher",
+          "format": "F",
+          "seconds": 94,
+          "field": "flow",
+          "brief": "Die Wasserlinie aus Klasse 8 trifft auf die Steigungskurve aus Klasse 11. Die Kamera folgt einem Liter vom Wehr bis zur Skala am Behälter."
+        },
+        {
+          "id": "m12l02",
+          "title": "Vom Sensor zum Vorrat",
+          "format": "E",
+          "seconds": 272,
+          "field": "flow",
+          "brief": "Anfangsmenge und orientierte Streifen bauen den Bestand auf. Ein Wechsel der Flussrichtung markiert ein mögliches Extremum. Zwei Randzeiten bleiben im Bild."
+        },
+        {
+          "id": "m12l03",
+          "title": "Ein Teich im Zeitraffer",
+          "format": "K",
+          "seconds": 246,
+          "field": "flow",
+          "brief": "Beginne bei 30 m³ und integriere 6−2t m³/h für 0≤t≤5. Lege die Kurve V(t)=30+6t−t² an. Markiere die Bilanz aus 9 m³ Zuwachs und 4 m³ Abnahme."
+        },
+        {
+          "id": "m12l04",
+          "title": "Ein leiser Messfehler",
+          "format": "D",
+          "seconds": 208,
+          "field": "estimate",
+          "brief": "Der Sensor zeigt stets 0,2 l/min zu viel an. Bestimme den Fehler der Sechsminutenbilanz. Begründe, warum auch häufigeres Ablesen die 1,2 l nicht beseitigt."
+        },
+        {
+          "id": "m12l05",
+          "title": "Wie hoch steht das Wasser?",
+          "format": "U",
+          "seconds": 222,
+          "field": "space",
+          "brief": "Ein gerader Tank hat 500 cm² Grundfläche. Übersetze einen Zuwachs von 3 l in Höhe und begründe die Grenze des Verfahrens. 6 cm gelten bei konstantem Querschnitt."
+        },
+        {
+          "id": "m12l06",
+          "title": "Der höchste Stand",
+          "format": "P",
+          "seconds": 250,
+          "field": "flow",
+          "brief": "Ein Tank enthält anfangs 5 l. Der Nettozufluss ist q(t)=4−t in l/min für 0≤t≤6, t in Minuten. Bestimme Höchst- und Endstand ohne Überlauf.",
+          "solution": "Maximum 13 l bei 4 min. Danach gehen 2 l verloren, am Ende sind es 11 l. Modell ohne Überlauf.",
+          "hint": "Welche Fläche kommt bis zur Nullstelle hinzu?"
+        },
+        {
+          "id": "m12l07",
+          "title": "Hält die Vorhersage?",
+          "format": "T",
+          "seconds": 379,
+          "field": "model",
+          "brief": "Starte mit 5 l und q(t)=4−t+δ in l/min auf [0,6] min. Der Fehler δ ist konstant zwischen −0,2 und 0,2. Begründe die möglichen Höchststände 12,22 bis 13,82 l."
+        }
+      ],
+      "recall": {
+        "task": "Ein Akku startet mit 5 Wh. Seine Ladeleistung beträgt 2−2t W für 0≤t≤2 Stunden. Kann er trotz gleicher Endladung eine Grenze von 5,8 Wh überschreiten? Begründe.",
+        "solution": "Ohne Begrenzung ist E(t)=5+2t−t². E(2)=5 Wh, doch E(1)=6 Wh ist wegen des Vorzeichenwechsels das Maximum. Ja.",
+        "hint": "Nur die Endladung wird geprüft. Wann wechselt das Gerät vom Laden zum Entladen?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,939 @@
+{
+  "grade": 10,
+  "question": "Wie erkennt man ein passendes Modell?",
+  "intro": "Eine Pflanze verdoppelt anfangs ihre Blattfläche. Die Flasche wird irgendwann zu klein. Die überzeugendste Kurve im ersten Abschnitt kann die schlechteste Prognose liefern.",
+  "entry": "Setze 4,6,9 nach einer plausiblen Regel fort. Löse x²=9 über ℝ. Bei Bedarf 9I und 9E.",
+  "proof": "Zeige mit Induktion, dass die ersten n ungeraden Zahlen ein Quadrat füllen. Benenne Start, Annahme und Schritt.",
+  "zoom": "Die konstante Rate aus 8 ist ein Sonderfall. Bei exponentiellem Wachstum bleibt der Faktor konstant, bei einer idealen Schwingung das Muster nach einer Periode. Jede Behauptung verlangt andere Daten, um sie zu prüfen.",
+  "topics": [
+    {
+      "id": "10A",
+      "title": "Wie lange wächst der Farn?",
+      "requires": [
+        "9I",
+        "7E"
+      ],
+      "scope": "Exponentielles Wachstum und Zerfall, Zinseszins, Verdopplung, Verschiebungen und Modellwahl",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10a01",
+          "title": "Farn im Glas",
+          "format": "S",
+          "seconds": 150,
+          "field": "growth",
+          "brief": "Mit jedem Fingertipp rollen sich neue Wedel aus. Licht, Abstand und Rhythmus der Verzweigung lassen sich frei verändern. Das Glas beschlägt am Rand."
+        },
+        {
+          "id": "m10a02",
+          "title": "Der letzte freie Fleck",
+          "format": "F",
+          "seconds": 78,
+          "field": "exponential",
+          "brief": "Auf einem Teich verdoppelt sich im Zeitraffer die bedeckte Fläche täglich. Am vorletzten Abend ist noch die Hälfte des Wassers frei."
+        },
+        {
+          "id": "m10a03",
+          "title": "Was sich mitvermehrt",
+          "format": "E",
+          "seconds": 261,
+          "field": "exponential",
+          "brief": "Gleich lange Tage auf der Zeitachse. Neben die Reihe 10, 15, 20 tritt 10, 15, 22,5. Feste Differenz und fester Faktor erzeugen zwei verschiedene Kurven."
+        },
+        {
+          "id": "m10a04",
+          "title": "Drei Tage pro Verdopplung",
+          "format": "K",
+          "seconds": 270,
+          "field": "exponential",
+          "brief": "Lege ab 6 m² alle drei Tage die doppelte Fläche. Gib das Modell und den Stand an Tag 6 ein. Es gelten A(t)=6·2^(t/3) und A(6)=24 m²."
+        },
+        {
+          "id": "m10a05",
+          "title": "Die wandernde Uferlinie",
+          "format": "E",
+          "seconds": 217,
+          "field": "exponential",
+          "brief": "Bei a·qˣ+b mit a≠0, q>0 und q≠1 liegt die waagerechte Asymptote bei y=b. Für 0<q<1 schrumpft der Abstand zur Linie nach rechts bei jedem Schritt."
+        },
+        {
+          "id": "m10a06",
+          "title": "Zinsen im zweiten Winter",
+          "format": "U",
+          "seconds": 330,
+          "field": "finance",
+          "brief": "500 € bleiben zwei Jahre bei 2 % Jahreszins liegen. Gib die Beträge mit Zinseszins an. 510 € und 520,20 €. Erkläre die 20 Cent als Zins auf 10 €."
+        },
+        {
+          "id": "m10a07",
+          "title": "Zwei Wachstumsringe",
+          "format": "P",
+          "seconds": 150,
+          "field": "exponential",
+          "brief": "Ein Bestand wächst in zwei Schritten mit jeweils demselben positiven Faktor von 100 auf 144. Wie groß ist die Wachstumsrate pro Schritt?",
+          "solution": "20 %. Aus q²=144/100=1,44 folgt q=1,2. Der Zuwachs beträgt jeweils 0,2 des vorherigen Bestands.",
+          "hint": "Wird der zweite Zuwachs vom gleichen Grundwert berechnet?"
+        },
+        {
+          "id": "m10a08",
+          "title": "Was der Sensor verschweigt",
+          "format": "T",
+          "seconds": 390,
+          "field": "exponential",
+          "brief": "Ein Sensor zeigt 14, 8, 5 in gleichen Abständen. Finde a·qⁿ+b ab n=0 und sage den vierten Wert voraus. Für a=12, q=0,5 und b=2 ergibt sich 3,5."
+        }
+      ],
+      "recall": {
+        "task": "Ein Ton verliert pro Wand 20 % seiner Schallenergie. Vor der ersten Wand sind es 125 Einheiten. Wie viel bleibt nach drei gleichen Wänden? Begründe die Regel.",
+        "solution": "Jede Wand lässt den Faktor 0,8 durch. Aus 125 werden 100, dann 80, dann 64 Einheiten. Die 20 % beziehen sich jeweils auf den neuen Wert.",
+        "hint": "Bei 50 Einheiten wurde dreimal derselbe Betrag abgezogen. Wie groß sind 20 % der Energie direkt hinter der ersten Wand?"
+      }
+    },
+    {
+      "id": "10B",
+      "title": "Zeit rückwärts finden",
+      "requires": [
+        "10A",
+        "9H"
+      ],
+      "scope": "Logarithmus, Logarithmengesetze, Exponentialgleichungen, Halbwertszeit",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10b01",
+          "title": "Eine Uhr aus Schatten",
+          "format": "F",
+          "seconds": 65,
+          "field": "exponential",
+          "brief": "Über einem Becken verblasst ein Farbstoff im Modell alle zwei Stunden um die Hälfte. Die Kamera springt von 100 über 50 und 25 zu einer Farbe dazwischen."
+        },
+        {
+          "id": "m10b02",
+          "title": "Die Uhr rückwärts lesen",
+          "format": "E",
+          "seconds": 248,
+          "field": "logfn",
+          "brief": "Auf y=qˣ wandert ein Lichtpunkt. Eine Spiegelung an y=x macht den Exponenten zur Ausgabe. Sichtbar bleiben die Bedingungen q>0, q≠1 und positives Argument."
+        },
+        {
+          "id": "m10b03",
+          "title": "Zwei Wege auf derselben Skala",
+          "format": "B",
+          "seconds": 285,
+          "field": "logfn",
+          "brief": "Schreibe u=qᵃ, v=qᵇ mit zulässiger Basis. Beweise die Regeln für log_q(uv), log_q(u/v) und log_q(uʳ). Die Exponenten sind a+b, a−b und ra."
+        },
+        {
+          "id": "m10b04",
+          "title": "Eine verführerische Summe",
+          "format": "D",
+          "seconds": 165,
+          "field": "refute",
+          "brief": "Prüfe log₂(u+v)=log₂u+log₂v an selbst gewählten Werten. Als Widerlegung gelten positive u,v mit verschiedenen Ergebnissen, etwa 1 und 1."
+        },
+        {
+          "id": "m10b05",
+          "title": "Wie lange bis zur Hälfte?",
+          "format": "E",
+          "seconds": 213,
+          "field": "log",
+          "brief": "Zwei Farbstreifen mit verschiedenem Startwert verlieren täglich 20 %. In A₀·0,8ᵗ=A₀/2 kürzt sich A₀>0. Der Basiswechsel liefert t=ln(0,5)/ln(0,8)."
+        },
+        {
+          "id": "m10b06",
+          "title": "Zeit, Start oder Rate",
+          "format": "U",
+          "seconds": 255,
+          "field": "log",
+          "brief": "Löse 4·1,3ᵗ=10, a·2³=56 und 80·q²=45 mit q>0. Akzeptiere t≈3,49, a=7, q=0,75 und gleichwertige exakte Angaben."
+        },
+        {
+          "id": "m10b07",
+          "title": "Der erste volle Tag",
+          "format": "P",
+          "seconds": 210,
+          "field": "log",
+          "brief": "Eine Menge wächst exponentiell mit dem Faktor 1,2 pro Tag. Wann ist sie doppelt so groß? An welchem ganzen Tag sieht man das zum ersten Mal?",
+          "solution": "Im exponentiell fortgesetzten Modell nach log(2)/log(1,2) ≈ 3,80 Tagen. Bei täglichen Zählungen ab Tag 0 ist die Menge an Tag 4 erstmals mindestens doppelt so groß.",
+          "hint": "Welche Unbekannte steht im Exponenten?"
+        },
+        {
+          "id": "m10b08",
+          "title": "Zwei Teppiche auf dem Wasser",
+          "format": "T",
+          "seconds": 360,
+          "field": "log",
+          "brief": "Ab Tag 0 verdoppeln sich 6 m² alle 3 Tage, 48 m² halbieren sich alle 2 Tage. Finde den Gleichstand im stetigen Exponentialmodell. t/3+t/2=3 ergibt 3,6 Tage."
+        }
+      ],
+      "recall": {
+        "task": "Eine Fotoreihe zeigt alle 10 Minuten ein Drittel des vorigen Lichtwerts. Nach wie vielen Minuten bleibt 1/81? Schreibe die gesuchte Schrittzahl auch als Logarithmus.",
+        "solution": "(1/3)⁴=1/81. Die Schrittzahl ist der Logarithmus von 1/81 zur Basis 1/3, also 4. Vier Zeitabstände ergeben 40 Minuten.",
+        "hint": "Wer die Startaufnahme mitzählt, erhält fünf Schritte. Zeichne fünf Fotos und zähle nur die Lücken."
+      }
+    },
+    {
+      "id": "10C",
+      "title": "Sonnenlauf und Wellen",
+      "requires": [
+        "9B",
+        "9F"
+      ],
+      "scope": "Einheitskreis, Sinus und Kosinus, Phase, Periode, Amplitude, Sinus- und Kosinussatz",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10c01",
+          "title": "Das Rad am Wehr",
+          "format": "S",
+          "seconds": 160,
+          "field": "trig",
+          "brief": "Versetze farbige Zapfen auf einem Mühlrad. Ihre Schatten ziehen auf vorbeigleitendem Papier Wellen. Laufrichtung, Tempo und Papierfarbe bleiben frei."
+        },
+        {
+          "id": "m10c02",
+          "title": "Der Kreis schreibt zwei Kurven",
+          "format": "E",
+          "seconds": 264,
+          "field": "wave",
+          "brief": "Die waagerechte und die senkrechte Projektion eines Punktes auf dem Einheitskreis schreiben cos x und sin x. Die Bogenlänge misst den Winkel in Radiant."
+        },
+        {
+          "id": "m10c03",
+          "title": "Vier Regler für eine Welle",
+          "format": "K",
+          "seconds": 300,
+          "field": "wave",
+          "brief": "Baue −2sin(3(x−π/6))+1 aus dem Sinus. Markiere Mittellinie y=1, Amplitude 2, Periode 2π/3 und die erste fallende Querung der Mittellinie ab x=0 bei π/6."
+        },
+        {
+          "id": "m10c04",
+          "title": "Auch vor Sonnenaufgang",
+          "format": "U",
+          "seconds": 300,
+          "field": "wave",
+          "brief": "Gib für 3sin(2x) alle Nullstellen und die x-Werte der Hoch- und Tiefpunkte an. Für ganze k gelten kπ/2, π/4+kπ und 3π/4+kπ."
+        },
+        {
+          "id": "m10c05",
+          "title": "Zwei Drehungen am Rad",
+          "format": "E",
+          "seconds": 230,
+          "field": "wave",
+          "brief": "Zwei Drehungen am Einheitskreis liefern die Additionstheoreme aus den Projektionen des Radius. Eine Vierteldrehung macht aus sin(x+π/2) den Kosinus."
+        },
+        {
+          "id": "m10c06",
+          "title": "Über die Schlucht",
+          "format": "E",
+          "seconds": 316,
+          "field": "trig",
+          "brief": "Die Höhe eines schiefen Dreiecks hat zwei Sinusdarstellungen. Daraus folgt der Sinussatz. Projektion und Pythagoras liefern den Kosinussatz auch bei stumpfem Winkel."
+        },
+        {
+          "id": "m10c07",
+          "title": "Peilung vom Westufer",
+          "format": "K",
+          "seconds": 330,
+          "field": "trig",
+          "brief": "Konstruiere ABC mit AB=8 m, AC=5 m und Winkel A=60°. Berechne BC und Winkel B. Es gelten 7 m und rund 38,2°. Begründe den spitzen Winkel mit BC>AC."
+        },
+        {
+          "id": "m10c08",
+          "title": "Der Pegel um drei",
+          "format": "T",
+          "seconds": 360,
+          "field": "wave",
+          "brief": "Passe digital eine Sinuskurve mit Periode 12 h, Werten von 1 bis 5 m und Hoch um 3 Uhr an. Ab Mitternacht passt 3+2sin(πt/6). Um 9 Uhr sind es 1 m."
+        },
+        {
+          "id": "m10c09",
+          "title": "Zwischen Hoch und Tief",
+          "format": "P",
+          "seconds": 180,
+          "field": "wave",
+          "brief": "Ein sinusförmiges Modell schwankt zwischen 8 und 16. Die kleinste Periode beträgt 12 Zeiteinheiten. Bestimme Mittellage, Amplitude und Kreisfrequenz.",
+          "solution": "Die Mittellage ist 12, die Amplitude 4 und die Kreisfrequenz 2π/12=π/6 pro Zeiteinheit. Die Phasenlage bleibt offen.",
+          "hint": "Halbiere die Summe und die Differenz der Extremwerte. Wie viel Bogenmaß gehört zu einer ganzen Periode?"
+        }
+      ],
+      "recall": {
+        "task": "Ein Riesenrad mit Radius 4 m dreht sich in 20 s einmal. Die Achse liegt 6 m hoch. Bei t=0 sitzt du ganz unten. Gib eine Höhenfunktion an und prüfe sie nach 5 s.",
+        "solution": "h(t)=6−4cos(πt/10) in Metern oder gleichwertig. Start bei 2 m, nach einer Vierteldrehung bei 6 m, höchste Stelle bei 10 m.",
+        "hint": "Ein Plus vor dem Kosinus setzt dich oben ab. Welchen Wert hat der Kosinus beim Start?"
+      }
+    },
+    {
+      "id": "10D",
+      "title": "Nullstellen mit Geschichte",
+      "requires": [
+        "9E",
+        "9H"
+      ],
+      "scope": "Polynome, Teilung durch Linearfaktoren, biquadratische Gleichungen, Vielfachheit und Endverhalten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10d01",
+          "title": "Im Kiesbett",
+          "format": "F",
+          "seconds": 72,
+          "field": "polynomial",
+          "brief": "Eine gezeichnete Bachsohle kreuzt die Wasserlinie, berührt sie und taucht erneut ein. Die Kamera bleibt bei den verschiedenen Arten des Kontakts stehen."
+        },
+        {
+          "id": "m10d02",
+          "title": "Ein Rest verrät die Nullstelle",
+          "format": "E",
+          "seconds": 254,
+          "field": "polynomial",
+          "brief": "Bei der Teilung eines Polynoms durch x−a bleibt f(a) übrig. Farbige Terme ordnen sich spaltenweise. Eine restlose Teilung macht den Faktor sichtbar."
+        },
+        {
+          "id": "m10d03",
+          "title": "Die verschwundene dritte Lösung",
+          "format": "U",
+          "seconds": 290,
+          "field": "polynomial",
+          "brief": "Teile x³−3x+2 durch x−1, zerlege weiter und notiere Vielfachheiten. Der Quotient ist x²+x−2. Die Nullstelle 1 ist doppelt, −2 einfach."
+        },
+        {
+          "id": "m10d04",
+          "title": "Berühren und durchqueren",
+          "format": "E",
+          "seconds": 196,
+          "field": "polynomial",
+          "brief": "Bei (x−a)² bleibt der Graph auf derselben Seite der x-Achse, bei (x−a)³ wechselt er sie. In der Ferne bestimmt der führende Term die Richtung beider Enden."
+        },
+        {
+          "id": "m10d05",
+          "title": "Zwei Wurzeln pro Treffer",
+          "format": "K",
+          "seconds": 270,
+          "field": "polynomial",
+          "brief": "Setze bei x⁴−13x²+36=0 die Variable z=x². Markiere die Lösungen erst auf der z-, dann auf der x-Achse. Aus 4 und 9 entstehen ±2 und ±3."
+        },
+        {
+          "id": "m10d06",
+          "title": "Ein Wechsel oder zwei?",
+          "format": "P",
+          "seconds": 150,
+          "field": "polynomial",
+          "brief": "Wo wechselt (x−1)²(x+2) das Vorzeichen?",
+          "solution": "Nur bei −2. Bei 1 ist der quadratische Faktor auf beiden Seiten positiv.",
+          "hint": "Welche Faktoren ändern beim Durchgang ihr Vorzeichen?"
+        },
+        {
+          "id": "m10d07",
+          "title": "Der Rand der Aue",
+          "format": "T",
+          "seconds": 355,
+          "field": "polynomial",
+          "brief": "Baue ein Polynom kleinsten Grades mit Leitkoeffizient 1. Bei −1 soll es die Achse berühren, bei 3 eine dreifache Nullstelle haben. Prüfe (x+1)²(x−3)³."
+        }
+      ],
+      "recall": {
+        "task": "Ein Tümpelrand folgt y=x³−4x²+ax. Bei x=3 trifft der Rand auf die Wasserlinie y=0. Bestimme a und alle weiteren Schnittstellen mit y=0.",
+        "solution": "27−36+3a=0 liefert a=3. Aus x(x−1)(x−3) folgen zusätzlich die Schnittstellen 0 und 1. Alle drei Nullstellen sind einfach.",
+        "hint": "Wer durch x teilt, verliert eine Stelle. Welcher Wert macht den ausgeklammerten Faktor selbst null?"
+      }
+    },
+    {
+      "id": "10E",
+      "title": "Zurück zum Ursprung",
+      "requires": [
+        "9C",
+        "9D",
+        "8E"
+      ],
+      "scope": "Potenz-, Wurzel- und gebrochen-rationale Funktionen, Symmetrie, Umkehrung und Asymptoten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10e01",
+          "title": "Falten im Eis",
+          "format": "S",
+          "seconds": 145,
+          "field": "isometry",
+          "brief": "Zeichne Linien in eine bereifte Scheibe. Spiegelungen an Achsen und an der Diagonalen sowie halbe Drehungen erzeugen frei kombinierbare Eisblumen."
+        },
+        {
+          "id": "m10e02",
+          "title": "Gerade und ungerade Potenzen",
+          "format": "E",
+          "seconds": 239,
+          "field": "function",
+          "brief": "Die Graphen von x², x³ und x⁶ durchlaufen dieselben Marken bei x=1. Bei x=−1 trennen sich die Formen. Gegenüberstellungen erklären f(−x)=±f(x)."
+        },
+        {
+          "id": "m10e03",
+          "title": "Ein fehlender Punkt oder ein Pol?",
+          "format": "D",
+          "seconds": 225,
+          "field": "rationalfn",
+          "brief": "Ordne die Definitionslücken zu. Bei 1/x liegt bei 0 ein Pol mit Vorzeichenwechsel, bei 1/x² einer ohne. Bei (x²−1)/(x−1) fehlt nur der Punkt (1,2)."
+        },
+        {
+          "id": "m10e04",
+          "title": "Was beim Spiegeln vertauscht wird",
+          "format": "E",
+          "seconds": 218,
+          "field": "inverse",
+          "brief": "Ein halber Parabelbogen spiegelt sich an y=x zum Wurzelgraphen. Definitions- und Wertemenge tauschen die Rollen. Horizontale Testlinien werden vertikal."
+        },
+        {
+          "id": "m10e05",
+          "title": "Die Marke wandert mit",
+          "format": "K",
+          "seconds": 295,
+          "field": "transform",
+          "brief": "Übertrage (1,f(1)) auf g(x)=−2f(x−1)+3 für x³, √x und 2ˣ. Setze drei Bildpunkte. Richtig sind (2,1), (2,1) und (2,−1). Die Wurzel beginnt bei x=1."
+        },
+        {
+          "id": "m10e06",
+          "title": "Zwei unsichtbare Linien",
+          "format": "U",
+          "seconds": 275,
+          "field": "rationalfn",
+          "brief": "Trage für 2+1/(x−3) beide Asymptoten ein und ergänze den Symmetriepunkt. Prüfe durch Einsetzen zweier Gegenpunkte. Erwartet sind x=3, y=2 und (3,2)."
+        },
+        {
+          "id": "m10e07",
+          "title": "Doppeltes Bild",
+          "format": "P",
+          "seconds": 135,
+          "field": "inverse",
+          "brief": "Warum besitzt x² auf ganz ℝ keine eindeutige Umkehrfunktion?",
+          "solution": "2 und −2 haben dasselbe Bild. Auf x ≥ 0 liefert die Quadratwurzel die Umkehrung.",
+          "hint": "Ziehe eine Waagerechte bei y=4."
+        },
+        {
+          "id": "m10e08",
+          "title": "Der andere Ast",
+          "format": "T",
+          "seconds": 310,
+          "field": "inverse",
+          "brief": "Bestimme die Umkehrung von f(x)=(x−2)²+1 auf x≤2. Erkläre die Wahl des Vorzeichens. Für y≥1 führt nur x=2−√(y−1) in den alten Bereich zurück."
+        }
+      ],
+      "recall": {
+        "task": "Eine Linse bildet die positive Gegenstandsweite x>2 auf die Bildweite y=2+4/(x−2) ab. Finde die Umkehrung und gib an, welche Bildweiten auftreten.",
+        "solution": "Aus (y−2)(x−2)=4 folgt x=2+4/(y−2) für y>2. Die Regel ist ihre eigene Umkehrung. Jeder Wert über 2 tritt auf, 2 selbst nie.",
+        "hint": "Nur y≠2 anzugeben lässt zu viel zu. Welches Vorzeichen hat 4/(x−2) für x>2?"
+      }
+    },
+    {
+      "id": "10F",
+      "title": "Grenzen des Wachstums",
+      "requires": [
+        "10A",
+        "9I"
+      ],
+      "scope": "Rekursion, Fixpunkt, beschränktes und logistisches Wachstum, Simulation, Stabilität erkunden",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10f01",
+          "title": "Bis zum Rand des Weihers",
+          "format": "F",
+          "seconds": 88,
+          "field": "growth",
+          "brief": "Das Wachstum eines schwimmenden Blätterteppichs beschleunigt sich und stockt. Neben dem grünen Bestand bleibt die lichte Fläche als eigene Größe sichtbar."
+        },
+        {
+          "id": "m10f02",
+          "title": "Wächst die Lücke mit?",
+          "format": "E",
+          "seconds": 257,
+          "field": "recurrence",
+          "brief": "Am Glas steht die Vermutung aus dem Titel. Pro Schritt füllt sich ein Viertel des freien Volumens. Bei Bₙ₊₁=Bₙ+0,25(K−Bₙ) bleiben nur 75 % der vorigen Lücke."
+        },
+        {
+          "id": "m10f03",
+          "title": "Treppen am Spiegel",
+          "format": "K",
+          "seconds": 305,
+          "field": "recurrence",
+          "brief": "Zeichne y=0,75x+5 und y=x. Gehe von (4,0) senkrecht zur ersten und waagerecht zur zweiten Geraden. Markiere 8, 11, 13,25 und den Fixpunkt (20,20)."
+        },
+        {
+          "id": "m10f04",
+          "title": "Der falsche Ruhepunkt",
+          "format": "D",
+          "seconds": 225,
+          "field": "recurrence",
+          "brief": "Teste die Regel xₙ₊₁=2xₙ−10 mit den Starts 9, 10 und 11. Begründe die Instabilität. Nur 10 bleibt fest, jeder Abstand zu 10 verdoppelt sich."
+        },
+        {
+          "id": "m10f05",
+          "title": "Warum die Mitte am schnellsten wächst",
+          "format": "E",
+          "seconds": 228,
+          "field": "growth",
+          "brief": "Für eine bedeckte Fläche B zwischen 0 und K misst B(1−B/K) das Zusammenspiel aus Bestand und freiem Anteil. Die Parabel hat ihr Maximum bei K/2."
+        },
+        {
+          "id": "m10f06",
+          "title": "Die Kammer am Quellhaus",
+          "format": "P",
+          "seconds": 175,
+          "field": "recurrence",
+          "brief": "Ein Speicher mit 0 l behält pro Tag die Hälfte, dann kommen 6 l dazu. Welchem Stand nähert er sich?",
+          "solution": "12 l. Die Lücke zu 12 halbiert sich täglich. Die Fixpunktgleichung allein beweist die Annäherung noch nicht.",
+          "hint": "Berechne die ersten vier Füllstände. Wie verändert sich der Abstand zu einem Stand, der am nächsten Tag gleich bliebe?"
+        },
+        {
+          "id": "m10f07",
+          "title": "Zwei Teiche, derselbe erste Tag",
+          "format": "T",
+          "seconds": 440,
+          "field": "growth",
+          "brief": "Starte mit B=20 und K=100. Vergleiche Zuwächse 0,1(K−B) und 0,5B(1−B/K) im Tabellenblatt. Nach einem Tag liegen beide bei 28, danach bei 35,2 bzw. 38,08."
+        }
+      ],
+      "recall": {
+        "task": "Eine Tasse mit 82 °C steht im Raum bei 22 °C. Je Minute verschwindet ein Drittel des Temperaturunterschieds. Gib die Rekursion und den Wert nach zwei Minuten an.",
+        "solution": "Tₙ₊₁=22+(2/3)(Tₙ−22). Der Überschuss sinkt von 60 auf 40 und dann auf 80/3 Grad. Nach zwei Minuten sind es 48⅔ °C.",
+        "hint": "Wenn die ganze Temperatur mit 2/3 multipliziert wird, kühlt sogar eine Tasse mit 22 °C weiter ab. Prüfe genau diesen Startwert."
+      }
+    },
+    {
+      "id": "10G",
+      "title": "Unter welchen Bedingungen?",
+      "requires": [
+        "8I",
+        "8J"
+      ],
+      "scope": "Vierfeldertafel, bedingte Wahrscheinlichkeit, Unabhängigkeit, Perspektivwechsel und Bayes",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10g01",
+          "title": "Nur die Tage mit Wind",
+          "format": "F",
+          "seconds": 65,
+          "field": "conditional",
+          "brief": "Ein Wetterkalender aus Blättern dreht sich im Wind. Erst bleiben nur Regentage sichtbar, dann nur Windtage. Tage mit Regen und Wind leuchten in beiden Auswahlen."
+        },
+        {
+          "id": "m10g02",
+          "title": "Die kleine Welt im Nenner",
+          "format": "E",
+          "seconds": 229,
+          "field": "conditional",
+          "brief": "Eine Vierfeldertafel entsteht aus den Wetterblättern. Mit jeder Bedingung schrumpft die Bezugsmenge auf eine Zeile oder Spalte. Die Schnittmenge bleibt gleich."
+        },
+        {
+          "id": "m10g03",
+          "title": "Moos am Bach",
+          "format": "K",
+          "seconds": 320,
+          "field": "independent",
+          "brief": "Von 60 Bäumen stehen 20 am Bach, 15 tragen Moos, 10 beides. Fülle die Tafel. Am Bach mit und ohne Moos 10 und 10, sonst 5 und 35. Prüfe Abhängigkeit mit 10/20≠15/60."
+        },
+        {
+          "id": "m10g04",
+          "title": "Den Baum rückwärts lesen",
+          "format": "E",
+          "seconds": 238,
+          "field": "bayes",
+          "brief": "Zwei Bäume ordnen Ereignisse um. Das Pfadprodukt für die Schnittmenge bleibt gleich. Division durch die positive Chance der neuen Bedingung ergibt Bayes."
+        },
+        {
+          "id": "m10g05",
+          "title": "Zufällig oder unabhängig?",
+          "format": "U",
+          "seconds": 240,
+          "field": "independent",
+          "brief": "Bei zwei fairen unabhängigen Würfeln sei A „erster Würfel zeigt 6“ und B „Summe 7“. Prüfe auf Unabhängigkeit. P(A∩B)=1/36=P(A)·P(B)."
+        },
+        {
+          "id": "m10g06",
+          "title": "Das Wetterbuch",
+          "format": "P",
+          "seconds": 175,
+          "field": "conditional",
+          "brief": "Von 100 Tagen sind 20 nass. An 15 nassen und 10 trockenen Tagen ist es windig. Wie groß ist der Anteil nasser Tage unter den windigen?",
+          "solution": "15 von 25, also 60 %. Umgekehrt sind 75 % der nassen Tage windig. Ohne Bedingung sind 20 % nass.",
+          "hint": "Decke alle windstillen Tage ab."
+        },
+        {
+          "id": "m10g07",
+          "title": "Das Rufen der Eule",
+          "format": "T",
+          "seconds": 370,
+          "field": "bayes",
+          "brief": "Die Eule ruft in 10 % der Nächte. Ein Sensor erkennt 90 % davon und meldet in 5 % der stillen Nächte Alarm. Anteil echter Alarme? 90 von 135 im Modell für 1 000 Nächte."
+        }
+      ],
+      "recall": {
+        "task": "Von 40 Nistkästen hängen 12 im Schatten. Insgesamt sind 30 belegt, davon 9 im Schatten. Spricht die Tabelle für Unabhängigkeit von Schatten und Belegung?",
+        "solution": "Ja, in dieser Tabelle sind die Merkmale unabhängig. Bei zufälliger Wahl eines Kastens sind 9/12 der Schattenkästen belegt, insgesamt 30/40. Beides ergibt 3/4.",
+        "hint": "9/30 beantwortet die umgekehrte Frage. Welche Kästen bilden die Grundmenge für die Belegung im Schatten?"
+      }
+    },
+    {
+      "id": "10H",
+      "title": "Der mittlere Ertrag",
+      "requires": [
+        "9J",
+        "8J",
+        "8F"
+      ],
+      "scope": "Diskrete Zufallsgröße, Verteilung, Erwartungswert, Varianz und Standardabweichung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10h01",
+          "title": "Die Erntewaage",
+          "format": "S",
+          "seconds": 130,
+          "field": "moments",
+          "brief": "Verteile kleine hölzerne Früchte auf beschrifteten Schalen. Die Auflage der Waage gleitet unter ihren Schwerpunkt. Die Formen lassen sich frei austauschen."
+        },
+        {
+          "id": "m10h02",
+          "title": "Eine Zahl für jedes Ergebnis",
+          "format": "E",
+          "seconds": 248,
+          "field": "random",
+          "brief": "Zwei Samen liefern vier mögliche Keimmuster. Die Zufallsgröße zählt Keimlinge. Zwei Muster landen im selben Balken. Dessen Höhe addiert die Einzelwahrscheinlichkeiten."
+        },
+        {
+          "id": "m10h03",
+          "title": "Zwei Plätze im Topf",
+          "format": "U",
+          "seconds": 225,
+          "field": "random",
+          "brief": "Zwei Samen keimen unabhängig mit je 80 % Chance. Trage die Verteilung von X ein und bestimme P(X≥1). Für 0, 1, 2 gelten 4 %, 32 %, 64 %, zusammen ab 1 also 96 %."
+        },
+        {
+          "id": "m10h04",
+          "title": "Abstand vom Gleichgewicht",
+          "format": "E",
+          "seconds": 237,
+          "field": "moments",
+          "brief": "An der Erntewaage entsteht μ=Σx·P(X=x). Die gewichteten quadratischen Abstände ergeben die Varianz. Die Wurzel führt zur ursprünglichen Einheit zurück."
+        },
+        {
+          "id": "m10h05",
+          "title": "Gewichte auf dem Ast",
+          "format": "K",
+          "seconds": 320,
+          "field": "moments",
+          "brief": "Lege für 0, 1, 2 Früchte Gewichte von 10 %, 30 %, 60 % an. Gib die drei Kennzahlen ein. μ=1,5, Varianz 0,45 und Standardabweichung rund 0,671."
+        },
+        {
+          "id": "m10h06",
+          "title": "Zwei Sorten für die Obstwiese",
+          "format": "T",
+          "seconds": 355,
+          "field": "moments",
+          "brief": "Baue zwei Verteilungen auf 0, 1, 2 mit Mittel 1. Zeige, welche stärker streut. Jede Verteilung braucht nichtnegative Gewichte mit Summe 1. Belege verschiedene Varianzen."
+        },
+        {
+          "id": "m10h07",
+          "title": "Eine Ernte, die nie eintritt",
+          "format": "P",
+          "seconds": 155,
+          "field": "moments",
+          "brief": "Eine Pflanze trägt mit gleicher Chance 0 oder 4 Früchte. Bestimme Erwartungswert, Varianz und Standardabweichung.",
+          "solution": "Erwartungswert 2, Varianz 4, Standardabweichung 2. Der Mittelwert von zwei Früchten kommt bei keiner Einzelpflanze vor.",
+          "hint": "Markiere die Abstände der beiden Werte von der Mitte."
+        }
+      ],
+      "recall": {
+        "task": "Ein Rad mit vier gleich großen, gleich wahrscheinlichen Feldern zeigt 1, 1, 3 und 3. Berechne Erwartungswert und Standardabweichung der angezeigten Zahl.",
+        "solution": "Die Zahlen 1 und 3 haben je Wahrscheinlichkeit 1/2. Ihr Mittel ist 2. Beide quadrierten Abstände sind 1. Varianz und Standardabweichung betragen 1.",
+        "hint": "Wer 2 als Streuung nennt, hat womöglich die Spannweite benutzt. Wie weit liegt jeder Wert vom Mittel entfernt?"
+      }
+    },
+    {
+      "id": "10I",
+      "title": "Was belegt die Messung?",
+      "requires": [
+        "10G",
+        "10H"
+      ],
+      "scope": "Stichproben, Wiederholung, Korrelation und Kausalität, Streudiagramm und Modellfehler",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10i01",
+          "title": "Was der Wegrand zeigt",
+          "format": "F",
+          "seconds": 73,
+          "field": "sample",
+          "brief": "Ein schmaler Bildstreifen folgt den Blüten am hellen Weg. Die Kamera steigt über die Wiese. Der dunkle Hang, der in der Zählung fehlte, füllt das halbe Bild."
+        },
+        {
+          "id": "m10i02",
+          "title": "Vier Fenster ins Gras",
+          "format": "K",
+          "seconds": 305,
+          "field": "sample",
+          "brief": "Vergleiche gleich große Randfelder mit 8, 9 Blüten und Innenfelder mit 2, 1. Gib die Mittel nur am Rand und über alle vier an. Erkläre 8,5 gegenüber 5 durch Auswahl."
+        },
+        {
+          "id": "m10i03",
+          "title": "Was zwei Größen verbindet",
+          "format": "E",
+          "seconds": 247,
+          "field": "correlation",
+          "brief": "Aus gepaarten Messwerten entsteht ein Streudiagramm. Ein gemeinsamer Einfluss verschiebt beide Größen. Dieselben Punkte lassen mehrere Erklärungen für den Trend zu."
+        },
+        {
+          "id": "m10i04",
+          "title": "Was eine Gerade übersieht",
+          "format": "D",
+          "seconds": 240,
+          "field": "correlation",
+          "brief": "Setze die Punkte (1,1), (2,3), (3,3), (4,5). Prüfe y=x an den Daten. Die Abweichungen Messwert minus Modell sind 0, 1, 0, 1. Das Modell unterschätzt zweimal."
+        },
+        {
+          "id": "m10i05",
+          "title": "Bienen im Sonnenlicht",
+          "format": "P",
+          "seconds": 165,
+          "field": "correlation",
+          "brief": "An sonnigen Tagen sind mehr Bienen und mehr Blüten zu sehen. Beweisen diese Daten einen Effekt der Bienen auf die Blütenzahl?",
+          "solution": "Nein. Licht und Jahreszeit können beides beeinflussen. Vergleiche ähnliche Flächen mit kontrolliertem Zugang.",
+          "hint": "Welche Größe könnte auf beide Beobachtungen wirken?"
+        },
+        {
+          "id": "m10i06",
+          "title": "Der Versuch im nächsten Sommer",
+          "format": "T",
+          "seconds": 450,
+          "field": "sample",
+          "brief": "Plane einen Bestäubungsversuch. Gefordert sind zufällige Zuteilung des Zugangs, vergleichbare Kontrollkäfige, Wiederholungen und Fruchtansatz je Blüte als Zielgröße."
+        }
+      ],
+      "recall": {
+        "task": "Eine Station meldet an drei Tagen 4, 7 und 9 mm Regen, der Vergleichsmesser 5, 8 und 10 mm. Gib eine Korrekturregel an. Belegen die drei Paare einen dauerhaft festen Fehler?",
+        "solution": "Zu jedem Stationswert 1 mm addieren passt hier exakt. Dauerhafte Gültigkeit ist offen. Zur Prüfung braucht es neue Vergleichsmessungen, etwa bei stärkerem Regen.",
+        "hint": "Eine exakte Anpassung ist noch keine Vorhersageprüfung. Welche Messung lag beim Aufstellen der Regel noch nicht vor?"
+      }
+    },
+    {
+      "id": "10J",
+      "title": "Vom Muster zum Satz",
+      "requires": [
+        "9I",
+        "8B"
+      ],
+      "scope": "Quantoren, vollständige Induktion, Summen, Widerspruch und Gegenbeispiel",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10j01",
+          "title": "Steine im Abendlicht",
+          "format": "F",
+          "seconds": 63,
+          "field": "proof",
+          "brief": "Ein Mosaik wächst um L-förmige Ränder. Jede neue Lage enthält zwei Steine mehr. Die Ansicht von oben zeigt, wie die ersten ungeraden Zahlen Quadrate füllen."
+        },
+        {
+          "id": "m10j02",
+          "title": "Alle, manche, keiner",
+          "format": "E",
+          "seconds": 200,
+          "field": "logic",
+          "brief": "Farbige Punkte auf der Zahlengeraden machen den Unterschied zwischen „für alle“ und „es gibt“ sichtbar. Beim Verneinen wechselt der Quantor."
+        },
+        {
+          "id": "m10j03",
+          "title": "Eine Primzahl zu viel",
+          "format": "D",
+          "seconds": 185,
+          "field": "refute",
+          "brief": "Prüfe die Vermutung, n²+n+11 sei für alle natürlichen n prim. Gib einen Gegenwert mit echter Zerlegung ein. Bei n=10 entsteht 121=11·11."
+        },
+        {
+          "id": "m10j04",
+          "title": "Der größte Stein",
+          "format": "B",
+          "seconds": 285,
+          "field": "proof",
+          "brief": "Widerlege durch Widerspruch, dass es eine größte gerade ganze Zahl gibt. Aus der angenommenen größten Zahl m entsteht mit m+2 eine größere gerade Zahl."
+        },
+        {
+          "id": "m10j05",
+          "title": "Die Brücke zum nächsten Fall",
+          "format": "E",
+          "seconds": 275,
+          "field": "induct",
+          "brief": "Am Beispiel 1+…+n=n(n+1)/2 zeigt eine Treppe den Anfang bei 1. Die Annahme für n und die neue Reihe n+1 ergeben gemeinsam die Formel für n+1."
+        },
+        {
+          "id": "m10j06",
+          "title": "Ein Rest bleibt immer",
+          "format": "T",
+          "seconds": 430,
+          "field": "induct",
+          "brief": "Beweise durch Induktion für alle ganzen n≥1 die Teilbarkeit von 4ⁿ−1 durch 3. Prüfe den Start 3 und begründe mit der Annahme für n beide Summanden in 4(4ⁿ−1)+3."
+        },
+        {
+          "id": "m10j07",
+          "title": "Ein Rand aus ungeraden Zahlen",
+          "format": "P",
+          "seconds": 240,
+          "field": "induct",
+          "brief": "Beweise 1+3+…+(2n−1)=n² für positive ganze n.",
+          "solution": "Für n=1 stimmt es. Angenommen, die Summe bis 2n−1 ist n². Dann kommt 2n+1 hinzu. Das ergibt (n+1)². So gilt die Aussage im nächsten Fall.",
+          "hint": "Welche Randsteine braucht die nächste Quadratfläche?"
+        }
+      ],
+      "recall": {
+        "task": "Eine Tanne wird ab Jahr 1 mit n²+n Zapfen im Jahr n modelliert. Beweise ohne Auflisten, dass die Zahl der Zapfen pro Jahr immer gerade ist.",
+        "solution": "n²+n=n(n+1). Von zwei aufeinanderfolgenden ganzen Zahlen ist stets genau eine gerade. Das Produkt ist daher für jedes natürliche n gerade.",
+        "hint": "Zehn geprüfte Jahre schließen einen späteren Gegenfall nicht aus. Klammere n aus und untersuche die beiden Faktoren."
+      }
+    },
+    {
+      "id": "10K",
+      "title": "Eine Steigung, viele Größen",
+      "requires": [
+        "10D",
+        "8C",
+        "9B"
+      ],
+      "scope": "Mittlere Raten, Sekanten, stückweise Modelle, erste lokale Näherung, Einheiten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m10k01",
+          "title": "Eine Feder auf dem Bach",
+          "format": "S",
+          "seconds": 135,
+          "field": "rate",
+          "brief": "Lass eine Feder in einer schmalen Rinne treiben. Verändere den Strom mit einer Handbewegung. Auf einem Streifen bleiben ihre Orte in gleichen Zeitabständen sichtbar."
+        },
+        {
+          "id": "m10k02",
+          "title": "Zwischen zwei Markierungen",
+          "format": "E",
+          "seconds": 220,
+          "field": "rate",
+          "brief": "Aus zwei Ortsmarken entsteht eine Sekante im Zeit-Ort-Diagramm. Die Waagerechte zählt Sekunden, die Senkrechte Meter. Der Quotient hat die Einheit m/s."
+        },
+        {
+          "id": "m10k03",
+          "title": "Anhalten am Steg",
+          "format": "K",
+          "seconds": 260,
+          "field": "rate",
+          "brief": "Verbinde (0,0), (3,6), (5,6), (8,0) geradlinig, Zeit in s, Ort in m. Trage die Geschwindigkeiten ein. Die Abschnitte liefern 2, 0 und −2 m/s."
+        },
+        {
+          "id": "m10k04",
+          "title": "Wieder am Start",
+          "format": "D",
+          "seconds": 200,
+          "field": "rate",
+          "brief": "Eine Fahrt führt in 8 s sechs Meter hinaus und zurück. Vergleiche Ortsänderung pro Zeit und mittleres Tempo. Erwartet sind 0 m/s und 1,5 m/s."
+        },
+        {
+          "id": "m10k05",
+          "title": "Ein Fenster wird schmaler",
+          "format": "E",
+          "seconds": 201,
+          "field": "rate",
+          "brief": "Auf s(t)=2t² bleibt t=1 fest. Ein zweiter Messpunkt wandert von t=1+h heran. Für h≠0 ist die Sekantensteigung 4+2h. Die Gerade mit Steigung 4 nähert die Kurve lokal an."
+        },
+        {
+          "id": "m10k06",
+          "title": "Die kürzere Messung",
+          "format": "P",
+          "seconds": 160,
+          "field": "rate",
+          "brief": "Der Weg ist s(t)=t² in Metern, t in Sekunden. Wie groß ist die mittlere Geschwindigkeit von 2 bis 3 s und von 2 bis 2,1 s?",
+          "solution": "5 m/s und 4,1 m/s. Zwei Mittelwerte allein beweisen keine Momentangeschwindigkeit.",
+          "hint": "Teile den Wegzuwachs jeweils durch die tatsächliche Dauer."
+        },
+        {
+          "id": "m10k07",
+          "title": "Zwei Seiten eines Knicks",
+          "format": "T",
+          "seconds": 325,
+          "field": "rate",
+          "brief": "Ein Pegel fällt vor Minute 2 mit 1 cm/min und steigt danach mit 3 cm/min. Begründe, warum kürzere Messungen dort keine gemeinsame Steigung liefern. Links −1, rechts 3."
+        }
+      ],
+      "recall": {
+        "task": "Eine Seilbahn steigt in 4 min um 120 m, hält 2 min und steigt in weiteren 4 min um 80 m. Welche mittlere Höhenänderung je Minute ergibt sich mit und ohne Halt?",
+        "solution": "Die Höhe nimmt um 200 m zu. Mit Halt ergeben 200/10 genau 20 m/min, bei reiner Fahrt ergeben 200/8 genau 25 m/min.",
+        "hint": "Das Mittel der beiden Fahrtraten übersieht die Pause. Zähle für den gesamten Zeitraum auch Minuten ohne Höhengewinn."
+      }
+    },
+    {
+      "id": "10L",
+      "title": "Jahresblick · Modellwahl",
+      "requires": [
+        "10F",
+        "10I",
+        "9L",
+        "10K"
+      ],
+      "scope": "Mehrere passende Modelle entwerfen, mit einer verdeckten Messung prüfen und revidieren",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m10l01",
+          "title": "Ein Sommer im Glas",
+          "format": "F",
+          "seconds": 93,
+          "field": "model",
+          "brief": "Der Farn aus 10A steht am Fenster. Durch das Glas liegen Messpunkte über den Blättern. Drei Kurven verbinden die ersten beiden Punkte und laufen danach auseinander."
+        },
+        {
+          "id": "m10l02",
+          "title": "Die letzte Zahl bleibt verdeckt",
+          "format": "E",
+          "seconds": 222,
+          "field": "model",
+          "brief": "Zwei positive Werte im Abstand eines Tages legen im linearen Modell den Zuwachs, im Modell a·qᵗ den Faktor fest. Anpassung und Vorhersage gehen dem Vergleich voraus."
+        },
+        {
+          "id": "m10l03",
+          "title": "Drei Deckel auf dem Tisch",
+          "format": "K",
+          "seconds": 320,
+          "field": "model",
+          "brief": "An Tag 0 und 1 misst die Fläche 8 und 12 cm². Hinterlege zwei Prognosen für Tag 2, bevor sich der Deckel hebt. Linear sind es 16, exponentiell 18 cm²."
+        },
+        {
+          "id": "m10l04",
+          "title": "Der dritte Blick",
+          "format": "D",
+          "seconds": 255,
+          "field": "model",
+          "brief": "Tag 2 zeigt 15±0,2 cm². Prüfe die exakten Prognosen 16 und 18. Beide liegen außerhalb des Intervalls. Bei exakten Startwerten sinkt der Zuwachs von 4 auf 3±0,2 cm²."
+        },
+        {
+          "id": "m10l05",
+          "title": "Wie geht es morgen weiter?",
+          "format": "P",
+          "seconds": 155,
+          "field": "model",
+          "brief": "Eine Kultur misst erst 10, dann 20 Einheiten. Was sagen zwei verschiedene Modelle für die nächste Messung im gleichen Zeitabstand voraus?",
+          "solution": "Bei konstantem Zuwachs wären es 30, bei Verdopplung 40. Ein dritter Wert kann ein Modell ausschließen. Er beweist noch kein Wachstumsgesetz.",
+          "hint": "Welche Zahl addierst du beim ersten Schritt? Mit welchem Faktor multiplizierst du stattdessen?"
+        },
+        {
+          "id": "m10l06",
+          "title": "Ein neues Modell für den Farn",
+          "format": "T",
+          "seconds": 540,
+          "field": "model",
+          "brief": "Nutze 8, 12, 15 cm² als exakt. Finde den festen Anteil der Restfläche und plane die Kontrolle an Tag 3. Grenze 24 cm², Anteil 1/4, Prognose 17,25 cm² vor der Messung."
+        }
+      ],
+      "recall": {
+        "task": "Ein Stück Holz wiegt an Tag 0 und 1 noch 80 und 60 g. Vergleiche linearen und exponentiellen Masseverlust für Tag 2. Wie bewertest du eine Messung von 45 g?",
+        "solution": "Linear fallen 20 g je Tag weg, also 40 g. Exponentiell bleibt jeweils 3/4, also 45 g. Die Messung passt zum zweiten Modell, beweist es aber nicht für alle Tage.",
+        "hint": "Wer 45 g für beide Modelle erhält, verwechselt feste Differenz und festen Faktor. Wie viel Gramm gingen jeweils am ersten und zweiten Tag verloren?"
+      }
+    }
+  ]
+}

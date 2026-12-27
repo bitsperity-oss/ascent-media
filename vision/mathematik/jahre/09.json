@@ -1,0 +1,983 @@
+{
+  "grade": 9,
+  "question": "Warum taucht das Quadrat wieder auf?",
+  "intro": "Seil, Baum, Gefäß und Parabel verlangen verschiedene Deutungen des Quadrats. Eine Länge im Quadrat wird zur Fläche, eine Differenz zum Abstand und eine Produktform zur Aussage über Nullstellen.",
+  "entry": "Zerlege (a+b)² und erkläre den Mischterm. Was folgt aus einer verdoppelten Seitenlänge für die Fläche? Bei Bedarf 8B und 8K.",
+  "proof": "Leite Pythagoras einmal aus vier kongruenten Dreiecken im Quadrat, ein zweites Mal aus ähnlichen Teildreiecken her.",
+  "zoom": "Jetzt lässt sich die falsche Kerbe erklären. Bei ähnlichen Körpern sind Längenfaktor, Flächenfaktor und Volumenfaktor verschiedene Potenzen derselben Zahl. Ein Querschnitt wird in Klasse 12 zum Werkzeug für beliebige Gefäße.",
+  "topics": [
+    {
+      "id": "9A",
+      "title": "Das gespannte Seil",
+      "requires": [
+        "8F",
+        "8H"
+      ],
+      "scope": "Pythagoras und Umkehrung, Höhen- und Kathetensatz, zwei Beweise, Abstand",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09a01",
+          "title": "Das Seil hebt ab",
+          "format": "F",
+          "seconds": 60,
+          "field": "pyth",
+          "brief": "Zwischen gleich hohen Pfählen hebt sich die Seilmitte. Die Kamera geht in die Seitenansicht. Eine senkrechte Linie zerlegt die gespannte Figur in zwei rechte Dreiecke."
+        },
+        {
+          "id": "m09a02",
+          "title": "Vier Dreiecke im Rahmen",
+          "format": "E",
+          "seconds": 210,
+          "field": "pyth",
+          "brief": "Vier gleiche rechtwinklige Dreiecke rücken in einem quadratischen Rahmen um. Die freie Fläche bleibt gleich und zeigt einmal c², dann a² und b²."
+        },
+        {
+          "id": "m09a03",
+          "title": "Der zweite Beweis",
+          "format": "B",
+          "seconds": 240,
+          "field": "pyth",
+          "brief": "Fälle die Höhe auf die Hypotenuse c. Ordne den Katheten a und b ihre Projektionen p und q zu. Leite per Ähnlichkeit a²=cp und b²=cq her. Addiere und nutze p+q=c."
+        },
+        {
+          "id": "m09a04",
+          "title": "Der Fußpunkt",
+          "format": "E",
+          "seconds": 170,
+          "field": "pyth",
+          "brief": "Die beiden ähnlichen Teildreiecke drehen sich in gleiche Lage. Die entsprechenden Seiten liefern p/h=h/q, also h²=pq. Die Projektionen behalten ihre Farben."
+        },
+        {
+          "id": "m09a05",
+          "title": "Ein rechter Zaunwinkel",
+          "format": "K",
+          "seconds": 180,
+          "field": "pyth",
+          "brief": "Spanne ein 5-12-13-Dreieck. Prüfe den rechten Winkel über 25+144=169. Berechne dann reihum jede verdeckte Seite aus den beiden anderen."
+        },
+        {
+          "id": "m09a06",
+          "title": "Quer über den Bach",
+          "format": "U",
+          "seconds": 185,
+          "field": "pyth",
+          "brief": "Zwei Punkte A(−2,1) und B(4,9) liegen im Meterraster. Zeichne die Hilfslinien und berechne die Luftlinie. Die Katheten 6 und 8 ergeben 10 m."
+        },
+        {
+          "id": "m09a07",
+          "title": "Wenn zehn Meter nicht reichen",
+          "format": "P",
+          "seconds": 150,
+          "field": "pyth",
+          "brief": "Ein undehnbares Seil von 10,2 m hängt zwischen gleich hohen Befestigungen im Abstand 10 m. Wie weit lässt sich die Mitte über die Enden heben?",
+          "solution": "Beim Straffziehen entstehen zwei rechtwinklige Dreiecke. Die Höhe beträgt √(5,1²−5²) m = √1,01 m, rund 1,005 m.",
+          "hint": "Halbiere zuerst beide Längen, nicht ihre Quadrate."
+        },
+        {
+          "id": "m09a08",
+          "title": "Die Höhe aus dem Schattenriss",
+          "format": "T",
+          "seconds": 270,
+          "field": "pyth",
+          "brief": "Ein Lot vom rechten Winkel teilt die Hypotenuse in 4 und 9 cm. Rekonstruiere Höhe und Katheten. Erwartet sind 6 cm, 2√13 cm und 3√13 cm."
+        }
+      ],
+      "recall": {
+        "task": "Eine rechteckige Türöffnung ist 90 cm breit und 120 cm hoch. Passt eine 151 cm lange, beliebig dünne Stange vollständig in die Ebene der Öffnung? Begründe die Grenze.",
+        "solution": "Nein. Die längste Strecke im Rechteck ist die Diagonale. Sie misst √(90²+120²) cm = 150 cm. Die Stange ist 1 cm zu lang.",
+        "hint": "Du hast ein Ende nach vorn gekippt. Beide Enden müssen in der Ebene bleiben. Welche zwei Punkte liegen dort am weitesten auseinander?"
+      }
+    },
+    {
+      "id": "9B",
+      "title": "Ein Hang, drei Verhältnisse",
+      "requires": [
+        "9A"
+      ],
+      "scope": "Sinus, Kosinus, Tangens, Umkehrung am rechtwinkligen Dreieck, Identitäten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09b01",
+          "title": "Gratlinien",
+          "format": "S",
+          "seconds": 135,
+          "field": "trig",
+          "brief": "Ziehe einen Pfad durch die Böschung. Kleine rechtwinklige Dreiecke legen sich an jede gerade Passage. Beim Zoomen bleibt ihr Neigungswinkel erhalten."
+        },
+        {
+          "id": "m09b02",
+          "title": "Ein Winkel, drei Brüche",
+          "format": "E",
+          "seconds": 195,
+          "field": "trig",
+          "brief": "Ähnliche Dreiecke wachsen den Hang hinauf. Gegenkathete, Ankathete und Hypotenuse bleiben farblich unterscheidbar. Aus drei Quotienten entstehen sin, cos und tan."
+        },
+        {
+          "id": "m09b03",
+          "title": "Blick vom anderen Ende",
+          "format": "K",
+          "seconds": 160,
+          "field": "trig",
+          "brief": "Drehe im 3-4-5-Dreieck den Blick von einem spitzen Winkel zum anderen. Beschrifte beide Katheten neu. Sinus und Kosinus tauschen 3/5 und 4/5."
+        },
+        {
+          "id": "m09b04",
+          "title": "Was immer eins ergibt",
+          "format": "B",
+          "seconds": 240,
+          "field": "trig",
+          "brief": "Teile a²+b²=c² durch c² und leite sin²α+cos²α=1 ab. Zeige am selben Dreieck tan α=sin α/cos α und sin(90°−α)=cos α."
+        },
+        {
+          "id": "m09b05",
+          "title": "Die Neigung zurückholen",
+          "format": "E",
+          "seconds": 150,
+          "field": "trig",
+          "brief": "Eine Rampe steigt 2 m bei 5 m horizontalem Lauf. Die Skala im Gradmodus zeigt, wie die Umkehrfunktion des Tangens aus 0,4 etwa 21,8° macht."
+        },
+        {
+          "id": "m09b06",
+          "title": "Die Rampe am Steg",
+          "format": "P",
+          "seconds": 90,
+          "field": "trig",
+          "brief": "Eine Rampe steigt 3 m auf 4 m waagerechte Strecke. Ist der Sinus des Steigungswinkels 3/4?",
+          "solution": "Nein. Die Rampe ist 5 m lang. Sinus 3/5, Tangens 3/4.",
+          "hint": "Zeige die Seite gegenüber dem rechten Winkel."
+        },
+        {
+          "id": "m09b07",
+          "title": "Ein schmaler Bergpfad",
+          "format": "T",
+          "seconds": 240,
+          "field": "trig",
+          "brief": "Ein gerader Weg misst 18 m bei 12° Steigung. Berechne Höhengewinn und horizontale Strecke. Aus etwa 3,74 m und 17,61 m muss sich 12° zurückgewinnen lassen."
+        }
+      ],
+      "recall": {
+        "task": "Ein straffes Seil führt 12 m vom Mastkopf zum Boden. Mit dem senkrechten Mast bildet es 30°. Wie weit vom Mastfuß entfernt ist es am ebenen Boden befestigt?",
+        "solution": "6 m. Die gesuchte waagerechte Strecke liegt dem 30°-Winkel gegenüber. Bei straffem Seil gilt d/12=sin 30°=1/2.",
+        "hint": "Du hast den Winkel am Boden eingezeichnet. Markiere die 30° oben und suche die Seite gegenüber."
+      }
+    },
+    {
+      "id": "9C",
+      "title": "Vom Staubkorn zum Berg",
+      "requires": [
+        "8F",
+        "8E"
+      ],
+      "scope": "Zehnerpotenzen, Normdarstellung, n-te Wurzeln, Potenzgesetze für ganzzahlige und rationale Exponenten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09c01",
+          "title": "Vom Grat bis zum Pollen",
+          "format": "F",
+          "seconds": 65,
+          "field": "scale",
+          "brief": "Jeder Schnitt verkleinert die sichtbare Breite um den Faktor zehn. Ein fester Maßstabsbalken verbindet Bergwand, Blattrippe und Pollenkorn."
+        },
+        {
+          "id": "m09c02",
+          "title": "Die wandernde Ziffer",
+          "format": "E",
+          "seconds": 170,
+          "field": "power",
+          "brief": "Die Zahl 0,000073 m wandert durch die Stellenwerttafel zu 7,3 · 10⁻⁵ m. Beim Wechsel zu Millimetern wächst der Exponent um drei, die Länge bleibt gleich."
+        },
+        {
+          "id": "m09c03",
+          "title": "Zwei Maßstäbe",
+          "format": "U",
+          "seconds": 130,
+          "field": "power",
+          "brief": "Schreibe 0,000042 m und 84 000 000 m in Normdarstellung und wechsle zu mm. Die Faktoren 4,2 und 8,4 bleiben. Die Exponenten steigen von −5 auf −2 und von 7 auf 10."
+        },
+        {
+          "id": "m09c04",
+          "title": "Unterhalb der Null",
+          "format": "E",
+          "seconds": 205,
+          "field": "power",
+          "brief": "Die Leiter der Potenzen einer positiven Zahl a geht bei jedem Schritt abwärts durch Division durch a weiter. Sie führt über a⁰=1 zum Kehrwert."
+        },
+        {
+          "id": "m09c05",
+          "title": "Drei Wege zum Exponenten",
+          "format": "E",
+          "seconds": 140,
+          "field": "power",
+          "brief": "Bei positiver Basis zählen Faktoren die Schritte. Das Produkt addiert, der Quotient subtrahiert Exponenten. Verschachtelte Potenzen vervielfachen die Schrittzahl."
+        },
+        {
+          "id": "m09c06",
+          "title": "Wurzeln als Schritte",
+          "format": "B",
+          "seconds": 225,
+          "field": "power",
+          "brief": "Für a>0, ganze m und ganze n≥1 sollen die Potenzgesetze bleiben. Begründe, warum (a^(1/n))ⁿ=a gilt und a^(m/n) die positive n-te Wurzel von aᵐ sein muss."
+        },
+        {
+          "id": "m09c07",
+          "title": "Drei Gesetze an einem Ast",
+          "format": "U",
+          "seconds": 170,
+          "field": "power",
+          "brief": "Vereinfache (a²)³ · √a ÷ a³ für a>0. Gib zu jedem Schritt das Gesetz an. Aus 6+1/2−3 wird 7/2, also a³√a."
+        },
+        {
+          "id": "m09c08",
+          "title": "Ein Bruch im Exponenten",
+          "format": "P",
+          "seconds": 100,
+          "field": "power",
+          "brief": "Warum gilt 16^(−3/4)=1/8?",
+          "solution": "Die vierte Wurzel von 16 ist 2. Die dritte Potenz davon ist 8. Das Minus im Exponenten verlangt den Kehrwert.",
+          "hint": "Welche Operation macht den Exponenten positiv?"
+        },
+        {
+          "id": "m09c09",
+          "title": "Der unbekannte Maßstab",
+          "format": "T",
+          "seconds": 240,
+          "field": "power",
+          "brief": "Ein Würfelmodell fasst 1/125 des Originals. Bestimme Kanten- und Flächenverhältnis mit rationalen Exponenten. Die Faktoren sind 1/5 und 1/25."
+        }
+      ],
+      "recall": {
+        "task": "Ein Pollenkorn misst 4 · 10⁻⁵ m im Durchmesser. Auf einem Foto ist sein Durchmesser 8 cm. Um welchen Faktor ist die Länge vergrößert? Zeige den Umgang mit beiden Exponenten.",
+        "solution": "8 cm = 8 · 10⁻² m. Der Quotient ist (8/4) · 10^(−2−(−5)) = 2 · 10³. Das Bild ist 2 000-fach vergrößert.",
+        "hint": "Du hast Zentimeter und Meter direkt geteilt. Bringe beide Durchmesser in dieselbe Einheit und setze den zweiten Exponenten in Klammern."
+      }
+    },
+    {
+      "id": "9D",
+      "title": "Die Form des Bogens",
+      "requires": [
+        "8B",
+        "8C"
+      ],
+      "scope": "Parabeln, Parameter, Normal-, Scheitel- und Produktform, quadratische Ergänzung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09d01",
+          "title": "Brücken aus Tinte",
+          "format": "S",
+          "seconds": 140,
+          "field": "parabola",
+          "brief": "Ziehe den Scheitel eines Bogens über dem Bach. Eine zweite Handbewegung öffnet oder staucht die Parabel. In der Spiegelung entstehen wechselnde Linsen."
+        },
+        {
+          "id": "m09d02",
+          "title": "Vom Quadrat zur Kurve",
+          "format": "E",
+          "seconds": 180,
+          "field": "parabola",
+          "brief": "Für x=0, 1, 2, 3 entstehen Quadrate der Seitenlänge x+1 und Punkte (x,(x+1)²). Das Modell gilt für x>−1. Die vollständige Parabel reicht darüber hinaus."
+        },
+        {
+          "id": "m09d03",
+          "title": "Eine Parabel auf Reisen",
+          "format": "K",
+          "seconds": 165,
+          "field": "transform",
+          "brief": "Forme x² in −2(x−3)²+1 um. Protokolliere Verschiebung, Spiegelung und Streckung. Der Scheitel landet bei (3,1), der Punkt (1,1) bei (4,−1)."
+        },
+        {
+          "id": "m09d04",
+          "title": "Eine Ecke ergänzen",
+          "format": "E",
+          "seconds": 225,
+          "field": "identity",
+          "brief": "Das Bild aus 8B kehrt zurück. Aus x²−6x wird mit der fehlenden Ecke (x−3)²−9. Der Graph macht die Lage des Scheitels sichtbar."
+        },
+        {
+          "id": "m09d05",
+          "title": "Drei Namen für einen Bogen",
+          "format": "U",
+          "seconds": 220,
+          "field": "parabola",
+          "brief": "Wandle 2x²−8x+6 in Scheitel- und Produktform um. Vergleiche 2(x−2)²−2 und 2(x−1)(x−3). Markiere den Scheitel und beide Nullstellen."
+        },
+        {
+          "id": "m09d06",
+          "title": "Die größte Fläche",
+          "format": "P",
+          "seconds": 115,
+          "field": "parabola",
+          "brief": "Wo ist x(12−x) für 0 ≤ x ≤ 12 am größten?",
+          "solution": "36 bei x=6, denn 36−(x−6)² kann 36 nie übertreffen.",
+          "hint": "Ziehe ein Quadrat von einem festen Wert ab."
+        },
+        {
+          "id": "m09d07",
+          "title": "Ein Zaun und zwei Grenzen",
+          "format": "T",
+          "seconds": 270,
+          "field": "parabola",
+          "brief": "Nutze 24 m Zaun für ein Rechteck mit Seiten ab 2 m. Begründe Hoch- und Tiefwert am erlaubten Intervall. 6 × 6 ergibt 36 m², 2 × 10 ergibt 20 m²."
+        }
+      ],
+      "recall": {
+        "task": "Die Höhe eines Wasserstrahls über dem Boden ist h(x)=−x²+6x−5 in Metern, x in Metern. Wo liegt der höchste Punkt? Für welchen Bereich passt das Modell über oder am Boden?",
+        "solution": "h(x)=4−(x−3)². Bei x=3 m erreicht der Strahl 4 m Höhe. Zwischen den Nullstellen 1 und 5 einschließlich ist die Höhe nichtnegativ.",
+        "hint": "Du hast den Scheitel mit einer Bodenstelle verwechselt. Ergänze das Quadrat und löse danach getrennt h(x)=0."
+      }
+    },
+    {
+      "id": "9E",
+      "title": "Zwei, eine oder keine?",
+      "requires": [
+        "9D",
+        "8F"
+      ],
+      "scope": "Nullprodukt, Lösungsformel herleiten, Diskriminante, Vieta, Schnitt und Ungleichung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09e01",
+          "title": "Der Wasserspiegel steigt",
+          "format": "D",
+          "seconds": 100,
+          "field": "parabola",
+          "brief": "Schiebe y=c über y=x²−2x. Sage die Anzahl der Schnitte voraus und prüfe an der Scheitelhöhe −1. Darunter keiner, dort einer, darüber zwei."
+        },
+        {
+          "id": "m09e02",
+          "title": "Nur ein Faktor muss fallen",
+          "format": "E",
+          "seconds": 185,
+          "field": "quadratic",
+          "brief": "Der Graph von x²+x−6 schneidet die Achse bei −3 und 2. Die Faktoren x+3 und x−2 zeigen das Nullprodukt. Beim Ausmultiplizieren erscheinen −(−3+2) und (−3)·2."
+        },
+        {
+          "id": "m09e03",
+          "title": "Eine Formel für alle Parabeln",
+          "format": "B",
+          "seconds": 280,
+          "field": "quadratic",
+          "brief": "Forme ax²+bx+c=0 für a≠0 zu (2ax+b)²=b²−4ac um. Zeige beide Wurzelzweige und begründe, wann die Formel reelle Lösungen liefert."
+        },
+        {
+          "id": "m09e04",
+          "title": "Die Farbe der Diskriminante",
+          "format": "E",
+          "seconds": 155,
+          "field": "quadratic",
+          "brief": "Die Gerade y=c wandert erneut über x²−2x. Der Ausdruck 4+4c zählt über sein Vorzeichen die Schnittpunkte. Beim Berühren gibt es nur eine doppelte Nullstelle."
+        },
+        {
+          "id": "m09e05",
+          "title": "Zwei Wege zum selben Paar",
+          "format": "U",
+          "seconds": 190,
+          "field": "quadratic",
+          "brief": "Baue die normierte Gleichung zu −3 und 2. Löse mit Faktoren und Formel, kontrolliere mit Vieta. Für x²+x−6=0 sind Summe −1 und Produkt −6."
+        },
+        {
+          "id": "m09e06",
+          "title": "Unter der Wasserlinie",
+          "format": "K",
+          "seconds": 155,
+          "field": "ineq",
+          "brief": "Färbe die x-Werte mit x²−2x<1. Lies erst am Graphen ab und rechne nach. Die offenen Grenzen 1−√2 und 1+√2 schließen das gesuchte Intervall ein."
+        },
+        {
+          "id": "m09e07",
+          "title": "Zwischen zwei Wurzeln",
+          "format": "P",
+          "seconds": 110,
+          "field": "ineq",
+          "brief": "Für welche x gilt x²−5x+6 < 0?",
+          "solution": "2 < x < 3. Nur dort haben (x−2) und (x−3) verschiedene Vorzeichen.",
+          "hint": "Markiere zuerst, wo ein Faktor null ist."
+        },
+        {
+          "id": "m09e08",
+          "title": "Nur ein Berührpunkt",
+          "format": "T",
+          "seconds": 230,
+          "field": "quadratic",
+          "brief": "Finde alle Werte m, für die y=mx−4 die Parabel y=x² berührt. Aus m²−16=0 folgen zwei Geraden mit m=4 und m=−4."
+        }
+      ],
+      "recall": {
+        "task": "Ein Foto ist 6 cm mal 8 cm groß. Mit einem ringsum gleich breiten Rand misst die Gesamtfläche 80 cm². Wie breit ist der Rand? Prüfe beide Lösungen deiner Gleichung.",
+        "solution": "(6+2x)(8+2x)=80 ergibt x²+7x−8=0. Aus (x−1)(x+8)=0 folgen 1 und −8. Nur 1 cm ist als Randbreite möglich.",
+        "hint": "Du hast x nur einmal pro Seitenlänge addiert. Fahre mit dem Finger vom linken äußeren Rand bis zum rechten."
+      }
+    },
+    {
+      "id": "9F",
+      "title": "Vom Vieleck zum Kreis",
+      "requires": [
+        "8G",
+        "9B"
+      ],
+      "scope": "Kreisumfang und -fläche durch Grenzprozess, Bogenmaß, Sektor, Umfangswinkel",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09f01",
+          "title": "Die runde Lichtung",
+          "format": "F",
+          "seconds": 60,
+          "field": "length",
+          "brief": "Regelmäßige Vielecke liegen wie zwei Zäune innen und außen an einer kreisförmigen Lichtung. Mit jeder Verdopplung der Eckenzahl schrumpft der Zwischenraum."
+        },
+        {
+          "id": "m09f02",
+          "title": "Von beiden Seiten an π",
+          "format": "E",
+          "seconds": 210,
+          "field": "approx",
+          "brief": "Innen- und Außenumfang nähern sich 2πr. Die Dreiecke der eingeschriebenen Figur haben gemeinsame Höhe, die gegen r strebt. So nähert sich die Fläche πr²."
+        },
+        {
+          "id": "m09f03",
+          "title": "Zwölf Ecken weiter",
+          "format": "K",
+          "seconds": 200,
+          "field": "approx",
+          "brief": "Vergleiche regelmäßige Sechs-, Zwölf- und 24-Ecke am Einheitskreis. Notiere für jedes n die Umfänge 2n·sin(180°/n) und 2n·tan(180°/n). Bei 24 etwa 6,265 und 6,319."
+        },
+        {
+          "id": "m09f04",
+          "title": "Der Radius rollt am Rand",
+          "format": "E",
+          "seconds": 155,
+          "field": "length",
+          "brief": "Ein Radius legt sich als Bogen auf den Rand. Eine ganze Umdrehung misst 2π im Bogenmaß. Für den Winkel α folgen Bogen rα und Sektorfläche r²α/2."
+        },
+        {
+          "id": "m09f05",
+          "title": "Wasser für einen Kreisausschnitt",
+          "format": "U",
+          "seconds": 170,
+          "field": "length",
+          "brief": "Ein Sprenger reicht 4 m weit und überstreicht 135°. Gib Winkel, Bogen und Fläche an. Zu 3π/4 gehören 3π m und 6π m²."
+        },
+        {
+          "id": "m09f06",
+          "title": "Ein Stück vom Kreis",
+          "format": "P",
+          "seconds": 95,
+          "field": "length",
+          "brief": "Ein Mittelpunktswinkel von π/3 gehört zu einem Kreis mit Radius 6 cm. Wie lang ist der Bogen und wie groß die Sektorfläche?",
+          "solution": "Ein Sechstel des Kreises. Länge 2π cm, Fläche 6π cm².",
+          "hint": "Welcher Anteil einer ganzen Drehung ist das?"
+        },
+        {
+          "id": "m09f07",
+          "title": "Der Blick vom Ufer",
+          "format": "T",
+          "seconds": 195,
+          "field": "circle",
+          "brief": "Ein Bogen umfasst 100° am Zentrum. Miss digital von drei Punkten im Inneren des Gegenbogens aus den Winkel zwischen den Enden. Halte 50° als Vermutung für 9K fest."
+        }
+      ],
+      "recall": {
+        "task": "Ein Rad mit 30 cm Radius rollt um 150° ohne Rutschen. Wie weit rollt es? Wie groß ist der Sektor, den eine Speiche relativ zur mitfahrenden Achse überstreicht?",
+        "solution": "150° entsprechen 5π/6. Der Weg ist 30 · 5π/6 = 25π cm. Der Sektor hat die Fläche 30² · 5π/12 = 375π cm².",
+        "hint": "Du hast die 150 direkt als Bogenmaß verwendet. Welchen Anteil einer vollständigen Umdrehung legt das Rad zurück?"
+      }
+    },
+    {
+      "id": "9G",
+      "title": "Schichten im Holz",
+      "requires": [
+        "8K",
+        "9F",
+        "9A"
+      ],
+      "scope": "Prisma, Pyramide, Zylinder, Kegel und Kugel, Netze, Mantel, Volumen, Cavalieri",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09g01",
+          "title": "Eine Drehbank aus Licht",
+          "format": "S",
+          "seconds": 150,
+          "field": "solid",
+          "brief": "Führe eine leuchtende Linie über ein Holzstück. Mit jeder Drehung entsteht ein neuer runder Körper. Dünne waagerechte Schnitte schweben daneben."
+        },
+        {
+          "id": "m09g02",
+          "title": "Der Mantel wird flach",
+          "format": "E",
+          "seconds": 210,
+          "field": "space",
+          "brief": "Die Mäntel von geradem Zylinder und Kegel rollen sich ab. Rechteckseite und Sektorbogen messen je 2πr. Die Flächen sind 2πrh und πrs mit Mantellinie s."
+        },
+        {
+          "id": "m09g03",
+          "title": "Aus Papier gebaut",
+          "format": "K",
+          "seconds": 230,
+          "field": "solid",
+          "brief": "Zeichne Netz und Schrägbild eines geraden Dreiecksprismas und einer quadratischen Pyramide. Markiere je zwei Kantenpaare. Prüfe gleiche Länge und Kontakt beim Falten."
+        },
+        {
+          "id": "m09g04",
+          "title": "Drei Spitzen im Würfel",
+          "format": "E",
+          "seconds": 215,
+          "field": "space",
+          "brief": "Drei kongruente Pyramiden mit gemeinsamer Spitze füllen den Würfel. Strecken der Höhe ändert das Volumen im selben Verhältnis. Scheren erhält es nach Cavalieri."
+        },
+        {
+          "id": "m09g05",
+          "title": "Auch eine schräge Spitze",
+          "format": "B",
+          "seconds": 240,
+          "field": "space",
+          "brief": "Vergleiche Pyramide und Kegel mit gleicher Grundfläche G und Höhe h. Beweise per Ähnlichkeit die Schnittfläche u²G im Höhenanteil u ab Spitze. Cavalieri ergibt Gh/3."
+        },
+        {
+          "id": "m09g06",
+          "title": "Wo die Kugel Platz findet",
+          "format": "E",
+          "seconds": 200,
+          "field": "space",
+          "brief": "Ein Zylinder mit Radius und Höhe r umfasst einen Kegel vom Bodenmittelpunkt zum Deckel. Auf Höhe z bleibt π(r²−z²), wie in der Halbkugel. Die ganze Kugel fasst 4πr³/3."
+        },
+        {
+          "id": "m09g07",
+          "title": "Die Haut der Kugel",
+          "format": "E",
+          "seconds": 150,
+          "field": "space",
+          "brief": "Ein Netz winziger Dreiecke trägt Pyramiden zum Zentrum. Ihre Höhen nähern sich r. Aus V=Ar/3 folgt mit dem Kugelvolumen die Oberfläche A=4πr²."
+        },
+        {
+          "id": "m09g08",
+          "title": "Zwei Körper aus demselben Stamm",
+          "format": "U",
+          "seconds": 250,
+          "field": "space",
+          "brief": "Berechne für Zylinder und Kegel mit r=3 cm und h=4 cm Oberfläche und Volumen. Kontrolliere 42π und 24π cm² sowie 36π und 12π cm³ in derselben Reihenfolge."
+        },
+        {
+          "id": "m09g09",
+          "title": "Ein Dach auf vier Wänden",
+          "format": "U",
+          "seconds": 225,
+          "field": "space",
+          "brief": "Gerades Prisma und gerade Pyramide sind 4 cm hoch, die Basis je ein Quadrat mit 6 cm Seite. Berechne Oberfläche und Volumen. Prüfe 168 cm², 144 cm³ und 96 cm², 48 cm³."
+        },
+        {
+          "id": "m09g10",
+          "title": "Gleicher Boden, gleiche Höhe",
+          "format": "P",
+          "seconds": 140,
+          "field": "space",
+          "brief": "Zylinder und Kegel haben dieselbe Grundfläche G und dieselbe Höhe h. Haben sie auch dasselbe Volumen?",
+          "solution": "Nein, der Kegel fasst ein Drittel des Zylindervolumens. Mit gleichem G und h haben Kegel und Pyramide in Höhe uh ab Spitze die Schnittfläche u²G. Cavalieri ergibt Gh/3.",
+          "hint": "Vergleiche den Kegel mit einer Pyramide. Wie groß ist der Querschnitt auf halber Höhe und in beliebiger Höhe?"
+        },
+        {
+          "id": "m09g11",
+          "title": "Die Kuppel der Sternwarte",
+          "format": "T",
+          "seconds": 270,
+          "field": "space",
+          "brief": "Ein Zylinder mit r=3 m und h=5 m trägt eine Halbkugel. Ermittle Volumen und Außenfläche samt Boden. 63π m³ und 57π m² ergeben sich ohne innere Kontaktfläche."
+        }
+      ],
+      "recall": {
+        "task": "Eine halbkugelige Kelle und ein stehender Zylinder haben je 3 cm Innenradius. Wie hoch steht das Wasser im anfangs leeren Zylinder nach einer vollen Kelle?",
+        "solution": "2 cm. Die Halbkugel enthält (2/3)π·3³=18π cm³. Die Zylindergrundfläche beträgt 9π cm². Die Füllhöhe ist das Volumen geteilt durch diese Fläche.",
+        "hint": "Du hast die ganze Kugel verwendet. Zeichne nur den Teil unter dem Rand der Kelle und halbiere das Kugelvolumen."
+      }
+    },
+    {
+      "id": "9H",
+      "title": "Wenn Umformen täuscht",
+      "requires": [
+        "9E",
+        "9C"
+      ],
+      "scope": "Bruch-, Potenz- und Wurzelgleichungen, Definitionsmenge, Substitution, Scheinlösung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09h01",
+          "title": "Ein Vorzeichen geht verloren",
+          "format": "D",
+          "seconds": 100,
+          "field": "eq",
+          "brief": "Prüfe die Behauptung, x²=9 sei gleichwertig zu x=3. Nenne den verlorenen Fall −3 und gib eine Bedingung an, die Gleichwertigkeit sichert."
+        },
+        {
+          "id": "m09h02",
+          "title": "Vor dem ersten Schritt",
+          "format": "E",
+          "seconds": 205,
+          "field": "rational",
+          "brief": "Beim Bruch 6/(x−2) liegt bei x=2 ein Pol. Die Zahl 2 scheidet aus. Erst auf der erlaubten Menge ist die Multiplikation mit x−2 beim Lösen umkehrbar."
+        },
+        {
+          "id": "m09h03",
+          "title": "Zwei gesperrte Stellen",
+          "format": "U",
+          "seconds": 220,
+          "field": "rational",
+          "brief": "Löse 6/(x−2)=x−1 und 8/x²=2. Nenne zuerst die verbotenen Werte 2 bzw. 0. Die Lösungspaare sind −1 und 4 sowie −2 und 2."
+        },
+        {
+          "id": "m09h04",
+          "title": "Gerade und ungerade Wege",
+          "format": "D",
+          "seconds": 140,
+          "field": "eq",
+          "brief": "Vergleiche x⁴=16, x³=−8 und x⁴=−16 über den reellen Zahlen. Gib ±2, −2 und die leere Menge an und begründe mit der Parität des Exponenten."
+        },
+        {
+          "id": "m09h05",
+          "title": "Der Rückweg fehlt",
+          "format": "E",
+          "seconds": 180,
+          "field": "radical",
+          "brief": "Die Kurven y=√(x+6) und y=x treffen sich bei 3. Nach dem Quadrieren taucht −2 auf. Der Blick auf den Wertebereich der Wurzel entlarvt die Scheinlösung."
+        },
+        {
+          "id": "m09h06",
+          "title": "Die Probe entscheidet",
+          "format": "P",
+          "seconds": 110,
+          "field": "radical",
+          "brief": "Löse √(x+2)=x.",
+          "solution": "Nur 2. Quadrieren liefert 2 und −1, doch −1 widerspricht der Ausgangsgleichung.",
+          "hint": "Kann eine Quadratwurzel negativ sein?"
+        },
+        {
+          "id": "m09h07",
+          "title": "Vier Spuren im Schnee",
+          "format": "T",
+          "seconds": 245,
+          "field": "eq",
+          "brief": "Löse x⁴−13x²+36=0. Ersetze x² durch eine Variable, finde 4 und 9 und gehe zurück. Die vier Lösungen −3, −2, 2 und 3 müssen die Probe bestehen."
+        }
+      ],
+      "recall": {
+        "task": "Eine 15 m² große Wand ist x Meter breit und x−2 Meter hoch. Löse 15/(x−2)=x und trenne rechnerisch zulässige von praktisch möglichen Lösungen.",
+        "solution": "x=2 ist ausgeschlossen. x²−2x−15=0 liefert 5 und −3. Beide erfüllen die Bruchgleichung. Nur 5 m Breite und 3 m Höhe passen zur Wand.",
+        "hint": "Du hast die negative Zahl als Scheinlösung gestrichen. Setze sie zuerst in die Gleichung ein. Prüfe danach, ob sie eine Länge sein kann."
+      }
+    },
+    {
+      "id": "9I",
+      "title": "Schritt für Schritt",
+      "requires": [
+        "8A",
+        "9C"
+      ],
+      "scope": "Arithmetische und geometrische Folgen, Summenzeichen, geschlossene Formeln, erste Wachstumsmodelle",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09i01",
+          "title": "Das Muster der Jahresringe",
+          "format": "F",
+          "seconds": 60,
+          "field": "sequence",
+          "brief": "Zwei gedachte Bäume wachsen Ring um Ring. Links bleibt die Breite jedes Rings gleich, rechts sein Verhältnis zum Radius. Das Zeitmaß schlägt in ganzen Jahren."
+        },
+        {
+          "id": "m09i02",
+          "title": "Schritt oder Faktor",
+          "format": "E",
+          "seconds": 195,
+          "field": "sequence",
+          "brief": "Ab dem Startglied a₀ wächst eine Steinreihe um d und eine zweite mit Faktor q. Die ersten vier Schritte führen zu a₀+nd und a₀qⁿ als direkten Regeln."
+        },
+        {
+          "id": "m09i03",
+          "title": "Die fünfte Saison",
+          "format": "K",
+          "seconds": 175,
+          "field": "sequence",
+          "brief": "Starte mit 8 und ergänze je fünf Schritte mit +4 und mit Faktor 1,5. Prüfe die letzte Zeile mit der direkten Formel. Erwartet sind 28 und 60,75."
+        },
+        {
+          "id": "m09i04",
+          "title": "Zwei Reihen passen zusammen",
+          "format": "B",
+          "seconds": 210,
+          "field": "sum",
+          "brief": "Schreibe 3+5+…+21 mit Σ und lege die umgekehrte Reihe darunter. Zehn Paare zu 24 ergeben die einfache Summe 120. Verallgemeinere zu n·(erstes+letztes)/2."
+        },
+        {
+          "id": "m09i05",
+          "title": "Wenn sich fast alles aufhebt",
+          "format": "E",
+          "seconds": 185,
+          "field": "sum",
+          "brief": "Die Reihe S=1+q+…+q^(n−1) rückt beim Multiplizieren um eine Stelle. S−qS lässt nur 1−qⁿ stehen. Für q=1 zählt die Kamera n gleiche Glieder."
+        },
+        {
+          "id": "m09i06",
+          "title": "Körbe voller Nüsse",
+          "format": "U",
+          "seconds": 165,
+          "field": "sum",
+          "brief": "Die erste Ernte liefert 40 kg Nüsse, jede weitere halb so viel. Addiere die ersten vier Ernten mit Σ. Prüfe 40+20+10+5=75 kg."
+        },
+        {
+          "id": "m09i07",
+          "title": "Was kommt nach dem dritten Jahr?",
+          "format": "P",
+          "seconds": 105,
+          "field": "sequence",
+          "brief": "Welche einfachen Regeln passen zu den Zahlenfolgen 4, 6, 8 und 4, 6, 9? Gib jeweils eine mögliche nächste Zahl an.",
+          "solution": "Eine feste Differenz von 2 führt zu 10. Ein fester Faktor von 1,5 führt zu 13,5. Auch andere Regeln sind möglich.",
+          "hint": "Vergleiche zuerst die Differenzen, dann die Quotienten aufeinanderfolgender Zahlen."
+        },
+        {
+          "id": "m09i08",
+          "title": "Die erste Abweichung",
+          "format": "T",
+          "seconds": 250,
+          "field": "sequence",
+          "brief": "Vergleiche die Regeln 4+2n und 4·1,5ⁿ ab n=0 für eine Pflanze mit 4 cm Höhe. Gib die früheste trennende Messung an. Schon n=2 liefert 8 gegen 9."
+        }
+      ],
+      "recall": {
+        "task": "An einem Hang stehen in der ersten Reihe 7 Reben. Jede weitere Reihe hat 3 mehr. Wie viele Reben stehen in zwölf Reihen? Gib die letzte Reihe und einen kurzen Summenweg an.",
+        "solution": "Die zwölfte Reihe hat 7+11·3=40 Reben. Erste und letzte Reihe ergeben 47, ebenso alle weiteren äußeren Paare. Sechs Paare liefern 282 Reben.",
+        "hint": "Du hast zwölf Zuwächse gezählt. Zeichne die ersten drei Reihen und zähle die Übergänge zwischen ihnen."
+      }
+    },
+    {
+      "id": "9J",
+      "title": "Zählen ohne Liste",
+      "requires": [
+        "8I",
+        "7A"
+      ],
+      "scope": "Additions- und Produktprinzip, Fakultät, Permutationen, Kombinationen, Schnitt und Vereinigung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09j01",
+          "title": "Die Farben des Wanderwegs",
+          "format": "S",
+          "seconds": 130,
+          "field": "combi",
+          "brief": "Lege farbige Kiesel entlang verzweigter Pfade. Jeder Weg zeichnet ein Muster ins Wasser. Beim Vertauschen der Farben ordnen sich die Spuren neu."
+        },
+        {
+          "id": "m09j02",
+          "title": "Über die Brücke oder durch den Wald",
+          "format": "E",
+          "seconds": 175,
+          "field": "combi",
+          "brief": "Zwei Brückenwege und drei Waldwege bilden fünf Alternativen. Folgen danach jeweils vier Pfade, fächern sich die Möglichkeiten zu 5 · 4 Wegen auf."
+        },
+        {
+          "id": "m09j03",
+          "title": "Vier Vögel auf einem Ast",
+          "format": "K",
+          "seconds": 145,
+          "field": "combi",
+          "brief": "Ordne vier unterscheidbare Holzvögel in einer Reihe. Begründe die Zahl aller Anordnungen mit einem verzweigten Bild. 4! = 4 · 3 · 2 · 1 = 24."
+        },
+        {
+          "id": "m09j04",
+          "title": "Was beim Tauschen gleich bleibt",
+          "format": "E",
+          "seconds": 180,
+          "field": "combi",
+          "brief": "Drei aus fünf markierten Bäumen werden ausgewählt. Je sechs Reihenfolgen beleuchten dasselbe Trio. Aus 5 · 4 · 3 geordneten Wahlen werden zehn Gruppen."
+        },
+        {
+          "id": "m09j05",
+          "title": "Zwei Merkmale eines Blatts",
+          "format": "U",
+          "seconds": 180,
+          "field": "combi",
+          "brief": "Von 20 Blättern sind 9 rot, 8 gezackt, 3 beides. Markiere Schnitt und Vereinigung. Genau 14 tragen mindestens ein Merkmal, 6 keines."
+        },
+        {
+          "id": "m09j06",
+          "title": "Gemeinsam auf Tour",
+          "format": "P",
+          "seconds": 95,
+          "field": "combi",
+          "brief": "Wie viele verschiedene Zweierteams gibt es unter sechs Personen?",
+          "solution": "6 · 5 / 2 = 15. Jede ungeordnete Auswahl wurde zweimal gezählt.",
+          "hint": "Sind A mit B und B mit A verschiedene Teams?"
+        },
+        {
+          "id": "m09j07",
+          "title": "Ein Platz am Fernglas",
+          "format": "T",
+          "seconds": 245,
+          "field": "combi",
+          "brief": "Wähle aus sieben Personen ein Dreierteam und darin eine Person fürs Fernglas. Zähle auf zwei Wegen. 35 · 3 und 7 · 15 liefern beide 105."
+        }
+      ],
+      "recall": {
+        "task": "Aus fünf unterscheidbaren Gewürzen wählst du drei für eine Mischung. Salbei und Minze sollen nie gemeinsam hinein. Wie viele Mischungen bleiben, wenn die Reihenfolge egal ist?",
+        "solution": "Von 10 möglichen Dreiergruppen enthalten 3 beide verbotenen Partner, denn das dritte Gewürz ist frei wählbar. Es bleiben 7. Eine vollständige Liste ohne Dopplungen gilt auch.",
+        "hint": "Du hast nur eine verbotene Mischung abgezogen. Lege Salbei und Minze fest. Wie viele Möglichkeiten bleiben für den dritten Platz?"
+      }
+    },
+    {
+      "id": "9K",
+      "title": "Beweisen am Kreis",
+      "requires": [
+        "8G",
+        "9F"
+      ],
+      "scope": "Sehnen, Umfangs- und Mittelpunktswinkel, Vermutung, Fallunterscheidung und Umkehrung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m09k01",
+          "title": "Die beiden Lichter vom See",
+          "format": "F",
+          "seconds": 55,
+          "field": "circle",
+          "brief": "Zwei Uferlichter aus 8G markieren eine Sehne abseits des Zentrums. Der Blickwinkel vom Boot bleibt auf jedem offenen Kreisbogen gleich und ändert sich beim Bogenwechsel."
+        },
+        {
+          "id": "m09k02",
+          "title": "Eine Sehne und zwei Ufer",
+          "format": "K",
+          "seconds": 165,
+          "field": "circle",
+          "brief": "Der kleine Mittelpunktswinkel misst 100°. Miss den Sichtwinkel auf beiden offenen Bögen an je drei Stellen. Erwarte 50° auf dem großen und 130° auf dem kleinen Bogen."
+        },
+        {
+          "id": "m09k03",
+          "title": "Ein Hilfsdurchmesser",
+          "format": "E",
+          "seconds": 215,
+          "field": "circle",
+          "brief": "Ein Durchmesser durch den Beobachter hilft beim Beweis. Gleichschenklige Dreiecke zeigen, dass der Umfangswinkel den halben Winkel des gegenüberliegenden Bogens misst."
+        },
+        {
+          "id": "m09k04",
+          "title": "Innen, außen, genau darauf",
+          "format": "B",
+          "seconds": 260,
+          "field": "circle",
+          "brief": "Beweise den Umfangswinkelsatz in drei Fällen. Liegt das Zentrum im Winkel, addiere die Teilwinkel. Liegt es außen, bilde die Differenz. Am Schenkel genügt ein Dreieck."
+        },
+        {
+          "id": "m09k05",
+          "title": "Wenn der Blick rechtwinklig wird",
+          "format": "D",
+          "seconds": 135,
+          "field": "circle",
+          "brief": "Ein Punkt auf der Kreislinie sieht eine Sehne unter 90°. Begründe mit der Umkehrung des Thales, wo der Kreismittelpunkt liegt. Er halbiert die Sehne."
+        },
+        {
+          "id": "m09k06",
+          "title": "Stimmt das auf beiden Bögen?",
+          "format": "P",
+          "seconds": 135,
+          "field": "circle",
+          "brief": "Sieht man eine feste Sehne von allen Kreispunkten außer ihren Endpunkten aus unter demselben Winkel?",
+          "solution": "Auf einem offenen Bogen ja. Die Winkel auf den beiden Bögen ergänzen sich zu 180°. Nur bei einem Durchmesser sind sie auf beiden Seiten gleich, nämlich 90°.",
+          "hint": "Vergleiche zwei Beobachtungspunkte auf demselben Bogen. Wechsle dann auf den anderen Bogen."
+        },
+        {
+          "id": "m09k07",
+          "title": "Vier Bäume auf einem Kreis",
+          "format": "T",
+          "seconds": 280,
+          "field": "circle",
+          "brief": "C und D sehen AB von derselben Seite unter 60°. Zeige, dass ihre Umkreise mit A und B dasselbe Zentrum haben. Es liegt auf dieser Seite und bildet an A und B je 30°."
+        }
+      ],
+      "recall": {
+        "task": "Vier Pfähle A, B, C und D stehen in dieser Reihenfolge auf einem Kreis. Der Winkel ABC misst 112°. Wie groß ist ADC? Begründe mit der Lage der Punkte zur Sehne AC.",
+        "solution": "68°. B und D liegen auf entgegengesetzten Bögen zur Sehne AC. Die beiden Umfangswinkel ergänzen sich zu 180°. Also gilt 180°−112°=68°.",
+        "hint": "Du hast gleiche Winkel angenommen. Zeichne AC ein. Liegen beide Beobachtungspunkte auf demselben Bogen?"
+      }
+    },
+    {
+      "id": "9L",
+      "title": "Jahresblick · Raum",
+      "requires": [
+        "9G",
+        "9D",
+        "8L"
+      ],
+      "scope": "Abhängigkeit zwischen Länge, Fläche und Volumen über die Gefäßform erklären",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m09l01",
+          "title": "Ein Liter steigt verschieden hoch",
+          "format": "F",
+          "seconds": 70,
+          "field": "flow",
+          "brief": "Das Regenwasser aus 8L fließt gleich schnell in einen stehenden Zylinder und in einen Kegel mit Spitze unten. Die Lichtmarken steigen in verschieden großen Schritten."
+        },
+        {
+          "id": "m09l02",
+          "title": "Die Form unter der Oberfläche",
+          "format": "E",
+          "seconds": 205,
+          "field": "space",
+          "brief": "Im geraden Kegel mit Spitze unten wächst der Radius proportional zur Füllhöhe h. Die Querschnittsfläche folgt einer Parabel in h. Das Volumen ist proportional zu h³."
+        },
+        {
+          "id": "m09l03",
+          "title": "Eine Skala für die Schale",
+          "format": "K",
+          "seconds": 215,
+          "field": "space",
+          "brief": "Zeichne an einem 12 cm hohen geraden Kegel mit Spitze unten Marken für 1/27 und 8/27 des Inhalts. Prüfe über ähnliche Dreiecke die Höhen 4 und 8 cm ab Spitze."
+        },
+        {
+          "id": "m09l04",
+          "title": "Ein Viertel vom Ganzen",
+          "format": "D",
+          "seconds": 155,
+          "field": "similar",
+          "brief": "Bei halber Füllhöhe im Kegel zeigt ein Sensor 1/4 an. Wähle zwischen Radius, Querschnittsfläche und Volumen, jeweils relativ zum vollen Kegel. Nur die Fläche passt."
+        },
+        {
+          "id": "m09l05",
+          "title": "Die Uhr läuft weiter",
+          "format": "E",
+          "seconds": 155,
+          "field": "flow",
+          "brief": "Wie in 8L wächst der Vorrat bis zum Rand mit konstanter Rate. Die Höhenkurve im Kegel flacht ab, weil jede weitere Schicht gleicher Dicke mehr Wasser aufnimmt."
+        },
+        {
+          "id": "m09l06",
+          "title": "Halb voll oder halb hoch?",
+          "format": "P",
+          "seconds": 115,
+          "field": "similar",
+          "brief": "Ein Kegel mit Spitze unten ist bis zur halben Höhe gefüllt. Wie viel Prozent des Volumens sind es?",
+          "solution": "12,5 %. Der kleine Kegel ist dem ganzen ähnlich. Jede Länge halbiert sich, sein Volumen beträgt also (1/2)³=1/8 des Gesamtvolumens.",
+          "hint": "Zeichne den Querschnitt und den kleineren Radius."
+        },
+        {
+          "id": "m09l07",
+          "title": "Die letzte Stunde im Tal",
+          "format": "T",
+          "seconds": 300,
+          "field": "flow",
+          "brief": "Ein leerer Kegel mit Spitze unten fasst 64 l und erhält 2 l/min. Wann erreicht das Wasser drei Viertel der Höhe? Belege 27 l und 13,5 min. Voll ist er nach 32 min."
+        }
+      ],
+      "recall": {
+        "task": "Eine gerade quadratische Pyramide steht mit der Spitze nach unten. Sie fasst 125 l. Das Wasser steht bei zwei Fünfteln der Höhe über der Spitze. Wie viele Liter enthält sie?",
+        "solution": "8 l. Der gefüllte Teil ist eine ähnliche Pyramide. Breite, Tiefe und Höhe haben jeweils den Faktor 2/5. Der Volumenanteil ist (2/5)³=8/125.",
+        "hint": "Du hast 125 l mit 2/5 multipliziert. Zeichne die kleinere Pyramide ein. Um welchen Faktor schrumpfen beide Seiten ihrer Grundfläche?"
+      }
+    }
+  ]
+}

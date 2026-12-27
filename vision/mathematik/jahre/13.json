@@ -1,0 +1,950 @@
+{
+  "grade": 13,
+  "question": "Was folgt wirklich aus den Daten?",
+  "intro": "Ein Modell wird so weit verändert, bis seine Voraussetzungen sichtbar werden. Wer sich festlegt, muss begründen, welche Beobachtung die Entscheidung ändern würde.",
+  "entry": "Rekonstruiere aus einer Rate zwei Bestände. Erkläre, was man aus 80 von 100 Keimlingen folgern darf. Bei Bedarf 12L und 12J.",
+  "proof": "Erkläre den Schnittpunkt der Seitenhalbierenden aus drei Ortsvektoren. Prüfe, welche Teile des Arguments auch im Raum gelten.",
+  "zoom": "Die alten Regeln bleiben innerhalb ihrer Voraussetzungen gültig. Von oben sieht man drei unterschiedliche Fragen. Was ist im Modell bewiesen? Welche Größen wurden gemessen? Welche Entscheidung lässt sich trotz der verbleibenden Unsicherheit vertreten?",
+  "topics": [
+    {
+      "id": "13A",
+      "title": "Reichweite einer Formel",
+      "requires": [
+        "12C",
+        "12F"
+      ],
+      "scope": "Asymptoten, Definitionsbereich, Parameter, Umkehrbarkeit und Fehler lokaler Näherungen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m13a01",
+          "title": "Zwei Wege zum selben Stein",
+          "format": "K",
+          "seconds": 196,
+          "field": "inverse",
+          "brief": "Trage zu y=(x−2)² die Punkte (−1,9) und (5,9) ein. Sperre den linken Ast. Gib die Umkehrfunktion und beide Mengen an. x=2+√y ordnet jedem y≥0 ein x≥2 zu."
+        },
+        {
+          "id": "m13a02",
+          "title": "Ein Rückweg am Hang",
+          "format": "E",
+          "seconds": 254,
+          "field": "inverse",
+          "brief": "Auf x≥2 steigt (x−2)² streng. Die Spiegelung an der Diagonalen tauscht Definitions- und Wertemenge. Ein waagerechter Teststrahl trifft nur noch einen Ast."
+        },
+        {
+          "id": "m13a03",
+          "title": "Der Pol bleibt",
+          "format": "D",
+          "seconds": 189,
+          "field": "rationalfn",
+          "brief": "Prüfe (2x−4)/(x+1) auf Nullstelle und Asymptoten. Aus 2−6/(x+1) folgt, dass der Pol bei −1 bleibt. Die Nullstelle liegt bei 2, die waagerechte Asymptote bei y=2."
+        },
+        {
+          "id": "m13a04",
+          "title": "Nah am Berührungspunkt",
+          "format": "E",
+          "seconds": 289,
+          "field": "tangent",
+          "brief": "Eine Lupe folgt eˣ und 1+x vom Berührpunkt (0,1) nach außen. Der Abstand der beiden Graphen wächst zu beiden Seiten, aber unterschiedlich schnell."
+        },
+        {
+          "id": "m13a05",
+          "title": "Die Reichweite der Lupe",
+          "format": "U",
+          "seconds": 246,
+          "field": "approx",
+          "brief": "Berechne den absoluten Fehler von 1+x für eˣ bei x=−0,1 und 0,1. Prüfe eine Toleranz von 0,005. Links reichen etwa 0,00484, rechts sind 0,00517 zu viel."
+        },
+        {
+          "id": "m13a06",
+          "title": "Die Tangente im Vergleich",
+          "format": "P",
+          "seconds": 178,
+          "field": "tangent",
+          "brief": "Wo überschätzt die Tangente an eˣ bei 0 die Funktion?",
+          "solution": "Nirgends. eˣ−1−x hat bei 0 sein globales Minimum 0, wie das Vorzeichen von eˣ−1 zeigt.",
+          "hint": "Vergleiche Funktion und Gerade über ihre Differenz."
+        },
+        {
+          "id": "m13a07",
+          "title": "Wie die Spitze wandert",
+          "format": "T",
+          "seconds": 443,
+          "field": "curve",
+          "brief": "Untersuche 1+x·e^(−ax) für a>0. Belege Maximum bei x=1/a, Wende bei x=2/a und die rechte Asymptote y=1 durch Ableitungen und Grenzwert."
+        }
+      ],
+      "recall": {
+        "task": "Ein Sensor misst y=3x/(x+2) für x≥0. Kann er genau 3 anzeigen? Bestimme seine Umkehrformel und den Bereich zulässiger Anzeigen.",
+        "solution": "Aus y(x+2)=3x folgt x=2y/(3−y) für 0≤y<3. Der Wert 3 ist nur Grenzwert, da y=3−6/(x+2).",
+        "hint": "Die Grenzmarke wird als erreichbar gewertet. Welche Gleichung entsteht beim Einsetzen von y=3?"
+      }
+    },
+    {
+      "id": "13B",
+      "title": "Wie viel fasst die Schale?",
+      "requires": [
+        "12F",
+        "9G",
+        "11B"
+      ],
+      "scope": "Rotationsvolumen um die x-Achse, Querschnitte, uneigentliche Integrale, Konvergenz",
+      "track": "Erhöht",
+      "works": [
+        {
+          "id": "m13b01",
+          "title": "An der Drechselbank",
+          "format": "S",
+          "seconds": 147,
+          "field": "volume",
+          "brief": "Ziehe an der Innenkontur einer Holzschale. Lass sie um die Achse rotieren oder halte sie an, um einzelne Querschnitte im Holzlicht zu betrachten."
+        },
+        {
+          "id": "m13b02",
+          "title": "Scheiben aus Licht",
+          "format": "E",
+          "seconds": 263,
+          "field": "volume",
+          "brief": "Eine dünne Scheibe mit Radius r(x) hat Querschnitt πr(x)². Die Summe der Scheibenvolumina nähert sich dem Integral. Die Achse bleibt im Schnitt sichtbar."
+        },
+        {
+          "id": "m13b03",
+          "title": "Ein Becher aus Birke",
+          "format": "K",
+          "seconds": 185,
+          "field": "volume",
+          "brief": "Baue den Innenraum mit Radius √x cm bei Höhe x cm von 0 bis 4. Markiere den größten Querschnitt und integriere. Die Werte sind 4π cm² und 8π cm³."
+        },
+        {
+          "id": "m13b04",
+          "title": "Der lange Trichter",
+          "format": "F",
+          "seconds": 78,
+          "field": "improper",
+          "brief": "Das Profil 1/x läuft ab x=1 zum Horizont. Eine Farbspur folgt dem Radius, die andere der Kreisfläche. Von x=1 bis x=2 halbiert sich der Radius, die Fläche viertelt sich."
+        },
+        {
+          "id": "m13b05",
+          "title": "Ein Ende auf Zeit",
+          "format": "E",
+          "seconds": 245,
+          "field": "improper",
+          "brief": "Ein Schnitt bei R macht das uneigentliche Integral berechenbar. Für 1/x wächst der Inhalt ab 1 wie ln R, für 1/x² nähert er sich mit Rest 1/R dem Wert eins."
+        },
+        {
+          "id": "m13b06",
+          "title": "Unendlich lang",
+          "format": "P",
+          "seconds": 173,
+          "field": "improper",
+          "brief": "Die Fläche zwischen y=1/x und der x-Achse ab x=1 rotiert um die x-Achse. Kann dieser unendlich lange Körper ein endliches Volumen haben?",
+          "solution": "Ja. Der Querschnitt hat die Fläche π/x². Bis R ergibt sich das Volumen π(1−1/R), im Grenzwert π. Das Integral von 1/x selbst divergiert.",
+          "hint": "Was ist der Radius, was die Fläche einer Scheibe?"
+        },
+        {
+          "id": "m13b07",
+          "title": "Welche Formen bleiben endlich?",
+          "format": "B",
+          "seconds": 385,
+          "field": "improper",
+          "brief": "Beweise für r(x)=x^(−a) ab x=1 die Volumengrenze. Integriere πx^(−2a) bis R. Zeige Konvergenz genau für a>1/2 und behandle a=1/2 mit ln R."
+        }
+      ],
+      "recall": {
+        "task": "Ein 2 cm langes Rohr hat außen Radius 3 cm und innen Radius 1+x cm bei Abstand x cm vom Anfang. Berechne das Materialvolumen mit Querschnitten.",
+        "solution": "Der Ring hat Fläche π(9−(1+x)²) in cm². Das Integral von 0 bis 2 ergibt π(18−26/3)=28π/3 cm³.",
+        "hint": "Die Wandstärke wird quadriert. Was erhältst du, wenn du aus der vollen Scheibe den inneren Kreis ausschneidest?"
+      }
+    },
+    {
+      "id": "13C",
+      "title": "Dynamik und Gleichgewicht",
+      "requires": [
+        "12A",
+        "12B",
+        "10F"
+      ],
+      "scope": "Diskrete Bilanz, einfache Differentialgleichungen, exponentielles, begrenztes und logistisches Wachstum",
+      "track": "Vertiefung",
+      "works": [
+        {
+          "id": "m13c01",
+          "title": "Die Lichtung schließt sich",
+          "format": "F",
+          "seconds": 77,
+          "field": "growth",
+          "brief": "In derselben Lichtung laufen drei Modelljahre nebeneinander. Gleich große Zuwächse, derselbe Faktor und schrumpfender Freiraum erzeugen verschiedene Spuren."
+        },
+        {
+          "id": "m13c02",
+          "title": "Ein Tag oder ein Augenblick",
+          "format": "E",
+          "seconds": 286,
+          "field": "odes",
+          "brief": "Vom Bestand B führt der Näherungsschritt B+Δt·r(B) zum nächsten Zeitpunkt. Im stetigen Modell gilt B′=r(B). Mit r(B)=kB und k>0 wächst ein positiver Bestand exponentiell."
+        },
+        {
+          "id": "m13c03",
+          "title": "Zwei Uhren",
+          "format": "U",
+          "seconds": 211,
+          "field": "odes",
+          "brief": "Starte mit 10 und vergleiche zwei Tageszuwächse um je 20 % mit B′=0,2B über zwei Tage. Die Werte 14,4 und 10e^(0,4)≈14,92 zeigen den Unterschied."
+        },
+        {
+          "id": "m13c04",
+          "title": "Vom freien Platz aus",
+          "format": "E",
+          "seconds": 245,
+          "field": "growth",
+          "brief": "Im begrenzten Modell B′=k(S−B) mit k>0 schrumpft die Lücke exponentiell. Bei B=S werden die Richtungspfeile waagerecht. Oberhalb von S zeigen sie nach unten."
+        },
+        {
+          "id": "m13c05",
+          "title": "Eine Wiese mit Grenze",
+          "format": "K",
+          "seconds": 255,
+          "field": "growth",
+          "brief": "Zeichne das Richtungsfeld zu B′=0,1B(1−B/80) für B≥0. Kennzeichne beide Gleichgewichte 0 und 80 und die höchste Rate 2 bei B=40."
+        },
+        {
+          "id": "m13c06",
+          "title": "Die verbleibende Lücke",
+          "format": "P",
+          "seconds": 207,
+          "field": "odes",
+          "brief": "Eine Menge B folgt B′=0,2(50−B) mit B(0)=10. Prüfe B(t)=50−40e^(−0,2t).",
+          "solution": "Anfangswert 10. Ableitung und rechte Seite ergeben beide 8e^(−0,2t). Die Lücke wird immer kleiner.",
+          "hint": "Untersuche die Differenz zur Grenze 50."
+        },
+        {
+          "id": "m13c07",
+          "title": "Das Wachstum verrät sich",
+          "format": "T",
+          "seconds": 357,
+          "field": "odes",
+          "brief": "Vergleiche bei B=0 und B=40 die Raten 0,1(80−B) und 0,1B(1−B/80). Leite aus 8 bzw. 0 sowie 4 bzw. 2 ab, welches Modell ohne Startbestand wächst."
+        }
+      ],
+      "recall": {
+        "task": "Für die Temperatur T in °C gilt pro Stunde T′=−0,5(T−18). Ein Getränk startet bei 10 °C. Erwärmt es sich? Kann es 18 °C nach endlicher Zeit erreichen?",
+        "solution": "T′(0)=4 °C/h. Aus T(t)=18−8e^(−0,5t) folgt, dass es sich 18 °C von unten nähert. Die Lücke bleibt für endliche Zeiten positiv.",
+        "hint": "Die Startgeschwindigkeit wird fortgeschrieben. Wie groß ist sie schon bei 16 °C?"
+      }
+    },
+    {
+      "id": "13D",
+      "title": "Wiesen im Wechsel",
+      "requires": [
+        "11J",
+        "11F"
+      ],
+      "scope": "Matrizen für Prozesse, Produkt, Inverse, Potenzen, Fixvektoren und Grenzverhalten",
+      "track": "A1",
+      "works": [
+        {
+          "id": "m13d01",
+          "title": "Zwei Wiesen im Abendlicht",
+          "format": "S",
+          "seconds": 122,
+          "field": "markov",
+          "brief": "Lenke leuchtende Punkte zwischen zwei Wiesen durch den Waldsaum. Verändere die beiden Wechselanteile und halte die Verteilung einzelner Abende fest."
+        },
+        {
+          "id": "m13d02",
+          "title": "Jede Spalte hat ein Zuhause",
+          "format": "E",
+          "seconds": 292,
+          "field": "markov",
+          "brief": "Die Anteile aus A und B füllen je eine Spalte der Übergangsmatrix. Bei 20 % von A nach B und 10 % zurück bleiben die Spaltensummen eins."
+        },
+        {
+          "id": "m13d03",
+          "title": "Die zweite Nacht",
+          "format": "K",
+          "seconds": 223,
+          "field": "matrices",
+          "brief": "Baue die Matrix für 20 % Wechsel von A nach B und 10 % zurück. Starte mit (300,0) als Spaltenvektor. Prüfe (240,60) nach einer und (198,102) nach zwei Nächten."
+        },
+        {
+          "id": "m13d04",
+          "title": "Zwei Übergänge, eine Rechnung",
+          "format": "E",
+          "seconds": 246,
+          "field": "matrices",
+          "brief": "Zwei Übergänge ergeben ein Matrixprodukt. Bei gleicher Regel entsteht eine Potenz. Die Matrix mit Zeilen (a,b) und (c,d) hat genau bei ad−bc≠0 eine Inverse."
+        },
+        {
+          "id": "m13d05",
+          "title": "Die Spur von gestern",
+          "format": "U",
+          "seconds": 236,
+          "field": "matrices",
+          "brief": "Kehre A₁=0,8A+0,1B und B₁=0,2A+0,9B mit Gauß um. Prüfe, dass das Produkt aus Matrix und Inverser die Einheitsmatrix ist. (198,102) führt zurück auf (240,60)."
+        },
+        {
+          "id": "m13d06",
+          "title": "Der unsichtbare Wechsel",
+          "format": "P",
+          "seconds": 154,
+          "field": "markov",
+          "brief": "Je Schritt wechseln 20 % von A nach B und 10 % von B nach A. Welche Aufteilung von 300 bleibt unverändert?",
+          "solution": "100 in A, 200 in B. In beide Richtungen wechseln 20. Das Modell beschreibt exakte Anteile oder Erwartungswerte.",
+          "hint": "Setze die beiden Flüsse gleich, dann nutze die Gesamtsumme."
+        },
+        {
+          "id": "m13d07",
+          "title": "Rückkehr zur Ruhe",
+          "format": "B",
+          "seconds": 337,
+          "field": "markov",
+          "brief": "Setze B=300−A in A₁=0,8A+0,1B ein. Zeige A₁−100=0,7(A−100). Begründe, warum der Abstand zum Fixwert nach n Schritten um den Faktor 0,7ⁿ schrumpft."
+        }
+      ],
+      "recall": {
+        "task": "Ein Sortierer schickt aus jeder von zwei Kisten genau die Hälfte in jede Zielkiste. Dort liegen danach je 50 Äpfel. Ist der Anfang rekonstruierbar? Belege.",
+        "solution": "Nein. Beide Matrixspalten sind (1/2,1/2). Die Starts (80,20) und (40,60) ergeben jeweils (50,50). Zwei solche Paare genügen.",
+        "hint": "Die Eingänge werden gleichgesetzt. Prüfe, wo je 100 Äpfel aus nur einer Kiste landen."
+      }
+    },
+    {
+      "id": "13E",
+      "title": "Warum sich drei Linien treffen",
+      "requires": [
+        "12I",
+        "8H"
+      ],
+      "scope": "Vektorbeweis, affine Kombinationen, Schwerpunkt, Lageprobleme, Kugel und Tangentialebene",
+      "track": "A2",
+      "works": [
+        {
+          "id": "m13e01",
+          "title": "Ein Dreieck aus Rinde",
+          "format": "K",
+          "seconds": 187,
+          "field": "vector",
+          "brief": "Zeichne A=(0,0), B=(6,0), C=(0,3) mit den drei Seitenhalbierenden. Markiere S=(2,1). Zeige, dass CS doppelt so lang ist wie die Strecke von S zur Mitte von AB."
+        },
+        {
+          "id": "m13e02",
+          "title": "Ein Punkt, drei Gewichte",
+          "format": "E",
+          "seconds": 250,
+          "field": "vector",
+          "brief": "Eine Zeichnung wandert über das Koordinatennetz. Summieren sich die Gewichte zu eins, wandert die gewichtete Kombination der Ortsvektoren genau mit."
+        },
+        {
+          "id": "m13e03",
+          "title": "Die halbe Brücke",
+          "format": "B",
+          "seconds": 237,
+          "field": "vector",
+          "brief": "Beweise mit Ortsvektoren die Mittellinie im Dreieck. Subtrahiere die Mittelpunkte von AB und AC in passender Reihenfolge. (C−B)/2 zeigt Richtung und Länge."
+        },
+        {
+          "id": "m13e04",
+          "title": "Der letzte Lichtpunkt",
+          "format": "F",
+          "seconds": 69,
+          "field": "sphere",
+          "brief": "Eine Platte durchschneidet eine Glaskugel und hebt sich über deren Äquator. Der Schnittkreis schrumpft. Im letzten Berührpunkt steht der Radius senkrecht zur Platte."
+        },
+        {
+          "id": "m13e05",
+          "title": "Vom Kreis zur Kugel",
+          "format": "E",
+          "seconds": 257,
+          "field": "sphere",
+          "brief": "Fester Abstand zu M ergibt die Kugelgleichung. Der Ebenenabstand von M entscheidet über Kreis, Berührung oder leeren Schnitt. Der Radius steht im Kontaktpunkt lotrecht."
+        },
+        {
+          "id": "m13e06",
+          "title": "Drei Wege, ein Schwerpunkt",
+          "format": "P",
+          "seconds": 193,
+          "field": "vector",
+          "brief": "Warum schneiden sich die drei Seitenhalbierenden eines Dreiecks in einem Punkt, der sie von jeder Ecke aus im Verhältnis 2 zu 1 teilt?",
+          "solution": "Von A aus führt A+(2/3)·((B+C)/2−A) zum Punkt (A+B+C)/3. Wegen der Symmetrie ergibt sich von B und C aus derselbe Punkt.",
+          "hint": "Schreibe die Ortsvektoren zuerst nur für eine Seitenhalbierende."
+        },
+        {
+          "id": "m13e07",
+          "title": "Wo die Kugel aufliegt",
+          "format": "T",
+          "seconds": 318,
+          "field": "sphere",
+          "brief": "Eine Kugel um (1,1,1) berührt im Punkt (3,2,3) eine Ebene. Bestimme Radius und Tangentialebene. Prüfe 3 und 2x+y+2z=14 mit dem Mittelpunktabstand."
+        }
+      ],
+      "recall": {
+        "task": "Eine waagerechte Schnittebene z=2 durchtrennt eine Kugel mit Mittelpunkt (1,0,−1) und Radius 5. Gib Mittelpunkt und Radius des Schnittkreises an und begründe.",
+        "solution": "Der Lotfuß (1,0,2) ist die Kreismitte. Der Ebenenabstand beträgt 3, also ist der Kreisradius √(25−9)=4.",
+        "hint": "Vom Radius wird 3 abgezogen. Zeichne den rechten Winkel zwischen Lot und Radius des Schnittkreises."
+      }
+    },
+    {
+      "id": "13F",
+      "title": "Wie genau ist die Schätzung?",
+      "requires": [
+        "12J",
+        "12K"
+      ],
+      "scope": "Prognose und Konfidenz trennen, Intervallverfahren und Stichprobenumfang unter Modellannahmen",
+      "track": "B1",
+      "works": [
+        {
+          "id": "m13f01",
+          "title": "Ein Faden durch den Regen",
+          "format": "F",
+          "seconds": 68,
+          "field": "interval",
+          "brief": "Eine senkrechte Linie bleibt stehen. Aus wiederholten Stichproben entstehen neue Intervalle. Einige verfehlen die Linie und bleiben als offene Bögen sichtbar."
+        },
+        {
+          "id": "m13f02",
+          "title": "Was bleibt fest?",
+          "format": "E",
+          "seconds": 276,
+          "field": "interval",
+          "brief": "Eine Prognose setzt beim bekannten Modell an und sucht künftige Beobachtungen. Ein Konfidenzverfahren erzeugt aus wechselnden Daten Intervalle für den festen Parameter."
+        },
+        {
+          "id": "m13f03",
+          "title": "Zwei Briefe aus der Gärtnerei",
+          "format": "D",
+          "seconds": 172,
+          "field": "infer",
+          "brief": "Ordne „Trefferzahl der nächsten 50 Samen bei p=0,8“ und „unbekannte Keimchance aus 40 von 50“ zu. Begründe Prognose und Schätzung über die jeweils unbekannte Größe."
+        },
+        {
+          "id": "m13f04",
+          "title": "Eine Breite mit Voraussetzungen",
+          "format": "E",
+          "seconds": 289,
+          "field": "interval",
+          "brief": "Bei unabhängigen Ziehungen aus derselben Normalverteilung mit bekanntem σ hat der Mittelwert Streuung σ/√n. Die zentralen 95 % liegen standardisiert bei rund −1,96 bis 1,96."
+        },
+        {
+          "id": "m13f05",
+          "title": "Der Wärmesensor",
+          "format": "K",
+          "seconds": 255,
+          "field": "interval",
+          "brief": "Für 16 unabhängige Messungen aus derselben Normalverteilung mit bekanntem σ=2 °C und Mittelwert 12 °C bestimme das 95-%-Intervall für μ. Prüfe 11,02 bis 12,98 °C."
+        },
+        {
+          "id": "m13f06",
+          "title": "Hundert Samen und ein unbekannter Anteil",
+          "format": "E",
+          "seconds": 248,
+          "field": "interval",
+          "brief": "Bei n unabhängigen Bernoulli-Versuchen mit gleicher Chance p liegt die relative Häufigkeit h bei ausreichend großen np und n(1−p) mit ungefähr 95 % Wahrscheinlichkeit in p ± 1,96√(p(1−p)/n). Für festes h bleiben die passenden p stehen. So entsteht das Wilson-Intervall. Seine tatsächliche Überdeckung hängt von n und p ab."
+        },
+        {
+          "id": "m13f07",
+          "title": "Wie sicher sind achtzig Keimlinge?",
+          "format": "U",
+          "seconds": 278,
+          "field": "interval",
+          "brief": "Löse für h=0,8 und n=100 die Ungleichung (h−p)² ≤ 1,96²p(1−p)/100 in [0,1] mit dem Graphen oder quadratisch. Intervall etwa von 0,7112 bis 0,8666. Erläutere, weshalb das Verfahren bei abhängigen Samen fraglich ist."
+        },
+        {
+          "id": "m13f08",
+          "title": "Viele mögliche Intervalle",
+          "format": "P",
+          "seconds": 161,
+          "field": "interval",
+          "brief": "Wie ist ein Konfidenzniveau von 95 % bei wiederholter Stichprobenziehung zu verstehen?",
+          "solution": "Bei einem Verfahren mit exakt 95 % Überdeckung enthalten langfristig etwa 95 % der so gebildeten Intervalle den festen Parameter, sofern die Modellannahmen gelten.",
+          "hint": "Was variiert zwischen Wiederholungen, das Intervall oder der Parameter?"
+        },
+        {
+          "id": "m13f09",
+          "title": "Wie viele Messungen fehlen?",
+          "format": "T",
+          "seconds": 306,
+          "field": "interval",
+          "brief": "Fordere bei σ=2 °C und unabhängigen Normalmessungen eine halbe Intervallbreite von höchstens 0,5 °C bei 95 %. Löse 1,96·2/√n≤0,5. Mindestens 62 Messungen sind nötig."
+        }
+      ],
+      "recall": {
+        "task": "Ein Labor mittelt unabhängige Normalmessungen bei bekanntem σ. Es wechselt von 9 auf 36 Messungen. Wie ändert sich die Breite seines 95-%-Intervalls für μ?",
+        "solution": "Sie halbiert sich. Bei gleichem Niveau ist die Breite proportional zu 1/√n. Der Quotient √9/√36 ergibt 1/2.",
+        "hint": "Die Breite wird geviertelt. Welche Größe schrumpft um den Faktor vier, Varianz oder Standardabweichung des Mittels?"
+      }
+    },
+    {
+      "id": "13G",
+      "title": "Wann zweifeln wir?",
+      "requires": [
+        "12J",
+        "11I"
+      ],
+      "scope": "Ein- und zweiseitige Binomialtests, Nullhypothese, Niveau, Fehlerarten, Güte und Stichprobenumfang",
+      "track": "B2",
+      "works": [
+        {
+          "id": "m13g01",
+          "title": "Das Versprechen der Gärtnerei",
+          "format": "D",
+          "seconds": 146,
+          "field": "test",
+          "brief": "Die Keimchance soll über 80 % liegen. Lege vor der Saat beide Hypothesen und die Richtung fest. Zu H₀ gehört p≤0,8, zu H₁ gehört p>0,8. Viele Erfolge sprechen gegen H₀."
+        },
+        {
+          "id": "m13g02",
+          "title": "Wann ist viel zu viel?",
+          "format": "E",
+          "seconds": 274,
+          "field": "test",
+          "brief": "Im Binomialmodell mit unabhängigen Versuchen und festem p wandert eine Grenze vom Rand her. Das Niveau begrenzt die Verwerfungswahrscheinlichkeit unter H₀."
+        },
+        {
+          "id": "m13g03",
+          "title": "Sechzehnmal Kopf",
+          "format": "K",
+          "seconds": 318,
+          "field": "test",
+          "brief": "Teste bei 20 unabhängigen Münzwürfen H₀ mit p=0,5 gegen p>0,5. Finde die kleinste Grenze für höchstens 5 % Fehler erster Art. Ab 15 Köpfen rund 2,07 %. Bei 16 verwerfen."
+        },
+        {
+          "id": "m13g04",
+          "title": "Zwei Enden der Verteilung",
+          "format": "E",
+          "seconds": 223,
+          "field": "test",
+          "brief": "Der gezeigte zweiseitige Test verteilt das Niveau zu gleichen Teilen auf beide Ränder. Bei diskreten Trefferzahlen bleiben oft beide Summen unter ihrer jeweiligen Grenze."
+        },
+        {
+          "id": "m13g05",
+          "title": "Ein zweiter Blick auf die Münze",
+          "format": "U",
+          "seconds": 259,
+          "field": "test",
+          "brief": "Teste 16 Köpfe aus 20 unabhängigen Würfen gegen H₀ mit p=0,5. Nutze je 2,5 % pro Rand. Die weitesten zulässigen Randbereiche bis 5 und ab 15 haben zusammen rund 4,14 %."
+        },
+        {
+          "id": "m13g06",
+          "title": "Zweimal falsch entschieden",
+          "format": "E",
+          "seconds": 248,
+          "field": "test",
+          "brief": "Unter H₀ ist eine Ablehnung ein Fehler erster Art, unter H₁ das Beibehalten ein Fehler zweiter Art. Die Gütekurve zeigt für jedes p die Verwerfungswahrscheinlichkeit."
+        },
+        {
+          "id": "m13g07",
+          "title": "Neun von zehn",
+          "format": "D",
+          "seconds": 183,
+          "field": "test",
+          "brief": "Teste H₀ mit p=0,5 gegen höhere p. Verwirf ab 9 Treffern in 10 unabhängigen Versuchen. Belege das Risiko erster Art 11/1024 mit den Wahrscheinlichkeiten für 9 und 10 Treffer."
+        },
+        {
+          "id": "m13g08",
+          "title": "Fünf Erfolge in Folge",
+          "format": "P",
+          "seconds": 164,
+          "field": "test",
+          "brief": "Wir testen H₀ mit p=1/2 einseitig auf ein höheres p. Reichen fünf Erfolge in fünf unabhängigen Versuchen zur Ablehnung auf dem 5-%-Niveau?",
+          "solution": "Ja, bei vorher festgelegter Testrichtung. Unter H₀ beträgt die Wahrscheinlichkeit für fünf Erfolge 1/32=3,125 %. Ein zweiseitiger Test beider Extreme ergäbe 1/16=6,25 %.",
+          "hint": "Welche Ergebnisse gelten vor dem Versuch als mindestens so extrem?"
+        },
+        {
+          "id": "m13g09",
+          "title": "Eine größere Saat",
+          "format": "T",
+          "seconds": 427,
+          "field": "test",
+          "brief": "Teste p=0,5 gegen p=0,7 mit unabhängigen Versuchen. Verwirf ab 60 % Treffern. Zeige für n=20 und 100, wie α von 25,17 auf 2,84 % und β von 11,33 auf 1,25 % sinkt."
+        }
+      ],
+      "recall": {
+        "task": "Eine Maschine markiert vier Teile unabhängig mit Chance p. Gegen p=1/2 wird bei mindestens drei Markierungen auf größeres p entschieden. Hält die Regel ein Niveau von 25 % ein?",
+        "solution": "Nein. Unter H₀ zählen vier Folgen mit drei und eine mit vier Markierungen. Das Risiko erster Art ist 5/16 und damit größer als 1/4.",
+        "hint": "Nur genau drei Treffer werden gezählt. Was entscheidet die Regel bei vier?"
+      }
+    },
+    {
+      "id": "13H",
+      "title": "Welche Zahlen fehlen noch?",
+      "requires": [
+        "10J",
+        "11A",
+        "10C"
+      ],
+      "scope": "Zahlbereiche, komplexe Zahlen als Paare, Drehstreckung, Polynomwurzeln und Grenzen der Ordnung",
+      "track": "Vertiefung",
+      "works": [
+        {
+          "id": "m13h01",
+          "title": "Rosetten am Bach",
+          "format": "S",
+          "seconds": 139,
+          "field": "complex",
+          "brief": "Lege einen Punkt in die Zahlenebene und wähle Drehwinkel und Streckfaktor. Wiederhole die Bewegung und sammle geschlossene Rosetten oder offene Spiralen."
+        },
+        {
+          "id": "m13h02",
+          "title": "Hinter dem Zahlenstrahl",
+          "format": "E",
+          "seconds": 267,
+          "field": "complex",
+          "brief": "Von ℕ über ℤ, ℚ und ℝ führt x²=−1 zur Ebene der Paare. (0,1) heißt i. Mit i²=−1 und dem Verteilungsgesetz entstehen die Rechenregeln für (a+bi)(c+di)."
+        },
+        {
+          "id": "m13h03",
+          "title": "Zwei Bewegungen",
+          "format": "K",
+          "seconds": 202,
+          "field": "complex",
+          "brief": "Zeichne z=2+i. Vergleiche Addition und Multiplikation mit 1+i anhand der Endpunkte. Erwartet sind 3+2i und 1+3i. Zeige beim Produkt die Drehung um 45° und den Faktor √2."
+        },
+        {
+          "id": "m13h04",
+          "title": "Winkel wandern mit",
+          "format": "E",
+          "seconds": 253,
+          "field": "complex",
+          "brief": "Ein Pfeil durchläuft den Kreis. Beim Multiplizieren komplexer Zahlen ungleich null addieren sich die Winkel und multiplizieren sich die Beträge. So entstehen Potenzen."
+        },
+        {
+          "id": "m13h05",
+          "title": "Vier Lichter am Kreis",
+          "format": "U",
+          "seconds": 231,
+          "field": "complex",
+          "brief": "Markiere alle Lösungen von z⁴=1 und prüfe sie durch Potenzieren. Auf dem Einheitskreis liegen 1, i, −1 und −i in gleichen Winkelabständen."
+        },
+        {
+          "id": "m13h06",
+          "title": "Die Vierteldrehung",
+          "format": "P",
+          "seconds": 135,
+          "field": "complex",
+          "brief": "Welche geometrische Abbildung bedeutet die Multiplikation mit i? Warum passt das zu i²=−1?",
+          "solution": "Eine Vierteldrehung gegen den Uhrzeigersinn um 0. Zweimal drehen ergibt (−x,−y).",
+          "hint": "Zeige erst, wohin 1 und i wandern."
+        },
+        {
+          "id": "m13h07",
+          "title": "Warum links und rechts nicht reichen",
+          "format": "B",
+          "seconds": 302,
+          "field": "complex",
+          "brief": "Widerlege eine mit Addition und Multiplikation verträgliche Körperordnung auf ℂ. Begründe, warum jedes Quadrat nichtnegativ sein müsste, während i²=−1 gilt."
+        }
+      ],
+      "recall": {
+        "task": "Auf einer Karte entspricht eine Bewegung dem komplexen Vektor 2−i. Die Karte wird um 180° gedreht und dreifach vergrößert. Bestimme den Faktor und den neuen Vektor.",
+        "solution": "Der Faktor −3 verbindet eine halbe Drehung mit Streckung um 3. Es folgt −3(2−i)=−6+3i.",
+        "hint": "Nur eine Koordinate wechselt das Vorzeichen. Wohin zeigen nach einer halben Drehung beide Achsen?"
+      }
+    },
+    {
+      "id": "13I",
+      "title": "Die Struktur hinter den Wegen",
+      "requires": [
+        "13D",
+        "12G",
+        "11J"
+      ],
+      "scope": "Lineare Abbildungen, Basis, Dimension, Kern, Lösbarkeit und Beweis durch Gegenbeispiel",
+      "track": "Vertiefung",
+      "works": [
+        {
+          "id": "m13i01",
+          "title": "Ein Schatten verliert die Höhe",
+          "format": "F",
+          "seconds": 67,
+          "field": "linear",
+          "brief": "Senkrechtes Licht wirft den Schatten eines Drahtmodells auf den Tisch. Beliebig viele Punkte entlang eines senkrechten Fadens fallen im Schatten zusammen."
+        },
+        {
+          "id": "m13i02",
+          "title": "Zwei Pfeile genügen",
+          "format": "E",
+          "seconds": 292,
+          "field": "basis",
+          "brief": "Bilder der Basisvektoren bestimmen jede lineare Abbildung der Ebene. Ein Gitter zeigt, warum sich die Bilder beliebiger Linearkombinationen aus den Spalten ergeben."
+        },
+        {
+          "id": "m13i03",
+          "title": "Ein schiefes Gitter",
+          "format": "K",
+          "seconds": 247,
+          "field": "basis",
+          "brief": "Prüfe, ob (1,1) und (1,−1) eine Basis von ℝ² bilden. Stelle (5,1) in dieser Basis dar. Die Determinante −2 belegt Unabhängigkeit, die Koordinaten sind 3 und 2."
+        },
+        {
+          "id": "m13i04",
+          "title": "Was im Schatten fehlt",
+          "format": "E",
+          "seconds": 255,
+          "field": "linear",
+          "brief": "Bei (x,y,z)↦(x,y) bleibt das Bild zweidimensional. Der Kern ist eine Gerade. Getrennte Farben zeigen, wie sich Bild- und Kerndimension zur Ausgangsdimension ergänzen."
+        },
+        {
+          "id": "m13i05",
+          "title": "Keine Gerade durch null",
+          "format": "D",
+          "seconds": 171,
+          "field": "linear",
+          "brief": "Ein Versatz T(x,y)=(x+1,y) erhält parallele Linien. Prüfe, ob er linear ist. Ein Gegenbeispiel genügt. T(0,0)=(1,0) verletzt die notwendige Bedingung."
+        },
+        {
+          "id": "m13i06",
+          "title": "Ein verlorener Wert",
+          "format": "P",
+          "seconds": 156,
+          "field": "linear",
+          "brief": "Ist die Projektion (x,y) ↦ (x,0) umkehrbar?",
+          "solution": "Nein. Der Kern enthält alle (0,y). Verschiedene Punkte mit demselben x fallen zusammen.",
+          "hint": "Was passiert mit der zweiten Koordinatenrichtung?"
+        },
+        {
+          "id": "m13i07",
+          "title": "Welche Bilder gibt es?",
+          "format": "T",
+          "seconds": 345,
+          "field": "linear",
+          "brief": "Für T(x,y)=(x+2y,2x+4y) löse T(v)=(3,6) und T(v)=(3,5). Zeige alle Lösungen (3−2t,t) im ersten Fall und begründe die Unlösbarkeit im zweiten."
+        }
+      ],
+      "recall": {
+        "task": "Eine Zeichenmaschine bildet den ersten Standardbasisvektor auf (1,2), den zweiten auf (2,4) ab. Finde bei linearer Steuerung eine Bewegung ungleich null ohne Stiftbewegung.",
+        "solution": "Der zweite Bildvektor ist das Doppelte des ersten. Daher liegt (2,−1) im Kern. Jedes von null verschiedene Vielfache mit Probe gilt.",
+        "hint": "Eine Nullspalte wird gesucht. Welche zwei Bewegungen ergeben dasselbe Bild und löschen sich mit umgekehrtem Vorzeichen aus?"
+      }
+    },
+    {
+      "id": "13J",
+      "title": "Warum Näherungen gelingen",
+      "requires": [
+        "11A",
+        "12C",
+        "13A"
+      ],
+      "scope": "Fehlerschranken, Konvergenzbeweis, Stetigkeitsannahmen, Vergleich von Näherungsverfahren",
+      "track": "Vertiefung",
+      "works": [
+        {
+          "id": "m13j01",
+          "title": "Ein schmaler Steg",
+          "format": "K",
+          "seconds": 172,
+          "field": "bisect",
+          "brief": "Halbiere [1,2] dreimal für f(x)=x²−2. Halte die Vorzeichen der neuen Grenzen fest. Die Wurzel liegt zwischen 1,375 und 1,5."
+        },
+        {
+          "id": "m13j02",
+          "title": "Ein Versprechen der Stetigkeit",
+          "format": "E",
+          "seconds": 281,
+          "field": "continuity",
+          "brief": "Auf [1,2] sichert der Zwischenwertsatz bei Vorzeichenwechsel eine Nullstelle. Nach n Halbierungen beträgt die Breite 2^(−n), der Fehler der Mitte höchstens die Hälfte."
+        },
+        {
+          "id": "m13j03",
+          "title": "Wechsel ohne Treffer",
+          "format": "D",
+          "seconds": 141,
+          "field": "continuity",
+          "brief": "Prüfe den Schluss von verschiedenen Vorzeichen an −1 und 1 auf eine Nullstelle dazwischen. Zeige mit 1/x, wo die Stetigkeitsannahme scheitert."
+        },
+        {
+          "id": "m13j04",
+          "title": "Beliebig genau",
+          "format": "B",
+          "seconds": 244,
+          "field": "bisect",
+          "brief": "Halbiere bei stetigem f mit Vorzeichenwechsel ab Breite L. Belege die Fehlerschranke L/2^(n+1) für die Mitte nach n Schritten. Begründe Konvergenz über die Schachtelung."
+        },
+        {
+          "id": "m13j05",
+          "title": "Die schnelle Tangente",
+          "format": "E",
+          "seconds": 239,
+          "field": "newton",
+          "brief": "Die Newton-Schritte für x²−2 und die Intervallhalbierung laufen parallel. Die Tangente ist schnell in Wurzelnähe, doch ein horizontaler Start kann den Schritt verhindern."
+        },
+        {
+          "id": "m13j06",
+          "title": "Nach der zehnten Teilung",
+          "format": "P",
+          "seconds": 150,
+          "field": "bisect",
+          "brief": "Wie breit ist ein Intervall der Breite 1 nach zehn Halbierungen? Wann bleibt darin eine Nullstelle gesichert?",
+          "solution": "1/1024. Bei einer stetigen Funktion mit verschiedenem Vorzeichen an den Enden behält man die Hälfte mit Vorzeichenwechsel oder trifft die Nullstelle genau.",
+          "hint": "Gilt dieselbe Garantie für 1/x über ein Intervall durch 0?"
+        },
+        {
+          "id": "m13j07",
+          "title": "Ein scheinbar guter Start",
+          "format": "T",
+          "seconds": 318,
+          "field": "newton",
+          "brief": "Teste Newton an x³−2x+2 ab 0. Zeige den Zyklus 0 → 1 → 0. Finde ein sicheres Startintervall zur Halbierung. Bei −2 und −1 haben die Werte verschiedene Vorzeichen."
+        }
+      ],
+      "recall": {
+        "task": "Eine Nullstelle liegt in einem 12 m breiten Intervall. Jede Halbierung schließt sie weiter ein. Ab wann beträgt der Fehler der Mitte sicher höchstens 0,4 m?",
+        "solution": "Nach vier Halbierungen. Die halbe Restbreite ist 6/2ⁿ m. Nach drei Schritten sind es 0,75 m, nach vier 0,375 m.",
+        "hint": "Die ganze Restbreite wird als Fehler angesetzt. Wie weit liegt die Intervallmitte vom entfernteren Rand entfernt?"
+      }
+    },
+    {
+      "id": "13K",
+      "title": "Ein Gutachten prüfen",
+      "requires": [
+        "12J",
+        "12L",
+        "13A"
+      ],
+      "scope": "Offene Modellierung, Datenherkunft, Sensitivität, Fehleranalyse, Darstellung mit und ohne digitale Hilfen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m13k01",
+          "title": "Die Lücke im Messbuch",
+          "format": "F",
+          "seconds": 78,
+          "field": "model",
+          "brief": "Zwischen zwei Bleistiftpunkten im Pegelheft bleibt Papier frei. Zwei mögliche Wasserlinien füllen die Lücke, eine davon reicht bis an die Brücke."
+        },
+        {
+          "id": "m13k02",
+          "title": "Was im Bericht fehlt",
+          "format": "E",
+          "seconds": 263,
+          "field": "model",
+          "brief": "Messort, Bezugsniveau, Ablesezeit und Rundung stehen neben einer Pegeltabelle. Dieselben Daten wirken bei abgeschnittener Achse bedrohlicher. Die Skala wird offengelegt."
+        },
+        {
+          "id": "m13k03",
+          "title": "Zwei Nullpunkte",
+          "format": "D",
+          "seconds": 197,
+          "field": "units",
+          "brief": "Ein Pegel zeigt 18 cm über der Marke 2 m, ein anderer 25 cm über 1,9 m. Vergleiche die Stände bei gemeinsamer Höhenbasis. 2,18 m liegt 3 cm über 2,15 m."
+        },
+        {
+          "id": "m13k04",
+          "title": "Ein verborgener Scheitel",
+          "format": "K",
+          "seconds": 275,
+          "field": "model",
+          "brief": "Zeichne durch (0,2) und (2,2) von Hand eine Gerade und digital eine Parabel mit Maximum 3. Belege die Übereinstimmung an beiden Enden. Möglich ist 3−(t−1)²."
+        },
+        {
+          "id": "m13k05",
+          "title": "Wie weit reicht ein Messwert?",
+          "format": "E",
+          "seconds": 210,
+          "field": "model",
+          "brief": "Eine Schranke für den Betrag der Änderungsrate erzeugt um zwei exakte Messpunkte je einen Fächer möglicher Werte. Der wahre Zwischenstand liegt in beiden Fächern."
+        },
+        {
+          "id": "m13k06",
+          "title": "Das Urteil im Messbuch",
+          "format": "P",
+          "seconds": 143,
+          "field": "model",
+          "brief": "Zwei Pegelmessungen stimmen mit einer Prognose überein. Belegen sie den höchsten Tagesstand?",
+          "solution": "Nein. Zwischen beiden Zeitpunkten kann ein Maximum liegen. Fordere engere Messungen oder begründe eine Schranke für die Änderungsrate.",
+          "hint": "Zeichne zwei verschiedene Kurven durch dieselben Messpunkte."
+        },
+        {
+          "id": "m13k07",
+          "title": "Bleibt die Marke trocken?",
+          "format": "T",
+          "seconds": 386,
+          "field": "model",
+          "brief": "Zwei Messungen im Abstand von 2 h zeigen 2 m ±0,05 m. Prüfe die Marke 2,4 m bei maximal 0,3 m/h Änderung in beide Richtungen. Die nähere Messung sichert höchstens 2,35 m."
+        }
+      ],
+      "recall": {
+        "task": "Zwei Hütten melden 14 und 15 °C, jeweils auf ganze Grad gerundet. Beweist das mindestens 1 °C Unterschied? Begründe mit möglichen Rohwerten.",
+        "solution": "Nein. 14,4 und 14,6 °C liefern die Anzeigen, unterscheiden sich aber nur um 0,2 °C. Jedes gültige Wertepaar mit kleinerer Differenz zählt.",
+        "hint": "Die Anzeigen werden für exakte Werte gehalten. Welche beiden Rohwerte liegen knapp unter und über 14,5 °C?"
+      }
+    },
+    {
+      "id": "13L",
+      "title": "Jahresblick · Das ganze Tal",
+      "requires": [
+        "13K",
+        "9G",
+        "12L",
+        "10I"
+      ],
+      "scope": "Analysis, Raum, Zufall und Beweis verbinden, Alternativen verteidigen und Übertragbarkeit prüfen",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m13l01",
+          "title": "Die Reise eines Tropfens",
+          "format": "F",
+          "seconds": 104,
+          "field": "flow",
+          "brief": "Vom Dach aus Klasse 7 wandert das Bild zum Speicher. Die Skala geht in eine Flusskurve über. Am Rand des Beckens verschwindet ein Teil der Wasserlinie über die Kante."
+        },
+        {
+          "id": "m13l02",
+          "title": "Drei Größen am Rand",
+          "format": "E",
+          "seconds": 248,
+          "field": "flow",
+          "brief": "Die Bilanz aus Klasse 12 bekommt eine Obergrenze. Bei vollem Speicher fließt positiver Überschuss ab. Sobald die äußere Rate negativ wird, sinkt der Inhalt wieder."
+        },
+        {
+          "id": "m13l03",
+          "title": "Die letzte Handbreit",
+          "format": "K",
+          "seconds": 214,
+          "field": "space",
+          "brief": "Ein quaderförmiges Becken misst innen 40 cm × 30 cm × 10 cm. Baue seine Volumenskala. Zeige 1,2 l je cm und markiere den Start von 5 l bei 25/6 cm."
+        },
+        {
+          "id": "m13l04",
+          "title": "Vor dem ersten Überlauf",
+          "format": "U",
+          "seconds": 228,
+          "field": "flow",
+          "brief": "In das Becken mit 5 l Start fließt netto q(t)=4−t l/min vor Überlauf. Ermittle, wann 12 l erstmals erreicht sind. Löse 5+4t−t²/2=12 und begründe t=4−√2 min."
+        },
+        {
+          "id": "m13l05",
+          "title": "Ein wechselhafter Nachmittag",
+          "format": "D",
+          "seconds": 234,
+          "field": "random",
+          "brief": "Zu Beginn gilt für alle 6 min q(t)=4−t mit Chance 0,3, sonst 3−t in l/min. Prüfe ab 5 l die Spitzen ohne Begrenzung. 13 und 9,5 l ergeben 30 % Überlaufrisiko bei 12 l."
+        },
+        {
+          "id": "m13l06",
+          "title": "Was im Becken bleibt",
+          "format": "P",
+          "seconds": 219,
+          "field": "flow",
+          "brief": "Ein 12-l-Becken enthält 5 l. Wie in 12L gilt q(t)=4−t in l/min für 0≤t≤6. Überschuss läuft frei ab. Wie viel läuft über und wie viel bleibt am Ende?",
+          "solution": "Bis Minute 4 kommen 8 l hinzu, davon läuft 1 l über. Danach fließen 2 l ab, also bleiben 10 l. Eine reine Endbilanz würde den Überlauf übersehen.",
+          "hint": "Prüfe die Obergrenze im ganzen Intervall. Was geschieht nach dem Höchststand?"
+        },
+        {
+          "id": "m13l07",
+          "title": "Ein Entwurf für das Tal",
+          "format": "T",
+          "seconds": 514,
+          "field": "model",
+          "brief": "Begründe für 5 l Start und q(t)=a−t l/min mit 3≤a≤4,2 auf [0,6] min die sichere Höhe. Das Maximum 5+a²/2 erreicht 13,82 l. Bei 1 200 cm² erfordert das aufgerundet 11,52 cm."
+        }
+      ],
+      "recall": {
+        "task": "Leere Quaderwanne mit 2 m² Boden. Für 2 h gilt q(t)=t l/h, bei Regen durchgehend 3t l/h. Regenchance 1/4. Wie wahrscheinlich sind am Ende mehr als 2 mm Wasserhöhe?",
+        "solution": "Die Integrale liefern 2 l bzw. 6 l. Das ergibt 1 bzw. 3 mm Höhe. Nur bei Regen, also mit Chance 1/4, wird die Marke überschritten.",
+        "hint": "Liter und Millimeter werden gleichgesetzt. Wie viele Liter liegen 1 mm hoch auf 2 m²?"
+      }
+    }
+  ]
+}

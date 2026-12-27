@@ -1,0 +1,966 @@
+{
+  "grade": 8,
+  "question": "Welche Regel verbindet zwei Größen?",
+  "intro": "Eine Messlatte gehört jetzt zu einer Uhr. Gleichzeitig lassen sich aus einem Schatten Längen bestimmen, die niemand direkt messen kann.",
+  "entry": "Unterscheide 3 l/min und 3 l. Löse 2x+5=17 und prüfe das Ergebnis. Bei Bedarf 7D und 7G.",
+  "proof": "Ein Dreieck lässt sich beliebig ziehen. Wann bezeichnet das Bild einen Beweis? Begründe den rechten Winkel bei Thales aus gleichen Radien.",
+  "zoom": "Wer in einem Term den Anfangsvorrat erkennt, versteht, wann der Dreisatz aus 7 gilt. Und wer die Ähnlichkeit der Steigungsdreiecke sieht, weiß jetzt, warum zwei beliebige Punkte der Geraden dieselbe Steigung liefern.",
+  "topics": [
+    {
+      "id": "8A",
+      "title": "Wieder und wieder",
+      "requires": [
+        "7E",
+        "7F"
+      ],
+      "scope": "Zahlenfolgen rekursiv und explizit, Zinseszins, Sparrate und Tilgung in der Tabellenkalkulation",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08a01",
+          "title": "Glühwürmchenschrift",
+          "format": "S",
+          "seconds": 150,
+          "field": "sequence",
+          "brief": "Zeichne mit Lichtpunkten über der Wiese. Jede Berührung lässt dieselbe Figur wiederkehren. Abstand, Zuwachs und Farbe folgen deiner Hand."
+        },
+        {
+          "id": "m08a02",
+          "title": "Eine Reihe kommt dazu",
+          "format": "E",
+          "seconds": 210,
+          "field": "sequence",
+          "brief": "Auf dem Beet wachsen die Reihen von 1 auf 3 auf 5 Setzlinge. Aus zwei neuen Randplätzen pro Reihe entsteht die direkte Zählregel 2n−1 ab n=1."
+        },
+        {
+          "id": "m08a03",
+          "title": "Die gerade Nachbarreihe",
+          "format": "D",
+          "seconds": 100,
+          "field": "sequence",
+          "brief": "Setze 2, 4, 6 fort und liefere zwei Bauanleitungen. Akzeptiert sind etwa Start 2 mit Schritt +2 und 2n für die n-te Reihe ab n=1."
+        },
+        {
+          "id": "m08a04",
+          "title": "Münzen im Licht",
+          "format": "E",
+          "seconds": 240,
+          "field": "finance",
+          "brief": "Drei Jahresenden trennen Einlage und Zins. Auf 200 € folgen bei 3 % jährlich 206 €, 212,18 € und gerundet 218,55 €. Die 18 Cent Zinseszins im zweiten Jahr leuchten."
+        },
+        {
+          "id": "m08a05",
+          "title": "Die Werkstatt spart",
+          "format": "K",
+          "seconds": 270,
+          "field": "finance",
+          "brief": "Starte mit 200 €, jährlich 3 % Zins, dann 10 € Einzahlung. Markiere in der Tabelle das erste Jahr über 250 €. Jahr 4 stimmt, ungerundet endet Jahr 3 bei 249,4544 €."
+        },
+        {
+          "id": "m08a06",
+          "title": "Drei fehlende Zellen",
+          "format": "U",
+          "seconds": 300,
+          "field": "finance",
+          "brief": "100 € wachsen mit fester Einzahlung nach jedem Jahreszins in zwei Jahren auf 142 €. Suche bei 10 % die Sparrate und bei 10 € Rate den Zinssatz. 10 € und 10 % passen."
+        },
+        {
+          "id": "m08a07",
+          "title": "Nach der zweiten Ernte",
+          "format": "P",
+          "seconds": 100,
+          "field": "recurrence",
+          "brief": "Ein Vorrat von 100 Einheiten wächst in jedem Schritt um 10 %. Danach kommen jeweils 5 Einheiten dazu. Wie groß ist er nach zwei Schritten?",
+          "solution": "115, dann 131,5. Neuer Stand = 1,1 mal alter Stand + 5.",
+          "hint": "In welchem Schritt wachsen die ersten fünf zusätzlichen Einheiten mit?"
+        },
+        {
+          "id": "m08a08",
+          "title": "Die letzte Rate",
+          "format": "T",
+          "seconds": 270,
+          "field": "finance",
+          "brief": "Tilge von 200 € Schulden jährlich nach 5 % Zins möglichst viel mit je höchstens 110 €. Gib Tilgung und Schlussrate an. Jahr 1 tilgt 100 €, Jahr 2 kostet 105 €."
+        }
+      ],
+      "recall": {
+        "task": "Ein Vogelhaus hat 80 g Futter. Jeden Tag fressen die Vögel ein Viertel des Vorrats. Abends kommen 20 g dazu. Wie viel liegt nach zehn Tagen darin? Begründe ohne zehn Rechnungen.",
+        "solution": "80 g. Nach einem Tag sind es 0,75 · 80 g + 20 g = 80 g. Weil sich der Ausgangswert wiederholt, gilt das an jedem Abend.",
+        "hint": "Du hast die 20 g vor dem Fressen addiert. Zeichne einen Tag mit drei Feldern für Morgen, nach dem Fressen und Abend."
+      }
+    },
+    {
+      "id": "8B",
+      "title": "Quadrate zerlegen",
+      "requires": [
+        "7F",
+        "V6"
+      ],
+      "scope": "Alle drei binomischen Formeln geometrisch und algebraisch, faktorisieren",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08b01",
+          "title": "Die doppelte Ecke",
+          "format": "F",
+          "seconds": 55,
+          "field": "identity",
+          "brief": "An zwei Seiten eines quadratischen Holzstegs wächst ein heller Rand. Nur die kleine Ecke bleibt dunkel, bis das letzte Brett einrastet."
+        },
+        {
+          "id": "m08b02",
+          "title": "Vier Stücke aus einem Quadrat",
+          "format": "E",
+          "seconds": 200,
+          "field": "identity",
+          "brief": "Zwei Schnitte zerlegen das Quadrat der Seite a+b. Die Kamera bleibt senkrecht. Beide ab-Rechtecke wandern getrennt in a²+2ab+b²."
+        },
+        {
+          "id": "m08b03",
+          "title": "Der Rand wird schmaler",
+          "format": "K",
+          "seconds": 140,
+          "field": "identity",
+          "brief": "Nimm einem Quadrat der Seite 12 oben und rechts je 2 Einheiten weg. Färbe die doppelt gezählte Ecke und ergänze 144−48+4=100."
+        },
+        {
+          "id": "m08b04",
+          "title": "Das fehlende Stück",
+          "format": "E",
+          "seconds": 165,
+          "field": "identity",
+          "brief": "Aus a² fällt ein Quadrat b² heraus. Für a>b>0 wird der Rest zu einem Rechteck mit Seiten a−b und a+b. Ausmultiplizieren zeigt die allgemeine Gleichheit."
+        },
+        {
+          "id": "m08b05",
+          "title": "Zurück zum Bauplan",
+          "format": "U",
+          "seconds": 240,
+          "field": "identity",
+          "brief": "Zerlege x²+8x+16, x²−8x+16 und x²−16 in Faktoren. Die ersten beiden ergeben (x+4)² und (x−4)², das letzte (x−4)(x+4)."
+        },
+        {
+          "id": "m08b06",
+          "title": "Kurz vor fünfzig",
+          "format": "P",
+          "seconds": 75,
+          "field": "identity",
+          "brief": "Bestimme 49² ohne schriftliches Multiplizieren.",
+          "solution": "(50−1)² = 2 500−100+1 = 2 401.",
+          "hint": "Welche Ecke wurde zweimal abgezogen?"
+        },
+        {
+          "id": "m08b07",
+          "title": "Zwischen den Quadraten",
+          "format": "T",
+          "seconds": 180,
+          "field": "identity",
+          "brief": "Begründe, warum zwei aufeinanderfolgende Quadratzahlen immer ungeraden Abstand haben. Der Nachweis muss (n+1)²−n²=2n+1 oder einen gleichwertigen Rand zeigen."
+        }
+      ],
+      "recall": {
+        "task": "Ein Webrahmen misst (x+3) cm mal (x−3) cm, x>3. Wie viel kleiner ist seine Fläche als die eines Quadrats mit Seite x cm? Gilt das für jedes erlaubte x?",
+        "solution": "Die Fläche ist immer um 9 cm² kleiner. Der Nachweis muss (x+3)(x−3)=x²−9 oder eine gleichwertige Zerlegung zeigen.",
+        "hint": "Du hast die Änderungen der Seiten gegeneinander aufgehoben. Multipliziere jeden Term der ersten Klammer mit jedem der zweiten."
+      }
+    },
+    {
+      "id": "8C",
+      "title": "Ein Punkt wandert",
+      "requires": [
+        "7G",
+        "7D",
+        "V6"
+      ],
+      "scope": "Eindeutige Zuordnung, Definitions- und Wertemenge, Tabelle, Text, Graph, y=mx+b",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08c01",
+          "title": "Hinter dem Lichtpunkt",
+          "format": "S",
+          "seconds": 120,
+          "field": "function",
+          "brief": "Zeichne die Spur einer Laterne über den Hügel. Auf zweitem Papier wächst gleichzeitig eine Linie aus zurückgelegtem Weg und Höhe."
+        },
+        {
+          "id": "m08c02",
+          "title": "Zweimal auf halber Höhe",
+          "format": "D",
+          "seconds": 110,
+          "field": "function",
+          "brief": "Ein Weg steigt von 0 auf 80 m und fällt zurück auf 0. Prüfe beide Zuordnungen. Jede Wegstelle hat eine Höhe, aber zu 40 m Höhe gehören zwei Wegstellen."
+        },
+        {
+          "id": "m08c03",
+          "title": "Eine Spur, vier Sprachen",
+          "format": "E",
+          "seconds": 210,
+          "field": "function",
+          "brief": "Über einem Becken hängen Zeitmarken. Aus 18 l und 3 l Abfluss pro Minute entstehen Text, Tabelle, Linie und V(t)=18−3t bis zur sechsten Minute."
+        },
+        {
+          "id": "m08c04",
+          "title": "Wo der Strich endet",
+          "format": "K",
+          "seconds": 180,
+          "field": "line",
+          "brief": "Zeichne für 18 l bei 3 l Abfluss pro Minute den Graphen bis zum Leerlaufen. Beschrifte beide Achsen. Zeitbereich 0 bis 6 min, Wertebereich 0 bis 18 l."
+        },
+        {
+          "id": "m08c05",
+          "title": "Stufen aus Wasser",
+          "format": "E",
+          "seconds": 150,
+          "field": "line",
+          "brief": "Steigungsdreiecke an y=mx+b wachsen mit der Zeitskala. Der Quotient Δy/Δx bleibt fest. Ein farbiger Punkt auf der Hochachse hält b fest."
+        },
+        {
+          "id": "m08c06",
+          "title": "Die Pegelschreiberin",
+          "format": "U",
+          "seconds": 180,
+          "field": "function",
+          "brief": "Verbinde Messungen um 6, 8, 10 und 12 Uhr mit 4, 9, 7 und 2 cm geradlinig. Markiere Maximum, Minimum und Abnahme. Hoch um 8, Tief um 12, fallend ab 8 Uhr."
+        },
+        {
+          "id": "m08c07",
+          "title": "Die fehlenden Minuten",
+          "format": "P",
+          "seconds": 105,
+          "field": "line",
+          "brief": "Nach 2 min sind 11 l im Fass, nach 5 min 20 l. Gib ein lineares Modell an.",
+          "solution": "V(t)=3t+5 mit t in Minuten und V in Litern. Der Zufluss beträgt 3 l/min. Die 5 l zu Beginn ergeben sich durch Rückrechnung im Modell.",
+          "hint": "Betrachte nur die Veränderung über drei Minuten."
+        },
+        {
+          "id": "m08c08",
+          "title": "Zwei offene Ventile",
+          "format": "T",
+          "seconds": 210,
+          "field": "ineq",
+          "brief": "Vergleiche 20−2t und 5+t Liter für 0 bis 10 Minuten. Markiere, wann das erste Fass mehr enthält. Das Intervall beginnt bei 0 und endet vor Minute 5."
+        }
+      ],
+      "recall": {
+        "task": "Eine Kerze brennt gleichmäßig ab. Nach 1 h ist sie 19 cm hoch, nach 4 h noch 10 cm. Gib die Höhe als Funktion der Brenndauer und den theoretischen Zeitpunkt des Abbrennens an.",
+        "solution": "Die Höhe sinkt um 9 cm in 3 h. Für t in Stunden gilt h(t)=22−3t in cm. Die Nullstelle liegt bei 22/3 h, also nach 7 h 20 min.",
+        "hint": "Du startest bei 19 cm. Trage beide Messungen auf einer Zeitachse ein. Wo liegt die noch unangezündete Kerze?"
+      }
+    },
+    {
+      "id": "8D",
+      "title": "Wo treffen wir uns?",
+      "requires": [
+        "8C"
+      ],
+      "scope": "Geradenlagen, Steigungsdreieck, lineare Systeme, Einsetzen, Gleichsetzen und Addieren",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08d01",
+          "title": "Auf beiden Ufern",
+          "format": "F",
+          "seconds": 60,
+          "field": "line",
+          "brief": "Zwei Lichtlinien steigen an den Pegellatten des Bachs unterschiedlich schnell. Im Moment gleicher Höhe schließen sich ihre Spiegelbilder zu einer Linie."
+        },
+        {
+          "id": "m08d02",
+          "title": "Eine Stelle für beide",
+          "format": "E",
+          "seconds": 205,
+          "field": "system",
+          "brief": "Aus (−1,2) und (3,8) folgen Steigung 6/4 und Achsenabschnitt 3,5. Eine zweite Gerade schneidet die erste. Beide Gleichungen gelten im selben Punkt."
+        },
+        {
+          "id": "m08d03",
+          "title": "Kreuzen, mitlaufen, zusammenfallen",
+          "format": "D",
+          "seconds": 130,
+          "field": "system",
+          "brief": "Vergleiche y=2x+1 mit y=5−x, y=2x+3 und 2y=4x+2. Gib die Zahl gemeinsamer Punkte an und begründe sie. Einer, keiner, unendlich viele."
+        },
+        {
+          "id": "m08d04",
+          "title": "Einsetzen und gleichsetzen",
+          "format": "E",
+          "seconds": 210,
+          "field": "system",
+          "brief": "Zwei Bänder tragen y=2x+1 und x+y=7. Auf einem Weg wird y direkt eingesetzt. Auf dem anderen werden 2x+1 und 7−x gleichgesetzt. Beide Wege führen zu (2,5)."
+        },
+        {
+          "id": "m08d05",
+          "title": "Eine Zeile verschwindet",
+          "format": "K",
+          "seconds": 180,
+          "field": "system",
+          "brief": "Addiere x+y=7 und x−y=1 auf einer Waage. Halte den Schritt fest, bei dem y wegfällt. Aus 2x=8 folgen x=4 und y=3."
+        },
+        {
+          "id": "m08d06",
+          "title": "Am gleichen Pegel",
+          "format": "P",
+          "seconds": 95,
+          "field": "system",
+          "brief": "Wann stimmen 3t+5 und t+13 überein?",
+          "solution": "Bei t=4 ergeben beide Terme 17. Erhöht sich t um 1, schrumpft der anfängliche Vorsprung von 8 um 2.",
+          "hint": "Lies den Schnittpunkt als gemeinsame Lösung."
+        },
+        {
+          "id": "m08d07",
+          "title": "Saatgut für fünf Beete",
+          "format": "T",
+          "seconds": 240,
+          "field": "system",
+          "brief": "Packe in fünf Beutel je 3 oder 7 Samen, insgesamt 23. Gib System und Lösung an. Aus x+y=5 und 3x+7y=23 folgen drei kleine und zwei große Beutel."
+        }
+      ],
+      "recall": {
+        "task": "Eine Fähre nimmt für zwei Erwachsene und drei Kinder 21 €, für zwei Erwachsene und ein Kind 15 €. Bestimme beide Einzelpreise und prüfe sie an beiden Fahrten.",
+        "solution": "Zwei zusätzliche Kinder kosten 6 €. Pro Kind sind es 3 €, pro Erwachsenem 6 €. Beide Summen müssen stimmen, 12+9=21 und 12+3=15.",
+        "hint": "Du hast die Preisdifferenz einem Kind zugeschrieben. Streiche auf beiden Fahrkarten dieselben Reisenden."
+      }
+    },
+    {
+      "id": "8E",
+      "title": "Verbotene Werte",
+      "requires": [
+        "8C",
+        "8B"
+      ],
+      "scope": "Antiproportionale und gebrochen-rationale Funktionen, Bruchterme und Bruchgleichungen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08e01",
+          "title": "Fünf Hähne",
+          "format": "D",
+          "seconds": 120,
+          "field": "ratio",
+          "brief": "Ein Hahn liefert 3 l/min und füllt das Becken in 8 min. Sage beides für fünf gleiche unabhängige Hähne voraus. 15 l/min und 1,6 min halten 24 l fest."
+        },
+        {
+          "id": "m08e02",
+          "title": "Die Kurve neben der Achse",
+          "format": "E",
+          "seconds": 175,
+          "field": "hyper",
+          "brief": "Über der Tabelle für 24/x biegt sich die Hyperbel. Die mathematische Fortsetzung hat zwei Äste. Der Versuch mit Hähnen liefert nur positive ganze x."
+        },
+        {
+          "id": "m08e03",
+          "title": "Eine Lücke wandert",
+          "format": "K",
+          "seconds": 175,
+          "field": "rationalfn",
+          "brief": "Zeichne 6/(x−2)+1. Markiere die beiden Geraden, denen der Graph nahekommt, und einen Punkt auf jedem Ast. Prüfe x=2, y=1 sowie etwa (1,−5) und (3,7)."
+        },
+        {
+          "id": "m08e04",
+          "title": "Nur ganze Faktoren",
+          "format": "E",
+          "seconds": 200,
+          "field": "rational",
+          "brief": "Die Teile eines Bruchterms liegen auf Holzleisten. (x²−4)/(x−2) wird durch Faktorisieren zu x+2. Die ausgesparte Stelle bei 2 bleibt als offener Ring."
+        },
+        {
+          "id": "m08e05",
+          "title": "Den Nenner im Blick",
+          "format": "U",
+          "seconds": 210,
+          "field": "rational",
+          "brief": "Fasse 3/x+2/x zusammen und löse 12/(x−1)=4. Notiere vorab die Sperrwerte. Erwartet sind 5/x mit x≠0 und x=4 nach Ausschluss von 1."
+        },
+        {
+          "id": "m08e06",
+          "title": "Der offene Punkt",
+          "format": "P",
+          "seconds": 100,
+          "field": "rational",
+          "brief": "Darf man (x²−1)/(x−1) für alle x durch x+1 ersetzen?",
+          "solution": "Nur für x ≠ 1. Dort kürzt sich der Faktor x−1, bei 1 bleibt eine Lücke.",
+          "hint": "Welche Zahl durfte ursprünglich nie eingesetzt werden?"
+        },
+        {
+          "id": "m08e07",
+          "title": "Wer hat recht gekürzt?",
+          "format": "T",
+          "seconds": 210,
+          "field": "rational",
+          "brief": "Ein Schüler erklärt (x+3)/x=3 für alle x≠0. Widerlege mit einem Wert und finde die Ausnahme, bei der es stimmt. Bei 1 ergibt sich 4, bei 1,5 die 3."
+        }
+      ],
+      "recall": {
+        "task": "Ein Bildarchiv verteilt 60 Fotos gleichmäßig auf x Seiten. Mit zwei zusätzlichen Seiten wären es 5 Fotos pro Seite. Stelle eine Bruchgleichung auf und bestimme beide Belegungen.",
+        "solution": "60/(x+2)=5 liefert x=10. Ursprünglich sind es 6 Fotos je Seite, danach 5 Fotos auf jeder der 12 Seiten. Nur positive ganze Seitenzahlen zählen.",
+        "hint": "Du hast 60/x+2 gerechnet. Was ändert sich durch zwei neue Seiten, die Zahl der Fotos oder die Zahl der Gruppen?"
+      }
+    },
+    {
+      "id": "8F",
+      "title": "Eine Länge ohne Bruchdarstellung",
+      "requires": [
+        "8B",
+        "7A"
+      ],
+      "scope": "Quadrat- und Kubikwurzeln, Wurzelgesetze, Heron, Intervallschachtelung, Widerspruchsbeweis für √2",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08f01",
+          "title": "Zwei helle Platten",
+          "format": "F",
+          "seconds": 60,
+          "field": "real",
+          "brief": "Vier diagonal halbierte Einheitsquadrate geben je ein Dreieck ab. Die rechten Winkel treffen sich in der Mitte. Das Quadrat der Fläche 2 hat Seitenlänge zwischen 1 und 2."
+        },
+        {
+          "id": "m08f02",
+          "title": "Vom Inhalt zur Kante",
+          "format": "E",
+          "seconds": 195,
+          "field": "root",
+          "brief": "Quadrate und Würfel öffnen sich Schicht für Schicht. Die positive Länge zu 68 cm² liegt zwischen 8 und 9 cm. Die Gleichung x²=68 hat zwei Lösungen."
+        },
+        {
+          "id": "m08f03",
+          "title": "Im kleinen Maßstab",
+          "format": "U",
+          "seconds": 165,
+          "field": "root",
+          "brief": "Vereinfache √72 und bestimme die innere Kante eines Würfels mit 0,125 l Inhalt. Prüfe 6√2 durch Quadrieren und 0,5 dm durch die dritte Potenz."
+        },
+        {
+          "id": "m08f04",
+          "title": "Die Wurzel aus dem Produkt",
+          "format": "E",
+          "seconds": 140,
+          "field": "root",
+          "brief": "Zwei nichtnegative Seiten √a und √b bilden ein Rechteck. Das Quadrat der Maßzahl seines Inhalts ist ab. Das erklärt √a · √b = √(ab)."
+        },
+        {
+          "id": "m08f05",
+          "title": "Darf die Wurzel wandern?",
+          "format": "D",
+          "seconds": 140,
+          "field": "root",
+          "brief": "Vergleiche Addition und Multiplikation unter und vor der Wurzel für 9 und 16. Bei der Summe stehen 5 und 7, beim Produkt zweimal 12."
+        },
+        {
+          "id": "m08f06",
+          "title": "Zwei Ufer rücken näher",
+          "format": "E",
+          "seconds": 220,
+          "field": "bisect",
+          "brief": "Für √7 wandert die Mitte eines Intervalls nach dem Quadrattest an ein Ufer. Daneben gleicht Heron die Seiten x und 7/x eines Rechtecks durch Mitteln an."
+        },
+        {
+          "id": "m08f07",
+          "title": "Drei sichere Stellen",
+          "format": "K",
+          "seconds": 280,
+          "field": "heron",
+          "brief": "Starte Heron für √7 bei 3 im Tabellenblatt. Belege die Rundung auf 2,646 mit Quadraten. Eine mögliche sichere Schranke ist 2,6457 < √7 < 2,6458."
+        },
+        {
+          "id": "m08f08",
+          "title": "Gerade im Verborgenen",
+          "format": "B",
+          "seconds": 230,
+          "field": "div",
+          "brief": "Zeige durch Ausmultiplizieren, dass (2k+1)² für ganze k ungerade ist. Folgere daraus, warum eine gerade Quadratzahl eine gerade Grundzahl verlangt."
+        },
+        {
+          "id": "m08f09",
+          "title": "Der unmögliche Bruch",
+          "format": "P",
+          "seconds": 170,
+          "field": "real",
+          "brief": "Warum lässt sich die Seitenlänge eines Quadrats mit 2 cm² Fläche in Zentimetern nicht als Bruch schreiben?",
+          "solution": "Für einen vollständig gekürzten Bruch p/q wäre p²=2q², also p gerade. Setzt man p=2k ein, folgt q²=2k². Auch q wäre gerade. Dann wäre der Bruch kürzbar.",
+          "hint": "Ist das Quadrat einer ungeraden Zahl gerade oder ungerade?"
+        },
+        {
+          "id": "m08f10",
+          "title": "Eine zweite irrationale Länge",
+          "format": "T",
+          "seconds": 230,
+          "field": "real",
+          "brief": "Beurteile die Seitenlänge eines Quadrats mit 8 m² Fläche in Metern. Zeige, dass ein Bruch für √8 durch Halbieren einen Bruch für √2 liefern würde."
+        }
+      ],
+      "recall": {
+        "task": "Für ein quadratisches Mosaik mit 45 dm² Fläche ist eine 6,7 dm lange Leiste vorgesehen. Reicht sie für eine Seite? Gib die Seitenlänge auch als vereinfachte Wurzel an.",
+        "solution": "Nein. 6,7²=44,89 ist kleiner als 45. Die Seite misst √45 dm = 3√5 dm. Die Entscheidung braucht einen Vergleich ohne Rundung der Wurzel.",
+        "hint": "Die gerundete Wurzel sieht passend aus. Welche Fläche hätte ein Quadrat aus vier genau 6,7 dm langen Leisten?"
+      }
+    },
+    {
+      "id": "8G",
+      "title": "Ein Kreis voller rechter Winkel",
+      "requires": [
+        "7I"
+      ],
+      "scope": "Satz des Thales und Umkehrung, Tangenten konstruieren, Beweiskette",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08g01",
+          "title": "Lichtfäden am See",
+          "format": "S",
+          "seconds": 135,
+          "field": "circle",
+          "brief": "Lass ein Boot um zwei feste Lichter kreisen. Die Verbindungen zu den Ufern ziehen einen Fächer aus Gold und Schilfgrün über das Wasser."
+        },
+        {
+          "id": "m08g02",
+          "title": "Ein Durchmesser, zwei Dreiecke",
+          "format": "E",
+          "seconds": 180,
+          "field": "circle",
+          "brief": "Der bewegte Kreispunkt bleibt über dem Durchmesser. Eine Strecke zum Mittelpunkt teilt den Winkel in zwei Basiswinkel gleichschenkliger Dreiecke."
+        },
+        {
+          "id": "m08g03",
+          "title": "Der Rückweg zum Kreis",
+          "format": "B",
+          "seconds": 210,
+          "field": "circle",
+          "brief": "Ergänze ein rechtwinkliges Dreieck zum Rechteck. Zeige mit den gleich langen Diagonalen, dass ihr gemeinsamer Mittelpunkt von allen drei Ecken gleich weit entfernt ist."
+        },
+        {
+          "id": "m08g04",
+          "title": "Zwei Aussichtspunkte",
+          "format": "K",
+          "seconds": 180,
+          "field": "circle",
+          "brief": "A und B liegen 6 m auseinander. Konstruiere alle Orte mit gleicher Entfernung zu A und B und Blickwinkel 90°. Beide Schnitte von Mittelsenkrechter und Thaleskreis zählen."
+        },
+        {
+          "id": "m08g05",
+          "title": "Berührung im Vorbeifahren",
+          "format": "E",
+          "seconds": 190,
+          "field": "circle",
+          "brief": "Im Berührpunkt steht die Tangente senkrecht zum Radius. Der Thaleskreis über der Strecke vom Außenpunkt zur Kreismitte legt beide Berührpunkte frei."
+        },
+        {
+          "id": "m08g06",
+          "title": "Die rechte Ecke",
+          "format": "P",
+          "seconds": 130,
+          "field": "circle",
+          "brief": "Warum sieht man einen Durchmesser von jedem Kreispunkt außer den beiden Endpunkten aus unter einem Winkel von 90°?",
+          "solution": "Die Verbindung zur Kreismitte erzeugt zwei gleichschenklige Dreiecke mit Basiswinkeln α und β. Im großen Dreieck gilt 2α+2β=180°. Der gesuchte Winkel ist α+β=90°.",
+          "hint": "Markiere drei gleiche Radien."
+        },
+        {
+          "id": "m08g07",
+          "title": "Drei Wege zum Teich",
+          "format": "T",
+          "seconds": 270,
+          "field": "circle",
+          "brief": "Konstruiere am Kreis mit Radius 3 cm eine Tangente in einem Kreispunkt und beide von einem Punkt 5 cm vom Zentrum entfernt. Prüfe jeweils Radius und Tangente auf 90°."
+        }
+      ],
+      "recall": {
+        "task": "Ein rechtwinkliges dreieckiges Segel hat eine 8 m lange Hypotenuse. In deren Mitte sitzt ein Ring. Wie weit ist er von der rechtwinkligen Ecke entfernt? Begründe.",
+        "solution": "4 m. Nach der Umkehrung des Satzes von Thales liegt die rechtwinklige Ecke auf dem Kreis über der Hypotenuse. Der Ring ist dessen Mittelpunkt.",
+        "hint": "Du hast die fehlenden Katheten gesucht. Welcher Kreis enthält alle drei Ecken und wo liegt sein Mittelpunkt?"
+      }
+    },
+    {
+      "id": "8H",
+      "title": "Höhe eines Baums",
+      "requires": [
+        "7I",
+        "8C"
+      ],
+      "scope": "Zentrische Streckung mit Vorzeichen, Ähnlichkeit, Strahlensätze, Gegenbeispiel zur Umkehrung des zweiten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08h01",
+          "title": "Ein Wald aus Schatten",
+          "format": "F",
+          "seconds": 70,
+          "field": "scale",
+          "brief": "Die Kamera schwebt vom Schatten eines Stabs bis zum Schatten einer Fichte. Parallele Sonnenstrahlen zeichnen zwei verschieden große Dreiecke gleichen Winkels."
+        },
+        {
+          "id": "m08h02",
+          "title": "Hinter dem Zentrum",
+          "format": "K",
+          "seconds": 160,
+          "field": "similar",
+          "brief": "Strecke (2,0), (0,4), (2,4) vom Ursprung mit 2 und mit −1/2. Prüfe jede Bildkoordinate durch Multiplikation mit dem Faktor. (2,4) wird zu (4,8) und (−1,−2)."
+        },
+        {
+          "id": "m08h03",
+          "title": "Groß, klein und deckungsgleich",
+          "format": "E",
+          "seconds": 200,
+          "field": "similar",
+          "brief": "Durchscheinende Dreiecke zeigen die Kriterien über drei Seitenverhältnisse und zwei übereinstimmende Winkel. Eine Spiegelung bewahrt auch die Größe."
+        },
+        {
+          "id": "m08h04",
+          "title": "Zwei Segel und ein Spiegel",
+          "format": "D",
+          "seconds": 135,
+          "field": "similar",
+          "brief": "Vergleiche ein Segel mit Seiten 3, 4, 5 mit seinem Spiegelbild und einem Segel 6, 8, 10. Begründe Kongruenz beim Spiegelbild und Ähnlichkeit im Maßstab 2."
+        },
+        {
+          "id": "m08h05",
+          "title": "Zwei Schnitte durchs Tal",
+          "format": "E",
+          "seconds": 240,
+          "field": "similar",
+          "brief": "Zwei Parallelen schneiden ein Strahlenpaar. Farbige Strecken koppeln die Verhältnisse auf den Strahlen und den Querstrecken an denselben Streckfaktor."
+        },
+        {
+          "id": "m08h06",
+          "title": "Halbe Höhe",
+          "format": "B",
+          "seconds": 235,
+          "field": "similar",
+          "brief": "Beweise am gleichschenkligen Dreieck mit 8 cm Basis per SWS, dass die Winkelhalbierende der Spitze auch Höhe ist. Belege die Breite 4 cm auf halber Höhe per Ähnlichkeit."
+        },
+        {
+          "id": "m08h07",
+          "title": "Die Fichte am Hangfuß",
+          "format": "P",
+          "seconds": 110,
+          "field": "similar",
+          "brief": "Ein 1,5 m hoher senkrechter Stab wirft 2 m Schatten. Der Schatten eines Baums daneben misst gleichzeitig 12 m. Wie hoch ist der Baum?",
+          "solution": "9 m, denn 12 m sind das Sechsfache von 2 m. Das gilt bei waagerechtem Boden, parallelen Sonnenstrahlen und senkrechtem Baum.",
+          "hint": "Welche Winkel stimmen in beiden Dreiecken überein?"
+        },
+        {
+          "id": "m08h08",
+          "title": "Eine falsche Umkehrung",
+          "format": "T",
+          "seconds": 300,
+          "field": "similar",
+          "brief": "Zeichne A(5,0), B(2,1), C(10,0), D(12,6) vom Ursprung O aus. Belege OC=2·OA und CD=2·AB mit der Hilfsfigur B′(4,2). CD=CB′, doch nur CB′ ist parallel zu AB."
+        }
+      ],
+      "recall": {
+        "task": "Ein dreieckiges Fenster ist unten 3 m breit. Eine waagerechte Leiste verbindet die Seiten auf einem Drittel der Höhe über der waagerechten Basis. Wie lang ist die Leiste?",
+        "solution": "2 m. Das kleine Dreieck oberhalb der parallelen Leiste hat zwei Drittel der Gesamthöhe und ist dem ganzen ähnlich. Die Basis skaliert mit demselben Faktor.",
+        "hint": "Du hast ein Drittel der Breite genommen. Markiere die gemeinsame Spitze und miss die beiden Höhen von dort."
+      }
+    },
+    {
+      "id": "8I",
+      "title": "Zwei Ziehungen",
+      "requires": [
+        "7K",
+        "7B"
+      ],
+      "scope": "Baumdiagramm, Pfadregeln, mit und ohne Zurücklegen, verknüpfte Ereignisse",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08i01",
+          "title": "Zurück in den Beutel",
+          "format": "K",
+          "seconds": 170,
+          "field": "tree",
+          "brief": "Ziehe je zweimal aus zwei roten und einer weißen Kugel. Lege in Versuch A nach dem ersten Zug zurück, in B nicht. Liste die Farbfolgen auf. Weiß-Weiß fehlt nur in B."
+        },
+        {
+          "id": "m08i02",
+          "title": "Jeder Ast hat ein Gewicht",
+          "format": "E",
+          "seconds": 175,
+          "field": "tree",
+          "brief": "Ein Baum wächst aus drei Steinen. Die Breite jedes Zweigs entspricht der Chance seines Pfads. Beim Ziehen ohne Ersatz ändern sich die Brüche nach jedem Griff."
+        },
+        {
+          "id": "m08i03",
+          "title": "Der falsche Nenner",
+          "format": "D",
+          "seconds": 110,
+          "field": "tree",
+          "brief": "Nach einem roten von vier roten und drei gelben Steinen steht am nächsten Ast 3/7 für Gelb. Korrigiere ohne Zurücklegen auf 3/6 und erkläre die 6."
+        },
+        {
+          "id": "m08i04",
+          "title": "Zwei Wege zu derselben Farbe",
+          "format": "E",
+          "seconds": 160,
+          "field": "tree",
+          "brief": "Bei zwei unabhängigen Griffen mit Ersatz aus drei hellen und einem dunklen Stein führen zwei Pfade zur Farbgleichheit. 9/16 und 1/16 füllen zusammen 10/16."
+        },
+        {
+          "id": "m08i05",
+          "title": "Einmal jede Farbe",
+          "format": "U",
+          "seconds": 200,
+          "field": "tree",
+          "brief": "Ziehe blind aus vier roten und drei gelben Kugeln zweimal ohne Ersatz. Zeichne den Baum. Die beiden gemischten Pfade ergeben 4/7, jeder davon 2/7."
+        },
+        {
+          "id": "m08i06",
+          "title": "Zwei dunkle Kiesel",
+          "format": "P",
+          "seconds": 90,
+          "field": "tree",
+          "brief": "Du ziehst zweimal zufällig ohne Zurücklegen aus drei hellen und zwei dunklen Steinen. Wie wahrscheinlich sind zwei dunkle Steine?",
+          "solution": "2/5 · 1/4 = 1/10 bei gleichmäßiger Ziehung.",
+          "hint": "Wie viele Steine liegen nach der ersten Ziehung noch da?"
+        },
+        {
+          "id": "m08i07",
+          "title": "Nur eine Sechs",
+          "format": "T",
+          "seconds": 230,
+          "field": "tree",
+          "brief": "Vergleiche bei zwei fairen unabhängigen Würfeln genau eine mit mindestens einer Sechs. Belege 10/36 durch Pfade und 11/36 durch das Gegenereignis."
+        }
+      ],
+      "recall": {
+        "task": "In einer Schachtel liegen drei Minz- und zwei Salbeibonbons. Du nimmst zufällig zwei ohne Zurücklegen. Wie wahrscheinlich ist mindestens ein Salbeibonbon?",
+        "solution": "Zwei Minzbonbons haben die Chance 3/5 · 2/4 = 3/10. Das Gegenereignis hat daher 7/10. Eine vollständige Summe der passenden Pfade gilt ebenfalls.",
+        "hint": "Du hast genau ein Salbeibonbon gezählt. Zeichne auch den Pfad, auf dem du zwei davon ziehst."
+      }
+    },
+    {
+      "id": "8J",
+      "title": "Zwei Wiesen",
+      "requires": [
+        "7J"
+      ],
+      "scope": "Quartile, Boxplot, Ausreißer, Stichprobenverzerrung, Vergleich zweier Verteilungen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08j01",
+          "title": "Wo die Glockenblumen stehen",
+          "format": "F",
+          "seconds": 55,
+          "field": "data",
+          "brief": "Die Wiese klappt ins Raster. Zwei markierte Flächen liefern dieselbe mittlere Position in geordneten Punktreihen, ihre Ränder liegen weit auseinander."
+        },
+        {
+          "id": "m08j02",
+          "title": "Aus Punkten wird eine Schachtel",
+          "format": "E",
+          "seconds": 200,
+          "field": "plots",
+          "brief": "Eine sortierte Reihe aus acht Blütenzahlen faltet sich in Hälften. Die Mediane beider Hälften markieren Q1 und Q3. Die Box zwischen ihnen bleibt im Bild."
+        },
+        {
+          "id": "m08j03",
+          "title": "Acht kleine Felder",
+          "format": "K",
+          "seconds": 185,
+          "field": "plots",
+          "brief": "Zeichne den Boxplot zu 1, 2, 2, 3, 5, 6, 6, 8 mit Enden bei Minimum und Maximum. Von links nach rechts müssen die Marken 1, 2, 4, 6, 8 lauten."
+        },
+        {
+          "id": "m08j04",
+          "title": "Der ungewöhnliche Fleck",
+          "format": "D",
+          "seconds": 140,
+          "field": "data",
+          "brief": "Ersetze in der Acht-Felder-Reihe die 8 durch 28. Begründe, welche Marken bleiben. Nur das Maximum wandert. Prüfe den Ausreißer an Q3+1,5·(Q3−Q1)=12."
+        },
+        {
+          "id": "m08j05",
+          "title": "Am Wegrand blüht es anders",
+          "format": "E",
+          "seconds": 155,
+          "field": "sample",
+          "brief": "Das Raster am hellen Weg und ein über die Wiese verlostes Raster leuchten nacheinander. Die Auswahl der Messorte verändert das Bild derselben Wiese."
+        },
+        {
+          "id": "m08j06",
+          "title": "Dieselbe Mitte",
+          "format": "P",
+          "seconds": 95,
+          "field": "data",
+          "brief": "Auf zwei Wiesen liegt der Median der Blütenzahlen pro Feld jeweils bei 4. Beweist das, dass die Verteilungen gleich sind?",
+          "solution": "Nein. Die Reihen 4, 4, 4 und 1, 4, 7 haben beide den Median 4, aber die Spannweiten 0 und 6.",
+          "hint": "Zeichne zwei Punktdiagramme mit derselben Mitte. Wie weit können die äußeren Punkte auseinanderliegen?"
+        },
+        {
+          "id": "m08j07",
+          "title": "Ein fairer Vergleich",
+          "format": "T",
+          "seconds": 255,
+          "field": "sample",
+          "brief": "Vergleiche zwei Wiesen mit einem eigenen Stichprobenplan. Er muss gleich große Flächen, zufällige Orte in beiden Wiesen und dieselbe Zählregel sichern."
+        }
+      ],
+      "recall": {
+        "task": "Acht Fische messen 9, 10, 10, 11, 13, 14, 14, 15 cm. Ein zweiter Fang hat Median 12 cm und Quartilsabstand 6 cm. Bei welchem streut die mittlere Hälfte stärker? Nutze Halbmediane.",
+        "solution": "Beim zweiten Fang. Für den ersten sind Median 12 cm, Q1=10 cm und Q3=14 cm. Der Quartilsabstand von 4 cm ist kleiner als 6 cm.",
+        "hint": "Du hast beim ersten Fang 15−9 gerechnet. Markiere in jeder sortierten Hälfte die beiden mittleren Werte."
+      }
+    },
+    {
+      "id": "8K",
+      "title": "Messen durch Zerlegen",
+      "requires": [
+        "V7",
+        "8H"
+      ],
+      "scope": "Flächen von Polygonen, Prismen und Zylindern, Netze, Oberfläche und Skalengesetze",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m08k01",
+          "title": "Häuser aus Rinde",
+          "format": "S",
+          "seconds": 120,
+          "field": "solid",
+          "brief": "Falte dünne Rindenstücke in der Abendsonne. Kanten rasten sanft aneinander. Beim Auffalten bleibt der Abdruck jeder Fassade auf dem Boden liegen."
+        },
+        {
+          "id": "m08k02",
+          "title": "Das Beet mit der Kerbe",
+          "format": "E",
+          "seconds": 190,
+          "field": "length",
+          "brief": "Ein Vieleck zerfällt in Dreiecke und Rechtecke. Die Kamera zeigt dieselbe Fläche als umgebendes Rechteck abzüglich einer ausgesparten Ecke."
+        },
+        {
+          "id": "m08k03",
+          "title": "Sechs Pflöcke",
+          "format": "K",
+          "seconds": 170,
+          "field": "length",
+          "brief": "Schneide aus einem 8 × 5 m großen Rechteck an einer Ecke 3 × 2 m aus. Zeichne zwei verschiedene Zerlegungen und belege beide Male 34 m²."
+        },
+        {
+          "id": "m08k04",
+          "title": "Der Mantel am Ufer",
+          "format": "E",
+          "seconds": 220,
+          "field": "space",
+          "brief": "Gerades Prisma und gerader Kreiszylinder entfalten ihren Mantel. Breite und Höhe entsprechen Grundumfang und Körperhöhe. Zwei passende Flächen schließen jedes Netz."
+        },
+        {
+          "id": "m08k05",
+          "title": "Zwei Dosen",
+          "format": "U",
+          "seconds": 250,
+          "field": "space",
+          "brief": "Gib für zwei geschlossene Gefäße Oberfläche und Volumen an. Quader 3 × 4 × 5 cm und gerader Zylinder mit r=2 cm, h=5 cm. Prüfe 94 cm², 60 cm³ und 28π cm², 20π cm³."
+        },
+        {
+          "id": "m08k06",
+          "title": "Drei unabhängige Richtungen",
+          "format": "B",
+          "seconds": 185,
+          "field": "similar",
+          "brief": "Leite für einen Quader bei Streckfaktor k>0 die Flächen- und Volumenfaktoren her. Jede Seitenfläche benötigt zwei Faktoren k, jede Raummessung drei."
+        },
+        {
+          "id": "m08k07",
+          "title": "Das große Modell",
+          "format": "P",
+          "seconds": 100,
+          "field": "similar",
+          "brief": "Ein Modell wird in jeder Richtung doppelt so groß. Wie ändern sich Fläche und Volumen?",
+          "solution": "Vierfache Fläche, achtfaches Volumen. Pro unabhängiger Richtung ein Faktor 2.",
+          "hint": "Baue den großen Würfel aus kleinen."
+        },
+        {
+          "id": "m08k08",
+          "title": "Ein Zelt ohne Boden",
+          "format": "T",
+          "seconds": 200,
+          "field": "space",
+          "brief": "Ein Zelt ist ein 4 m langes gerades Prisma. Der Querschnitt ist ein rechtwinkliges Dreieck mit Katheten 3 und 4 m. Berechne die Plane ohne 5 m breiten Boden. 28+12=40 m²."
+        }
+      ],
+      "recall": {
+        "task": "Ein oben offener quaderförmiger Pflanzkasten ist innen 6 dm lang, 3 dm breit und 2 dm tief. Wie viel Folie kleidet ihn ohne Überlappung aus? Wie viel Erde passt hinein?",
+        "solution": "54 dm² Folie für den Boden und vier Wände, denn 18+2·12+2·6=54. Das Volumen ist 6·3·2=36 dm³, also 36 l. Beide Einheiten müssen stimmen.",
+        "hint": "Du hast einen Deckel mitgerechnet. Zeichne das Netz aus Boden und den vier anliegenden Rechtecken."
+      }
+    },
+    {
+      "id": "8L",
+      "title": "Jahresblick · Vorrat",
+      "requires": [
+        "8C",
+        "8D",
+        "8K",
+        "7L"
+      ],
+      "scope": "Bestand, Zufluss und Höhe unterscheiden, inverse Frage und Modellgrenze stellen",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m08l01",
+          "title": "Der erste Regen seit Wochen",
+          "format": "F",
+          "seconds": 75,
+          "field": "flow",
+          "brief": "Die Dachrinne aus Klasse 7 füllt zwei unterschiedlich breite Fässer. Gleiche Wassermengen zeichnen verschieden hohe helle Bänder auf dem Holz."
+        },
+        {
+          "id": "m08l02",
+          "title": "Drei Skalen",
+          "format": "D",
+          "seconds": 140,
+          "field": "units",
+          "brief": "Ordne 2 l/min, 10 l und 5 cm den Anzeigen für Zufluss, Vorrat und Höhe zu. Begründe, warum die letzte Anzeige ohne Gefäßform keine Literzahl verrät."
+        },
+        {
+          "id": "m08l03",
+          "title": "Die Linie hat einen Anfang",
+          "format": "E",
+          "seconds": 210,
+          "field": "line",
+          "brief": "Im stehenden zylindrischen Fass wächst der Vorrat bei festem Zufluss linear. Teilen durch die konstante Grundfläche ergibt die Höhe. Am Rand endet die steigende Gerade."
+        },
+        {
+          "id": "m08l04",
+          "title": "Zwei Messlatten",
+          "format": "K",
+          "seconds": 210,
+          "field": "space",
+          "brief": "Leite je 12 l in leere Quader mit 6 und 3 dm² Grundfläche. Markiere beide Pegel und rechne in Zentimeter um. Die Marken liegen bei 20 und 40 cm."
+        },
+        {
+          "id": "m08l05",
+          "title": "Die zweite Leitung",
+          "format": "U",
+          "seconds": 210,
+          "field": "system",
+          "brief": "Ein Tank startet mit 4 l und gewinnt 5 l/min, ein anderer mit 16 l und 2 l/min. Stelle beide Terme wie in 8D auf und finde den Gleichstand. Nach 4 min sind es je 24 l."
+        },
+        {
+          "id": "m08l06",
+          "title": "Die Marke bei 23 Litern",
+          "format": "P",
+          "seconds": 120,
+          "field": "line",
+          "brief": "Ein Fass enthält 5 l. Pro Minute kommen 3 l hinzu. Wann sind 23 l erreicht? Bedeutet doppelte Zeit auch doppelte Menge?",
+          "solution": "Nach 6 min. Nur der Zuwachs ist proportional zur Zeit. Nach 12 min wären es 41 l statt 46 l, sofern das Fass groß genug ist.",
+          "hint": "Was würdest du bei Minute null messen?"
+        },
+        {
+          "id": "m08l07",
+          "title": "Die Grenze des Fasses",
+          "format": "T",
+          "seconds": 300,
+          "field": "flow",
+          "brief": "Eine Rinne liefert 3 l/min in ein 26-l-Fass mit 5 l Start. Zeichne Vorrat und Überlaufmenge bis Minute 10. Ab Minute 7 bleibt der Vorrat bei 26 l, 9 l laufen über."
+        }
+      ],
+      "recall": {
+        "task": "Ein quaderförmiges Aquarium hat 8 dm² Bodenfläche. Der Pegel fällt bei gleichmäßigem Abfluss in 4 min von 30 auf 20 cm. Wie viele Liter fließen pro Minute ab? Wann ist es leer?",
+        "solution": "10 cm Pegelverlust entsprechen 1 dm Höhe und damit 8 l. Es fließen 2 l/min ab. Von anfangs 24 l bleibt nach insgesamt 12 min bei unverändertem Abfluss nichts übrig.",
+        "hint": "Du hast Zentimeter wie Liter behandelt. Wie groß ist das Volumen einer 1 dm hohen Wasserschicht?"
+      }
+    }
+  ]
+}

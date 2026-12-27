@@ -1,0 +1,289 @@
+{
+  "root": [
+    "Science",
+    "Mathematics"
+  ],
+  "formats": {
+    "S": {
+      "name": "Spielraum",
+      "mode": "Faszination",
+      "kind": "game",
+      "contract": "Freies Erkunden mit einer veränderlichen Größe. Weiter und Neustart sind jederzeit möglich. Keine Auswertung."
+    },
+    "F": {
+      "name": "Staunfilm",
+      "mode": "Faszination",
+      "kind": "film",
+      "contract": "Ein Motiv und ein offener Widerspruch. Fester Schnitt ohne Handlungsaufforderung oder Wertung."
+    },
+    "E": {
+      "name": "Erklärfilm",
+      "mode": "Verstehen",
+      "kind": "film",
+      "contract": "Ein Gedankengang vom Gegenstand über eine Darstellung zum Satz und zurück. Keine eingebauten Abfragen."
+    },
+    "K": {
+      "name": "Konstruktion",
+      "mode": "Verstehen",
+      "kind": "simulation",
+      "contract": "Ein Objekt oder Modell herstellen. Erst die abgegebene Konstruktion samt Eigenschaft oder Prognose zählt."
+    },
+    "D": {
+      "name": "Denkprobe",
+      "mode": "Verstehen",
+      "kind": "tool",
+      "contract": "Vorhersage, Gegenbeispiel oder Fehlerstelle festlegen und begründen. Dann den Fall auflösen."
+    },
+    "B": {
+      "name": "Beweis",
+      "mode": "Leistung",
+      "kind": "tool",
+      "contract": "Voraussetzungen, tragende Schlusskette und Reichweite zeigen. Offene Beweise am Raster selbst oder gemeinsam prüfen."
+    },
+    "U": {
+      "name": "Übungsblatt",
+      "mode": "Leistung",
+      "kind": "tool",
+      "contract": "Eingabefelder für Zwischenschritte, Ergebnis und gegebenenfalls Einheit. Gleichwertige Antworten zulassen."
+    },
+    "P": {
+      "name": "Kurztest",
+      "mode": "Leistung",
+      "kind": "tool",
+      "contract": "Ein eigenständiger Versuch. Hinweis erst auf Wunsch. Nach Hilfe eine veränderte Aufgabe zur selbstständigen Probe."
+    },
+    "T": {
+      "name": "Transfer",
+      "mode": "Leistung",
+      "kind": "tool",
+      "contract": "Ein neues Problem lösen und den Weg vertreten. Modell, Rechnung, Begründung und Rückbezug getrennt prüfen."
+    },
+    "V": {
+      "name": "Brücke",
+      "mode": "Verstehen",
+      "kind": "tool",
+      "contract": "Zuerst eine kurze Diagnose. Bei Bedarf Darstellung wechseln und an neuen Werten erneut versuchen. Zurück zum Ausgangspunkt."
+    }
+  },
+  "grades": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "bridges": [
+    {
+      "id": "V1",
+      "title": "Zahl und Operation",
+      "requires": [],
+      "scope": "Stellenwert, Rechengesetze, Überschlag und schriftliche Grundrechenarten",
+      "works": [
+        {
+          "id": "mv01",
+          "title": "42 Kisten",
+          "format": "V",
+          "seconds": 240,
+          "field": "natural",
+          "brief": "Wie viele Kisten mit je 24 Stück brauchst du für 1 008 Stück?",
+          "solution": "42 Kisten. In 40 passen 960 Stück, die restlichen 48 füllen zwei weitere.",
+          "hint": "Sind 4 oder 400 Kisten plausibel? Prüfe durch Multiplikation.",
+          "remedy": "Zerlege die Lieferung in 40 volle Kisten und einen Rest. Multipliziere die Kistenzahl zurück.",
+          "retry": "Wie viele 24er-Kisten fassen genau 1 104 Stück?",
+          "check": "46. Zu 40 kommen sechs Kisten."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "title": "Teilbarkeit",
+      "requires": [
+        "V1"
+      ],
+      "scope": "Teiler, Vielfache, Primzahlen, gerade und ungerade Zahlen",
+      "works": [
+        {
+          "id": "mv02",
+          "title": "Tütchen für zwei Sorten",
+          "format": "V",
+          "seconds": 240,
+          "field": "div",
+          "brief": "Verpacke 18 und 24 Samen zweier Sorten restlos in gleich große, sortenreine Portionen. Wie viele Samen passen höchstens in jede Portion?",
+          "solution": "6 Samen. 6 ist der größte gemeinsame Teiler.",
+          "hint": "Liste die Teiler von 18 und 24 auf. Welche kommen in beiden Listen vor?",
+          "remedy": "Schiebe gleich lange Streifen unter die beiden Reihen. Vergrößere die Streifen, solange beide ohne Rest aufgehen.",
+          "retry": "Gleiche Aufgabe für 20 und 30 Samen. Begründe die größte Größe.",
+          "check": "10 je Tütchen. Jeder gemeinsame Teiler teilt auch die Differenz 10."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "title": "Brüche",
+      "requires": [
+        "V1",
+        "V2"
+      ],
+      "scope": "Bruch als Zahl, Anteil und Operator, Erweitern, Kürzen, Dezimalzahl und Prozent",
+      "works": [
+        {
+          "id": "mv03",
+          "title": "Ein Schritt über die Eins",
+          "format": "V",
+          "seconds": 240,
+          "field": "fraction",
+          "brief": "Markiere 5/4 auf einer Strecke mit 0, 1 und 2.",
+          "solution": "1,25. Die Einheit besteht aus vier Vierteln.",
+          "hint": "Zeige die Einheit, dann wandere fünf Viertelschritte.",
+          "remedy": "Setze die Einheit fest. Teile zwei gleich lange Einheiten in Viertel und gehe von null aus in gleich langen Schritten.",
+          "retry": "Wo liegt 7/4? Beschreibe den Abstand zur 2.",
+          "check": "Bei 1,75. Ein Viertel fehlt."
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "title": "Operationen mit Brüchen",
+      "requires": [
+        "V3"
+      ],
+      "scope": "Grundrechenarten mit Brüchen und Dezimalzahlen, Klammern und Gegenoperation",
+      "works": [
+        {
+          "id": "mv04",
+          "title": "Wie oft passt das Glas hinein?",
+          "format": "V",
+          "seconds": 240,
+          "field": "fraction",
+          "brief": "Wie viele Portionen zu 1/4 l erhältst du aus 1½ l?",
+          "solution": "6 Portionen. Schreibe 1½ als sechs Viertel.",
+          "hint": "Lege die kleine Portion so oft wie möglich an.",
+          "remedy": "Lege die erste Portion entlang der Skala mehrfach lückenlos an. Rest und Einheit bleiben beschriftet.",
+          "retry": "Wie viele Portionen zu 3/8 l füllen 1½ l?",
+          "check": "Vier. 12 Achtel auf Gruppen zu je drei verteilen."
+        }
+      ]
+    },
+    {
+      "id": "V5",
+      "title": "Größen und Einheiten",
+      "requires": [
+        "V1",
+        "V3"
+      ],
+      "scope": "Messen, runden, Schätzen, Länge, Zeit, Masse, Fläche und Volumen umrechnen",
+      "works": [
+        {
+          "id": "mv05",
+          "title": "Der kleine Liter",
+          "format": "V",
+          "seconds": 240,
+          "field": "units",
+          "brief": "Wie viele Liter sind 1 000 cm³?",
+          "solution": "1 l. Ein Würfel mit 1 dm Kantenlänge hat ein Volumen von 10 cm · 10 cm · 10 cm = 1 000 cm³.",
+          "hint": "Wie viele Zentimeter bilden einen Dezimeter?",
+          "remedy": "Baue erst eine Kante, dann eine Schicht, dann zehn Schichten. Tausche die Einheit erst am vollständigen Würfel.",
+          "retry": "Wie viele Liter fasst ein Quader mit 20, 10 und 5 cm Innenmaßen?",
+          "check": "1 l. Die Form ändert sich, das Volumen von 1 000 cm³ bleibt."
+        }
+      ]
+    },
+    {
+      "id": "V6",
+      "title": "Form und Lage",
+      "requires": [
+        "V1",
+        "V5"
+      ],
+      "scope": "Koordinaten, Geraden, Winkel, Symmetrie, Figuren, Umfang und Fläche",
+      "works": [
+        {
+          "id": "mv06",
+          "title": "Ein Stück Draht",
+          "format": "V",
+          "seconds": 240,
+          "field": "length",
+          "brief": "Müssen Rechtecke mit 12 cm Umfang dieselbe Fläche haben?",
+          "solution": "Nein. Ein Rechteck mit 1 cm und 5 cm Seitenlänge hat 5 cm² Fläche, eines mit 2 cm und 4 cm hat 8 cm².",
+          "hint": "Biege denselben Draht zu zwei Rechtecken.",
+          "remedy": "Schließe einen Draht zum Rechteck. Halte den Umfang fest und zähle die eingeschlossenen Einheitsquadrate.",
+          "retry": "Finde zwei Rechtecke mit 16 cm Umfang und verschiedenen Flächen.",
+          "check": "Etwa 1 × 7 und 3 × 5 cm mit 7 und 15 cm²."
+        }
+      ]
+    },
+    {
+      "id": "V7",
+      "title": "Körper und Ansichten",
+      "requires": [
+        "V5",
+        "V6"
+      ],
+      "scope": "Quader, Würfel, Netze, Oberfläche, Volumen, Ansichten und Schrägbild",
+      "works": [
+        {
+          "id": "mv07",
+          "title": "Die verdeckte Schicht",
+          "format": "V",
+          "seconds": 240,
+          "field": "space",
+          "brief": "Wie viele Einheitswürfel stecken in einem vollen 2 × 3 × 4-Quader?",
+          "solution": "24. Jede der vier Schichten enthält sechs.",
+          "hint": "Zeichne eine verdeckte Schicht und zähle erneut.",
+          "remedy": "Blende eine Schicht aus und zähle ihre Plätze über die Grundfläche. Staple alle Schichten, auch die verdeckten.",
+          "retry": "Wie viele Einheitswürfel hat ein voller Quader mit 3 × 3 × 5 Plätzen?",
+          "check": "45. Fünf Schichten mit je neun Plätzen."
+        }
+      ]
+    },
+    {
+      "id": "V8",
+      "title": "Gleichheit und Muster",
+      "requires": [
+        "V1"
+      ],
+      "scope": "Gleichheitszeichen, Platzhalter, Potenzen mit natürlichen Exponenten, Muster, Tabellen und einfaches Hochrechnen",
+      "works": [
+        {
+          "id": "mv08",
+          "title": "Beide Seiten sehen",
+          "format": "V",
+          "seconds": 240,
+          "field": "eq",
+          "brief": "8 + 4 = □ + 5. Welche Zahl fehlt?",
+          "solution": "7. Beide Seiten müssen 12 ergeben.",
+          "hint": "Lege links acht und vier Steine. Wie viele fehlen rechts neben den fünf Steinen?",
+          "remedy": "Bilde zwei gleich große Haufen. Verdecke einen Teil und sage voraus, wie viele Steine fehlen.",
+          "retry": "Was gehört in 9+6=7+□ und woran erkennst du es?",
+          "check": "8. Beide Summen sind 15."
+        }
+      ]
+    },
+    {
+      "id": "V9",
+      "title": "Daten lesen",
+      "requires": [
+        "V3",
+        "V5"
+      ],
+      "scope": "Strichliste, Häufigkeit, Diagramme, Mittelwert, Median und Spannweite",
+      "works": [
+        {
+          "id": "mv09",
+          "title": "Zwei Arten von Mitte",
+          "format": "V",
+          "seconds": 240,
+          "field": "median",
+          "brief": "Finde die Mitte der Werte 8, 2, 2 einmal durch Ordnen und einmal durch Verteilen.",
+          "solution": "Median 2, Mittelwert 4.",
+          "hint": "Verteile zwölf Steine gleichmäßig auf drei Haufen.",
+          "remedy": "Ordne die drei Haufen nach Größe. Halte die mittlere Größe fest, verteile dann gleichmäßig.",
+          "retry": "Vergleiche bei 1, 3, 11 Median und arithmetisches Mittel.",
+          "check": "Median 3, Mittelwert 5. Der größte Haufen geht in die Summe ein."
+        }
+      ]
+    }
+  ]
+}

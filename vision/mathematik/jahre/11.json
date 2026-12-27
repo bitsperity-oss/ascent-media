@@ -1,0 +1,905 @@
+{
+  "grade": 11,
+  "question": "Wie sieht eine Kurve aus der Nähe aus?",
+  "intro": "Um die momentane Steigung zu verstehen, wird die Zeitspanne kürzer. Um den Zusammenhang zu sehen, vergleichen wir danach alle diese Steigungen mit dem alten Graphen.",
+  "entry": "Bestimme den Zuwachs von t² zwischen 2 und 2,1 und teile durch die Intervalllänge. Kann eine Folge nahe an 0 kommen und wieder wegspringen? Siehe 10K und 10F.",
+  "proof": "Beweise die lokale Rate für x² und prüfe am Betrag bei 0, ob jede stetige Kurve eine eindeutige Tangente mit endlicher Steigung besitzt.",
+  "zoom": "Die Gerade aus Klasse 8 beschreibt nun auch eine Kurve in der Nähe eines Punktes. Die Richtung der Tangente verbindet das Steigungsdreieck mit Vektoren. Ein Zoom kann einen Knick verstecken. Einseitige Grenzwerte entscheiden.",
+  "topics": [
+    {
+      "id": "11A",
+      "title": "Wann ist nah nah genug?",
+      "requires": [
+        "10J",
+        "10F"
+      ],
+      "scope": "Folgen, Monotonie und Beschränktheit, geometrische Summe, Konvergenz, ε–N als Vertiefung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11a01",
+          "title": "Inseln im Nebel",
+          "format": "S",
+          "seconds": 150,
+          "field": "limit",
+          "brief": "Setze helle Inseln auf den See. Jeder neue Abstand ist ein frei gewählter Bruchteil des vorherigen. Ein stufenloser Zoom öffnet den Raum zwischen den Inseln."
+        },
+        {
+          "id": "m11a02",
+          "title": "Ein Band um die Grenze",
+          "format": "E",
+          "seconds": 244,
+          "field": "limit",
+          "brief": "Das Becken aus 10F kehrt zurück. Die Folge 20−16·0,75ⁿ wächst und bleibt unter 20. Ein verschiebbares Band zeigt den Unterschied zwischen Nähe und bleibender Nähe."
+        },
+        {
+          "id": "m11a03",
+          "title": "Gefangen zwischen zwei Ufern",
+          "format": "D",
+          "seconds": 225,
+          "field": "limit",
+          "brief": "Prüfe (−1)ⁿ und 1−1/n für n≥1 auf Monotonie und Schranken. Die erste pendelt zwischen −1 und 1. Die zweite beginnt bei 0 und steigt streng gegen 1."
+        },
+        {
+          "id": "m11a04",
+          "title": "Ein Streifen bleibt übrig",
+          "format": "B",
+          "seconds": 340,
+          "field": "sum",
+          "brief": "Beweise für Sₙ=1+q+…+qⁿ mit q≠1 die Summenformel. Verschiebe qSₙ um einen Platz. Nach Subtraktion bleiben 1−qⁿ⁺¹ und der Faktor 1−q."
+        },
+        {
+          "id": "m11a05",
+          "title": "Eine Grenze für jede Toleranz",
+          "format": "E",
+          "seconds": 215,
+          "field": "limit",
+          "brief": "An 2+3/n zeigt ein schmaler werdendes Band die Reihenfolge der Quantoren. Für jedes ε>0 stellt N>3/ε sicher, dass alle Werte ab N im Band liegen.",
+          "extension": "Formale ε–N-Definition"
+        },
+        {
+          "id": "m11a06",
+          "title": "Der erste sichere Index",
+          "format": "P",
+          "seconds": 220,
+          "field": "limit",
+          "brief": "Ab welchem natürlichen Index n≥1 bleibt 1/n näher als 0,01 an 0? Verallgemeinere auf beliebige Toleranzen ε>0.",
+          "solution": "Ab n=101. Für jedes ε>0 wähle eine natürliche Zahl N>1/ε. Für alle n≥N gilt dann 1/n≤1/N<ε.",
+          "hint": "Ein einzelner naher Wert genügt nicht. Was gilt für alle späteren?"
+        },
+        {
+          "id": "m11a07",
+          "title": "Der letzte helle Streifen",
+          "format": "T",
+          "seconds": 370,
+          "field": "limit",
+          "brief": "Eine Lichtfolge beginnt mit 8 s, jeder Blitz dauert halb so lang. Bestimme Gesamtdauer ohne Pausen und die erste Blitzanzahl mit Rest unter 0,1 s. 16 s und 8 Blitze."
+        }
+      ],
+      "recall": {
+        "task": "Beim Einpendeln liegt die Abweichung im Schritt n bei (−1)ⁿ·6/n mm für n≥1. Ab welchem Schritt bleibt ihr Betrag unter 0,5 mm? Konvergiert die Folge trotz Wechsel?",
+        "solution": "6/n<0,5 verlangt n>12, erstmals also n=13. Für jedes ε>0 genügt n>6/ε. Die Abweichung konvergiert gegen 0, obwohl ihr Vorzeichen wechselt.",
+        "hint": "Bei n=12 wird die Grenze nur erreicht. Prüfe den Unterschied zwischen „kleiner“ und „höchstens“."
+      }
+    },
+    {
+      "id": "11B",
+      "title": "Der Sprung und die Lücke",
+      "requires": [
+        "10E",
+        "11A"
+      ],
+      "scope": "Funktionsgrenzwerte, Stetigkeit, links und rechts, Pol, Lücke und Zwischenwert",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11b01",
+          "title": "Ein Steg mit einer Lücke",
+          "format": "F",
+          "seconds": 70,
+          "field": "continuity",
+          "brief": "Die Kamera gleitet über eine fehlende Bohle, eine Stufe und eine steil aufragende Felswand. Die drei Silhouetten gehen in drei getrennte Graphen über."
+        },
+        {
+          "id": "m11b02",
+          "title": "Von beiden Seiten",
+          "format": "E",
+          "seconds": 247,
+          "field": "continuity",
+          "brief": "Bei einer hebbaren Lücke stimmen beide endlichen Grenzwerte überein. Am Sprung unterscheiden sie sich. Am Pol von 1/x gehen die Äste gegen −∞ und +∞."
+        },
+        {
+          "id": "m11b03",
+          "title": "Die Naht im Graphen",
+          "format": "K",
+          "seconds": 270,
+          "field": "continuity",
+          "brief": "Verbinde f(x)=x² für x<2 mit f(x)=ax+1 für x≥2. Setze den Regler auf Stetigkeit und belege sie. Rechts und links muss 4 entstehen, also a=1,5."
+        },
+        {
+          "id": "m11b04",
+          "title": "Ein Sprung bleibt ein Sprung",
+          "format": "D",
+          "seconds": 220,
+          "field": "continuity",
+          "brief": "Für x<0 sei f(x)=−1, für x>0 sei f(x)=1. Kann ein Punkt bei null die Funktion stetig machen? Begründe die Unmöglichkeit mit beiden einseitigen Grenzwerten."
+        },
+        {
+          "id": "m11b05",
+          "title": "Der Wasserstand dazwischen",
+          "format": "E",
+          "seconds": 234,
+          "field": "continuity",
+          "brief": "Ein stetiger Pegel steigt von 2 auf 5 m und fällt zwischendurch. Der Zwischenwertsatz garantiert mindestens einen Zeitpunkt mit 4 m. Die Zahl der Treffer bleibt offen."
+        },
+        {
+          "id": "m11b06",
+          "title": "Zwei Vorzeichenwechsel",
+          "format": "T",
+          "seconds": 380,
+          "field": "continuity",
+          "brief": "Prüfe 1/x und x³+x−1 auf [−1,1]. Begründe, wo ein Vorzeichenwechsel eine Nullstelle sichert. Nur das Polynom ist dort stetig, seine Nullstelle liegt zwischen 0,6 und 0,7."
+        },
+        {
+          "id": "m11b07",
+          "title": "Ein Punkt fehlt",
+          "format": "P",
+          "seconds": 150,
+          "field": "continuity",
+          "brief": "Was geschieht mit (x²−1)/(x−1) nahe 1?",
+          "solution": "Für x ≠ 1 ist der Term x+1. Grenzwert 2. Erst die Ergänzung f(1)=2 macht die Funktion dort stetig.",
+          "hint": "Vergleiche das Verhalten in der Nähe mit dem Wert am Punkt."
+        }
+      ],
+      "recall": {
+        "task": "Ein stetiger Temperaturverlauf hat um 6 Uhr −2 °C, um 8 Uhr 3 °C und um 9 Uhr −1 °C. Wie viele verschiedene Nullstellen sind sicher? Begründe die Untergrenze.",
+        "solution": "Mindestens zwei. Der Zwischenwertsatz liefert je eine im Inneren der Zeiträume 6 bis 8 und 8 bis 9 Uhr. Weitere Durchgänge bleiben möglich.",
+        "hint": "Die drei Temperaturen bestimmen keine geraden Verbindungsstücke. Skizziere einen zusätzlichen kurzen Ausschlag zwischen zwei Messungen."
+      }
+    },
+    {
+      "id": "11C",
+      "title": "Der Augenblick",
+      "requires": [
+        "10K",
+        "11B"
+      ],
+      "scope": "Differenzenquotient, Grenzprozess, Ableitung, Tangente, Normale, Steigungswinkel, lokale Linearisierung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11c01",
+          "title": "Die Lupe am Pfad",
+          "format": "S",
+          "seconds": 120,
+          "field": "tangent",
+          "brief": "Fahre einen geschwungenen Bergpfad entlang. Eine Lupe vergrößert beide Achsen im gleichen Maß. Winzige Steine bleiben sichtbar, während sich der Weg scheinbar streckt."
+        },
+        {
+          "id": "m11c02",
+          "title": "Ein Punkt bleibt stehen",
+          "format": "E",
+          "seconds": 275,
+          "field": "derivative",
+          "brief": "Am Zeit-Ort-Graphen aus 10K bleibt t=1 fest. Für s(t)=2t² ergibt der Differenzenquotient 4+2h. Von beiden Seiten nähert sich die Sekantensteigung 4 m/s."
+        },
+        {
+          "id": "m11c03",
+          "title": "Die Wurzel im Nenner",
+          "format": "B",
+          "seconds": 305,
+          "field": "derivative",
+          "brief": "Leite für f(x)=√x bei x=4 die Steigung aus dem Grenzwert her. Erweitere mit √(4+h)+2. Der Bruch wird zu 1/(√(4+h)+2) und nähert sich 1/4."
+        },
+        {
+          "id": "m11c04",
+          "title": "Senkrecht zum Hang",
+          "format": "E",
+          "seconds": 206,
+          "field": "tangent",
+          "brief": "Im maßstäblichen Achsenkreuz ergibt tan α die Steigung. Die Normale entsteht durch eine Vierteldrehung. Zur horizontalen Tangente gehört eine senkrechte Normale."
+        },
+        {
+          "id": "m11c05",
+          "title": "Zwei Linien durch einen Punkt",
+          "format": "K",
+          "seconds": 275,
+          "field": "tangent",
+          "brief": "Zeichne bei (4,2) die Tangente und Normale an √x. Prüfe Steigungen und Steigungswinkel der Tangente. Erwartet sind 1/4, −4 und rund 14,0°."
+        },
+        {
+          "id": "m11c06",
+          "title": "Die Steigung bei drei",
+          "format": "P",
+          "seconds": 200,
+          "field": "derivative",
+          "brief": "Warum hat x² bei x=3 die Steigung 6?",
+          "solution": "Für h ≠ 0 ist ((3+h)²−9)/h = 6+h. Der Grenzwert ist 6. Tangente y=6x−9.",
+          "hint": "Kürze vor dem Grenzübergang. Wäre h=0 erlaubt?"
+        },
+        {
+          "id": "m11c07",
+          "title": "Wie weit trägt die Gerade?",
+          "format": "T",
+          "seconds": 365,
+          "field": "approx",
+          "brief": "Schätze √(4,1) und √9 mit der Tangente an √x bei 4. Vergleiche die Näherungen 2,025 und 3,25 mit den Wurzelwerten. Die absoluten Fehler sind rund 0,00015 und 0,25."
+        }
+      ],
+      "recall": {
+        "task": "Der Bremsweg eines Wagens sei s(v)=v²/20 in m für v in m/s. Leite bei v=10 die Steigung aus dem Differenzenquotienten her und schätze s(11) mit der Tangente.",
+        "solution": "Der Quotient ist (20h+h²)/(20h)=1+h/20 für h≠0. Er geht gegen 1. Aus s(10)=5 ergibt die Tangente bei 11 den Näherungswert 6 m.",
+        "hint": "6,05 m ist der exakte Modellwert. Welche Zahl erhältst du, wenn du vom bekannten Punkt nur mit der lokalen Steigung weitergehst?"
+      }
+    },
+    {
+      "id": "11D",
+      "title": "Von einem Punkt zur Funktion",
+      "requires": [
+        "11C",
+        "10C"
+      ],
+      "scope": "Ableitungsgraph, Faktor-, Potenz- und Summenregel, Beweis für positive ganze Exponenten, Sinus und Kosinus im Bogenmaß",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11d01",
+          "title": "Der zweite Pinsel",
+          "format": "F",
+          "seconds": 86,
+          "field": "derivative",
+          "brief": "Ein Pinsel zeichnet eine Welle. Unter ihm trägt ein zweiter die jeweilige Steigung auf derselben x-Position ein. An jedem Gipfel kreuzt die zweite Spur die Nulllinie."
+        },
+        {
+          "id": "m11d02",
+          "title": "Eine eigene Kurve für die Steigung",
+          "format": "E",
+          "seconds": 249,
+          "field": "derivative",
+          "brief": "Die Steigungsdreiecke von 3x² und x werden bei gleicher Breite addiert. Aus den Differenzenquotienten folgen Faktor- und Summenregel. Die Ableitung ist 6x+1."
+        },
+        {
+          "id": "m11d03",
+          "title": "Warum die Hochzahl nach vorn kommt",
+          "format": "B",
+          "seconds": 420,
+          "field": "derivative",
+          "brief": "Beweise die Potenzregel für ganze n≥1. Zerlege (x+h)ⁿ−xⁿ als Differenz zweier n-ter Potenzen. Nach Kürzen von h bleiben n Terme mit Grenzwert xⁿ⁻¹."
+        },
+        {
+          "id": "m11d04",
+          "title": "Die Geschwindigkeit des Schattens",
+          "format": "E",
+          "seconds": 295,
+          "field": "derivative",
+          "brief": "Zwei Dreiecke am Einheitskreis sichern im Bogenmaß sin h/h → 1. Die Additionstheoreme und der Grenzwert von (cos h−1)/h ergeben die Ableitungen cos x und −sin x."
+        },
+        {
+          "id": "m11d05",
+          "title": "Die verlorene Höhe",
+          "format": "K",
+          "seconds": 275,
+          "field": "derivative",
+          "brief": "Skizziere die Ableitung von sin x und zu dieser Steigung zwei verschiedene Ausgangsgraphen. Geprüft werden cos x und zwei Kurven sin x+c mit verschiedenen Konstanten."
+        },
+        {
+          "id": "m11d06",
+          "title": "Eine Welle im Polynom",
+          "format": "U",
+          "seconds": 280,
+          "field": "derivative",
+          "brief": "Leite 4x³−2x²+sin x und 3cos x ab. Werte beide Ableitungen bei 0 und π/2 aus. Zu 12x²−4x+cos x und −3sin x gehören (1,3π²−2π) und (0,−3)."
+        },
+        {
+          "id": "m11d07",
+          "title": "Oberhalb der Nulllinie",
+          "format": "P",
+          "seconds": 145,
+          "field": "derivative",
+          "brief": "Wie kann der Graph einer Funktion fallen, obwohl alle ihre Werte positiv sind?",
+          "solution": "Auf 0<x<1 ist f(x)=2−x positiv und f′(x)=−1. Höhe und Steigung sind verschiedene Größen.",
+          "hint": "Lege zwei getrennte Skalen für Wert und Änderung an."
+        }
+      ],
+      "recall": {
+        "task": "Ein Radpunkt hat die Höhe h(t)=3+2cos t in Metern bei t in Sekunden. Gib die Änderungsrate an und vergleiche sie bei π/2 und 3π/2. Was ist dort gleich?",
+        "solution": "h′(t)=−2sin t im Bogenmaß. Die Höhe beträgt beide Male 3 m, die Rate erst −2 m/s, dann +2 m/s. Der Punkt durchläuft dieselbe Höhe in zwei Richtungen.",
+        "hint": "Gleiche Höhe heißt noch keine gleiche Steigung. Zeichne zwei Pfeile auf die Welle. Wo bewegt sich der Punkt nach unten?"
+      }
+    },
+    {
+      "id": "11E",
+      "title": "Wo dreht der Weg?",
+      "requires": [
+        "11D",
+        "10D"
+      ],
+      "scope": "Monotonie, lokale und globale Extrema, Krümmung, Wenden, Randfälle und Optimierung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11e01",
+          "title": "Der Grat vor dem Gipfel",
+          "format": "F",
+          "seconds": 75,
+          "field": "curve",
+          "brief": "Das Höhenprofil eines Weges hat zwei flache Stellen. An einer kehrt sich der Anstieg um, an der anderen geht er weiter. Die Steigung färbt das Profil."
+        },
+        {
+          "id": "m11e02",
+          "title": "Was streng wachsend bedeutet",
+          "format": "E",
+          "seconds": 238,
+          "field": "curve",
+          "brief": "Zwei beliebige Stellen a<b und ihre Funktionswerte zeigen strenge Monotonie. Positive Ableitung im ganzen offenen Intervall sichert dort strenges Wachstum."
+        },
+        {
+          "id": "m11e03",
+          "title": "Der höchste Punkt am Rand",
+          "format": "K",
+          "seconds": 350,
+          "field": "extrema",
+          "brief": "Untersuche x³−3x auf [−3,3]. Trage innere Extrema und Randwerte ein. Innen liegen Hochpunkt (−1,2) und Tiefpunkt (1,−2). Global zählen −18 und 18 am Rand."
+        },
+        {
+          "id": "m11e04",
+          "title": "Die Biegung wechselt",
+          "format": "E",
+          "seconds": 227,
+          "field": "curve",
+          "brief": "An x³ und x⁴ liegt bei null jeweils f″=0. Die Tangenten drehen bei x³ von abnehmender zu zunehmender Steigung. Nur dort wechselt die Krümmung."
+        },
+        {
+          "id": "m11e05",
+          "title": "Auf welcher Seite kippt der Hang?",
+          "format": "U",
+          "seconds": 255,
+          "field": "curve",
+          "brief": "Markiere für f(x)=x³−3x Krümmung, Wendepunkt und Wendetangente. f″=6x wechselt bei 0 von negativ zu positiv. Erwartet sind (0,0) und y=−3x."
+        },
+        {
+          "id": "m11e06",
+          "title": "Ein stiller Anstieg",
+          "format": "P",
+          "seconds": 170,
+          "field": "curve",
+          "brief": "Hat f(x)=x³ bei 0 ein Extremum? Was zeigt das über die Umkehrung des Monotoniesatzes?",
+          "solution": "Nein. f ist streng wachsend, obwohl f′(0)=0. Eine überall positive Ableitung ist hinreichend für strenges Wachstum auf einem Intervall, aber nicht notwendig.",
+          "hint": "Prüfe das Vorzeichen der Ableitung links und rechts."
+        },
+        {
+          "id": "m11e07",
+          "title": "Ein Beet an der Schilfwand",
+          "format": "T",
+          "seconds": 425,
+          "field": "extrema",
+          "brief": "20 m Zaun bilden drei Seiten eines Rechtecks am Ufer. Stelle die Fläche auf. Belege für A(x)=x(20−2x) das Maximum 50 m² bei 5 m Tiefe mit Ableitung und Randvergleich."
+        }
+      ],
+      "recall": {
+        "task": "Ein Höhenprofil lautet h(x)=x³−3x²+5 für 0≤x≤3. Finde alle Stellen mit größter und kleinster Höhe. Begründe, warum auch der Rand zählt.",
+        "solution": "h′=3x(x−2). Bis 2 fällt das Profil, danach steigt es. h(0)=h(3)=5 sind die Maxima, h(2)=1 das Minimum. Bei 3 ist die Ableitung ungleich null.",
+        "hint": "Wer nur h′=0 löst, übersieht einen höchsten Punkt. Vergleiche beide Randwerte mit jedem inneren Kandidaten."
+      }
+    },
+    {
+      "id": "11F",
+      "title": "Orte und Bewegungen",
+      "requires": [
+        "9A",
+        "8D"
+      ],
+      "scope": "3D-Koordinaten, Tupel, Vektoroperationen, Mittelpunkt, Betrag, Kollinearität und Linearkombination",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11f01",
+          "title": "Die dritte Richtung",
+          "format": "S",
+          "seconds": 160,
+          "field": "vector",
+          "brief": "Ziehe Lichtpunkte durch den Nebel über einer Wiese. Drehbare Achsen und drei Schatten auf den Koordinatenebenen machen die Tiefe der frei gezeichneten Spur sichtbar."
+        },
+        {
+          "id": "m11f02",
+          "title": "Ein Ort und ein Schritt",
+          "format": "E",
+          "seconds": 233,
+          "field": "vector",
+          "brief": "In der Schrägansicht des Tales bezeichnet ein Tupel einen Ort, ein zweites die Verschiebung. Parallele Pfeile gleicher Länge und Richtung bleiben derselbe Vektor."
+        },
+        {
+          "id": "m11f03",
+          "title": "Halbwegs zum Nest",
+          "format": "K",
+          "seconds": 255,
+          "field": "vector",
+          "brief": "Trage A=(1,2,1) im Schrägbild ein und verschiebe um (4,0,2). Markiere Endpunkt und Mitte. Die Projektionen müssen zu B=(5,2,3) und M=(3,2,2) passen."
+        },
+        {
+          "id": "m11f04",
+          "title": "Zweimal Pythagoras",
+          "format": "E",
+          "seconds": 218,
+          "field": "distance",
+          "brief": "Ein Flugweg wirft einen Schatten auf den Boden. Erst aus beiden horizontalen Komponenten, dann aus Schatten und Höhe entsteht der Betrag √(x²+y²+z²)."
+        },
+        {
+          "id": "m11f05",
+          "title": "Zwei verschiedene Flügelschläge",
+          "format": "U",
+          "seconds": 275,
+          "field": "vector",
+          "brief": "Erreiche (5,4,1) mit u=(2,1,0) und v=(1,2,1). Gib die Koeffizienten von au+bv ein. Die dritte Koordinate erzwingt b=1, daraus folgt a=2."
+        },
+        {
+          "id": "m11f06",
+          "title": "Eine Luftlinie",
+          "format": "P",
+          "seconds": 165,
+          "field": "distance",
+          "brief": "Gegeben sind A=(1,2,3) und B=(3,5,9). Bestimme die Verschiebung von A nach B und ihren Betrag.",
+          "solution": "B−A=(2,3,6), Betrag √49 = 7. Verschiebt man beide Punkte um denselben Vektor, bleiben Verschiebung und Abstand gleich.",
+          "hint": "Ziehe zuerst die Ortsvektoren voneinander ab."
+        },
+        {
+          "id": "m11f07",
+          "title": "Ein Flug auf derselben Linie",
+          "format": "T",
+          "seconds": 305,
+          "field": "vector",
+          "brief": "Eine Biene fliegt von (2,1,5) nach (5,5,17) in Metern. Verlängere den Flug geradlinig um 6,5 m. Zum Weg von 13 m kommt der halbe Flugvektor hinzu. Ziel (6½,7,23)."
+        }
+      ],
+      "recall": {
+        "task": "Ein Ballon fliegt geradlinig von A=(−2,1,4) nach B=(4,4,10). An welchem Punkt ist ein Drittel des Weges geschafft? Belege die Lage mit dem Verschiebungsvektor.",
+        "solution": "B−A=(6,3,6). Ein Drittel davon ist (2,1,2). Vom Start aus ergibt sich A+(B−A)/3=(0,2,6).",
+        "hint": "Die Koordinaten von B durch drei zu teilen setzt den Start in den Ursprung. Wo beginnt hier der Flug?"
+      }
+    },
+    {
+      "id": "11G",
+      "title": "Zwei Flugbahnen",
+      "requires": [
+        "11F"
+      ],
+      "scope": "Geraden und Strecken, Parameter, Spurpunkte, Schnitt, Parallelität und windschiefe Geraden",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11g01",
+          "title": "Zwei Schatten kreuzen sich",
+          "format": "F",
+          "seconds": 84,
+          "field": "lines",
+          "brief": "Über dem See schneiden sich die Schatten zweier Vögel. Beim seitlichen Blick trennt sich das Bild in zwei Höhen. Eine Uhr läuft in beiden Ansichten mit."
+        },
+        {
+          "id": "m11g02",
+          "title": "Wie Zeit zur Koordinate wird",
+          "format": "E",
+          "seconds": 227,
+          "field": "lines",
+          "brief": "Eine Gerade entsteht aus Startpunkt und Vielfachen eines Richtungsvektors. Der Parameter durchläuft für die Strecke von A nach B in A+t(B−A) nur das Intervall [0,1]."
+        },
+        {
+          "id": "m11g03",
+          "title": "Spuren auf drei Wänden",
+          "format": "K",
+          "seconds": 320,
+          "field": "lines",
+          "brief": "Zeichne g(t)=(1,2,3)+t(1,1,1) über ihre Spuren. An x=0, y=0 und z=0 liegen (0,1,2), (−1,0,1) und (−2,−1,0). Markiere den Abschnitt −2≤t≤0."
+        },
+        {
+          "id": "m11g04",
+          "title": "Vier Lagen im Raum",
+          "format": "E",
+          "seconds": 251,
+          "field": "lines",
+          "brief": "Kollineare Richtungen führen zu parallelen oder identischen Geraden. Bei unabhängigen Richtungen entscheidet das Gleichungssystem über Schnitt oder windschiefe Lage."
+        },
+        {
+          "id": "m11g05",
+          "title": "Was die Draufsicht verbirgt",
+          "format": "D",
+          "seconds": 245,
+          "field": "lines",
+          "brief": "Vergleiche die x-Achse mit (1,s,0), (1,s,2) und (s,2,0). Ordne Schnitt, windschiefe Lage und Parallelität zu. Begründe jeweils mit Richtung und z- oder y-Wert."
+        },
+        {
+          "id": "m11g06",
+          "title": "Der Vogel im Wasser",
+          "format": "T",
+          "seconds": 350,
+          "field": "lines",
+          "brief": "Ein Vogel fliegt ab t=0 auf (t,2,5−t) über dem Spiegel z=0. Zeichne sein Bild (t,2,t−5) und finde den Kontakt. Bei t=5 endet das Modell in (5,2,0)."
+        },
+        {
+          "id": "m11g07",
+          "title": "Dieselbe Stelle, andere Zeit",
+          "format": "P",
+          "seconds": 190,
+          "field": "lines",
+          "brief": "Zwei Tiere bewegen sich auf A(t)=(t,0,0) und B(t)=(1,t−2,0) mit derselben Uhr. Treffen sie sich?",
+          "solution": "Nein. Die Wege kreuzen sich bei (1,0,0). A erreicht diesen Punkt bei t=1, B erst bei t=2.",
+          "hint": "Unterscheide zwei freie Wegparameter von einer gemeinsamen Uhr."
+        }
+      ],
+      "recall": {
+        "task": "Zwei Lichtstrahlen folgen den Geraden g(t)=(t,t,1) und h(s)=(2,2s,3−2s). Finden die Geraden einen gemeinsamen Punkt? Rechne mit getrennten Parametern.",
+        "solution": "Die erste Koordinate erzwingt t=2. Die zweite liefert s=1. In der dritten stimmen 1 und 3−2·1 überein. Der Schnittpunkt ist (2,2,1).",
+        "hint": "Zwei passende Koordinaten sichern im Raum keinen Schnitt. Prüfe die Höhe mit den gefundenen Parametern."
+      }
+    },
+    {
+      "id": "11H",
+      "title": "Wie oft keimt es?",
+      "requires": [
+        "10H",
+        "10G",
+        "9J"
+      ],
+      "scope": "Bernoulli-Kette, Binomialkoeffizient, Binomialformel herleiten, Histogramm und Annahmen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11h01",
+          "title": "Ein Beet aus Möglichkeiten",
+          "format": "F",
+          "seconds": 70,
+          "field": "binomial",
+          "brief": "Aus vier Samenkörnern entstehen im Bild sechzehn mögliche Beete. Die Ansicht von oben ordnet alle Muster mit gleicher Keimzahl in eine gemeinsame Spalte."
+        },
+        {
+          "id": "m11h02",
+          "title": "Zwei Ausgänge pro Versuch",
+          "format": "E",
+          "seconds": 222,
+          "field": "binomial",
+          "brief": "Ein Würfel zeigt sechs Zahlen, die Frage nach einer Sechs lässt zwei Antworten. Unabhängige Wiederholungen mit gleichbleibender Trefferchance bilden eine Bernoulli-Kette."
+        },
+        {
+          "id": "m11h03",
+          "title": "Wann der Boden mitspielt",
+          "format": "D",
+          "seconds": 180,
+          "field": "independent",
+          "brief": "Ein gemeinsamer Frost zerstört mit Chance 1/2 alle Keime, sonst wachsen alle. Prüfe die Unabhängigkeit zweier Keime. Beide wachsen mit Chance 1/2 statt 1/4."
+        },
+        {
+          "id": "m11h04",
+          "title": "Alle Wege zu k Treffern",
+          "format": "B",
+          "seconds": 355,
+          "field": "binomial",
+          "brief": "Leite für n unabhängige Versuche mit gleicher Chance p die Trefferformel her. Nenne die Wahl der k Positionen und das Gewicht je Weg. Das ergibt C(n,k)·pᵏ·(1−p)ⁿ⁻ᵏ."
+        },
+        {
+          "id": "m11h05",
+          "title": "Vom Beet zum Histogramm",
+          "format": "K",
+          "seconds": 295,
+          "field": "binomial",
+          "brief": "Baue für n=3 und p=1/2 vier Balken mit Breite 1. Weise jedem sein Gewicht zu. Die Höhen 1/8, 3/8, 3/8 und 1/8 ergeben zusammen die Fläche 1."
+        },
+        {
+          "id": "m11h06",
+          "title": "Sechs Plätze am Fenster",
+          "format": "T",
+          "seconds": 325,
+          "field": "binomial",
+          "brief": "Sechs Samen keimen unabhängig mit je 70 % Chance. Berechne die Chance auf genau vier Keimlinge und erkläre alle Faktoren. 15·0,7⁴·0,3² ergibt 0,324135."
+        },
+        {
+          "id": "m11h07",
+          "title": "Zwei grüne Spitzen",
+          "format": "P",
+          "seconds": 140,
+          "field": "binomial",
+          "brief": "Vier Samen keimen unabhängig voneinander mit jeweils 1/2 Wahrscheinlichkeit. Wie wahrscheinlich ist es, dass genau zwei keimen?",
+          "solution": "6/16 = 3/8. Sechs Paare von Positionen unter 16 gleich wahrscheinlichen Folgen.",
+          "hint": "Wie viele verschiedene Plätze haben die zwei Erfolge?"
+        }
+      ],
+      "recall": {
+        "task": "Drei Lampen leuchten unabhängig mit den Chancen 3/4, 3/4 und 1/2. Ist das eine Bernoulli-Kette? Berechne die Chance, dass alle leuchten.",
+        "solution": "Die Chancen unterscheiden sich. Es liegt keine Bernoulli-Kette mit festem p vor. Wegen Unabhängigkeit leuchten alle mit Chance (3/4)²·1/2=9/32.",
+        "hint": "Ein gemeinsamer Mittelwert als Trefferchance übersieht die dritte Lampe. Prüfe jede Wahrscheinlichkeit einzeln."
+      }
+    },
+    {
+      "id": "11I",
+      "title": "Vom Ziel zur Stichprobe",
+      "requires": [
+        "11H",
+        "10B"
+      ],
+      "scope": "Binomialverteilung, Kenngrößen, kumulierte Wahrscheinlichkeiten, unbekanntes n, p oder k bestimmen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11i01",
+          "title": "Von einem Balken zur ganzen Seite",
+          "format": "E",
+          "seconds": 242,
+          "field": "binomial",
+          "brief": "Das Histogramm der Keimzahl füllt sich von links. Für mindestens k Erfolge wird das Gegenereignis bis einschließlich k−1 sichtbar. Ein Balken trennt die beiden Grenzen."
+        },
+        {
+          "id": "m11i02",
+          "title": "Eine breitere Verteilung",
+          "format": "K",
+          "seconds": 330,
+          "field": "moments",
+          "brief": "Starte mit n=10 und p=0,3. Verdopple jeweils nur n oder p. Markiere Modus und Varianz in allen drei Bildern. Prüfe 3 und 2,1, dann 6 und 4,2 sowie 6 und 2,4."
+        },
+        {
+          "id": "m11i03",
+          "title": "Warum die Breite langsamer wächst",
+          "format": "E",
+          "seconds": 246,
+          "field": "moments",
+          "brief": "Für eine Trefferanzeige ergeben sich Mittel p und Varianz p(1−p). Bei unabhängigen Versuchen addieren sich die Varianzen. Die Standardabweichung wächst wie √n."
+        },
+        {
+          "id": "m11i04",
+          "title": "Zwölf Münzen",
+          "format": "U",
+          "seconds": 270,
+          "field": "binomial",
+          "brief": "Zwölf faire unabhängige Würfe liefern X Köpfe. Berechne Mittel, Varianz und Standardabweichung. Trage 6 und die Grenzen 6±√3 ein. Die Varianz ist 3."
+        },
+        {
+          "id": "m11i05",
+          "title": "Wo endet die Hälfte?",
+          "format": "D",
+          "seconds": 235,
+          "field": "binomial",
+          "brief": "Für X binomialverteilt mit n=10 und p=0,2 suche das größte k mit P(X≥k)≥0,5. Belege k=2 durch die beiden Nachbarwerte rund 0,624 und 0,322 für k=2 und 3."
+        },
+        {
+          "id": "m11i06",
+          "title": "Mindestens ein Treffer",
+          "format": "P",
+          "seconds": 190,
+          "field": "binomial",
+          "brief": "Wie viele unabhängige Versuche mit p=1/2 braucht man mindestens, damit die Chance auf einen oder mehrere Treffer mindestens 95 % beträgt?",
+          "solution": "5. Ohne Treffer bleibt man bei vier Versuchen mit Wahrscheinlichkeit 1/16, bei fünf nur noch mit 1/32. Erst dann liegt sie unter 5 %.",
+          "hint": "Berechne zuerst die Wahrscheinlichkeit für gar keinen Treffer."
+        },
+        {
+          "id": "m11i07",
+          "title": "Wie groß muss das Beet sein?",
+          "format": "T",
+          "seconds": 420,
+          "field": "binomial",
+          "brief": "Bei n unabhängigen Versuchen mit Chance p soll mindestens ein Treffer zu 95 % oder mehr gelingen. Leite n≥14 für p=0,2 und p≥1−0,05^(1/10) für n=10 her."
+        }
+      ],
+      "recall": {
+        "task": "Zwei voneinander unabhängige Sensoren sprechen bei einem Ereignis mit gleicher Chance p an. Mindestens einer meldet es mit Chance 0,84. Bestimme p.",
+        "solution": "Beide schweigen mit Chance 0,16. Also (1−p)²=0,16 und 1−p=0,4. Wegen 0≤p≤1 ist p=0,6 die einzige Lösung.",
+        "hint": "0,42 durch bloßes Halbieren zählt gemeinsame Meldungen falsch. Wie groß ist die Chance, dass beide schweigen?"
+      }
+    },
+    {
+      "id": "11J",
+      "title": "Drei Bedingungen",
+      "requires": [
+        "11F",
+        "8D"
+      ],
+      "scope": "Gaußverfahren, Matrixschreibweise, Rangidee und Lösungsvielfalt, geometrisch deuten",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11j01",
+          "title": "Drei Fenster im Fels",
+          "format": "F",
+          "seconds": 77,
+          "field": "system",
+          "brief": "Drei durchscheinende Ebenen gleiten durch den Berg. Mal bleibt eine helle Linie, mal ein einzelner Lichtpunkt. Eine kleine Verschiebung löscht die gemeinsame Spur."
+        },
+        {
+          "id": "m11j02",
+          "title": "Was eine Zeile bewahrt",
+          "format": "E",
+          "seconds": 273,
+          "field": "gauss",
+          "brief": "In der erweiterten Matrix erhalten drei Umformungen die Lösungen. Zeilen tauschen, eine mit einem Faktor ≠0 skalieren, ein Vielfaches einer anderen addieren."
+        },
+        {
+          "id": "m11j03",
+          "title": "Eine Treppe aus Zahlen",
+          "format": "K",
+          "seconds": 330,
+          "field": "gauss",
+          "brief": "Bringe x+y+z=6, x−y=0 und y+z=4 auf Stufenform. Protokolliere erlaubte Schritte und setze rückwärts ein. Die Lösung (2,2,2) erfüllt jede Ausgangszeile."
+        },
+        {
+          "id": "m11j04",
+          "title": "Ein einziger Widerspruch",
+          "format": "D",
+          "seconds": 220,
+          "field": "gauss",
+          "brief": "Ergänze zu x+y+z=6 die Bedingung x+y+z=5. Zeige durch Subtraktion die unmögliche Zeile 0=1. Erkläre sie als zwei getrennte parallele Ebenen."
+        },
+        {
+          "id": "m11j05",
+          "title": "Wie viele Bedingungen bleiben?",
+          "format": "E",
+          "seconds": 214,
+          "field": "gauss",
+          "brief": "Führende Einträge markieren die unabhängigen Zeilen der Stufenform. Bei drei Unbekannten und widerspruchsfreien Zeilen bedeutet Rang zwei genau einen freien Parameter."
+        },
+        {
+          "id": "m11j06",
+          "title": "Eine Bedingung zu viel",
+          "format": "P",
+          "seconds": 205,
+          "field": "system",
+          "brief": "x+y=4, y+z=5 und x−z=−1. Ist die Lösung eindeutig?",
+          "solution": "Nein. Die dritte Zeile ist die Differenz der ersten beiden. (4−t,t,5−t) löst das System für jedes reelle t.",
+          "hint": "Was bleibt beim Subtrahieren der ersten zwei Zeilen?"
+        },
+        {
+          "id": "m11j07",
+          "title": "Ein Tal voller Lösungen",
+          "format": "T",
+          "seconds": 430,
+          "field": "gauss",
+          "brief": "Für x+y=2, y+z=3 und x−z=a suche alle lösbaren Fälle. Nur a=−1 passt. Beschreibe die ganze Schnittgerade durch (2−t,t,3−t) oder eine gleichwertige Form."
+        }
+      ],
+      "recall": {
+        "task": "Drei Gefäße enthalten zusammen 12 l. Im ersten und zweiten sind zusammen 7 l, im zweiten und dritten 9 l. Finde jeden Inhalt und begründe die Eindeutigkeit.",
+        "solution": "Aus 12−7 folgen 5 l im dritten, aus 12−9 folgen 3 l im ersten, der Rest sind 4 l im zweiten. Jeder Schritt bestimmt genau einen noch fehlenden Wert.",
+        "hint": "7+9 zählt ein Gefäß zweimal. Welches fehlt, wenn du von 12 l den Inhalt des ersten und zweiten abziehst?"
+      }
+    },
+    {
+      "id": "11K",
+      "title": "Von Schritten zur Fläche",
+      "requires": [
+        "11A",
+        "10K",
+        "V6"
+      ],
+      "scope": "Rechtecksummen, Fehlergrenzen, orientierter Zuwachs und Bestandsrekonstruktion",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m11k01",
+          "title": "Wasser in Streifen",
+          "format": "S",
+          "seconds": 155,
+          "field": "integral",
+          "brief": "Male mit der Hand einen Zufluss über den Tag. Die Breite der gläsernen Zeitstreifen lässt sich stufenlos verändern. Ihre Mengen gleiten in ein gemeinsames Becken."
+        },
+        {
+          "id": "m11k02",
+          "title": "Die Einheit des Rechtecks",
+          "format": "E",
+          "seconds": 240,
+          "field": "units",
+          "brief": "Ein Streifen ist 30 Sekunden breit und 4 l/min hoch. Seine Menge beträgt 2 l. Aus vielen solchen Produkten wächst die Bilanz eines veränderlichen Stroms."
+        },
+        {
+          "id": "m11k03",
+          "title": "Die Menge dazwischen",
+          "format": "K",
+          "seconds": 315,
+          "field": "integral",
+          "brief": "Für q(t)=t² in l/min auf [0,1] min baue vier gleich breite Rechtecke mit linken und rechten Höhen. Die Summen 14/64 l und 30/64 l schließen die Menge ein."
+        },
+        {
+          "id": "m11k04",
+          "title": "Ein Fehler mit Obergrenze",
+          "format": "B",
+          "seconds": 375,
+          "field": "estimate",
+          "brief": "Begründe für q(t)=t² auf [0,1] den Abstand der beiden Randsummen bei n gleichen Streifen. Innere Höhen heben sich auf. Übrig bleibt (1²−0²)/n=1/n."
+        },
+        {
+          "id": "m11k05",
+          "title": "Die Richtung zählt",
+          "format": "D",
+          "seconds": 220,
+          "field": "flow",
+          "brief": "Ein Becken startet mit 8 l. Zwei Minuten fließen je 3 l zu, dann drei Minuten je 2 l ab. Gib Bilanz, Endbestand und gesamten Durchsatz an. 0 l, 8 l und 12 l."
+        },
+        {
+          "id": "m11k06",
+          "title": "Der ansteigende Strom",
+          "format": "P",
+          "seconds": 155,
+          "field": "integral",
+          "brief": "Der Zufluss wächst linear von 2 auf 6 l/min über 4 min. Wie viel kommt hinzu?",
+          "solution": "16 l. Das Rechteck der Grundrate liefert 2 · 4 = 8 l. Das Dreieck darüber liefert 4 · 4 / 2 = 8 l.",
+          "hint": "Zeichne zuerst den konstanten Anteil."
+        },
+        {
+          "id": "m11k07",
+          "title": "Wie fein muss die Uhr gehen?",
+          "format": "T",
+          "seconds": 380,
+          "field": "integral",
+          "brief": "Der Zufluss steigt monoton in 4 min von 1 auf 6 l/min. Belege, wann der Abstand der Randsummen unter 0,2 l liegt. 20/n<0,2 erfordert mindestens 101 gleiche Streifen."
+        }
+      ],
+      "recall": {
+        "task": "Ein Speicher entlädt sich zunächst mit 6 kW. Die Leistung sinkt in 2 h linear auf 0 kW. Wie viel Energie liefert er? Begründe mit einem Flächenbild und der Einheit.",
+        "solution": "Das Dreieck hat Breite 2 h und Höhe 6 kW. Halbes Produkt ergibt 6 kWh. Die mittlere Leistung beträgt 3 kW.",
+        "hint": "12 kWh würden volle Leistung während beider Stunden bedeuten. Wie viel vom Rechteck liegt oberhalb der geraden Linie?"
+      }
+    },
+    {
+      "id": "11L",
+      "title": "Jahresblick · Änderung",
+      "requires": [
+        "11K",
+        "11E",
+        "10L"
+      ],
+      "scope": "Beobachtung, lokale Rate und Gesamtänderung verbinden, Modellbereich angeben",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m11l01",
+          "title": "Ein Jahr am Pegel",
+          "format": "F",
+          "seconds": 97,
+          "field": "flow",
+          "brief": "Die Aussicht aus 10L kehrt wieder. Über dem Teich laufen drei Bilder synchron. Messmarken zeigen den Bestand, eine Tangente sein Tempo und Farbstreifen die Bilanz."
+        },
+        {
+          "id": "m11l02",
+          "title": "Eine Kurve aus Messungen",
+          "format": "K",
+          "seconds": 305,
+          "field": "parabola",
+          "brief": "Ein Becken enthält bei Minute 0, 1, 2 genau 6, 9, 10 l. Passe ein quadratisches Modell mit drei Gleichungen an. V(t)=6+4t−t² sagt für Minute 3 einen Vorrat von 9 l voraus."
+        },
+        {
+          "id": "m11l03",
+          "title": "Derselbe Prozess in zwei Bildern",
+          "format": "E",
+          "seconds": 212,
+          "field": "rate",
+          "brief": "Bei V(t)=6+4t−t² wird die Tangentensteigung 4−2t zum eigenen Graphen. Bis Minute 2 ergibt sein positives Dreieck genau die Zunahme von 6 auf 10 l."
+        },
+        {
+          "id": "m11l04",
+          "title": "Die Pumpe und der Höchststand",
+          "format": "D",
+          "seconds": 260,
+          "field": "rate",
+          "brief": "Prüfe für V(t)=6+4t−t² auf [0,3] die Aussage, der stärkste Nettozufluss liege beim Höchststand. Bei t=0 sind es rechtsseitig 4 l/min, bei t=2 genau 0."
+        },
+        {
+          "id": "m11l05",
+          "title": "Zwei verschiedene Höchstwerte",
+          "format": "P",
+          "seconds": 225,
+          "field": "extrema",
+          "brief": "V(t)=10+6t−t² gibt die Wassermenge in Litern für 0≤t≤4 an, t in Minuten. Wann ist die Menge am größten, wann der Nettozufluss?",
+          "solution": "Nach 3 min enthält das Becken 19 l. Der Nettozufluss V′(t)=6−2t ist zu Beginn mit 6 l/min am höchsten, rechtsseitig gerechnet.",
+          "hint": "Vergleiche jeweils auch die beiden Randpunkte."
+        },
+        {
+          "id": "m11l06",
+          "title": "Was nach der Messung geschieht",
+          "format": "T",
+          "seconds": 520,
+          "field": "flow",
+          "brief": "Ab Minute 3 fließen aus 9 l Vorrat 2 l/min ab. Ergänze den Bestand bis zur Leerung. 9−2(t−3) erreicht bei 7,5 min null und schließt bei t=3 mit Wert 9 und Rate −2 an."
+        }
+      ],
+      "recall": {
+        "task": "Ein Heißluftballon steigt nach h(t)=20+8t−t² in m für 0≤t≤6 min. Wie hoch ist er am Ende, wie groß war sein Anstieg bis zum Gipfel und wie schnell sinkt er zuletzt?",
+        "solution": "h(6)=32 m. Mit h′(t)=8−2t liegt das Maximum bei Minute 4 und 36 m. Der Anstieg beträgt 16 m. Am Ende sinkt er mit 4 m/min, die Rate ist −4 m/min.",
+        "hint": "12 m sind nur die Bilanz aus Anstieg und Abstieg. Wann wechselt das Vorzeichen der Höhenänderung?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "grade": 7,
+  "question": "Was bleibt beim Teilen gleich?",
+  "intro": "Ein schmaler Bach wird auf Beete verteilt. Ein Viertel wovon? Anteile, Vorzeichen und Einheiten werden zu einer Sprache für Veränderungen.",
+  "entry": "Zeige 5/4 auf der Zahlengeraden und erkläre, weshalb 8 + 4 = 7 + 5. Bei Unsicherheit V3 und V8 getrennt anbieten.",
+  "proof": "Warum lässt sich die Summe dreier Nachbarzahlen immer durch drei teilen? Lege um und beweise mit einer Variablen.",
+  "zoom": "8 mm Regen fallen auf 3 m², 18 l kommen an. Die verlorenen 6 l sind ein Viertel des erwarteten Regens, aber ein Drittel des angekommenen Wassers. Dieselbe Differenz hat zwei Bezugsgrößen. Für 8 bleibt die Frage, was bei einem zweiten Regenschauer gleich bleibt.",
+  "topics": [
+    {
+      "id": "7A",
+      "title": "Zerlegen und begründen",
+      "requires": [
+        "V2",
+        "V8"
+      ],
+      "scope": "Primfaktoren, ggT, kgV, Euklid, Teilbarkeit, Aussage und Gegenbeispiel",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07a01",
+          "title": "Die Glocken am Bach",
+          "format": "S",
+          "seconds": 150,
+          "field": "lcm",
+          "brief": "Zwei Wasserräder schlagen kleine Holzglocken. Verändere ihre Teilung und schicke Wasser darüber. Manchmal fallen die beiden Schläge zusammen."
+        },
+        {
+          "id": "m07a02",
+          "title": "Der kleinste Baustein",
+          "format": "E",
+          "seconds": 172,
+          "field": "prime",
+          "brief": "24 Kiesel bilden immer schmalere Reihen. 3·8 und 4·6 zerfallen in dieselben Primfaktoren. Die 1 beendet das Teilen und ist keine Primzahl."
+        },
+        {
+          "id": "m07a03",
+          "title": "Alle gleich lang",
+          "format": "K",
+          "seconds": 180,
+          "field": "gcd",
+          "brief": "Belege ein Feld von 18 mal 30 Einheiten mit den größtmöglichen gleichen Quadraten. Aus 30−18=12 und 18−12=6 folgen Kantenlänge 6 und 15 Platten."
+        },
+        {
+          "id": "m07a04",
+          "title": "Was der Rest bewahrt",
+          "format": "E",
+          "seconds": 198,
+          "field": "gcd",
+          "brief": "Beim euklidischen Algorithmus schrumpfen zwei Balken. Ein Teiler von a und b teilt auch a−qb. Die Rückrichtung erklärt, warum kein gemeinsamer Teiler verloren geht."
+        },
+        {
+          "id": "m07a05",
+          "title": "Dieselbe Zahl, zwei Fragen",
+          "format": "U",
+          "seconds": 300,
+          "field": "div",
+          "brief": "Zerlege 12 und 20 in Primfaktoren. Bilde den ggT 4 und das kgV 60 und begründe, warum einmal die kleineren und einmal die größeren Exponenten zählen."
+        },
+        {
+          "id": "m07a06",
+          "title": "Ein einziger Gegenfall",
+          "format": "B",
+          "seconds": 240,
+          "field": "refute",
+          "brief": "„Zwei gerade Zahlen haben immer den ggT 2.“ Widerlege mit einem eigenen Paar und dessen ggT. Etwa 8 und 12 mit 4. Erkläre, weshalb ein Fall reicht."
+        },
+        {
+          "id": "m07a07",
+          "title": "Wenn beide Blüten aufgehen",
+          "format": "P",
+          "seconds": 150,
+          "field": "lcm",
+          "brief": "Zwei Blüten öffnen sich alle 12 bzw. 18 Stunden. Sie öffnen sich gerade gemeinsam. Wann geschieht das zum nächsten Mal?",
+          "solution": "Nach 36 Stunden. 36 ist das kleinste positive gemeinsame Vielfache.",
+          "hint": "Schreibe die ersten Vielfachen von 12 und 18 auf. Wo treffen sich die beiden Reihen wieder?"
+        },
+        {
+          "id": "m07a08",
+          "title": "Der Gleichklang",
+          "format": "F",
+          "seconds": 58,
+          "field": "lcm",
+          "brief": "Im Abendlicht laufen zwei Räder aus. Die Schläge liegen weit auseinander. Eine gemeinsame Spur im Sand zeigt, wo sie sich wieder getroffen hätten."
+        }
+      ],
+      "recall": {
+        "task": "Eine 42 cm und eine 70 cm lange Schnur sollen restlos in möglichst lange gleich große Stücke zerlegt werden. Wie viele Stücke gibt es insgesamt?",
+        "solution": "14 cm ist der größte gemeinsame Teiler. 42=3·14 und 70=5·14 ergeben acht Stücke. Die maximale Länge begründen.",
+        "hint": "14 Stücke? Beschrifte die Einheit der 14 und zähle an jeder Schnur nach."
+      }
+    },
+    {
+      "id": "7B",
+      "title": "Der ganze Messbecher",
+      "requires": [
+        "V4",
+        "V5"
+      ],
+      "scope": "Bruchgrößen vergleichen, rechnen, Division als Messen, Bezugsgröße wechseln",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07b01",
+          "title": "Die letzte Schale",
+          "format": "F",
+          "seconds": 62,
+          "field": "fraction",
+          "brief": "Über einer flachen Schale hängt ein Tropfen. Sein Spiegelbild füllt die ganze Fläche. Daneben zeigt ein schmales Glas dieselbe Menge als hohen Streifen."
+        },
+        {
+          "id": "m07b02",
+          "title": "Eine Eins aus Glas",
+          "format": "E",
+          "seconds": 215,
+          "field": "fraction",
+          "brief": "Die Marke 1 l bleibt fest. Drittel werden zu Zwölfteln, Viertel ebenso. Die Strecke reicht über eins hinaus. 5/4 ist länger als ein ganzer Liter auf der Skala."
+        },
+        {
+          "id": "m07b03",
+          "title": "Der größere Rest",
+          "format": "D",
+          "seconds": 145,
+          "field": "fraction",
+          "brief": "Setze ohne Dezimalanzeige eine Marke bei der größeren Menge aus 5/8 und 2/3 l. Verlange die Differenz 1/24 l und eine gemeinsame Teilung."
+        },
+        {
+          "id": "m07b04",
+          "title": "Wie oft passt es hinein?",
+          "format": "E",
+          "seconds": 154,
+          "field": "fraction",
+          "brief": "Ein Messbecher zu 2/5 l wandert an 6/5 l entlang. Die drei Schritte erklären Division als Messen. Die gemeinsame Einheit macht den Quotienten sichtbar."
+        },
+        {
+          "id": "m07b05",
+          "title": "Ein Rezept für zwei",
+          "format": "U",
+          "seconds": 320,
+          "field": "fraction",
+          "brief": "Gib 1/3+1/4, 3/4−1/6, 2/3 von 3/4 und 3/4 geteilt durch 1/8 an. Gültig sind 7/12, 7/12, 1/2 und 6 mit passenden Rechenwegen."
+        },
+        {
+          "id": "m07b06",
+          "title": "Drei Viertel von was?",
+          "format": "P",
+          "seconds": 180,
+          "field": "fraction",
+          "brief": "Wie viel sind 3/4 von 2/3 l? Zeige es ohne Rechenregel.",
+          "solution": "1/2 l. Teile zwei Drittel in vier gleiche Portionen und nimm drei.",
+          "hint": "Was gehört hier zum Ganzen?"
+        },
+        {
+          "id": "m07b07",
+          "title": "Die verblasste Skala",
+          "format": "T",
+          "seconds": 270,
+          "field": "fraction",
+          "brief": "3/5 der Kanne füllen genau 450 ml. Rekonstruiere den Strich für 2/3 der Kanne. 150 ml je Fünftel führen zu 750 ml Kapazität und 500 ml an der Marke."
+        }
+      ],
+      "recall": {
+        "task": "Auf 2/5 einer Strecke liegt Schnee. Auf 3/4 des verschneiten Teils liegen Spuren. Welcher Anteil der Gesamtstrecke trägt Spuren?",
+        "solution": "3/10 der Strecke. Zerlege zwei Fünftel in acht Zwanzigstel und nimm davon sechs. Das Ganze muss sichtbar bleiben.",
+        "hint": "Bei 3/4 der ganzen Strecke zeige auf den Bereich, der hier in vier Teile geteilt wird."
+      }
+    },
+    {
+      "id": "7C",
+      "title": "Unter dem Nullpunkt",
+      "requires": [
+        "7B"
+      ],
+      "scope": "Ganze und rationale Zahlen, Betrag, Ordnung, vier Operationen, Vorzeichenregeln begründen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07c01",
+          "title": "Unter dem Eis",
+          "format": "S",
+          "seconds": 135,
+          "field": "signed",
+          "brief": "Auf einem zugefrorenen See wandert der Nullpunkt eines beweglichen Maßstabs von der Eisfläche zum Grund. Der Stein unter dem Eis bewegt sich dabei nicht."
+        },
+        {
+          "id": "m07c02",
+          "title": "Der Stein bleibt liegen",
+          "format": "E",
+          "seconds": 183,
+          "field": "signed",
+          "brief": "Zwei Koordinaten beschreiben denselben Stein bei verschiedenen Nullpunkten. Die Kamera fixiert den Ursprung. Abstand, Vorzeichen und gerichtete Differenz werden getrennt."
+        },
+        {
+          "id": "m07c03",
+          "title": "Eine Spur im Schnee",
+          "format": "K",
+          "seconds": 165,
+          "field": "signed",
+          "brief": "Starte bei −3 und hinterlasse zwei verschieden lange Pfeile mit Ziel −1. Einzulösen sind etwa +5 und −3. Die Summe muss +2 und der Abstand zum Ursprung am Ende 1 sein."
+        },
+        {
+          "id": "m07c04",
+          "title": "Warum Minus mal Minus positiv wird",
+          "format": "E",
+          "seconds": 243,
+          "field": "signed",
+          "brief": "Eine rückwärts laufende Zahlentafel führt zur Vermutung. Aus 0=(−3)·(2−2)=−6+(−3)·(−2) folgt das Ergebnis, sofern das Verteilungsgesetz erhalten bleibt."
+        },
+        {
+          "id": "m07c05",
+          "title": "Vorzeichen im Nebel",
+          "format": "U",
+          "seconds": 300,
+          "field": "signed",
+          "brief": "Ordne −0,6 und −2/3, berechne −2−(−5), (−3)·(−0,5) und 6/(−4). Erwartet sind −2/3 < −0,6 sowie 3, 1,5 und −1,5."
+        },
+        {
+          "id": "m07c06",
+          "title": "Höher als gestern",
+          "format": "P",
+          "seconds": 120,
+          "field": "signed",
+          "brief": "Ein Pegel geht von −2,5 auf −0,5 cm. Wie groß ist die Änderung?",
+          "solution": "+2 cm. Endstand minus Anfangsstand.",
+          "hint": "Zeige mit dem Finger vom alten zum neuen Pegel."
+        },
+        {
+          "id": "m07c07",
+          "title": "Gleicher Abstand",
+          "format": "D",
+          "seconds": 150,
+          "field": "signed",
+          "brief": "Prüfe „Größerer Betrag bedeutet größere Zahl“. Ein Gegenpaar mit begründeter Ordnung genügt, etwa −5 und 2. Die Distanz zu 0 ist keine Richtung."
+        }
+      ],
+      "recall": {
+        "task": "Ein Aufzug startet 3,5 m über einem Steg und sinkt um 5 m. Ein zweiter steht anfangs 2 m unter dem Steg. Wer steht am Ende höher und um wie viel?",
+        "solution": "Der erste steht bei −1,5 m und damit 0,5 m höher. Lage und Abstand auf einer Achse festhalten.",
+        "hint": "Bei 1,5 m über dem Steg markiere den Moment, in dem der Aufzug die Null passiert."
+      }
+    },
+    {
+      "id": "7D",
+      "title": "Pro Liter, pro Stunde",
+      "requires": [
+        "7B",
+        "V8"
+      ],
+      "scope": "Verhältnis, Rate, Dreisatz, direkte und inverse Proportionalität, Maßstab",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07d01",
+          "title": "Der Wasserteiler",
+          "format": "S",
+          "seconds": 150,
+          "field": "ratio",
+          "brief": "Führe mit kleinen Wehren einen Bach über drei Rinnen zu trockenen Beeten. Lasse die Strömung wieder zusammenlaufen. Die Kiesel unter dem Wasser erscheinen und verschwinden."
+        },
+        {
+          "id": "m07d02",
+          "title": "Was sich ein Fluss merkt",
+          "format": "F",
+          "seconds": 67,
+          "field": "ratio",
+          "brief": "Zwei Bäche münden in denselben Teich. Die Kamera verfolgt gleich lange Zeitfenster. Gefärbte Wasserportionen werden im größeren Strom breiter."
+        },
+        {
+          "id": "m07d03",
+          "title": "Die Bedeutung von pro",
+          "format": "E",
+          "seconds": 211,
+          "field": "ratio",
+          "brief": "Ein konstanter Modellzufluss von 6 l in 3 min wird zu 2 l in einer Minute. Das Wort „pro“ verbindet Menge, Zeit und die Einheit l/min mit der Tabelle."
+        },
+        {
+          "id": "m07d04",
+          "title": "Eine Karte aus Schilf",
+          "format": "K",
+          "seconds": 210,
+          "field": "scale",
+          "brief": "Ergänze auf einer Karte im Maßstab 1 zu 250 die fehlende 15-m-Strecke. Kriterium sind 6 cm mit richtigem Einheitenwechsel und gesetzten Endpunkten."
+        },
+        {
+          "id": "m07d05",
+          "title": "Mehr Hände, weniger Zeit?",
+          "format": "E",
+          "seconds": 192,
+          "field": "ratio",
+          "brief": "Eine Reihe gleich starker Hähne füllt dasselbe Becken. Ein Rechteck aus Hahnzahl und Minuten behält seine Fläche. Ein erster Blick auf die Grenzen der Annahme folgt."
+        },
+        {
+          "id": "m07d06",
+          "title": "Quotient oder Produkt",
+          "format": "U",
+          "seconds": 255,
+          "field": "ratio",
+          "brief": "Bestimme für x=2,4,8 die Mengen bei 3 l/min und die Zeiten für 24 l bei x l/min. Listen 6,12,24 und 12,6,3 samt jeweils konstanter Größe verlangen."
+        },
+        {
+          "id": "m07d07",
+          "title": "Der vierte Hahn",
+          "format": "P",
+          "seconds": 170,
+          "field": "ratio",
+          "brief": "Drei gleiche Hähne füllen ein leeres Fass in 8 min. Wie lange brauchen vier, wenn jeder gleich viel pro Minute liefert wie zuvor?",
+          "solution": "6 min. Die vier Hähne leisten gemeinsam in 6 min genauso viel wie drei in 8 min, denn 4 · 6 = 3 · 8.",
+          "hint": "Was bleibt gleich, wenn noch ein Hahn dazukommt?"
+        },
+        {
+          "id": "m07d08",
+          "title": "Der Hahn am Ende der Leitung",
+          "format": "T",
+          "seconds": 240,
+          "field": "ratio",
+          "brief": "Ein Hahn liefert 3 l/min, zwei zusammen nur 5 l/min. Leite die Zeit für 30 l ab und erkläre, warum die Hälfte von 10 min falsch ist. 6 min bei gemeinsamem Betrieb."
+        }
+      ],
+      "recall": {
+        "task": "Drei gleich schnelle Webstühle schaffen in 4 h zusammen 36 m Stoff. Wie lange brauchen sechs für 54 m? Nenne die Annahmen.",
+        "solution": "3 h. Je Stuhl 3 m/h, zusammen 18 m/h. Konstantes Tempo, unabhängiger Betrieb, gleichzeitiger Start, keine Rüstzeit.",
+        "hint": "Bei 2 h frage, welcher Auftrag sich beim Verdoppeln der Webstühle ebenfalls geändert hat."
+      }
+    },
+    {
+      "id": "7E",
+      "title": "Was sind hundert Prozent?",
+      "requires": [
+        "7D"
+      ],
+      "scope": "Grundwert, Anteil, Prozentsatz, Faktoren, Prozentpunkte und einfache Zinsen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07e01",
+          "title": "Die Insel im Glas",
+          "format": "S",
+          "seconds": 105,
+          "field": "percent",
+          "brief": "Hebe ein Stück Rinde aus dem Wasser. Über dem Becken gleitet das Licht eines hellen Tuchs. Teile die volle Wassermenge frei auf zwei Gefäße auf."
+        },
+        {
+          "id": "m07e02",
+          "title": "Das wandernde Ganze",
+          "format": "E",
+          "seconds": 190,
+          "field": "percent",
+          "brief": "Ein abnehmbarer Rahmen macht erst das ganze Beet, dann nur die bepflanzte Hälfte zu 100 %. Dieselben 12 Blüten stehen einmal für 25 % und einmal für 50 %."
+        },
+        {
+          "id": "m07e03",
+          "title": "Ein Wort leert den Tank",
+          "format": "D",
+          "seconds": 150,
+          "field": "percent",
+          "brief": "Lege vor dem Ausgießen zwei Marken auf eine 50-l-Skala. „Auf 80 %“ lässt 40 l übrig, „um 80 %“ nur 10 l. Jede Zuordnung verlangt ihren eigenen Satz."
+        },
+        {
+          "id": "m07e04",
+          "title": "Vom Teil zurück zum Ganzen",
+          "format": "E",
+          "seconds": 176,
+          "field": "percent",
+          "brief": "Die bekannten 24 l decken drei von vier gleich breiten Abschnitten ab. Ein Abschnitt entspricht 8 l. Der vollständige Balken führt zu G=W/(p/100) für p>0."
+        },
+        {
+          "id": "m07e05",
+          "title": "Samen und Zinsen",
+          "format": "U",
+          "seconds": 330,
+          "field": "finance",
+          "brief": "Von 80 Samen keimen 60. Berechne die Quote 75 %. Bestimme 5 % von 80 sowie einfache Jahreszinsen bei 200 € und 3 %. Erwartet sind 4 und 6 €."
+        },
+        {
+          "id": "m07e06",
+          "title": "Was gestern im Fass war",
+          "format": "P",
+          "seconds": 180,
+          "field": "percent",
+          "brief": "Nach einem Verlust von 20 % bleiben 40 l. Wie viel war es zuvor?",
+          "solution": "50 l. Vier Fünftel entsprechen 40 l.",
+          "hint": "Welcher Anteil eines ganzen Balkens entspricht den 40 l?"
+        },
+        {
+          "id": "m07e07",
+          "title": "Mehr oder weniger als zuvor?",
+          "format": "T",
+          "seconds": 270,
+          "field": "percent",
+          "brief": "Erkläre die Änderung von 40 % auf 50 % Keimquote. 10 Prozentpunkte und 25 % relativer Anstieg sind beide richtig, sofern die Bezugszahl genannt wird."
+        },
+        {
+          "id": "m07e08",
+          "title": "Der nächste Morgen",
+          "format": "F",
+          "seconds": 48,
+          "field": "percent",
+          "brief": "Ein Blatt wächst über seine gestrige Umrisslinie hinaus. Heute wird der neue Rand zur Bezugsfläche für den nächsten Wachstumsschritt."
+        }
+      ],
+      "recall": {
+        "task": "Ein Bestand sinkt um 25 % und nimmt dann um 25 % zu. Bleibt die ursprüngliche Zahl erhalten? Begründe an 160 und allgemein.",
+        "solution": "160 → 120 → 150. Die Faktoren 0,75 und 1,25 ergeben 0,9375. Bei positivem Start fehlen immer 6,25 %.",
+        "hint": "Bei „gleicht sich aus“ schreibe beide Grundwerte über die beiden Prozentzahlen."
+      }
+    },
+    {
+      "id": "7F",
+      "title": "Buchstaben als Zahlen",
+      "requires": [
+        "7C",
+        "V8"
+      ],
+      "scope": "Terme bilden, einsetzen, gliedern, verteilen und zusammenfassen, Variablenrollen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07f01",
+          "title": "Kiesel auf warmem Holz",
+          "format": "S",
+          "seconds": 120,
+          "field": "expr",
+          "brief": "Drei flache Mulden auf einem Brett. Schiebe die 15 Kiesel einzeln oder in Gruppen hin und her. Eine Spur im Holz bleibt kurz sichtbar, die Gesamtzahl bleibt erhalten."
+        },
+        {
+          "id": "m07f02",
+          "title": "Der Stein in der Mitte",
+          "format": "E",
+          "seconds": 161,
+          "field": "expr",
+          "brief": "Ein Stein wandert vom höchsten zum niedrigsten Stapel. Aus 4, 5, 6 werden drei Fünfer. Im nächsten Bild steht n für die Mitte und bleibt beim Umlegen fest."
+        },
+        {
+          "id": "m07f03",
+          "title": "Ein Muster ohne Abzählen",
+          "format": "K",
+          "seconds": 200,
+          "field": "expr",
+          "brief": "Baue den Rand eines 2 mal n großen rechteckigen Beets aus Einheitsstäben. Gib den Umfang für n=8 und als Term an. 20 und jede gleichwertige Form von 2n+4 gelten."
+        },
+        {
+          "id": "m07f04",
+          "title": "Was eine Klammer zusammenhält",
+          "format": "E",
+          "seconds": 208,
+          "field": "expand",
+          "brief": "Drei gleiche Holzkisten enthalten je x lose Nüsse und zwei gebundene. Gruppenweise und sortenweise gezählt ergeben sie 3(x+2)=3x+6. Das Bild geht in die Rechnung über."
+        },
+        {
+          "id": "m07f05",
+          "title": "Drei Rollen für x",
+          "format": "U",
+          "seconds": 300,
+          "field": "expr",
+          "brief": "Vereinfache 2(x+3)+x, setze 4 ein und finde den Wert von x, für den der Term 21 wird. Ergebnis 3x+6, dann 18 und x=5 durch Probieren mit Probe."
+        },
+        {
+          "id": "m07f06",
+          "title": "Fünf gute Beispiele",
+          "format": "B",
+          "seconds": 220,
+          "field": "proof",
+          "brief": "Entscheide, ob fünf Tripel die Teilbarkeitsaussage beweisen. Gib für die Summe dreier Nachbarzahlen einen allgemeinen Grund mit beliebiger Mitte und den sich aufhebenden Abweichungen."
+        },
+        {
+          "id": "m07f07",
+          "title": "Genau hundert Steine",
+          "format": "P",
+          "seconds": 160,
+          "field": "div",
+          "brief": "Kann die Summe dreier aufeinanderfolgender ganzer Zahlen 100 sein?",
+          "solution": "Nein. (n−1)+n+(n+1)=3n. 100 ist kein Vielfaches von 3.",
+          "hint": "Nenne die mittlere Zahl n. Was hebt sich auf?"
+        },
+        {
+          "id": "m07f08",
+          "title": "Der vierte Stapel",
+          "format": "T",
+          "seconds": 380,
+          "field": "proof",
+          "brief": "Untersuche vier und fünf aufeinanderfolgende ganze Zahlen. Für vier widerlegt 1+2+3+4=10 die Teilbarkeit durch vier. Für fünf verlangt die Aufgabe den Beweis über die Mitte."
+        }
+      ],
+      "recall": {
+        "task": "Ist die Summe dreier aufeinanderfolgender gerader Zahlen immer durch sechs teilbar? Begründe auch für negative Zahlen.",
+        "solution": "Für jede ganze Zahl k gilt (2k−2)+2k+(2k+2)=6k. Eine allgemeine Mitte oder ein gleichwertiger Beweis ist erforderlich.",
+        "hint": "Ein Beispiel genügt nicht. Wie schreibt man eine beliebige gerade Mitte und ihre beiden geraden Nachbarn?"
+      }
+    },
+    {
+      "id": "7G",
+      "title": "Gleichgewicht",
+      "requires": [
+        "7F",
+        "7D"
+      ],
+      "scope": "Lineare Gleichungen, Probe, Identität, Widerspruch, Formeln umstellen, Ungleichungen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07g01",
+          "title": "Die Waage am Markt",
+          "format": "F",
+          "seconds": 75,
+          "field": "eq",
+          "brief": "Ein Korb mit Äpfeln hebt sich. Ein Windstoß stoppt. Als auf beiden Seiten gleiche Gewichte entfernt werden, bleibt der Balken waagerecht."
+        },
+        {
+          "id": "m07g02",
+          "title": "Was auf beiden Seiten gilt",
+          "format": "E",
+          "seconds": 242,
+          "field": "eq",
+          "brief": "Am Beispiel 3x+2=14 wird aus der Waage eine Gleichung. Gleiche Veränderung und Umkehrbarkeit führen zur Probe. Multiplizieren mit null zerstört Information."
+        },
+        {
+          "id": "m07g03",
+          "title": "Eine Lösung zu viel",
+          "format": "D",
+          "seconds": 155,
+          "field": "eq",
+          "brief": "Aus x=2 wird nach Multiplikation mit x die Gleichung x²=2x. Setze 0 und 2 in beide Aussagen ein und entscheide, welcher Wert neu hinzugekommen ist."
+        },
+        {
+          "id": "m07g04",
+          "title": "Drei Türen",
+          "format": "U",
+          "seconds": 310,
+          "field": "eq",
+          "brief": "Löse 2x+3=11, 2(x+1)=2x+2 und x+1=x+2 über den rationalen Zahlen. Gib eine Zahl, die ganze Grundmenge oder die leere Menge an und prüfe jede Wahl."
+        },
+        {
+          "id": "m07g05",
+          "title": "Die umgekehrte Ordnung",
+          "format": "E",
+          "seconds": 168,
+          "field": "ineq",
+          "brief": "Eine Spiegelung am Nullpunkt vertauscht links und rechts. Ein Zahlenpaar, dann eine Halbgerade, zeigen den Richtungswechsel bei Multiplikation mit einer negativen Zahl."
+        },
+        {
+          "id": "m07g06",
+          "title": "Genug Platz für den Regen",
+          "format": "K",
+          "seconds": 215,
+          "field": "ineq",
+          "brief": "Ein Fass mit 8 l Start fasst 29 l und erhält 3 l/min. Markiere für t≥0 alle zulässigen Zeiten einschließlich Grenzen. Erwartet ist das geschlossene Intervall von 0 bis 7 min."
+        },
+        {
+          "id": "m07g07",
+          "title": "Der letzte zulässige Wert",
+          "format": "P",
+          "seconds": 160,
+          "field": "ineq",
+          "brief": "Für welche x gilt 12−2x ≥ 4? Prüfe die Grenze und einen Wert daneben.",
+          "solution": "Aus −2x ≥ −8 folgt x ≤ 4. Beim Teilen durch −2 kehrt sich das Zeichen um. Bei 4 gilt Gleichheit, 5 scheitert.",
+          "hint": "Wie verändert sich die Reihenfolge zweier Zahlen, wenn du beide am Nullpunkt spiegelst?"
+        },
+        {
+          "id": "m07g08",
+          "title": "Formel im Nebel",
+          "format": "T",
+          "seconds": 230,
+          "field": "eq",
+          "brief": "Stelle V=G·h nach h um. Nenne die Voraussetzung G>0 für ein reales Prisma und erkläre, was bei G=0 und V=0 über h gesagt werden könnte."
+        }
+      ],
+      "recall": {
+        "task": "Ein Boot darf insgesamt 275 kg tragen. 63 kg Gepäck sind schon an Bord. Wie viele volle Kisten zu 18 kg dürfen noch hinein? Zeige die Grenze.",
+        "solution": "63+18n≤275 mit n ganz und nichtnegativ. Elf Kisten ergeben 261 kg, zwölf 279 kg. Die Probe auf beiden Seiten begründet das Abrunden.",
+        "hint": "Bei zwölf Kisten prüfe durch Einsetzen, ob übliches Runden hier zulässig ist."
+      }
+    },
+    {
+      "id": "7H",
+      "title": "Winkel im Geäst",
+      "requires": [
+        "V6"
+      ],
+      "scope": "Kongruenzabbildungen, Parallelen, Drei- und Vierecke, Basiswinkel, Winkelsumme beweisen, Kehrsatz",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07h01",
+          "title": "Ein Wald aus Spiegeln",
+          "format": "S",
+          "seconds": 140,
+          "field": "isometry",
+          "brief": "Spiegle, drehe und verschiebe ein Muster aus drei Zweigen. Die Längen sind fest. Die Blätter hinterlassen im Licht eine kurzlebige Spur."
+        },
+        {
+          "id": "m07h02",
+          "title": "Wechselnde Blickrichtungen",
+          "format": "E",
+          "seconds": 206,
+          "field": "angles",
+          "brief": "Ein Lichtstrahl schneidet zwei parallele Stege. Scheitel-, Neben-, Stufen- und Wechselwinkel entstehen durch Markieren eines einzigen Winkels und Verschieben der Zeichnung."
+        },
+        {
+          "id": "m07h03",
+          "title": "Ein zweiter Steg",
+          "format": "K",
+          "seconds": 195,
+          "field": "angles",
+          "brief": "Lege die zweite Gerade so, dass die markierten Wechselwinkel gleich sind. Nenne die Umkehrung des Winkelsatzes als Grund für die Parallelität. Prüfe an einer neuen Neigung."
+        },
+        {
+          "id": "m07h04",
+          "title": "Der gefaltete Flügel",
+          "format": "E",
+          "seconds": 177,
+          "field": "congruent",
+          "brief": "Eine Faltung vertauscht die Enden der Basis. Die Spitze bleibt fest, weil sie von beiden Enden gleich weit entfernt ist. Spiegeln erhält Winkel. Die beiden Basiswinkel decken sich."
+        },
+        {
+          "id": "m07h05",
+          "title": "Die wandernde Grundseite",
+          "format": "E",
+          "seconds": 151,
+          "field": "angles",
+          "brief": "Eine durchsichtige Schiene gleitet parallel zur Grundseite bis zur Spitze. Wechselwinkel übertragen beide Basiswinkel. Die drei farbig und durch Bögen markierten Winkel füllen eine Gerade. Das Argument bleibt beim stumpfen Dreieck sichtbar."
+        },
+        {
+          "id": "m07h06",
+          "title": "Zwei Winkel bleiben offen",
+          "format": "U",
+          "seconds": 220,
+          "field": "angles",
+          "brief": "Ein gleichschenkliges Dreieck hat an der Spitze 38°. Ergänze nach vorgegebener Winkelsumme die beiden Basiswinkel zu je 71°. Prüfe im Viereck 80°, 90°, 110°, 80° durch Zerlegen."
+        },
+        {
+          "id": "m07h07",
+          "title": "Eine Gerade an der Spitze",
+          "format": "P",
+          "seconds": 210,
+          "field": "angles",
+          "brief": "Warum ergeben die drei Innenwinkel eines ebenen Dreiecks zusammen 180°?",
+          "solution": "Die Parallele zur Grundseite durch die Spitze macht beide Basiswinkel dort als Wechselwinkel sichtbar. Mit dem Spitzenwinkel bilden sie einen gestreckten Winkel.",
+          "hint": "Verschiebe die Grundseite parallel durch die Spitze."
+        },
+        {
+          "id": "m07h08",
+          "title": "Zwei Dreiecke im Viereck",
+          "format": "B",
+          "seconds": 250,
+          "field": "angles",
+          "brief": "Begründe die Winkelsumme in einem konvexen Viereck mit einer Diagonalen. Stelle die allgemeine Vermutung für ein konvexes n-Eck auf und zähle n−2 Dreiecke vom Eckpunkt aus."
+        }
+      ],
+      "recall": {
+        "task": "Eine dreieckige Fahne hat an einer Ecke einen Außenwinkel von 122°. Einer der beiden nicht anliegenden Innenwinkel misst 49°. Finde den anderen und begründe.",
+        "solution": "Der Nebenwinkel misst 58°. Mit der Winkelsumme bleibt 180°−58°−49°=73°. Beide Winkelbeziehungen nennen.",
+        "hint": "Bei 9° markiere, welcher der gegebenen Winkel außerhalb der Fahne liegt."
+      }
+    },
+    {
+      "id": "7I",
+      "title": "Der Ort des Brunnens",
+      "requires": [
+        "7H",
+        "7D"
+      ],
+      "scope": "Kongruenzsätze, Dreiecksungleichung, Konstruktion, Ortslinien, In- und Umkreis",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07i01",
+          "title": "Drei Häuser im Abendlicht",
+          "format": "F",
+          "seconds": 69,
+          "field": "loci",
+          "brief": "Drei warme Fenster werfen Kreise ins dunkler werdende Tal. Von jedem Haus wächst ein Kreis mit demselben Radius. Kurz berühren alle Linien dieselbe Stelle."
+        },
+        {
+          "id": "m07i02",
+          "title": "Was ein Zirkel verspricht",
+          "format": "E",
+          "seconds": 242,
+          "field": "congruent",
+          "brief": "Kreisschnitt und Dreiecksungleichung erklären, wann drei Seiten ein Dreieck festlegen. SSS, SWS, WSW und der eindeutige Fall SsW erscheinen in getrennten Bildern."
+        },
+        {
+          "id": "m07i03",
+          "title": "Ein Dreieck, das nicht existiert",
+          "format": "K",
+          "seconds": 225,
+          "field": "congruent",
+          "brief": "Konstruiere 4, 5, 7 cm und versuche 2, 3, 5 cm. Nur das erste ergibt ein echtes Dreieck. Akzeptiere die begründete Gleichheit 2+3=5 als Grenzfall."
+        },
+        {
+          "id": "m07i04",
+          "title": "Alle Punkte, die passen",
+          "format": "E",
+          "seconds": 198,
+          "field": "loci",
+          "brief": "Zwei gleich große Kreise liefern Punkte der Mittelsenkrechten. Die Verbindung zu den Enden erklärt gleiche Abstände. Die Winkelhalbierende führt zu gleichen Abständen von Geraden."
+        },
+        {
+          "id": "m07i05",
+          "title": "Wo die Wege gleich weit sind",
+          "format": "K",
+          "seconds": 270,
+          "field": "loci",
+          "brief": "Zeichne den Kreis, der alle drei Seiten eines Dreiecks innen berührt. Prüfe den Schnitt der Winkelhalbierenden und die drei gleichen Lotlängen."
+        },
+        {
+          "id": "m07i06",
+          "title": "Der Brunnen",
+          "format": "P",
+          "seconds": 230,
+          "field": "loci",
+          "brief": "Ein Brunnen soll von drei Häusern gleich weit entfernt sein. Ihre Standorte liegen nicht auf einer Geraden. Wo muss er liegen?",
+          "solution": "Im Schnittpunkt der Mittelsenkrechten zweier Verbindungsstrecken. Auch die dritte Mittelsenkrechte geht durch diesen Punkt.",
+          "hint": "Welche Punkte sind von zwei vorgegebenen Häusern gleich weit entfernt?"
+        },
+        {
+          "id": "m07i07",
+          "title": "Außerhalb des Dorfs",
+          "format": "T",
+          "seconds": 310,
+          "field": "loci",
+          "brief": "Konstruiere ein stumpfwinkliges Dreieck. Zeige am eigenen Beispiel, dass der Umkreismittelpunkt außerhalb liegen kann. Fordere gleiche Abstände und einen Nachweis der Außenlage."
+        }
+      ],
+      "recall": {
+        "task": "Zwei gerade Pfade bilden einen spitzen Winkel. Eine Bank im Innern soll von beiden Pfaden gleich weit und 6 m vom Schnittpunkt entfernt sein. Konstruiere ihren Ort.",
+        "solution": "Innere Winkelhalbierende mit dem Kreis um den Schnittpunkt von Radius 6 m schneiden. Die beiden Lotstrecken zur Probe zeichnen.",
+        "hint": "Bei der Mittelsenkrechten benenne zuerst, wovon der Abstand gemessen werden soll."
+      }
+    },
+    {
+      "id": "7J",
+      "title": "Regen messen",
+      "requires": [
+        "V9",
+        "7E"
+      ],
+      "scope": "Erhebungsplan, Stichprobe, relative Häufigkeit, Median, Mittelwert, Skalen und Quellenkritik",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07j01",
+          "title": "Nach dem Regen",
+          "format": "S",
+          "seconds": 105,
+          "field": "data",
+          "brief": "Schiebe eine Schale durch den Regen unter einer Buche. Dicke Tropfen fallen vom Rand. Wenige Schritte weiter landet fast nichts darin. Die Erde duftet."
+        },
+        {
+          "id": "m07j02",
+          "title": "Was ein Messort entscheidet",
+          "format": "E",
+          "seconds": 198,
+          "field": "sample",
+          "brief": "Ein Gartenplan zeigt Messpunkte unter Blättern und im Freien. Gleiche Zeitfenster, Messflächen und die Auswahl der Orte entscheiden, für welche Frage die Sammlung taugt."
+        },
+        {
+          "id": "m07j03",
+          "title": "Welcher Garten war nasser?",
+          "format": "D",
+          "seconds": 190,
+          "field": "data",
+          "brief": "Beet A meldet 3 Regentage von 5, B meldet 5 von 10. Vergleiche 60 % und 50 %. Begründe, warum das noch keinen Vergleich der Regenmenge erlaubt."
+        },
+        {
+          "id": "m07j04",
+          "title": "Die Mitte bleibt am Ort",
+          "format": "E",
+          "seconds": 146,
+          "field": "median",
+          "brief": "Ein einzelner hoher Messstab zieht den Mittelwert nach oben. Der mittlere Rang der geordneten Reihe bleibt unverändert. Die Spannweite wächst mit dem Ausreißer."
+        },
+        {
+          "id": "m07j05",
+          "title": "Was die Achse verschweigt",
+          "format": "U",
+          "seconds": 290,
+          "field": "plots",
+          "brief": "Zeichne für 48 und 50 mm je ein Säulendiagramm ab 46 und ab 0 mm. Benenne den künstlichen Eindruck doppelter Höhe und den wahren Unterschied von 2 mm."
+        },
+        {
+          "id": "m07j06",
+          "title": "Eine Null zu viel",
+          "format": "P",
+          "seconds": 220,
+          "field": "median",
+          "brief": "Welche Kennzahlen ändern sich bei 2, 2, 3, 5, 8, wenn aus 8 eine 80 wird? Vergleiche Mittelwert, Median und Spannweite.",
+          "solution": "Der Mittelwert steigt von 4 auf 18,4 und die Spannweite von 6 auf 78. Der Median bleibt 3.",
+          "hint": "Ordne die Werte vor und nach der Änderung. Was passiert mit der mittleren Zahl und den beiden Rändern?"
+        },
+        {
+          "id": "m07j07",
+          "title": "Vierzehn trockene Tage",
+          "format": "T",
+          "seconds": 240,
+          "field": "sample",
+          "brief": "Ein Bericht misst nur unter dem Dach. Begründe die Verzerrung, plane eine Gegenmessung und benenne eine Frage, für die die überdachte Messung sehr wohl sinnvoll ist."
+        }
+      ],
+      "recall": {
+        "task": "Auf vier gleich langen Wegen wurden 1, 2, 2 und 15 Käfer gezählt. Ein Schild verspricht „Auf jedem Weg etwa fünf“. Beurteile es mit zwei Kennzahlen.",
+        "solution": "Mittel 5, Median 2. Drei von vier Beobachtungen liegen höchstens bei 2. Der Mittelwert allein rechtfertigt die Aussage für einzelne Wege nicht.",
+        "hint": "Bei „stimmt im Schnitt“ unterstreiche, für wie viele Wege das Schild eine Aussage macht."
+      }
+    },
+    {
+      "id": "7K",
+      "title": "Was heißt zufällig?",
+      "requires": [
+        "7J",
+        "7A"
+      ],
+      "scope": "Ergebnis, Ereignis, Mengen, Abzählen, Laplace-Modell, Gegenereignis, Simulation",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m07k01",
+          "title": "Unter der Wasseroberfläche",
+          "format": "F",
+          "seconds": 72,
+          "field": "chance",
+          "brief": "Zwei verschiedenfarbige Steine liegen im Fluss. Ihre Spiegelungen tauschen die Seiten. Ein ruhiges Raster macht sichtbar, wie aus zwei Ergebnissen ein geordnetes Paar wird."
+        },
+        {
+          "id": "m07k02",
+          "title": "Was genau zählt?",
+          "format": "E",
+          "seconds": 170,
+          "field": "chance",
+          "brief": "Ein fairer Würfel liefert ein Ergebnis. Eine Menge von Ergebnissen bildet das Ereignis. Die relative Häufigkeit wächst aus Versuchen, das Modell aus einer Annahme."
+        },
+        {
+          "id": "m07k03",
+          "title": "Die fehlende Sechs",
+          "format": "K",
+          "seconds": 240,
+          "field": "chance",
+          "brief": "Stelle vor dem simulierten Wurf die Ereignisse „höchstens 5“ und sein Gegenereignis zusammen. Fordere die Wahrscheinlichkeiten 5/6 und 1/6 sowie ein Urteil zur Schwankung."
+        },
+        {
+          "id": "m07k04",
+          "title": "Zwei Farben, zwei Plätze",
+          "format": "E",
+          "seconds": 173,
+          "field": "chance",
+          "brief": "Zwei faire unabhängige Würfel bilden ein Quadrat aus 36 gleich wahrscheinlichen geordneten Paaren. Streifen gleicher Summe haben sichtbar verschiedene Längen."
+        },
+        {
+          "id": "m07k05",
+          "title": "Das Gesetz des nächsten Wurfs",
+          "format": "D",
+          "seconds": 180,
+          "field": "independent",
+          "brief": "Nach sechs geraden Ergebnissen vermutet jemand eine ungerade Zahl. Widerlege die behauptete höhere Chance mit Unabhängigkeit und drei von sechs möglichen Augen."
+        },
+        {
+          "id": "m07k06",
+          "title": "Sieben oder zwei?",
+          "format": "P",
+          "seconds": 195,
+          "field": "chance",
+          "brief": "Ist bei zwei fairen, unabhängigen sechsseitigen Würfeln die Augensumme 7 genauso wahrscheinlich wie die Summe 2?",
+          "solution": "Nein. Sechs von 36 Paaren ergeben 7, nur eines ergibt 2.",
+          "hint": "Gib den Würfeln verschiedene Farben."
+        },
+        {
+          "id": "m07k07",
+          "title": "Ein Spiel für zwei",
+          "format": "T",
+          "seconds": 300,
+          "field": "chance",
+          "brief": "Verteile die Augensummen auf zwei Personen so, dass beide gleich oft gewinnen sollten. Eine Lösung ist gerade gegen ungerade. Fordere 18 von 36 Paaren je Seite."
+        }
+      ],
+      "recall": {
+        "task": "Eine faire Münze wird dreimal unabhängig geworfen. Sind genau zwei Köpfe ebenso wahrscheinlich wie drei gleiche Seiten? Stelle die Fälle dar.",
+        "solution": "Drei Folgen mit genau zweimal Kopf, zwei mit gleichen Seiten. 3/8 > 2/8, weil alle acht Folgen gleich wahrscheinlich sind.",
+        "hint": "Bei 1/2 pro Ereignis schreibe die Reihenfolgen aus. Fallen „Kopf, Kopf, Zahl“ und „Zahl, Kopf, Kopf“ zusammen?"
+      }
+    },
+    {
+      "id": "7L",
+      "title": "Jahresblick · Sammeln",
+      "requires": [
+        "7E",
+        "7G",
+        "7J",
+        "V7"
+      ],
+      "scope": "Anteil, Fläche, Volumen und Messfehler in einer Wasserbilanz verknüpfen",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m07l01",
+          "title": "Der erste volle Regen",
+          "format": "F",
+          "seconds": 82,
+          "field": "flow",
+          "brief": "Am Morgen rauscht das Wasser vom Gewächshaus ins Fass. Im offenen Beet steht eine zweite Schale. Zwei scheinbar gleiche Regenmengen hinterlassen verschiedene Spuren."
+        },
+        {
+          "id": "m07l02",
+          "title": "Ein Millimeter über der Wiese",
+          "format": "E",
+          "seconds": 206,
+          "field": "units",
+          "brief": "Eine dünne Wasserschicht zerfällt in 100 Quadrate von 10 cm Seitenlänge. Die 100 Schichten zu je 10 cm³ setzen sich zu genau einem Liter zusammen."
+        },
+        {
+          "id": "m07l03",
+          "title": "Eine zweite Messlatte",
+          "format": "K",
+          "seconds": 250,
+          "field": "space",
+          "brief": "Zeichne für einen stehenden Quader mit 30 × 20 cm Grundfläche die 6-l-Marke. Prüfe 10 cm Höhe und die Rückrechnung in Kubikzentimeter."
+        },
+        {
+          "id": "m07l04",
+          "title": "Gleicher Regen, anderes Dach",
+          "format": "D",
+          "seconds": 185,
+          "field": "ratio",
+          "brief": "Unter gleichen Bedingungen fängt ein doppelt so großes waagerechtes Dach doppelt so viel Regen. Sage das Verhältnis voraus und nenne die nötigen Annahmen zu Auffangverlusten."
+        },
+        {
+          "id": "m07l05",
+          "title": "Was aus dem Regen wurde",
+          "format": "P",
+          "seconds": 280,
+          "field": "percent",
+          "brief": "8 mm Regen auf 3 m² waagerechter Fläche. 18 l kommen an. Welcher Anteil fehlt?",
+          "solution": "6 von 24 l fehlen, also 25 %. Die Messung allein erklärt den Verlust nicht.",
+          "hint": "Lege erst eine Schicht von 1 mm auf 1 m². Das ergibt 0,001 m³."
+        },
+        {
+          "id": "m07l06",
+          "title": "Wie viel reicht bis morgen?",
+          "format": "T",
+          "seconds": 410,
+          "field": "flow",
+          "brief": "6 mm Regen, 4 m² Auffangfläche, 25 % Verlust, 3 l Vorrat. Reichen 20 l für das Beet? Belege 21 l verfügbar und nenne einen Messfehler, der die Antwort ändern könnte."
+        },
+        {
+          "id": "m07l07",
+          "title": "Die Kerbe bleibt",
+          "format": "F",
+          "seconds": 63,
+          "field": "flow",
+          "brief": "Ein schmaler Strich bleibt an der Wand des geraden Behälters zurück. Unter derselben Latte wartet, nur kurz im Gegenlicht zu sehen, die Spitze eines Trichters."
+        }
+      ],
+      "recall": {
+        "task": "Auf einer 2,5 m² großen waagerechten Fläche schmelzen gleichmäßig 12 mm Wasseräquivalent Schnee. Ein leeres 25-l-Fass fängt 80 % auf. Läuft es über?",
+        "solution": "12 l/m² mal 2,5 m² sind 30 l. Davon kommen 24 l an. Es bleibt 1 l frei. Voraussetzung ist, dass die 12 mm schon die flüssige Wasserhöhe meinen.",
+        "hint": "Bei 5 l Überlauf markiere, an welcher Stelle zwischen Fläche und Fass Wasser verloren geht."
+      }
+    }
+  ]
+}
