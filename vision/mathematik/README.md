@@ -22,7 +22,7 @@ Jede Zeile hat zwölf geordnete Unterplaylists A bis L. Unterricht kann an einem
 | [12](jahre/12.json) | Wie setzt sich das Ganze zusammen? | Aus der Rate wird eine Bilanz. Die Anfangsmenge kommt aus einer Messung. Denselben Fehler eine Stunde lang mitzuzählen verändert den Bestand. | 36 | 57 |
 | [13](jahre/13.json) | Was folgt wirklich aus den Daten? | Ein voller Speicher verwirft Zufluss. Eine Rechnung nur für die Endzeit übersieht den Überlauf. Gefäßhöhe, Messung und Risiko führen zur Entscheidung. | 32 | 56 |
 
-Zusammen **625 Werke** in 84 Themen. Die 222 Filme haben rund 11 h 40 min geplante Laufzeit. 403 interaktive Werke beanspruchen geschätzt 25 h 02 min. Dazu kommen neun Brücken. **634 geplante Werke insgesamt.** Die rund 37 Stunden der Hauptfolge messen einen Durchgang. Wiederholungen, Papieraufgaben, größere Projekte, Diskussion und Rückfragen kommen hinzu. Sieben Schuljahre Unterricht lassen sich aus dieser Laufzeit allein nicht bestreiten.
+Zusammen **625 Werke** in 84 Themen. Die 222 Filme laufen 11 h 40 min 28 s. 403 interaktive Werke beanspruchen geschätzt 25 h 02 min. Dazu kommen neun interaktive Brücken. **Alle 634 Werke sind spielbar.** Die rund 37 Stunden der Hauptfolge messen einen Durchgang. Wiederholungen, Papieraufgaben, größere Projekte, Diskussion und Rückfragen kommen hinzu. Sieben Schuljahre Unterricht lassen sich aus dieser Laufzeit allein nicht bestreiten.
 
 ### Die Tiefe eines Themas
 

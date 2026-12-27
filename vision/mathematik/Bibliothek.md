@@ -1,6 +1,6 @@
 # Entwurf der gemeinsamen Mathematikbibliothek
 
-**Stand** · Bauplan für `shared/math/` im Repository ascent-media. Die Module und Aufrufe auf dieser Seite sind Entwurfsnamen. Die erste funktionsfähige Strecke entsteht mit [7F](Pilot-7F.md).
+**Stand** · Ursprünglicher Bauplan mit Entwurfsnamen. Die [umgesetzte Bibliothek](../../shared/math/README.md) dokumentiert die heutigen Aufrufe und Beispiele aus dem [Piloten 7F](Pilot-7F.md) und allen sieben Jahrgängen.
 
 ## Was in jedem Werk gleich bleibt
 

@@ -4,13 +4,24 @@
 
 [Jahrgänge 7–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [Bibliothek](shared/math/README.md)
 
-Nach `npm ci` öffnet `npm run mathematics` die lokale Vorführung der bereits gebauten
-deutschsprachigen Werke. Die Adresse erscheint im Terminal. Ein Thema lässt sich als
-Playlist oder über seine einzelnen Titel erkunden. Alle Werke laufen im Ascent-Fenster.
-Mit `npm run math:studio` entstehen die lokale Animationsgalerie und die Kieselbank.
+**634 deutschsprachige Werke** unter Science → Mathematics. Sieben Jahresplaylists
+mit je zwölf Themen und neun Brücken ins Vorwissen. Die 222 Filme und 412 interaktiven
+Werke reichen vom freien Spiel mit Kieseln bis zum eigenen Gutachten über einen Regenspeicher.
 
-The German mathematics collection is in production. Run `npm run mathematics` after
-`npm ci` and open the printed local URL to try the completed works.
+<p>
+  <a href="src/m07f01"><img src="works/m07f01/preview.jpg" width="32%" alt="15 Kiesel verteilen sich auf drei Mulden im Holz."></a>
+  <a href="src/m13e04"><img src="works/m13e04/preview.jpg" width="32%" alt="Eine Ebene schneidet eine Glaskugel unter dem Nachthimmel."></a>
+  <a href="src/m13l01"><img src="works/m13l01/preview.jpg" width="32%" alt="Ein Tropfen zeigt das Gewächshaus aus der siebten Klasse auf dem Kopf."></a>
+</p>
+
+Mit Node.js ab 22.16 zuerst `npm ci`, dann `npm run mathematics` ausführen.
+Die lokale Adresse im Terminal öffnen. Angehängtes `#7F` führt zum Piloten,
+`#jahr/m07a01` startet Klasse 7 im Ascent-Fenster und `#13L` öffnet das letzte Thema.
+Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft.
+Mit `npm run math:studio` öffnet sich der Weg zur [Animationsgalerie und Kieselbank](shared/math/README.md).
+
+Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
+Open the printed address with `#7F` to start at the pilot.
 
 # Die 39 Minuten · The 39 Minutes
 
