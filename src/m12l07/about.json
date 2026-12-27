@@ -1,0 +1,32 @@
+{
+  "name": "m12l07",
+  "title": {
+    "de": "Hält die Vorhersage?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 6.316666666666666,
+  "summary": {
+    "de": "Die Pumpe weicht dauerhaft vom Sollwert ab. Begründe das ganze Band möglicher Höchststände und prüfe, ob ein Speicher mit 13 Litern ausreicht."
+  },
+  "description": {
+    "de": "Eine unbekannte Konstante verschiebt die Spitze der Vorratskurve in Höhe und Zeit. Aus zwei Grenzfällen und einem Stetigkeitsargument entsteht eine verlässliche Aussage. Danach muss eine echte Überlaufkante in die Rechnung einbezogen werden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
