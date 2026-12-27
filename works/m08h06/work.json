@@ -1,0 +1,32 @@
+{
+  "name": "m08h06",
+  "title": {
+    "de": "Halbe Höhe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 3.9166666666666665,
+  "summary": {
+    "de": "Beweise, warum die Winkelhalbierende eines gleichschenkligen Dreiecks senkrecht zur Basis steht. Leite daraus die Breite auf halber Höhe ab."
+  },
+  "description": {
+    "de": "In zwei Schritten verbindest du Kongruenz und Ähnlichkeit. Baue einen Beweis aus Aussagen auf oder schreibe ihn selbst. Nutze anschließend die gemeinsame Spitze, um die Breite eines parallelen Schnitts zu bestimmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
