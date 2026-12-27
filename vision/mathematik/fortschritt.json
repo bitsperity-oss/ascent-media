@@ -306,7 +306,8 @@
     "m09i06": "src/m09i06/tour.js · Kistensymbole, vier Ernten, editierbare Summengrenze, exakter Faktor 15/8 und direkte Kontrolle geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09i07": "src/m09i07/tour.js · Zuwachs und Faktor, Gegenbeispiel zur Eindeutigkeit und zwei abnehmende Folgen in einer neuen Probe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09i08": "src/m09i08/tour.js · Pflanzenprognose, Ableselinie, gemeinsame Grenzanzeige und spätere Unterscheidbarkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-9I": "tools/math/playlist-tour.js 9I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Acht Werke zu Folgen und endlichen Summen sowie drei eigene Druckaufgaben mit getrenntem Herkunftsnachweis."
+    "review-9I": "tools/math/playlist-tour.js 9I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Acht Werke zu Folgen und endlichen Summen sowie drei eigene Druckaufgaben mit getrenntem Herkunftsnachweis.",
+    "m09j01": "src/m09j01/tour.js · Alle neun Spuren, Tausch gleicher und verschiedener Farben, Tastaturwahl und Neustart geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

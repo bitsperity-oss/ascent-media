@@ -1,0 +1,32 @@
+{
+  "name": "m09j01",
+  "title": {
+    "de": "Die Farben des Wanderwegs"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "Zwei Weggabelungen am See. Wechsle die Kiesel, tausche ihre Reihenfolge und beobachte, welche Zeichen auf der Wasserfläche bleiben."
+  },
+  "description": {
+    "de": "Ein freies Spiel mit zwei Entscheidungen und drei Farben. Jede geordnete Wahl hinterlässt ein eigenes Zeichen im Wasser. Auch zwei gleiche Farben sind möglich. Buchstaben begleiten die Farbcodes."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
