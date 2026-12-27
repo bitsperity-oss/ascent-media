@@ -99,7 +99,7 @@ function finish({ctx,p,m}){
 }
 sequence([
   {paint:frost,paper:"tide",lines:[
-    [0,"Eine Wasserlinie sinkt gleichmäßig um drei Zentimeter pro Stunde. Jetzt steht sie auf null. Drei Stunden später wäre sie bei minus neun."],
+    [0,"Der Pegel sinkt jede Stunde um 3 cm. Jetzt steht er bei 0 cm. In drei Stunden bei −9 cm."],
     [6,"Lies die Tabelle rückwärts. Eine Stunde früher liegt die Linie drei Zentimeter höher.","2 h nach jetzt     −6 cm"],
     [13,"Zurück bis jetzt. Bei der Zeit null ist die Lage null. Noch eine Stunde zurück?"],
     [20,"Eine Stunde vor jetzt, zur Zeit minus eins, stand die Linie bei plus drei. Noch eine Stunde früher bei plus sechs.","−2 h     →     +6 cm"],
@@ -108,13 +108,13 @@ sequence([
   {paint:table,paper:"linen",lines:[
     [36,"Halte den ersten Faktor bei minus drei. Der zweite Faktor fällt Zeile für Zeile um eins."],
     [43,"Von drei auf zwei und dann auf eins. Beim Produkt kommen jeweils drei dazu.","−9 → −6 → −3"],
-    [51,"Bei null landet die Tafel auf null. Welche Zahl erwartet man in der nächsten Zeile?"],
+    [51,"Bei null zeigt die Tafel null. Welche Zahl kommt als Nächstes?"],
     [56,"Die Fortsetzung ergibt plus drei, dann plus sechs. Das Muster gibt uns eine Vermutung.","(−3) · (−2) = +6 ?"],
     [63,"Aber warum sollte das Muster über die Null hinaus weitergehen? Wir verlangen, dass ein bekanntes Rechengesetz gültig bleibt."]
   ]},
   {paint:({ctx,p,m})=>proofLines(ctx,p,m,zero),paper:"dusk",lines:[
-    [71,"Das Verteilungsgesetz erlaubt, eine Summe in einer Klammer vor oder nach dem Multiplizieren zu bilden.","a · (b + c) = a · b + a · c"],
-    [78,"Zuerst prüfen wir sogar das Produkt mit null. Nenne es x und ersetze die Null durch null plus null."],
+    [71,"Das Verteilungsgesetz erlaubt zwei Wege. Addiere zuerst oder multipliziere beide Summanden.","a · (b + c) = a · b + a · c"],
+    [78,"Nenne das Produkt mit null zunächst x. Schreibe für die Null 0 + 0."],
     [84,"Verteile den Faktor minus drei auf beide Nullen. Jetzt steht rechts zweimal dasselbe Produkt."],
     [91,"Also muss x gleich x plus x sein. Ziehe auf beiden Seiten x ab. Übrig bleibt null gleich x.","(−3) · 0 = 0"]
   ]},
@@ -138,13 +138,13 @@ sequence([
     [192,"Die Gegenzahl zu ab ist minus ab. Damit kennen wir den Fall mit genau einem negativen Faktor."]
   ]},
   {paint:twice,paper:"night",lines:[
-    [199,"Jetzt multipliziere minus a mit einer anderen Null, nämlich die Summe aus b und seiner Gegenzahl."],
+    [199,"Multipliziere −a mit null. Schreibe die Null als Summe aus b und seiner Gegenzahl."],
     [205,"Verteile wieder. Das erste Produkt kennen wir. Das zweite hat zwei negative Faktoren."],
     [213,"Setze für das erste Produkt minus ab ein. Seine Gegenzahl muss also ab sein."],
     [222,"Das gilt auch für positive Brüche a und b. Der Beweis brauchte keine Anzahlen von Schritten.","(−a) · (−b) = ab"]
   ]},
   {paint:finish,paper:"meadow",lines:[
-    [229,"Schau auf das Rechenzeichen zwischen den Zahlen. Die Vorzeichenregel für das Produkt beantwortet die ersten beiden Fragen."],
+    [229,"Achte auf das Rechenzeichen. Für die ersten beiden Fragen brauchst du die Vorzeichenregel des Produkts."],
     [236,"In den letzten beiden Zeilen wird subtrahiert. Beim Abziehen von minus zwei gehst du zwei nach rechts.","−3 − (−2) = −1"]
   ]}
 ],{cover:60});
