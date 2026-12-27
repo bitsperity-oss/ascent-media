@@ -57,8 +57,8 @@ function totals({ctx,p,m}){
 }
 sequence([
   {paint:f=>scene(f),paper:"meadow",lines:[
-    [0,"Zwei Bäche speisen einen Teich. Die obere Leitung f liefert zuerst zwei Liter pro Minute. Die untere Leitung g liefert einen."],
-    [4,"Nach einer halben Minute wird der untere Zufluss stärker. Der obere ändert sich erst später."],
+    [0,"Zwei Zuflüsse. Oben liefert f 2 l/min, unten g 1 l/min."],
+    [4,"Nach einer halben Minute steigt nur der untere Zufluss."],
     [8,"Nach einer Minute sinkt f auf einen Liter pro Minute. Beide laufen bis Minute zwei. Wie viel kommt zusammen an?"]
   ]},
   {paint:join,paper:"meadow",lines:[
