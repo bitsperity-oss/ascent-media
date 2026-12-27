@@ -22,6 +22,7 @@
     "test:dialogue": "node tools/test-dialogue.js",
     "test:matrix": "node tools/matrix.js",
     "test:math": "node vision/mathematik/plan.mjs check && node vision/mathematik/plan.test.mjs && node --test shared/math/tests/*.test.js",
+    "math:inspect": "node tools/math/inspect-film.js",
     "math:studio": "node tools/math/atelier.js",
     "math:uses": "node tools/math/dependencies.js",
     "mathematics": "node tools/math/server.js",
