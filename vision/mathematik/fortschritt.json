@@ -712,7 +712,8 @@
     "review-13I": "tools/math/playlist-tour.js 13I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spalten und Basiswechsel, Kern, Dimensionssatz, Gegenbeispiel und Lösbarkeit samt vier unabhängigen Papieraufgaben. Geänderte Zielfläche auch in m13i06 in acht Ansichten geprüft.",
     "m13j01": "src/m13j01/tour.js · Drei korrekte Schnitte mit exakten Vorzeichen und alternativem Bruchweg, Irrtümer, übersprungene Mitte, Grenzen und Fehlerschranke auf Handy und Desktop per Touch, Maus und Tastatur geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13j02": "src/m13j02/main.js · Zwischenwertsatz, drei Treffer, Berührung, Schachtelung, exakter Abbruch und Neun-Schritt-Schranke samt Zoom und Rundungsgrenze geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13j03": "src/m13j03/tour.js · Drei Fälle mit und ohne Nullstelle, leere Menge in zwei Schreibweisen und geänderten Einzelwert geprüft. Kein gezeichneter Übergang an der Polstelle. Acht Ascent-Ansichten, strict bestanden."
+    "m13j03": "src/m13j03/tour.js · Drei Fälle mit und ohne Nullstelle, leere Menge in zwei Schreibweisen und geänderten Einzelwert geprüft. Kein gezeichneter Übergang an der Polstelle. Acht Ascent-Ansichten, strict bestanden.",
+    "m13j04": "src/m13j04/tour.js · Umgekehrte Vorzeichen, vorzeitiger Treffer, Karten mit vertauschbaren Beweisteilen und eigener Beweis geprüft. Kleinste sichere Schrittzahl und Vorgänger verglichen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
