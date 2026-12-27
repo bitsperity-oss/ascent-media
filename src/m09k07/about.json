@@ -1,0 +1,33 @@
+{
+  "name": "m09k07",
+  "title": {
+    "de": "Vier Bäume auf einem Kreis"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4.666666666666667,
+  "summary": {
+    "de": "Vier Baumstämme, zwei Messungen, ein gemeinsamer Kreis? Bestimme vom Blickwinkel aus, wohin der Zirkel gehört."
+  },
+  "description": {
+    "de": "Begründe auf einer Waldlichtung die Umkehrung des Umfangswinkelsatzes für 60°. Eine Spiegelung prüft, welche Voraussetzung für die Eindeutigkeit des Zentrums entscheidend ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

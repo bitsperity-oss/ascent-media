@@ -1,6 +1,14 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "9K":[
+    ["A und B begrenzen einen kurzen Kreisbogen von 148°. Bestimme den Umfangswinkel für je einen Standort auf dem langen und auf dem kurzen Bogen. Weshalb muss der Standort angegeben werden?",
+     "Vom langen Bogen aus ist der Gegenbogen 148° groß. Der Winkel ist 74°. Vom kurzen Bogen aus sind es (360° − 148°)/2 = 106°. Die Lage entscheidet, welchen Bogen man halbiert.",["8G","9F"]],
+    ["A und B liegen 12 cm auseinander. Du siehst AB von C und D jeweils unter 90°. Welche Rolle spielt jetzt die Seite der Geraden AB? Konstruiere den gemeinsamen Kreis.",
+     "Nach der Umkehrung des Satzes von Thales ist AB jeweils ein Durchmesser. Halbiere AB und zeichne den Kreis um die Mitte mit Radius 6 cm. Er enthält C und D auch dann, wenn sie auf verschiedenen Seiten liegen.",["8G"]],
+    ["Die Punkte C und D liegen auf verschiedenen Seiten von AB. Beide sehen AB unter 70°. Können die vier Punkte auf einem Kreis liegen? Welcher Winkel bei D wäre dazu nötig?",
+     "Auf verschiedenen Bögen einer Sehne ergänzen sich die Umfangswinkel zu 180°. Zweimal 70° ergibt nur 140°. Bei D wären 110° nötig.",["9F"]]
+  ],
   "9J":[
     ["Zwischen zwei Hütten führen vier Wege. Für den Rückweg darf derselbe Weg nicht benutzt werden. Wie viele Ausflüge gibt es, wenn Hin- und Rückweg unterschieden werden? Wie viele Paare von Wegen sind das ohne Richtung?",
      "Hin gibt es vier Möglichkeiten, zurück nur drei. Das liefert 4 · 3 = 12 Ausflüge. Jedes ungeordnete Paar wird zweimal gezählt, also bleiben sechs Paare.",["7K","8I"]],
