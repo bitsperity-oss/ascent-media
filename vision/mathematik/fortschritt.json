@@ -96,7 +96,8 @@
     "m07i05": "src/m07i05/tour.js · Drei mögliche Linienpaare sowie verschiedene Lotfüße geprüft. Verwechslung mit Seitenhalbierender und Kreis durch Ecke abgewiesen. Fußpunkt-Beschriftung und 7I03 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07i06": "src/m07i06/tour.js · Winkelhalbierende als Irrweg, zwei Mittelsenkrechtenpaare, freie Erklärung und Beweiskarten einschließlich Eindeutigkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07i07": "src/m07i07/tour.js · Spitz und recht abgelehnt, zwei verschiedene stumpfe Dreiecke gebaut, Wechsel des Beispiels und Beleg für die andere Halbebene geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-7I": "tools/math/playlist-tour.js 7I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben neue Schriftlösungen inklusive SsW, Thales und Konstruktion mit Zirkel und Lineal. Bank an zwei Wegen als zeitversetzte Aufgabe."
+    "review-7I": "tools/math/playlist-tour.js 7I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben neue Schriftlösungen inklusive SsW, Thales und Konstruktion mit Zirkel und Lineal. Bank an zwei Wegen als zeitversetzte Aufgabe.",
+    "m07j01": "src/m07j01/tour.js · Reproduzierbares Modell mit 119 Volumeneinheiten insgesamt. Ortswechsel per Zeiger und Tastatur, Pause, statische Endmessung und Rücksetzen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

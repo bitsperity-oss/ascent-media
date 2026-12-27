@@ -1,0 +1,32 @@
+{
+  "name": "m07j01",
+  "title": {
+    "de": "Nach dem Regen"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 1.75,
+  "summary": {
+    "de": "Bewege eine Schale durch den Regen unter einer Buche. Wie verändert sich die Ausbeute, wenn nur der Messort wechselt?"
+  },
+  "description": {
+    "de": "Acht Sekunden Modellregen kehren immer wieder. Folge den Tropfen von der Blattspitze in die Schale und vergleiche gleichzeitig gedachte Messungen an 61 verschiedenen Stellen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
