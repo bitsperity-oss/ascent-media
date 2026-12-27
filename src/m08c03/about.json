@@ -1,0 +1,32 @@
+{
+  "name": "m08c03",
+  "title": {
+    "de": "Eine Spur, vier Sprachen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Representations"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Eine Pumpe leert ein Becken mit 18 Litern. Verfolge dieselbe Bewegung im Satz, in der Tabelle, im Diagramm und in einer Formel."
+  },
+  "description": {
+    "de": "Eine konstante Entnahme von drei Litern pro Minute verbindet Zeit und Vorrat. Der Film führt Definitionsmenge und Wertemenge am echten Ende des Vorgangs ein und erklärt, wann Zwischenwerte begründet sind."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
