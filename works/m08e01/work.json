@@ -1,0 +1,32 @@
+{
+  "name": "m08e01",
+  "title": {
+    "de": "Fünf Hähne"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Fünf Wasserhähne füllen ein leeres Becken. Schätze zuerst, was schneller wird. Dann prüfe, was eine gemeinsame Leitung verändert."
+  },
+  "description": {
+    "de": "Leite aus einem Hahn mit drei Litern je Minute und acht Minuten Füllzeit die Wassermenge ab. Berechne die Werte für fünf unabhängige Hähne. Ein zweiter Versuch begrenzt den Gesamtstrom und prüft die Annahmen des Modells."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
