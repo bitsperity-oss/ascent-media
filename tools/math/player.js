@@ -18,6 +18,34 @@ function route(hash) {
   if(location.hash==="#"+hash) render();
   else location.hash=hash;
 }
+function fold(title,body) {
+  const details=label("details","");
+  details.append(label("summary",title),label("p",body));
+  return details;
+}
+function sheet(topic) {
+  const section=label("section","");
+  const {tasks,recall}=topic.paper;
+  section.className="paper";
+  section.append(label("h3",topic.id+" · Im eigenen Heft"),
+    label("p","Bearbeite eine Aufgabe auf Papier und erkläre deinen Weg. Die Kürzel zeigen Verbindungen zu anderen Themen. Einiges greift vor."),
+    button("Aufgaben drucken",()=>window.print()));
+  const list=label("ol","");
+  for(const task of tasks){
+    const row=label("li","");
+    row.append(label("p",task.task),label("small",["BW "+task.ref,...task.links].join(" · ")));
+    if(task.check) row.append(fold("Mit einem Lösungsweg vergleichen",task.check));
+    list.append(row);
+  }
+  if(tasks.length) section.append(list);
+  if(recall){
+    const later=label("div","");
+    later.className="recall";
+    later.append(label("h3","Einige Tage später"),label("p",recall.task),fold("Erster Hinweis",recall.hint),fold("Nach dem Versuch",recall.solution));
+    section.append(later);
+  }
+  return section;
+}
 function shelf(topic) {
   get("show").hidden=true;
   get("library").hidden=false;
@@ -43,6 +71,7 @@ function shelf(topic) {
     if(t) requires.append(button("Rückgriff auf "+id+" · "+t.title,()=>route(id)));
   }
   get("shelf").replaceChildren(label("h2",topic.title),label("p",topic.scope),links,cards,requires);
+  if(topic.paper&&(topic.paper.recall||topic.paper.tasks.length)) get("shelf").append(sheet(topic));
 }
 
 async function render() {

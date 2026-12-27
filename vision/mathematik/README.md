@@ -4,7 +4,9 @@
 
 Was bedeutet die Kerbe auf halber Höhe? In Klasse 7 markiert sie drei Liter in einem geraden Sechs-Liter-Gefäß. In Klasse 9 steht dieselbe Marke am Kegel mit der Spitze nach unten für nur 0,75 l. In Klasse 12 kann man das Volumen eines anders geformten Gefäßes aus seinen Querschnitten aufbauen. In Klasse 13 muss jemand entscheiden, wie viel zusätzlicher Platz für ein Regenereignis nötig ist. Die Frage bleibt erkennbar. Jedes Jahr erweitert die Reichweite der Antwort.
 
-Der Atlas ist eine lokale HTML-Datei für Redaktion und Produktion. Im Browser die Jahrgangsfrage aufklappen, ein Thema wählen und Werke aufklappen. Die Suche findet auch IDs wie `m07f03` oder Codes wie `97I50`. Die Filter zeigen die verschiedenen Lernabsichten innerhalb eines Themas. Am Ende stehen der spätere Abruf, zugehörige Aufgaben aus dem Lehrplanabgleich und Verbindungen zu folgenden Themen. Das sind Entwürfe mit Lösungshinweisen für die Redaktion. Die fertigen Schüleransichten entstehen später.
+**Fertige Werke ansehen** mit `npm run mathematics` im Medien-Repository nach `npm ci`. Den angezeigten lokalen Link öffnen. Mit `#7F` gelangt man zum Piloten. Die [gemeinsame Bühne](../../shared/math/README.md) erzeugt einzeln spielbare Ascent-Werke. Der lokale Player spielt sie in der Reihenfolge des Plans und bietet für vollständige Themen Aufgaben zum Ausdrucken an. Beim Drucken bleiben aufgeklappte Hilfen und Lösungen verborgen. Beim Schließen werden die Antworten verworfen.
+
+Der Atlas ist eine lokale HTML-Datei für Redaktion und Produktion. Im Browser die Jahrgangsfrage aufklappen, ein Thema wählen und Werke aufklappen. Die Suche findet auch IDs wie `m07f03` oder Codes wie `97I50`. Die Filter zeigen die verschiedenen Lernabsichten innerhalb eines Themas. Am Ende stehen der spätere Abruf, zugehörige Aufgaben aus dem Lehrplanabgleich und Verbindungen zu folgenden Themen. Das sind Entwürfe mit Lösungshinweisen für die Redaktion. Den Produktionsstand dokumentiert [fortschritt.json](fortschritt.json).
 
 ## Sieben Jahresplaylists
 
@@ -76,7 +78,7 @@ Der Lernweg beginnt mit 7A oder einer Brücke. Die Produktion beginnt mit **7F**
 
 > Arbeite im Repository ascent-media. Lies AGENTS.md und vision/mathematik/README.md. Prüfe den Plan, lies den nächsten Auftrag mit `node vision/mathematik/plan.mjs next` und öffne seine Referenz. Bearbeite genau diesen Auftrag bis zum überprüfbaren Ergebnis, erhalte fremde Änderungen und nutze bestehende Mathematikbausteine. Prüfe den jeweiligen Umfang nach den Abnahmekriterien. Halte den Beleg in fortschritt.json fest, baue den Atlas neu und setze beim nächsten offenen Auftrag fort. Bei einem echten Hindernis dokumentiere den genauen Wiedereinstieg. Keine Veröffentlichung.
 
-**Erster konkreter Auftrag** ist `basis` aus [Paket 1](Bibliothek.md). Danach folgt `m07f01`. Die Liste enthält 735 Arbeitsschritte aus einem Bibliotheksstart, 634 Werken, 93 Themen- und Brückenprüfungen sowie sieben Jahresprüfungen. Weitere Bausteine der Bibliothek entstehen jeweils mit ihrem ersten Anwender. Der Ablauf plant und prüft lokal. Er richtet keinen Hintergrunddienst ein.
+Die Liste enthält 735 Arbeitsschritte aus einem Bibliotheksstart, 634 Werken, 93 Themen- und Brückenprüfungen sowie sieben Jahresprüfungen. Weitere Bausteine der Bibliothek entstehen jeweils mit ihrem ersten Anwender. Der Ablauf plant und prüft lokal. Er richtet keinen Hintergrunddienst ein.
 
 Von der Wurzel des Medien-Repositories mit Node ab 22.16 ausführen. Für die Tests muss `npm ci` erfolgt sein.
 

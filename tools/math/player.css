@@ -26,3 +26,20 @@ small{font-size:14px;color:#625442;margin-bottom:6px}
 #error{margin:0}#error:not(:empty){position:absolute;inset:30px;background:#fffdf6;padding:24px}
 [hidden]{display:none!important}
 @media(max-width:700px){.columns{display:block}main{padding-top:25px}aside{display:flex;overflow-x:auto;margin-bottom:22px}aside button{width:auto;white-space:nowrap}#current{display:none}}
+.paper{margin-top:42px;border-top:1px solid #26423142;padding-block:24px}
+.paper h3{margin:0;font:500 27px/1.2 Fraunces,Georgia,serif}
+.paper li{padding-block:16px;border-top:1px solid #26423130;break-inside:avoid}
+.paper li::marker{font-weight:bold;color:#894625}
+.paper ol{padding-inline-start:25px}.paper li>p{margin:0 0 7px}.paper small{padding:0}
+.paper summary{cursor:pointer;padding:9px 0;font-size:16px;color:#175d4d}
+.paper details p{margin:2px 0 14px;max-width:65ch}
+.paper button,.recall{background:#e2ecdf}
+.recall{padding:24px;border-radius:20px;break-inside:avoid}
+@media print{
+  #grades,aside,nav,article,.paper button,.paper details,h1{display:none!important}
+  main,.columns{display:block;width:100%;padding:0}
+  html,body{font-size:11pt;background:white;color:black}
+  .paper,.recall{margin-top:10px;padding:10px 0;background:none}
+  .paper h3,h2{font-size:17pt;margin:6pt 0}
+  .paper li{padding:8px 0}
+}
