@@ -1,0 +1,32 @@
+{
+  "name": "m09f01",
+  "title": {
+    "de": "Die runde Lichtung"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 1,
+  "summary": {
+    "de": "Von oben sieht der Waldrand fast kreisrund aus. Zwei Zäune aus geraden Stücken schließen einen gedachten Kreis immer enger ein."
+  },
+  "description": {
+    "de": "Aus einer Lichtung wird ein mathematisches Modell. Verfolge, wie aus sechs Seiten zwölf und dann 24 werden. Eine Lupe zeigt den verbleibenden Abstand. Wie genau lässt sich ein runder Weg mit geraden Stücken messen?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
