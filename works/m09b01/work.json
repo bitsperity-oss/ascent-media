@@ -1,0 +1,32 @@
+{
+  "name": "m09b01",
+  "title": {
+    "de": "Gratlinien"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Verschiebe zwei Wegmarken am Hang. Sieh zu, wie sich die Neigungen ändern und was beim Vergrößern der Karte gleich bleibt."
+  },
+  "description": {
+    "de": "Zwischen Wiese und Grat entstehen drei gerade Wege. Verändere ihre Steilheit, erzeuge ein ebenes Stück oder eine Senke. Vergrößere das mittlere Dreieck und vergleiche die Winkel. Eine Längeneinheit hat in beiden Richtungen denselben Maßstab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

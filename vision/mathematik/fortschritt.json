@@ -234,7 +234,8 @@
     "m09a06": "src/m09a06/tour.js · Beide richtigen Eckpunkte per Desktop und Touch gesetzt. Falsche Ecke, Vorzeichen, Umweg statt Luftlinie sowie exaktes Abstandsquadrat geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09a07": "src/m09a07/tour.js · Beide Längen vor dem Quadrieren halbiert. Exakt √1,01, dann 1,005 m geprüft. Abgerundeter Zwischenwert und falscher Größenvergleich erkannt. Acht Ascent-Ansichten, strict bestanden.",
     "m09a08": "src/m09a08/tour.js · Höhenmarke und beide vereinfachten Wurzeln, Abgrenzung zu √52 und doppelte Flächenprobe mit 39 cm² geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-9A": "tools/math/playlist-tour.js 9A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zwei Beweise, Umkehrung, Höhen- und Kathetensatz, Abstände und Rückkehr zum Seil. Druckbelege zu Zaun und räumlichem Flugvektor."
+    "review-9A": "tools/math/playlist-tour.js 9A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zwei Beweise, Umkehrung, Höhen- und Kathetensatz, Abstände und Rückkehr zum Seil. Druckbelege zu Zaun und räumlichem Flugvektor.",
+    "m09b01": "src/m09b01/tour.js · Berührbare Wegmarken, Steigung, Gefälle und waagerechte Lage bei 1,6-facher Vergrößerung geprüft. Neigung und Längen rechnen ungerundet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
