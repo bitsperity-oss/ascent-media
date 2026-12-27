@@ -1,0 +1,32 @@
+{
+  "name": "m07c05",
+  "title": {
+    "de": "Vorzeichen im Nebel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Minus vor einer Zahl, Minus zwischen Zahlen. Unterscheide ihre Rollen beim Ordnen, Abziehen, Multiplizieren und Teilen."
+  },
+  "description": {
+    "de": "Welche von zwei negativen Zahlen liegt weiter links? Arbeite mit exakten Brüchen, kehre einen Pfeil um und nutze die Gegenrechnung für einen negativen Divisor. Der Nebel lichtet sich auf den jeweiligen Skalen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
