@@ -355,7 +355,8 @@
     "m10c03": "src/m10c03/tour.js · Die Handyprobe erzeugt mit umgekehrtem Vorzeichen und verschobenem Start denselben Graphen. Vier Marken prüfen Mittellinie, Amplitude, Periode und erste fallende Querung. Acht Ascent-Ansichten, strict bestanden.",
     "m10c04": "src/m10c04/tour.js · Die Eingabeprüfung vergleicht Startversatz und Abstand exakt. Sie erkennt umnummerierte und rückwärts durchlaufene Mengen und trennt sie von unvollständigen Lösungen. Acht Ascent-Ansichten, strict bestanden.",
     "m10c05": "src/m10c05/main.js · Feste Längen und gerichtete Beiträge liefern die beiden Additionstheoreme. Negative Winkel, die falsche Summenregel und der Spezialfall einer Vierteldrehung werden geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m10c06": "src/m10c06/main.js · Der Übergang über 90° erhält die Höhe und kehrt die Projektion um. Die Beziehungen sind für spitze, rechte und stumpfe Winkel getestet. Beschriftungen auch beim Außenlot kontrolliert. Acht Ascent-Ansichten, strict bestanden."
+    "m10c06": "src/m10c06/main.js · Der Übergang über 90° erhält die Höhe und kehrt die Projektion um. Die Beziehungen sind für spitze, rechte und stumpfe Winkel getestet. Beschriftungen auch beim Außenlot kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
+    "m10c07": "src/m10c07/tour.js · Die geometrische Prüfung erkennt den Zielpunkt unabhängig von seinem Buchstaben und prüft beide Strecken. Mit 7 m gegenüber 60° ergibt sich der kleinere Winkel 38,2°. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m10c07",
+  "title": {
+    "de": "Peilung vom Westufer"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 5.5,
+  "summary": {
+    "de": "Konstruiere eine Peilung, berechne die unzugängliche Seite und entscheide, welcher von zwei Winkeln zum Gelände passt."
+  },
+  "description": {
+    "de": "Eine Messkarte im Maßstab eins zu hundert. Konstruiere mit Kreisen, Geraden und Strecken. Kombiniere Kosinus- und Sinussatz und schließe die zweite Winkelmöglichkeit mit der Seitenordnung aus."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
