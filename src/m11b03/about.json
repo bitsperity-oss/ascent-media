@@ -1,0 +1,32 @@
+{
+  "name": "m11b03",
+  "title": {
+    "de": "Die Naht im Graphen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Schließe eine Parabel stetig an eine Gerade an. Verschiebe den Anfang der Geraden und belege die passende Steigung an beiden Seiten der Naht."
+  },
+  "description": {
+    "de": "Stelle den Parameter a für x² links von 2 und ax + 1 ab 2 ein. Begründe den Anschluss mit den Grenzwerten und dem Funktionswert. Vergleiche anschließend die Änderungsraten links und rechts."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
