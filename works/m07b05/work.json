@@ -1,0 +1,32 @@
+{
+  "name": "m07b05",
+  "title": {
+    "de": "Ein Rezept für zwei"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 5.333333333333333,
+  "summary": {
+    "de": "Vier Küchenfragen, vier Rechenarten. Bestimme die Mengen und behalte den Überblick über die Einheiten."
+  },
+  "description": {
+    "de": "Wähle für eine Kräuterlimonade eine gemeinsame Teilung, ermittle Rest und Anteil und zähle Probiergläser. Die Prüfung folgt auch einer eigenen, feineren Einteilung. Einfache und noch nicht gekürzte Brüche sind möglich."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
