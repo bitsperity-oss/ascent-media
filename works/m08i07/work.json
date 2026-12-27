@@ -1,0 +1,32 @@
+{
+  "name": "m08i07",
+  "title": {
+    "de": "Nur eine Sechs"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Zwei faire Würfel. Was ist der Unterschied zwischen genau einer und mindestens einer Sechs? Zeige ihn in 36 Feldern und am Baum."
+  },
+  "description": {
+    "de": "Markiere das erste Ereignis, belege seine Chance über zwei Pfade und berechne das zweite Ereignis über sein Gegenteil. Ein einziges Feld macht den Unterschied."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
