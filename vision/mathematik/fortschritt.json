@@ -573,7 +573,8 @@
     "m12e07": "src/m12e07/tour.js · Stetigkeitsvoraussetzung, Zirkelschluss, Klammerfehler, Wasserbilanz und variable Gewichtung an Dreieck und Quadrat geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12E": "tools/math/playlist-tour.js 12E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Hauptsatz in beiden Richtungen, Sekantenbeweis, Grate, Kurvenbau, Gegenbeispiel, eigener Test und fünf Blattlösungen.",
     "m12f01": "src/m12f01/tour.js · Maus, Touch und Tastatur an Inseln, Nullbilanz, Berührung und Phasenwechsel. 5.776 Stellungen mit unabhängiger Flächenformel geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12f02": "src/m12f02/main.js · Fünf Funktionsfamilien und der Exponent −1. Synchrone Marken, lesbare Steigungen, zwei Definitionsintervalle und Rückprobe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12f02": "src/m12f02/main.js · Fünf Funktionsfamilien und der Exponent −1. Synchrone Marken, lesbare Steigungen, zwei Definitionsintervalle und Rückprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12f03": "src/m12f03/tour.js · Freie Konstanten, zusammengesetzte exakte Grenzwerte mit π und Einzelintegrale geprüft. Näherung statt exakter Antwort abgewiesen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
