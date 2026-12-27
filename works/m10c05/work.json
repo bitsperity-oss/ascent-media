@@ -1,0 +1,32 @@
+{
+  "name": "m10c05",
+  "title": {
+    "de": "Zwei Drehungen am Rad"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Trigonometric Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Drehe eine Ecke aus zwei Pfeilen. Ihre Schatten verraten, woher die Vorzeichen in den Additionstheoremen kommen."
+  },
+  "description": {
+    "de": "Eine Herleitung ohne vorausgesetzte Additionstheoreme. Wir drehen zwei Einheitsrichtungen, setzen gerichtete Strecken zusammen und prüfen das Ergebnis mit einer Vierteldrehung und einem Gegenbeispiel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
