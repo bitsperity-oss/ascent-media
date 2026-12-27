@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { differenceSquare,tile } from "../../shared/math/models/dissection.js";
@@ -23,7 +23,7 @@ function move({ctx,p,m,model}){
   label(ctx,"Beispiel x = 8",554,181,{size:29,color:p.other});
   notation(ctx,p,model.show?[pow(6,2),"−",pow(2,2),"=",32]:[8,"·",4,"=",32],556,266,{size:35,width:316});
 }
-exercise({decoration:false,lead:"Ein Rechteck hat die Seiten x und 12 − x. An den Rändern x = 0 und x = 12 lassen wir die Fläche null zu.",
+shortTest({decoration:false,lead:"Ein Rechteck hat die Seiten x und 12 − x. An den Rändern x = 0 und x = 12 lassen wir die Fläche null zu.",
  steps:[{tag:"Maximum",title:"Kann ein Zwischenwert mehr liefern?",question:"Bestimme das Maximum von A(x) = x(12 − x) auf 0 ≤ x ≤ 12. Begründe, warum es auch bei nicht ganzzahligen Seitenlängen nicht größer werden kann.",
   widget:reveal({paint:move,paper:"meadow",duration:5,
     alt:"Ein Beispielrechteck mit acht mal vier Einheiten, in zwei Teile geschnitten.",
@@ -35,4 +35,10 @@ exercise({decoration:false,lead:"Ein Rechteck hat die Seiten x und 12 − x. An 
       positive:"A(x) = 36 + (x − 6)². Bei x = 6 ist der Zusatz besonders groß."},"sign",
       {wrong:"Eine Tabelle mit ganzzahligen x lässt Zwischenwerte offen. Prüfe das Vorzeichen von x² und suche eine Schranke, die tatsächlich erreicht wird."})],
   hint:"x(12 − x) = −x² + 12x. Ergänze nach dem Ausklammern von −1 die fehlende Ecke zu (x − 6)².",
-  solution:"Die Fläche ist 36 − (x − 6)². Für alle reellen x gilt (x − 6)² ≥ 0. Bei x = 6 ist die Fläche genau 36 Flächeneinheiten. Jede Abweichung d von sechs kostet d² Flächeneinheiten."}]});
+  solution:"Die Fläche ist 36 − (x − 6)². Für alle reellen x gilt (x − 6)² ≥ 0. Bei x = 6 ist die Fläche genau 36 Flächeneinheiten. Jede Abweichung d von sechs kostet d² Flächeneinheiten."}]}, {title:"Eine andere Gesamtlänge",
+  question:"Zwei benachbarte Seiten eines Rechtecks ergänzen sich zu 18 m. Schreibe A(x) = x(18 − x) in der Form M − (x − h)². Wo wird auf dem Intervall 0 ≤ x ≤ 18 die größte Fläche erreicht?",
+  fields:[number("h","Stelle h",9,{unit:"m",wrong:"Halbiere den Koeffizienten von x in 18x − x²."}),
+    number("M","Größter Flächeninhalt M",81,{unit:"m²",wrong:"Berechne x(18 − x) an der Stelle h."}),
+    number("loss","Verlust gegenüber M bei x = 7 m",4,{unit:"m²",wrong:"Quadriere den Abstand von 7 zur Stelle h. Gesucht ist nur der Verlust."})],
+  hint:"Ziehe das Quadrat der Abweichung vom besten Wert für x ab. Für x = 7 ist eine Seite zwei Meter kürzer.",
+  solution:"A(x) = 81 − (x − 9)². Bei h = 9 m erreichen wir 81 m². Bei 7 m Breite sind es 77 m². Der Verlust ist (7 − 9)² = 4 in Quadratmetern."});
