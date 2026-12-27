@@ -1,0 +1,32 @@
+{
+  "name": "m07l06",
+  "title": {
+    "de": "Wie viel reicht bis morgen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 6.833333333333333,
+  "summary": {
+    "de": "Das Beet braucht 20 Liter. Prüfe, ob der Vorrat bis morgen reicht, und finde eine Messabweichung, bei der deine Entscheidung kippt."
+  },
+  "description": {
+    "de": "Regenhöhe, Fläche, Sammelverlust und Anfangsvorrat ergeben eine überprüfbare Wasserbilanz. Eine vergrößerte Skala stellt die Sicherheit der Bewässerungsentscheidung auf die Probe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
