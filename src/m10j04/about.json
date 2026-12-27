@@ -1,0 +1,32 @@
+{
+  "name": "m10j04",
+  "title": {
+    "de": "Der größte Stein"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Proof"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 4.75,
+  "summary": {
+    "de": "Gibt es einen letzten geraden Stein auf der Zahlengeraden? Gehe von einer angenommenen größten Zahl zum Widerspruch."
+  },
+  "description": {
+    "de": "Aus m = 2k entsteht ein neuer Kandidat. Beweise getrennt, dass er größer und wieder gerade ist. Wähle die logischen Schritte selbst oder schreibe den Beweis in eigenen Worten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

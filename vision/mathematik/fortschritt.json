@@ -410,7 +410,8 @@
     "review-10I": "tools/math/playlist-tour.js 10I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sechs Werke, zwei neue Papieraufgaben zu Verzerrung und Modellfehler. Von der Wegrandstichprobe zur getrennten Prüfung von Behauptung und Ursache.",
     "m10j01": "src/m10j01/main.js · Geometrisch projizierte glasierte Steine. Flächenzuwächse, eindeutige Randzuordnung und späteres Treppenpaar rechnerisch getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m10j02": "src/m10j02/main.js · Treffer, Fehlschläge und ausgeschlossene Punkte sind unterscheidbar. Beide Negationsregeln und Übergang vom endlichen Bereich zu ganzen Zahlen. Acht Ascent-Ansichten, strict bestanden.",
-    "m10j03": "src/m10j03/tour.js · Gegenwert, Term und echte Faktoren werden zusammen geprüft. Tests mit verschiedenen gültigen Beispielen, falschem Produkt und unzulässigen Eingaben. Acht Ascent-Ansichten, strict bestanden."
+    "m10j03": "src/m10j03/tour.js · Gegenwert, Term und echte Faktoren werden zusammen geprüft. Tests mit verschiedenen gültigen Beispielen, falschem Produkt und unzulässigen Eingaben. Acht Ascent-Ansichten, strict bestanden.",
+    "m10j04": "src/m10j04/tour.js · Zwei eigenständig begründete Eigenschaften des Zeugen m + 2. Die Karten lassen mehrere gültige Reihenfolgen zu, der freie Beweis hat eigene Kriterien. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
