@@ -1,0 +1,33 @@
+{
+  "name": "m08k05",
+  "title": {
+    "de": "Zwei Dosen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Berechne für zwei Dosen den Blechbedarf und den Rauminhalt. Mit dem ersten Versuch öffnet sich die Dose zum Netz."
+  },
+  "description": {
+    "de": "Eine eckige und eine runde Dose sind gleich hoch. Du ermittelst Grundfläche, Mantel, Oberfläche und Volumen. Für die runde Dose gibst du deine Ergebnisse exakt mit π oder pi ein. Am Ende vergleichst du die beiden Gefäße."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
