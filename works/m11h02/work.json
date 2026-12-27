@@ -1,0 +1,32 @@
+{
+  "name": "m11h02",
+  "title": {
+    "de": "Zwei Ausgänge pro Versuch"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 3.7,
+  "summary": {
+    "de": "Der Würfel hat sechs Seiten. Unsere Frage lässt nur zwei Antworten zu. Wann wird daraus eine Bernoulli-Kette?"
+  },
+  "description": {
+    "de": "Verfolge Treffer und Nieten am Würfel und am Baumdiagramm. Vergleiche unabhängige Wiederholungen mit zwei Zügen ohne Zurücklegen und untersuche dann die sechzehn Beete noch einmal."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
