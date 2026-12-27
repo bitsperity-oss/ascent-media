@@ -1,0 +1,33 @@
+{
+  "name": "m11d02",
+  "title": {
+    "de": "Eine eigene Kurve für die Steigung"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.15,
+  "summary": {
+    "de": "Zwei Steigungsdreiecke teilen sich einen Schritt. Aus ihren Höhen folgt eine Rechenregel und aus vielen Steigungen ein neuer Graph."
+  },
+  "description": {
+    "de": "Wir bauen die Steigung von 3x² + x aus zwei Veränderungen auf. Ein Gegenlauf zeigt, warum Vorzeichen zählen. Vom Differenzenquotienten führt der Weg über die Faktor- und die Summenregel zum Graphen von 6x + 1."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
