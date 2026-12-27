@@ -1,0 +1,32 @@
+{
+  "name": "m09g01",
+  "title": {
+    "de": "Eine Drehbank aus Licht"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Ziehe eine leuchtende Linie um die Achse eines Holzstücks. Vergleiche die waagerechten Schnitte von Zylinder, Kegel und Kugel."
+  },
+  "description": {
+    "de": "Eine virtuelle Drehbank zeigt, wie ein Profil drei verschiedene Körper erzeugt. Drehe von Hand, wechsle das Werkstück und verschiebe den Schnitt. Welche Höhen liefern dieselbe Scheibe?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
