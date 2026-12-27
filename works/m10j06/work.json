@@ -1,0 +1,32 @@
+{
+  "name": "m10j06",
+  "title": {
+    "de": "Ein Rest bleibt immer"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Mathematical Induction"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 7.166666666666667,
+  "summary": {
+    "de": "Vier Kopien und drei einzelne Steine. Finde die Zerlegung, mit der sich die Teilbarkeit von 4ⁿ − 1 auf den nächsten Fall überträgt."
+  },
+  "description": {
+    "de": "Leite den Induktionsschritt aus vier gleichartigen Blöcken her. Formuliere aus einem ganzzahligen Faktor einen neuen und schließe deinen Beweis mit Karten oder eigenem Text ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
