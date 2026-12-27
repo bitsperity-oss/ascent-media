@@ -128,7 +128,9 @@
     "m08a04": "src/m08a04/main.js · Sechsmal drei Cent sichtbar, 200→206→212,18→218,55 €. Einfache und zusammengesetzte Verzinsung, ungerundete Rechnung und Anzeigerundung unterschieden. Zellkoordinaten getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m08a05": "src/m08a05/tour.js · Formelbezug über fünf Jahre kopiert. Feste Zeile, falsche Reihenfolge, Zufallstreffer im ersten Jahr und Rundung vor der Zeit getrennt geprüft. B6 richtig markiert. Acht Ascent-Ansichten, strict bestanden.",
     "m08a06": "src/m08a06/tour.js · 21 : 2,1, 120 € und 12 € geprüft. Bei 10 € Einzahlung den Zinssatz rückwärts über 132 € und durch Vergleich der Faktoren abgesichert. Acht Ascent-Ansichten, strict bestanden.",
-    "m08a07": "src/m08a07/tour.js · 115 und 131,5 kg, zweiter unabhängiger Versuch mit 80 kg, 25 % und 4 kg. Keine Rundung erzwungen. Acht Ascent-Ansichten, strict bestanden."
+    "m08a07": "src/m08a07/tour.js · 115 und 131,5 kg, zweiter unabhängiger Versuch mit 80 kg, 25 % und 4 kg. Keine Rundung erzwungen. Acht Ascent-Ansichten, strict bestanden.",
+    "m08a08": "src/m08a08/tour.js · 110 € in 100 € Tilgung und 10 € Zins aufgeteilt. Die zweite Rate schließt die Restschuld bei 105 € ohne Überzahlung. Acht Ascent-Ansichten, strict bestanden.",
+    "review-8A": "tools/math/playlist-tour.js 8A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Rekursion und Term, Sparrate im tatsächlich rechnenden Tabellenblatt, Zinseszins, Tilgung, BW-Blatt und späterer Rückgriff auf den konstanten Futtervorrat."
   },
   "resume": null
 }

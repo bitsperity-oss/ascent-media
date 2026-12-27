@@ -1,0 +1,32 @@
+{
+  "name": "m08a08",
+  "title": {
+    "de": "Die letzte Rate"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Financial Mathematics"
+  ],
+  "tags": [
+    "msc2020-97m30"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Die Werkstatt zahlt eine Schuld zurück. Wie viel der ersten Rate tilgt wirklich die Schuld? Bestimme die letzte Zahlung bis auf den Euro."
+  },
+  "description": {
+    "de": "Nach jeder Zinsrechnung kann die Werkstatt bis zu 110 Euro zahlen. Trenne Zins und Tilgung, prüfe die Restschuld und begründe, warum die letzte Rate kleiner ausfallen kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
