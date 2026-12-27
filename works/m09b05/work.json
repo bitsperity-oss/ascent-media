@@ -1,0 +1,32 @@
+{
+  "name": "m09b05",
+  "title": {
+    "de": "Die Neigung zurückholen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Die Rampe steigt zwei Meter auf fünf Meter waagerechte Strecke. Wie liest man aus dem Verhältnis die Neigung ab?"
+  },
+  "description": {
+    "de": "Ein Messingzeiger sucht den Winkel zur Steigung 0,4. Du verfolgst die Suche vom Steg zur Gradskala, lernst den Arkustangens kennen und prüfst das Ergebnis an der ursprünglichen Höhe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
