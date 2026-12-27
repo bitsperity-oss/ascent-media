@@ -1,0 +1,32 @@
+{
+  "name": "m11i05",
+  "title": {
+    "de": "Wo endet die Hälfte?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 3.9166666666666665,
+  "summary": {
+    "de": "Ab wie vielen Keimlingen bleibt noch mindestens die Hälfte der Chance übrig? Wähle eine Grenze und belege, dass sie die letzte ist."
+  },
+  "description": {
+    "de": "Entscheide über die Untergrenze eines Ereignisses. An zwei benachbarten Chancen erkennst du, warum eine Grenze maximal ist. Prüfe an einem Gegenbeispiel, was passiert, wenn man einfach den Erwartungswert rundet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
