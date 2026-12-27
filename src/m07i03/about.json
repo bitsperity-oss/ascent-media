@@ -1,0 +1,33 @@
+{
+  "name": "m07i03",
+  "title": {
+    "de": "Ein Dreieck, das nicht existiert"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Congruence"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Mit Zirkel und Lineal aus zwei Kreislinien die dritte Ecke gewinnen. Bei welchen Längen wird das Dreieck flach?"
+  },
+  "description": {
+    "de": "Ein digitales Zeichenbrett hält alle deine Schritte fest. Schließe ein Dreieck mit 4, 5 und 7 cm Seitenlänge in einer selbst gewählten Lage. Untersuche anschließend den Grenzfall 2 + 3 = 5."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
