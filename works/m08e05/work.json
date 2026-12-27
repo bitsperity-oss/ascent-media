@@ -1,0 +1,32 @@
+{
+  "name": "m08e05",
+  "title": {
+    "de": "Den Nenner im Blick"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Rational Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Erst die verbotenen Werte, dann rechnen. Fasse eine Summe zusammen, löse eine Bruchgleichung und prüfe eine scheinbare Lösung."
+  },
+  "description": {
+    "de": "Beim Addieren bleibt der gemeinsame Nenner erhalten. Beim Lösen einer Gleichung kannst du ihn nach Prüfung der Definitionsmenge entfernen. Eine zusätzliche Gegenprobe zeigt, woran eine nur scheinbar passende Zahl scheitert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

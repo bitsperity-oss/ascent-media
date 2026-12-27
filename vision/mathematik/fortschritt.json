@@ -159,7 +159,8 @@
     "m08e01": "src/m08e01/tour.js · Becken und fünf Auslässe, 1,6 Minuten in Sekunden, begrenzte Gesamtleitung und Invariante in zwei Vorhersagen überprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08e02": "src/m08e02/main.js · Konstanter Zulauf je Hahn mit 1 l/min gekennzeichnet. Ganzen Hähnen, positiver Fortsetzung und negativem Ast eigene Bilder gegeben. Modelltests für Achsen, Verschiebungen und Beschnitt. Acht Ascent-Ansichten, strict bestanden.",
     "m08e03": "src/m08e03/tour.js · Beide Asymptoten und die Fehlbegründung zum Nenner getrennt geprüft. Desktop mit (1 | −5), (3 | 7), mobil mit (0 | −2), (5 | 3) gelöst. Acht Ascent-Ansichten, strict bestanden.",
-    "m08e04": "src/m08e04/main.js · Binomische Zerlegung und Kürzung mit x ≠ 2 verbunden. Proben bei 5, −2 und 2 sowie offener Ring (2 | 4) im Film geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08e04": "src/m08e04/main.js · Binomische Zerlegung und Kürzung mit x ≠ 2 verbunden. Proben bei 5, −2 und 2 sowie offener Ring (2 | 4) im Film geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08e05": "src/m08e05/tour.js · Sperrwerte als Zahlen und mit ≠, Probe bei −5, Klammerfehler, erlaubte Lösung und leere Menge getrennt geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
