@@ -1,0 +1,32 @@
+{
+  "name": "m10e01",
+  "title": {
+    "de": "Falten im Eis"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Isometries"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 2.4166666666666665,
+  "summary": {
+    "de": "Zeichne ins Eis. Spiegle deine Striche, drehe sie um eine halbe Runde und entdecke, welche Kombinationen dieselbe Blüte erzeugen."
+  },
+  "description": {
+    "de": "Vier frei kombinierbare Bewegungen auf einer winterlichen Scheibe. Die Originalspuren bleiben erhalten, auch wenn du die Symmetrie wechselst. Entdecke, warum acht Bewegungen manchmal nur vier Punkte ergeben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

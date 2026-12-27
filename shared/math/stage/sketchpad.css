@@ -1,0 +1,22 @@
+.sketchpad .content{display:grid;grid-template-columns:minmax(0,1fr) minmax(205px,.45fr);gap:22px;align-items:center}
+.sketchpad canvas{width:100%;display:block;border-radius:20px;box-shadow:0 6px 21px #3b472512,0 1px 5px #172a1718;touch-action:none;cursor:crosshair;outline-offset:4px}
+.pad-controls{display:grid;gap:10px}
+.pad-controls button{border:1px solid #244c3c4a;background:var(--milk)}
+.pad-controls button[aria-pressed=true]{color:#fffce9;background:var(--pine)}
+.pad-controls button[aria-pressed=true]::before{content:"✓"}
+.pad-controls p,.pad-reading{font-size:16px;line-height:1.45;margin:0}
+.pad-controls p{color:var(--quiet)}
+.pad-reading{font-variant-numeric:tabular-nums}
+@media(min-width:721px){
+  .sketchpad .content{grid-template-columns:minmax(0,1.67fr) minmax(205px,1fr)}
+  .sketchpad canvas{max-width:min(100%,max(465px,68vh));justify-self:center}
+}
+@media(max-width:720px){
+  .sketchpad .content{display:flex;flex-direction:column;align-items:stretch;gap:15px}
+  .pad-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .pad-controls button{padding:9px 5px;font-size:15px}
+  .pad-controls p,.pad-reading{grid-column:span 2}
+  .sketchpad footer,.sketchpad .controls{gap:5px}
+  .sketchpad footer button:not(.round){padding-inline:10px;font-size:15px}
+  .sketchpad footer button:not(.round) .icon{display:none}
+}
