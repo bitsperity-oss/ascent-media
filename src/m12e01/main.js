@@ -13,7 +13,7 @@ import { mathLines } from "../../shared/math/view/math-lines.js";
 
 const f=schoolPolynomial("2t-t²/2","t"),pair=accumulation(f);
 const panels=accumulationPanels(pair,{range:[0,4],rateRange:[0,2.4],amountRange:[0,6]});
-const g=plane([0,4],[0,2.5],[78,60,428,250]),x=1.5;
+const g=plane([0,4],[0,2.5],[78,50,428,226]),x=1.5;
 const M=sub("M","h"),L=sub("m","h"),D=frac("F(x + h) − F(x)","h");
 const I=(a,b)=>integral(a,b,"f(t)","t");
 function together({ctx,p,m},end=false){
@@ -88,20 +88,20 @@ sequence([
     [45,"Subtrahiere die alte Fläche. Alles vor x fällt weg. Die gesamte Änderung steckt in dem einen Streifen."]
   ]},
   {paint:identity,paper:"tide",lines:[
-    [53,"Jetzt allgemein. f sei stetig auf einem Intervall und a ein fester Start darin. F ordnet jedem x das orientierte Integral von a bis x zu."],
+    [53,"Sei f auf einem Intervall stetig. Halte a darin fest. F(x) ist das orientierte Integral von a bis x."],
     [60,"Teile das neue Integral bei x. Diese Regel folgt aus der Addition benachbarter Zeitstücke. Bei vertauschten Grenzen wechselt das Vorzeichen."],
     [69,"Ziehe den alten Wert F(x) ab. Die Identität gilt für beide Richtungen des Schritts, solange beide Stellen im Intervall liegen."]
   ]},
   {paint:band(1),paper:"meadow",lines:[
-    [78,"Zuerst h größer als null. Im Beispiel gehen wir von 1,5 bis 2,5. Das höchste Stück der Kurve liegt zwischen den Rändern."],
-    [85,"Auf diesem abgeschlossenen Streifen nimmt die stetige Funktion ein Minimum und ein Maximum an. Die Randwerte allein würden das Maximum verfehlen."],
-    [93,"Denke den Streifen zu einem gleich breiten Rechteck mit derselben Fläche umgeformt. Seine gestrichelte Oberkante zeigt die mittlere Höhe."],
+    [78,"Zuerst h > 0. Zwischen 1,5 und 2,5 liegt der höchste Punkt der Kurve im Inneren."],
+    [85,"Auf dem abgeschlossenen Intervall nimmt f Minimum und Maximum an. Wer nur die Ränder prüft, übersieht den Gipfel."],
+    [93,"Forme die Fläche zu einem gleich breiten Rechteck um. Die gestrichelte Oberkante zeigt die mittlere Höhe."],
     [101,"Diese Höhe ist die Fläche geteilt durch die Breite. Sie kann weder kleiner als das Minimum noch größer als das Maximum sein."]
   ]},
   {paint:rows([[0,[L,"≤ f(t) ≤",M]],[8,[L,"· h ≤ F(x + h) − F(x) ≤",M,"· h"]],
     [16,[L,"≤",D,"≤",M]]]),paper:"linen",lines:[
     [109,"Wir nennen die niedrigste Höhe m und die höchste M, jeweils mit dem Index h für das betrachtete Stück."],
-    [117,"Multipliziere beide Schranken mit der positiven Breite. Die orientierte Fläche liegt dazwischen. Die Argumentation gilt auch für negative Funktionswerte."],
+    [117,"Multipliziere beide Schranken mit der positiven Breite. Das Integral liegt dazwischen, auch bei negativen Werten von f."],
     [125,"Teile alle drei Ausdrücke durch h. In der Mitte steht der Differenzenquotient von F. Er ist die mittlere Höhe von f im Streifen."]
   ]},
   {paint:band(-1),paper:"meadow",lines:[
@@ -129,7 +129,7 @@ sequence([
   ]},
   {paint:rows([[0,["0 < |h| < δ"]],[7,["f(x) − ε <",L,"≤",M,"< f(x) + ε"]],
     [15,["f(x) − ε <",D,"< f(x) + ε"]],[24,"F′(x) = f(x)"]]),paper:"tide",lines:[
-    [224,"Wähle zu jedem positiven Epsilon eine solche Umgebung mit Radius Delta. Ein kürzerer Schritt bleibt mit dem ganzen Streifen darin."],
+    [224,"Wähle zu ε > 0 einen passenden Radius δ. Bei 0 < |h| < δ liegt der ganze Streifen in der Umgebung."],
     [231,"Minimum und Maximum werden im Streifen angenommen. Auch sie liegen deshalb innerhalb des Epsilonbandes."],
     [239,"Damit liegt der Differenzenquotient selbst darin. Das ist genau die Grenzwertaussage für die Ableitung."],
     [248,"Im Inneren des Intervalls hat die Integralfunktion die Ableitung f. Am Rand gilt die passende einseitige Aussage."]
