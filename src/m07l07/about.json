@@ -1,0 +1,32 @@
+{
+  "name": "m07l07",
+  "title": {
+    "de": "Die Kerbe bleibt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.05,
+  "summary": {
+    "de": "Die Sonne steht tief. Auf der Messlatte bleibt eine Kerbe zurück. Würde sie in einem anderen Gefäß noch dieselbe Menge anzeigen?"
+  },
+  "description": {
+    "de": "Ein kurzer Ausblick zwischen zwei Schuljahren. Im geraden Glas gehören gleiche Höhen zu gleichen Mengen. Im Abendlicht erscheint ein zweites Gefäß, dessen Wände sich zur Spitze neigen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -118,7 +118,9 @@
     "m07l03": "src/m07l03/tour.js · Am Handy den Pegel angetippt, mit Tastatur nachgestellt. 6 · 10³, 30 · 20, Rückrechnung und Zunahme auf 7,2 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07l04": "src/m07l04/tour.js · Vorhersage mit gleichem Anteil, Gegenfall mit je 2 l Verlust. 8 l und 18 l, Verhältnis 9/4 in zwei Darstellungen. Acht Ascent-Ansichten, strict bestanden.",
     "m07l05": "src/m07l05/tour.js · 6/24 und 6/18 im selben Bild geprüft. Wechsel der Bezugsgröße und Fehlschluss zur Ursache getrennt rückgemeldet. Acht Ascent-Ansichten, strict bestanden.",
-    "m07l06": "src/m07l06/tour.js · Verlust auf den neuen Zufluss beschränkt. 5,7 mm als Gegenfall abgewiesen, 5,6 mm und 5,5 mm mit jeweils passender Bilanz akzeptiert. Acht Ascent-Ansichten, strict bestanden."
+    "m07l06": "src/m07l06/tour.js · Verlust auf den neuen Zufluss beschränkt. 5,7 mm als Gegenfall abgewiesen, 5,6 mm und 5,5 mm mit jeweils passender Bilanz akzeptiert. Acht Ascent-Ansichten, strict bestanden.",
+    "m07l07": "src/m07l07/main.js · Zwei gleich große Füllschritte auf zwei Teilstriche genau. Nach der Entnahme bleibt die Kerbe, daneben eine neue Gefäßform. Acht Ascent-Ansichten, strict bestanden.",
+    "review-7L": "tools/math/playlist-tour.js 7L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Auffangfläche, Regenmaß, prozentualer Verlust, Anfangsvorrat, Messfehler und Entscheidungsgrenze. Maßversuch mit 120 ml und spätere Aufgabe zum Wasseräquivalent."
   },
   "resume": null
 }
