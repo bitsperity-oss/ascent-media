@@ -1,0 +1,32 @@
+{
+  "name": "m08k03",
+  "title": {
+    "de": "Sechs Pflöcke"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Stecke ein Beet mit sechs Pflöcken ab. Zeichne zwei verschiedene Schnitte ins Raster und prüfe deine Flächen auf zwei Wegen."
+  },
+  "description": {
+    "de": "Vom 8 m langen und 5 m breiten Rechteck fehlt oben rechts ein Stück. Du setzt die innere Ecke und legst jeweils eine Schnittlinie fest. Rechne mit den Flächen der von dir gebildeten Rechtecke. Auf dem Papier geht es ebenso wie mit dem Finger im Raster."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -209,7 +209,8 @@
     "m08j07": "src/m08j07/tour.js · Zwei Losverfahren, gleich große Flächen, Zählregeln und exakte Mittelwerte geprüft. Nummerierte Schichten und erneuter Test von 7J02. Acht Ascent-Ansichten, strict bestanden.",
     "review-8J": "tools/math/playlist-tour.js 8J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Begleitblatt, Quartilsabstand beim Fischfang sowie Rückkehr nach dem eigenen Stichprobenplan geprüft.",
     "m08k01": "src/m08k01/tour.js · Netz, Giebel, Dachschluss und Draufsicht mit Maus, Touch und Tastatur. 51 Posen bewahren Länge und Fläche, am Ende passen alle 15 Kantenpaare. Acht Ascent-Ansichten, strict bestanden.",
-    "m08k02": "src/m08k02/main.js · Sechseck mit einspringender Ecke, Gitter, zwei Streifenpaare, vier Grundseiten und ihre Höhen, Gegenprobe mit 54 − 12. Orientierte Teilflächen getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m08k02": "src/m08k02/main.js · Sechseck mit einspringender Ecke, Gitter, zwei Streifenpaare, vier Grundseiten und ihre Höhen, Gegenprobe mit 54 − 12. Orientierte Teilflächen getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m08k03": "src/m08k03/tour.js · Fünf Außenpunkte, D(5|3) und beide Schnittendpunkte durch Eingabe sowie Zeigen geprüft. Falsche Pfähle trotz richtiger Summen erkannt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
