@@ -403,7 +403,8 @@
     "review-10H": "tools/math/playlist-tour.js 10H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben Werke. Anteile, unabhängige Pfade, Σ, Bedeutung und Einheit von μ, Varianz und σ sowie zwei freie Verteilungen geprüft.",
     "m10i01": "src/m10i01/main.js · Durchgehender Flug über dieselben zwanzig Blüten. Alle vier Erhebungsflächen und die vorher fehlende Hälfte bleiben im gemeinsamen Koordinatensystem. Acht Ascent-Ansichten, strict bestanden.",
     "m10i02": "src/m10i02/tour.js · Vier Bereiche mit 8, 9, 2 und 1 Blüten sind einzeln anwählbar. Aus 8,5 gegenüber 5 entsteht ein alternativer Plan mit vier gleich wahrscheinlichen Stichproben. Acht Ascent-Ansichten, strict bestanden.",
-    "m10i03": "src/m10i03/main.js · Sechs feste Messpaare, Pearson-Korrelation 5/7 und zweimal −1 in den Gruppen. Gedankenversuch, Wirkungsrichtungen und kontrollierter Vergleich. Acht Ascent-Ansichten, strict bestanden."
+    "m10i03": "src/m10i03/main.js · Sechs feste Messpaare, Pearson-Korrelation 5/7 und zweimal −1 in den Gruppen. Gedankenversuch, Wirkungsrichtungen und kontrollierter Vergleich. Acht Ascent-Ansichten, strict bestanden.",
+    "m10i04": "src/m10i04/tour.js · Vier konstruierte Punkte und Residuen mit Vorzeichen. Eine verschobene Gerade hat mittleres Residuum null und trifft keinen Punkt exakt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
