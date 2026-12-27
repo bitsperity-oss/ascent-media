@@ -1,0 +1,32 @@
+{
+  "name": "m12k01",
+  "title": {
+    "de": "Im Wind der Wiese"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Normal Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 1.1,
+  "summary": {
+    "de": "Eine Windwelle läuft durch 160 Halme. Die Halme richten sich auf und ihre Längen ordnen sich zu einem Histogramm. Was bleibt beim Teilen gleich?"
+  },
+  "description": {
+    "de": "Ein kurzer Film mit simulierten Halmlängen. Jede Messung besetzt gleich viel Fläche. Die Klassen werden immer schmaler und eine glatte Modellkurve erscheint über den unregelmäßigen Stufen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
