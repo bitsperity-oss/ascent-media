@@ -1,0 +1,32 @@
+{
+  "name": "m13f06",
+  "title": {
+    "de": "Hundert Samen und ein unbekannter Anteil"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.133333333333334,
+  "summary": {
+    "de": "Eine Schale, hundert Samen und 80 Keimlinge. Kehre das Prognoseband um und miss, wie oft das Wilson-Intervall die wahre Chance trifft."
+  },
+  "description": {
+    "de": "Leite das Wilson-Intervall aus der Streuung des beobachteten Anteils her. Entscheide für jede mögliche Trefferzahl, ob das Intervall einen vorgegebenen Wert enthält. Zwei Binomialverteilungen zeigen, warum das Niveau eine Näherung ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
