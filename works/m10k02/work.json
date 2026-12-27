@@ -1,0 +1,33 @@
+{
+  "name": "m10k02",
+  "title": {
+    "de": "Zwischen zwei Markierungen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Rates of Change"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Bei Sekunde zwei steht die Feder am ersten Meter. Vier Sekunden später ist sie fünf Meter weiter. Wie wird daraus eine Steigung?"
+  },
+  "description": {
+    "de": "Ortsmarken vom Messstreifen werden Punkte im Zeit-Ort-Diagramm. Wir unterscheiden Zeit und Ort, verbinden die Messpunkte zur Sekante und prüfen, wann der mittlere Wert über einen Abschnitt die tatsächliche Bewegung gut beschreibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
