@@ -1,0 +1,3 @@
+.urn-draw{padding:10px 16px 16px;background:var(--milk);display:grid;gap:8px;justify-items:start}
+.urn-draw p{font-size:16px;line-height:1.4;margin:0}
+.urn-draw button{font-size:16px}

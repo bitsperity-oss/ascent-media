@@ -1,0 +1,32 @@
+{
+  "name": "m08i01",
+  "title": {
+    "de": "Zurück in den Beutel"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Ziehe aus zwei roten und einer weißen Kugel. Welche Farbfolgen können wirklich vorkommen, wenn die erste Kugel zurückkommt oder draußen bleibt?"
+  },
+  "description": {
+    "de": "Führe zwei kurze Zufallsversuche durch. Das Protokoll merkt sich die Reihenfolge. Rekonstruiere anschließend jeweils alle möglichen Farbfolgen und prüfe, welche Aussage ein einzelner Versuch überhaupt erlaubt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
