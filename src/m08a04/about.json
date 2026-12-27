@@ -1,0 +1,32 @@
+{
+  "name": "m08a04",
+  "title": {
+    "de": "Münzen im Licht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Financial Mathematics"
+  ],
+  "tags": [
+    "msc2020-97m30"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Sechs Euro Zins bleiben über Nacht im Sparbuch. Am zweiten Jahresende leuchten achtzehn Cent auf. Woher kommen sie?"
+  },
+  "description": {
+    "de": "Eine Werkstatt legt 200 Euro zu jährlich drei Prozent an. Die Gutschriften bleiben auf dem Konto. Vom einzelnen Cent führen die Schritte zur Tabelle, zur rekursiven Rechnung und zum Zinsfaktor für mehrere Jahre."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
