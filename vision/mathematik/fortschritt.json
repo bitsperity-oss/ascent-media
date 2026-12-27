@@ -411,7 +411,8 @@
     "m10j01": "src/m10j01/main.js · Geometrisch projizierte glasierte Steine. Flächenzuwächse, eindeutige Randzuordnung und späteres Treppenpaar rechnerisch getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m10j02": "src/m10j02/main.js · Treffer, Fehlschläge und ausgeschlossene Punkte sind unterscheidbar. Beide Negationsregeln und Übergang vom endlichen Bereich zu ganzen Zahlen. Acht Ascent-Ansichten, strict bestanden.",
     "m10j03": "src/m10j03/tour.js · Gegenwert, Term und echte Faktoren werden zusammen geprüft. Tests mit verschiedenen gültigen Beispielen, falschem Produkt und unzulässigen Eingaben. Acht Ascent-Ansichten, strict bestanden.",
-    "m10j04": "src/m10j04/tour.js · Zwei eigenständig begründete Eigenschaften des Zeugen m + 2. Die Karten lassen mehrere gültige Reihenfolgen zu, der freie Beweis hat eigene Kriterien. Acht Ascent-Ansichten, strict bestanden."
+    "m10j04": "src/m10j04/tour.js · Zwei eigenständig begründete Eigenschaften des Zeugen m + 2. Die Karten lassen mehrere gültige Reihenfolgen zu, der freie Beweis hat eigene Kriterien. Acht Ascent-Ansichten, strict bestanden.",
+    "m10j05": "src/m10j05/main.js · Drehung zweier deckungsgleicher Treppen zum Rechteck. Formel, Anfang und allgemeiner Schritt samt Nenner, Ausklammern und zwei logischen Lücken. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

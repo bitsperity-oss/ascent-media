@@ -1,0 +1,32 @@
+{
+  "name": "m10j05",
+  "title": {
+    "de": "Die Brücke zum nächsten Fall"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Mathematical Induction"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 4.583333333333333,
+  "summary": {
+    "de": "Zwei Treppen füllen ein Rechteck. Warum trägt eine einzige Brücke von n zu n + 1 den Beweis für alle positiven ganzen Zahlen?"
+  },
+  "description": {
+    "de": "Aus einer gedrehten Kopie der Steintreppe entsteht die Summenformel. Dann zerlegen wir einen vollständigen Induktionsbeweis in Aussage, Anfang, Annahme, Schritt und Schluss. Eine Lücke zeigt, wieso jeder dieser Teile zählt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

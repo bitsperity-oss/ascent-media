@@ -1,7 +1,21 @@
 import { ceramic } from "../material/mosaic.js";
 import { group,polygon } from "./draw.js";
 import { orbit } from "./solid.js";
-import { gnomon } from "../models/figurate.js";
+import { gnomon,staircase } from "../models/figurate.js";
+
+// Draw a full triangle as one rigid group, with its origin at the
+// centre of the eventual (n+1)-by-n rectangle. A half turn around this
+// origin puts every cell of a copy in its complementary position.
+export function stairTiles(ctx,n,{x=380,y=200,unit=47,angle=0,mode="pearl",
+  opacity=1,visible=()=>1}={}){
+  group(ctx,{x,y,angle,opacity},()=>{
+    for(const [i,j] of staircase(n)){
+      const u=(i-(n+1)/2)*unit,v=(j-n/2)*unit;
+      group(ctx,{x:u,y:v,opacity:visible(i,j)},()=>ceramic(ctx,[[0,0],[unit,0],[unit,unit],[0,unit]],
+        {mode:typeof mode==="function"?mode(i,j):mode,shadow:0,seam:1.55}));
+    }
+  });
+}
 
 const colors=["pearl","blue","amber","jade"];
 export function tessera(ctx,c,i,j,{z=0,d=.14,mode="pearl",opacity=1,shadow=true}={}){
