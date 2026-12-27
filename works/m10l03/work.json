@@ -1,0 +1,32 @@
+{
+  "name": "m10l03",
+  "title": {
+    "de": "Drei Deckel auf dem Tisch"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 5.333333333333333,
+  "summary": {
+    "de": "Unter dem dritten Deckel liegt die Messung. Vor dem Öffnen brauchst du zwei begründete Prognosen für die Fläche des Farns."
+  },
+  "description": {
+    "de": "Gehe von 8 und 12 cm² aus. Bestimme den Zuwachs, den Faktor und die beiden Flächen für Tag zwei. Dein Vergleich beginnt, wenn die Vorhersagen feststehen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
