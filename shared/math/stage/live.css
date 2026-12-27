@@ -1,0 +1,15 @@
+.live .content{display:grid;grid-template-columns:minmax(0,3.8fr) minmax(155px,1fr);gap:18px 22px;align-items:center}
+.live canvas{width:100%;height:auto;aspect-ratio:2;border-radius:20px;box-shadow:0 6px 21px #3b472512,0 1px 5px #172a1718}
+.actuators{display:grid;gap:10px}
+.actuators button{border-radius:16px;background:#fffcf2d9;flex-direction:column;align-items:flex-start;gap:4px}
+.actuators strong{font:500 22px/1.1 var(--serif)}
+.actuators span{font-size:16px;line-height:1.28;color:var(--quiet)}
+.live .readings{grid-column:1/-1;font-size:18px;line-height:1.4;font-variant-numeric:tabular-nums}
+@media(max-width:720px){
+ .live .content{display:flex;flex-direction:column;align-items:stretch}
+ .actuators{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .actuators button{padding:10px}
+ .actuators strong{font-size:20px}
+ .actuators span,.live .readings{font-size:16px}
+ .live .controls button{padding-inline:13px}
+}

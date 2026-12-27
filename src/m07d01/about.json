@@ -1,0 +1,32 @@
+{
+  "name": "m07d01",
+  "title": {
+    "de": "Der Wasserteiler"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Stelle drei kleine Wehre ein. Beobachte, wie der Bach sich teilt, welche Beete Wasser bekommen und was beim Zusammenführen bleibt."
+  },
+  "description": {
+    "de": "Jede offene Kerbe erhält denselben Anteil des Modellzuflusses. Verändere die Öffnungen und schalte zwischen drei Beeten und einem gemeinsamen Rücklauf um. Die Breite der Strömungen zeigt die Verteilung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
