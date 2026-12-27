@@ -7,6 +7,7 @@ import { pack,isWorkFile } from "@bitsperity/ascent-work";
 import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window";
 import { load } from "../../vision/mathematik/plan.mjs";
 import { paper } from "./paper.js";
+import { yearInfo } from "./years.js";
 
 const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
 const root=fileURLToPath(new URL("../../works/",import.meta.url));
@@ -48,6 +49,7 @@ export async function player({preview=[],port=0}={}) {
     if(!works.length) continue;
     topics.push({id:topic.id,title:topic.title,grade:topic.id.startsWith("V")?"Brücken":topic.id.slice(0,-1),
       scope:topic.scope,requires:topic.requires,works,
+      year:yearInfo(plan.years.find(g=>g.topics.includes(topic)),topic),
       paper:works.length===topic.works.length?paper(plan,topic):undefined});
   }
   let recent=new Map();

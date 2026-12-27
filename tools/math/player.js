@@ -46,6 +46,18 @@ function sheet(topic) {
   }
   return section;
 }
+function intro(year){
+  const section=label("section","");
+  section.className="intro";
+  const nav=label("nav","");
+  for(const id of year.paths){
+    const ref=topics.find(t=>t.id===id);
+    if(ref)nav.append(button(id+" · "+ref.title,()=>route(id)));
+  }
+  section.append(label("small","Zum Jahresanfang"),label("h2",year.title),label("p",year.intro),
+    label("p",year.entry),fold("Nach dem eigenen Versuch",year.solution),nav);
+  return section;
+}
 function shelf(topic) {
   get("show").hidden=true;
   get("library").hidden=false;
@@ -54,7 +66,9 @@ function shelf(topic) {
   get("topics").replaceChildren(...year.map(t=>button(t.id+" · "+t.title,()=>route(t.id),t===topic)));
   const play=button("Thema starten",()=>route(topic.works[0].id));
   play.className="start";
-  const all=button("Jahresplaylist starten",()=>route("jahr/"+year[0].works[0].id));
+  const count=year.flatMap(t=>t.works).length;
+  const complete=topic.year?.count===count;
+  const all=button(complete?"Jahresplaylist starten":"Jahresplaylist · "+count+" von "+topic.year?.count+" Werken",()=>route("jahr/"+year[0].works[0].id));
   const links=label("nav","");
   links.append(play);
   if(year.length>1&&topic.grade!=="Brücken") links.append(all);
@@ -71,7 +85,12 @@ function shelf(topic) {
     if(t) requires.append(button("Rückgriff auf "+id+" · "+t.title,()=>route(id)));
   }
   get("shelf").replaceChildren(label("h2",topic.title),label("p",topic.scope),links,cards,requires);
+  if(topic.year?.start)get("shelf").prepend(intro(topic.year.start));
   if(topic.paper&&(topic.paper.recall||topic.paper.tasks.length)) get("shelf").append(sheet(topic));
+  if(topic.year?.end&&complete){
+    const {proof,zoom}=topic.year.end;
+    get("shelf").append(label("h3","Dein Jahresbeweis"),label("p",proof),fold("Blick auf das ganze Jahr",zoom));
+  }
 }
 
 async function render() {

@@ -1,6 +1,7 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.1/9-10":"Vorgriff auf die reellen Zahlen. Nimm an, √2 = p/q mit teilerfremden positiven ganzen Zahlen. Dann p² = 2q². Das Quadrat einer ungeraden Zahl ist ungerade, also ist p gerade. Setze p = 2k ein. Es folgt 4k² = 2q² und damit q² = 2k². Auch q ist gerade. Der gemeinsame Teiler 2 widerspricht der vollständig gekürzten Darstellung. Daher ist √2 keine rationale Zahl.",
   "2.4/7-8":"Die sichtbaren Höhen betragen 2 und 4 Einheiten und lassen die zweite Menge doppelt so groß erscheinen. Der Unterschied beträgt nur 2 mm. Gegenüber 48 mm sind 50 mm rund 4,17 % mehr. Zeichne die Säulen noch einmal von null an.",
   "2.6/6-7":"Beide mittleren Werte sind 4. Die erste Stichprobe ergibt insgesamt 12, die zweite 15. Die Beobachtung zum Median stimmt. Für die gesamte Menge fehlen darin aber die Größen der beiden äußeren Werte. Bei gleicher Stichprobengröße hilft der Mittelwert, hier 4 bzw. 5.",
   "3.1.5/1":"Lege mehrere gleich große quadratische Flächen von je 1 m² an vorab gewählten Stellen fest. Definiere die Behandlung von Randpflanzen. Bei einer beispielhaften Urliste 2, 4, 2, 3, 2 stehen bei der 2 drei Striche und bei 3 und 4 je einer. Zusammen fünf Beobachtungen und 13 Pflanzen, also 2,6 Pflanzen je Quadratmeter in der Stichprobe.",

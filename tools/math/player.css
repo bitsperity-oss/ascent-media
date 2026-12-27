@@ -35,7 +35,13 @@ small{font-size:14px;color:#625442;margin-bottom:6px}
 .paper details p{margin:2px 0 14px;max-width:65ch}
 .paper button,.recall{background:#e2ecdf}
 .recall{padding:24px;border-radius:20px;break-inside:avoid}
+.intro{background:#e2ecdf;padding:24px;border-radius:20px;margin-bottom:32px}
+.intro small{padding:0 0 8px;letter-spacing:.075em;text-transform:uppercase}
+.intro h2{font-size:clamp(28px,3vw,38px)}
+.intro summary{cursor:pointer;color:#175d4d}
+.intro button{background:#fffcf2;margin-top:12px}
 @media print{
+  .intro,#shelf>details{display:none!important}
   #grades,aside,nav,article,.paper button,.paper details,h1{display:none!important}
   main,.columns{display:block;width:100%;padding:0}
   html,body{font-size:11pt;background:white;color:black}
