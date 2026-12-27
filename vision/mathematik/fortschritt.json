@@ -133,7 +133,8 @@
     "review-8A": "tools/math/playlist-tour.js 8A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Rekursion und Term, Sparrate im tatsächlich rechnenden Tabellenblatt, Zinseszins, Tilgung, BW-Blatt und späterer Rückgriff auf den konstanten Futtervorrat.",
     "m08b01": "src/m08b01/main.js · Gleich breite und lange Randstücke, offene Ecke und letzte Platte in Draufsicht. Anschlüsse in beiden Bewegungsarten visuell geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08b02": "src/m08b02/main.js · 6+2 räumlich getrennt in vier Flächen, 24 m² als beide Randstücke sichtbar, dann Distributivgesetz mit b=−1 geprüft. Starrheit und Überdeckung auch im reduzierten Modus getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m08b03": "src/m08b03/tour.js · Berührung und Tastatur an der maßstäblichen Ecke, 144−48+4 und 1−1−1+1 geprüft. (−b)·(−b) als b² erkannt. Acht Ascent-Ansichten, strict bestanden."
+    "m08b03": "src/m08b03/tour.js · Berührung und Tastatur an der maßstäblichen Ecke, 144−48+4 und 1−1−1+1 geprüft. (−b)·(−b) als b² erkannt. Acht Ascent-Ansichten, strict bestanden.",
+    "m08b04": "src/m08b04/main.js · Beide Platten bis zum Rechteck (a−b)·(a+b) begleitet, 55 Kästchen gegenüber 25. Negative Differenz −16 über das Ausmultiplizieren erklärt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
