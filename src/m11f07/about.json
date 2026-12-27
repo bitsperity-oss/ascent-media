@@ -1,0 +1,33 @@
+{
+  "name": "m11f07",
+  "title": {
+    "de": "Ein Flug auf derselben Linie"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 5.083333333333333,
+  "summary": {
+    "de": "13 Meter bis zur Blüte, dann noch ein Stück. Finde den Ort, den die Biene ohne Kurswechsel erreicht."
+  },
+  "description": {
+    "de": "Nutze die Länge des Flugvektors als Maßstab, verlängere die Bahn in derselben Richtung und unterscheide drei gleich lange Anschlüsse. Die neue Position lässt sich vom Start und vom Zwischenziel aus berechnen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -2,6 +2,9 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.4.1/1":"Aus 0·a + b = 1 folgt b = 1. Vom Ziel bleibt (4 | 2 | 0), also zweimal u. Damit a = 2. Zeichne vom Ursprung zwei Pfeile u bis (4 | 2 | 0), dann v bis (5 | 4 | 1). Die zweite Koordinate prüft 2·1 + 1·2 = 4. In anderer Reihenfolge ändert sich nur der Zwischenort.",
+  "3.4.3/1-3":"Wähle die y-Achse nach rechts, z nach oben, x verkürzt nach links unten. Gehe vom Ursprung einmal in x-, zweimal in y- und einmal in z-Richtung. Das ist der Ort A. Das zweite Tripel gibt Änderungen an. Ab A vier Einheiten in x- und zwei in z-Richtung führen nach B(5 | 2 | 3). M = A + (B − A)/2 = (3 | 2 | 2). Der Schatten von M auf dem Boden ist (3 | 2 | 0), die beiden anderen sind (3 | 0 | 2) und (0 | 2 | 2).",
+  "3.4.3/4-5":"B − A = (2 | 2 | 4). Die Gerade hat die Form X(t) = (0 | 1 | 2) + t·(2 | 2 | 4) mit reellem t. Für die Strecke genügt 0 ≤ t ≤ 1. Der Vektor (−1 | −1 | −2) ist das −1/2-Fache des Richtungsvektors. Er ist kollinear und entgegengesetzt gerichtet. Als Verschiebung von A aus führt er zu einem Punkt der Geraden außerhalb der Strecke.",
   "3.4.4/1-2":"Auf I ist f streng wachsend, wenn für alle a, b aus I mit a < b auch f(a) < f(b) gilt. Bei x³ − 3x hat f′(x) = 3(x − 1)(x + 1) die Vorzeichen +, −, +. Innen liegen der lokale Hochpunkt (−1 | 2) und der lokale Tiefpunkt (1 | −2). Beim Vergleich aller Werte auf [−3, 3] liegen das globale Minimum bei (−3 | −18) und das globale Maximum bei (3 | 18). Die Randpunkte sind hier einseitig ebenfalls lokal extrem.",
   "3.4.4/11-12":"Auf einem offenen Intervall sichert f′ > 0 strenges Wachstum. Für a < b ist b³ − a³ = (b − a)·((a + b/2)² + 3b²/4) > 0, denn a und b können nicht beide null sein. Trotzdem hat x³ bei null die Steigung null. Für f(x) = x³ − 3x erhält man f′(x) = 3(x − 1)(x + 1). Die Funktion wächst streng bis −1, fällt streng von −1 bis 1 und wächst danach streng. Lokaler Hochpunkt (−1 | 2), lokaler Tiefpunkt (1 | −2), auf ℝ keine globalen Extrema. f″(x) = 6x wechselt bei null von negativ nach positiv. Die Krümmung wechselt von rechts nach links. Wendepunkt (0 | 0), Wendetangente y = −3x.",
   "3.5.4/12":"Wähle die beiden gleichen Tiefen x und die dritte Zaunseite 24 − 2x in Metern. Mit den Grenzfällen gilt 0 ≤ x ≤ 12. Für A(x) = 24x − 2x² ist A′(x) = 24 − 4x. Die Steigung wechselt bei 6 von positiv nach negativ. Beide Randwerte sind null. Breite 12 m und Tiefe 6 m ergeben das globale Maximum von 72 m². Die Mauer muss mindestens 12 m nutzbare Länge bieten.",
@@ -197,7 +200,7 @@ const taughtIn={
   "2.6/4-5":"8C","2.7/5":"7E","3.2.1/22-23":"8D",
   "3.2.3/8":"8G","3.2.3/14-15":"8H","3.2.4/6-7":"8D",
   "3.3.1/13-14":"10B","3.3.1/15":"10D","3.3.1/16-17":"10B",
-  "3.4.1/2-3":"11D","3.4.2/1-2":"11F","3.4.4/3-5":"11C",
+  "3.4.1/2-3":"11D","3.4.2/1-2":"11F","3.4.3/4-5":"11G","3.4.4/3-5":"11C",
   "3.4.4/6-8":"11C","3.4.4/13-14":"11D","3.4.5/1":"11H","3.4.5/2-3":"11H",
   "3.6.1/5-6":"12F","3.6.2/1-3":"12I","3.6.2/4-5":"12I","3.6.4/1-3":"12E",
   "3.6.5/1-2":"12K","3.5.1/5-7":"12F","3.5.2/3":"12I","3.5.2/5":"12I",
