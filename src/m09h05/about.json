@@ -1,0 +1,32 @@
+{
+  "name": "m09h05",
+  "title": {
+    "de": "Der Rückweg fehlt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Radical Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Die Spur auf dem Wasser verdoppelt sich. Was hat ein Spiegelbild mit der falschen Lösung einer Wurzelgleichung zu tun?"
+  },
+  "description": {
+    "de": "Die Wurzelkurve trifft die Gerade genau einmal. Beim Quadrieren erscheint ein zweiter Kandidat. Folge beiden zum Ursprung der Gleichung zurück und entscheide, unter welcher Bedingung auch das Quadrieren umkehrbar ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
