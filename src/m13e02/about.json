@@ -1,0 +1,33 @@
+{
+  "name": "m13e02",
+  "title": {
+    "de": "Ein Punkt, drei Gewichte"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Zwei Formeln treffen denselben Punkt auf Birkenrinde. Erst wenn das Dreieck wandert, verrät eine Formel ihren Fehler."
+  },
+  "description": {
+    "de": "Eine Verschiebung trennt zwei zunächst identische Markierungen. Entwickle daran das Kriterium für affine Kombinationen und deute positive, verschwindende und negative Gewichte an einer Strecke und im Dreieck."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
