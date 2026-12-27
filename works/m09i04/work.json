@@ -1,0 +1,32 @@
+{
+  "name": "m09i04",
+  "title": {
+    "de": "Zwei Reihen passen zusammen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Finite Sums and Series"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Wie viel ist 3 + 5 + … + 21? Schreibe die Summe mit Σ und lege sie rückwärts darunter. Was beweisen die Paare für beliebige Längen?"
+  },
+  "description": {
+    "de": "Vom ersten Summenzeichen zum allgemeinen Beweis der arithmetischen Summenformel. Prüfe, wie oft das mittlere Glied bei einer ungeraden Anzahl tatsächlich vorkommt. Begründe den Weg mit eigenen Worten oder ordne die Argumente."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

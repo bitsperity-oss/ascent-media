@@ -300,7 +300,8 @@
     "review-9H": "tools/math/playlist-tour.js 9H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Pol und Lücke, Potenz- und Wurzelgleichungen bis zum Transfer. Vier Kontrollaufgaben mit Lösungswegen.",
     "m09i01": "src/m09i01/main.js · Gleicher Start, gemeinsamer Maßstab und diskrete Jahresschritte. Rekursion, geschlossene Glieder und Summen für beide Indexursprünge und Sonderfälle getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m09i02": "src/m09i02/main.js · Zwei Bestände aus gemeinsamem Anfang, fünf Glieder und vier Übergänge bis zur expliziten Folge geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09i03": "src/m09i03/tour.js · Alle zehn Einträge, Tabellendaten als Punkte, Fehler je Zelle, Bearbeitung nach Erfolg und die direkte Probe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09i03": "src/m09i03/tour.js · Alle zehn Einträge, Tabellendaten als Punkte, Fehler je Zelle, Bearbeitung nach Erfolg und die direkte Probe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09i04": "src/m09i04/tour.js · Obere Summengrenze, variable Summanden, zehn Spalten, beide Beweisformen und ungerade Länge geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
