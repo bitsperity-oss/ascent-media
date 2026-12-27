@@ -460,7 +460,8 @@
     "m11d02": "src/m11d02/main.js · Gleichgerichtete und gegenläufige Änderungen, beide Regeln und synchroner Steigungsgraph. Acht Ascent-Ansichten, strict bestanden.",
     "m11d03": "src/m11d03/tour.js · Teleskopieren der Potenzdifferenz, Indizes aller n Glieder, n = 1 und Ursprung gesondert behandelt. Acht Ascent-Ansichten, strict bestanden.",
     "m11d04": "src/m11d04/main.js · Bogenmaß aus Fläche, beide Seiten des Sinusquotienten, Halbwinkelschranke und beide Additionstheoreme. Acht Ascent-Ansichten, strict bestanden.",
-    "m11d05": "src/m11d05/tour.js · Vier periodische Griffe, erste Skizze übernommen und Änderung getestet, verschiedene Konstanten sowie gebrochene Höhe am Messpunkt. Acht Ascent-Ansichten, strict bestanden."
+    "m11d05": "src/m11d05/tour.js · Vier periodische Griffe, erste Skizze übernommen und Änderung getestet, verschiedene Konstanten sowie gebrochene Höhe am Messpunkt. Acht Ascent-Ansichten, strict bestanden.",
+    "m11d06": "src/m11d06/tour.js · Freie Funktions- und π-Terme, vier exakte Tabellenwerte, Einheitskreisidentität und getrennte Tangenten. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
