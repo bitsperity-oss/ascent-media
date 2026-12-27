@@ -1,0 +1,32 @@
+{
+  "name": "m10e07",
+  "title": {
+    "de": "Doppeltes Bild"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Inverse Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Zeige mit einer waagerechten Geraden, warum Quadrieren auf allen reellen Zahlen keinen eindeutigen Rückweg hat."
+  },
+  "description": {
+    "de": "Trage die Testhöhe ein und gib alle zugehörigen Eingaben an. Wähle eine passende Einschränkung für die Quadratwurzel. Prüfe anschließend die Rückrichtung einer verschobenen Betragsfunktion auf einer anderen Hälfte."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

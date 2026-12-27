@@ -373,7 +373,8 @@
     "m10e03": "src/m10e03/tour.js · Alle drei Diagnosen mit falschen und richtigen Werten geprüft. Bei der Kürzung bleibt x = 1 ausgeschlossen. Annäherung beidseitig bis zum Abstand 0,001. Acht Ascent-Ansichten, strict bestanden.",
     "m10e04": "src/m10e04/main.js · Horizontale und vertikale Testlinie mit allen Treffern auf gleich skalierten Achsen. Strenge Monotonie und beide Verkettungen mit Gegenprobe für negative Zahlen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10e05": "src/m10e05/tour.js · Alle drei Graphen mit Zielkoordinaten, Wurzelrand und Variablenwechsel durchgerechnet. Direkter Mausklick, Touch, Bruch- und Tastatureingabe getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m10e06": "src/m10e06/tour.js · Liniengriffe per Touch, Klick und Tastatur getestet. Vertauschte Asymptoten werden erkannt. Symmetrieprobe für das eingegebene Paar und beliebiges d > 0. Acht Ascent-Ansichten, strict bestanden."
+    "m10e06": "src/m10e06/tour.js · Liniengriffe per Touch, Klick und Tastatur getestet. Vertauschte Asymptoten werden erkannt. Symmetrieprobe für das eingegebene Paar und beliebiges d > 0. Acht Ascent-Ansichten, strict bestanden.",
+    "m10e07": "src/m10e07/tour.js · Testhöhe, beide Urbilder und zulässiger Ast geprüft. Neue Probe zum linken Betragsast mit getrenntem Nachweis nach Hilfe und bei eigenständiger Lösung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
