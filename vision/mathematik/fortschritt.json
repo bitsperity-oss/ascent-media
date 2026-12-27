@@ -312,7 +312,9 @@
     "m09j03": "src/m09j03/tour.js · Beide zulässigen Anordnungen durch Tausch und Tastatur, Teilbaum, 4! und Blockfolge geprüft. Abzähltests für geordnete und ungeordnete Auswahlen. Acht Ascent-Ansichten, strict bestanden.",
     "m09j04": "src/m09j04/main.js · Sechs Permutationen jeder Gruppe, vollständig erzeugte Liste, Ergänzungsgruppe und Binomialkoeffizient geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09j05": "src/m09j05/tour.js · Auswahl aller drei Schnitt- und vierzehn Vereinigungsblätter geprüft. Flächen der Kreise und der Linse numerisch getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m09j06": "src/m09j06/tour.js · Sechs Personen, Spiegelpaare, 15 Teams und neue Probe mit getrennten Aufgaben verifiziert. Acht Ascent-Ansichten, strict bestanden."
+    "m09j06": "src/m09j06/tour.js · Sechs Personen, Spiegelpaare, 15 Teams und neue Probe mit getrennten Aufgaben verifiziert. Acht Ascent-Ansichten, strict bestanden.",
+    "m09j07": "src/m09j07/tour.js · Eigene Gruppe, zurückgesetzte Rolle beim Teamwechsel, zwei Zählwege zu 105 und zweite Aufgabe mit 210 Besetzungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9J": "tools/math/playlist-tour.js 9J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Kieselspiel zur Fakultät und Kombination. Zwei eigene Kontrollaufgaben und Ausblick auf Bernoulli mit Lösungen."
   },
   "resume": null
 }

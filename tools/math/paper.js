@@ -2,6 +2,7 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.4.5/2-3":"Wähle die vier Plätze der Keimlinge aus sechs. Das geht auf (6 · 5)/(2 · 1) = 15 Arten, weil auch die beiden übrigen Plätze die Auswahl festlegen. Jede feste Anordnung hat wegen der Unabhängigkeit die Chance 0,7⁴ · 0,3². Die 15 Fälle schließen einander aus. Ihre Summe ist 15 · 0,7⁴ · 0,3² = 0,324135, also rund 32,41 %.",
   "3.3.1/7":"Zuerst x ≠ 2. Dann 6 = (x − 1)(x − 2), also (x + 1)(x − 4) = 0. Bei −1 haben beide Seiten den Wert −2, bei 4 den Wert 3. In der zweiten Gleichung ist nur 0 ausgeschlossen. Aus 8 = 2x² folgen −2 und 2. Beide Nenner werden 4.",
   "3.3.1/11":"Definiert für x ≥ −6, eine Lösung braucht zusätzlich x ≥ 0. Quadrieren ergibt x² − x − 6 = (x − 3)(x + 2) = 0. Für 3 gilt √9 = 3. Für −2 gilt √4 = 2 ≠ −2. Die Scheinlösung entsteht, weil Gegenzahlen dasselbe Quadrat haben.",
   "3.3.1/12":"In dieser Reihenfolge sind die Mengen {−2; 2}, {−2} und ∅. Gerade positive Exponenten führen auch bei negativen Eingaben zu nichtnegativen Werten. Bei der dritten Potenz bleibt das Vorzeichen erhalten. (−2)³ = −8.",

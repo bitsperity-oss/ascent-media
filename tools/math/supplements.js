@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "9J":[
+    ["Zwischen zwei Hütten führen vier Wege. Für den Rückweg darf derselbe Weg nicht benutzt werden. Wie viele Ausflüge gibt es, wenn Hin- und Rückweg unterschieden werden? Wie viele Paare von Wegen sind das ohne Richtung?",
+     "Hin gibt es vier Möglichkeiten, zurück nur drei. Das liefert 4 · 3 = 12 Ausflüge. Jedes ungeordnete Paar wird zweimal gezählt, also bleiben sechs Paare.",["7K","8I"]],
+    ["Von 24 Blättern sind 13 grün, 10 länglich, 4 beides. Gib die Größen der vier disjunkten Teilmengen und die Wahrscheinlichkeit für mindestens eines der beiden Merkmale bei gleich wahrscheinlicher Wahl an.",
+     "Nur grün sind 9, nur länglich 6 und beides 4. Das sind 19 verschiedene Blätter. Fünf haben keines der Merkmale. Die Wahrscheinlichkeit der Vereinigung ist 19/24.",["7K"]]
+  ],
   "9I":[
     ["Ein Stamm hat heute 16 mm Radius. Modell A addiert 4 mm pro Jahr, Modell B nimmt jährlich um ein Viertel des bisherigen Radius zu. Nach welchem vollen Jahr trennen sich die Modelle erstmals? Wie groß ist dann der Abstand?",
      "Die Folge startet bei n = 0. Beide liefern nach einem Jahr 20 mm. Für n = 2 ergeben 16 + 4n und 16 · (5/4)ⁿ die Radien 24 bzw. 25 mm. Ein Millimeter Unterschied genügt nur dann zur Unterscheidung, wenn die Messung genau genug ist.",["8A","9C"]],

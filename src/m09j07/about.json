@@ -1,0 +1,32 @@
+{
+  "name": "m09j07",
+  "title": {
+    "de": "Ein Platz am Fernglas"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Sieben Personen, drei Plätze und ein Fernglas. Zähle alle Besetzungen auf zwei verschiedenen Wegen. Was ändert sich mit einer zweiten Rolle?"
+  },
+  "description": {
+    "de": "Stelle eine eigene Gruppe zusammen und vergib das Fernglas. Zähle dann alle möglichen Gruppen mit dieser einen Sonderrolle. Beginne einmal beim Team und einmal beim Fernglas. Begründe, welche Vertauschung wirklich eine neue Besetzung ergibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
