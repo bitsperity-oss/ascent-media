@@ -1,0 +1,32 @@
+{
+  "name": "m07l01",
+  "title": {
+    "de": "Der erste volle Regen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.3666666666666667,
+  "summary": {
+    "de": "Ein Gewächshaus, eine offene Schale und ein Schauer. Warum liegen die Wasserspuren am Abend so weit auseinander?"
+  },
+  "description": {
+    "de": "Vom ersten Tropfen bis zur Kerbe im Holz. Verfolge zwei Wege durch denselben Regen und entscheide, welche Flächen du vergleichen musst, bevor du den Pegeln vertraust."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
