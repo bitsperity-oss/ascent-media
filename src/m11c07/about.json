@@ -1,0 +1,32 @@
+{
+  "name": "m11c07",
+  "title": {
+    "de": "Wie weit trägt die Gerade?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximation"
+  ],
+  "tags": [
+    "msc2020-97n50"
+  ],
+  "minutes": 6.083333333333333,
+  "summary": {
+    "de": "Eine Gerade soll die Seitenlängen zweier quadratischer Mosaike liefern. Reicht die Näherung bei 4,1 und 9 m² für einen Zuschnitt auf einen Millimeter?"
+  },
+  "description": {
+    "de": "Stelle die Tangente der Wurzelfunktion bei vier auf. Schätze zwei Seitenlängen, berechne die absoluten Fehler und begründe mit einem Quadrat, weshalb die Näherung überschätzt. Zum Schluss entscheidest du anhand einer Fertigungstoleranz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

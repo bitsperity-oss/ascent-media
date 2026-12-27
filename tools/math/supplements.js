@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "11C":[
+    ["Ein Modell gibt als Ort nach t Sekunden s(t) = 3t² − 2t Meter an. Ermittle mithilfe des Differenzenquotienten die momentane Geschwindigkeit nach zwei Sekunden. Schätze s(2,1) linear und vergleiche mit dem exakten Modellwert.",
+     "s(2) = 8. Der Quotient ist (10h + 3h²)/h = 10 + 3h für h ≠ 0. Sein Grenzwert ist 10 m/s. Die Tangente liefert 8 + 10 · 0,1 = 9 m. Im Modell ergeben sich 9,03 m. Die Näherung unterschätzt den Ort um 3 cm.",["10K","11B"]],
+    ["Bestimme für f(x) = √x bei 9 die Steigung aus dem Differenzenquotienten. Gib Tangente, Normale und Steigungswinkel der Tangente an. Schätze damit √9,6.",
+     "Mit der Summe √(9 + h) + 3 erweitern. Für h ≠ 0 bleibt der Quotient 1/(√(9 + h) + 3). Der Grenzwert ist 1/6. Tangente y = 3 + (x − 9)/6, Normale y = 3 − 6(x − 9). Der Steigungswinkel ist arctan(1/6) ≈ 9,46°. Die lineare Näherung ergibt 3 + 0,6/6 = 3,1.",["8F","9B","10K"]]
+  ],
   "11B":[
     ["Am Steg verläuft ein Profil links von x = 3 nach h(x) = x² − 5 und ab x = 3 nach h(x) = ax − 2. Bestimme a für einen stetigen Anschluss. Kann man bei a = 1 nur durch Versetzen des einzelnen Punkts bei 3 Stetigkeit herstellen?",
      "Die linke Grenzhöhe ist 9 − 5 = 4, rechts ergibt sich 3a − 2. Aus 3a − 2 = 4 folgt a = 2. Die rechte Regel liefert dann auch h(3) = 4. Für a = 1 strebt die Höhe von rechts gegen 1. Kein einziger Funktionswert kann gleichzeitig 1 und 4 sein.",["8C","9D"]],
