@@ -696,7 +696,8 @@
     "review-13G": "tools/math/playlist-tour.js 13G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Fehlerarten, Güte, diskrete Nachbargrenzen, p-Werte und Zeitpunkte der Testwahl. Begleitblatt mit Lösungen und methodischen Verweisen.",
     "m13h01": "src/m13h01/tour.js · Exakte Perioden, Vierteldrehungen und offene Spiralen, Startpunkt per Touch, Einzelschritt, Pause, Maßstab, drei abrufbare Spuren und Raster geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13h02": "src/m13h02/main.js · Zahlbereichswechsel, Paritätsargument, Paarprodukt, Einbettung, Kehrwert und genau zwei Wurzeln geprüft. Bewegte Produkte stimmen mit den exakten Potenzen überein. Acht Ascent-Ansichten, strict bestanden.",
-    "m13h03": "src/m13h03/tour.js · Drei unterschiedliche Fehlkonstruktionen, Verschieben per Tastatur, Maus und Touch sowie der Nachweis über ein rechtwinklig-gleichschenkliges Dreieck und den exakten Wurzelfaktor geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13h03": "src/m13h03/tour.js · Drei unterschiedliche Fehlkonstruktionen, Verschieben per Tastatur, Maus und Touch sowie der Nachweis über ein rechtwinklig-gleichschenkliges Dreieck und den exakten Wurzelfaktor geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13h04": "src/m13h04/main.js · Drehzeiger über 360°, Ansichten des Gitters vor und nach der Abbildung, vier Potenzen und Faktor null geprüft. Winkel, Orientierung und Länge unabhängig getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m13h04",
+  "title": {
+    "de": "Winkel wandern mit"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Complex Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 4.216666666666667,
+  "summary": {
+    "de": "Was bewegt sich, wenn man mit einer komplexen Zahl multipliziert? Drehe ein ganzes Koordinatennetz und verfolge die Spitzen seiner Pfeile."
+  },
+  "description": {
+    "de": "Ein Kreismesser übersetzt die Schritte am Bach in Winkel. Aus den Bildern von 1 und i folgen die Drehstreckung, das Produkt in Polarform und die Regel für ganzzahlige Potenzen. Auch ganze Umläufe und der Sonderfall null kommen vor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
