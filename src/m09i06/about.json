@@ -1,0 +1,32 @@
+{
+  "name": "m09i06",
+  "title": {
+    "de": "Körbe voller Nüsse"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Finite Sums and Series"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Eine Ernte halbiert sich von Saison zu Saison. Baue die passende Summe auf und überprüfe, wie viel in vier Jahren zusammenkommt."
+  },
+  "description": {
+    "de": "Die Folge beginnt mit 40 kg. Vergleiche die letzte Ernte mit dem gesamten Vorrat. Baue die Summenschreibweise aus Anfangswert, Faktor und Grenze auf. Ein Korbmodell und eine direkte Formel prüfen das Ergebnis unabhängig voneinander."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
