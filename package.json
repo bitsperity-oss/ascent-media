@@ -11,7 +11,7 @@
   "scripts": {
     "build": "node tools/build.js",
     "ci": "npm run build && npm run check && npm run test:dialogue && npm run test:examples && npm run test:sync",
-    "check": "ascent-work --strict works/*",
+    "check": "node tools/check.js works/*",
     "show": "ascent-work --show",
     "look": "node tools/look.js",
     "preview": "node tools/preview.js",
