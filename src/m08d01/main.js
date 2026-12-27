@@ -8,7 +8,7 @@ import { line,group,label,box } from "../../shared/math/view/draw.js";
 import { decimal } from "../../shared/math/view/plot.js";
 
 const sky=landscape(),water=mirrorWater({bank:246});
-const clock=track([0,0],[6,0],[13,1,linear],[17,1],[24,2,linear],[27,2],[34,3,linear],[42,3],[49,4,linear],[52,4],[56,3]);
+const clock=track([0,0],[6,0],[13,1,linear],[18,1],[25,2,linear],[29,2],[34,3,linear],[42,3],[49,4,linear],[52,4],[56,3]);
 const ticks=Array.from({length:11},(_,i)=>[i*19,i]);
 function light({ctx,m}){
   const u=Math.round(100*m.at(clock))/100,moment=m.reduced?0:m.t;
@@ -41,7 +41,7 @@ function light({ctx,m}){
 sequence([{paper:"night",paint:light,lines:[
   [0,"Am Bach leuchten zwei Marken. Links beginnt das Licht bei einem Zentimeter, rechts bei vier."],
   [6,"Eine Minute verstreicht. Links steigt das Licht um zwei Zentimeter, rechts um einen."],
-  [14,"Rechts liegt noch vorn. Wie viele Zentimeter trennen die Lichter jetzt?","3 cm < 5 cm"],
+  [14,"Wie viele Zentimeter liegt die rechte Marke jetzt höher?","3 cm < 5 cm"],
   [18,"In der zweiten Minute wächst die linke Spur wieder doppelt so schnell."],
   [25,"Es fehlt noch ein Zentimeter. Wohin wandern die zwei Marken in der nächsten Minute?"],
   [34,"Da. Die Linie ist durchgehend. Auch unten im Wasser.","3 min  ·  7 cm"],
