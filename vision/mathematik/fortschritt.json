@@ -613,7 +613,8 @@
     "m12j02": "src/m12j02/main.js · Dieselben Schalen wiedererkannt, diskrete Werte, 25/100 neben 6/10, Nichtmonotonie der Annäherung, Skalierung der Varianz sowie beide Versuchsreihen zu 500 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12j03": "src/m12j03/tour.js · Beide Stichprobenumfänge, Teiler 500, gerichtete Rundungen, Rechenfeld und Erhalt von Zähler und Beleg nach Rückkehr getestet. Auch Grüne Inseln erneut in acht Ansichten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12j04": "src/m12j04/tour.js · Schatten erst nach begründeter Prognose aufgedeckt. 50 von 100 statt ungegewichteter 65 Prozent und Auswahl von vier plus sechzehn zufälligen Plätzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12j05": "src/m12j05/main.js · Gleiche Nachbarn links zuerst, Zielüberschreitung 119/128 und 91 von 100 im simulierten Kontrolllauf geprüft. Tests für Randfälle, Gleichheit am Ziel und maximale nächste Masse. Acht Ascent-Ansichten, strict bestanden."
+    "m12j05": "src/m12j05/main.js · Gleiche Nachbarn links zuerst, Zielüberschreitung 119/128 und 91 von 100 im simulierten Kontrolllauf geprüft. Tests für Randfälle, Gleichheit am Ziel und maximale nächste Masse. Acht Ascent-Ansichten, strict bestanden.",
+    "m12j06": "src/m12j06/tour.js · Vergleich 80 von 100 bei p = 0,8 und 0,75 mit je 200 Schalen, neue Probe 20 von 50. Enge Stapel in 12J01–03 nach Markierungsanpassung im Player erneut geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

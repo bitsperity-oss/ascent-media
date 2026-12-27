@@ -36,7 +36,7 @@ export function shareStacks(ctx,p,data,{view=[60,64,640,261],maxStack=Math.max(.
       if(r<3.6){
         const width=Math.min(13,Math.max(2,dx*.64));
         box(ctx,u-width/2,v-step/2,width,step*.94,c,.1);
-        if(active)line(ctx,[[u-width/2-4,v],[u+width/2+4,v]],accent,Math.max(2.5,step*.85));
+        if(active&&dx>width+12)line(ctx,[[u-width/2-4,v],[u+width/2+4,v]],accent,Math.max(2.5,step*.85));
       }else{
         dot(ctx,u,v,r,c);
         if(active)dot(ctx,u,v,r*.51,p.paper);

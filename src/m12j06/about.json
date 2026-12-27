@@ -1,0 +1,32 @@
+{
+  "name": "m12j06",
+  "title": {
+    "de": "Achtzig von hundert"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Statistical Inference"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.15,
+  "summary": {
+    "de": "Eine Schale liefert einen Anteil. Ist die Keimchance damit bekannt? Schätze und prüfe dein Urteil an einer zweiten Stichprobe."
+  },
+  "description": {
+    "de": "Zwei getrennte Proben zur Punktschätzung. Nach der Entscheidung zeigen wiederholte simulierte Aussaaten, wie dieselbe Zahl von Keimlingen unter verschiedenen Modellannahmen vorkommen kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
