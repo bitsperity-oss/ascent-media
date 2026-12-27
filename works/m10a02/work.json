@@ -1,0 +1,32 @@
+{
+  "name": "m10a02",
+  "title": {
+    "de": "Der letzte freie Fleck"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1.3,
+  "summary": {
+    "de": "Sechs Abende am Waldteich, jeden Abend ein Bild. Am letzten Abend ist die Wasserfläche grün. Wann war noch die Hälfte frei?"
+  },
+  "description": {
+    "de": "Die Bedeckung verdoppelt sich im Modell von Abend zu Abend. Lies das Muster vorwärts und rückwärts. Hilfslinien teilen auch den unregelmäßigen Teich in zwei gleich große Flächen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
