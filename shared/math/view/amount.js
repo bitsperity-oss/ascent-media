@@ -24,9 +24,9 @@ export function strip(ctx,p,{x=77,y,unit=600,wholes=1,parts=1,amount=0,height=62
   return pos;
 }
 
-// Straight vessel in elevation. Volume in litres, with a fixed base area.
+// Straight vessel in elevation. The quantity and scale share one unit (default litres).
 export function beaker(ctx,p,{x,y,w=125,unit=190,capacity=1.5,volume=0,parts=4,
-  scale=true,markers=[0,1],refine=parts,reveal=0,fill="#237f87",size=26,tickRight=false}){
+  scale=true,markers=[0,1],refine=parts,reveal=0,fill="#237f87",size=26,tickRight=false,unitText="l"}){
   if(!(unit>0&&capacity>0&&w>0))throw Error("Gefäß ohne Innenraum");
   const level=n=>y-unit*n;
   const h=unit*capacity,top=y-h;
@@ -49,7 +49,7 @@ export function beaker(ctx,p,{x,y,w=125,unit=190,capacity=1.5,volume=0,parts=4,
     }
     for(const n of markers){
       if(n>capacity)continue;
-      label(ctx,String(n).replace(".",",")+" l",u-d*13,level(n),{color:p.ink,size,align:d>0?"right":"left"});
+      label(ctx,String(n).replace(".",",")+" "+unitText,u-d*13,level(n),{color:p.ink,size,align:d>0?"right":"left"});
     }
   }
   return level;

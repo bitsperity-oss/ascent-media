@@ -22,3 +22,10 @@ test("subdividing a straight scale leaves its litre and fifth quarter at fixed l
     assert.equal(y(5/4),90.5);
   }
 });
+test("height graduations remain distinct from readings in litres",()=>{
+  for(const [opts,suffix] of [[{},"l"],[{unitText:"mm",tickRight:true},"mm"]]){
+    const marks=[];
+    beaker({...canvas,fillText:t=>marks.push(t)},p,{x:203,y:313,unit:25,markers:[0,6],capacity:8,...opts});
+    assert.deepEqual(marks,["0 "+suffix,"6 "+suffix]);
+  }
+});
