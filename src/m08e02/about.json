@@ -1,0 +1,32 @@
+{
+  "name": "m08e02",
+  "title": {
+    "de": "Die Kurve neben der Achse"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Reciprocal Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Was verbindet 24 Liter, eine Tabelle und die beiden Äste einer Hyperbel? Verfolge den Übergang von Hähnen zu reellen Zahlen."
+  },
+  "description": {
+    "de": "Im neuen Versuch liefert jeder Hahn einen Liter pro Minute. Entdecke die feste Produktzahl, unterscheide die Messpunkte vom stetigen Modell und untersuche am Graphen von 24/x, was an beiden Achsen geschieht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
