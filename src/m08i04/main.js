@@ -57,7 +57,7 @@ sequence([
  {paint:treeView,paper:"linen",lines:[
    [23,"Der Baum erfasst alle Möglichkeiten. Jeder der vier Steine kann gleich wahrscheinlich gezogen werden."],
    [30,"Beim ersten Griff haben wir drei Viertel für hell und ein Viertel für dunkel."],
-   [37,"An beiden Verzweigungen stehen dieselben Wahrscheinlichkeiten. Bei erneutem zufälligem Mischen sind die beiden Griffe unabhängig."],
+   [37,"Nach Zurücklegen und neuem Mischen gelten dieselben Chancen. Die Griffe sind unabhängig."],
    [43,"Nimm zuerst den Weg Hell, dann Hell. Nach dem ersten hellen Stein brauchst du noch einmal einen hellen."],
    [49,"Entlang eines Pfades multiplizieren wir. Drei Viertel von drei Vierteln sind neun Sechzehntel."],
    [57,"Zur gleichen Farbe führt noch ein zweiter Weg. Auch zwei dunkle Griffe erfüllen die Bedingung."],
@@ -65,8 +65,8 @@ sequence([
    [70,"Zweimal hell und zweimal dunkel schließen sich aus. Beim selben Versuch kann nie beides geschehen."]
  ]},
  {paint:grid,paper:"tide",lines:[
-   [78,"Was zählt der Baum? Unterscheide die hellen Steine durch kleine Nummern. Zeilen stehen für den ersten Griff, Spalten für den zweiten."],
-   [85,"Jede der vier ersten Möglichkeiten trifft auf vier zweite. Das ergibt sechzehn gleich wahrscheinliche geordnete Paare."],
+   [78,"Gib den hellen Steinen Nummern. Die Zeile nennt den ersten Griff, die Spalte den zweiten. Was zählt der Baum?"],
+   [85,"Vier erste und je vier zweite Griffe ergeben 16 gleich wahrscheinliche geordnete Paare."],
    [91,"Oben links liegt ein Quadrat mit drei mal drei Feldern. Das sind die neun Paare für Hell und Hell."],
    [101,"Ganz unten rechts steht der dunkle Stein mit sich selbst. Nur dieses einzelne Feld liefert Dunkel und Dunkel."],
    [109,"Das Quadrat und das einzelne Feld haben keine Überschneidung. Wir dürfen sie ohne Doppelzählung zusammenfassen."],
