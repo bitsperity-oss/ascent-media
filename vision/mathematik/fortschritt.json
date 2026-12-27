@@ -665,7 +665,8 @@
     "m13d05": "src/m13d05/tour.js · Beide Gauß-Wege mit Rückschritt und exakter Inverser, Gegenprobe einschließlich zweier Summanden und unmögliche Beobachtung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13d06": "src/m13d06/tour.js · Gegenflüsse von 20 Einheiten, zufällige Einzelwechsel und unabhängige Probe mit 320 Einheiten und Gesamtbewegung 60 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13d07": "src/m13d07/tour.js · Vollständiger Beweis als Kartenkette und eigener Text. Schranke vor und nach Nacht 15 sowie Gegenbeispiel zur Konvergenz getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "review-13D": "tools/math/playlist-tour.js 13D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Mit beiden Gegenflüssen beginnen, per Gauß zurückrechnen und den Fixvektor mit einer Abstandsfolge prüfen. Vier eigenständige Becken- und Wechselaufgaben mit Lösungen."
+    "review-13D": "tools/math/playlist-tour.js 13D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Mit beiden Gegenflüssen beginnen, per Gauß zurückrechnen und den Fixvektor mit einer Abstandsfolge prüfen. Vier eigenständige Becken- und Wechselaufgaben mit Lösungen.",
+    "m13e01": "src/m13e01/tour.js · Ecken, halbe Koordinaten und Treffpunkt per Maus und Berührung gesetzt. Korrektur eines falschen Fadens, Pfeile mit Vorzeichen und Längenverhältnis geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

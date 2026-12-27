@@ -1,0 +1,33 @@
+{
+  "name": "m13e01",
+  "title": {
+    "de": "Ein Dreieck aus Rinde"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.1166666666666667,
+  "summary": {
+    "de": "Spanne drei Fäden von den Ecken zur jeweils gegenüberliegenden Seitenmitte. Finde ihren Treffpunkt und belege das Teilverhältnis mit zwei Pfeilen."
+  },
+  "description": {
+    "de": "Markiere die Ecken eines Birkenrindenstücks und die drei Seitenmitten im Koordinatennetz. Jeder gesetzte Mittelpunkt spannt einen Faden. Mit gerichteten Strecken prüfst du, wie der Schnittpunkt eine Seitenhalbierende teilt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
