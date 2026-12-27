@@ -1,0 +1,33 @@
+{
+  "name": "m07i02",
+  "title": {
+    "de": "Was ein Zirkel verspricht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Congruence"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4.033333333333333,
+  "summary": {
+    "de": "Was legen Seiten und Winkel fest? Zeichne gedanklich mit, bis aus Zirkelbögen ein Dreieck entsteht oder die dritte Ecke ausbleibt."
+  },
+  "description": {
+    "de": "Die Dreiecksungleichung folgt aus der Lage zweier Kreise. Bei SSS, SWS, WSW und SsW verfolgen wir, wo die letzte Ecke liegen kann. Ein Strahl trifft einen Kreis zweimal und widerlegt eine verführerische Abkürzung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
