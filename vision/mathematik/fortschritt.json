@@ -271,7 +271,8 @@
     "m09e08": "src/m09e08/tour.js · Drehung durch P, Steigung 4, Diskriminante, vollständige Lösungsmenge und beide Berührpunkte geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-9E": "tools/math/playlist-tour.js 9E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von der Pegelprognose über beide Wurzelzweige und Intervallgrenzen bis zum freien Parameter k. Neue Probe und Drucklösung zum Methodenvergleich.",
     "m09f01": "src/m09f01/main.js · Innen- und Außenzaun für 6, 12 und 24 Seiten, optische Lupe und geometrische Inklusion, Flächen und Umfänge bis 384 Seiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09f02": "src/m09f02/main.js · Beide Halbdreiecke, Sehnen- und Tangentenumfang, Schranken für die Lücke und Flächenargument in 25 Zeitmarken geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09f02": "src/m09f02/main.js · Beide Halbdreiecke, Sehnen- und Tangentenumfang, Schranken für die Lücke und Flächenargument in 25 Zeitmarken geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09f03": "src/m09f03/tour.js · Drei Schließbedingungen und sechs Umfänge mit trigonometrischen Eingaben und Rundung geprüft. Probe zu sicheren π-Schranken bestanden. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

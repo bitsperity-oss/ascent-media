@@ -1,0 +1,32 @@
+{
+  "name": "m09f03",
+  "title": {
+    "de": "Zwölf Ecken weiter"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximation"
+  ],
+  "tags": [
+    "msc2020-97n50"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Baue Sechs-, Zwölf- und 24-Eck durch wiederholte Drehung. Wie viel genauer kennst du den Umfang des Einheitskreises nach jedem Schritt?"
+  },
+  "description": {
+    "de": "Stelle den halben Mittelpunktswinkel für eine vollständige Runde ein. Trage beide Umfänge als Rechenausdruck oder als Messwert ein. Entscheide zum Schluss, welche Grenzen für π trotz Rundung sicher gelten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
