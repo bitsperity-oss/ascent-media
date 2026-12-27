@@ -290,7 +290,8 @@
     "m09g10": "src/m09g10/tour.js · Allgemeine Flächenformel, Begründung und unabhängige Probe an einer schrägen Pyramide aus Gegenrichtung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09g11": "src/m09g11/tour.js · Turm und Halbkugel, innere Kontaktflächen, Volumina und Flächen sowie Rundung auf ganze Eimer geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-9G": "tools/math/playlist-tour.js 9G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von der Drehbank über echte Netze und Querschnitte bis zur Kuppel. Sechs Kontrollaufgaben samt Herleitungen.",
-    "m09h01": "src/m09h01/tour.js · Gegenbeispiel −3, Einschränkung auf x ≥ 0 und die Betragsregel getrennt getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m09h01": "src/m09h01/tour.js · Gegenbeispiel −3, Einschränkung auf x ≥ 0 und die Betragsregel getrennt getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m09h02": "src/m09h02/main.js · Getrennte Äste, zwei geprüfte Lösungen und die fehlende Stelle nach dem Kürzen. Zeitliche Übergänge am Gleichungssatz geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

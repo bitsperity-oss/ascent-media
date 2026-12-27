@@ -1,0 +1,32 @@
+{
+  "name": "m09h02",
+  "title": {
+    "de": "Vor dem ersten Schritt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Rational Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.4166666666666665,
+  "summary": {
+    "de": "Was bleibt beim Multiplizieren mit x − 2 erhalten? Verfolge zwei Schnittpunkte, einen Pol und eine Lücke, die auch nach dem Kürzen bleibt."
+  },
+  "description": {
+    "de": "Eine Hyperbel und eine Gerade führen zu einer quadratischen Gleichung. Die Definitionsmenge bleibt bei jedem Schritt sichtbar. Eine zweite Gleichung zeigt, was schiefgeht, wenn man beim Kürzen eine Stelle stillschweigend wieder zulässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
