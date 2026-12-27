@@ -1,0 +1,32 @@
+{
+  "name": "m08j06",
+  "title": {
+    "de": "Dieselbe Mitte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 1.5833333333333333,
+  "summary": {
+    "de": "Zwei Wiesen haben den Median vier. Können die Blütenzahlen trotzdem verschieden verteilt sein? Konstruiere eine Gegenprobe aus drei Feldern."
+  },
+  "description": {
+    "de": "Vergleiche zwei Punktdiagramme mit derselben Mitte. Gib für die zweite Wiese eine eigene Reihe mit einer größeren Spannweite an und begründe, warum der Median allein die Verteilung nicht festlegt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
