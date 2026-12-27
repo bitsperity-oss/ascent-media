@@ -1,0 +1,32 @@
+{
+  "name": "m13c02",
+  "title": {
+    "de": "Ein Tag oder ein Augenblick"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Differential Equations"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.766666666666667,
+  "summary": {
+    "de": "Was bedeuten 25 Prozent pro Tag? Vom ersten Zeitschritt am Teich über ein Richtungsfeld zur Lösung von B′ = kB."
+  },
+  "description": {
+    "de": "Eine täglich erneuerte Bilanz und eine fortlaufend geltende Änderungsrate erzeugen verschiedene Werte. Mit dem Euler-Verfahren werden die Schritte kürzer. Anfangswert, Ableitung und ein Eindeutigkeitsargument führen zur Exponentialfunktion."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
