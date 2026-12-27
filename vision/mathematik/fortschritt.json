@@ -419,7 +419,8 @@
     "m10k01": "src/m10k01/tour.js · Endlicher Messstreifen mit Stromregler, Pause, Tastatur und Wiederanlauf. Abtastung bei wechselnder Bildrate getestet und Mühlrad 10C01 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10k02": "src/m10k02/main.js · Zwei Beobachtungen, mittlere Geschwindigkeit und gleichförmige Vergleichsfahrt. Beide Hälften und vertauschte Punkte einschließlich letzter Szene geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10k03": "src/m10k03/tour.js · Vier bewegliche Höhen und drei gerichtete Geschwindigkeiten. Auf eine Antwort folgt die maßstäbliche Modellfahrt mit Halt. Acht Ascent-Ansichten, strict bestanden.",
-    "m10k04": "src/m10k04/tour.js · Streckenzähler und Ort trennen sich bei der Rückfahrt. Zweite Fahrt ohne Pause mit eigenständiger Deutung. Acht Ascent-Ansichten, strict bestanden."
+    "m10k04": "src/m10k04/tour.js · Streckenzähler und Ort trennen sich bei der Rückfahrt. Zweite Fahrt ohne Pause mit eigenständiger Deutung. Acht Ascent-Ansichten, strict bestanden.",
+    "m10k05": "src/m10k05/main.js · Sekante an 2t², Kürzen für h ≠ 0, beidseitige Näherung und Vergrößerung mit 2h² als Ortsfehler. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
