@@ -1,0 +1,32 @@
+{
+  "name": "m09b02",
+  "title": {
+    "de": "Ein Winkel, drei Brüche"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Was bleibt, wenn ein Dreieck am Hang wächst? Drei Seitenverhältnisse führen zu Sinus, Kosinus und Tangens."
+  },
+  "description": {
+    "de": "Aus einer Bergstrecke entstehen ähnliche rechtwinklige Dreiecke. Du verfolgst die Höhe, die waagerechte Strecke und die Weglänge. Die zugehörigen Brüche bleiben beim Vergrößern erhalten. Am Ende entscheidet der bekannte Messwert, welchen Bruch du brauchst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
