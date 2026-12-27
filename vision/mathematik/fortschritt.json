@@ -500,7 +500,8 @@
     "m11i02": "src/m11i02/tour.js · Modus in der Zeichnung und Varianz per Tastatur eingestellt, identische Mittel und andere Streuung sowie zwei Modi belegt. Acht Ascent-Ansichten, strict bestanden.",
     "m11i03": "src/m11i03/main.js · Gewichtete Quadrate, gemischte Produkte, Unabhängigkeit und Vergleich der Standardabweichung bei 10, 20 und 40 Plätzen. Acht Ascent-Ansichten, strict bestanden.",
     "m11i04": "src/m11i04/tour.js · Exakte Wurzeln und gleichwertige Terme, vertauschte Maße und angeschnittene Randsäulen geprüft. Band 5 bis 7 mit 627/1024, zwei Griffe per Tastatur und Touch. Acht Ascent-Ansichten, strict bestanden.",
-    "m11i05": "src/m11i05/tour.js · Inklusive Grenze in beide Richtungen verschoben, Teilmengenargument und Gegenbeispiel mit p = 0,27 geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11i05": "src/m11i05/tour.js · Inklusive Grenze in beide Richtungen verschoben, Teilmengenargument und Gegenbeispiel mit p = 0,27 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11i06": "src/m11i06/tour.js · Gegenchancen bei vier und fünf Würfen, unabhängige Probe mit exakter Gleichheit 93,6 %, beide Hilfestände sowie Randfälle der rationalen Suche geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
