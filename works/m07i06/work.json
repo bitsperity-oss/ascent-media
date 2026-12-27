@@ -1,0 +1,33 @@
+{
+  "name": "m07i06",
+  "title": {
+    "de": "Der Brunnen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Die drei Häuser vom Abend sind zurück. Konstruiere den Brunnen und beweise, dass kein zweiter Ort dieselbe Bedingung erfüllt."
+  },
+  "description": {
+    "de": "Setze auf dem Lageplan die Mittelsenkrechten ein. Zeige mit einer eigenen Begründung oder mit Beweiskarten, warum der dritte Abstand automatisch passt. Prüfe, welche Annahme Luftlinien von Wegen unterscheidet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
