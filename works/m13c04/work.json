@@ -1,0 +1,32 @@
+{
+  "name": "m13c04",
+  "title": {
+    "de": "Vom freien Platz aus"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Acht Liter fließen jede Minute zu. Der Abfluss richtet sich nach dem Wasserstand. Was bleibt im Gleichgewicht in Bewegung?"
+  },
+  "description": {
+    "de": "An einem Fass und seinem Richtungsfeld entsteht die Gleichung B′ = k(S − B). Die vorzeichenbehaftete Lücke führt zur Lösung für Anfangswerte unter, auf und über der Gleichgewichtsmenge."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
