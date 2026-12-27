@@ -93,14 +93,14 @@ sequence([
   {paint:stairs,paper:"linen",lines:[
     [26,"Gehe jede Zeile von links durch. Die erste Zahl ungleich null heißt führender Eintrag oder Pivot."],
     [32,"Der zweite Pivot liegt weiter rechts. Unter jedem Pivot stehen nur Nullen. Die letzte Zeile hat gar keinen Pivot."],
-    [40,"Warum sind diese beiden Zeilen unabhängig? Multipliziere ihre linken Seiten mit a und b. Die Summe soll in jeder Spalte null ergeben."],
-    [46,"In der x-Spalte kann nur die erste Zeile etwas beitragen. Ihre Eins erzwingt a gleich null."],
+    [40,"Sind die Zeilen unabhängig? Gewichte die linken Seiten mit a und b. Die Summe soll null sein."],
+    [46,"In der x-Spalte steht nur oben eine Eins. Also ist a null."],
     [50,"Mit a gleich null kann auch in der y-Spalte nur noch eine Zeile beitragen. Folglich ist b gleich null."],
     [57,"Keine der beiden Zeilen lässt sich also aus der anderen gewinnen."]
   ]},
   {paint:span,paper:"meadow",lines:[
     [63,"Wir schauen auf die Koeffizienten links vom Strich. Jede neue Zeile ist eine Kombination der alten."],
-    [70,"Der Rückweg geht genauso. Deshalb können wir vor und nach den Umformungen genau dieselben Zeilen durch Linearkombination erzeugen."],
+    [70,"Auch der Rückweg geht. So erzeugen die alten und neuen Zeilen dieselben Linearkombinationen."],
     [76,"Die beiden Stufenzeilen sind unabhängig. Sie erzeugen zusammen alles, was die ursprünglichen drei Zeilen erzeugten."],
     [84,"Die Anzahl solcher unabhängigen Stufenzeilen heißt Rang der Koeffizientenmatrix. Hier ist er zwei."]
   ]},
@@ -117,7 +117,7 @@ sequence([
     [138,"Es bleibt genau ein Parameter. Jede Lösung entsteht so, denn für ein festes z blieben uns keine weiteren Entscheidungen."]
   ]},
   {paint:family,paper:"tide",lines:[
-    [145,"Die ersten beiden ursprünglichen Gleichungen beschreiben dieselbe Ebene. Darum sehen wir nur zwei verschiedene Flächen. Starte bei t gleich null."],
+    [145,"Die ersten zwei Gleichungen beschreiben dieselbe Ebene. Du siehst nur zwei verschiedene Ebenen. Starte mit t = 0."],
     [152,"Geht t um eins hinauf, steigt x um drei. Gleichzeitig sinkt y um eins und z steigt um eins.","Richtung (3 | −1 | 1)"],
     [160,"Die Lösungen laufen auf einer Geraden. Jede Stelle passt zu allen drei Gleichungen."],
     [168,"Auch Zwischenwerte treffen die Gerade. Sie geht in beide Richtungen über den Bildrand hinaus."]
