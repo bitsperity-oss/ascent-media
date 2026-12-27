@@ -1,0 +1,32 @@
+{
+  "name": "m08h01",
+  "title": {
+    "de": "Ein Wald aus Schatten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Scale Factors"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 1.1666666666666667,
+  "summary": {
+    "de": "Ein Messstab, eine Fichte und das gleiche Licht. Eine Kamerafahrt führt von zwei Schatten zu einer einzigen Dreiecksform."
+  },
+  "description": {
+    "de": "Ein kurzer Film über die Frage, wie man die Höhe eines Baumes vom Boden aus misst. Zwei parallele Lichtwege und der waagerechte Boden machen die gemeinsame Geometrie sichtbar."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
