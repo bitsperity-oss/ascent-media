@@ -1,0 +1,32 @@
+{
+  "name": "m09e07",
+  "title": {
+    "de": "Zwischen zwei Wurzeln"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Inequalities"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.8333333333333333,
+  "summary": {
+    "de": "Zwischen welchen Grenzen wird das Produkt negativ? Markiere das Intervall, entscheide über seine Ränder und begründe die Vorzeichen."
+  },
+  "description": {
+    "de": "Prüfe x² − 5x + 6 < 0 ohne vorgegebenen Lösungsweg. Danach wechselt der zweite Fall die Nullstellen und die Art der Ungleichung. Jede Probe erhält eine eigene Rückmeldung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

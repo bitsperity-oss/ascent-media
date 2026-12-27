@@ -266,7 +266,8 @@
     "m09e03": "src/m09e03/tour.js · Beweiskette und eigene Begründung, verlorener Wurzelzweig und umgekehrte Reihenfolge bei a < 0 geprüft. Diskriminante in der Nähe von null exakt getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m09e04": "src/m09e04/main.js · Pegel, zugehörige Diskriminante, Differenzgraph und doppelte Nullstelle beim Springen durch die Kapitel geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09e05": "src/m09e05/tour.js · Ausmultiplizierten Term als Produkt zurückgewiesen, Faktorfolge und Wurzelreihenfolge vertauscht, normierte Koeffizienten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09e06": "src/m09e06/tour.js · Zehntelmarken erprobt, Näherungswerte abgewiesen, (2−√8)/2 und 1+sqrt(2) angenommen. Offene Ränder und unabhängige Vorzeichentests geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09e06": "src/m09e06/tour.js · Zehntelmarken erprobt, Näherungswerte abgewiesen, (2−√8)/2 und 1+sqrt(2) angenommen. Offene Ränder und unabhängige Vorzeichentests geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09e07": "src/m09e07/tour.js · Offene Grenzen konstruiert und Vorzeichen geprüft. Unabhängige Probe mit ≤ und neuem Produkt nach Hilfe getrennt gewertet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
