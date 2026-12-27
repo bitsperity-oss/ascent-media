@@ -1,0 +1,33 @@
+{
+  "name": "m12f05",
+  "title": {
+    "de": "Viermal schneller"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Integral Calculus",
+    "Antiderivatives"
+  ],
+  "tags": [
+    "msc2020-97i50"
+  ],
+  "minutes": 4.733333333333333,
+  "summary": {
+    "de": "Die äußere Zwei bleibt, die innere Vier muss ausgeglichen werden. Berechne ein Integral mit zwei Beiträgen, die einander fast aufheben."
+  },
+  "description": {
+    "de": "Unterscheide feste Faktoren und die Steigung des inneren Terms. Setze beide Grenzen um, gib die Stammfunktion an und prüfe sie mit einer Ableitung. Vergleiche an der letzten Station das exakte Ergebnis mit einer Rechnung im Bogenmaß."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

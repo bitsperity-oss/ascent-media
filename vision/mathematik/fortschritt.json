@@ -575,7 +575,8 @@
     "m12f01": "src/m12f01/tour.js · Maus, Touch und Tastatur an Inseln, Nullbilanz, Berührung und Phasenwechsel. 5.776 Stellungen mit unabhängiger Flächenformel geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12f02": "src/m12f02/main.js · Fünf Funktionsfamilien und der Exponent −1. Synchrone Marken, lesbare Steigungen, zwei Definitionsintervalle und Rückprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12f03": "src/m12f03/tour.js · Freie Konstanten, zusammengesetzte exakte Grenzwerte mit π und Einzelintegrale geprüft. Näherung statt exakter Antwort abgewiesen. Acht Ascent-Ansichten, strict bestanden.",
-    "m12f04": "src/m12f04/main.js · Synchroner Maßstab, gleich hohe Streifen, Viertelfaktor, Kettenregel und negative Steigung mit umgedrehter Grenzfolge geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12f04": "src/m12f04/main.js · Synchroner Maßstab, gleich hohe Streifen, Viertelfaktor, Kettenregel und negative Steigung mit umgedrehter Grenzfolge geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12f05": "src/m12f05/tour.js · Grenzwechsel, Konstante, Kettenregel und Vorzeichen geprüft. Unbewertetes Rechenfeld liefert im Bogenmaß 0,099802…, die exakte Eingabe bleibt separat. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
