@@ -114,7 +114,7 @@ sequence([
     [136,"Jede noch so kleine positive Vorgabe wird unterschritten, sobald n größer als ihr Kehrwert ist."]
   ]},
   {paint:limits,paper:"meadow",lines:[
-    [144,"Die gelbe Strecke oben reicht von der Untersumme bis zur Obersumme. Unten siehst du die zugehörigen Treppen."],
+    [144,"Oben verbindet Gelb Unter- und Obersumme. Unten siehst du die zugehörigen Treppen."],
     [150,"Halbieren wir die Breite, halbiert sich die Lücke."],
     [156,"Bei sechzehn Streifen beträgt der Abstand ein Sechzehntel."],
     [162,"Bei 64 Streifen ist die Lücke im Bild kaum noch zu erkennen."],
