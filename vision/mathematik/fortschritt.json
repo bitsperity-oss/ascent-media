@@ -430,7 +430,8 @@
     "m10l04": "src/m10l04/tour.js · Beide Intervallgrenzen, Abstände und zweiter Zuwachs werden getrennt geprüft. Die Deutung beschränkt sich auf den beobachteten Zeitraum. Acht Ascent-Ansichten, strict bestanden.",
     "m10l05": "src/m10l05/tour.js · Erste Probe trennt Treffer und Beweis. Neue Probe zum Verblassen mit zwei widerlegten Prognosen. Acht Ascent-Ansichten, strict bestanden.",
     "m10l06": "src/m10l06/tour.js · Fester Anteil der freien Fläche, rekursive Regel und expliziter Restterm ergeben 17,25 cm². Protokoll und Intervallentscheidung verbindet die Abschlussaufgabe. Acht Ascent-Ansichten, strict bestanden.",
-    "review-10L": "tools/math/playlist-tour.js 10L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sechs Werke, zwei zusätzliche Aufgaben für Papier, verdeckte Messung und Überarbeitung der Hypothese. Rückkehr zum Farn aus 10A."
+    "review-10L": "tools/math/playlist-tour.js 10L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sechs Werke, zwei zusätzliche Aufgaben für Papier, verdeckte Messung und Überarbeitung der Hypothese. Rückkehr zum Farn aus 10A.",
+    "jahr-10": "tools/math/year-tour.js 10 · 87 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Anschluss von 9L an 10A schon im vorherigen Durchlauf bestätigt. Induktionsbeweis mit Mosaik und Treppe, verdeckte Messung und Überarbeitung der Farnregel."
   },
   "resume": null
 }
