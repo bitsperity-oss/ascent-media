@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13H":[
+    ["Ein Bachlicht steht bei z = 1 − 2i. Berechne z + w, zw und z/w für w = 2 + i. Prüfe den Quotienten durch Multiplikation und vergleiche die Abstände der beiden ersten Ergebnisse vom Ursprung.",
+     "Die Summe ist 3 − i mit Betrag √10. Das Produkt ist 2 + i − 4i − 2i² = 4 − 3i mit Betrag 5. Für z/w erweitere mit 2 − i. Der Nenner ist 5, der Zähler −5i, das Ergebnis −i. Die Probe (−i)(2 + i) = 1 − 2i stimmt.",["10C","12G"]],
+    ["Ein Licht startet bei 1. Jeder Schritt multipliziert seinen Abstand mit √2 und dreht um 45° im Uhrzeigersinn. Wo steht es nach zwei und nach acht Schritten? Kehrt es jemals zur 1 zurück?",
+     "Der Faktor ist 1 − i. Sein Quadrat ist −2i. Nach acht Schritten ist die Richtung wieder waagrecht nach rechts, aber der Abstand ist (√2)⁸ = 16. Bei jedem positiven Schritt wächst der Abstand streng, also ist keine Rückkehr möglich.",["10C","11A"]],
+    ["Bestimme alle komplexen Lösungen von z⁴ = −16. Beschreibe die Winkel und schreibe die Lösungen als Paare. Zeige, warum keine weitere Lösung möglich ist.",
+     "Das Betragsgesetz liefert r⁴ = 16 und r = 2. Der vierfache Winkel muss 180° plus ganze Umläufe betragen. In einer Runde erhält man 45°, 135°, 225° und 315°. Die Paare sind (√2 | √2), (−√2 | √2), (−√2 | −√2), (√2 | −√2). Jede vierte Potenz hat Länge 16 und zeigt nach links. Ein weiterer Umlauf vor der Division wiederholt den ersten Punkt.",["10C","10J"]],
+    ["Jemand sortiert Zahlen zuerst nach dem Realteil und bei Gleichstand nach dem Imaginärteil. Prüfe an 0, i und −1, ob das Multiplizieren einer Ungleichung mit einer dabei positiven Zahl die Reihenfolge bewahrt.",
+     "Diese Sortierung gibt 0 < i. Beim Multiplizieren beider Seiten mit dem dabei positiven i müsste 0 < i² = −1 folgen. Die Sortierung liefert jedoch −1 < 0. Sie ordnet die Punkte eindeutig, verletzt aber das Produktgesetz einer Körperordnung.",["10J"]]
+  ],
   "13F":[
     ["Ein Labor kennt für die Masse von Samenpäckchen σ = 3 g. 36 unabhängige Messungen aus derselben Normalverteilung ergeben im Mittel 51 g. Bilde mit 1,96 ein 95-%-Konfidenzintervall für μ und erkläre, für welche Größe es gilt.",
      "Der Standardfehler des Mittels beträgt 3/√36 = 0,5 g. Die Halbbreite ist 1,96 · 0,5 g = 0,98 g. Beide Grenzen sind eingeschlossen. Der Bereich von 50,02 bis 51,98 g bezieht sich auf den festen, unbekannten Mittelwert der Verteilung. Ein einzelnes Päckchen streut mit 3 g wesentlich stärker.",["12K"]],
