@@ -106,7 +106,7 @@ sequence([
   [43,"Die fünfte Reihe hat neun Pflanzen. Könnten wir die hundertste planen, ohne erst die neunundneunzigste anzulegen?"]
  ]},
  {paint:list,paper:"linen",lines:[
-  [55,"Die obere Zeile zählt die Reihen. Jede Reihennummer n bekommt unten eine Anzahl aₙ. So entsteht eine Zahlenfolge."],
+  [55,"Oben steht die Reihennummer n, unten die zugehörige Anzahl aₙ. So entsteht eine Zahlenfolge."],
   [61,"Das kleine n ist ein Index. Bei a₂ lesen wir den Wert an der zweiten Stelle ab.","a₂ = 3"],
   [68,"Rechts neben jedem Wert steht der um zwei größere Wert. Diese Regel braucht den Vorgänger."],
   [75,"Aus fünf werden sieben, aus sieben neun. Was war an der ersten Stelle anders?"],
