@@ -1,0 +1,33 @@
+{
+  "name": "m12b02",
+  "title": {
+    "de": "Das letzte Eckstück"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.266666666666667,
+  "summary": {
+    "de": "Zum Flächenzuwachs gehören zwei Streifen und eine Ecke. Weshalb bleiben in der Produktregel nur zwei Terme übrig?"
+  },
+  "description": {
+    "de": "Eine Lichtung mit zwei veränderlichen Seiten führt von der exakten Flächendifferenz zur lokalen Rate. Die Rechnung hält auch für negative Änderungen. Ein Beispiel mit x² zeigt, warum sich die Ableitungen der Faktoren nicht einfach multiplizieren lassen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

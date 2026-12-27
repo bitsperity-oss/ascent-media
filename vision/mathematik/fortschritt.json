@@ -537,7 +537,8 @@
     "m12a07": "src/m12a07/tour.js · Tangente gegen globale Lösung geprüft. Neuer Fall unter der Achse, unabhängiger Nachweis und Tests für gleichwertige Exponentialterme und unzulässige Nenner bestanden. Acht Ascent-Ansichten, strict bestanden.",
     "m12a08": "src/m12a08/tour.js · Stundenfaktor, 25,92 Prozent, exakter Logarithmusterm, gerundete Probe und Wechsel zwischen Minute 175 und 176 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12A": "tools/math/playlist-tour.js 12A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Einschließung von e und der Startsteigung, Spiegelung, Umkehrung, unabhängiger negativer Testfall und Farbstoffmessung. Vier Blattlösungen, Jahreswechsel 11 zu 12 auf beiden Breiten geprüft.",
-    "m12b01": "src/m12b01/main.js · Vier Flächenteile, ursprüngliche Bezugslängen und neue Außenmaße einzeln geprüft. Modelltests für Vorzeichen und den endlichen Eckbeitrag bestanden. Acht Ascent-Ansichten, strict bestanden."
+    "m12b01": "src/m12b01/main.js · Vier Flächenteile, ursprüngliche Bezugslängen und neue Außenmaße einzeln geprüft. Modelltests für Vorzeichen und den endlichen Eckbeitrag bestanden. Acht Ascent-Ansichten, strict bestanden.",
+    "m12b02": "src/m12b02/main.js · Beide Säume mit alten Seitenlängen, Ecke nach Division, Grenzübergang via Stetigkeit, negative Änderung und Quadrat als Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
