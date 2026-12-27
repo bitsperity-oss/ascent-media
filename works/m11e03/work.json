@@ -1,0 +1,33 @@
+{
+  "name": "m11e03",
+  "title": {
+    "de": "Der höchste Punkt am Rand"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Optimization"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 5.833333333333333,
+  "summary": {
+    "de": "Kann der lokale Hochpunkt den Wettstreit mit dem Rand verlieren? Untersuche das Profil x³ − 3x mit einer Vorzeichentabelle und zwei Zeichenfenstern."
+  },
+  "description": {
+    "de": "Vom Vorzeichen der Ableitung zur Lage der Extrempunkte. Trage erst den inneren Hoch- und Tiefpunkt ein. Erweitere dann den Blick auf das ganze abgeschlossene Intervall und vergleiche mit beiden Randwerten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

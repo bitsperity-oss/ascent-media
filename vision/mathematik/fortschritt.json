@@ -465,7 +465,8 @@
     "m11d07": "src/m11d07/tour.js · Zwei Skalen für Höhe und Änderung sowie unabhängige Probe zur steigenden Sonde unter Wasser. Acht Ascent-Ansichten, strict bestanden.",
     "review-11D": "tools/math/playlist-tour.js 11D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Die Zusatzaufgaben verlangen Dreiecke am Polynom und eine erste Stammfunktion als Vorgriff auf 12E. Übertrag vom Mühlrad nachgestellt.",
     "m11e01": "src/m11e01/main.js · Kontur und Tangente aus demselben Polynom. Ein doppelter und ein einfacher Nullpunkt der Ableitung, farbig und durch Vorzeichen markiert. Acht Ascent-Ansichten, strict bestanden.",
-    "m11e02": "src/m11e02/main.js · Geschachtelte Intervalle, Vollständigkeit und Vorzeichen beider Differenzenquotienten einschließlich einseitiger Intervallenden. Acht Ascent-Ansichten, strict bestanden."
+    "m11e02": "src/m11e02/main.js · Geschachtelte Intervalle, Vollständigkeit und Vorzeichen beider Differenzenquotienten einschließlich einseitiger Intervallenden. Acht Ascent-Ansichten, strict bestanden.",
+    "m11e03": "src/m11e03/tour.js · Vorzeichenfolge +, −, +, lokale Koordinaten per Touch und Eingabe, globaler Randvergleich mit veränderter Skala. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
