@@ -1,0 +1,100 @@
+// Tour in the real, locked Ascent window. Also renders a cover directly from the tested title.
+import { chromium } from "playwright";
+import assert from "node:assert/strict";
+import { mkdir,readFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { player } from "./server.js";
+import { bundle } from "../../shared/math/build.js";
+import { load } from "../../vision/mathematik/plan.mjs";
+
+const plan=load();
+const ids=process.argv.slice(2).filter(s=>!s.startsWith("--"));
+const cover=process.argv.includes("--cover");
+const all=[...plan.bridges,...plan.years.flatMap(y=>y.topics)].flatMap(t=>t.works);
+if(!ids.length || ids.some(id=>!all.some(w=>w.id===id))) throw new Error("Werk-ID angeben");
+const {server,address}=await player({preview:ids});
+const errors=[];
+const browser=await chromium.launch({args:["--disable-features=IsolateSandboxedIframes"]});
+const sizes={desktop:[1280,800],phone:[390,844]};
+const cases=Object.keys(sizes).flatMap(size=>["de","en"].flatMap(lang=>[true,false].map(calm=>({size,lang,calm}))));
+async function tour(id,{size,lang,calm}){
+  const [width,height]=sizes[size];
+  const context=await browser.newContext({viewport:{width,height},locale:lang,hasTouch:size==="phone",reducedMotion:calm?"reduce":"no-preference"});
+  const page=await context.newPage();
+  const key=size+"-"+lang+(calm?"-calm":"");
+  const primary=lang==="de"&&!calm;
+  page.setDefaultTimeout(7500);
+  page.on("pageerror",error=>errors.push(id+" "+key+" "+error.message));
+  page.on("console",msg=>{if(msg.type()==="error") errors.push(id+" "+key+" "+msg.text());});
+  const snap=async label=>page.screenshot({path:".look/"+id+"/"+key+"-"+label+".png"});
+  const work=all.find(w=>w.id===id);
+  try{
+    await page.goto(address+"?single&language="+lang+"#"+id);
+    const frame=await (await page.waitForSelector("iframe")).contentFrame();
+    await frame.locator("main h1").waitFor();
+    await frame.evaluate(async()=>{ await document.fonts.ready; await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))); });
+    assert.equal(await frame.locator("main h1").innerText(),work.title);
+    const sizeSeen=await frame.evaluate(()=>[innerWidth,innerHeight]);
+    assert.deepEqual(sizeSeen,[width,height]);
+    const bounds=async()=> {
+      const bad=await frame.evaluate(()=>[document.documentElement.scrollWidth,innerWidth]);
+      assert.ok(bad[0]<=bad[1]+1,"Überbreite "+id+" "+bad);
+    };
+    await bounds();
+    const movie=["F","E"].includes(work.format);
+    const jump=async t=>{
+      await frame.locator('[aria-label="Filmzeit"]').evaluate((range,value)=>{
+        range.value=value;
+        range.dispatchEvent(new Event("input",{bubbles:true}));
+      },t);
+      await frame.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
+    };
+    let cues;
+    if(movie){
+      await frame.locator('.film-nav button[aria-label="Pause"]').click();
+      cues=await frame.locator(".script time").allInnerTexts();
+      assert.ok(cues.length>1);
+      const target=Number(await frame.locator("main").getAttribute("data-cover"))||Math.min(work.seconds/3,10);
+      await jump(target);
+    }
+    await snap("start");
+    if(primary&&size==="desktop"&&cover){
+      await page.screenshot({path:"src/"+id+"/preview.jpg",type:"jpeg",quality:88});
+    }
+    const test="src/"+id+"/tour.js";
+    if(primary&&existsSync(test)) {
+      const {default:probe}=await import("../../"+test);
+      await probe({page,frame,size,snap,assert,jump,bounds});
+    }
+    if(movie) {
+      if(primary){
+        for(const [i,t] of cues.entries()){
+          const [m,s]=t.split(":").map(Number);
+          await jump(60*m+s+0.5);
+          assert.equal(await frame.locator("main").getAttribute("data-cue"),String(i));
+          await bounds();
+          if(cues.length<=14 || i%Math.ceil(cues.length/12)===0) await snap("cut"+String(i).padStart(2,"0"));
+        }
+      }
+      await jump(work.seconds);
+    } else await frame.locator("footer .continue").last().click();
+    await page.locator('body[data-finished="'+id+'"]').waitFor({state:"attached"});
+  } catch(e) {
+    await snap("error").catch(()=>{});
+    errors.push(id+" "+key+" "+e.message.slice(0,600));
+  } finally {await context.close();}
+}
+try {
+  for(const id of ids){
+    await mkdir(".look/"+id,{recursive:true});
+    for(let i=0;i<cases.length;i+=4) await Promise.all(cases.slice(i,i+4).map(settings=>tour(id,settings)));
+    if(errors.length) throw new Error([...new Set(errors)].join("\n").slice(0,3700));
+    if(cover) await bundle(id);
+    const bytes=await readFile("works/"+id+"/preview.jpg");
+    assert.ok(bytes.length>2000);
+    console.log(id+" · 8 Ansichten im Ascent-Fenster · "+bytes.length+" Byte Vorschau");
+  }
+} finally {
+  await browser.close();
+  server.close();
+}

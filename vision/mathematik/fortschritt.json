@@ -1,6 +1,7 @@
 {
   "completed": {
-    "basis": "shared/math/README.md · 17 fachliche und technische Tests, sechs animierte Ansichten, .look/math/studio.html mit 15 Kieseln. Fünf Fenstergrößen mit und ohne reduzierte Bewegung, Gruppen, Touch, Tastatur und Rückgängig in tools/math/studio-tour.js."
+    "basis": "shared/math/README.md · 17 fachliche und technische Tests, sechs animierte Ansichten, .look/math/studio.html mit 15 Kieseln. Fünf Fenstergrößen mit und ohne reduzierte Bewegung, Gruppen, Touch, Tastatur und Rückgängig in tools/math/studio-tour.js.",
+    "m07f01": "src/m07f01/tour.js · Zwei Steine als Gruppe, Rückgängig, Ausgleich, Reset. Acht Playeransichten einschließlich Touch und reduzierter Bewegung. Strikte Ascent-Prüfung bestanden."
   },
   "resume": null
 }

@@ -23,6 +23,7 @@
     "test:matrix": "node tools/matrix.js",
     "test:math": "node vision/mathematik/plan.mjs check && node vision/mathematik/plan.test.mjs && node --test shared/math/tests/*.test.js",
     "math:studio": "node tools/math/atelier.js",
+    "mathematics": "node tools/math/server.js",
     "math:tour": "node tools/math/studio-tour.js"
   },
   "devDependencies": {

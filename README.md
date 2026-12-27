@@ -1,7 +1,16 @@
 # bitsperity für Ascent · bitsperity for Ascent
 
-Alles, was bitsperity in Ascent veröffentlicht: die Filmreihe *Die 39 Minuten* und [elf weitere Werke](#elf-weitere-werke--eleven-more-works).
-Everything bitsperity publishes in Ascent: the film series *The 39 Minutes* and [eleven more works](#elf-weitere-werke--eleven-more-works).
+## Mathematik im Tal · Mathematics
+
+[Jahrgänge 7–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [Bibliothek](shared/math/README.md)
+
+Nach `npm ci` öffnet `npm run mathematics` die lokale Vorführung der bereits gebauten
+deutschsprachigen Werke. Die Adresse erscheint im Terminal. Ein Thema lässt sich als
+Playlist oder über seine einzelnen Titel erkunden. Alle Werke laufen im Ascent-Fenster.
+Mit `npm run math:studio` entstehen die lokale Animationsgalerie und die Kieselbank.
+
+The German mathematics collection is in production. Run `npm run mathematics` after
+`npm ci` and open the printed local URL to try the completed works.
 
 # Die 39 Minuten · The 39 Minutes
 
@@ -80,5 +89,5 @@ the two continuous cuts are local exports. The [template for making your own wor
 and the [Ascent checker and player](https://github.com/bitsperity-oss/ascent-work) live in their own repositories.
 
 [Code license](LICENSE) · [Content license](LICENSE-CONTENTS). Each work lists its licenses in
-`work.json`. Film 10 and the eleven other works specify CC BY 4.0 for their content. The other seventeen films specify CC BY-SA 4.0.
+`work.json`. Film 10, the mathematics collection and the eleven other works specify CC BY 4.0 for their content. The other seventeen films specify CC BY-SA 4.0.
 See [ASSETS.md](ASSETS.md) for individual credits and licenses.

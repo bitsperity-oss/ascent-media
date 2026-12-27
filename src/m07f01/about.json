@@ -1,0 +1,32 @@
+{
+  "name": "m07f01",
+  "title": {
+    "de": "Kiesel auf warmem Holz"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Ein Brett, drei Mulden und fünfzehn Flusskiesel. Jede Bewegung schreibt die Rechnung neu."
+  },
+  "description": {
+    "de": "Schiebe einen Stein oder nimm mehrere mit. Lass aus drei ungleichen Gruppen etwas anderes entstehen. Die Summe folgt jeder deiner Bewegungen. Du kannst ziehen, zwei Mulden antippen oder mit Pfeiltasten und Eingabe spielen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -1,0 +1,93 @@
+// Read-only local player. Only the catalogue, built packages and the SDK window are served.
+import { readFile,readdir } from "node:fs/promises";
+import { createServer } from "node:http";
+import { relative,join,sep } from "node:path";
+import { fileURLToPath } from "node:url";
+import { pack,isWorkFile } from "@bitsperity/ascent-work";
+import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window";
+import { load } from "../../vision/mathematik/plan.mjs";
+
+const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
+const root=fileURLToPath(new URL("../../works/",import.meta.url));
+const staticFiles=new Map([
+  ["/",["text/html","./player.html"]],
+  ["/player.js",["text/javascript","./player.js"]],
+  ["/player.css",["text/css","./player.css"]],
+  ["/window.js",["text/javascript",sdk]],
+  ["/parcel.js",["text/javascript",new URL("parcel.js",sdk)]],
+  ["/fraunces.woff2",["font/woff2","../../shared/together/public/fonts/fraunces.woff2"]],
+  ["/plex-sans.woff2",["font/woff2","../../shared/together/public/fonts/plex-sans.woff2"]]
+]);
+
+async function prepare(id) {
+  const dir=join(root,id);
+  const files=new Map();
+  for(const entry of await readdir(dir,{recursive:true,withFileTypes:true})){
+    if(!entry.isFile()) continue;
+    const path=join(entry.parentPath,entry.name);
+    const key=relative(dir,path).split(sep).join("/");
+    if(isWorkFile(key)) files.set(key,await readFile(path));
+  }
+  const packed=await pack(files);
+  if(packed.notes.length) throw new Error(packed.notes.join("\n"));
+  return encodeParcel(packed);
+}
+
+export async function player({preview=[],port=0}={}) {
+  const plan=load(), ids=new Set();
+  const topics=[];
+  const existing=new Set(await readdir(root));
+  for(const topic of [...plan.years.flatMap(year=>year.topics),...plan.bridges]){
+    const works=topic.works.filter(w=>(Object.hasOwn(plan.status.completed,w.id)||preview.includes(w.id))&&existing.has(w.id))
+      .map(({id,title,format,seconds})=>{
+        ids.add(id);
+        const {name,mode}=plan.formats[format];
+        return {id,title,format:name,mode,seconds};
+      });
+    if(!works.length) continue;
+    topics.push({id:topic.id,title:topic.title,grade:topic.id.startsWith("V")?"Brücken":topic.id.slice(0,-1),
+      scope:topic.scope,requires:topic.requires,works});
+  }
+  let recent=new Map();
+  function open(id) {
+    if(!recent.has(id)){
+      if (recent.size>=4) recent.delete(recent.keys().next().value);
+      recent.set(id,prepare(id));
+    }
+    return recent.get(id);
+  }
+  const server=createServer(async(req,res)=>{
+    const host="127.0.0.1:"+server.address().port;
+    if(req.headers.host!==host||req.method!=="GET") return res.writeHead(403).end();
+    const path=new URL(req.url,"http://"+host).pathname;
+    res.setHeader("x-content-type-options","nosniff");
+    res.setHeader("referrer-policy","no-referrer");
+    res.setHeader("cross-origin-resource-policy","same-origin");
+    const send=(kind,body)=>res.setHeader("content-type",kind).end(body);
+    try {
+      if(path==="/shell") return res.writeHead(200,SHELL_HEADERS).end(SHELL);
+      if(path==="/catalogue") return send("application/json",JSON.stringify(topics));
+      if(path==="/") res.setHeader("content-security-policy","default-src 'self'; img-src 'self' data:; frame-src http://"+host+"/shell; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'");
+      if(staticFiles.has(path)){
+        const [type,file]=staticFiles.get(path);
+        return send(type,await readFile(new URL(file,import.meta.url)));
+      }
+      const [_,route,id,extra]=path.split("/");
+      if(extra===undefined&&ids.has(id)){
+        if(route==="play") return send("application/octet-stream",await open(id));
+        if(route==="cover") return send("image/jpeg",await readFile(join(root,id,"preview.jpg")));
+      }
+      res.writeHead(404).end();
+    } catch (error) {
+      console.error(error);
+      res.writeHead(500).end();
+    }
+  });
+  await new Promise((ok,fail)=>server.once("error",fail).listen(port,"127.0.0.1",ok));
+  return {server,address:"http://127.0.0.1:"+server.address().port+"/"};
+}
+
+if(process.argv[1]===fileURLToPath(import.meta.url)) {
+  const {address}=await player({port:Number(process.env.PORT??0)});
+  console.log("Ascent Mathematics · "+address);
+}
