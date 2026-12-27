@@ -3,7 +3,7 @@ import { haloLabel } from "./halo.js";
 
 // Draw the moving image of a square grid, not a rescaled bitmap. Its
 // origin, unit arrows and the two legs of the construction share a frame.
-export function complexFrame(ctx,p,g,basis,{n=2,names=["1","i"],grid=1,legs,
+export function basisNet(ctx,p,g,basis,{n=2,names=["1","i"],grid=1,legs,
   ink=p.mark,second=p.other,vectors=1,point="",box=true}={}){
   const at=v=>g.at(basis.apply(v));
   group(ctx,{opacity:grid},()=>{

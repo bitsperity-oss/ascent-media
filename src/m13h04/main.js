@@ -6,7 +6,7 @@ import { polar } from "../../shared/math/models/rotation.js";
 import { rad } from "../../shared/math/models/geometry.js";
 import { turnOrbit } from "../../shared/math/models/turn-orbit.js";
 import { complexPlane } from "../../shared/math/view/complex-plane.js";
-import { complexFrame } from "../../shared/math/view/complex-frame.js";
+import { basisNet } from "../../shared/math/view/basis-net.js";
 import { mathLines } from "../../shared/math/view/math-lines.js";
 import { group,dot,line } from "../../shared/math/view/draw.js";
 import { notation,pow,root,tint } from "../../shared/math/view/notation.js";
@@ -38,7 +38,7 @@ function grid({ctx,p,m,index}){
   const c=complexPlane({unit:47,center:[221,202],rx:3.6,ry:3.45});
   c.axes(ctx,p,{numbers:false,gridLines:false});
   const u=complexAction(polar(1+(w.modulus-1)*b,w.angle*a));
-  complexFrame(ctx,p,c,u,{names:!a?["1","i"]:b===1?["w","iw"]:[],legs:index>=2?[2,1]:null,
+  basisNet(ctx,p,c,u,{names:!a?["1","i"]:b===1?["w","iw"]:[],legs:index>=2?[2,1]:null,
     vectors:index>=2?0:1,point:"P"});
   if(index<2){
     mathLines(ctx,p,m,[[0,"w = 1 + i"],[5,"1 · w = 1 + i"],[10,"i · w = −1 + i"]],{x:591,y:35,w:282,h:301,size:34});
@@ -57,7 +57,7 @@ function movement({ctx,p,m}){
   const k=m.range(3,10),legs=[2,1];
   c.axes(ctx,p,{numbers:false,gridLines:false});
   const b=basis.frame(k);
-  complexFrame(ctx,p,c,b,{legs,point:k===1?"zw":"",vectors:0});
+  basisNet(ctx,p,c,b,{legs,point:k===1?"zw":"",vectors:0});
   const z=complex(...legs);
   c.vector(ctx,p,z,{ink:p.mark,dash:[5,7],width:3.2});
   if(k>0)c.turn(ctx,p,1.65,z.angle,w.angle,{t:k,title:k===1?"β":"",extra:-.59,ink:p.other,head:0});
@@ -105,7 +105,7 @@ function zero({ctx,p,m}){
   const g=complexPlane({unit:73,center:[222,210],rx:2.31,ry:2.1});
   const action=complexAction([0,0]).frame(m.range(1,6));
   g.axes(ctx,p,{numbers:false,gridLines:false});
-  complexFrame(ctx,p,g,action,{legs:[2,1],vectors:0});
+  basisNet(ctx,p,g,action,{legs:[2,1],vectors:0});
   notation(ctx,p,["0 · z = 0"],587,135,{size:39});
   notation(ctx,p,["|0| = 0"],587,231,{size:38,ink:p.mark});
 }
