@@ -698,7 +698,8 @@
     "m13h02": "src/m13h02/main.js · Zahlbereichswechsel, Paritätsargument, Paarprodukt, Einbettung, Kehrwert und genau zwei Wurzeln geprüft. Bewegte Produkte stimmen mit den exakten Potenzen überein. Acht Ascent-Ansichten, strict bestanden.",
     "m13h03": "src/m13h03/tour.js · Drei unterschiedliche Fehlkonstruktionen, Verschieben per Tastatur, Maus und Touch sowie der Nachweis über ein rechtwinklig-gleichschenkliges Dreieck und den exakten Wurzelfaktor geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13h04": "src/m13h04/main.js · Drehzeiger über 360°, Ansichten des Gitters vor und nach der Abbildung, vier Potenzen und Faktor null geprüft. Winkel, Orientierung und Länge unabhängig getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m13h05": "src/m13h05/tour.js · Alle zwölf Zielbereiche per realem Klick und Touch angewählt. Unvollständige Winkelmengen, acht Tabellenwerte, Beweiskarten, eigener Beweis und Transfer zu z³ = −1 geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13h05": "src/m13h05/tour.js · Alle zwölf Zielbereiche per realem Klick und Touch angewählt. Unvollständige Winkelmengen, acht Tabellenwerte, Beweiskarten, eigener Beweis und Transfer zu z³ = −1 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13h06": "src/m13h06/tour.js · Bilder beider Achseneinheiten, freie Terme mit x und y sowie Drehsinn geprüft. Neue Probe mit −i und Umkehrfaktor getrennt mit und ohne Hilfe bearbeitet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

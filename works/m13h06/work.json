@@ -1,0 +1,32 @@
+{
+  "name": "m13h06",
+  "title": {
+    "de": "Die Vierteldrehung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Complex Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Wo landen 1 und i nach dem Multiplizieren mit i? Begründe die Bewegung eines beliebigen Punkts und kehre sie im zweiten Versuch um."
+  },
+  "description": {
+    "de": "Ein Kurztest verbindet die Regel für (x,y) mit einer Vierteldrehung und der Gleichung i² = −1. Eine zweite, getrennt ausgewertete Aufgabe prüft Drehsinn und Umkehrung in einem anderen Quadranten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
