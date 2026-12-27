@@ -1,0 +1,32 @@
+{
+  "name": "m13f01",
+  "title": {
+    "de": "Ein Faden durch den Regen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 1.1333333333333333,
+  "summary": {
+    "de": "Ein goldener Faden steht im Regen. Aus 23 simulierten Messreihen wachsen Bögen. Welche erreichen den Faden?"
+  },
+  "description": {
+    "de": "Ein kurzer Film über Unsicherheit. Dieselbe Regel bildet aus jeweils 16 unabhängigen Normalmessungen ein Intervall für einen festen Mittelwert. Zwei der 23 Intervalle in dieser Simulation verfehlen ihn."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
