@@ -1,0 +1,32 @@
+{
+  "name": "m10l04",
+  "title": {
+    "de": "Der dritte Blick"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "16 oder 18 cm² waren vorhergesagt. Die Kontrolle zeigt 15 ± 0,2 cm². Passt die nähere Vorhersage automatisch?"
+  },
+  "description": {
+    "de": "Markiere das gesamte Messintervall, prüfe beide Modellwerte und leite aus den Grenzen eine Aussage zum zweiten Zuwachs ab. Die Prüfung trennt ein kleineres Verfehlen von einem Treffer."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
