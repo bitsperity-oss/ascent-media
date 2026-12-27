@@ -87,7 +87,7 @@ sequence([
   ]},
   {paper:"linen",paint:parallel,lines:[
     [23,"Erste Frage. Sind die beiden Richtungen kollinear? Beide Richtungsvektoren müssen vom Nullvektor verschieden sein."],
-    [31,"Der zweite Vektor ist das Minuszweifache des ersten. Die zwei Pfeile zeigen in entgegengesetzte Richtungen auf parallelen Bahnen.","v = −2u"],
+    [31,"Der zweite Pfeil ist doppelt so lang und zeigt in die Gegenrichtung. Beide Bahnen sind parallel.","v = −2u"],
     [38,"Unser g enthält alle (t | t | 1). Der Stützpunkt (2 | 0 | 1) von h liegt nicht darauf, weil 2 und 0 verschieden sind.","echt parallel"],
     [46,"Verschiebe den Stützpunkt nach (2 | 2 | 1). Jetzt liegt er auf g. Die Richtungsvektoren bleiben kollinear."],
     [55,"Von diesem einen gemeinsamen Ort gehen beide Geraden in beide Richtungen beliebig weit. Sie decken sich vollständig.","identisch"]
@@ -101,7 +101,7 @@ sequence([
   {paper:"tide",paint:direction,lines:[
     [94,"Was ändert sich, wenn h jetzt die Richtung (2 | −1 | 0) hat? Vergleiche wieder mit u = (1 | 1 | 0)."],
     [103,"In der ersten Zeile bräuchten wir Faktor zwei, in der zweiten minus eins. Die Richtungen sind linear unabhängig."],
-    [110,"Hätten beide Geraden zwei verschiedene Punkte gemeinsam, wäre der Schritt zwischen ihnen zu beiden Richtungen parallel. Es bleibt höchstens ein Schnittpunkt."]
+    [110,"Zwei gemeinsame Punkte gäben beiden Geraden dieselbe Richtung. Daher höchstens ein Schnittpunkt."]
   ]},
   {paper:"linen",paint:pairEq,lines:[
     [116,"Zweite Frage. Gibt es einen gemeinsamen Punkt? Links steht g(t), rechts die neue Gerade h(s). Wir wählen zwei unabhängige Parameter.","g(t) = h(s)"],
@@ -121,7 +121,7 @@ sequence([
     [194,"In der Draufsicht ergibt sich wieder das Paar t = 1 und s = 2. Kein anderes Paar erfüllt beide waagerechten Gleichungen."],
     [204,"Die Höhe fordert jetzt 1 = 3. Dieser Widerspruch schließt den einzigen Kandidaten aus.","(1 | 1 | 1) ≠ (1 | 1 | 3)"],
     [213,"Die Richtungen sind unabhängig und es gibt keinen Schnittpunkt. Solche Geraden heißen windschief."],
-    [220,"In einer gemeinsamen Ebene wäre das unmöglich. Dort müssen sich Geraden mit unabhängigen Richtungen schneiden."]
+    [220,"In einer Ebene müssen sich Geraden mit unabhängigen Richtungen schneiden."]
   ]},
   {paper:"linen",paint:summary,lines:[
     [225,"Vergleiche erst die Richtungen. Bei kollinearen Vektoren prüfe einen Stützpunkt. Passt er, sind die Geraden identisch. Sonst sind sie echt parallel."],
