@@ -96,7 +96,7 @@ sequence([
  ]},
  {paper:"tide",paint:sign,lines:[
    [57,"Spalte aus f alle Faktoren x − a ab. Ihre Anzahl m heißt Vielfachheit. Das Restpolynom g ist an der Stelle a ungleich null."],
-   [65,"Ein Polynom verläuft stetig. In einer hinreichend kleinen Umgebung von a behält g deshalb sein Vorzeichen. Die Zeichen im Bild gehören zum Potenzfaktor."],
+   [65,"Das Polynom g ist stetig. Wegen g(a) ≠ 0 behält es nahe a sein Vorzeichen. Die Zeichen im Bild gelten für den Potenzfaktor."],
    [73,"Eine gerade Vielfachheit hält den Potenzfaktor links wie rechts positiv. Bei einer ungeraden ist er links negativ, rechts positiv."],
    [81,"Ein negatives g dreht beide Vorzeichen zugleich um. Die Entscheidung zwischen Berühren und Wechseln bleibt erhalten."]
  ]},
@@ -115,7 +115,7 @@ sequence([
  ]},
  {paper:"linen",paint:ends,lines:[
    [174,"Bei geradem Grad weisen beide Enden in dieselbe Richtung. Ein positiver Leitkoeffizient führt beidseits nach oben, ein negatives nach unten."],
-   [182,"Bei ungeradem Grad weisen die Enden in verschiedene Richtungen. Rechts entscheidet das Vorzeichen des Leitkoeffizienten, links gilt das umgekehrte."],
+   [182,"Bei ungeradem Grad gilt rechts das Vorzeichen des Leitkoeffizienten, links das andere. Die Enden weisen in Gegenrichtungen."],
    [190,"Am Kontakt zählt die Vielfachheit. In der Ferne zählen Grad und Leitkoeffizient."]
  ]}
 ],{cover:108});
