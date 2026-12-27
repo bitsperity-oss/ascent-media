@@ -1,0 +1,32 @@
+{
+  "name": "m07d02",
+  "title": {
+    "de": "Was sich ein Fluss merkt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 1.1166666666666667,
+  "summary": {
+    "de": "Zwei Bäche, ein Teich. Eine goldene Spur zeigt, wie viel Wasser in derselben Zeit vorbeikommt."
+  },
+  "description": {
+    "de": "Zwei gleich tiefe Modellbäche fließen gleich schnell. Eine Uhr und zwei Messlinien machen eine Minute sichtbar. Die Kamera folgt den markierten Portionen bis in den Teich."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
