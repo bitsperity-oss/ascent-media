@@ -79,7 +79,8 @@
     "m07g06": "src/m07g06/tour.js · Anfang vor null, Ende nach Überlauf und offene Grenze zurückgewiesen. Beide Ränder und 3 l Überlauf im nächsten Schritt bestätigt. Acht Ascent-Ansichten, strict bestanden.",
     "m07g07": "src/m07g07/tour.js · 4 >= x als Lösung akzeptiert. Richtung und offener Rand getrennt geprüft, Grenzwerte und Nachbarprobe. Acht Ascent-Ansichten, strict bestanden.",
     "m07g08": "src/m07g08/tour.js · Umformung mit G > 0, Quaderprobe und Fälle V = 0 bzw. V ≠ 0 bei G = 0. Formeln nach Koeffizienten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-7G": "tools/math/playlist-tour.js 7G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben zusätzliche schriftliche Lösungen zu linearen Modellen, Schnittpunkten, Kürzen und Mengen. Spätere Bootsfrage."
+    "review-7G": "tools/math/playlist-tour.js 7G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben zusätzliche schriftliche Lösungen zu linearen Modellen, Schnittpunkten, Kürzen und Mengen. Spätere Bootsfrage.",
+    "m07h01": "src/m07h01/tour.js · Vollkreis, Spiegelung, Umkehrung und beide Verschiebungsgrenzen geprüft. Längen und Knicklinie in 25 Faltstellungen nachgerechnet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

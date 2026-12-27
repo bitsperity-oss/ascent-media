@@ -1,0 +1,32 @@
+{
+  "name": "m07h01",
+  "title": {
+    "de": "Ein Wald aus Spiegeln"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Isometries"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Im Abendlicht wandert ein Zweig. Drehe ihn, spiegle ihn und verfolge die leuchtenden Spuren seiner Blätter."
+  },
+  "description": {
+    "de": "Eine kleine Figur aus drei Zweigen zieht über die Lichtung. Ihr Spiegelbild lässt sich kippen und verschieben. Die Längen bleiben gleich. Die Spur verblasst nach wenigen Augenblicken."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
