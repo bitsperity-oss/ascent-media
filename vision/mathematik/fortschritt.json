@@ -483,7 +483,8 @@
     "m11g01": "src/m11g01/main.js · Gleiche Uhr, Schatten in senkrechtem Licht, Seitenansicht und synchronisierte Wiederholung im geteilten Bild. Acht Ascent-Ansichten, strict bestanden.",
     "m11g02": "src/m11g02/main.js · Ortsprobe in drei Gleichungen, Strahl, Strecke und Umkehr. Parameterfenster mit Randkontakt separat getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m11g03": "src/m11g03/tour.js · Alle drei Spurpunkte per Klick und Touch, Anfang auf der Skala und Ende im Raum gesetzt, Sonderfälle ohne einzelnen Spurpunkt. Acht Ascent-Ansichten, strict bestanden.",
-    "m11g04": "src/m11g04/main.js · Vier Lagen, Umparametrisierung, unterschiedliche Wege zum selben Ort und Widerspruch in der Höhe. Acht Ascent-Ansichten, strict bestanden."
+    "m11g04": "src/m11g04/main.js · Vier Lagen, Umparametrisierung, unterschiedliche Wege zum selben Ort und Widerspruch in der Höhe. Acht Ascent-Ansichten, strict bestanden.",
+    "m11g05": "src/m11g05/tour.js · Unabhängige Vorhersagen für drei Lagen, Kameraschwenk nach Abgabe, Gegenbeispiel zur Höhenregel. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

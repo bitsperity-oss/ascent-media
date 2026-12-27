@@ -1,0 +1,33 @@
+{
+  "name": "m11g05",
+  "title": {
+    "de": "Was die Draufsicht verbirgt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Lines in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Die Draufsicht zeigt eine Kreuzung. Trägt diese Beobachtung einen Beweis? Du entscheidest vor dem Blick von der Seite."
+  },
+  "description": {
+    "de": "Vergleiche drei Geraden mit der x-Achse. Belege jede Entscheidung durch Parameter, Richtungen und die verbleibende Koordinate. Prüfe zum Schluss eine allgemeine Behauptung an einem Gegenbeispiel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
