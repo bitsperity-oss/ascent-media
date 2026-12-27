@@ -15,7 +15,8 @@ async function handbook() {
     if(!row.startsWith("| "))continue;
     const [,title,links,note]=row.split("|").map(s=>s.trim());
     const ids=[...links.matchAll(/src\/(m\w+)\/(?:main|tour)\.js/g)].map(m=>m[1]);
-    if(ids.length)entries.push({title,ids,note:note.replaceAll("`",""),names:[...note.matchAll(/`(\w+)`/g)].map(m=>m[1])});
+    const demo=links.includes("tools/math/map-preview.js")?"map":undefined;
+    if(ids.length||demo)entries.push({title,ids,demo,note:note.replaceAll("`",""),names:[...note.matchAll(/`(\w+)`/g)].map(m=>m[1])});
   }
   return entries;
 }

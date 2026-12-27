@@ -3,6 +3,7 @@ import { readFile,readdir } from "node:fs/promises";
 import { createServer } from "node:http";
 import { relative,join,sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { build } from "esbuild";
 import { pack,isWorkFile } from "@bitsperity/ascent-work";
 import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window";
 import { load } from "../../vision/mathematik/plan.mjs";
@@ -15,11 +16,34 @@ const staticFiles=new Map([
   ["/",["text/html","./player.html"]],
   ["/player.js",["text/javascript","./player.js"]],
   ["/player.css",["text/css","./player.css"]],
+  ["/guide.css",["text/css","./guide.css"]],
   ["/window.js",["text/javascript",sdk]],
   ["/parcel.js",["text/javascript",new URL("parcel.js",sdk)]],
   ["/fraunces.woff2",["font/woff2","../../shared/together/public/fonts/fraunces.woff2"]],
   ["/plex-sans.woff2",["font/woff2","../../shared/together/public/fonts/plex-sans.woff2"]]
 ]);
+
+// The overview is optional. Only build its two fixed entry points on first
+// use. No source path, arbitrary import or user search term comes from a URL.
+const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"]]);
+async function compile(entry){
+  const source=fileURLToPath(new URL(entry,import.meta.url));
+  const result=await build({entryPoints:[source],bundle:true,format:"esm",target:"es2022",
+    external:["/guide-map.js"],write:false});
+  return result.outputFiles[0].contents;
+}
+async function describe(ids){
+  const data={};
+  const items=Array.from(ids);
+  for(let i=0;i<items.length;i+=24){
+    await Promise.all(items.slice(i,i+24).map(async id=>{
+      const info=JSON.parse(await readFile(join(root,id,"work.json"),"utf8"));
+      data[id]={summary:info.summary.de,description:info.description.de,
+        place:info.place,msc:info.tags.find(tag=>tag.startsWith("msc2020-")).slice(8).toUpperCase()};
+    }));
+  }
+  return JSON.stringify(data);
+}
 
 async function prepare(id) {
   const dir=join(root,id);
@@ -52,7 +76,8 @@ export async function player({preview=[],port=0}={}) {
       year:yearInfo(plan.years.find(g=>g.topics.includes(topic)),topic),
       paper:works.length===topic.works.length?paper(plan,topic):undefined});
   }
-  let recent=new Map();
+  const recent=new Map(),bundles=new Map();
+  let descriptions;
   function open(id) {
     if(!recent.has(id)){
       if (recent.size>=4) recent.delete(recent.keys().next().value);
@@ -71,6 +96,11 @@ export async function player({preview=[],port=0}={}) {
     try {
       if(path==="/shell") return res.writeHead(200,SHELL_HEADERS).end(SHELL);
       if(path==="/catalogue") return send("application/json",JSON.stringify(topics));
+      if(path==="/descriptions")return send("application/json",await (descriptions??=describe(ids)));
+      if(guides.has(path)){
+        if(!bundles.has(path))bundles.set(path,compile(guides.get(path)));
+        return send("text/javascript",await bundles.get(path));
+      }
       if(path==="/") res.setHeader("content-security-policy","default-src 'self'; img-src 'self' data:; frame-src http://"+host+"/shell; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'");
       if(staticFiles.has(path)){
         const [type,file]=staticFiles.get(path);

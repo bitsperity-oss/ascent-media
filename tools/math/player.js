@@ -12,7 +12,42 @@ function button(text,handler,active) {
   element.onclick=handler;
   return element;
 }
-let handle,sequence=0;
+let handle,sequence=0,map,finder;
+function page(active){
+  get("show").hidden=true;
+  get("library").hidden=false;
+  get("grades").hidden=get("playlists").hidden=active!=="browse";
+  get("guide").hidden=active==="browse";
+  for(const name of ["browse","find","valley"]){
+    if(name===active)get(name).setAttribute("aria-current","page");
+    else get(name).removeAttribute("aria-current");
+  }
+}
+function leaveGuide(){
+  map?.destroy();map=undefined;
+  get("guide").replaceChildren();
+}
+async function overview(grade,ticket){
+  const guide=await import("./guide.js");
+  if(ticket!==sequence)return;
+  if(grade){
+    page("valley");
+    get("browse").href="#"+grade+"A";
+    get("valley").href="#tal/"+grade;
+    if(map)map.display(grade);
+    else {
+      map=guide.showValley(get("guide"),topics,grade);
+      window.scrollTo(0,0);
+    }
+  }else{
+    finder??=guide.makeFinder(topics);
+    const showResults=await finder;
+    if(ticket!==sequence)return;
+    page("find");
+    window.scrollTo(0,0);
+    showResults(get("guide"));
+  }
+}
 function idOf(grade){return grade==="Brücken"?grade:"Klasse "+grade;}
 function route(hash) {
   if(location.hash==="#"+hash) render();
@@ -89,6 +124,10 @@ function ending(topic) {
   section.append(label("small","Zum Abschluss der "+topic.grade+". Klasse"),label("h3","Dein Jahresbeweis"),
     label("p",proof),fold("Ein erster Gedanke",hint),fold("Den eigenen Beweis vergleichen",solution),nav,
     fold("Blick auf das ganze Jahr",zoom));
+  const mapLink=label("a","Sieben Jahre im Blick →");
+  mapLink.href="#tal/"+topic.grade;
+  mapLink.className="to-map";
+  section.append(mapLink);
   if(next){
     const onward=button("Weiter in Klasse "+next.grade+" · "+next.year.start.title,()=>route(next.id));
     onward.className="new-year";
@@ -97,8 +136,9 @@ function ending(topic) {
   return section;
 }
 function shelf(topic,returning=false) {
-  get("show").hidden=true;
-  get("library").hidden=false;
+  page("browse");
+  get("browse").href="#"+topic.id;
+  get("valley").href="#tal/"+(topic.year?topic.grade:7);
   get("grades").replaceChildren(...grades.map(g=>button(idOf(g),()=>route(topics.find(t=>t.grade===g).id),g===topic.grade)));
   const year=topics.filter(t=>t.grade===topic.grade);
   get("topics").replaceChildren(...year.map(t=>button(t.id+" · "+t.title,()=>route(t.id),t===topic)));
@@ -142,21 +182,26 @@ function shelf(topic,returning=false) {
 
 async function render() {
   const ticket=++sequence;
-  handle?.close();
+  handle?.close();handle=undefined;
   get("error").textContent="";
   if(!topics.length) { get("error").textContent="Noch keine fertigen Werke vorhanden.";return; }
   const hash=location.hash.slice(1);
+  const valley=/^tal\/(7|8|9|10|11|12|13)$/.exec(hash);
+  if(valley)return overview(Number(valley[1]),ticket);
+  leaveGuide();
+  if(hash==="suche")return overview(null,ticket);
+  const found=hash.startsWith("fund/");
   const annual=hash.startsWith("jahr/");
   const [,yearEnd,detour]=hash.split("/");
   const closing=hash.startsWith("beweis/")&&topics.find(t=>t.id===yearEnd&&t.year?.end);
   if(closing&&!closing.year.end.paths.includes(detour))return shelf(closing,true);
-  const id=closing?detour:annual?hash.slice(5):hash;
+  const id=closing?detour:annual||found?hash.slice(5):hash;
   const topic=topics.find(t=>t.works.some(w=>w.id===id));
   if(!topic) return shelf(topics.find(t=>t.id===id)??topics[0]);
   const list=annual?topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works)
-    :closing?topic.works.filter(w=>w.id===id):topic.works;
+    :closing||found?topic.works.filter(w=>w.id===id):topic.works;
   const pos=list.findIndex(w=>w.id===id), work=list[pos], next=list[pos+1];
-  const exit=()=>route(closing?"beweis/"+closing.id:topic.id);
+  const exit=()=>route(found?"suche":closing?"beweis/"+closing.id:topic.id);
   function advance(){
     if(next)return route((annual?"jahr/":"")+next.id);
     if(annual&&topic.year?.end&&list.length===topic.year.count)return route("beweis/"+topic.id);
@@ -166,10 +211,10 @@ async function render() {
   get("show").hidden=false;
   get("bar").hidden=single;
   get("current").textContent=topic.id+" · "+work.title+" · "+(pos+1)+"/"+list.length;
-  get("leave").textContent=closing?"← Jahresbeweis":"← Übersicht";
+  get("leave").textContent=found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
   get("leave").onclick=exit;
-  get("skip").onclick=advance;
-  get("skip").textContent=next?"Weiter →":"Ende";
+  get("skip").onclick=found?()=>route(topic.id):advance;
+  get("skip").textContent=found?"Zum Thema →":next?"Weiter →":"Ende";
   const response=await fetch("/play/"+id);
   if(!response.ok) throw new Error("Werk nicht verfügbar");
   const parcel=decodeParcel(new Uint8Array(await response.arrayBuffer()));

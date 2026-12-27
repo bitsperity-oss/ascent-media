@@ -17,6 +17,14 @@ node tools/math/dependencies.js --json core/motion.js tasks/handles.js
 
 Der [Index](../../tools/math/dependencies.js) verwendet die aufgelösten Importe von esbuild vor dem Entfernen ungenutzten Codes. Er berücksichtigt Stylesheets und die vom Build eingefügten Grunddateien. Pro Werk zeigt er einen kürzesten Weg zu einer der angegebenen Dateien. Ein geänderter Export kann unbenutzt sein und das Paket dadurch bytegleich bleiben. Bei Änderungen am Build, an Metadaten oder beim Entfernen von Importen den vollständigen Build ausführen. Nach Änderungen am Quelltext das Atelier neu erzeugen.
 
+## Maßstäbe und Kamerafahrten
+
+Im Bausteinverzeichnis nach „Jahreskarte“ suchen und die Vorschau öffnen. Den Ring auf ein Gefäß setzen und den Regler bewegen. Für die sieben Schuljahre im Player `npm run mathematics` starten und die lokale Adresse mit `#tal/7` öffnen. `node tools/math/guide-tour.js` prüft die Navigation samt Suche, Rückkehr und der Variante ohne Hintergrundzeichnung.
+
+- [Kartenfenster](models/map-window.js) arbeiten in Metern nach Osten und Süden. In `mapWindow([4.5,2.5])(k)` bezeichnet k die Zoomstufe ab null. `at([x,y])` liefert die relative Bildlage, `world([u,v])` den Ort. Bei doppelter Breite und Höhe viertelt sich der Bildanteil eines festen Gegenstands. `mapFlight` hält bei fehlenden Auflösungen die letzte vollständige Ansicht und startet auch Richtungswechsel am sichtbaren Ort.
+- [Kartenebenen](view/map-layers.js) zeichnen die Nachbarauflösungen im selben Koordinatensystem und blenden nur im überstehenden Rand über. Für ein einzelnes Werk genügt `mapLayers` mit einem kleinen Speicher. Für die [Jahreskarte](../../tools/math/guide-art.js) zeichnet ein [Worker](../../tools/math/guide-map.js) die sieben Raster einmal. Die Kamerafahrt verwendet nur diese Bilder. Ohne Bewegungen springt die Darstellung direkt zur Zielstufe. Es laufen keine Animationen weiter, wenn das Bild steht.
+- Die [Landschaft](scenes/catchment-map.js) ist ein gezeichnetes Modell. Fläche und Maßstab beziehen sich auf die waagerechte Projektion. Das Dach bleibt an der Stelle (0, 0), während Pflanzen, Wege und die Umgebung hinzukommen. Die Grundfläche von 3 m² entspricht der Regensituation in 7L. Der sichtbare Ausschnitt ist anfangs 11,25 m² und zuletzt 46 080 m² groß.
+
 ## Ein Werk bauen
 
 - Das [Fachverzeichnis](../../vision/mathematik/faecher.json) und der [Plan](../../vision/mathematik/README.md) liefern die Metadaten. `descriptor(id, summary, description)` erzeugt das deutsche `about.json`. Ein Werk hat eigene Texte, Aufgaben, Szenen und eine Vorschau in `src/<id>`. Die Prüfliste, Lösungen anderer Werke und Produktionsdaten werden nie in das Paket kopiert.
@@ -46,6 +54,9 @@ Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrol
 
 | Lernhandlung | Einstieg in den Quellcode | Entscheidende Eigenschaft |
 |---|---|---|
+| Jahreskarte und Maßstäbe | [Vorschau](../../tools/math/map-preview.js) | `mapWindow`, `mapTiles` und `mapFlight` halten Ortsangaben während der Fahrt in Metern fest. `mapTile`, `showMap` und `mapLayers` verwenden dieselbe Projektion für benachbarte Auflösungen. |
+| Jahreskarte zeichnen | [Vorschau](../../tools/math/map-preview.js) | `catchmentMap` verbindet `gardenPlan`, `rosette`, `rainBarrel` und `glassRoof` mit `meadowFloor`, `grove` und `watercourse`. `raster` funktioniert auch im Worker. |
+| Jahreskarte bebauen | [Vorschau](../../tools/math/map-preview.js) | `pitchedRoof`, `rail`, `footbridge`, `gravel` und `lilyPool` verwenden Meter für Länge und Breite. |
 | Eine Vermutung durch Spielen entwickeln | [Wasserteiler](../../src/m07d01/main.js), [Insel im Glas](../../src/m07e01/main.js) | `live` verbindet diskrete Schalter mit der Simulationszeit. `observe` nimmt auch dieselben Instrumente wie ein späteres Arbeitsblatt an. `instrument` trennt Ziel und bewegte Anzeige. |
 | Einen Vorgang in Ruhe ansehen | [Wasserportionen](../../src/m07d02/main.js), [Grundwert](../../src/m07e04/main.js) | `sequence` schneidet Kapitel aus derselben Zeitleiste. `shot.t` bezeichnet Filmzeit, `m.t` Kapitelzeit, `beat.t` Zeit seit Beginn der Zeile. Alle drei lassen sich direkt anspringen. |
 | Etwas konstruieren | [Steg](../../src/m07d04/main.js) | `handles` nimmt die Griffposition in Bildkoordinaten entgegen und schreibt über dieselben Felder wie Tastatur und Regler. Prüfe für die Abgabe die Modellwerte. |
@@ -200,6 +211,20 @@ Eine Vergrößerung kann einen Unterschied sichtbar machen. Ob die behauptete Gr
 | Eine Entscheidung verteidigen | [Tropfen](../../src/m13l01/main.js), [Maßstab](../../src/m13l03/main.js), [Entwurf](../../src/m13l07/main.js) | `overflowRun` unterscheidet Randkontakt, Überlauf, tatsächliche Entnahme und Restmenge. `spillBench` und `overflowTrace` teilen sich Höhe und Zeit. `linearStaff` prüft Maßstab und Einzelmarke getrennt. `rimGlass` löst die beiden benachbarten Maße vor dem Rückrechnen in Milliliter auf. |
 
 Bei abhängigen Eingaben liest die Prüffunktion alle zur Entscheidung benötigten Werte aus ihrem zweiten Argument. So kann `evaluate` nach einer Änderung gezielt die veralteten Rückmeldungen zurücknehmen. Eine korrekte Antwort zu einem anderen, unabhängigen Teil bleibt stehen. Im [Gegenbeispiel zum Pegel](../../src/m13k06/main.js) hängt der richtige Term von der selbst gewählten Höhe ab. Die Prüfung umfasst verschiedene richtige Konstruktionen.
+
+### Beschriftungen und Lesedauer messen
+
+```sh
+npm run math:inspect -- m08d01 m12e04
+npm run math:inspect -- --device wide --calm 7F
+npm run math:inspect -- --device phone --at 14.1,17.9 m08d01
+```
+
+Der [Prüfer](../../tools/math/inspect-film.js) liest im echten Ascent-Fenster die Zeichenpositionen der Hauptleinwand, die Filmtexte und die Lage der Bedienelemente. Ohne Zeitangaben nimmt er zwei Stichproben je Einstellung, bei reduzierter Bewegung eine. Zulässig sind Film-IDs, Themen und Klassen. Geräte sind `desktop`, `phone`, `narrow`, `wide`, `mini` und `pad`. Die JSON-Berichte unter `.look/math/sight/` enthalten auch kleine Schriften in CSS-Pixeln. Sie gehören nicht zum Werk.
+
+- Ab 18 Zeichen pro Sekunde im Text oder 20 einschließlich der Formel wird die Einstellung zum Gegenlesen markiert. Das sind interne Suchhilfen. Eine schon bekannte Formel, ein neuer Fachbegriff und eine stumme Bildfolge verlangen verschiedene Lesezeiten.
+- Mögliches Überdecken oder Abschneiden am Rand anhand eines Bildes prüfen. Später gezeichnete Ebenen, gedrehte Beschriftungen, Schrift in vorbereiteten Texturen und bewegte Übergänge erfordern einen eigenen Blick. Dafür etwa `node tools/math/look.js --at=17.9 m08d01` verwenden. Bei Überbreite, Skriptfehlern oder Ausgaben wie `NaN` meldet das Werkzeug einen Fehler.
+- Ein [gezielter Versuch](../../tools/math/film-probe.js) kann mit `inspectFilm(frame,{at:[14,17.9]})` die tatsächlich gezeichneten Werte am Anfang und Ende einer Gleichung prüfen. Der Aufruf hält den Film an und lässt ihn bei der letzten geprüften Zeit stehen. Er verändert die Ausgabe des Werks nicht.
 
 ### Im Ascent-Fenster prüfen
 

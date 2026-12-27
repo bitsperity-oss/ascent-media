@@ -6,6 +6,8 @@ Was bedeutet die Kerbe auf halber Höhe? In Klasse 7 markiert sie drei Liter in 
 
 **Fertige Werke ansehen** mit `npm run mathematics` im Medien-Repository nach `npm ci`. Den angezeigten lokalen Link öffnen. Mit `#7F` gelangt man zum Piloten. Die [gemeinsame Bühne](../../shared/math/README.md) erzeugt einzeln spielbare Ascent-Werke. Der lokale Player spielt sie in der Reihenfolge des Plans und bietet für vollständige Themen Aufgaben zum Ausdrucken an. Beim Drucken bleiben aufgeklappte Hilfen und Lösungen verborgen. Beim Schließen werden die Antworten verworfen.
 
+**Die Jahreskarte für Lernende** öffnet sich im selben Player unter `#tal/7`. Von Jahr zu Jahr verdoppeln sich beide Seiten des Bildausschnitts. Die hellen Ecken zeigen, wie viel Platz die vorherige Ansicht einnimmt. Unter der Karte führen vier Fragenreihen von Klasse 7 bis 13. Jede Station öffnet das zugehörige Thema mit seinen Voraussetzungen. `#suche` findet auch Formate wie „Konstruktion“, Lernziele wie „Verstehen“ und Einträge der Fachsystematik wie `97H20`. Beim Zurückkehren aus dem Werk bleibt der Treffer ausgewählt. Die Filter gelten nur auf dieser Seite.
+
 Der Atlas ist eine lokale HTML-Datei für Redaktion und Produktion. Im Browser die Jahrgangsfrage aufklappen, ein Thema wählen und Werke aufklappen. Die Suche findet auch IDs wie `m07f03` oder Codes wie `97I50`. Die Filter zeigen die verschiedenen Lernabsichten innerhalb eines Themas. Am Ende stehen der spätere Abruf, zugehörige Aufgaben aus dem Lehrplanabgleich und Verbindungen zu folgenden Themen. Das sind Entwürfe mit Lösungshinweisen für die Redaktion. Den Produktionsstand dokumentiert [fortschritt.json](fortschritt.json).
 
 ## Sieben Jahresplaylists

@@ -1,4 +1,5 @@
 import { el,button } from "../../shared/math/stage/dom.js";
+import { mapPreview } from "./map-preview.js";
 import { paper } from "../../shared/math/material/fibre.js";
 import { groups,short,grade,componentSearch } from "./component-search.js";
 
@@ -14,7 +15,7 @@ const row=(...content)=>el("div",{class:"row"},...content);
 const option=(value,text)=>el("option",{value},text);
 const clear=()=>{query.value=group.value=year.value="";direct.checked=false;};
 const amount=n=>n===1?"1 Werk":n+" Werke";
-get("info").textContent=graph.modules.length+" Dateien aus "+graph.works.length+" Werken und der Galerie. Wähle eine Datei, um ihre Verwendung zu sehen.";
+get("info").textContent=graph.modules.length+" Dateien aus "+graph.works.length+" Werken, der Jahreskarte und der Galerie. Wähle eine Datei, um ihre Verwendung zu sehen.";
 for(const [id,title] of Object.entries(groups))group.append(option(id,title));
 for(const id of new Set(graph.works.map(grade)))year.append(option(id,id==="V"?"Brücken":"Klasse "+id));
 
@@ -55,6 +56,11 @@ function show({item,usage}){
     if(!i)box.append(el("div",{class:"note"},el("strong",{},title),el("p",{},note)));
     else box.append(el("details",{class:"note"},el("summary",{},title),el("p",{},note)));
   }
+  const map=examples.some(e=>e.demo==="map");
+  if(map){
+    box.append(mapPreview(),row(source("tools/math/map-preview.js","Vorschau"),
+      source("tools/math/guide-art.js","Kamerafahrt"),source("tools/math/guide-map.js","Hintergrundzeichnung")));
+  }
   const relations=el("div",{class:"related"});
   for(const [label,paths] of [["Verwendet selbst",file.imports],["In anderen Bausteinen",parents]]){
     if(paths.length)relations.append(el("details",{},el("summary",{},label+" ("+paths.length+")"),pathList(paths)));
@@ -85,7 +91,9 @@ function show({item,usage}){
   append();
   const helper=el("p",{class:"helper"},"Die Werkvorschau zeigt das Titelbild. Der Pfad nennt die beteiligten Dateien vor dem Entfernen ungenutzten Codes. Zum Abspielen im lokalen Player die Werk-ID mit # an die Adresse anhängen.");
   if(name==="scenes/tasting.js")grid.append(el("a",{href:"gallery.html"},"In der Galerie ansehen →"));
-  detail.replaceChildren(box,relations,head,grid,extra,helper);
+  if(map&&!total)detail.replaceChildren(box,relations,el("p",{class:"helper"},
+    "Im lokalen Player mit npm run mathematics öffnen. Hänge #tal/7 an die Adresse an. Die Jahreskarte verbindet die Playlists und ist kein eigenes Werk."));
+  else detail.replaceChildren(box,relations,head,grid,extra,helper);
 }
 
 let selected;

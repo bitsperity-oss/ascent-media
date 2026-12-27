@@ -6,7 +6,7 @@ export const groups={material:"Material",scenes:"Szenen",view:"Darstellung",mode
   tasks:"Aufgaben",stage:"Bühne",core:"Grundlagen"};
 
 const highlights=["material/crystal.js","core/motion.js","tasks/handles.js","stage/sequence.js",
-  "models/overflow-run.js","view/overflow-trace.js","scenes/roof-journey.js","material/wood.js"];
+  "models/overflow-run.js","view/overflow-trace.js","scenes/roof-journey.js","material/wood.js","scenes/catchment-map.js"];
 
 export function componentSearch(graph) {
   const {trace,users}=indexImports(graph);
@@ -15,7 +15,7 @@ export function componentSearch(graph) {
     const usage=trace([path]).map(({work,route})=>({work,route,
       terms:key([work.title,work.topic,work.subject,work.format,work.id,work.field.msc,...work.field.path].join(" "))}));
     const examples=graph.examples.filter(row=>row.names.some(s=>file.exports.includes(s))
-      &&usage.some(u=>row.ids.includes(u.work.id)));
+      &&(row.demo||usage.some(u=>row.ids.includes(u.work.id))));
     const terms=key([name,...file.exports,groups[group]].join(" "));
     const lessons=key(examples.map(row=>row.title).join(" "));
     const rank=highlights.indexOf(name);
