@@ -1,0 +1,33 @@
+{
+  "name": "m07j06",
+  "title": {
+    "de": "Eine Null zu viel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics",
+    "Measures of Center"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Aus 8 wird 80. Welche Spuren hinterlässt die zusätzliche Null in Mittelwert, Median und Spannweite?"
+  },
+  "description": {
+    "de": "Eine fehlerhafte Abschrift ändert nur den größten der fünf Werte. Rechne beide Reihen durch und begründe, warum nur zwei der drei Kennzahlen auf die Null reagieren. Prüfe, wann sich auch der Median verschiebt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
