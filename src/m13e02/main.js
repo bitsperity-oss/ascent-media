@@ -11,7 +11,7 @@ import { notation,frac,tint } from "../../shared/math/view/notation.js";
 import { decimal } from "../../shared/math/view/plot.js";
 
 const table=forestTable(),wood=birchTriangle(771),v=[[0,0],[6,0],[0,3]],end=v.map(q=>q.map(x=>x+3));
-const g=plane([-.6,9.7],[-.65,6.65],[7,26,477,330],true);
+const g=plane([-.6,9.7],[-.65,6.65],[41,30,415,325],true);
 const real=["1/3","1/3","1/3"],fake=[0,"1/3","1/3"];
 const position=(q,w)=>g.point(...weightedPoint(q,w).point.map(x=>x.number()));
 const journey=(w,t)=>interpolate(position(v,w),position(end,w),t);
@@ -47,7 +47,7 @@ function slide({ctx,p,m}){
   group(ctx,{opacity:t*.56},()=>polygon(ctx,v.map(q=>g.point(...q)),p.grid,p.ink,2.4));
   wood(ctx,p,points,{fade:.25});
   line(ctx,[A,s],p.ink,2,[7,6]);
-  for(const [i,u] of points.entries())tack(ctx,...u,{r:6,name:"ABC"[i],offset:[[-14,21],[14,20],[-20,0]][i],color:p.ink});
+  for(const [i,u] of points.entries())tack(ctx,...u,{r:6,name:"ABC"[i],offset:[[20,-19],[14,-20],[18,-15]][i],color:p.ink});
   dot(ctx,...s,9,p.mark,p.paper,2.5);
   const square=[[-11,-11],[11,-11],[11,11],[-11,11],[-11,-11]].map(([x,y])=>[x+q[0],y+q[1]]);
   line(ctx,square,p.paper,6);line(ctx,square,p.other,3.8);
@@ -135,31 +135,31 @@ function close({ctx,p,m}){
 }
 sequence([
   {paint:intro,paper:"night",lines:[
-    [0,"Drei Fäden laufen von den Ecken zur jeweils gegenüberliegenden Seitenmitte. Stell dir vor, du drückst am Schnittpunkt einen kleinen Messingstift in die Rinde."],
+    [0,"Drei Fäden verbinden die Ecken mit den gegenüberliegenden Seitenmitten. Drücke am Schnittpunkt einen Stift in die Rinde."],
     [8,"Die Lage des Stifts gehört zum Dreieck. Eine gute Formel für diesen Punkt muss etwas ganz Einfaches können."],
     [15,"Wenn wir das Dreieck verschieben, muss der Punkt genau mitwandern. Welche Rolle spielen dabei die Koordinaten?"]
   ]},
   {paint:zero,paper:"linen",lines:[
-    [24,"Die kleinen Buchstaben stehen für die Ortsvektoren der Ecken. Sie führen vom Ursprung zu den Punkten. A liegt zunächst im Ursprung."],
+    [24,"Die kleinen Buchstaben sind Ortsvektoren vom Ursprung zu den Ecken. A liegt zunächst im Ursprung."],
     [31,"Die drei Vektoren addieren und durch drei teilen liefert den bekannten Schnittpunkt. Jeder trägt mit Gewicht ein Drittel bei."],
     [39,"Was wäre, wenn wir den ersten Vektor einfach weglassen? Auch b plus c geteilt durch drei ergibt zwei und eins."],
     [47,"Im ersten Bild stimmen die Ergebnisse überein. Das liegt allein daran, dass a gerade der Nullvektor ist."]
   ]},
   {paint:slide,paper:"meadow",lines:[
-    [55,"Der Kreis zeigt alle drei Beiträge. Das Quadrat lässt den Beitrag von A aus. Noch liegen beide Markierungen übereinander."],
+    [55,"Der Kreis enthält alle drei Beiträge. Beim Quadrat fehlt der von A. Beide liegen noch übereinander."],
     [62,"Verschiebe die Rinde drei Einheiten nach rechts und drei nach oben. Der Kreis bleibt am selben Ort der Rinde. Das Quadrat fällt zurück."],
     [71,"Der Stift sitzt jetzt bei fünf und vier. Das Quadrat liegt bei vier und drei. In jeder Richtung fehlt ihm eine Einheit."],
     [79,"Jeder der drei Ortsvektoren hat dieselbe Verschiebung t erhalten. Die zweite Formel nimmt von t nur zweimal ein Drittel mit."]
   ]},
   {paint:general,paper:"tide",lines:[
-    [89,"Ersetze die Drittel durch drei beliebige reelle Zahlen, die Gewichte Alpha, Beta und Gamma. Wir halten sie während des Verschiebens fest."],
+    [89,"Ersetze die Drittel durch drei reelle Gewichte α, β und γ. Sie bleiben beim Verschieben fest."],
     [97,"Jeder Ortsvektor erhält dasselbe t. Multipliziere in allen drei Klammern aus."],
     [105,"Die alten Beiträge ergeben zusammen x. Was von der Verschiebung mitkommt, ist die Summe der drei Gewichte mal t."],
     [115,"Ist die Summe eins, bewegt sich der Punkt genau mit. Umgekehrt muss bei jedem von null verschiedenen t der Faktor eins sein, damit die Verschiebung stimmt."],
     [125,"Eine Linearkombination mit Gewichtssumme eins heißt affine Kombination. Das Kriterium gilt genauso für mehr Punkte und im Raum."]
   ]},
   {paint:origin,paper:"linen",lines:[
-    [135,"Wechsle die Perspektive. Das Dreieck und der Punkt X bleiben jetzt liegen. Wir verschieben nur den Ursprung des Koordinatensystems und behalten die Achsenrichtungen bei."],
+    [135,"Lass Dreieck und Punkt X liegen. Verschiebe jetzt nur den Ursprung des Koordinatensystems. Die Achsen behalten ihre Richtungen."],
     [144,"Alle Pfeile zu den Ecken beginnen an der neuen Stelle. Auch der Pfeil zu X muss dort beginnen."],
     [151,"Wandert der Ursprung um t, ändern sich die Ortsvektoren um minus t. Bei Gewichtssumme eins bekommt x dieselbe Korrektur. Der geometrische Punkt bleibt genau derselbe."],
     [162,"Deshalb können wir den Ursprung für einen Beweis bequem wählen. Wir müssen zuvor wissen, dass die Formel von dieser Wahl unabhängig ist."]
@@ -172,7 +172,7 @@ sequence([
   ]},
   {paint:beyond,paper:"linen",lines:[
     [206,"Dasselbe geht im Dreieck. Starte bei C und trage von dort den ganzen Pfeil von A nach B noch einmal ab."],
-    [216,"X liegt außerhalb des Dreiecks. Das Gewicht von A ist minus eins, die beiden anderen sind eins. Die Konstruktion wandert trotzdem genau mit."],
+    [216,"X liegt außerhalb des Dreiecks. A erhält das Gewicht −1, B und C jeweils 1. Trotzdem wandert X genau mit."],
     [224,"Solche Gewichte sind als Rechenregel sinnvoll. Als Anteile einer tatsächlichen Masse wären negative Zahlen hier unmöglich."]
   ]},
   {paint:close,paper:"meadow",lines:[
