@@ -1,0 +1,32 @@
+{
+  "name": "m07e01",
+  "title": {
+    "de": "Die Insel im Glas"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 1.75,
+  "summary": {
+    "de": "Heb ein Stück Rinde aus dem Glas und verteile das Wasser im Morgenlicht. Was bleibt gleich, wenn die beiden Spiegel wandern?"
+  },
+  "description": {
+    "de": "Zwei Gläser teilen sich einen Liter. Mit der Rinde ändert sich der Wasserstand. Die Mengenanzeige zählt nur das Wasser. Du kannst jede Verteilung von null bis hundert Teilen erproben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
