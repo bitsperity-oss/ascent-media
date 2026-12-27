@@ -239,7 +239,8 @@
     "m09b02": "src/m09b02/main.js · Ähnliche Dreiecke und Seitennamen, Einheitenkürzung, drei Quotienten und Gegenprobe am 10-m-Weg geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09b03": "src/m09b03/tour.js · Seiten beider Standorte, Blickpfeil nach Fehlzuordnung, unveränderte Hypotenuse und Tausch der vier Brüche geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09b04": "src/m09b04/tour.js · Andere Schreibweisen für Quadrate und Doppelbrüche, Begründung der Division und beide Beweisformen für den Ergänzungswinkel geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09b05": "src/m09b05/main.js · Grad und Prozent, am beweglichen Strahl eingegrenzter Winkel, DEG und RAD sowie Vorwärtsprobe an der Rampe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09b05": "src/m09b05/main.js · Grad und Prozent, am beweglichen Strahl eingegrenzter Winkel, DEG und RAD sowie Vorwärtsprobe an der Rampe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09b06": "src/m09b06/tour.js · Steg mit Markierung aller drei Seiten, Fehlvorstellung 3/4 und Korrektur durch Pythagoras sowie beide Quotienten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

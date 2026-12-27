@@ -1,0 +1,32 @@
+{
+  "name": "m09b06",
+  "title": {
+    "de": "Die Rampe am Steg"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 1.5,
+  "summary": {
+    "de": "Drei Meter hinauf, vier Meter waagerecht. Jemand nennt 3/4 den Sinus. Prüfe das am Steg."
+  },
+  "description": {
+    "de": "Wähle die Seite gegenüber dem rechten Winkel und berechne die Länge der Rampe. Entscheide, welche der beiden Verhältniszahlen den Sinus und welche den Tangens beschreibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
