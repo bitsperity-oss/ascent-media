@@ -1,0 +1,32 @@
+{
+  "name": "m13i01",
+  "title": {
+    "de": "Ein Schatten verliert die Höhe"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Linear Maps"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 1.1166666666666667,
+  "summary": {
+    "de": "Zwei Perlen gleiten an einem Faden im Drahtpavillon. Was verrät ihr Schatten über den Abstand der Perlen?"
+  },
+  "description": {
+    "de": "Verfolge einen senkrechten Faden aus wechselnden Blickrichtungen. Bei parallel von oben einfallendem Licht haben alle Perlenmitten auf dem Faden denselben Bildpunkt. Eine Höhe geht verloren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

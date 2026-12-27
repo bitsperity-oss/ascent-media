@@ -701,7 +701,8 @@
     "m13h05": "src/m13h05/tour.js · Alle zwölf Zielbereiche per realem Klick und Touch angewählt. Unvollständige Winkelmengen, acht Tabellenwerte, Beweiskarten, eigener Beweis und Transfer zu z³ = −1 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13h06": "src/m13h06/tour.js · Bilder beider Achseneinheiten, freie Terme mit x und y sowie Drehsinn geprüft. Neue Probe mit −i und Umkehrfaktor getrennt mit und ohne Hilfe bearbeitet. Acht Ascent-Ansichten, strict bestanden.",
     "m13h07": "src/m13h07/tour.js · Verschiebung und Wörterbuchordnung widerlegt. Widerspruch über beide Vorzeichen und 1², eigener Beweis mit Kriterien und Grenze bei u² = −4 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-13H": "tools/math/playlist-tour.js 13H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Kreiswinkel, Rechenregeln, Wortlaut der Körperordnung, vier zusätzliche Aufgaben mit Lösungen und Übergänge ab dem Bach geprüft."
+    "review-13H": "tools/math/playlist-tour.js 13H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Kreiswinkel, Rechenregeln, Wortlaut der Körperordnung, vier zusätzliche Aufgaben mit Lösungen und Übergänge ab dem Bach geprüft.",
+    "m13i01": "src/m13i01/main.js · Zwischenstände bei 19, 26, 46, 53 und 65 Sekunden, Draufsicht, Perlenhöhen und gemeinsamer Fußpunkt geprüft. Strahlenschnitt und Verdeckung unabhängig gegen Punkt-Strecken-Abstand verglichen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
