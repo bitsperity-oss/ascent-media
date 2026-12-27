@@ -60,6 +60,27 @@ Aus derselben Größe lassen sich mehrere Ansichten gewinnen. Im [Film über Rat
 
 Mathematisch wesentliche Größen haben eigene Tests. Beispiele sind alle 64 Wehrstellungen, die Grenze des Durchflusses, der Bezugswert null und die Unterscheidung zwischen jährlicher Rundung und reiner Anzeige in Cent. `core/transitions.js` interpoliert nur Bewegungen. Eine neue Einstellung beginnt am gerade sichtbaren Bild. Die Gegenrechnung verwendet das exakte Ziel.
 
+### Wiederverwendung ab Klasse 8
+
+| Lernhandlung | Beispiel | Worauf es ankommt |
+|---|---|---|
+| Eine Formel kopieren | [Die Werkstatt spart](../../src/m08a05/main.js) | `sheet` übersetzt relative Bezüge. Die Rechenregel wird an den Ausdrücken und den tatsächlichen Zellen geprüft. |
+| Ein Stück drehen oder auseinanderziehen | [Quadrat](../../src/m08b02/main.js) | `models/dissection` trennt starre Bewegung und Flächeninhalt. `view/pieces` hält die Beschriftung beim Drehen lesbar. |
+| Messpunkte verschieben | [Pegelschreiberin](../../src/m08c06/main.js) | `graph` verwendet dieselbe Skala für Zeichenfläche und Zeiger. `lineChart` beschreibt nur das erfasste Intervall und erhält waagerechte Teilstücke. |
+| Zwei Bedingungen verknüpfen | [Saatgut](../../src/m08d07/main.js) | `solvePair` unterscheidet einen Punkt, eine Gerade, die ganze Ebene und die leere Menge. `equation` prüft äquivalente lineare Gleichungen. Die Bedeutung der Lösung gehört in die Aufgabe. |
+| Ausgeschlossene Werte sichern | [Offener Punkt](../../src/m08e06/main.js) | `reciprocal` trennt die Äste. `excluded` hält gesperrte Werte auch nach dem Kürzen fest. |
+| Grenzen und Näherungen unterscheiden | [Drei sichere Stellen](../../src/m08f07/main.js) | `roots` liefert rationale Schranken und Heron-Schritte. `radical` und `piTerm` prüfen exakte Ausdrücke unabhängig von der Anzeige gerundeter Zahlen. |
+| Lagen vergleichen | [Boot](../../src/m08g01/main.js), [Streckung](../../src/m08h02/main.js) | `orbitGrip` überführt eine Kreisbewegung in einen Winkel, `coordinates` koppelt die Zeichnung an exakte Felder. Für die eigenen Punktnamen Platz an den Achsen lassen. |
+| Abhängige Ereignisse untersuchen | [Jeder Ast](../../src/m08i02/main.js) | `urn` liefert für jeden Weg bedingte Anteile und die Pfadwahrscheinlichkeit. Die Beschriftung stammt aus demselben Knoten wie der gezeichnete Ast. |
+| Einen Versuch beurteilen | [Wiesenvergleich](../../src/m08j07/main.js) | `sample` zieht mit der gewählten Regel. Die Aufgabe bleibt bei der realisierten Stichprobe, bis ein neuer Versuch ausdrücklich ausgelöst wird. |
+| Ein Netz in Bewegung setzen | [Rindenhaus](../../src/m08k01/main.js), [Dose](../../src/m08k04/main.js) | `plate` trägt die Textur im eigenen Koordinatensystem. `painterOrder` schneidet Polygone zur Verdeckung. Beim Zylinder ist die Bogenlänge die Modellgröße, die Zahl der gezeichneten Streifen steuert die Auflösung. |
+| Eine Anordnung prüfen | [Würfelmodell](../../src/m08k07/main.js) | `blocks` nimmt Stapelhöhen entgegen. `voxelField` zählt Volumen und Außenflächen. Auch die räumliche Lage prüfen, wenn nur ein bestimmter Bauplan zulässig ist. |
+| Dasselbe Wasser auf drei Skalen verfolgen | [Fass](../../src/m08l03/main.js), [Überlauf](../../src/m08l07/main.js) | `storage` rechnet in Minuten, Litern und dm². Die Füllhöhe erscheint in cm. `knots` hält die Knickzeit bei Erreichen der Kapazität oder beim Leerlaufen exakt fest. |
+
+Für eine neue räumliche Szene zuerst Scharniere, Kantenpaare und die Längen der Flächen im Modell testen. Die Kamera aus `fit` projiziert danach auch Hilfslinien und Schatten. Eine gerade Kante bleibt beim Drehen gerade. Maßzahlen lesbar in Bildkoordinaten setzen. Werden die Kreise eines Zylindernetzes zum Rechnen benutzt, gilt der analytische Umfang auch während des Abrollens.
+
+Eine Antwort kann aus einem Bauplan, einer Zeichnung und einer Rechnung bestehen. Ein Schritt mit `validate` prüft zusätzlich zur Rechnung die Konstruktion. Mit `afterAnswer` lässt sich danach die physische Konsequenz zeigen. Die Abnahmetour sollte auch eine richtige Rechnung mit einer falschen Zeichnung versuchen und die Rückmeldung prüfen.
+
 ### Im Ascent-Fenster prüfen
 
 `npm run mathematics` startet lokal den nach Jahrgang und Thema geordneten Player. Ein einzelnes Werk prüft `node tools/math/look.js m07e03`. Mit `--cover` schreibt die Desktopansicht nach dem Laden der lokalen Schriften ein neues Vorschaubild. `node tools/math/playlist-tour.js 7E` prüft die Folge bis zum Ende, die Rückkehr, das Begleitblatt und das Verhalten beim Drucken. `node tools/math/year-tour.js 7` öffnet die zwölf Listen und jedes Werk im Jahreslauf, wechselt an allen Themengrenzen automatisch und prüft Jahresbeweis, Rückwege und gegebenenfalls den Anschluss an das nächste Jahr. Die Testdateien liegen unter `.look/`. Die deutsche Fassung bleibt auch bei englischer Hostsprache deutsch.
