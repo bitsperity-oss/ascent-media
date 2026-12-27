@@ -374,7 +374,9 @@
     "m10e04": "src/m10e04/main.js · Horizontale und vertikale Testlinie mit allen Treffern auf gleich skalierten Achsen. Strenge Monotonie und beide Verkettungen mit Gegenprobe für negative Zahlen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10e05": "src/m10e05/tour.js · Alle drei Graphen mit Zielkoordinaten, Wurzelrand und Variablenwechsel durchgerechnet. Direkter Mausklick, Touch, Bruch- und Tastatureingabe getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m10e06": "src/m10e06/tour.js · Liniengriffe per Touch, Klick und Tastatur getestet. Vertauschte Asymptoten werden erkannt. Symmetrieprobe für das eingegebene Paar und beliebiges d > 0. Acht Ascent-Ansichten, strict bestanden.",
-    "m10e07": "src/m10e07/tour.js · Testhöhe, beide Urbilder und zulässiger Ast geprüft. Neue Probe zum linken Betragsast mit getrenntem Nachweis nach Hilfe und bei eigenständiger Lösung. Acht Ascent-Ansichten, strict bestanden."
+    "m10e07": "src/m10e07/tour.js · Testhöhe, beide Urbilder und zulässiger Ast geprüft. Neue Probe zum linken Betragsast mit getrenntem Nachweis nach Hilfe und bei eigenständiger Lösung. Acht Ascent-Ansichten, strict bestanden.",
+    "m10e08": "src/m10e08/tour.js · Zulässige und gesperrte Position, Wurzelterm, Rand, beide Verkettungen und Bildpunkt geprüft. Exakte Gleichwertigkeit mit anders skaliertem Radikanden getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "review-10E": "tools/math/playlist-tour.js 10E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Eisblume, Parität, Lücken, Spiegelung, Punkttransport und Asymptoten führen zur eigenständig geschriebenen Umkehrfunktion. Begleitblatt mit Symmetrie, zwei Umkehrungen und Polanalyse."
   },
   "resume": null
 }
