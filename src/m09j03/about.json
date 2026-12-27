@@ -1,0 +1,32 @@
+{
+  "name": "m09j03",
+  "title": {
+    "de": "Vier Vögel auf einem Ast"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 2.4166666666666665,
+  "summary": {
+    "de": "Setze vier Holzvögel auf einen Ast. Baue eine Reihenfolge mit zwei Bedingungen und nutze Verzweigungen, um alle Möglichkeiten zu zählen."
+  },
+  "description": {
+    "de": "Der erste Platz ist zunächst festgelegt. Wie viele Möglichkeiten bleiben für die anderen? Von einem Teilbaum führen die Schritte zur Fakultät und zum Vergleich mit einer Anordnung, in der zwei Vögel benachbart bleiben müssen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
