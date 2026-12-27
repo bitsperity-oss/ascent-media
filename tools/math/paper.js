@@ -1,6 +1,8 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.2.3/4":"Sei M die Mitte von AB. Es gilt MA = MB = MC. In AMC und BMC sind die Basiswinkel jeweils gleich. Heißen sie α und β, so gilt im großen Dreieck α + β + (α + β) = 180°. Also ist ∠ACB = 90°. Beide Halbkreise ohne die Endpunkte sind erlaubt. Nach der Umkehrung gibt es keine weiteren Orte.",
+  "3.2.3/10":"Ziehe den Kreis um M mit r = 3 cm. In einem Kreispunkt S errichte die Senkrechte auf MS. Wähle P mit MP = 5 cm, halbiere MP und ziehe um die Mitte den Kreis mit r = 2,5 cm. Er trifft den ersten Kreis in T und U. Zeichne PT und PU. Nach Thales sind MT und PT sowie MU und PU jeweils senkrecht. Alle drei Geraden berühren den ersten Kreis.",
   "3.2.1/12-13":"8² = 64 < 68 < 81 = 9². Für die positive Seite s in Zentimetern gilt 8 < s < 9 und genau s = √68 = 2√17. Die Gleichung hat die beiden Lösungen √68 und −√68, weil beide Quadrate 68 ergeben. Eine geometrische Länge kann nicht negativ sein.",
   "3.2.1/14-15":"72 = 36 · 2 ergibt √72 = 6√2. Die Probe (6√2)² = 36 · 2 = 72 und das positive Vorzeichen sichern die Wahl. √(9 + 16) = 5, aber √9 + √16 = 7. Beim Quadrieren der Summe kommt der Term 2 · 3 · 4 hinzu. Dagegen stimmen √(9 · 16) und √9 · √16 überein. Beide sind 12.",
   "3.2.1/16":"0,125 l sind 0,125 dm³ oder 1/8 dm³. Die positive Kantenlänge ist 0,5 dm. Drei gleiche Faktoren 0,5 · 0,5 · 0,5 ergeben 0,125. Die Einheit ist wieder dm³.",
