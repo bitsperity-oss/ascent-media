@@ -1,0 +1,32 @@
+{
+  "name": "m08c07",
+  "title": {
+    "de": "Die fehlenden Minuten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Affine Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1.75,
+  "summary": {
+    "de": "Zwei Messungen sind geblieben. Wie schnell füllt sich das Fass und wie viel war zu Beginn schon darin? Finde die Gleichung."
+  },
+  "description": {
+    "de": "Berechne aus zwei Messpunkten die konstante Änderungsrate und den Startwert. Ein zweiter Fall mit abnehmendem Vorrat prüft, ob die Vorzeichen und die Einheiten stimmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
