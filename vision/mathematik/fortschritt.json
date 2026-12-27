@@ -569,7 +569,9 @@
     "m12e03": "src/m12e03/main.js · Drei schneebedeckte Grate in synchroner Fahrt, verschobene Tangenten und entstehender Ableitungsgraph geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12e04": "src/m12e04/main.js · Höhenmarke und Sekante, inneres Extremum, Sonderfall konstanter Restfunktion, unterbrochener Definitionsbereich und Bilanz mit zwei Stammfunktionen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12e05": "src/m12e05/tour.js · Gegenbeispiel, Differenz der Quadrate in faktorisierter Form, unmöglicher reeller Start und zwei entgegengesetzte Startwerte geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12e06": "src/m12e06/tour.js · Karten und freier Beweis mit Kriterien. Unabhängige Folgeprobe mit innerem Minimum und vertauschten Grenzen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12e06": "src/m12e06/tour.js · Karten und freier Beweis mit Kriterien. Unabhängige Folgeprobe mit innerem Minimum und vertauschten Grenzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12e07": "src/m12e07/tour.js · Stetigkeitsvoraussetzung, Zirkelschluss, Klammerfehler, Wasserbilanz und variable Gewichtung an Dreieck und Quadrat geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-12E": "tools/math/playlist-tour.js 12E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Hauptsatz in beiden Richtungen, Sekantenbeweis, Grate, Kurvenbau, Gegenbeispiel, eigener Test und fünf Blattlösungen."
   },
   "resume": null
 }

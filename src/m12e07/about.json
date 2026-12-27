@@ -1,0 +1,33 @@
+{
+  "name": "m12e07",
+  "title": {
+    "de": "Zwei Wege zur Bilanz"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Integral Calculus",
+    "Fundamental Theorem"
+  ],
+  "tags": [
+    "msc2020-97i50"
+  ],
+  "minutes": 5.016666666666667,
+  "summary": {
+    "de": "Die Streifenrechnung gab eine Regel. Beweise dieselbe Regel mit Stammfunktionen. Prüfe, wann ein Faktor vor das Integral darf."
+  },
+  "description": {
+    "de": "Zeige die Linearität für stetige Raten mit einem unabhängigen Beweis über den Hauptsatz. Wende ihn auf zwei Gruppen von Wasserleitungen an. Konstruiere danach ein Gegenbeispiel zur Rechnung mit einem veränderlichen Faktor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
