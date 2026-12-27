@@ -1,6 +1,10 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "11H":[
+    ["Drei Samen keimen unabhängig mit Wahrscheinlichkeit 1/4. Trage alle acht Muster mit ihren Chancen in eine Tabelle ein. Zeichne ein Histogramm der Keimzahl. Welche Fläche hat die gemeinsame Klasse von einem bis drei Keimlingen?",
+     "Bei der Ziffer 1 für Keimung gilt in Vierundsechzigsteln 000 → 27, 001, 010, 100 → je 9, 011, 101, 110 → je 3 und 111 → 1. Die vier Säulen der Breite eins haben die Höhen 27/64, 27/64, 9/64 und 1/64. Die letzten drei tragen 37/64. Fasst man sie unter Erhalt der Fläche zusammen, ist die Höhe 37/192.",["10H","9J"]]
+  ],
   "11C":[
     ["Ein Modell gibt als Ort nach t Sekunden s(t) = 3t² − 2t Meter an. Ermittle mithilfe des Differenzenquotienten die momentane Geschwindigkeit nach zwei Sekunden. Schätze s(2,1) linear und vergleiche mit dem exakten Modellwert.",
      "s(2) = 8. Der Quotient ist (10h + 3h²)/h = 10 + 3h für h ≠ 0. Sein Grenzwert ist 10 m/s. Die Tangente liefert 8 + 10 · 0,1 = 9 m. Im Modell ergeben sich 9,03 m. Die Näherung unterschätzt den Ort um 3 cm.",["10K","11B"]],

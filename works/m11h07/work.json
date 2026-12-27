@@ -1,0 +1,32 @@
+{
+  "name": "m11h07",
+  "title": {
+    "de": "Zwei grüne Spitzen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Vier Samen und eine faire Chance. Wie kommst du ohne vollständigen Baum zur Wahrscheinlichkeit für genau zwei Keimlinge?"
+  },
+  "description": {
+    "de": "Bestimme Platzwahl, Gewicht eines einzelnen Musters und Gesamtwahrscheinlichkeit. Erprobe denselben Gedanken an einer neuen Keimchance und prüfe dabei, wann reines Abzählen genügt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
