@@ -1,0 +1,32 @@
+{
+  "name": "m07f04",
+  "title": {
+    "de": "Was eine Klammer zusammenhält"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Distributive Law"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.466666666666667,
+  "summary": {
+    "de": "Drei Holzkisten, lose Haselnüsse und drei gebundene Paare. Warum gehört die Drei vor der Klammer zu beiden Summanden?"
+  },
+  "description": {
+    "de": "Ordne dieselbe Ernte einmal nach Kisten und einmal nach Sorten. Beobachte, wie aus dem Kistenrand eine Klammer wird und wie die allgemeine Regel auch beim Abziehen trägt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
