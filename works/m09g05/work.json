@@ -1,0 +1,33 @@
+{
+  "name": "m09g05",
+  "title": {
+    "de": "Auch eine schräge Spitze"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Die Spitzen ragen seitlich hinaus. Beweise mit ähnlichen Schnitten, weshalb Kegel und Pyramide bei gleicher Grundfläche und Höhe gleich viel fassen."
+  },
+  "description": {
+    "de": "Vergleiche gleich hoch liegende Querschnitte mit verschiedenen Umrissen. Erkläre das Quadrat im Flächenfaktor und begründe mit Cavalieri das gemeinsame Volumen. Kontrolliere, von welcher Seite die Höhe gemessen wird."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
