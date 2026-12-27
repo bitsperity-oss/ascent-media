@@ -222,7 +222,9 @@
     "m08l03": "src/m08l03/main.js · Zwei beschriftete Skalen mit gemeinsamer Nulllinie, 8 cm Startpegel, 4 cm Zuwachs je Minute und Modellgrenze bei 20 l. Rückrechnung für 28 cm geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08l04": "src/m08l04/tour.js · Direkte Pegelwahl auf beiden Geräten, rückgerechnetes Volumen bei Einheitenfehler und Füllprobe an 20 bzw. 40 cm geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08l05": "src/m08l05/tour.js · Zwei Terme, exakter Gleichstand nach vier Minuten, Vergleich nach fünf und Höhen-Gegenbeispiel. Graph zeigt die Schnittstelle nach dem Versuch. Acht Ascent-Ansichten, strict bestanden.",
-    "m08l06": "src/m08l06/tour.js · Vom Zielwert zur Füllzeit. Balken zerlegt 23 und 41 Liter nach einem Versuch in einmaligen Startwert und Zuwachs. Minute null und falsche 46 l geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08l06": "src/m08l06/tour.js · Vom Zielwert zur Füllzeit. Balken zerlegt 23 und 41 Liter nach einem Versuch in einmaligen Startwert und Zuwachs. Minute null und falsche 46 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08l07": "src/m08l07/tour.js · Knick beider Graphen bei Minute sieben und Bilanz zu Minute neun und zehn. Falsche Restmenge und Verwechslung von Rate und Überlaufmenge geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-8L": "tools/math/playlist-tour.js 8L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Fass, Skalen, Funktion, Pegelmarken, Gleichstand, Rückfrage und Kapazitätsgrenze mit Abruf zum Abfluss im Aquarium."
   },
   "resume": null
 }

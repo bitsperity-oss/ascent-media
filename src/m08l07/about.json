@@ -1,0 +1,32 @@
+{
+  "name": "m08l07",
+  "title": {
+    "de": "Die Grenze des Fasses"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Zeichne, was im Fass bleibt und was über den Rand läuft. Ab welcher Minute erzählen die beiden Graphen verschiedene Geschichten?"
+  },
+  "description": {
+    "de": "Das Fass enthält 5 l, fasst 26 l und erhält gleichmäßig 3 l/min. Konstruiere den Verlauf von Vorrat und gesamter Überlaufmenge bis Minute zehn. Finde den gemeinsamen Knick und kontrolliere zum Schluss die Wasserbilanz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
