@@ -543,7 +543,9 @@
     "m12b04": "src/m12b04/main.js · Riemen an vier Übergängen, Übersetzung, Zapfenhöhe, innere Änderung null und drei aufeinanderfolgende Steigungen kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
     "m12b05": "src/m12b05/tour.js · Voraussetzung der Kettenregel, freies Argument und Karten, Ausdruck x⁻¹ und lokale Faktoren bei einem Viertel kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
     "m12b06": "src/m12b06/main.js · Flächeninvariante, gemeinsamer Nenner und Vorzeichen, Produkt mit Kehrwert sowie offene Stelle bei x = 1 für beide Graphen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12b07": "src/m12b07/tour.js · Faktoren per Touch und Maus, äquivalente trigonometrische und rationale Terme sowie verbotene Zusatzlücken einschließlich doppelter Nullstellen getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m12b07": "src/m12b07/tour.js · Faktoren per Touch und Maus, äquivalente trigonometrische und rationale Terme sowie verbotene Zusatzlücken einschließlich doppelter Nullstellen getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m12b08": "src/m12b08/tour.js · Steigung und Maximum bei x = 1, Ausgleich der Ableitungsbeiträge. Neue Probe mit −2x, negativer Steigung bei 0 und eigener Hilfestufe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-12B": "tools/math/playlist-tour.js 12B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Produkt, Komposition, Kette, Umkehrung und Quotient mit Nennerprüfung. Fünf Blattlösungen und neuer Kurztest. Gekoppelte Räder und Nullschritte geprüft."
   },
   "resume": null
 }
