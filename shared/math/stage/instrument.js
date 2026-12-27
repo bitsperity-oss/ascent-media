@@ -1,0 +1,72 @@
+import { mount } from "./mount.js";
+import { el,button,icon } from "./dom.js";
+import { picture } from "../view/picture.js";
+import "./live.css";
+import "./instrument.css";
+
+// An experimental instrument owns its model, including its recorded
+// history. Gestures change the model in logical coordinates, while the
+// clock stops for fine placement. Every gesture needs a key equivalent.
+export function instrument({lead,initial,advance,draw,commands,touch,keys,describe,
+  width=920,height=460,step=.25,keyHelp,stepName="Schritt"}){
+  const ui=mount({lead,layout:"live instrument",decoration:false});
+  const {content,tools,calm}=ui;
+  const canvas=el("canvas",{role:"img",tabindex:0,"aria-describedby":"keys"});
+  canvas.style.aspectRatio=String(width/height);
+  const menu=el("div",{class:"actuators"});
+  const info=el("output",{class:"readings"});
+  const help=el("p",{id:"keys",class:"keys"},keyHelp);
+  let state=initial(),on=!calm.matches,last,held;
+  const frame=picture(canvas,t=>{
+    if(on&&held==null&&last!=null)advance(state,Math.max(0,Math.min(.1,(t-last)/1000)));
+    last=t;
+    return {paint:draw,model:state,playing:on&&held==null,reduced:calm.matches,width,height};
+  });
+  const commandsUI=commands.map(({label,act,value})=>{
+    const out=el("span",{});
+    const control=button("",()=>{
+      act(state);sync();
+    });
+    control.append(el("strong",{},label),out);
+    menu.append(control);
+    return ()=>{out.textContent=value(state);};
+  });
+  content.append(canvas,menu,info,help);
+  const play=button("",()=>{on=!on;sync();});
+  tools.append(play,button(stepName,()=>{on=false;advance(state,step);sync();},"next"),
+    button("Zurücksetzen",()=>{state=initial();on=!calm.matches;sync();},"reset","round"));
+  function sync(){
+    last=undefined;
+    play.replaceChildren(icon(on?"pause":"play"),on?"Pause":"Bewegen");
+    commandsUI.forEach(f=>f());
+    info.textContent=describe(state);
+    canvas.setAttribute("aria-label",info.textContent);
+    frame.request();
+  }
+  function point(e){
+    const r=canvas.getBoundingClientRect();
+    const scale=Math.min(r.width/width,r.height/height);
+    return [width/2+(e.clientX-r.left-r.width/2)/scale,height/2+(e.clientY-r.top-r.height/2)/scale];
+  }
+  canvas.addEventListener("pointerdown",e=>{
+    if(held!=null||e.button!==0||!touch(state,point(e),true))return;
+    held=e.pointerId;
+    canvas.setPointerCapture(held);
+    sync();
+  });
+  canvas.addEventListener("pointermove",e=>{
+    if(held===e.pointerId&&touch(state,point(e),false))sync();
+  });
+  canvas.addEventListener("lostpointercapture",e=>{
+    if(held===e.pointerId){held=undefined;sync();}
+  });
+  canvas.addEventListener("keydown",e=>{
+    if(keys(state,e.key)){
+      e.preventDefault();sync();
+    }
+  });
+  document.addEventListener("visibilitychange",()=>{last=undefined;});
+  calm.addEventListener("change",()=>{on=!calm.matches;sync();});
+  sync();
+  return ui;
+}

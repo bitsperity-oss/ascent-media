@@ -1,0 +1,32 @@
+{
+  "name": "m10c01",
+  "title": {
+    "de": "Das Rad am Wehr"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Versetze die beiden Zapfen des Mühlrads. Ihre Höhen zeichnen zwei Spuren auf den vorbeiziehenden Papierstreifen."
+  },
+  "description": {
+    "de": "Ein offenes Experiment mit zwei Schreibspitzen und acht Sekunden Papier. Ändere Richtung, Abstand, Tempo und Phase. Der bereits gezeichnete Teil einer Welle bleibt erhalten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

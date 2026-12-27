@@ -1,0 +1,11 @@
+.instrument canvas{touch-action:none;cursor:crosshair;outline-offset:4px}
+.instrument .keys{grid-column:1/-1;color:var(--quiet);margin:0;font:400 16px/1.48 var(--sans)}
+.instrument .content{row-gap:12px}
+.instrument .actuators button{padding:10px 15px}
+@media(max-width:720px){
+  .instrument .actuators button{padding:9px}
+  .instrument .actuators{gap:7px}
+  .instrument footer,.instrument .controls{gap:6px}
+  .instrument footer button:not(.round){padding-inline:10px}
+  .instrument footer button:not(.round) .icon{display:none}
+}
