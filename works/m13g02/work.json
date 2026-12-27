@@ -1,0 +1,32 @@
+{
+  "name": "m13g02",
+  "title": {
+    "de": "Wann ist viel zu viel?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.566666666666666,
+  "summary": {
+    "de": "Warum braucht die Gärtnerei 28 Keimlinge? Verschiebe die Grenze um nur einen Platz und beobachte den Sprung im Fehlerrisiko."
+  },
+  "description": {
+    "de": "Leite eine rechtsseitige Testregel für 30 Samen mit dem Binomialmodell her. Dieselben Zufallszahlen unter verschiedenen Keimchancen zeigen, weshalb am Rand der Nullhypothese gerechnet wird. Unterscheide Niveau, tatsächliches Risiko und p-Wert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
