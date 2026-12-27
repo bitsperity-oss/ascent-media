@@ -1,6 +1,10 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.2/1-3":"Gesucht ist zunächst das Volumen, das in einem Monat auf die waagerechte Projektion des Dachs fällt. Zeichne die Draufsicht mit Länge und Breite. Zeichne daneben einen senkrechten Regenpfeil mit Niederschlagshöhe h. Bei gleichmäßigem, senkrechtem Regen und ohne Verluste gilt V = Länge · Breite · h. Die schräge Ziegelfläche wäre hier zu groß. Für den Tank wäre zusätzlich der abfließende Anteil nötig.",
+  "2.3/1-3":"Beispiel für ein Schuldach in Stuttgart-Hohenheim. Die angenommene Draufsicht misst 20 m mal 10 m. Die Station Hohenheim meldete im Juli 2021 eine Monatssumme von 69,3 mm (Hohenheimer Gärten, Index Seminum 2021, Tabelle 1). Die 200 m² erhalten damit ungefähr 200 · 69,3 l = 13 860 l. Das ist der Bruttozufluss bei gleichmäßigem Regen. Überlauf und Verdunstung können den nutzbaren Ertrag verringern.",
+  "2.7/6-7":"Bei 200 m² und rund 70 mm erwarte ich ungefähr 14 000 l. Der genaue Beispielwert 13 860 l liegt nahe daran. 13,86 ist die Angabe in Kubikmetern. Prüfe Stationsnamen, Monat, Jahr und Messgröße. Die Monatssumme der Station Hohenheim im Juli 2021 ist für ein nahegelegenes Dach eine Schätzung, kein Messwert am Dach. Eine Tageshöhe wäre für diese Rechnung ungeeignet.",
+  "3.2.5/1-2":"An der Station Hohenheim in Stuttgart wurden im Juli 2021 insgesamt 69,3 mm und im August 103,3 mm gemessen. Beide Monate haben 31 Tage. Im August waren es 34,0 mm mehr. Über einen längerfristigen Trend sagt dieses Monatspaar wenig. Vergleiche über viele Jahre dieselben Kalendermonate am selben Ort und prüfe Lücken und Stationswechsel. Quelle ist Tabelle 1 im Index Seminum 2021 der Hohenheimer Gärten.",
   "2.3/8-9":"Verbinde A mit B und B mit C. Schlage um A und B gleich große Kreisbögen mit Radius über AB/2. Verbinde die beiden Schnittpunkte zur Mittelsenkrechten. Wiederhole das für BC. Am Schnitt P dieser beiden Geraden gilt PA = PB und PB = PC. Mit einem einzigen Kreis um P durch A überprüfst du, ob auch B und C darauf liegen.",
   "3.2.3/5":"2 + 3 < 6 lässt eine Lücke, 80° + 110° > 180° lässt keinen dritten Innenwinkel zu. Beides ist unmöglich. Zeichne bei A einen 30°-Strahl zur 6 cm langen Strecke AC. Der Abstand von C zum Strahl beträgt 3 cm (halbes gleichseitiges Dreieck). Der Kreis um C mit Radius 4 cm schneidet den Strahl zweimal, denn 3 < 4 < 6. Die beiden verschiedenen Längen AB liefern zwei nicht kongruente Dreiecke.",
   "3.2.3/7":"Stich bei beiden Enden mit derselben Öffnung über 3,5 cm ein. Die Gerade durch die beiden Kreisschnittpunkte ist die Mittelsenkrechte. Beim Winkel wähle mit einem Kreis um den Scheitel S auf beiden Schenkeln die Punkte P und Q. Schlage um P und Q mit gleicher Öffnung Bögen, die sich im Winkelinnern in R schneiden. Der Strahl SR halbiert den Winkel, denn die beiden Teildreiecke sind nach SSS kongruent.",
@@ -95,10 +99,16 @@ const checks={
   "3.2.1/5-7":"Bei gleichbleibendem Zuwachs um zwei und dem Startjahr n=1 entstehen 2n−1 und 2n. Weiter geht es mit 7 und 8, im achten Jahr mit 15 und 16. Aus nur drei Werten folgt die Regel nicht eindeutig. Nenne deine Annahme.",
   "3.2.1/8-9":"Verteilen ergibt 3x+6+2x+6. Tauschen und Umklammern der Summanden führt zu (3x+2x)+(6+6). Ausklammern von x liefert (3+2)x+12 = 5x+12. Allgemein gilt a+b=b+a, (a+b)+c=a+(b+c), entsprechend für Produkte, sowie a(b+c)=ab+ac."
 };
+const rain={
+  label:"Hohenheimer Gärten · Index Seminum 2021, Tabelle 1",
+  url:"https://gaerten.uni-hohenheim.de/fileadmin/einrichtungen/gartenbau/pdf_dateien/HOH_Index_Seminum_2021.pdf#page=3",
+  text:"Die Wetterstation Hohenheim in Stuttgart meldete 2021 für Juni 107,9 mm, für Juli 69,3 mm und für August 103,3 mm Niederschlag. Nutze diese Monatssummen als Beispiel, wenn du keine eigene Messreihe hast."
+};
+const sources={"7J":[rain],"7L":[rain],"8J":[rain]};
 export function paper(plan,topic){
   const tasks=plan.standards.prompts.filter(q=>q.topics.includes(topic.id)).map(q=>{
     const ref=q.section+"/"+q.numbers;
     return {ref,task:q.task,links:q.topics.filter(id=>id!==topic.id),check:checks[ref]};
   });
-  return {tasks,recall:topic.recall};
+  return {tasks,recall:topic.recall,sources:sources[topic.id]??[]};
 }

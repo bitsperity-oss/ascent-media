@@ -25,6 +25,15 @@ try {
     const tasks=plan.standards.prompts.filter(q=>q.topics.includes(chapter));
     assert.equal(await p.locator(".paper li").count(),tasks.length);
     assert.equal(await p.locator(".paper li details").count(),tasks.length);
+    if(chapter==="7J"){
+      const source=p.locator(".paper .source");
+      assert.match(await source.innerText(),/69,3 mm/);
+      assert.match(await source.locator("a").getAttribute("href"),/^https:\/\/gaerten\.uni-hohenheim\.de\//);
+      await p.emulateMedia({media:"print"});
+      assert.ok(await source.isVisible());
+      assert.equal(await p.locator(".paper details:visible").count(),0);
+      await p.emulateMedia({media:"screen"});
+    }
     if(topic.recall){
       assert.equal(await p.locator(".recall>p").innerText(),topic.recall.task);
       assert.equal(await p.locator(".recall details p:visible").count(),0);

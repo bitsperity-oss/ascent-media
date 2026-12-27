@@ -25,12 +25,22 @@ function fold(title,body) {
 }
 function sheet(topic) {
   const section=label("section","");
-  const {tasks,recall}=topic.paper;
+  const {tasks,recall,sources}=topic.paper;
   section.className="paper";
   section.append(label("h3",topic.id+" · Im eigenen Heft"),
     label("p","Bearbeite eine Aufgabe auf Papier und erkläre deinen Weg. Die Kürzel zeigen Verbindungen zu anderen Themen. Einiges greift vor."),
     button("Aufgaben drucken",()=>window.print()));
   const list=label("ol","");
+  for(const {text,url,label:title} of sources){
+    const source=label("figure","");
+    source.className="source";
+    const link=label("a",title);
+    link.href=url;
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+    source.append(label("p",text),link);
+    section.append(source);
+  }
   for(const task of tasks){
     const row=label("li","");
     row.append(label("p",task.task),label("small",["BW "+task.ref,...task.links].join(" · ")));

@@ -34,6 +34,9 @@ small{font-size:14px;color:#625442;margin-bottom:6px}
 .paper summary{cursor:pointer;padding:9px 0;font-size:16px;color:#175d4d}
 .paper details p{margin:2px 0 14px;max-width:65ch}
 .paper button,.recall{background:#e2ecdf}
+.paper .source{margin:18px 0;padding:16px;background:#f5ebd6;border-left:3px solid #97502b;break-inside:avoid}
+.paper .source p{margin:0 0 8px;max-width:66ch}
+.paper .source a{color:#175d4d;font-size:16px}
 .recall{padding:24px;border-radius:20px;break-inside:avoid}
 .intro{background:#e2ecdf;padding:24px;border-radius:20px;margin-bottom:32px}
 .intro small{padding:0 0 8px;letter-spacing:.075em;text-transform:uppercase}
