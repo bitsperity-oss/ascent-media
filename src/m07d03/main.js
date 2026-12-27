@@ -92,7 +92,7 @@ sequence([
   ]},
   {paint:portions,paper:"linen",lines:[
     [34,"Wir teilen die drei Minuten in drei gleich lange Abschnitte. Weil der Strom gleichmäßig ist, zerfällt auch die Menge in gleiche Teile."],
-    [43,"Eine Minute ist ein Drittel der Zeit. Zu ihr gehört ein Drittel der sechs Liter.","3 min : 3 = 1 min     ·     6 l : 3 = 2 l"]
+    [43,"Eine Minute ist ein Drittel der Zeit. Zu ihr gehört ein Drittel der sechs Liter.","3 min : 3 = 1 min\n6 l : 3 = 2 l"]
   ]},
   {paint:units,paper:"night",lines:[
     [53,"„Pro Minute“ fragt nach der Menge für eine Zeiteinheit. Dafür teilen wir die Menge durch die Zeit."],
