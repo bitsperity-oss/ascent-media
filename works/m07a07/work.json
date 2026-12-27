@@ -1,0 +1,32 @@
+{
+  "name": "m07a07",
+  "title": {
+    "de": "Wenn beide Blüten aufgehen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Least Common Multiple"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Zwei Modellblüten öffnen sich gerade gleichzeitig. Nach wie vielen Stunden beginnt die nächste gemeinsame Öffnung?"
+  },
+  "description": {
+    "de": "Eine Blüte öffnet sich alle zwölf, die andere alle achtzehn Stunden. Bestimme das erste Wiedersehen und prüfe es mit der Anzahl vollständiger Zeitabschnitte. Wenn du Hilfe brauchst, zeigt eine Spur die ersten Öffnungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
