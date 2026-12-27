@@ -452,7 +452,8 @@
     "m11c02": "src/m11c02/main.js · Sekante von beiden Seiten, Lücke bei h = 0, ε-Nachweis und Abgleich mit der Feder bei 1,1 s. Polynomdivision und Ableitung exakt gegengeprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11c03": "src/m11c03/tour.js · Erweiterung als Flächendifferenz, erlaubte Division, Schranke für beide Seiten. Karten und eigener Beweis, Zusatz an 9 und Rand 0. Acht Ascent-Ansichten, strict bestanden.",
     "m11c04": "src/m11c04/main.js · Maßstäblicher Hang mit Drehung, 75 Prozent und 36,87°, Normalensteigung −4/3 sowie die senkrechte Normale x = 2. Acht Ascent-Ansichten, strict bestanden.",
-    "m11c05": "src/m11c05/tour.js · Touch auf Halbraster, frei gewählte Bruchpunkte und Ablehnung von P als zweitem Punkt. Gleichwertige Gleichungen und Winkel mit atan. Acht Ascent-Ansichten, strict bestanden."
+    "m11c05": "src/m11c05/tour.js · Touch auf Halbraster, frei gewählte Bruchpunkte und Ablehnung von P als zweitem Punkt. Gleichwertige Gleichungen und Winkel mit atan. Acht Ascent-Ansichten, strict bestanden.",
+    "m11c06": "src/m11c06/tour.js · Grenzwert bei 3 und neue Probe bei −1 an anderer Parabel. Getrennte Prüfung von Term, Steigung, Begründung und Gleichung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
