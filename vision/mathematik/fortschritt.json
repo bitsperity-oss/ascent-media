@@ -661,7 +661,8 @@
     "m13d01": "src/m13d01/tour.js · Zwei Wechselanteile, gleichzeitiger Austausch, vollständiger Tausch und Stillstand erprobt. Merkliste, Verzweigung nach Rückgängig, Löschen und Reset. Masse für alle Zehntelpaare geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13d02": "src/m13d02/main.js · Herkunft und Ziel mit zwei getrennten Versuchen. Matrix-Vektor-Produkt und Erhaltung des Gesamtbestands mit Einzelsummanden und zusätzlichen Zwischenbildern kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
     "m13d03": "src/m13d03/tour.js · Spaltenweise Eingabe mit echten Brüchen und Dezimalzahlen getestet. Vertauschte Ziele, zwei Flüsse und Bestände geprüft. Verdeckter zweiter Übergang wird bei korrekten vier Zahlen sichtbar. Acht Ascent-Ansichten, strict bestanden.",
-    "m13d04": "src/m13d04/main.js · Beide Wege zu 0,66, vollständige Matrixpotenz und Reihenfolge mit Tauschmatrix geprüft. Für die Inverse beide Produkte und ein Gegenbeispiel zur Eindeutigkeit bei Determinante null gezeigt. Acht Ascent-Ansichten, strict bestanden."
+    "m13d04": "src/m13d04/main.js · Beide Wege zu 0,66, vollständige Matrixpotenz und Reihenfolge mit Tauschmatrix geprüft. Für die Inverse beide Produkte und ein Gegenbeispiel zur Eindeutigkeit bei Determinante null gezeigt. Acht Ascent-Ansichten, strict bestanden.",
+    "m13d05": "src/m13d05/tour.js · Beide Gauß-Wege mit Rückschritt und exakter Inverser, Gegenprobe einschließlich zweier Summanden und unmögliche Beobachtung geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
