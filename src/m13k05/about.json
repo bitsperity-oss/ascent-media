@@ -1,0 +1,32 @@
+{
+  "name": "m13k05",
+  "title": {
+    "de": "Wie weit reicht ein Messwert?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Von zwei Messpunkten breiten sich zwei Fächer aus. Was bleibt möglich, wenn der Pegel nur begrenzt schnell steigen und fallen darf?"
+  },
+  "description": {
+    "de": "Vom Betrag einer Differenz bis zum Mittelwertsatz. Verfolge, wie eine zusätzliche Annahme aus einzelnen Pegelmessungen eine scharfe Obergrenze für den ganzen Zeitraum macht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

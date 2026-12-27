@@ -721,7 +721,8 @@
     "m13k01": "src/m13k01/main.js · Zwei Zeitpunkte, konstantes Modell, Parabel, Brückenberührung um neun und Rücknahme beider Modelllinien im Heft geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13k02": "src/m13k02/main.js · Erfundene Daten mit Zeit und Bezug, gleich hohe Hilfsskalen, offene Grenzen für den Zuwachs, Vergleich der zwei Skalierungen und Bericht geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13k03": "src/m13k03/tour.js · 7 cm größere Ablesung gegen 10 cm tiefere Nullmarke, Einheitenwechsel, Differenz und Verschieben des gemeinsamen Nullpunkts geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13k04": "src/m13k04/tour.js · Handskizze mit eigener Prüfung, Maus und Touch sowie Tastatur, Scheitelform und expandierter Term, Beweis und dritte Ablesung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13k04": "src/m13k04/tour.js · Handskizze mit eigener Prüfung, Maus und Touch sowie Tastatur, Scheitelform und expandierter Term, Beweis und dritte Ablesung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13k05": "src/m13k05/main.js · Vorwärts- und Rückwärtsfächer, Mittelschnitt, Knick, Ableitungsschranke und dichtere Messreihe geprüft. Exakte Tests auch für verschobene Spitzen und unvereinbare Angaben. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
