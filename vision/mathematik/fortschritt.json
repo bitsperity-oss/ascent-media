@@ -17,7 +17,9 @@
     "mv03": "src/mv03/tour.js · Fahne per Tipp, Tastatur und Schrittknopf. 4/4 bei korrekter Dezimalzahl bleibt offen. 1,250 und 2/8 angenommen. Acht Ascent-Ansichten, strict bestanden.",
     "review-V3": "tools/math/playlist-tour.js V3 · Desktop und Mobil, Rückkehr und Begleitblatt. Lage, Einheit und Rest am Talweg. Sechs Heftaufgaben zu Operator, Darstellung, Dichte, Erweiterung und Prozent.",
     "mv04": "src/mv04/tour.js · Erster Fall 1,5/(1/4), zweite Probe 4 · 3/8, wertgleiches Produkt mit falschen Faktoren verworfen. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V4": "tools/math/playlist-tour.js V4 · Desktop und Mobil, Rückkehr und Begleitblatt. Kanne in Vierteln und Achteln. Skript und Heft verbinden Grundoperationen, Klammern und Gegenrechnung."
+    "review-V4": "tools/math/playlist-tour.js V4 · Desktop und Mobil, Rückkehr und Begleitblatt. Kanne in Vierteln und Achteln. Skript und Heft verbinden Grundoperationen, Klammern und Gegenrechnung.",
+    "mv05": "src/mv05/tour.js · 10 l und falsche Grundschicht korrigiert, 1000/1000 angenommen. Würfel und flacher Quader in gleicher Volumeneinheit. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V5": "tools/math/playlist-tour.js V5 · Desktop und Mobil, Rückkehr und Begleitblatt. Acht neue Heftwege zu Maßstab, Größen, Runden und Messen. Die Raumdarstellung zeigt Faktoren in drei Dimensionen."
   },
   "resume": null
 }

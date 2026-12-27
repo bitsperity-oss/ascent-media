@@ -1,6 +1,14 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.7/1-2":"Miss zwischen denselben beiden Punkten eine Luftlinie. Etwa 4 cm bei 1 zu 25 000 entsprechen 100 000 cm = 1 km. Zeigt ein digitaler Balken 250 m, müssen vier Balkenlängen dieselbe Strecke ergeben. Beim Zoomen die Skala erneut ablesen.",
+  "3.1.1/19-20":"Bei üblicher Rundung positiver Zahlen erhältst du 2 m und 1 m. Möglich sind Längen von 1,5 m bis unter 2,5 m und von 0,5 m bis unter 1,5 m. Die Summe liegt dann zwischen 2 m und knapp 4 m. Die tatsächlichen 3,92 m werden durch 3 m um 92 cm unterschätzt. Erst am Ende gerundet ergibt sich 4 m.",
+  "3.1.2/1-3":"Protokolliere etwa Innenhöhe und Durchmesser in cm, die Kreisfläche des Bodens in cm², den Inhalt über einen Messbecher in ml, die Leermasse mit einer Waage in g und die Fülldauer mit einer Stoppuhr in s. Nenne Start, Endmarke und Ablesegenauigkeit. Wiederhole die Zeitmessung bei gleichem Zufluss.",
+  "3.1.2/4":"Milli bedeutet ein Tausendstel, Zenti ein Hundertstel, Dezi ein Zehntel, Kilo tausend und Mega eine Million. In Metern ergeben sich 0,001, 0,01, 0,1, 1 000 und 1 000 000. Vor der Einheit m steht also m für Milli und M für Mega.",
+  "3.1.2/5":"1 200 g, 15 min, 85 Cent, 340 cm, 2 000 cm² und 30 000 cm³. Die Stunde hat 60 Minuten. Von Metern zu Zentimetern rechnest du für jede unabhängige Richtung mit dem Faktor 100. Eine Fläche ergibt den Faktor 10 000, ein Volumen 1 000 000.",
+  "3.1.2/6":"Miss die Handspanne. Bei beispielsweise 20 cm und zehn Spannen wären es 200 cm = 2 m. Für 20 m müsste die Tür hundert dieser Spannen hoch sein. Miss am Rahmen nach und gib die Abweichung zur eigenen Schätzung an.",
+  "3.1.2/8":"4 l = 4 000 ml. Fünf Tage mit je 750 ml verbrauchen 3 750 ml. Es bleiben 4 000 ml − 3 750 ml = 250 ml = ¼ l.",
+  "3.1.4/7-8":"Bei einem Maßstab von 1 zu 200 entspricht ein Zentimeter zwei Metern. Der Teich braucht 12 cm mal 8 cm. Das passt auf A5. Ein 2 cm langer Steg im Plan ist dann 4 m lang. Andere passende Maßstäbe ergeben andere Steglängen.",
   "3.1.1/14":"1,25 · 0,4 = (125 · 4)/1000 = 0,5. Beim Produkt müssen beide Vergrößerungen rückgängig werden. Beim Quotienten bleibt das Verhältnis erhalten, wenn du beide Zahlen mit 100 multiplizierst. 125 ÷ 40 = 25/8 = 3,125.",
   "3.1.1/18":"Setze (−3/4) und 1/2 ein. Die Summe ist −1/4, die Differenz −5/4, das Produkt −3/8, der Quotient −3/2. Mit −0,75 und 0,5 erhältst du entsprechend −0,25, −1,25, −0,375 und −1,5. Bei der Division passt der halbe Liter dem Betrag nach eineinhalbmal hinein.",
   "2.1/7-8":"Markiere 0, ¼, ½, ¾ und 1 l. Vier gleich lange Schritte an einer gleichmäßigen Skala führen zu einem Liter. Bei V Litern ist die Zahl der Viertelliter V ÷ ¼ = 4V. Nur ganze Portionen zählen? Dann bleibt bei nicht ganzzahligem 4V ein Rest.",

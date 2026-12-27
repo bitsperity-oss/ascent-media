@@ -1,0 +1,32 @@
+{
+  "name": "mv05",
+  "title": {
+    "de": "Der kleine Liter"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Units and Conversions"
+  ],
+  "tags": [
+    "msc2020-97f70"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Passt ein Liter in einen Würfel von zehn Zentimetern Kantenlänge? Leg Zentimeterwürfel in Schichten und verändere die Form."
+  },
+  "description": {
+    "de": "Vom Zentimeter zur Fläche, von der Fläche zum Raum. Ein Würfel und ein flaches Becken geben Anlass, Liter und Kubikzentimeter zu vergleichen. Beim zweiten Versuch berechnest du auch das Volumen einer einzelnen Schicht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
