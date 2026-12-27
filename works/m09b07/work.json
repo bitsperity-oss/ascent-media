@@ -1,0 +1,32 @@
+{
+  "name": "m09b07",
+  "title": {
+    "de": "Ein schmaler Bergpfad"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Achtzehn Meter Bergpfad, zwölf Grad Steigung. Bestimme das Höhenprofil und gewinne aus den gerundeten Längen den Neigungswinkel zurück."
+  },
+  "description": {
+    "de": "Du zerlegst die Weglänge in Höhengewinn und Entfernung auf der Karte. Die Eingabefelder nehmen auch Rechnungen im Gradmodus an. Zwei unabhängige Proben zeigen, wie sich Rundung auf das Ergebnis auswirkt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
