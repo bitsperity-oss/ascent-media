@@ -1,0 +1,13 @@
+.illustration:has(.proof){position:relative;top:0;background:#e6ecdf;border-radius:12px}
+.proof{padding:15px;display:grid;gap:12px}
+.proof .cards{display:grid;gap:8px;min-width:0}
+.proof button[data-card]{text-align:left;justify-content:start;padding:9px 12px;border-radius:7px;
+ background:#fffdf6;box-shadow:0 2px 0 #273e2d22;line-height:1.35;font-size:16px;font-weight:450}
+.proof button[data-card]:hover{border-color:var(--pine)}
+.proof .spare,.proof .chain{display:grid;gap:7px}
+.proof .chain{padding:10px;border:1px dashed #45665387;border-radius:9px;min-height:60px;align-items:center}
+.proof .statement{display:grid;grid-template-columns:16px 1fr auto auto;gap:4px;align-items:center}
+.proof .statement>.round{min-width:40px;padding:0}
+.up svg,.down svg{transform:rotate(90deg)}
+.proof textarea{background:var(--milk);border:1px solid var(--line);border-radius:8px;padding:12px;width:100%}
+@media(max-width:395px){.proof{padding:8px}.proof .chain{padding:4px}.proof .statement{grid-template-columns:12px 1fr 40px 40px}.proof button[data-card]{font-size:15px;padding:7px}}

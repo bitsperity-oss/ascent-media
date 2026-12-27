@@ -1,0 +1,32 @@
+{
+  "name": "m07f06",
+  "title": {
+    "de": "Fünf gute Beispiele"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Proof"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Fünf Reihen passen. Darf man daraus auf alle ganzen Zahlen schließen? Lege einen Beweis oder formuliere deinen eigenen."
+  },
+  "description": {
+    "de": "Prüfe fünf Beispiele. Wähle die tragenden Aussagen und ordne sie in einer Beweiskette. Für einen eigenen Weg kannst du deine Argumente anhand der Musterlösung selbst prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

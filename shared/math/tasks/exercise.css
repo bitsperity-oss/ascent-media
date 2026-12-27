@@ -32,6 +32,7 @@
 .result p{margin-block:5px 12px}
 .result .actions{margin-top:12px}
 .result strong{font-weight:600}
+.result.issue{background:#f9ecd4;border-color:#a34a10;color:var(--rust)}
 .result strong,.hint{display:block}
 .exercise .skip{color:var(--quiet);background:none;border:none}
 .exercise .continue{white-space:nowrap}

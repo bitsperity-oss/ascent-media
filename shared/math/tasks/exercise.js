@@ -78,6 +78,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       const id=step.fields.findIndex(f=>f.id===key);
       if(id>=0) inputs[id].mark();
       record.last=null;
+      note.classList.remove("issue");
       note.replaceChildren();
       note.hidden=true;
       if(record.done) {
@@ -109,6 +110,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     form.append(heading,prompt,...inputs.map(x=>x.node),controls,helpText,note);
     challenge.append(form);
     function done(self=false){
+      note.classList.remove("issue");
       record.done=true;
       record.self=self;
       submit.hidden=true;
@@ -130,6 +132,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       view?.request?.();
     }
     function review(given) {
+      note.classList.remove("issue");
       if(given) record.assisted=true;
       compare.hidden=true;
       submit.hidden=true;
@@ -161,6 +164,8 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       if(step.validate){
         const issue=step.validate(record.values,record);
         if(issue){
+          note.classList.add("issue");
+          record.assisted=true;
           note.replaceChildren(issue);
           note.hidden=false;
           note.focus();
@@ -169,6 +174,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
           return;
         }
       }
+      if(result.pending===-1 && step.manual?.(record.values)) return review(false);
       if(result.accepted) return done();
       if(result.pending===-1 && result.manual) return review(false);
       const err=result.evidence[result.pending];
