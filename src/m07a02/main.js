@@ -41,8 +41,8 @@ function branches({ctx,p,m}){
     node(2,611,228,31,2,true),node(3,701,228,31,2,true)];
   tree(ctx,p,m,first);
   group(ctx,{opacity:m.range(1,3)*(1-m.range(18,20))},()=>{
-    label(ctx,"Was lässt sich",565,151,{...title,color:p.ink});
-    label(ctx,"noch teilen?",565,196,{...title,color:p.ink});
+    label(ctx,m.t<15?"Was lässt sich":"Was bleibt",565,151,{...title,color:p.ink});
+    label(ctx,m.t<15?"zerlegen?":"an den Enden?",565,196,{...title,color:p.ink});
     label(ctx,m.t<8?"8":m.t<15?"4":"2 und 3",565,274,{...title,color:p.mark,size:46});
   });
   line(ctx,[[387,33],[387,367]],p.grid,2);
@@ -113,31 +113,31 @@ sequence([
     [0,"Am Bach liegen 24 Kiesel. Lassen sich alle in gleich lange Reihen legen?"],
     [7,"Drei Reihen mit je acht Kieseln. Die beiden Zahlen heißen Faktoren. Zusammen als Produkt geben sie die Anzahl an.","3 · 8 = 24"],
     [15,"Halte einen Stein im Blick. Wir ändern die Form. Kein Stein kommt hinzu und keiner geht verloren.","4 · 6 = 24"],
-    [22,"Vier Reihen zu sechs. Eine Zerlegung ist also nicht die einzige. Welche anderen Anordnungen fallen dir ein?"],
+    [22,"Vier Reihen zu sechs. Wie könntest du die 24 Kiesel noch legen?"],
     [27,"Auch zwei Reihen zu zwölf passen. Jetzt wechseln wir die Frage. Können wir die Faktoren selbst wieder in Faktoren zerlegen?","2 · 12 = 24"]
   ]},
   {paint:branches,paper:"dusk",lines:[
     [37,"Wir folgen zuerst dem Weg über 3 und 8. Erlaubt sind jetzt nur ganze Faktoren größer als eins.","24 = 3 · 8"],
-    [44,"Die 3 bleibt stehen. Die 8 zerlegen wir in zwei Vierergruppen. Im Baum stehen die Faktoren 2 und 4 nebeneinander.","24 = 3 · 2 · 4"],
-    [51,"Und 4 ist zweimal 2. Die letzten Zweige tragen jetzt nur noch 2 und 3. Keine der beiden Zahlen lässt sich nach unserer Regel weiter zerlegen.","24 = 3 · 2 · 2 · 2"],
+    [44,"Die 3 bleibt. Aus der 8 werden zwei Vierergruppen. Im Baum stehen dafür die Faktoren 2 und 4.","24 = 3 · 2 · 4"],
+    [51,"Die 4 ist zweimal 2. Ganz unten bleiben nur 2 und 3. Beide lassen sich so nicht weiter zerlegen.","24 = 3 · 2 · 2 · 2"],
     [58,"Nimm für den zweiten Baum die vier Reihen zu sechs. Die ersten Äste sehen anders aus.","24 = 4 · 6"],
     [65,"Aus der 4 werden zwei Zweien. Die 6 spaltet sich in eine 2 und eine 3.","24 = (2 · 2) · (2 · 3)"],
     [72,"Vergleiche die Enden beider Bäume. Du darfst Faktoren vertauschen. In beiden Produkten stehen dreimal die 2 und einmal die 3.","2 · 2 · 2 · 3"]
   ]},
   {paint:prime,paper:"linen",lines:[
-    [80,"Links stehen die Zahlen von eins bis sechs. Daneben erscheinen alle positiven ganzen Zahlen, durch die sich die jeweilige Zahl ohne Rest teilen lässt."],
-    [88,"Zwei, drei und fünf besitzen genau zwei positive Teiler. Das sind jeweils eins und die Zahl selbst. Solche Zahlen heißen Primzahlen."],
-    [96,"Vier hat zusätzlich die Zwei als Teiler. Bei sechs sind Zwei und Drei zusätzliche Teiler. Beide Zahlen sind zusammengesetzt.","4 = 2 · 2       6 = 2 · 3"],
-    [103,"Bei der Eins fallen eins und die Zahl selbst zusammen. Sie hat nur einen positiven Teiler. Sie ist weder prim noch zusammengesetzt."],
+    [80,"Links siehst du die Zahlen 1 bis 6. Rechts stehen zu jeder Zahl alle positiven Teiler. Bei der Division bleibt kein Rest."],
+    [88,"2, 3 und 5 haben genau zwei positive Teiler, nämlich 1 und sich selbst. Solche Zahlen heißen Primzahlen."],
+    [96,"4 hat auch den Teiler 2. Bei 6 kommen 2 und 3 dazu. Beide Zahlen sind zusammengesetzt.","4 = 2 · 2       6 = 2 · 3"],
+    [103,"Die 1 hat nur einen positiven Teiler, nämlich sich selbst. Sie ist weder prim noch zusammengesetzt."],
     [111,"Was wäre, wenn wir die Eins als Primfaktor zuließen? Wir könnten sie beliebig oft ergänzen. Das ergäbe immer neue Listen.","6 = 2 · 3 = 1 · 2 · 3 = 1 · 1 · 2 · 3"]
   ]},
   {paint:reduce,paper:"tide",lines:[
-    [120,"Ein dritter Weg prüft die Zerlegung. Teile die 24 immer wieder durch die kleinste passende Primzahl. Beginne mit zwei."],
+    [120,"Teile 24 immer wieder durch den kleinsten Primteiler der aktuellen Zahl. Beginne mit 2."],
     [126,"Auf zwölf folgt sechs und dann drei. Jetzt geht Teilen durch zwei nicht mehr ohne Rest.","24 → 12 → 6 → 3"],
-    [132,"Die Drei ist selbst prim. Wenn wir durch sie teilen, bleibt eins. Damit ist das Zerlegen beendet.","3 ÷ 3 = 1"],
+    [132,"3 ist selbst prim. Teile durch 3. Bei 1 ist Schluss.","3 ÷ 3 = 1"],
     [137,"Lies die Divisoren von links nach rechts. Rückwärts multipliziert bringen sie die Eins wieder zur 24.","24 = 2 · 2 · 2 · 3"],
     [144,"Die kleine hochgestellte Drei zählt die gleichen Faktoren. Die Zwei kommt dreimal als Faktor vor.","24 = 2³ · 3"],
-    [152,"Warum muss bei 24 jeder Weg bei denselben Faktoren landen? Ein Produkt aus lauter ungeraden Zahlen wäre ungerade. Der einzige gerade Primfaktor ist zwei."],
+    [152,"Warum ergibt jeder Weg dieselben Primfaktoren? 24 ist gerade. Ungerade Faktoren allein ergeben eine ungerade Zahl. Also kommt die 2 vor."],
     [161,"Also muss in 24, 12 und 6 jedes Mal eine Zwei stecken. Danach bleibt die Primzahl drei. Damit sind alle vier Faktoren erzwungen.","24 = 2³ · 3"]
   ]}
 ],{cover:10});
