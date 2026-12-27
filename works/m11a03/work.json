@@ -1,0 +1,33 @@
+{
+  "name": "m11a03",
+  "title": {
+    "de": "Gefangen zwischen zwei Ufern"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Zwei Folgen passen zwischen feste Ufer. Lege dich fest, welche steigt, welche pendelt und welche sich einem Wert nähert."
+  },
+  "description": {
+    "de": "Bestimme die engsten Schranken von (−1)ⁿ und 1 − 1/n. Prüfe Monotonie und Grenzwert mit aufeinanderfolgenden Gliedern und dem Abstand zur oberen Grenze. Die Punktbilder öffnen sich nach deiner Vorhersage."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
