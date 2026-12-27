@@ -1,0 +1,32 @@
+{
+  "name": "m10j02",
+  "title": {
+    "de": "Alle, manche, keiner"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Logic",
+    "Quantifiers and Implication"
+  ],
+  "tags": [
+    "msc2020-97e30"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Wann genügt ein einziger Punkt? Erkunde die Bedeutung von „für alle“, „es gibt“ und „keiner“ an sieben Zahlen."
+  },
+  "description": {
+    "de": "Farben und Zeichen unterscheiden zutreffende von falschen Aussagen. Du siehst, wie sich beim Verneinen sowohl der Quantor als auch die Bedingung ändern und warum der Grundbereich dazugehört."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
