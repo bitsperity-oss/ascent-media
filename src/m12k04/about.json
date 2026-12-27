@@ -1,0 +1,32 @@
+{
+  "name": "m12k04",
+  "title": {
+    "de": "Der Atem der Kurve"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Normal Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.366666666666666,
+  "summary": {
+    "de": "Eine Glocke wandert, wird breiter und atmet wieder ein. Verschiebe und skaliere die Normaldichte, bis jede Messung in Standardabweichungen lesbar ist."
+  },
+  "description": {
+    "de": "Die Parameter μ und σ bestimmen Zentrum, Höhe und Wendestellen. Eine schraffierte Fläche bleibt beim Wechsel zu z = (x − μ)/σ erhalten. Das Beispiel mit Halmlängen führt zur Verteilungsfunktion der Standardnormalverteilung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
