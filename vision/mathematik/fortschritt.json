@@ -517,7 +517,9 @@
     "m11k03": "src/m11k03/tour.js · Alle linken und rechten Höhen am Graphen per Touch, Maus und Tastatur, 14/64 l, 30/64 l, Monotonie und sichere Fehlerspanne geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11k04": "src/m11k04/tour.js · Übereinanderschieben für n = 6, allgemeiner Beweis als Kette oder Freitext, R = L bei V ≥ 3/8 l als Gegenbeispiel. Acht Ascent-Ansichten, strict bestanden.",
     "m11k05": "src/m11k05/tour.js · Bestand von 8 über 14 zurück auf 8 l trotz 12 l Durchsatz. Zweiter Versuch mit Überlauf und 6 l am Ende, Überlauf und fehlende Entnahme getrennt getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m11k06": "src/m11k06/tour.js · Rechteck und Dreieck, mittlere Rate, neuer Versuch mit Minutenumrechnung und Anfangsbestand, eigenständige und unterstützte Eingaben geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11k06": "src/m11k06/tour.js · Rechteck und Dreieck, mittlere Rate, neuer Versuch mit Minutenumrechnung und Anfangsbestand, eigenständige und unterstützte Eingaben geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11k07": "src/m11k07/tour.js · Schwelle 100, 101 und 102, Schrittweite zwei Sekunden mit 121 Messwerten, Messplan und fehlende Innendaten geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-11K": "tools/math/playlist-tour.js 11K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Blattaufgaben mit Summengrenzwert und Herleitung der Quadratsumme. Freie Kurve und Fehlerbeweis getrennt."
   },
   "resume": null
 }
