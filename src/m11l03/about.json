@@ -1,0 +1,33 @@
+{
+  "name": "m11l03",
+  "title": {
+    "de": "Derselbe Prozess in zwei Bildern"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Rates of Change"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 3.533333333333333,
+  "summary": {
+    "de": "Vom schwindenden Zeitfenster zur Tangente. Die Gerade unter der Pegelkurve zeigt, was der Bestand in jeder Minute gewinnt oder verliert."
+  },
+  "description": {
+    "de": "Eine Sekante durch zwei Wasserstände wird zur Tangente. Der Differenzenquotient liefert eine ganze Rate, deren vorzeichenbehaftete Flächen den Vorrat erklären. Eine Rechnung für ein beliebiges Teilintervall zeigt, warum hier Trapeze exakt sind."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
