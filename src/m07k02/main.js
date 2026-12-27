@@ -77,7 +77,7 @@ sequence([
  {paper:"linen",paint:sets,lines:[
    [22,"Bevor du wirfst, kannst du eine Frage stellen. Wird die Zahl gerade sein?"],
    [29,"Sammle alle Ergebnisse, die diese Frage mit Ja beantworten. Diese Teilmenge von Omega ist das Ereignis E.","E = {2, 4, 6}"],
-   [36,"Die Vier ist ein Element von E. Fällt sie, tritt E ein. Auch die einzelne Zahl lässt sich als Ereignis in eine Menge fassen.","4 ∈ E    ·    {4} ist ein Ereignis"],
+   [36,"Die 4 ist ein Ergebnis. Fällt sie, tritt E ein. Das Ereignis {4} enthält genau dieses eine Ergebnis.","4 ∈ E\n{4} ist ein Ereignis"],
    [44,"Das Gegenereignis umfasst alle übrigen Ergebnisse. In unserem Beispiel sind sie ungerade."],
    [52,"Die beiden Gruppen überlappen sich nicht. Bei jedem Wurf tritt genau eines der beiden Ereignisse ein.","P(E) + P(Gegenereignis) = 1"]
  ]},
