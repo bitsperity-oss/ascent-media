@@ -95,39 +95,39 @@ function finish({ctx,p,m}){
 
 sequence([
   {paint:court,paper:"meadow",lines:[
-    [0,"Eine Platte mit Kantenlänge sieben lässt im Hof zwei schmale Streifen übrig. Muss man jede Größe einzeln ausprobieren?"],
+    [0,"Mit Platten der Kantenlänge 7 bleiben zwei Streifen frei. Müssen wir jede Größe ausprobieren?"],
     [7,"Bei sechs passt alles. Was lässt sich aus dieser Größe über die beiden Seitenlängen ablesen?"],
     [15,"Jede Seite besteht aus ganzen Sechserstücken. Die passende Kante ist ein gemeinsamer Teiler von 30 und 18.","30 = 5 · 6        18 = 3 · 6"],
     [23,"Wir suchen die größte solche Kante. Dazu behalten wir nur die beiden Seiten als Streifen. Schau besonders auf ihre Enden.","ggT(30, 18)"]
   ]},
   {paint:chain(30,18,0,39),paper:"linen",lines:[
     [31,"Lege den kurzen Streifen auf den langen. Die 18 passt einmal hinein. Die zwölf Einheiten rechts bleiben frei."],
-    [38,"Lege den Rest neben den kürzeren Streifen. Die Frage lautet jetzt, welche Kante sowohl 18 als auch 12 teilt.","30 = 1 · 18 + 12"],
+    [38,"Lege den Rest daneben. Welche Kantenlänge teilt sowohl 18 als auch 12?","30 = 1 · 18 + 12"],
     [44,"Nun legen wir die 12 auf die 18. Wieder passt der kürzere Streifen einmal."],
     [51,"Diesmal bleiben sechs Einheiten. Aus dem Paar 18 und 12 wird das Paar 12 und 6.","18 = 1 · 12 + 6"],
     [57,"Wie oft passt die Sechs in die Zwölf? Gerade zweimal. Es bleibt kein Streifen übrig."],
-    [64,"Wir halten an. Die letzte von null verschiedene Länge ist sechs. Warum darf man sich auf dieses Ergebnis verlassen?","12 = 2 · 6 + 0"]
+    [64,"Der Rest ist null. Die letzte positive Länge war 6. Warum ist gerade sie die gesuchte?","12 = 2 · 6 + 0"]
   ]},
   {paint:reversible,paper:"tide",lines:[
-    [71,"Untersuche einen Schnitt ganz genau. In den Streifen a passen hier zwei Kopien des Streifens b. Den Rest nennen wir r.","30 = 2 · 12 + 6"],
+    [71,"Betrachte einen Schnitt. In die Länge a passt b zweimal hinein. Den Rest nennen wir r.","30 = 2 · 12 + 6"],
     [78,"Nimm beide Kopien weg. Wenn a und b aus ganzen Stücken der Länge d bestehen, was ist dann mit dem Rest?","r = a − 2b"],
     [85,"Probiere d gleich drei. Jeder abgezogene Streifen enthält vier solcher Stücke. Die letzten zwei Dreierstücke bleiben ungeteilt.","30 − 2 · 12 = 6"],
     [93,"Gehe rückwärts. Die Länge d teile b und den Rest. Lege die beiden Kopien von b wieder an den Rest.","a = 2b + r"],
     [101,"Auch der ganze Streifen besteht dann aus vollen Stücken. Wir haben also weder gemeinsame Teiler verloren noch neue hinzugewonnen."],
-    [110,"Das gilt für jede ganze Anzahl q von Kopien. Für positive Längen a und b teilen wir mit Rest. Der Rest ist kleiner als b und mindestens null.","a = q · b + r       0 ≤ r < b"],
-    [119,"Jeder gemeinsame Teiler von a und b teilt die Differenz. Umgekehrt teilt jeder gemeinsame Teiler von b und r die Summe. Damit bleibt auch der größte gleich.","ggT(a, b) = ggT(b, r)"]
+    [110,"In a passen q ganze Kopien von b. Bei der Division mit Rest bleibt weniger als b übrig, manchmal auch null.","a = q · b + r       0 ≤ r < b"],
+    [119,"Ein Teiler von a und b teilt auch a − q · b, also r. Ein Teiler von b und r teilt q · b + r, also a. Der ggT bleibt gleich.","ggT(a, b) = ggT(b, r)"]
   ]},
   {paint:chain(84,60,0,42),paper:"clay",lines:[
     [129,"Teste das Verfahren mit 84 und 60. Wie lang ist der erste Rest?"],
     [136,"24. Diese kürzere Länge übernimmt nun die Rolle des zweiten Streifens.","84 = 1 · 60 + 24"],
     [143,"Wie viele ganze 24er-Stücke stecken in 60? Zwei gehen hinein. Drei wären zu lang."],
     [150,"48 sind bedeckt. Die zwölf fehlenden Einheiten bilden den nächsten Rest.","60 = 2 · 24 + 12"],
-    [157,"Zwölf passt zweimal in 24. Der nächste Rest ist null. Jeder positive Teiler von zwölf teilt auch null. Multipliziere ihn einfach mit null."],
-    [164,"Zwölf selbst teilt beide letzten Zahlen. Größer kann kein positiver Teiler von zwölf sein. Also ist der gesuchte Wert zwölf.","ggT(84, 60) = ggT(12, 0) = 12"]
+    [157,"12 passt zweimal in 24. Der Rest ist null. Jeder positive Teiler d teilt auch 0, denn d · 0 = 0."],
+    [164,"12 teilt 12 und 0. Kein größerer positiver Teiler teilt 12. Damit ist der ggT gefunden.","ggT(84, 60) = ggT(12, 0) = 12"]
   ]},
   {paint:finish,paper:"meadow",lines:[
     [172,"Zurück zum Hof. Die sechs Einheiten teilen jeden Streifen in der Rechnung. Rückwärts erreichen wir wieder die beiden ursprünglichen Seiten."],
     [181,"Auch die größte Kante ist damit begründet. Jeder gemeinsame Teiler muss am Ende die sechs teilen. Fünf mal drei Platten schließen den Hof.","ggT(30, 18) = 6"],
-    [190,"Das ist Euklids Verfahren. Die nichtnegativen ganzzahligen Reste werden immer kleiner, bis null erreicht ist. Der größte gemeinsame Teiler bleibt erhalten."]
+    [190,"Beim euklidischen Algorithmus bleibt der ggT gleich. Die ganzzahligen Reste sinken Schritt für Schritt bis auf null."]
   ]}
 ],{cover:91});
