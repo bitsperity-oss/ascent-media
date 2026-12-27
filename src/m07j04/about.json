@@ -1,0 +1,33 @@
+{
+  "name": "m07j04",
+  "title": {
+    "de": "Die Mitte bleibt am Ort"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics",
+    "Measures of Center"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.433333333333333,
+  "summary": {
+    "de": "Ein einziger Messwert wächst. Verfolge in der sortierten Reihe, wie sich Mittelwert und Spannweite verändern und der Median an seinem Platz bleibt."
+  },
+  "description": {
+    "de": "Fünf Messstäbe stehen für fünf Tage. Sortieren, Verteilen und der Blick auf die Ränder liefern drei verschiedene Kennzahlen. Ein Vergleich mit vier Tagen klärt den Median bei gerader Anzahl."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
