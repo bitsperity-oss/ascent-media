@@ -1,0 +1,32 @@
+{
+  "name": "m07a05",
+  "title": {
+    "de": "Dieselbe Zahl, zwei Fragen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Divisibility"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Die Zahlen 12 und 20 bleiben gleich. Wo suchst du gemeinsame Teile, wo einen gemeinsamen Zeitpunkt?"
+  },
+  "description": {
+    "de": "Zerlege beide Zahlen in Primfaktoren. Nutze dieselbe Darstellung einmal für die größtmögliche Portionsgröße und einmal für den frühesten gemeinsamen Schlag. Begründe jeweils die Wahl der Exponenten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
