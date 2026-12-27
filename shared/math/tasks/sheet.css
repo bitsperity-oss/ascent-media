@@ -1,0 +1,19 @@
+.copy{padding:16px;background:#fffdf5;display:grid;grid-template-columns:1fr;gap:10px;font-size:16px}
+.copy label{font-weight:550}
+.copy input{display:block;width:100%;margin-top:5px;padding:8px 12px;border-radius:10px;border:1px solid #769183;background:#faf9ef;font-size:20px}
+.copy-note{color:var(--rust)}
+.copy-note:empty,.copy-value:empty{display:none}
+.copy table{width:100%;border-spacing:0;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.copy thead{background:#1c4d45;color:#fff9dd}
+.copy th,.copy td{text-align:center;border:1px solid var(--line);height:34px;padding:0}
+.copy thead th{padding:5px}
+.copy tbody th{color:#4d6257;background:#f1efe6;width:11%;font-weight:450}
+.copy td:nth-child(2){width:29%}
+.copy .marked{background:#dfedda}
+.copy td button{font-size:18px;border:0;border-radius:0;background:none;width:100%;padding:5px 12px;min-height:44px;justify-content:end}
+.copy td button[aria-pressed=true]{background:var(--pine);color:white;justify-content:space-between}
+.copy td button[aria-pressed=true]::before{content:"✓"}
+.copy td button:disabled{opacity:1;color:#41574b}
+.copy td button:focus-visible{outline-offset:-3px}
+.copy-value{overflow-wrap:anywhere;color:var(--pine);font-weight:600}
+@media(max-width:420px){.copy{padding:10px}}

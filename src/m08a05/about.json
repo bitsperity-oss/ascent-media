@@ -1,0 +1,32 @@
+{
+  "name": "m08a05",
+  "title": {
+    "de": "Die Werkstatt spart"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Financial Mathematics"
+  ],
+  "tags": [
+    "msc2020-97m30"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Zu den Zinsen kommen jedes Jahr zehn Euro. Schreibe eine Formel, kopiere sie nach unten und markiere den ersten Kontostand über 250 Euro."
+  },
+  "description": {
+    "de": "In einem kleinen Tabellenblatt berechnest du Jahreszins und anschließende Einzahlung mit einem relativen Zellbezug. Du prüfst die Reihenfolge der beiden Schritte und vergleichst die gerundete Anzeige mit dem genauen Wert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
