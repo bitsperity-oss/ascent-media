@@ -1,0 +1,32 @@
+{
+  "name": "m13k06",
+  "title": {
+    "de": "Das Urteil im Messbuch"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 2.3833333333333333,
+  "summary": {
+    "de": "Zwei Messungen stimmen mit der Vorhersage überein. Baue einen Gegenverlauf und prüfe das Urteil über den Tageshöchststand."
+  },
+  "description": {
+    "de": "Aus einer Prognose und zwei Messwerten soll ein Tagesmaximum folgen. Wenn du quadratische Terme kennst, kannst du das Argument mit einer selbst gewählten Kurve prüfen. Danach folgt eine neue Probe mit Temperaturen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
