@@ -1,0 +1,55 @@
+import { drag } from "../../tools/math/drag.js";
+import { dial } from "../../tools/math/scale.js";
+
+export default async function(ctx){
+  const {frame,snap,assert,bounds}=ctx;
+  const btn=name=>frame.getByRole("button",{name,exact:typeof name==="string"});
+  const out=frame.locator(".orbit-readout"),hint=frame.locator(".remark");
+  const button=async name=>btn(name).click();
+  const exposure=async name=>{
+    await frame.locator(".orbit-canvas").scrollIntoViewIfNeeded();
+    await bounds();await snap(name);
+  };
+  assert.match(await hint.innerText(),/Geschlossen nach 12/);
+  await dial(frame,"Drehung",180);
+  assert.match(await out.innerText(),/Schritt 2$/);
+  await dial(frame,"Drehung",150);
+  assert.match(await out.innerText(),/Schritt 12$/);
+  await button("Spur merken");
+  await button("Stern");
+  assert.match(await hint.innerText(),/Geschlossen nach 5/);
+  await exposure("stern");
+  await button("Spur merken");
+  await button("Wirbel");
+  assert.match(await hint.innerText(),/offen/);
+  await exposure("wirbel");await button("Spur merken");
+  await button(/Spur 1 laden/);
+  assert.match(await hint.innerText(),/Geschlossen nach 12/);
+  await button("Anfang");
+  const p=(x,y)=>[410+53*x,268-53*y];
+  await drag(ctx,p(2.7,2.8),p(2,1),{canvas:frame.locator(".orbit-canvas"),w:820,h:536});
+  assert.match(await out.innerText(),/\(2 \| 1\).*Schritt 0/);
+  await dial(frame,"Drehung",90);
+  await button("Ein Schritt");
+  await out.filter({hasText:"Schritt 1"}).waitFor();
+  assert.match(await out.innerText(),/−1 \| 2/);
+  await button("Raster");await exposure("raster");
+  await button("Zeichnen");
+  await btn("Noch einmal").waitFor();
+  assert.match(await out.innerText(),/\(2 \| 1\).*\(2 \| 1\).*Schritt 4/);
+  await dial(frame,"Faktor",101);
+  assert.match(await hint.innerText(),/wächst/);
+  await button("Zeichnen");await button("Pause");
+  await button("Spur merken");
+  const saved=frame.locator(".orbit-collection>div");
+  assert.equal(await saved.count(),3);
+  assert.match(await saved.first().innerText(),/144°/);
+  await button("Spur 1 löschen");
+  assert.equal(await saved.count(),2);
+  await frame.locator(".orbit-position summary").click();
+  await dial(frame,"Start x",0);await dial(frame,"Start y",0);
+  assert.match(await hint.innerText(),/Genau im Ursprung/);
+  await bounds();await snap("sammlung");
+  await button("Zurücksetzen");assert.equal(await saved.count(),0);
+  assert.match(await hint.innerText(),/Geschlossen nach 12/);
+}

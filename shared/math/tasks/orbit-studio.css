@@ -1,0 +1,16 @@
+.observe:has(.orbit-canvas) .content{grid-template-columns:minmax(0,2.4fr) minmax(200px,1fr);align-items:start}
+.orbit-readout{display:block;text-align:center;padding:11px 6px;font-size:clamp(15px,2vw,18px);font-variant-numeric:tabular-nums;background:#113732;color:#ffe8b6}
+.orbit-actions,.orbit-gallery,.orbit-save{display:flex;gap:7px;align-items:center;padding:9px 12px;flex-wrap:wrap}
+.orbit-actions{justify-content:center}
+.orbit-actions button[aria-pressed=true]{background:#295f50;color:#fff4d8}
+.orbit-gallery button{min-height:44px;flex:1}
+.orbit-position summary{min-height:44px;padding:12px 15px;cursor:pointer;font-size:16px}
+.orbit-save{border-top:1px solid var(--line);margin:0 10px;padding-inline:0}
+.orbit-save span{font-size:14px;flex:1;min-width:100px}
+.orbit-collection{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0 10px 12px}
+.orbit-collection:empty{display:none}
+.orbit-collection>div{display:flex;align-items:center;gap:4px;flex-direction:column}
+.orbit-collection>div>button:first-child{width:100%;border-radius:14px;padding:5px 3px;display:grid;gap:5px;font-size:14px;justify-items:center;line-height:1.26}
+.orbit-collection>div>button:first-child canvas{width:100%;height:auto;max-width:122px;aspect-ratio:216/164;background:#0b3736;border-radius:10px}
+@media(min-width:761px){.observe:has(.orbit-canvas) .remark{position:sticky;top:20px}}
+@media(max-width:570px){.orbit-actions{display:grid;grid-template-columns:1fr 1fr}.orbit-actions button,.orbit-gallery button{padding-inline:7px;font-size:15px}.orbit-readout{font-size:14px}}

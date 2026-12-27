@@ -1,0 +1,32 @@
+{
+  "name": "m13h01",
+  "title": {
+    "de": "Rosetten am Bach"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Complex Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 2.316666666666667,
+  "summary": {
+    "de": "Ziehe ein Licht über den Bach. Wähle eine Drehung und einen Streckfaktor. Sammle Sterne, geschlossene Blüten und offene Spiralen."
+  },
+  "description": {
+    "de": "Erkunde eine Zahlenebene, in der eine einzige Vorschrift immer wieder auf den letzten Punkt wirkt. Vergleiche den Start mit dem Ende, wechsle zwischen Ufer und Raster und bewahre bis zu drei Spuren in dieser Sitzung auf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
