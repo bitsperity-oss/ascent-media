@@ -82,10 +82,10 @@ sequence([
  {paper:"meadow",paint:angles,lines:[
    [109,"Manchmal kennen wir gar keine Seitenlängen. Bei diesen Dreiecken stimmen die beiden linken Basiswinkel überein."],
    [118,"Auch die beiden rechten Basiswinkel sind gleich groß. Die kleinen Doppelbögen markieren dieses zweite Paar."],
-   [126,"Vergleiche die Seiten zwischen den passenden Winkeln. Wir können das erste Dreieck genau so weit vergrößern, dass diese Seiten gleich lang sind."],
+   [126,"Nimm die Seiten zwischen den passenden Winkeln. Vergrößere das erste Dreieck so weit, bis diese Seiten gleich lang sind."],
    [134,"Die Streckung ändert die Winkel nicht, denn die Bildseiten verlaufen parallel zu den ursprünglichen Seiten."],
    [141,"Lege die gleich langen Grundseiten aufeinander. Richte beide Spitzen zur selben Seite aus."],
-   [149,"Jetzt stimmen zwei Winkel und die eingeschlossene Seite überein. Nach WSW müssen auch die Spitzen zusammenfallen."],
+   [149,"Zwei Winkel und die Seite dazwischen stimmen überein. Nach WSW fallen die Spitzen zusammen."],
    [155,"Der dritte Winkel war ohnehin festgelegt. Ziehe die beiden bekannten Winkel von 180 Grad ab."],
    [162,"Also genügen bei Dreiecken schon zwei übereinstimmende Winkelpaare für Ähnlichkeit."]
  ]},
