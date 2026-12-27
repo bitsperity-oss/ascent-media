@@ -1,0 +1,32 @@
+{
+  "name": "m10a05",
+  "title": {
+    "de": "Die wandernde Uferlinie"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.6166666666666667,
+  "summary": {
+    "de": "An einer Messlatte sinkt der Pegel von 8 auf 5 und dann auf 3,5. Welche Größe halbiert sich hier eigentlich?"
+  },
+  "description": {
+    "de": "Von der Wasserlinie zum Graphen von a · qˣ + b. Verschiebe und spiegle ihn in Gedanken, vergleiche Abstände zur waagerechten Asymptote und erkenne, weshalb auch eine Basis unter eins zu einem steigenden Graphen führen kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
