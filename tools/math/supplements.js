@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10J":[
+    ["Negiere die Behauptung, für alle ganzen x gelte x² > x. Widerlege sie und beweise anschließend die abgeschwächte Aussage x² ≥ x für alle ganzen x.",
+     "Es gibt eine ganze Zahl x mit x² ≤ x. Zum Beispiel x = 1. Für x ≥ 1 sind x und x − 1 beide nichtnegativ. Für ganzes x ≤ 0 sind beide nichtpositiv. Also gilt immer x(x − 1) ≥ 0. Bei reellen x zwischen 0 und 1 wäre das anders.",["8B","9H"]],
+    ["Zeige durch Induktion, dass 1 + 4 + 7 + … + (3n − 2) = n(3n − 1)/2 für alle ganzen n ≥ 1 gilt. Wo wird die Annahme gebraucht?",
+     "Anfang 1 = 1(3 − 1)/2. Für den Übergang ersetze die Summe der ersten n Terme nach Annahme durch n(3n − 1)/2. Dazu kommt 3(n + 1) − 2 = 3n + 1. Zusammen ergibt das (3n² + 5n + 2)/2 = (n + 1)(3n + 2)/2. Das ist die Formel für n + 1. Anfang und Übergang beweisen die Aussage.",["9I","8B"]]
+  ],
   "10I":[
     ["Ein Streifen am Weg hat vier Felder mit 8, 7, 9 und 6 Blüten. Vier gleich große Felder am Hang haben 4, 1, 3 und 2. Wie stark überschätzt die Wegauswahl das Mittel der acht Felder? Schlage einen Auswahlplan für zwei Felder vor.",
      "Am Weg liegen 30/4 = 7,5 Blüten je Feld. Alle acht ergeben 40/8 = 5. Die Wegauswahl liegt um 2,5 Blüten je Feld oder 50 % zu hoch. Lose aus jeder Hälfte unabhängig je ein Feld. Beide Hälften erhalten damit das richtige Gewicht, auch wenn eine einzelne Schätzung abweichen kann.",["8J","10H"]],

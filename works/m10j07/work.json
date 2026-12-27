@@ -1,0 +1,32 @@
+{
+  "name": "m10j07",
+  "title": {
+    "de": "Ein Rand aus ungeraden Zahlen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Mathematical Induction"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Die fünf farbigen Ränder kehren zurück. Beweise für jede positive ganze Zahl, dass die Summe der ersten n ungeraden Zahlen n² ergibt."
+  },
+  "description": {
+    "de": "Gehe vom Eckstein zum allgemeinen Summanden. Führe die Induktion mit begründeten Karten oder einem eigenen Beweis. Eine zweite, unabhängige Probe fragt nach der Summe der geraden Zahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
