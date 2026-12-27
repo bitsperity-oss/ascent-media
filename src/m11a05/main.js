@@ -67,7 +67,7 @@ sequence([
   [36,"Zwölf trifft jetzt den Rand. Dreizehn liegt erstmals im Inneren. Das Band bestimmt, ab wann wir sicher sind."]
  ]},
  {paper:"tide",paint:dots,lines:[
-  [45,"Stelle die Messungen ab dem zweiten Schritt nebeneinander. Die erlaubte Abweichung in jede Richtung heißt Epsilon. Hier beträgt sie zunächst eins."],
+  [45,"Vergleiche die Messungen ab Schritt zwei. Die erlaubte Abweichung nach beiden Seiten heißt Epsilon. Hier gilt ε = 1."],
   [53,"Halbiere Epsilon. Der Startindex N springt von vier auf sieben. Nur Punkte innerhalb des offenen Bandes sind gefüllt."],
   [63,"Halbiere noch einmal. Jetzt beginnt der ganze sichere Abschnitt bei dreizehn."],
   [71,"Der Pfeil reicht gedanklich über den Bildrand hinaus. Auch ab vierzehn, hundert oder einer Million wäre das Versprechen erfüllt."]
