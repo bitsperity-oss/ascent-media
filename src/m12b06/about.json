@@ -1,0 +1,33 @@
+{
+  "name": "m12b06",
+  "title": {
+    "de": "Unter dem Bruchstrich"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 3.283333333333333,
+  "summary": {
+    "de": "Eine Seite wächst, die andere schrumpft. Vom Rechteck der Fläche eins führt der Weg zur Quotientenregel und zu einer Lücke, die beim Kürzen bleibt."
+  },
+  "description": {
+    "de": "Die Ableitung des Kehrwerts entsteht aus einem Differenzenquotienten. Mit Kettenregel und Produktregel entsteht daraus die Quotientenregel. Ein vollständig kürzbarer Bruch zeigt, warum seine ausgeschlossenen Stellen auch nach dem Ableiten zählen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
