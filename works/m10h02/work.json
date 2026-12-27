@@ -1,0 +1,32 @@
+{
+  "name": "m10h02",
+  "title": {
+    "de": "Eine Zahl für jedes Ergebnis"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Random Variables"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.133333333333334,
+  "summary": {
+    "de": "Zwei Samen im Topf, vier mögliche Keimmuster, drei mögliche Anzahlen. Wohin geht die vierte Wahrscheinlichkeit?"
+  },
+  "description": {
+    "de": "Eine Zufallsgröße ordnet jedem Ergebnis eine Zahl zu. Zwei gleich hohe Balkenstücke aus verschiedenen Mustern landen im selben Balken. Im Keimmodell verknüpfst du Unabhängigkeit, Produktregel und Summe disjunkter Ereignisse."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
