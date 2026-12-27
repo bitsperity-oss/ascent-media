@@ -703,7 +703,8 @@
     "m13h07": "src/m13h07/tour.js · Verschiebung und Wörterbuchordnung widerlegt. Widerspruch über beide Vorzeichen und 1², eigener Beweis mit Kriterien und Grenze bei u² = −4 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-13H": "tools/math/playlist-tour.js 13H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Kreiswinkel, Rechenregeln, Wortlaut der Körperordnung, vier zusätzliche Aufgaben mit Lösungen und Übergänge ab dem Bach geprüft.",
     "m13i01": "src/m13i01/main.js · Zwischenstände bei 19, 26, 46, 53 und 65 Sekunden, Draufsicht, Perlenhöhen und gemeinsamer Fußpunkt geprüft. Strahlenschnitt und Verdeckung unabhängig gegen Punkt-Strecken-Abstand verglichen. Acht Ascent-Ansichten, strict bestanden.",
-    "m13i02": "src/m13i02/main.js · Farnspitze, Spaltenbilder und Linearkombinationen mit negativen und gebrochenen Faktoren geprüft. Zusammenfallende Spalten, nichtlineares Gegenbeispiel und exakte Bild- und Kernberechnung getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m13i02": "src/m13i02/main.js · Farnspitze, Spaltenbilder und Linearkombinationen mit negativen und gebrochenen Faktoren geprüft. Zusammenfallende Spalten, nichtlineares Gegenbeispiel und exakte Bild- und Kernberechnung getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m13i03": "src/m13i03/tour.js · Spaltenfolge, Determinante, rechter Winkel, vertauschte Gewichte, äquivalente Terme, halbe Schritte und zwei Ziele bei linear abhängigen Spalten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m13i03",
+  "title": {
+    "de": "Ein schiefes Gitter"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Basis and Dimension"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 4.116666666666666,
+  "summary": {
+    "de": "Lies einen Punkt in zwei Koordinatensystemen ab. Prüfe, ob die schräg gezeichneten Richtungen überhaupt schief zueinander stehen."
+  },
+  "description": {
+    "de": "Bestimme Determinante und Skalarprodukt. Lege aus zwei Basisrichtungen einen Weg zum Punkt (5 | 1) und formuliere die Gleichungen des Basiswechsels. Unterscheide fehlende Gitterpunkte von fehlenden Richtungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
