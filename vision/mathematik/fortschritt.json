@@ -496,7 +496,8 @@
     "m11h06": "src/m11h06/tour.js · Reale Tippkoordinaten, Multiplikation ohne Rundung, Platzwahl über Gegenmenge, genau oder mindestens und veränderte Einzelchance. Acht Ascent-Ansichten, strict bestanden.",
     "m11h07": "src/m11h07/tour.js · Sechs Platzpaare und 3/8, unabhängige Probe für drei Plätze mit p = 1/3. Acht Ascent-Ansichten, strict bestanden.",
     "review-11H": "tools/math/playlist-tour.js 11H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zusatzblatt zu ungleichen Mustergewichten und Flächen, Vorschau auf Glockenkurven gekennzeichnet.",
-    "m11i01": "src/m11i01/main.js · Randwerte, Sprunghöhen und Differenzen von Summen, Streifen und Säulen mit denselben Gewichten. Acht Ascent-Ansichten, strict bestanden."
+    "m11i01": "src/m11i01/main.js · Randwerte, Sprunghöhen und Differenzen von Summen, Streifen und Säulen mit denselben Gewichten. Acht Ascent-Ansichten, strict bestanden.",
+    "m11i02": "src/m11i02/tour.js · Modus in der Zeichnung und Varianz per Tastatur eingestellt, identische Mittel und andere Streuung sowie zwei Modi belegt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m11i02",
+  "title": {
+    "de": "Eine breitere Verteilung"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 5.5,
+  "summary": {
+    "de": "Doppelt so viele Töpfe oder eine doppelt so hohe Keimchance? Beide Beete erwarten sechs Keimlinge. Welches streut stärker?"
+  },
+  "description": {
+    "de": "Markiere den Modus und stelle die Varianz für drei Histogramme ein. Die Achsen bleiben gleich. Prüfe danach, ob der häufigste Wert zwingend mit dem Erwartungswert zusammenfällt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
