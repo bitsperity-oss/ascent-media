@@ -1,0 +1,6 @@
+.adjust-row{display:flex;align-items:center;gap:9px;padding:8px 13px;background:#fffcf2aa}
+.adjust-row>div{flex:0 0 23%;line-height:1.28}
+.adjust-row span{font-size:15px}
+.adjust-row output{display:block;font-weight:600;font-size:19px;font-variant-numeric:tabular-nums}
+.adjust-row input{min-width:42px;width:0;flex:1;height:44px;accent-color:var(--pine)}
+@media(max-width:390px){.adjust-row{gap:4px;padding-inline:5px}}

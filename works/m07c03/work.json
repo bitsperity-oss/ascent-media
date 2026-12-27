@@ -1,0 +1,32 @@
+{
+  "name": "m07c03",
+  "title": {
+    "de": "Eine Spur im Schnee"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Von minus drei nach minus eins. Wie können zwei verschieden lange Pfeile zusammen genau dort enden?"
+  },
+  "description": {
+    "de": "Zeichne zwei Bewegungen in den Schnee. Die Pfeile hängen zusammen, ihr Endpunkt und ihre Gesamtlänge können sich ändern. Prüfe, wie sich die gerichtete Änderung und die Entfernung zur Null unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
