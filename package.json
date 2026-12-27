@@ -17,13 +17,17 @@
     "preview": "node tools/preview.js",
     "series": "node tools/series.js",
     "test:series": "node tools/test-series.js",
-    "test:examples": "node tools/test-examples.js",
+    "test:examples": "node tools/test-examples.js && npm run test:math",
     "test:sync": "node tools/test-sync.js && node tools/test-playback.js && node tools/test-assets.js",
     "test:dialogue": "node tools/test-dialogue.js",
-    "test:matrix": "node tools/matrix.js"
+    "test:matrix": "node tools/matrix.js",
+    "test:math": "node vision/mathematik/plan.mjs check && node vision/mathematik/plan.test.mjs && node --test shared/math/tests/*.test.js",
+    "math:studio": "node tools/math/atelier.js",
+    "math:tour": "node tools/math/studio-tour.js"
   },
   "devDependencies": {
     "@bitsperity/ascent-work": "git+https://github.com/bitsperity-oss/ascent-work.git",
+    "esbuild": "0.28.2",
     "playwright": "1.65.1"
   }
 }

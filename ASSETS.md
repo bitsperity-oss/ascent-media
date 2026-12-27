@@ -28,6 +28,14 @@ Every file that was not made for this repository stands here, each copy in a row
 | Zen Kurenaido, a font (Latin letters only) | `works/say/hands/kurenaido.woff2` | [The Zen Kurenaido Project](https://fonts.google.com/specimen/Zen+Kurenaido), through Google Fonts | [SIL Open Font License 1.1](src/say/public/hands/OFL-kurenaido.txt) |
 | Mansalva, a font (Latin letters only) | `works/say/hands/mansalva.woff2` | [The Mansalva Project](https://fonts.google.com/specimen/Mansalva), through Google Fonts | [SIL Open Font License 1.1](src/say/public/hands/OFL-mansalva.txt) |
 
+## Mathematics
+
+Each mathematics work carries the unmodified Fraunces and IBM Plex Sans files from
+[`shared/together/public/fonts`](shared/together/public/fonts), with both OFL notices.
+They are copied to `works/m<grade><topic><number>/fonts/` or `works/mv<number>/fonts/`.
+The original sources and licences are listed above. The drawings, textures and material
+sounds in `shared/math/` are generated locally.
+
 ## The eleven other works
 
 | What | Where | From | License |
