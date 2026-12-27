@@ -1,0 +1,32 @@
+{
+  "name": "m10l02",
+  "title": {
+    "de": "Die letzte Zahl bleibt verdeckt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.7,
+  "summary": {
+    "de": "Zwei Messwerte passen zu vielen Geschichten. Berechne zwei Vorhersagen für morgen, bevor der dritte Deckel aufgeht."
+  },
+  "description": {
+    "de": "Wir vergleichen konstanten Zuwachs mit konstantem Faktor. Aus zwei positiven Messwerten entstehen beide Regeln. An einer getrennten Kontrollmessung prüfen wir ihre Vorhersagen und die Grenzen der Aussagekraft."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
