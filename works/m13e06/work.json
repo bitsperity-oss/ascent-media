@@ -1,0 +1,33 @@
+{
+  "name": "m13e06",
+  "title": {
+    "de": "Drei Wege, ein Schwerpunkt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.216666666666667,
+  "summary": {
+    "de": "Begründe den gemeinsamen Schnittpunkt aller drei Seitenhalbierenden und rekonstruiere anschließend eine fehlende Ecke im Raum."
+  },
+  "description": {
+    "de": "Eine Beweiskette oder eine eigene Begründung erklärt, warum von jeder Ecke aus zwei Drittel der jeweiligen Seitenhalbierenden bis zum Schwerpunkt führen. Die zweite Aufgabe kehrt die Rechnung mit einem neuen Dreieck um."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
