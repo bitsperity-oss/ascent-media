@@ -10,6 +10,8 @@ import { load } from "../../vision/mathematik/plan.mjs";
 const plan=load();
 const ids=process.argv.slice(2).filter(s=>!s.startsWith("--"));
 const cover=process.argv.includes("--cover");
+const inspect=process.argv.filter(s=>s.startsWith("--at=")).flatMap(s=>s.slice(5).split(",").map(Number));
+if(inspect.some(t=>!Number.isFinite(t)||t<0))throw Error("Prüfzeit in Sekunden angeben");
 const all=[...plan.bridges,...plan.years.flatMap(y=>y.topics)].flatMap(t=>t.works);
 if(!ids.length || ids.some(id=>!all.some(w=>w.id===id))) throw new Error("Werk-ID angeben");
 const {server,address}=await player({preview:ids});
@@ -73,7 +75,14 @@ async function tour(id,{size,lang,calm}){
           await jump(60*m+s+0.5);
           assert.equal(await frame.locator("main").getAttribute("data-cue"),String(i));
           await bounds();
-          if(cues.length<=14 || i%Math.ceil(cues.length/12)===0) await snap("cut"+String(i).padStart(2,"0"));
+          if(cues.length<=14 || i%Math.ceil(cues.length/12)===0 || process.argv.includes("--all-cues"))
+            await snap("cut"+String(i).padStart(2,"0"));
+        }
+        for(const t of inspect){
+          assert.ok(t<work.seconds,"Prüfzeit hinter dem Filmende");
+          await jump(t);
+          await bounds();
+          await snap("at"+t);
         }
       }
       await jump(work.seconds);

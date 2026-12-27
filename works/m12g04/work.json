@@ -1,0 +1,33 @@
+{
+  "name": "m12g04",
+  "title": {
+    "de": "Eine Fläche bekommt Richtung"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Cross Product"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.55,
+  "summary": {
+    "de": "Ein bespannter Holzrahmen dreht sich im Licht. Welcher Pfeil zeigt seine Orientierung und misst zugleich den Inhalt seiner Fläche?"
+  },
+  "description": {
+    "de": "Spanne ein Parallelogramm auf, lege die Orientierung mit der rechten Hand fest und berechne den Flächenvektor. Die Lotprobe und eine Quadratsumme begründen die Koordinatenregel. Auch die flache Grenzlage und die vertauschte Reihenfolge kommen vor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
