@@ -1,0 +1,33 @@
+{
+  "name": "m12c04",
+  "title": {
+    "de": "Ein Zaun am Waldrand"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Optimization"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Ein Garten hat drei Zaunseiten. Warum wird ausgerechnet der doppelte Garten quadratisch, wenn möglichst viel wachsen soll?"
+  },
+  "description": {
+    "de": "Eine Mauer ersetzt die vierte Seite. Übersetze den festen Zaunvorrat in eine Nebenbedingung. Die Flächenparabel, ihre Tangenten und zwei gespiegelte Beete erklären das Maximum. Eine Grenze vor der Mauer verschiebt es an den Rand."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
