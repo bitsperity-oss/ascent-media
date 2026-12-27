@@ -287,7 +287,9 @@
     "m09g07": "src/m09g07/main.js · Geschlossene Netze mit 8 bis 2048 Dreiecken einschließlich gemeinsamer Kanten, Höhen, Oberflächen- und Volumenschranken getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m09g08": "src/m09g08/tour.js · Gesamtfläche, Mantel, Volumen und Höhe für Zylinder und Kegel, animierte Netze und exaktes Restverhältnis 4/7 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09g09": "src/m09g09/tour.js · Prisma, Seitendreieck und gerade Pyramide, Kontaktquadrate und gleiche Maßzahl mit verschiedenen Einheiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09g10": "src/m09g10/tour.js · Allgemeine Flächenformel, Begründung und unabhängige Probe an einer schrägen Pyramide aus Gegenrichtung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09g10": "src/m09g10/tour.js · Allgemeine Flächenformel, Begründung und unabhängige Probe an einer schrägen Pyramide aus Gegenrichtung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09g11": "src/m09g11/tour.js · Turm und Halbkugel, innere Kontaktflächen, Volumina und Flächen sowie Rundung auf ganze Eimer geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9G": "tools/math/playlist-tour.js 9G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von der Drehbank über echte Netze und Querschnitte bis zur Kuppel. Sechs Kontrollaufgaben samt Herleitungen."
   },
   "resume": null
 }

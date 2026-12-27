@@ -1,0 +1,33 @@
+{
+  "name": "m09g11",
+  "title": {
+    "de": "Die Kuppel der Sternwarte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Ein zylindrischer Turm trägt eine halbkugelige Kuppel. Bestimme das Volumen und die Außenfläche und plane den Anstrich."
+  },
+  "description": {
+    "de": "Modelliere die Sternwarte mit Radius 3 m und Turmhöhe 5 m. Unterscheide die sichtbaren Flächen, die Bodenplatte und die Kontaktfläche. Überprüfe anschließend, wie viel Farbe ohne Anstrich des Bodens nötig wäre."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
