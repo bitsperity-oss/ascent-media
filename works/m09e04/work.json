@@ -1,0 +1,32 @@
+{
+  "name": "m09e04",
+  "title": {
+    "de": "Die Farbe der Diskriminante"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Quadratic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Eine Parabel, ein steigender Pegel, drei mögliche Schnittbilder. Beobachte, wie der Ausdruck 4 + 4c seine Farbe und sein Vorzeichen wechselt."
+  },
+  "description": {
+    "de": "Die Rinne aus der Vorhersage kehrt zurück. Die Scheitelhöhe, der Abstand der Ufer und die Diskriminante von x² − 2x − c = 0 verändern sich im selben Bild. Am Grenzfall siehst du die doppelte Nullstelle."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
