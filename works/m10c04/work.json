@@ -1,0 +1,32 @@
+{
+  "name": "m10c04",
+  "title": {
+    "de": "Auch vor Sonnenaufgang"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Trigonometric Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Eine Momentaufnahme zeigt drei Nulldurchgänge. Wie beschreibst du alle, auch diejenigen vor dem Zeitnullpunkt?"
+  },
+  "description": {
+    "de": "Vom sichtbaren Fenster zu unendlich vielen Stellen. Gib Nullstellen und die Lage aller Hoch- und Tiefpunkte mit einem ganzzahligen Parameter an. Die Prüfung erkennt auch einen verschobenen Zählbeginn."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

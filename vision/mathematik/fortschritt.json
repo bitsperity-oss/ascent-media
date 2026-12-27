@@ -352,7 +352,8 @@
     "review-10B": "tools/math/playlist-tour.js 10B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Der Lernweg führt von der Umkehrung über die Regeln und deren Grenzen zur Halbwertszeit und zum Schnitt. Das Blatt enthält zwei weitere Rechnungen und ein Modell mit Basis e.",
     "m10c01": "src/m10c01/tour.js · Maus, Touch und Tastatur können Zapfen versetzen. Die Walze bewahrt bisherige Spuren bei Tempo- und Drehrichtungswechsel. Einzelbilder und Neustart bei reduzierter Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10c02": "src/m10c02/main.js · Eine biegsame Radiusschnur, beide Projektionen und ihre Graphen erklären Bogenmaß und Vorzeichen. Tests prüfen Orientierung, Extremwerte und Perioden. Acht Ascent-Ansichten, strict bestanden.",
-    "m10c03": "src/m10c03/tour.js · Die Handyprobe erzeugt mit umgekehrtem Vorzeichen und verschobenem Start denselben Graphen. Vier Marken prüfen Mittellinie, Amplitude, Periode und erste fallende Querung. Acht Ascent-Ansichten, strict bestanden."
+    "m10c03": "src/m10c03/tour.js · Die Handyprobe erzeugt mit umgekehrtem Vorzeichen und verschobenem Start denselben Graphen. Vier Marken prüfen Mittellinie, Amplitude, Periode und erste fallende Querung. Acht Ascent-Ansichten, strict bestanden.",
+    "m10c04": "src/m10c04/tour.js · Die Eingabeprüfung vergleicht Startversatz und Abstand exakt. Sie erkennt umnummerierte und rückwärts durchlaufene Mengen und trennt sie von unvollständigen Lösungen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
