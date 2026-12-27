@@ -279,7 +279,8 @@
     "m09f07": "src/m09f07/tour.js · Doppelte Messorte blockiert, Rücknahme und drei gemessene Richtungswinkel mit Vorhersage für 140° geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-9F": "tools/math/playlist-tour.js 9F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Gleiche Kreisgeometrie vom Grenzprozess über den Sektor bis zur Vermutung für 9K. Begleitblatt mit Herleitung und Einheiten.",
     "m09g01": "src/m09g01/tour.js · Alle drei Drehkörper, Halbschnitt, Kugel bei 25 und 75 Prozent, Nullradius und Zurücksetzen geprüft. Tests für Flächen, Volumen und Verdeckung. Acht Ascent-Ansichten, strict bestanden.",
-    "m09g02": "src/m09g02/main.js · Unveränderte Mantellinien und Bogenlängen während des Öffnens geprüft, 216° und beide Mantelflächen gesichtet. Acht Ascent-Ansichten, strict bestanden."
+    "m09g02": "src/m09g02/main.js · Unveränderte Mantellinien und Bogenlängen während des Öffnens geprüft, 216° und beide Mantelflächen gesichtet. Acht Ascent-Ansichten, strict bestanden.",
+    "m09g03": "src/m09g03/tour.js · Direkte Punktwahl per Maus und Touch sowie Tasten, Rücknahme, Fehlpaare, Doppelnennung, beide Faltungen und verdeckte Schrägbildkanten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

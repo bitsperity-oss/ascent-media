@@ -1,0 +1,32 @@
+{
+  "name": "m09g03",
+  "title": {
+    "de": "Aus Papier gebaut"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Zeichne Netze und Schrägbilder eines Dreiecksprismas und einer Pyramide. Welche Kanten treffen sich tatsächlich, wenn das Papier sich faltet?"
+  },
+  "description": {
+    "de": "Verbinde die beschrifteten Punkte, markiere zweimal zwei freie Kanten und kontrolliere ihre Bewegung beim Falten. Zeichne danach die verdeckten Kanten im Schrägbild gestrichelt. Die Vorlagen enthalten jeweils eine fertige Anfangsfläche."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

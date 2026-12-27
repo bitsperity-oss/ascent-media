@@ -1,0 +1,4 @@
+.wire-tray{display:flex;flex-wrap:wrap;justify-content:center;gap:.32rem;margin:.5rem 0}
+.wire-tray button{min-width:2.55rem;padding:.38rem .55rem}
+.wire-tray [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.wire-status{display:block;margin:.5rem auto;text-align:center;font-size:.95rem}
