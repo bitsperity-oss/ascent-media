@@ -96,7 +96,7 @@ function solve({ctx,p,m}){
 }
 sequence([
  {paper:"linen",paint:find,lines:[
-  [0,"Zwei Punkte liegen auf derselben Geraden. Der erste hat die Koordinaten minus eins und zwei."],
+  [0,"Zwei Punkte auf einer Geraden. Der erste liegt bei (−1 | 2)."],
   [5,"Beim zweiten ist x gleich drei und y gleich acht."],
   [10,"Vom ersten x zum zweiten geht es über die Null. Drei minus minus eins sind vier Schritte nach rechts.","Δx = 3 − (−1)"],
   [19,"Von der Höhe zwei geht es sechs Schritte nach oben. Das ist die Änderung von y.","Δy = 8 − 2"],
