@@ -1,0 +1,33 @@
+{
+  "name": "m12h02",
+  "title": {
+    "de": "Drei Pflöcke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Planes in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.883333333333334,
+  "summary": {
+    "de": "Wann legen drei Pflöcke eine Ebene fest? Aus zwei Wegen über einen Hang entsteht die Parameterform."
+  },
+  "description": {
+    "de": "Ein gestrafftes Dreieck auf einer Wiese führt vom kippbaren Brett zur eindeutigen Ebene. Zwei unabhängige Richtungen ergeben ein schiefes Koordinatennetz, an dem sich die Punktprobe und der Wechsel des Stützpunkts ablesen lassen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

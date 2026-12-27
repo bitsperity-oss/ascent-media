@@ -589,7 +589,8 @@
     "m12g06": "src/m12g06/tour.js · Gerichtetes Kreuzprodukt, positive Fläche und rechte Winkel samt Gradzeichen. Unabhängige Probe mit Höhe eins und schiefer Seite geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12g07": "src/m12g07/tour.js · Verankerung, gerichtetes Kreuzprodukt, Einheiten, vereinfachte Wurzel, Ergänzungsdreieck und Fehlmenge im Grundriss geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12G": "tools/math/playlist-tour.js 12G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Astprojektion, Koordinatenbeweis, Orientierung, Segelkonstruktion, unabhängige Probe und neun Blattlösungen einschließlich drei gekennzeichneter Ausblicke.",
-    "m12h01": "src/m12h01/tour.js · Alle 343 Einstellungen gegen die vierte Höhe und Flächenschnitte geprüft. Maus und Touch an A, Pfeiltaste, Kanten- und Flächenkontakt, Reset. Acht Ascent-Ansichten, strict bestanden."
+    "m12h01": "src/m12h01/tour.js · Alle 343 Einstellungen gegen die vierte Höhe und Flächenschnitte geprüft. Maus und Touch an A, Pfeiltaste, Kanten- und Flächenkontakt, Reset. Acht Ascent-Ansichten, strict bestanden.",
+    "m12h02": "src/m12h02/main.js · Kippachse, Unabhängigkeit, beide Laufrichtungen, Punktprobe mit Gegenpunkt und Stützpunktwechsel an Schnitten und sieben Zwischenbildern geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
