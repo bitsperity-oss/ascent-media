@@ -345,7 +345,8 @@
     "m10b02": "src/m10b02/main.js · Lichtpunkt und Kurve mit gleicher Projektion gespiegelt. Bedingungen, fallende Basis, Rundungen und Zeitprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10b03": "src/m10b03/tour.js · Potenzen mit negativen Exponenten, freie und sortierte Beweise und Basis ein Halb geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10b04": "src/m10b04/tour.js · Die Prüfung unterscheidet unzulässige Eingaben, zufällige Treffer und exakte rationale Gegenbeispiele. Logarithmen im Messrechner mit den beiden Aufgaben aus Klasse 9 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m10b05": "src/m10b05/main.js · Aus zwei Anfangsmengen entstehen dieselben Anteile. Das Kürzen, der Basiswechsel, die Vorzeichen und die zweite Halbierung sind im Film einzeln nachvollziehbar. Acht Ascent-Ansichten, strict bestanden."
+    "m10b05": "src/m10b05/main.js · Aus zwei Anfangsmengen entstehen dieselben Anteile. Das Kürzen, der Basiswechsel, die Vorzeichen und die zweite Halbierung sind im Film einzeln nachvollziehbar. Acht Ascent-Ansichten, strict bestanden.",
+    "m10b06": "src/m10b06/tour.js · Die Probe akzeptiert den ungerundeten Logarithmusquotienten und 3,49 Tage, außerdem exakte Brüche und positive Wurzeln. Falsche Methoden sowie die negative Basis wurden geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

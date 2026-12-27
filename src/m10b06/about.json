@@ -1,0 +1,32 @@
+{
+  "name": "m10b06",
+  "title": {
+    "de": "Zeit, Start oder Rate"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponential and Logarithmic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Wo steckt die Unbekannte? Entschlüssele einen Zeitwert, eine Startmenge und den täglichen Faktor."
+  },
+  "description": {
+    "de": "Drei Messreihen mit verschiedenen Lücken. Die Position der Unbekannten entscheidet über das Lösungsverfahren. Setze jedes Ergebnis in das ursprüngliche Modell ein."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
