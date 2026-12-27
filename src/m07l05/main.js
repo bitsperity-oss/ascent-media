@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { budget } from "../../shared/math/view/budget.js";
@@ -7,7 +7,7 @@ import { label,box,line } from "../../shared/math/view/draw.js";
 import { catchment } from "../../shared/math/models/catchment.js";
 
 const rain=catchment({area:3,depth:8,loss:25});
-exercise({decoration:false,lead:"Über einer waagerechten Fläche von 3 m² fallen gleichmäßig 8 mm Regen. Am Ende der Rinne messen wir 18 Liter.",
+shortTest({decoration:false,lead:"Über einer waagerechten Fläche von 3 m² fallen gleichmäßig 8 mm Regen. Am Ende der Rinne messen wir 18 Liter.",
  steps:[
   {tag:"Wasserbilanz",title:"Wie viel fehlt auf dem Weg?",
    question:"Rechne erst in Litern und dann in Prozent der gesamten Regenmenge. Wir nehmen genaue Messungen an.",
@@ -51,4 +51,9 @@ exercise({decoration:false,lead:"Über einer waagerechten Fläche von 3 m² fall
        {wrong:"Kannst du mit nur zwei Mengen entscheiden, ob Wasser in der Rinne blieb oder an ihr vorbeifloss?"})],
    hint:"Vergleiche, wie oft 6 l in 24 l und in 18 l passen. Suche zwei mögliche Wege für das fehlende Wasser.",
    solution:"6/18 = 1/3. Der Zulauf müsste um ein Drittel zunehmen. Ob etwa Wasser an der Fläche haftet oder seitlich abläuft, kann erst eine weitere Beobachtung klären."}],
- ending:"Ein Viertel von 24 und ein Drittel von 18 bezeichnen dieselben sechs Liter. Die Bezugsgröße gehört zur Aussage."});
+ ending:"Ein Viertel von 24 und ein Drittel von 18 bezeichnen dieselben sechs Liter. Die Bezugsgröße gehört zur Aussage."}, {title:"Eine andere Regenrinne",
+  question:"Auf eine waagerechte Fläche von 5 m² fallen gleichmäßig 6 mm Regen. Ein leerer Tank fängt davon 24 l auf. Wie viel fällt insgesamt auf die Fläche und welcher Anteil davon erreicht den Tank nicht?",
+  fields:[number("total","Gesamtmenge",30,{unit:"l",wrong:"Ein Millimeter auf jedem Quadratmeter entspricht einem Liter."}),
+    number("loss","Fehlender Anteil in Prozent",20,{unit:"%",wrong:"Was fehlt bis zur Gesamtmenge? Beziehe den Verlust auf die gesamte Regenmenge."})],
+  hint:"Berechne zuerst das Produkt aus Regenhöhe in Millimetern und Fläche in Quadratmetern. Welcher Wert entspricht hier 100 %?",
+  solution:"6 · 5 = 30 l fallen auf die Fläche. Es fehlen 6 l. Bezogen auf 30 l sind das 6/30 = 1/5 = 20 %. Die Zahlen allein zeigen nicht, wo das Wasser geblieben ist."});
