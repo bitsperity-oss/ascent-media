@@ -1,0 +1,32 @@
+{
+  "name": "m09c06",
+  "title": {
+    "de": "Wurzeln als Schritte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Drei gleich große Schritte im Exponenten. Welcher Faktor bringt dich von eins zu acht? Begründe, warum dabei eine Wurzel entsteht."
+  },
+  "description": {
+    "de": "Du erweiterst die Potenzgesetze auf Brüche im Exponenten. Leite den Wert für 1/n und m/n aus der gewünschten Rechenregel her. Prüfe, weshalb ein Erweitern des Bruchs die Potenz nicht ändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
