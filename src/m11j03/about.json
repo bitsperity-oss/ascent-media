@@ -1,0 +1,32 @@
+{
+  "name": "m11j03",
+  "title": {
+    "de": "Eine Treppe aus Zahlen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Gaussian Elimination"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 5.5,
+  "summary": {
+    "de": "Löse drei Gleichungen an einer frei bedienbaren Gauß-Tafel. Wähle die Schritte selbst, prüfe dein Protokoll und setze von unten nach oben ein."
+  },
+  "description": {
+    "de": "Tausche, skaliere und kombiniere Zeilen. Ganze Zahlen und Brüche bleiben exakt. Jede korrekte Stufenform lässt sich zum Rückwärtseinsetzen mitnehmen. Abschließend prüfst du den Punkt in den ursprünglichen Ebenen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

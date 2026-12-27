@@ -1,0 +1,12 @@
+.row-lab{padding:10px 15px 14px;background:#fffdf6;font-size:16px}
+.row-lab select,.row-lab input{display:block;color:var(--ink);font:inherit;width:100%;min-width:0;min-height:44px;background:var(--milk);border:1px solid #718477;border-radius:10px;padding:8px}
+.row-lab .row-inputs{display:flex;gap:12px;margin:9px 0 12px}
+.row-lab label{flex:1;min-width:0}
+.row-lab label:last-child{flex:1.55}
+.row-lab .row-actions{display:flex;gap:9px;flex-wrap:wrap}
+.row-lab .issue{color:var(--rust);margin:7px 0}
+.row-lab p:empty{display:none}
+.row-lab details{margin-top:7px}
+.row-lab summary{cursor:pointer;color:var(--pine);min-height:38px;line-height:38px;font-weight:600}
+.row-lab ol{margin:0 0 0 8px;padding-left:28px;max-height:160px;overflow:auto}
+.row-lab li{padding:5px 0;font-variant-numeric:tabular-nums}
