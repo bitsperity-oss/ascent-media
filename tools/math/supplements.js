@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13D":[
+    ["Zwei miteinander verbundene Becken enthalten anfangs 120 l und 80 l. Pro Minute wechseln gleichzeitig 30 % aus A nach B und 20 % aus B nach A. Stelle die Matrix für Spaltenvektoren auf. Berechne die Mengen nach zwei Minuten direkt mit der quadrierten Matrix und prüfe sie mit zwei Einzelschritten.",
+     "Die Spalten von M sind (0,7 | 0,3) und (0,2 | 0,8). Für M² sind es (0,55 | 0,45) und (0,30 | 0,70). Die erste Zahl 0,55 kommt von den Wegen A → A → A und A → B → A. Das Produkt liefert (90 | 110) in Litern. Einzeln ergibt sich erst (100 | 100), dann (90 | 110). Alle Summen bleiben 200 l.",["11F"]],
+    ["Zu der Beckenregel mit 30 % aus A und 20 % aus B wird nach einer Minute (90 | 110) gemessen. Kehre den Schritt mit einer erweiterten Matrix um. Könnte bei gleicher Summe auch (20 | 180) gemessen werden?",
+     "Links steht M, rechts I. Addiere −3/7 der ersten Zeile zur zweiten, multipliziere II mit 7/5, ziehe II/5 von I ab und multipliziere I mit 10/7. Rechts stehen nun (1,6 | −0,4) und (−0,6 | 1,4) als Zeilen. Das Produkt dieser Matrix mit M ergibt I. Die erste Messung verlangt (100 | 100), die zweite (−40 | 240). Negative Füllmengen sind unmöglich.",["11J"]],
+    ["In einem anderen System wechseln 80 % aus A und 60 % aus B. Insgesamt sind es 140 Einheiten. Finde den Fixvektor mit dieser Summe und begründe, ob die Folge von (140 | 0) aus auf ihn zuläuft. Auf welcher Seite des Fixwerts liegt A nach 17 Schritten?",
+     "0,8A = 0,6B und A + B = 140 liefern (60 | 80). Ein Schritt ergibt A₁ = 0,2A + 0,6(140 − A) = 84 − 0,4A. Daher A₁ − 60 = −0,4(A − 60). Der Abstand wird jedes Mal mit 0,4 multipliziert, die Seite wechselt. Nach 17 Schritten ist A unter 60. Beide Bestände konvergieren.",["11A"]],
+    ["Eine Regel teilt in jedem Schritt jeden ursprünglichen Bestand im Verhältnis 1 zu 3 auf die Ziele A und B auf. Eine andere Regel vertauscht beide Bestände vollständig. Für welche Regel kann man den Start eindeutig rekonstruieren, für welche stellt sich unabhängig vom Start sofort dieselbe Aufteilung ein?",
+     "Beim Aufteilen sind beide Spalten gleich (1/4 | 3/4). Die Determinante ist null. Bei gegebener Summe ist die Verteilung nach einem Schritt immer dieselbe, der Start geht verloren. Die Tauschmatrix hat Determinante −1 und ist ihre eigene Inverse. Verschiedene Startbestände tauschen ihre Rollen immer wieder, nur gleiche Bestände bleiben fest.",["11J"]]
+  ],
   "13C":[
     ["Eine Algenfläche von 20 m² vergrößert sich einmal täglich um 10 %. Eine zweite Fläche startet gleich groß, für sie gilt A′ = 0,1 A mit der Zeit in Tagen. Berechne beide Flächen nach zwei Tagen. Welche stetige Rate führt zu denselben Tageswerten wie das erste Modell?",
      "Diskret 20 · 1,1² = 24,2 m². Stetig 20 · e^0,2 ≈ 24,43 m². Für den exakten Gleichlauf muss der stetige Tagesfaktor eᵏ gleich 1,1 sein, also k = ln(1,1) ≈ 0,09531 pro Tag. Dann sind die Flächen für alle ganzen Tage gleich. Über Zwischenzeiten sagt die diskrete Regel nichts aus.",["12A","10F"]],
