@@ -24,5 +24,19 @@ export default async function({assert,frame,page,snap,bounds,size}){
   await dial(frame,"Lupe",1);await snap("weit");
   await frame.getByRole("button",{name:"Zurücksetzen"}).click();
   assert.equal(await x.inputValue(),"80");
+  if(size==="desktop"){
+    // Rapid input can arrive as press and release with no intermediate
+    // move. The final physical position still belongs to this gesture.
+    await canvas.scrollIntoViewIfNeeded();
+    const b=await canvas.boundingBox();
+    const device=await page.context().newCDPSession(page);
+    try{
+      for(const [type,buttons,u] of [["mousePressed",1,161],["mouseReleased",0,281]]){
+        await device.send("Input.dispatchMouseEvent",{type,button:"left",buttons,
+          x:b.x+b.width*u/760,y:b.y+b.height/2,clickCount:1});
+      }
+    }finally{await device.detach();}
+    assert.ok(+await x.inputValue()>140,"Letzter Ort beim Loslassen "+await x.inputValue());
+  }
   assert.ok(await canvas.count()===1);await bounds();
 }

@@ -1,0 +1,33 @@
+{
+  "name": "m12d06",
+  "title": {
+    "de": "Eine Leitung zu viel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Integral Calculus",
+    "Definite Integrals"
+  ],
+  "tags": [
+    "msc2020-97i50"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Zwei Leitungen hinein, eine hinaus. Lässt eine positive Bilanz auch ein Zeitstück zu, in dem der Wasserstand fällt?"
+  },
+  "description": {
+    "de": "Lege zuerst die Bilanz und ihre Begründung fest. Konstruiere danach ein Streifenbild aus Raten mit versetzten Wechseln. Es macht sichtbar, welche Information über den Wasserstand eine einzige Gesamtzahl offenlässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
