@@ -1,0 +1,8 @@
+{
+  "name": "m13k01",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
