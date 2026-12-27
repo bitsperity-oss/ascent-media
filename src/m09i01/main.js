@@ -40,7 +40,7 @@ function growth({ctx,m}){
   label(ctx,"10 mm",380,226,{size:21,color:white});
 }
 sequence([{paint:growth,paper:"night",lines:[
-  [0,"Auf dem Tisch liegen zwei gedachte Stammquerschnitte. Der Radius beider Bäume misst heute 20 Millimeter. Das ist unser Jahr null."],
+  [0,"Zwei Stammquerschnitte im Modell. Heute haben beide einen Radius von 20 Millimetern. Das ist Jahr null."],
   [7,"Ein Jahr verstreicht. Der neue Ring ist hier wie dort fünf Millimeter breit. Beide Bäume stehen bei 25."],
   [14,"Im zweiten Jahr zeigt sich ein Abstand. Rechts ist der neue Ring ein Viertel von 25 Millimetern breit.","25 : 4 = 6,25"],
   [22,"Der helle Abschnitt am Rand zeigt den Zuwachs. Die Kamera geht zurück. Der Maßstab in der Mitte gilt für beide Stämme."],
