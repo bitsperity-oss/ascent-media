@@ -1,0 +1,32 @@
+{
+  "name": "m13g08",
+  "title": {
+    "de": "Fünf Erfolge in Folge"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.7333333333333334,
+  "summary": {
+    "de": "Fünfmal Kopf. Genügt das auf dem 5-Prozent-Niveau? Vergleiche zwei vorher festgelegte Testrichtungen und stelle dich einer neuen Probe."
+  },
+  "description": {
+    "de": "Berechne die Wahrscheinlichkeit des rechten Extrems und der beiden äußeren Ergebnisse. Entscheide jeweils über die Nullhypothese. Eine zweite, zweiseitige Untersuchung mit sechs Samen prüft den Transfer."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
