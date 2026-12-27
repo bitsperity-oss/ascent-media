@@ -647,7 +647,9 @@
     "m13b03": "src/m13b03/tour.js · Öffnung, Potenz und größten Schnitt mit Maus, Touch und Tastatur eingestellt. Exakte Kreisinhalte und Stammfunktion geprüft. Verdeckte Füllprobe zeigt bei 2 cm erst ein Viertel. Acht Ascent-Ansichten, strict bestanden.",
     "m13b04": "src/m13b04/main.js · Offener Messingtrichter mit projizierten Kreisschnitten. Radius und Kreisfläche auf eigene Startwerte normiert. Verdopplung von x, Viertelung der Fläche und langer Rest numerisch geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13b05": "src/m13b05/main.js · Endliche Schnittgrenze, Stammfunktionen und Verdopplungen verknüpft. Strenge Restschranke 1/R < ε und Rückkehr zum Volumen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13b06": "src/m13b06/tour.js · Kreisfläche, Teilvolumen und Grenzwert mit neuer unterer Grenze geprüft. Exakte π-Terme, alternative Zähler und strenge 95-%-Grenze in unabhängiger Probe. Acht Ascent-Ansichten, strict bestanden."
+    "m13b06": "src/m13b06/tour.js · Kreisfläche, Teilvolumen und Grenzwert mit neuer unterer Grenze geprüft. Exakte π-Terme, alternative Zähler und strenge 95-%-Grenze in unabhängiger Probe. Acht Ascent-Ansichten, strict bestanden.",
+    "m13b07": "src/m13b07/tour.js · Drei Fälle mit freier Reihenfolge unabhängiger Schlüsse sowie eigenem Beweis. Bei a = 0,501 liegt die halbe Füllung erst bei 2 hoch 500. Exakte Bruch- und Potenzprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13B": "tools/math/playlist-tour.js 13B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Blattlösungen ausgearbeitet. Innenquerschnitte, Kegelprobe, logarithmischer Grenzfall und getrennte ebene Fläche belegt."
   },
   "resume": null
 }
