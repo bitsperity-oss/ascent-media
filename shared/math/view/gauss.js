@@ -24,12 +24,14 @@ export function rowBoard(ctx,p,input,{view=[41,23,678,350],names=["x","y","z"],r
   const dx=len/n,dy=(h+t-top)/rows.length;
   const X=j=>left+(j+.5)*dx,Y=i=>top+(i+.5)*dy;
   const ySize=Math.min(size,dy*.58);
-  const sep=left+(n-1)*dx;
+  const side=Array.isArray(right)?right:[right],firstRight=n-side.length;
+  if(!side.length||firstRight<1)throw RangeError("Spaltenzahl der rechten Seite prüfen");
+  const sep=left+firstRight*dx;
   group(ctx,{opacity},()=>{
     box(ctx,left-4,top,len+8,dy*rows.length,p.grid,12);
     if(col>=0)box(ctx,X(col)-dx*.485,top,dx*.97,dy*rows.length,p.other+"22",9);
     if(headings)for(let j=0;j<n;j++)
-      label(ctx,j===n-1?right:names[j]??"x"+(j+1),X(j),.5*(t+top),{color:j===col?p.mark:p.ink,
+      label(ctx,j>=firstRight?side[j-firstRight]:names[j]??"x"+(j+1),X(j),.5*(t+top),{color:j===col?p.mark:p.ink,
         size:Math.min(26,h*.1),max:dx*.94,weight:600});
     line(ctx,[[sep,top+3],[sep,t+h-3]],p.ink,2.1);
     for(let i=0;i<rows.length;i++){

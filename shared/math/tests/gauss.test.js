@@ -40,6 +40,25 @@ test("Each elementary row operation is invertible, with a rational factor on bot
   assert.equal(profile([[0,0],[1,1]]).echelon,false);
   assert.equal(profile([[0,0],[0,0]]).echelon,true);
 });
+test("A common elimination acts on all right columns and keeps their true pivot indices",()=>{
+  const input=[[.8,.1,1,0],[.2,.9,0,1]];
+  let rows=input;
+  const steps=[{type:"add",to:1,from:0,factor:"-1/4"},{type:"scale",to:1,factor:"8/7"},
+    {type:"add",to:0,from:1,factor:"-1/10"},{type:"scale",to:0,factor:"5/4"}];
+  for(const op of steps){
+    const step=rowStep(rows,op);
+    assert.deepEqual(rowStep(step.rows,step.inverse).rows,step.before);
+    rows=step.rows;
+  }
+  assert.deepEqual(rows,augmented([[1,0,"9/7","-1/7"],[0,1,"-2/7","8/7"]]));
+  assert.deepEqual(profile(rows,2),{leads:[0,1],echelon:true,conflict:-1});
+  for(const j of [2,3]){
+    const pair=[[1,1,1,0],[0,0,0,0]];
+    pair[1][j]=1;
+    assert.deepEqual(profile(pair,2),{leads:[0,j],echelon:true,conflict:1});
+  }
+  for(const n of [-1,0,1.5,4])assert.throws(()=>profile(input,n),RangeError);
+});
 test("Exact echelon form separates dimension, consistency and redundant conditions",()=>{
   assert.deepEqual(certify(system).origin.map(String),["2","2","2"]);
   const none=certify([...system,[1,1,1,5]]);

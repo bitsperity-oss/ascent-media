@@ -35,11 +35,14 @@ export function rowStep(input,op){
   return {before,rows,action,inverse};
 }
 
-export function profile(input){
-  const rows=augmented(input),n=rows[0].length-1;
+// Leading positions refer to the displayed array. In a block [A | B]
+// a pivot in ANY column of B breaks consistency for that right hand side.
+export function profile(input,rightCount=1){
+  const rows=augmented(input),n=rows[0].length-rightCount;
+  if(!Number.isSafeInteger(rightCount)||rightCount<1||n<1)throw RangeError("Spaltenzahl der rechten Seite prüfen");
   const leads=rows.map(r=>r.findIndex(v=>v.n!==0n));
   const echelon=leads.every((j,i)=>i===0||j===-1||(leads[i-1]!==-1&&leads[i-1]<j));
-  return {leads,echelon,conflict:leads.indexOf(n)};
+  return {leads,echelon,conflict:leads.findIndex(j=>j>=n)};
 }
 
 // Solve rectangular systems, including free columns before the first

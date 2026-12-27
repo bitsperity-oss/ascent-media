@@ -7,10 +7,12 @@ import { button,el } from "../stage/dom.js";
 
 // The learner chooses an operation, not a prescribed route. Preserve the
 // exact transcript across visits and expose the last matrix to later tasks.
-export function rowLab(input,{paper="linen",names=["x","y","z"],test}={}){
+export function rowLab(input,{paper="linen",names=["x","y","z"],right="rechts",test}={}){
   const first=augmented(input),stack=[],later=[];
+  const side=Array.isArray(right)?right:[right],count=side.length;
+  const titles=Array.from({length:first[0].length-count},(_,j)=>names[j]??"x"+(j+1));
   const read=()=>stack.at(-1)?.rows??first;
-  const evaluate=()=>test?test(read(),profile(read()),stack):profile(read()).echelon?null:
+  const evaluate=()=>test?test(read(),profile(read(),count),stack):profile(read(),count).echelon?null:
     "Die erste Zahl ungleich null soll in jeder weiteren nichtleeren Zeile weiter rechts stehen. Schiebe Nullzeilen ganz nach unten.";
   const widget=({container,record,update,ui})=>{
     const canvas=el("canvas",{role:"img"});
@@ -40,8 +42,8 @@ export function rowLab(input,{paper="linen",names=["x","y","z"],test}={}){
       return {paper,t:age,playing:age<1,paint:({ctx,p,m})=>{
         if(age>=1)animation=undefined;
         const rows=read();
-        rowBoard(ctx,p,rows,{names,step:age<1?step:null,progress:m.range(0,1),
-          leading:record.done?profile(rows).leads:[],view:[35,9,687,324]});
+        rowBoard(ctx,p,rows,{names,right,step:age<1?step:null,progress:m.range(0,1),
+          leading:record.done?profile(rows,count).leads:[],view:[35,9,687,324]});
         const op=step?.action??stack.at(-1)?.action;
         if(op)label(ctx,rowText(op),380,364,{size:30,max:694,color:p.ink});
       }};
@@ -56,8 +58,8 @@ export function rowLab(input,{paper="linen",names=["x","y","z"],test}={}){
       undo.disabled=!stack.length;redo.disabled=!later.length;
       summary.textContent="Protokoll ("+stack.length+")";
       history.replaceChildren(...stack.map(s=>el("li",{},rowText(s.action))));
-      const desc=read().map((r,i)=>rowName(i)+"   "+r.slice(0,-1).join(", ")+", rechts "+r.at(-1)).join(". ");
-      canvas.setAttribute("aria-label","Spalten "+names.join(", ")+". "+desc);
+      const desc=read().map((r,i)=>rowName(i)+"   "+r.slice(0,-count).join(", ")+", rechts "+r.slice(-count).join(", ")).join(". ");
+      canvas.setAttribute("aria-label","Spalten "+[...titles,...side].join(", ")+". "+desc);
       if(step){
         update("operations",stack.length);
         note.textContent=rowText(step.action)+". "+desc;
