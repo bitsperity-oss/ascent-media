@@ -1,0 +1,33 @@
+{
+  "name": "m12h01",
+  "title": {
+    "de": "Schiefer im Licht"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Planes in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 2.0833333333333335,
+  "summary": {
+    "de": "Kippe Schiefer an drei Griffen. Im Licht zeichnen sich die Schnitte mit Boden und Seitenwand ab."
+  },
+  "description": {
+    "de": "Ein Würfel aus Glas zeigt die Grenzen des sichtbaren Ausschnitts einer Ebene. Drei unabhängige Höhen legen ihre Neigung fest. Zwei Ansichten zeigen die Spuren ohne perspektivische Verkürzung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
