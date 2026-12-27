@@ -1,0 +1,32 @@
+{
+  "name": "m09h07",
+  "title": {
+    "de": "Vier Spuren im Schnee"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Im Schnee fehlen Stücke von vier Tierspuren. Entschlüssele ihre Stellen am Messseil mit einer zweiten Variablen und prüfe jede Spur."
+  },
+  "description": {
+    "de": "Ein Rätsel im Winterwald verbindet Substitution mit Koordinaten und Gleichungen. Löse zuerst eine quadratische Gleichung, gehe dann in beide Richtungen vom Nullpunkt aus und begründe, warum zwei Rechnungen für vier Proben ausreichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

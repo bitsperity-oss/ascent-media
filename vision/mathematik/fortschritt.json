@@ -295,7 +295,9 @@
     "m09h03": "src/m09h03/tour.js · Zwei Ausschlüsse, quadratische Zwischenterme und vollständige Mengen in beliebiger Reihenfolge getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m09h04": "src/m09h04/tour.js · Drei Lösungsmengen, leere Menge, negatives Kubieren und ein einziger Nullfall geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09h05": "src/m09h05/main.js · Wurzelbogen als exakte quadratische Bézierkurve, Spiegelung, Definitions- und Vorzeichenbedingung, Gegenprobe bei −2 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09h06": "src/m09h06/tour.js · Erstversuch und getrennte neue Probe zu Definitionsgrenze, Scheinlösung, Wurzelwert und Umkehrbarkeit geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09h06": "src/m09h06/tour.js · Erstversuch und getrennte neue Probe zu Definitionsgrenze, Scheinlösung, Wurzelwert und Umkehrbarkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09h07": "src/m09h07/tour.js · Substitution in allgemeiner Termform, beide Rückwege, paarweise Probe aller vier Stellen und Entfernungen am Messseil geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9H": "tools/math/playlist-tour.js 9H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Pol und Lücke, Potenz- und Wurzelgleichungen bis zum Transfer. Vier Kontrollaufgaben mit Lösungswegen."
   },
   "resume": null
 }
