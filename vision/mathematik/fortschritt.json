@@ -32,7 +32,8 @@
     "m07a02": "src/m07a02/main.js · 172 s, 23 Schnitte. 3·8, 4·6 und 2·12, Teiler von 1 bis 6, Ausklang mit Paritätsargument. Alle Sprungziele geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07a03": "src/m07a03/tour.js · Rest bei Kante 7, nicht maximale Kante 1, 5·3 Platten bei Kante 6 und Differenzen 12 und 6 mit Begründung getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m07a04": "src/m07a04/main.js · 198 s, Hof, Streifen 30/18 und 84/60, Hin- und Rückrichtung a = qb + r, Rest 0 und Abbruch. Alle Sprungziele geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07a05": "src/m07a05/tour.js · 2·6 erkannt, 3·2² und 2^2·5 akzeptiert. 240 und die falsche Exponentenregel getestet. Exakte Produkte zusätzlich als Modultest. Acht Ascent-Ansichten, strict bestanden."
+    "m07a05": "src/m07a05/tour.js · 2·6 erkannt, 3·2² und 2^2·5 akzeptiert. 240 und die falsche Exponentenregel getestet. Exakte Produkte zusätzlich als Modultest. Acht Ascent-Ansichten, strict bestanden.",
+    "m07a06": "src/m07a06/tour.js · Bestätigendes Paar 6/10, Gegenbeispiel 12/20 mit ggT 4, Abstand zwischen Teiler und größtem Teiler, begründete Selbstprüfung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

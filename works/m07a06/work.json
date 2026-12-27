@@ -1,0 +1,32 @@
+{
+  "name": "m07a06",
+  "title": {
+    "de": "Ein einziger Gegenfall"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Counterexamples"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Zwei gerade Zahlen hätten immer den größten gemeinsamen Teiler 2. Finde ein eigenes Paar, das die Behauptung kippt."
+  },
+  "description": {
+    "de": "Wähle zwei gerade Zahlen. Streifen zeigen, ob dein gemeinsamer Teiler beide Längen abmisst. Unterscheide einen Teiler vom größten Teiler und erkläre, warum ein einziger Gegenfall eine Regel für alle widerlegt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
