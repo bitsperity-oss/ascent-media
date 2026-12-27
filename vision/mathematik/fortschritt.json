@@ -150,7 +150,8 @@
     "review-8C": "tools/math/playlist-tour.js 8C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Verknüpft Darstellungen, Funktionsbegriff, Extremstellen, Maßeinheit und Vergleich. Transfer auf eine Kerze, Grenzen des Zeitbereichs und zwölf Einzelnachweise im Begleitmaterial.",
     "m08d01": "src/m08d01/main.js · Gleiche Höhe bei drei Minuten und Rücklauf zum gemeinsamen Zeitpunkt im 60-Sekunden-Film überprüft. Reflexion und Messmarken greifen auf dieselbe Zeit zu. Acht Ascent-Ansichten, strict bestanden.",
     "m08d02": "src/m08d02/main.js · Vorzeichen im Steigungsdreieck, Achsenabschnitt und Schnitt (1 | 5) samt Doppelprobe. Vier Modelltests mit senkrechten und entarteten Fällen sowie Zeilenersatz. Acht Ascent-Ansichten, strict bestanden.",
-    "m08d03": "src/m08d03/tour.js · Steigung und Achsenabschnitt in drei Fällen verglichen. Eindeutiger Schnitt als Brüche, parallele und identische Geraden nach Antwort eingeblendet. Acht Ascent-Ansichten, strict bestanden."
+    "m08d03": "src/m08d03/tour.js · Steigung und Achsenabschnitt in drei Fällen verglichen. Eindeutiger Schnitt als Brüche, parallele und identische Geraden nach Antwort eingeblendet. Acht Ascent-Ansichten, strict bestanden.",
+    "m08d04": "src/m08d04/main.js · Ersatz des ganzen Terms, zwei reversible Wege bis zur gleichen Zwischenzeile, Schnitt und Einsetzen in beide Ausgangsgleichungen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

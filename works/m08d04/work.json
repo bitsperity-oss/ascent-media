@@ -1,0 +1,32 @@
+{
+  "name": "m08d04",
+  "title": {
+    "de": "Einsetzen und gleichsetzen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Ein Ausdruck wandert von einem Band zum anderen. Zwei Wege lösen dasselbe System und treffen sich in derselben Rechenzeile."
+  },
+  "description": {
+    "de": "Kann man für y einen ganzen Term einsetzen? Warum darf man zwei Ausdrücke für y gleichsetzen? Verfolge beide Wege für y = 2x + 1 und x + y = 7 und prüfe das gefundene Paar an beiden Ausgangsgleichungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
