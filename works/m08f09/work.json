@@ -1,0 +1,32 @@
+{
+  "name": "m08f09",
+  "title": {
+    "de": "Der unmögliche Bruch"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Kann eine vollständig gekürzte Bruchzahl die Länge √2 beschreiben? Prüfe, was die Annahme mit Zähler und Nenner macht."
+  },
+  "description": {
+    "de": "Eine quadratische Platte hat 2 cm² Fläche. Zeige mit der Gerade-Ungerade-Regel, warum ihre Seitenlänge in Zentimetern kein Bruch ist. Ordne den Widerspruchsbeweis oder formuliere ihn selbst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
