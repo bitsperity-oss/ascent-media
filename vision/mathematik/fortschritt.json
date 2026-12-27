@@ -622,7 +622,9 @@
     "m12k03": "src/m12k03/tour.js · Freigabe nach begründeter Vorhersage, zwei identische Achsenpositionen, 252/1024, Einzelpunkt und Rundungshalbintervall geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12k04": "src/m12k04/main.js · Gipfel, Wendepunkte, Ableitungen und Gauß-Integral im Bild geprüft. Erhalt der schraffierten Wahrscheinlichkeit von 37 bis 46 cm in 61 Schritten numerisch bestätigt. Acht Ascent-Ansichten, strict bestanden.",
     "m12k05": "src/m12k05/tour.js · Gipfel und Wendepunkt, zwei getrennte Intervallgriffe mit Touch und Maus, vertauschte z-Grenzen, Termberechnung und 81,86 % geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12k06": "src/m12k06/tour.js · Bandbreite 1 mm zurückgewiesen, übereinanderstehende Griffe getrennt per Maus und Touch erreicht, unabhängiger Rundungsfall mit Schrittweite 0,2 mm geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12k06": "src/m12k06/tour.js · Bandbreite 1 mm zurückgewiesen, übereinanderstehende Griffe getrennt per Maus und Touch erreicht, unabhängiger Rundungsfall mit Schrittweite 0,2 mm geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12k07": "src/m12k07/tour.js · Rundungsgrenzen, Faktor zwei, 19,74 %, erwartete Anzahl und die neue feinere Anzeige mit beiden z-Grenzen geprüft. Flächentabelle und Antwortfeld sind eindeutig beschriftet. Acht Ascent-Ansichten, strict bestanden.",
+    "review-12K": "tools/math/playlist-tour.js 12K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben Werke vom Messwert zum Integral, beide Begleitaufgaben zu Halmlängen und Standardisierung inklusive digitaler Zahlwerte."
   },
   "resume": null
 }

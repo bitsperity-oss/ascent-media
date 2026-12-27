@@ -1,0 +1,32 @@
+{
+  "name": "m12k07",
+  "title": {
+    "de": "Ein Strich auf dem Lineal"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Normal Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 5.033333333333333,
+  "summary": {
+    "de": "Die Anzeige springt auf 0 mm. Übersetze die Rundungsregel in ein Intervall, berechne die Chance und prüfe eine zehnmal feinere Skala."
+  },
+  "description": {
+    "de": "Ein Transfer von der Geräteanzeige zur Normalverteilung und zurück. Über zwei standardisierte Grenzen und eine lokale Flächentabelle wird der Unterschied zwischen einem fehlerfreien Gerät und einer gerundeten Null sichtbar."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
