@@ -491,7 +491,8 @@
     "m11h01": "src/m11h01/main.js · Vier Saatplätze, 16 Muster mit stabilen Positionen, sechs mittlere Fälle. Pfadgewichte, Ränder und unabhängige Momentenrechnung separat getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m11h02": "src/m11h02/main.js · Ereignis und Gegenereignis, unabhängige Wiederholung und Ziehen ohne Zurücklegen mit gleichen Einzelchancen. Acht Ascent-Ansichten, strict bestanden.",
     "m11h03": "src/m11h03/tour.js · Gemeinsame Chance und Produkt, bedingte Chancen in der Vierfeldertafel und unmöglicher Mittelwert als einzelnes Ergebnis. Acht Ascent-Ansichten, strict bestanden.",
-    "m11h04": "src/m11h04/tour.js · Sechs Muster per Touch oder Maus markiert, Terme frei eingegeben, falsche Reihenfolge verworfen, Kartenbeweis und Selbstprüfung, Randfall k = 0. Acht Ascent-Ansichten, strict bestanden."
+    "m11h04": "src/m11h04/tour.js · Sechs Muster per Touch oder Maus markiert, Terme frei eingegeben, falsche Reihenfolge verworfen, Kartenbeweis und Selbstprüfung, Randfall k = 0. Acht Ascent-Ansichten, strict bestanden.",
+    "m11h05": "src/m11h05/tour.js · Höhen per Tap und Maus, auch falsche Verteilung mit richtiger Summe und breiter Balken mit erhaltener Masse. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

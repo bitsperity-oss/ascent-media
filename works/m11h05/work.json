@@ -1,0 +1,32 @@
+{
+  "name": "m11h05",
+  "title": {
+    "de": "Vom Beet zum Histogramm"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.916666666666667,
+  "summary": {
+    "de": "Ziehe aus acht möglichen Beeten vier Balken auf. Hat die Zeichnung zusammen genau eine Flächeneinheit?"
+  },
+  "description": {
+    "de": "Ordne die Muster einer Keimzahl zu. Konstruiere das Histogramm mit Klassenbreite eins und prüfe, welche Höhe ein dreimal so breiter Balken braucht, damit seine Fläche stimmt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
