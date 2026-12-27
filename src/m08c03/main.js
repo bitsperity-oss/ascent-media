@@ -102,7 +102,7 @@ sequence([
   [172,"Wir sehen jetzt dasselbe Geschehen im Becken und im Graphen. Der markierte Punkt gehört zur aktuellen Zeit."],
   [180,"Jede erlaubte Eingabe t liefert einen Wert V(t). Die Menge aller erreichten Ausgaben heißt Wertemenge."],
   [188,"Im Verlauf kommen alle Volumina zwischen null und achtzehn Litern vor. Beide Grenzen werden erreicht.","0 ≤ t ≤ 6     und     0 ≤ V(t) ≤ 18"],
-  [197,"Die Gerade endet hier bei Minute sechs. Die Rechnung mit sieben Minuten ergäbe minus drei Liter. Das wäre kein Vorrat im Becken."],
-  [204,"Für eine längere Beobachtung brauchen wir eine weitere Regel. Ohne neuen Zufluss bleibt das leere Becken leer."]
+  [197,"Nach sechs Minuten endet die Gerade. Für sieben Minuten ergäbe die Rechnung −3 Liter. Das ist unmöglich."],
+  [204,"Für die Zeit danach gilt eine neue Regel. Ohne Zufluss bleibt das leere Becken leer."]
  ]}
 ],{cover:29});
