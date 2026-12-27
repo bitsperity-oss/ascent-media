@@ -1,0 +1,32 @@
+{
+  "name": "m08d02",
+  "title": {
+    "de": "Eine Stelle für beide"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.4166666666666665,
+  "summary": {
+    "de": "Zwei Punkte bestimmen eine Gerade. Wie liest man an ihr einen Wert ab, der zugleich auf einer zweiten Geraden liegt?"
+  },
+  "description": {
+    "de": "Vom Steigungsdreieck über den unbekannten Achsenabschnitt zum gemeinsamen Lösungspaar. Eine wandernde Leselinie zeigt, wo sich beide Höhen treffen. Zwei Einsetzproben prüfen das Ergebnis unabhängig von der Genauigkeit der Zeichnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
