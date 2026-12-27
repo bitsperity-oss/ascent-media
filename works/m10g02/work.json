@@ -1,0 +1,32 @@
+{
+  "name": "m10g02",
+  "title": {
+    "de": "Die kleine Welt im Nenner"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Conditional Probability"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 3.816666666666667,
+  "summary": {
+    "de": "Sortiere den Wetterkalender nach Regen und Wind. Dieselben sechs Tage zählen einmal unter acht, einmal unter zwölf."
+  },
+  "description": {
+    "de": "Die Blätter ordnen sich zur Vierfeldertafel. Aus gemeinsamen Tagen und Randsummen leiten wir beide bedingten Wahrscheinlichkeiten ab. Ein Gegenbeispiel erklärt die Voraussetzung einer positiven Bezugswahrscheinlichkeit."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
