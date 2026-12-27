@@ -310,7 +310,8 @@
     "m09j01": "src/m09j01/tour.js · Alle neun Spuren, Tausch gleicher und verschiedener Farben, Tastaturwahl und Neustart geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09j02": "src/m09j02/main.js · Zwei Brücken und drei Waldwege. Tabelle, Baum und Vergleich zwischen bedingter Sperrung und allgemeiner Sperrung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09j03": "src/m09j03/tour.js · Beide zulässigen Anordnungen durch Tausch und Tastatur, Teilbaum, 4! und Blockfolge geprüft. Abzähltests für geordnete und ungeordnete Auswahlen. Acht Ascent-Ansichten, strict bestanden.",
-    "m09j04": "src/m09j04/main.js · Sechs Permutationen jeder Gruppe, vollständig erzeugte Liste, Ergänzungsgruppe und Binomialkoeffizient geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09j04": "src/m09j04/main.js · Sechs Permutationen jeder Gruppe, vollständig erzeugte Liste, Ergänzungsgruppe und Binomialkoeffizient geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09j05": "src/m09j05/tour.js · Auswahl aller drei Schnitt- und vierzehn Vereinigungsblätter geprüft. Flächen der Kreise und der Linse numerisch getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

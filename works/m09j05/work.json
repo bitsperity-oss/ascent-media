@@ -1,0 +1,32 @@
+{
+  "name": "m09j05",
+  "title": {
+    "de": "Zwei Merkmale eines Blatts"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Markiere unter zwanzig Blättern erst beide Merkmale zusammen, dann mindestens eines. Wie oft zählst du ein rotes Blatt mit Zacken?"
+  },
+  "description": {
+    "de": "Ein digitales Herbarium verbindet Schnittmenge, Vereinigung und Gegenereignis. Die Flächen beider Kreise und ihrer Überlappung sind proportional zu den gezählten Anzahlen. Die übrigen Blätter werden separat ausgewiesen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
