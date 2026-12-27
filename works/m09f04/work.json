@@ -1,0 +1,32 @@
+{
+  "name": "m09f04",
+  "title": {
+    "de": "Der Radius rollt am Rand"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Eine Schnur vom Mittelpunkt bis zum Rand biegt sich zu einem Bogen. Ihre Länge bleibt gleich. Der zugehörige Winkel ist ein Radiant."
+  },
+  "description": {
+    "de": "Lege den Radius als Maßeinheit am Kreis entlang. Entdecke aus dem Verhältnis von Bogen und Radius das Bogenmaß. Übertrage es auf Umfang und Sektorfläche und kontrolliere beide Formeln an einem Viertelkreis."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
