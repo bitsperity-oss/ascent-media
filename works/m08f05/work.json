@@ -1,0 +1,33 @@
+{
+  "name": "m08f05",
+  "title": {
+    "de": "Darf die Wurzel wandern?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers",
+    "Radicals"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Die Wurzel einer Summe oder die Summe zweier Wurzeln? Erprobe die Grenze der Produktregel an Keramikplatten und einem Quotienten."
+  },
+  "description": {
+    "de": "Vergleiche bei 9 und 16 zuerst beide Summen, dann beide Produkte. Zwei Rechtecke im Quadrat zeigen, woher der Unterschied kommt. Finde schließlich die passende Bedingung für die Wurzel eines Quotienten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

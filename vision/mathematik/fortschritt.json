@@ -167,7 +167,8 @@
     "m08f01": "src/m08f01/main.js · Gleich große Hälften, vier rechte Winkel, Drehung ohne Maßstabsänderung und Längenvergleich 1, √2, 2 am Schluss geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08f02": "src/m08f02/main.js · Flächen 64, 68 und 81 im selben Maßstab, zwei Lösungen auf der Zahlengeraden und 27 Einzelwürfel in drei Lagen geprüft. Exakte Tests zu Intervallen und Rundung. Acht Ascent-Ansichten, strict bestanden.",
     "m08f03": "src/m08f03/tour.js · 3√8 als gleichwertig, aber noch vereinfachbar erkannt. 6*sqrt(2), negative Fälle und Kubikprobe mit acht Teilwürfeln geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08f04": "src/m08f04/main.js · Flächenmaßzahl, Gruppierung gleicher Faktoren, Vorzeichenargument und Sonderfall null mit Rückbezug auf sechs Reihen Keramik geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08f04": "src/m08f04/main.js · Flächenmaßzahl, Gruppierung gleicher Faktoren, Vorzeichenargument und Sonderfall null mit Rückbezug auf sechs Reihen Keramik geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08f05": "src/m08f05/tour.js · Flächensumme und Längensumme, zwei gemischte Produkte, allgemeines Vorzeichenargument und positiver Nenner mit gezielten Irrwegen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
