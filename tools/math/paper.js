@@ -2,6 +2,8 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.6.1/4":"Setze u = 2x−1. Dann gilt du/dx = 2, daher wird aus 3(2x−1)⁴ dx der Ausdruck (3/2)u⁴ du. Eine Stammfunktion ist x⁴ + (3/10)(2x−1)⁵. Die erste Ableitung ist 4x³, der zweite Summand liefert (3/10) · 5 · 2 · (2x−1)⁴ = 3(2x−1)⁴. Jede weitere Stammfunktion erhältst du durch Addition einer Konstanten.",
+  "3.6.2/7":"Zur Achse ist x auf [−1, 0] negativ und auf [0, 2] positiv. Die Dreiecksflächen sind 1/2 und 2, zusammen 5/2. Für beide Graphen gilt x² − x = x(x−1). Trenne an 0 und 1. Mit H(x) = x³/3 − x²/2 zu x² − x erhältst du H(−1) = −5/6, H(0) = 0, H(1) = −1/6 und H(2) = 2/3. Die drei Beträge der Differenzen sind 5/6, 1/6 und 5/6. Ihre Summe beträgt 11/6 Flächeneinheiten.",
   "3.6.1/5-6":"Im Bogenmaß sind −cos x, sin x und eˣ passende Stammfunktionen. Mit F(x) = −cos x + sin x + eˣ ist F(π) = 1 + e^π und F(0) = −1 + 1 = 0. Das Integral ergibt 1 + e^π.",
   "3.6.4/8-10":"V(t) = 4 + ∫₀ᵗ(6−2u) du = 4 + 6t − t² in l. V′(t) = 6−2t, V(0) = 4. Die erste Dreiecksfläche ist +9 l bis Minute 3, die zweite −4 l bis Minute 5. Der Vorrat steigt auf 13 l und fällt dann auf 9 l. Die Bilanz beträgt +5 l.",
   "3.6.4/11-12":"F(0) = 0 und F′(x) = 2−x. Daher F(x) = 2x−x²/2 = 2 − (x−2)²/2. Zeichne durch (0 | 0), (1 | 1,5), (2 | 2), (3 | 1,5) und (4 | 0). Trage über jedem x die Tangentensteigung als neuen y-Wert auf. Die Gerade durch (1 | 1) und (3 | −1) ist wieder f.",

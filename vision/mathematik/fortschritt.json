@@ -578,7 +578,9 @@
     "m12f04": "src/m12f04/main.js · Synchroner Maßstab, gleich hohe Streifen, Viertelfaktor, Kettenregel und negative Steigung mit umgedrehter Grenzfolge geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12f05": "src/m12f05/tour.js · Grenzwechsel, Konstante, Kettenregel und Vorzeichen geprüft. Unbewertetes Rechenfeld liefert im Bogenmaß 0,099802…, die exakte Eingabe bleibt separat. Acht Ascent-Ansichten, strict bestanden.",
     "m12f06": "src/m12f06/main.js · Erste Schätzungen, Einheitenrechnung, Ausgleichsflächen und Zwischenwertsatz. Modelltest für fünf Profile. Tiefenmarke in beiden Bildschirmgrößen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12f07": "src/m12f07/tour.js · Schnittstellenmenge, faktorisierter Abstand und exakte Fläche. Neue Probe mit oberer Parabel und negativer Bilanz geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12f07": "src/m12f07/tour.js · Schnittstellenmenge, faktorisierter Abstand und exakte Fläche. Neue Probe mit oberer Parabel und negativer Bilanz geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12f08": "src/m12f08/tour.js · Zwei Achsenbeiträge, Vorzeichen per Klick und Tastatur, sechs exakte Tabellenfelder und Fehlbetrag im Gutachten geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-12F": "tools/math/playlist-tour.js 12F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Freies Flussbett, Stammfunktionen, Substitution, Querschnitt und Anwendung. Beide Aufgaben auf dem Blatt mit exakten Lösungen geprüft."
   },
   "resume": null
 }
