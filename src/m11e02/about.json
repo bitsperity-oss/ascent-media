@@ -1,0 +1,33 @@
+{
+  "name": "m11e02",
+  "title": {
+    "de": "Was streng wachsend bedeutet"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Curve Analysis"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 3.966666666666667,
+  "summary": {
+    "de": "Was verbindet den Vergleich zweier weit entfernter Höhen mit der Steigung an einem Punkt? Eine Folge immer kleinerer Intervalle schlägt die Brücke."
+  },
+  "description": {
+    "de": "Strenges Wachstum verlangt einen Höhenvergleich für jedes geordnete Paar. Wir verfolgen eine Verletzung der Bedingung durch immer kleinere Intervalle. An ihrem gemeinsamen Punkt schließen die Differenzenquotienten das Gegenbeispiel aus."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
