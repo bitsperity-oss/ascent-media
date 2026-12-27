@@ -1,0 +1,32 @@
+{
+  "name": "m09c03",
+  "title": {
+    "de": "Zwei Maßstäbe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "Von 42 Millionsteln zu 84 Millionen. Schreibe zwei Längen in Normdarstellung und wechsle von Metern zu Millimetern."
+  },
+  "description": {
+    "de": "Vergleiche eine sehr kleine und eine sehr große Länge. Das Eingabefeld erkennt auch eine richtige Maßzahl, deren erster Faktor noch nicht normiert ist. Nach deinem Versuch wandern die Ziffern zur Einerstelle."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
