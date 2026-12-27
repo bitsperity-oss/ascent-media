@@ -1,0 +1,32 @@
+{
+  "name": "m08e04",
+  "title": {
+    "de": "Nur ganze Faktoren"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Rational Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Zwei Holzleisten sehen gleich aus. Darf man sie wegnehmen? Eine offene Stelle im Graphen bewahrt die Antwort."
+  },
+  "description": {
+    "de": "Wir zerlegen eine Differenz zweier Quadrate und begründen das Kürzen mit einer Division durch denselben von null verschiedenen Faktor. Ein Test bei 5, bei −2 und bei 2 zeigt genau, wo die kürzere Formel allein zu viel verspricht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
