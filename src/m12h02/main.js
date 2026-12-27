@@ -124,10 +124,10 @@ sequence([
     [109,"Gehe von dort noch einmal den zweiten Pfeil v. Das ist erlaubt, denn ein Vektor kann parallel verschoben werden. Der neue Punkt ist die vierte Ecke."],
     [118,"Halbiere beide Schritte. Der neue Ort ist die Mitte von BC. Im Dreieck ist das bereits die Grenze. In der Ebene geht es weiter."],
     [127,"Ein negatives s führt entgegen der ersten Richtung. Auch dieser Ort gehört zur Ebene, obwohl er außerhalb des Dreiecks liegt."],
-    [136,"Der zweite Schritt kann größer als eins sein. s und t dürfen unabhängig voneinander alle reellen Werte annehmen. Das sichtbare Netz hat einen Rand, die Ebene keinen."]
+    [136,"Auch t > 1 geht. Für s und t sind unabhängig alle reellen Zahlen erlaubt. Nur das gezeichnete Netz endet am Rand. Die Ebene geht weiter."]
   ]},
   {paint:twoRoutes,paper:"night",lines:[
-    [145,"Tausche die Reihenfolge der Wege. Die gegenüberliegenden Seiten des kleinen Parallelogramms sind parallel und gleich lang. Der Zielpunkt bleibt derselbe."],
+    [145,"Vertausche die Schritte. Im Parallelogramm sind Gegenseiten parallel und gleich lang. Du erreichst dasselbe Ziel."],
     [153,"Umgekehrt kannst du jeden Zielpunkt X der Ebene erreichen. Ziehe durch X eine Parallele zu v. Sie trifft die erste Gerade in genau einem Punkt."],
     [161,"Dieser Treffpunkt legt den ersten Schritt fest, der Rest den zweiten. Weil die Richtungen unabhängig sind, gibt es für X genau ein solches Zahlenpaar."]
   ]},
@@ -144,8 +144,8 @@ sequence([
   ]},
   {paint:witness,paper:"clay",lines:[
     [222,"Auf dem Netz liegt P eine halbe Masche in der ersten und eine ganze in der zweiten Spannrichtung von A entfernt."],
-    [230,"Hebe P um eine Einheit senkrecht nach oben zu Q. Seine ersten zwei Koordinaten erzwingen in diesem Beispiel weiterhin s gleich ein halb und t gleich eins."],
-    [238,"Die dritte Zeile passt jetzt nicht. Q liegt außerhalb. Bei anderen Spannvektoren können andere Zeilen die unabhängigen Bedingungen liefern. Prüfe immer alle drei."]
+    [230,"Hebe P um eine Einheit zu Q an. Aus den ersten beiden Koordinaten folgt hier weiterhin s = 1/2 und t = 1."],
+    [238,"Die dritte Zeile passt nicht. Q liegt außerhalb der Ebene. Welche Zeilen unabhängig sind, hängt von den Spannvektoren ab. Prüfe alle drei."]
   ]},
   {paint:shift,paper:"meadow",lines:[
     [247,"Muss A der Stützpunkt sein? Starte jetzt bei B. Um P zu erreichen, gehst du erst eine halbe Einheit des ersten Pfeils zurück."],
