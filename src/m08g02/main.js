@@ -62,7 +62,7 @@ sequence([
    [15,"Die Strecke von Licht zu Licht führt genau durch die Mitte. Das macht sie zum Durchmesser. Reicht das für eine Begründung?"]
  ]},
  {paper:"linen",paint:split,lines:[
-   [23,"Wir nennen die Lichter A und B, das Boot C. Den Mittelpunkt nennen wir M. C darf auf dem Halbkreis wandern, aber weder A noch B sein."],
+   [23,"Die Lichter heißen A und B, die Mitte M. Boot C fährt auf dem Halbkreis. Die Endpunkte A und B sind ausgenommen."],
    [30,"Eine neue Strecke vom Boot zum Mittelpunkt teilt den Winkel bei C und das große Dreieck in zwei kleinere."],
    [37,"MA, MB und MC sind Radien desselben Kreises. Alle drei Strecken sind also gleich lang."],
    [46,"Links gehören MA und MC zum Dreieck AMC. Es ist gleichschenklig. Seine Basis ist AC."],
