@@ -671,7 +671,9 @@
     "m13e03": "src/m13e03/tour.js · Gleichwertige Beweisreihenfolgen und freier Text. Drei gerichtete Verbindungen im räumlichen Rahmen, gemeinsames Parallelogramm und fehlender rechter Winkel geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13e04": "src/m13e04/main.js · Äquator, Kreis bei 0,6 R, Berührung samt Lot bei 49 s und leerer Schnitt aus demselben 3D-Modell. Zusätzliche Zeitproben und fünf Kameraneigungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13e05": "src/m13e05/main.js · Gedrehte Kreislinie, d = 3 und r = 4 im Seitenblick, drei Lagen und eindeutige Tangentialebene samt Normalenform geprüft. Hilfslinien unter Beschriftungen ausgespart. Acht Ascent-Ansichten, strict bestanden.",
-    "m13e06": "src/m13e06/tour.js · Beweiskette mit Gewichtungsfehler, freier Beweis mit Kriterien und neue Probe mit fehlender Ecke, Seitenmitte und umgekehrtem Verhältnis getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m13e06": "src/m13e06/tour.js · Beweiskette mit Gewichtungsfehler, freier Beweis mit Kriterien und neue Probe mit fehlender Ecke, Seitenmitte und umgekehrtem Verhältnis getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m13e07": "src/m13e07/tour.js · Kugelgleichung ausmultipliziert und in Mittelpunktform, skalierte Normale, Ebenengleichung in Punktform, Parallelverschiebung und beide offenen Grenzen im Transfer geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13E": "tools/math/playlist-tour.js 13E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beweis der Mittellinie und drei ergänzende Aufgaben zu Gewichten, Schnitten und Normalen samt Lösungen. Alle sieben Werke im Zusammenhang und beide Beweiswege geprüft."
   },
   "resume": null
 }

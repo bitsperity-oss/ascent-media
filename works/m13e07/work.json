@@ -1,0 +1,33 @@
+{
+  "name": "m13e07",
+  "title": {
+    "de": "Wo die Kugel aufliegt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Spheres"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 5.3,
+  "summary": {
+    "de": "Bestimme die Tangentialebene einer Glaskugel. Prüfe mit dem Abstand zum Mittelpunkt, wann eine verschobene Platte einen Kreis ausschneidet."
+  },
+  "description": {
+    "de": "Vom Berührpunkt führt der Weg über Kugelgleichung und Normale zur Tangentialebene. Verschiebe die Platte parallel, bestimme den Schnittkreis und finde auch die gegenüberliegende Tangentialebene."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

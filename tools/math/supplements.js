@@ -1,6 +1,14 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13E":[
+    ["A = (0 | 0), B = (6 | 0) und C = (0 | 3) werden alle um t = (−3 | 6) verschoben. Vergleiche die Punkte mit den Ortsvektoren (a + b + c)/3 und (b + c)/3 vor und nach der Verschiebung. Beweise das allgemeine Kriterium dafür, dass ein gewichteter Punkt immer mitwandert.",
+     "Beide starten bei (2 | 1). Nach der Verschiebung steht der erste bei (−1 | 7), der zweite bei (0 | 5). Die erste Formel addiert t, die zweite nur 2t/3. Allgemein wird aus αa + βb + γc nach dem Verschieben der ursprüngliche Vektor plus (α + β + γ)t. Das ist bei jedem t genau dann die geforderte Änderung t, wenn die Summe der Gewichte eins ist. Für die Notwendigkeit genügt ein einziges t ungleich null.",["11F"]],
+    ["Die Kugelfläche hat Mittelpunkt M = (2 | −1 | 4) und Radius 5. Stelle ihre Gleichung auf. Untersuche die Schnitte mit den Ebenen z = 1, z = 9 und z = −2. Gib zu jedem Kreis die Mitte und den Radius an.",
+     "Es gilt (x − 2)² + (y + 1)² + (z − 4)² = 25. Bei z = 1 beträgt der Abstand 3, die Mitte ist (2 | −1 | 1), der Radius ist √(25 − 9) = 4. Bei z = 9 ist der Abstand 5. Nur (2 | −1 | 9) liegt auf beiden Flächen. Bei z = −2 ist der Abstand 6 größer als der Radius, der Schnitt ist leer.",["12I"]],
+    ["Eine Kugel mit Mittelpunkt (0 | 1 | 2) geht durch T = (2 | 3 | 3). Bestimme die Tangentialebene in T. Verschiebe diese Ebene parallel durch den Mittelpunkt. Wie groß ist der neue Schnittkreis? Was ändert sich an der Rechnung, wenn die Ebenengleichung mit −3 multipliziert wird?",
+     "Der Radiusvektor (2 | 2 | 1) hat Länge 3 und ist eine Normale. Einsetzen von T liefert 2x + 2y + z = 13. Der Mittelpunktabstand beträgt |4 − 13|/3 = 3. Durch den Mittelpunkt verläuft die Parallele 2x + 2y + z = 4, deren Schnittkreis hat Radius 3. Die Skalierung kehrt die Orientierung der Normalen um. Zählerbetrag und Nenner in der Abstandsformel verdreifachen sich. Ebene, Abstand und Schnitt bleiben gleich.",["12H","12I"]]
+  ],
   "13D":[
     ["Zwei miteinander verbundene Becken enthalten anfangs 120 l und 80 l. Pro Minute wechseln gleichzeitig 30 % aus A nach B und 20 % aus B nach A. Stelle die Matrix für Spaltenvektoren auf. Berechne die Mengen nach zwei Minuten direkt mit der quadrierten Matrix und prüfe sie mit zwei Einzelschritten.",
      "Die Spalten von M sind (0,7 | 0,3) und (0,2 | 0,8). Für M² sind es (0,55 | 0,45) und (0,30 | 0,70). Die erste Zahl 0,55 kommt von den Wegen A → A → A und A → B → A. Das Produkt liefert (90 | 110) in Litern. Einzeln ergibt sich erst (100 | 100), dann (90 | 110). Alle Summen bleiben 200 l.",["11F"]],
