@@ -1,0 +1,33 @@
+{
+  "name": "m11c01",
+  "title": {
+    "de": "Die Lupe am Pfad"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Tangent Lines"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Fahre mit der Messlupe über einen Bergpfad. Was wird aus einer Biegung, wenn beide Achsen bis zu 64-fach vergrößert werden?"
+  },
+  "description": {
+    "de": "Verschiebe den markierten Punkt auf dem Höhenprofil und wähle den Maßstab. Die Lupe zeichnet denselben Pfad neu. Selbst die Kiesel bleiben an ihrem Ort. Vergleiche Kuppen, Senken und steile Abschnitte."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

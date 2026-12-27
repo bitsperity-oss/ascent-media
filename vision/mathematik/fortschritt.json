@@ -447,7 +447,8 @@
     "m11b05": "src/m11b05/main.js · Drei Pegelverläufe, springende Anzeige, Intervallhalbierung und Stetigkeitsargument. Vorzeichenmodell bis zur 45. Halbierung exakt geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11b06": "src/m11b06/tour.js · Pol als Gegenfall, zwei verschiebbare Zehntelgrenzen, Zurückweisung gleicher Vorzeichen und exakte Halbierung bei 0,65. Acht Ascent-Ansichten, strict bestanden.",
     "m11b07": "src/m11b07/tour.js · Lücke bei 1 sowie falsch gesetzter Wert bei −2 als unangetastete zweite Probe. Acht Ascent-Ansichten, strict bestanden.",
-    "review-11B": "tools/math/playlist-tour.js 11B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Konstruktion der Naht, allgemeines Sprungargument und Einschließung der Nullstelle. Begleitblatt samt zwei Ausarbeitungen."
+    "review-11B": "tools/math/playlist-tour.js 11B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Konstruktion der Naht, allgemeines Sprungargument und Einschließung der Nullstelle. Begleitblatt samt zwei Ausarbeitungen.",
+    "m11c01": "src/m11c01/tour.js · Ziehen mit Touch-Geste und Maus, Tastatur, beide Ränder, Maßstabsbalken bei 1× bis 64×. Orthogonales Bezugssystem separat geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
