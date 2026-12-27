@@ -1,0 +1,32 @@
+{
+  "name": "m09d06",
+  "title": {
+    "de": "Die größte Fläche"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Quadratic Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1.9166666666666667,
+  "summary": {
+    "de": "Die Fläche ist x(12 − x). Wo erreicht sie ihren größten Wert? Ein umgelegter Streifen verrät, wie viel zum vollen Quadrat fehlt."
+  },
+  "description": {
+    "de": "Finde das Maximum auf dem ganzen Intervall von null bis zwölf. Nutze eine quadratische Ergänzung, um deine Antwort auch für alle Zwischenwerte zu begründen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
