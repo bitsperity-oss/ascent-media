@@ -91,7 +91,7 @@ function moment({ctx,p,m}){
 }
 sequence([
  {paper:"tide",paint:water,lines:[
-   [0,"Eine Feder auf einem geraden Wasserlauf. Wir modellieren ihren Ort während der ersten zwei Sekunden mit der Regel aus Klasse 10.","s(t) = 2t²     ·     t in s, s(t) in m"],
+   [0,"Eine Feder auf einem geraden Wasserlauf. Wir modellieren ihren Ort während der ersten zwei Sekunden mit der Regel aus Klasse 10.","s(t) = 2t²\nt in s, s(t) in m"],
    [9,"Das Bild läuft in Zeitlupe. Bei Sekunde eins zieht die Feder am zweiten Meter vorbei. Dieser Zeitpunkt bleibt im Folgenden fest."],
    [19,"Bei Sekunde zwei erreicht sie acht Meter. Über die letzte Sekunde hat sie sechs Meter zurückgelegt. Wie schnell war sie genau am zweiten Meter?"]
  ]},
