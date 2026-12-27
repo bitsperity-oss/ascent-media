@@ -1,0 +1,32 @@
+{
+  "name": "m13f04",
+  "title": {
+    "de": "Eine Breite mit Voraussetzungen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.816666666666666,
+  "summary": {
+    "de": "Sechzehn Messungen oder sechzehn Kopien? Verfolge die Fehler bis in jedes Kreuzprodukt und leite das 95-Prozent-Intervall her."
+  },
+  "description": {
+    "de": "Vom einzelnen Sensor bis zur Breite des Intervalls für den Mittelwert. Ein Raster zeigt, warum sich bei unabhängigen Messungen nur die Varianzen addieren. Lies beide Randflächen ab, kehre die Ungleichung um und prüfe eine Gegenprobe mit kopierten Messdaten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
