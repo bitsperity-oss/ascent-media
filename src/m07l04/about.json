@@ -1,0 +1,32 @@
+{
+  "name": "m07l04",
+  "title": {
+    "de": "Gleicher Regen, anderes Dach"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Ein Dach wird doppelt so groß. Gilt das auch für den Zulauf? Gib eine Vorhersage ab und suche eine Bedingung, die sie widerlegt."
+  },
+  "description": {
+    "de": "Setze Regenhöhe und waagerechte Dachfläche in Beziehung. Prüfe, wann ein doppelter Zulauf folgt, und untersuche, wie sich derselbe Verlust in Litern auf das Verhältnis auswirkt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
