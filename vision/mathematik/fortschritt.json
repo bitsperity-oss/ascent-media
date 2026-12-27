@@ -316,7 +316,8 @@
     "m09j07": "src/m09j07/tour.js · Eigene Gruppe, zurückgesetzte Rolle beim Teamwechsel, zwei Zählwege zu 105 und zweite Aufgabe mit 210 Besetzungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-9J": "tools/math/playlist-tour.js 9J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Kieselspiel zur Fakultät und Kombination. Zwei eigene Kontrollaufgaben und Ausblick auf Bernoulli mit Lösungen.",
     "m09k01": "src/m09k01/main.js · Vom Durchmesser zur festen Sehne. Fehlende Richtung am Anleger und Bogenwechsel von 50° auf 130° geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09k02": "src/m09k02/tour.js · Drei unterschiedliche Messungen je Bogen, fehlende Blickrichtungen, Dubletten und Vorhersage bei 76° geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09k02": "src/m09k02/tour.js · Drei unterschiedliche Messungen je Bogen, fehlende Blickrichtungen, Dubletten und Vorhersage bei 76° geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09k03": "src/m09k03/main.js · Sieben Tausend Kreispositionen und alle drei Fälle getestet. Großer Gegenbogen und Übergang zu Thales geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

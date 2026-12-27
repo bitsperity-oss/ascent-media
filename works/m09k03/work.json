@@ -1,0 +1,33 @@
+{
+  "name": "m09k03",
+  "title": {
+    "de": "Ein Hilfsdurchmesser"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Ein einziger Hilfsdurchmesser bringt den Winkel am Ufer mit dem Winkel in der Kreismitte zusammen. Warum taucht der Faktor zwei auf?"
+  },
+  "description": {
+    "de": "Vom Winkel an der Sehne zum Außenwinkel eines gleichschenkligen Dreiecks. Addiere oder subtrahiere die Teilwinkel auf beiden Ebenen. Auch der große Gegenbogen und der Grenzfall eines Durchmessers werden sichtbar."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
