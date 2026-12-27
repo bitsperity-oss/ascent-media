@@ -62,7 +62,7 @@ function algebra({ctx,p,m}){
 }
 sequence([
  {paper:"linen",paint:cuts,lines:[
-  [0,"Blicke von oben auf die vollständige Plattform. Wir lassen die Maserung gleich unter einer Zeichnung verschwinden."],
+  [0,"Von oben siehst du die ganze Plattform. Gleich ersetzt eine Zeichnung die Holzmaserung."],
   [6,"Die alte Seitenlänge nennen wir a. Die Breite des neuen Randes heißt b. Beide Längen sind positiv."],
   [13,"Jede Seite des großen Quadrats ist a plus b lang. Der Flächeninhalt ist das Quadrat dieser Summe.","(a + b)² = (a + b) · (a + b)"],
   [21,"Der erste Schnitt verläuft parallel zum rechten Rand. Er trennt die Breite a von der Breite b."],
