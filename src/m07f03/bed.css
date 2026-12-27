@@ -1,0 +1,4 @@
+.sides{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:12px 8px 0}
+.sides button:not(.round){padding-inline:13px;font-size:16px}
+.garden-tip{text-align:center;color:var(--quiet);font-size:16px;margin:12px auto 16px}
+@media(max-width:460px){.sides button:not(.round){padding-inline:9px;font-size:15px}.sides{gap:4px;padding-inline:0}}

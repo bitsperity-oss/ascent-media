@@ -34,6 +34,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     if(index<0||index>=steps.length||n===index) return;
     if(n>=0) panels[n].form.hidden=true;
     view?.destroy?.();
+    view=undefined;
     n=index;
     root.dataset.step=n+1;
     const step=steps[n], record=state[n];
@@ -171,6 +172,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       if(result.accepted) return done();
       if(result.pending===-1 && result.manual) return review(false);
       const err=result.evidence[result.pending];
+      if(err.state==="retry") record.assisted=true;
       compare.hidden=err.state==="empty" || (record.attempts<2 && err.state!=="unsupported");
       inputs[result.pending].focus();
       announce(live,err.message);

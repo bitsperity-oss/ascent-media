@@ -1,0 +1,32 @@
+{
+  "name": "m07f03",
+  "title": {
+    "de": "Ein Muster ohne Abzählen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Ein kleines Beet bekommt einen Rand. Erst legst du die Stäbe, dann findest du eine Rechnung für jede Länge."
+  },
+  "description": {
+    "de": "Wähle die vier Seiten aus und schließe die Lücken. Die Stäbe sind alle gleich lang. Aus deiner Anordnung entsteht eine Regel für ein Beet, dessen Länge sich ändern kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
