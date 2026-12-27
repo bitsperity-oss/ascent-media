@@ -1,0 +1,32 @@
+{
+  "name": "m07b01",
+  "title": {
+    "de": "Die letzte Schale"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.0333333333333334,
+  "summary": {
+    "de": "Ein Tropfen, zwei Gefäße. In welchem ist mehr Wasser?"
+  },
+  "description": {
+    "de": "Eine flache Schale spiegelt den Morgen. Daneben steigt Wasser im schmalen Glas. Erst als beide Gefäße dieselbe Form annehmen, wird der Vergleich einfach. Ein kurzer Film über die Frage, was wir tatsächlich messen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
