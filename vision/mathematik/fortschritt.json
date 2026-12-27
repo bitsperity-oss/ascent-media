@@ -415,7 +415,8 @@
     "m10j05": "src/m10j05/main.js · Drehung zweier deckungsgleicher Treppen zum Rechteck. Formel, Anfang und allgemeiner Schritt samt Nenner, Ausklammern und zwei logischen Lücken. Acht Ascent-Ansichten, strict bestanden.",
     "m10j06": "src/m10j06/tour.js · Start, Korrektur um drei, beliebige äquivalente Terme für 4k + 1 und Induktion über Karten oder Freitext. Zirkelschluss als Fehlversuch geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10j07": "src/m10j07/tour.js · Beweis der ungeraden Summe mit frei formulierter oder geordneter Argumentation. Neue Probe mit gerader Folge und äquivalenten Termen. Acht Ascent-Ansichten, strict bestanden.",
-    "review-10J": "tools/math/playlist-tour.js 10J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben Werke. Quantoren, Gegenfall, Widerspruch und Induktion mit verschiedenen Summen. Zwei ergänzende Nachweise auf Papier."
+    "review-10J": "tools/math/playlist-tour.js 10J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben Werke. Quantoren, Gegenfall, Widerspruch und Induktion mit verschiedenen Summen. Zwei ergänzende Nachweise auf Papier.",
+    "m10k01": "src/m10k01/tour.js · Endlicher Messstreifen mit Stromregler, Pause, Tastatur und Wiederanlauf. Abtastung bei wechselnder Bildrate getestet und Mühlrad 10C01 erneut geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

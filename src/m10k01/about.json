@@ -1,0 +1,33 @@
+{
+  "name": "m10k01",
+  "title": {
+    "de": "Eine Feder auf dem Bach"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Rates of Change"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Stelle die Strömung im Bach ein. Die Feder hinterlässt jede Sekunde eine Ortsmarke. Welche Geschichte erzählt der Abstand zweier Punkte?"
+  },
+  "description": {
+    "de": "Das Experiment hält alle Positionen im Sekundentakt fest. Verändere die Strömung während der Fahrt, friere das Bild ein oder gehe im Einzelschritt vor. Der fertige Messstreifen bleibt zum Vergleichen erhalten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -8,7 +8,8 @@ import "./instrument.css";
 // history. Gestures change the model in logical coordinates, while the
 // clock stops for fine placement. Every gesture needs a key equivalent.
 export function instrument({lead,initial,advance,draw,commands,touch,keys,describe,
-  width=920,height=460,step=.25,keyHelp,stepName="Schritt"}){
+  width=920,height=460,step=.25,keyHelp,stepName="Schritt",
+  finished=()=>false,restart=()=>initial(),sampleKey}){
   const ui=mount({lead,layout:"live instrument",decoration:false});
   const {content,tools,calm}=ui;
   const canvas=el("canvas",{role:"img",tabindex:0,"aria-describedby":"keys"});
@@ -16,10 +17,12 @@ export function instrument({lead,initial,advance,draw,commands,touch,keys,descri
   const menu=el("div",{class:"actuators"});
   const info=el("output",{class:"readings"});
   const help=el("p",{id:"keys",class:"keys"},keyHelp);
-  let state=initial(),on=!calm.matches,last,held;
+  let state=initial(),on=!calm.matches,last,held,reading;
   const frame=picture(canvas,t=>{
     if(on&&held==null&&last!=null)advance(state,Math.max(0,Math.min(.1,(t-last)/1000)));
     last=t;
+    if(on&&finished(state)){on=false;sync();}
+    else if(sampleKey&&sampleKey(state)!==reading)read();
     return {paint:draw,model:state,playing:on&&held==null,reduced:calm.matches,width,height};
   });
   const commandsUI=commands.map(({label,act,value})=>{
@@ -32,15 +35,26 @@ export function instrument({lead,initial,advance,draw,commands,touch,keys,descri
     return ()=>{out.textContent=value(state);};
   });
   content.append(canvas,menu,info,help);
-  const play=button("",()=>{on=!on;sync();});
-  tools.append(play,button(stepName,()=>{on=false;advance(state,step);sync();},"next"),
+  const play=button("",()=>{
+    if(finished(state))state=restart(state);
+    on=!on;sync();
+  });
+  tools.append(play,button(stepName,()=>{
+    if(finished(state))state=restart(state);
+    on=false;advance(state,step);sync();
+  },"next"),
     button("Zurücksetzen",()=>{state=initial();on=!calm.matches;sync();},"reset","round"));
-  function sync(){
-    last=undefined;
-    play.replaceChildren(icon(on?"pause":"play"),on?"Pause":"Bewegen");
-    commandsUI.forEach(f=>f());
+  function read(){
+    reading=sampleKey?.(state);
     info.textContent=describe(state);
     canvas.setAttribute("aria-label",info.textContent);
+  }
+  function sync(){
+    last=undefined;
+    if(finished(state))on=false;
+    play.replaceChildren(icon(on?"pause":"play"),on?"Pause":finished(state)?"Neuer Lauf":"Bewegen");
+    commandsUI.forEach(f=>f());
+    read();
     frame.request();
   }
   function point(e){
