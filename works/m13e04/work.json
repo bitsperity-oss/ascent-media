@@ -1,0 +1,33 @@
+{
+  "name": "m13e04",
+  "title": {
+    "de": "Der letzte Lichtpunkt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Spheres"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 1.15,
+  "summary": {
+    "de": "Eine Lichtplatte steigt durch eine gläserne Kugel. Verfolge, wie ein ganzer Kreis zu einem einzigen Berührpunkt wird."
+  },
+  "description": {
+    "de": "Über einem stillen See wandert eine durchscheinende Platte parallel zu sich selbst. Der leuchtende Rand wächst bis zum Äquator, schrumpft zum Pol und erlischt. Ein Radius zeigt am letzten Lichtpunkt die Richtung der Normalen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
