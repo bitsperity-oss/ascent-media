@@ -1,0 +1,33 @@
+{
+  "name": "m09g04",
+  "title": {
+    "de": "Drei Spitzen im Würfel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Eine Ecke, drei Pyramiden. Zerlege den Würfel, strecke eine Spitze nach oben und schiebe sie zur Seite. Woher kommt der Faktor ein Drittel?"
+  },
+  "description": {
+    "de": "Drei kongruente Pyramiden teilen einen Würfel. Eine Streckung erklärt den Einfluss der Höhe. Parallele Schnitte und das Prinzip von Cavalieri verbinden die schräge und die gerade Pyramide über demselben Quadrat."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
