@@ -1,0 +1,33 @@
+{
+  "name": "m11f01",
+  "title": {
+    "de": "Die dritte Richtung"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Ziehe Licht durch den Nebel. Drehe den Blick und beobachte, wie eine Spur auf drei verschiedenen Flächen erscheint."
+  },
+  "description": {
+    "de": "Ein freies Zeichenatelier über der Abendwiese. Wechsle zwischen drei Zeichenebenen, schiebe sie in die Tiefe und vergleiche die Lichtbahn mit ihren drei senkrechten Projektionen. Die Punkte bleiben beim Drehen am selben Ort."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

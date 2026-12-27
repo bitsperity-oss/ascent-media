@@ -471,7 +471,8 @@
     "m11e05": "src/m11e05/tour.js · Zweite Ableitung, beide Biegungen, Wendepunkt, Geradeninzidenz und exakte Differenz x³ geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11e06": "src/m11e06/tour.js · Strenges Wachstum über die Kubikdifferenz, unabhängige Probe an verschobener, gespiegelter Kurve mit frei eingegebener Ableitung. Acht Ascent-Ansichten, strict bestanden.",
     "m11e07": "src/m11e07/tour.js · 20 m Zaun bei jeder Tiefe, Optimum 50 m² und neues Randmaximum 48 m² bei kurzem Ufer per Tastatur und Touch. Acht Ascent-Ansichten, strict bestanden.",
-    "review-11E": "tools/math/playlist-tour.js 11E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Extrema, Wenden und neue Gartenmaße. Alle drei Aufgaben mit begründeten Lösungen."
+    "review-11E": "tools/math/playlist-tour.js 11E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Extrema, Wenden und neue Gartenmaße. Alle drei Aufgaben mit begründeten Lösungen.",
+    "m11f01": "src/m11f01/tour.js · Freie Zeichnung über drei wählbare Ebenen, Kamera ohne Ortsänderung, Rückprojektion, Touch, Tastatur und Rücknahme. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
