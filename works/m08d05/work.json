@@ -1,0 +1,32 @@
+{
+  "name": "m08d05",
+  "title": {
+    "de": "Eine Zeile verschwindet"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Welche Zeilen darfst du addieren, damit y verschwindet? Finde den Faktor, halte die Zwischenzeile fest und rette die zweite Bedingung."
+  },
+  "description": {
+    "de": "Zu x + y = 7 und x − y = 1 legst du Gleichungskarten auf eine Waage. Bestimme das passende Vielfache der zweiten Zeile. Prüfe mit einem Gegenbeispiel, warum das Gleichungssystem mehr sagt als die Summe allein."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
