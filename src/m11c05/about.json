@@ -1,0 +1,33 @@
+{
+  "name": "m11c05",
+  "title": {
+    "de": "Zwei Linien durch einen Punkt"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Tangent Lines"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.583333333333333,
+  "summary": {
+    "de": "Ziehe bei (4 | 2) die Tangente und Normale an die Wurzelkurve. Jede richtige Wahl eines zweiten Punkts zählt. Belege dazu den Winkel und beide Gleichungen."
+  },
+  "description": {
+    "de": "Eine Zeichnung im gleich skalierten Koordinatensystem und die zugehörige Rechnung. Konstruiere beide Geraden, bestimme die Steigungen und den Steigungswinkel und prüfe den rechten Winkel unabhängig von der Zeichnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
