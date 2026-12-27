@@ -1,5 +1,6 @@
 // Real player, real parcel changes. Also catch stale iframe callbacks after an early exit.
 import { player } from "./server.js";
+import { supplements } from "./supplements.js";
 import { load } from "../../vision/mathematik/plan.mjs";
 import { chromium } from "playwright";
 import { mkdir } from "node:fs/promises";
@@ -23,8 +24,22 @@ try {
     await p.locator(".start").waitFor();
     assert.equal(await p.locator("article button").count(),topic.works.length);
     const tasks=plan.standards.prompts.filter(q=>q.topics.includes(chapter));
-    assert.equal(await p.locator(".paper li").count(),tasks.length);
-    assert.equal(await p.locator(".paper li details").count(),tasks.length);
+    const extra=supplements[chapter]??[];
+    assert.equal(await p.locator(".paper li").count(),tasks.length+extra.length);
+    assert.equal(await p.locator(".paper li details").count(),tasks.length+extra.length);
+    assert.equal(await p.locator(".paper li small").filter({hasText:/^BW /}).count(),tasks.length);
+    for(const [i,[question,answer]] of extra.entries()){
+      const item=p.locator(".paper li").nth(i);
+      assert.equal(await item.locator(":scope > p").innerText(),question);
+      assert.match(await item.locator("small").innerText(),/^Ascent /);
+      await item.locator("summary").click();
+      assert.equal(await item.locator("details p:visible").innerText(),answer);
+      await p.emulateMedia({media:"print"});
+      assert.ok(await item.isVisible());
+      assert.equal(await item.locator("details:visible").count(),0);
+      await p.emulateMedia({media:"screen"});
+      await item.locator("summary").click();
+    }
     if(chapter==="7J"){
       const source=p.locator(".paper .source");
       assert.match(await source.innerText(),/69,3 mm/);

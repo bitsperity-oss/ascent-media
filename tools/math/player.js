@@ -43,7 +43,7 @@ function sheet(topic) {
   }
   for(const task of tasks){
     const row=label("li","");
-    row.append(label("p",task.task),label("small",["BW "+task.ref,...task.links].join(" · ")));
+    row.append(label("p",task.task),label("small",[(task.source??"BW")+" "+task.ref,...task.links].join(" · ")));
     if(task.check) row.append(fold("Mit einem Lösungsweg vergleichen",task.check));
     list.append(row);
   }

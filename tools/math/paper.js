@@ -1,3 +1,4 @@
+import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
@@ -168,5 +169,8 @@ export function paper(plan,topic){
     const ref=q.section+"/"+q.numbers;
     return {ref,task:q.task,links:q.topics.filter(id=>id!==topic.id),check:checks[ref]};
   });
-  return {tasks,recall:topic.recall,sources:sources[topic.id]??[]};
+  const practice=(supplements[topic.id]??[]).map(([task,check,links],i)=>({
+    task,check,links,source:"Ascent",ref:topic.id+" · "+(i+1)
+  }));
+  return {tasks:[...practice,...tasks],recall:topic.recall,sources:sources[topic.id]??[]};
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m09i08",
+  "title": {
+    "de": "Die erste Abweichung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Wann lohnt die nächste Messung? Vergleiche zwei Regeln für einen Trieb, setze die Messlatte und prüfe, ob die Genauigkeit reicht."
+  },
+  "description": {
+    "de": "Zwei Wachstumsmodelle sagen anfangs dieselbe Höhe voraus. Finde den ersten ganzen Zeitpunkt, der beide trennen kann. Ein Messfehler kann den Unterschied verdecken. Begründe, wie eine spätere Messung hilft."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

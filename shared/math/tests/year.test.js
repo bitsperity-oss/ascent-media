@@ -26,7 +26,12 @@ for(const year of plan.years){
       assert.equal(!!info.start,i===0);
       assert.equal(!!info.end,i===year.topics.length-1);
       if(!plan.status.completed["review-"+t.id])continue;
-      for(const row of paper(plan,t).tasks)assert.ok(row.check?.trim(),t.id+" "+row.ref);
+      const {tasks}=paper(plan,t);
+      assert.ok(tasks.length>0,t.id+" benötigt mindestens eine eigene oder zugeordnete Übung.");
+      for(const row of tasks){
+        assert.ok(row.check?.trim(),t.id+" "+row.ref);
+        if(row.source)for(const link of row.links)assert.ok(known.has(link),link);
+      }
       for(const id of t.requires)assert.ok(plan.status.completed["review-"+id],id);
     }
   });
