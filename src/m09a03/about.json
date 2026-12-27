@@ -1,0 +1,33 @@
+{
+  "name": "m09a03",
+  "title": {
+    "de": "Der zweite Beweis"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Fälle die Höhe auf die Hypotenuse. Aus den zwei ähnlichen Teildreiecken entwickelst du den Kathetensatz und einen zweiten Beweis für Pythagoras."
+  },
+  "description": {
+    "de": "Ein Lot erzeugt zwei kleinere rechtwinklige Dreiecke. Du ordnest ihre Seiten nach den Winkeln zu und leitest beide Kathetensätze her. Ergänze den Beweis mit Karten oder schreibe ihn selbst. Diesmal brauchst du keinen quadratischen Rahmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
