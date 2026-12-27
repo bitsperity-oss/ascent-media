@@ -602,7 +602,8 @@
     "m12i01": "src/m12i01/main.js · Spielfilm mit vier räumlichen Flügelgelenken, Wasserberührung bei 42 Sekunden und gleichen Höhenabständen. Zeitreihe beider Bewegungsmodi und sechs Zwischenschnitte geprüft. 10F01 frisch gebaut, unverändert und erneut im Player geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12i02": "src/m12i02/main.js · Faden von 6,25 m bis 5 m, Pythagoras, Vorzeichenwechsel der Höhe, Einheitsnormale, Spiegelpunkt und sieben Zwischenbilder geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12i03": "src/m12i03/tour.js · Zeltansicht, ganzzahlige Wurzelprobe, Rest, Hesse-Normalform, Vorzeichenwechsel und beide Zeilen der Punktprobe für den Lotfuß geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12i04": "src/m12i04/main.js · Gegenpfeil und Betrag, gemeinsamer Schnitt der Ebenen, Normalenwinkel und Ergänzung einschließlich parallelem und senkrechtem Grenzfall geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12i04": "src/m12i04/main.js · Gegenpfeil und Betrag, gemeinsamer Schnitt der Ebenen, Normalenwinkel und Ergänzung einschließlich parallelem und senkrechtem Grenzfall geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12i05": "src/m12i05/tour.js · Strahl und Treffpunkt per Touch und Maus, vertauschte Bögen abgewiesen, beide Winkel mit Ziehen und Tastatur platziert, Parallelverschiebung geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

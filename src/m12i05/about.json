@@ -1,0 +1,33 @@
+{
+  "name": "m12i05",
+  "title": {
+    "de": "Ein schräger Lichtstrahl"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.55,
+  "summary": {
+    "de": "Konstruiere den Strahl und seinen Treffpunkt. Markiere getrennt die Winkel zur Ebene und zur Normalen."
+  },
+  "description": {
+    "de": "Ein räumliches Zeichenbrett führt in den senkrechten Schnitt. Übertrage den berechneten Normalenwinkel und den Schnittwinkel auf zwei unabhängige Kreisbögen. Prüfe, wie sich eine Verschiebung der Ebene auswirkt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
