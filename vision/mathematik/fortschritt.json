@@ -427,7 +427,8 @@
     "m10l01": "src/m10l01/main.js · Das Glas aus 10A trägt dieselben zwei Punkte für Gerade, Exponentialmodell und begrenztes Wachstum. Modelle der Vorhersagen und exakte Anteile rechnerisch getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m10l02": "src/m10l02/main.js · Lineare und exponentielle Familie für zwei positive Werte, konstanter Sonderfall und getrennter Intervallvergleich bei 13,4 ± 0,2. Acht Ascent-Ansichten, strict bestanden.",
     "m10l03": "src/m10l03/tour.js · Zwei exakte Prognosen vor Freigabe. Weder Text noch Bildbeschreibung verraten die Kontrollmessung bei Hinweis und Fehlversuchen. Bearbeiten schließt den Deckel. Acht Ascent-Ansichten, strict bestanden.",
-    "m10l04": "src/m10l04/tour.js · Beide Intervallgrenzen, Abstände und zweiter Zuwachs werden getrennt geprüft. Die Deutung beschränkt sich auf den beobachteten Zeitraum. Acht Ascent-Ansichten, strict bestanden."
+    "m10l04": "src/m10l04/tour.js · Beide Intervallgrenzen, Abstände und zweiter Zuwachs werden getrennt geprüft. Die Deutung beschränkt sich auf den beobachteten Zeitraum. Acht Ascent-Ansichten, strict bestanden.",
+    "m10l05": "src/m10l05/tour.js · Erste Probe trennt Treffer und Beweis. Neue Probe zum Verblassen mit zwei widerlegten Prognosen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

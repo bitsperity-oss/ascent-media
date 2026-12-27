@@ -1,0 +1,32 @@
+{
+  "name": "m10l05",
+  "title": {
+    "de": "Wie geht es morgen weiter?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Gestern 10, heute 20. Wie viel wird es morgen sein? Nenne zwei begründete Antworten und entscheide, was eine dritte Messung zeigt."
+  },
+  "description": {
+    "de": "Teste festen Zuwachs und festen Faktor an einer wachsenden und an einer schrumpfenden Größe. Beide Aufgaben trennen eine widerlegte Prognose von einer bloß passenden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
