@@ -1,0 +1,32 @@
+{
+  "name": "m10b08",
+  "title": {
+    "de": "Zwei Teppiche auf dem Wasser"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponential and Logarithmic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 6,
+  "summary": {
+    "de": "Ein Teppich aus Wasserlinsen wächst, der andere schrumpft. Wann zeigen die beiden Teiche dieselbe bedeckte Fläche?"
+  },
+  "description": {
+    "de": "Verschiedene Zeitabstände, ein gemeinsamer Maßstab. Formuliere zwei Modelle, löse ihre Gleichung über eine gemeinsame Basis und prüfe das Ergebnis an der Fläche und an ganzen Messtagen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

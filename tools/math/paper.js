@@ -2,6 +2,7 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.6.1/1":"Durch 12 teilen, dann auf beiden Seiten ln anwenden. ln(5/12) = −0,3t liefert t = ln(12/5)/0,3 ≈ 2,918 Zeiteinheiten. Der Quotient 5/12 ist positiv und kleiner als eins. Sein Logarithmus ist negativ, die Zeit also positiv. Das Modell fällt streng, damit ist der Zeitpunkt eindeutig.",
   "3.3.1/13-14":"Teile durch 4. Gesucht ist der Exponent, für den 1,3ᵗ = 2,5 gilt. Er liegt zwischen 3 und 4, denn 1,3³ = 2,197 und 1,3⁴ = 2,8561. Diese Zahl heißt Logarithmus von 2,5 zur Basis 1,3. Mit der Regel aus 10B erhältst du t = ln(2,5)/ln(1,3) ≈ 3,49 Tage. Bei täglicher Ablesung ab Tag 0 wird die Schwelle zuerst an Tag 4 überschritten.",
   "3.3.4/11":"Bei 3 · 2ˣ − 1 liegen (0 | 2) und (1 | 5) auf der Kurve. Links nähert sie sich von oben der Geraden y = −1. Bei −2 · 0,5ˣ + 4 liegen (0 | 2) und (1 | 3) auf der Kurve. Rechts nähert sie sich von unten der Geraden y = 4. Die erste Potenz steigt. Die zweite Potenz fällt, doch das negative Vorzeichen kehrt die Ordnung um.",
   "3.3.4/12":"In m² gelten A(t) = 6 · 2^(t/3) und B(t) = 48 · (1/2)^(t/2). Die Exponenten zählen Dreitages- bzw. Zweitagesabschnitte. Tag 6 bedeutet zwei Verdopplungen auf 24 m² und drei Halbierungen auf 6 m². A ist dann viermal so groß wie B.",

@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10B":[
+    ["Ein Filter lässt bei jedem Durchgang 70 % eines Farbstoffs übrig. Ab welchem ganzen Durchgang liegt der Anteil erstmals unter 30 %? Warum hilft hier der Logarithmus, obwohl es nur ganze Durchgänge gibt?",
+     "Bei der Grenze 0,7ᵗ = 0,3 gilt t = ln(0,3)/ln(0,7) ≈ 3,376. Die zugehörige Funktion fällt streng. Gesucht ist ein ganzes n mit n > t. Beim dritten Mal bleiben 34,3 %, beim vierten 24,01 %. Es sind vier Durchgänge nötig.",["10A","9H"]],
+    ["Jule behauptet, log₃(u + v) sei für alle positiven u, v gleich log₃(u) + log₃(v). Prüfe erst u = v = 2. Entscheide die Behauptung dann mit einem eigenen Paar.",
+     "Für 2 und 2 gilt zufällig u + v = uv = 4. Für 1 und 2 stehen links log₃(3) = 1 und rechts log₃(2) < 1. Ein Gegenbeispiel widerlegt die allgemeine Aussage. Jeden weiteren Vorschlag kann man durch Vergleich von u + v und uv prüfen.",["9H","9C"]]
+  ],
   "9L":[
     ["Eine gerade kegelförmige Schale mit Spitze unten fasst 54 l. Ihr oberer Radius beträgt 30 cm. Wie groß sind der Radius an der Wasseroberfläche und der Inhalt bei zwei Dritteln der Gesamthöhe?",
      "Wegen der ähnlichen Achsenschnitte ist r = 30 · 2/3 = 20 cm. V = 54 · (2/3)³ = 16 l.",["9G","8H"]],

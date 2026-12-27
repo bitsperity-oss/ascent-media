@@ -347,7 +347,9 @@
     "m10b04": "src/m10b04/tour.js · Die Prüfung unterscheidet unzulässige Eingaben, zufällige Treffer und exakte rationale Gegenbeispiele. Logarithmen im Messrechner mit den beiden Aufgaben aus Klasse 9 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10b05": "src/m10b05/main.js · Aus zwei Anfangsmengen entstehen dieselben Anteile. Das Kürzen, der Basiswechsel, die Vorzeichen und die zweite Halbierung sind im Film einzeln nachvollziehbar. Acht Ascent-Ansichten, strict bestanden.",
     "m10b06": "src/m10b06/tour.js · Die Probe akzeptiert den ungerundeten Logarithmusquotienten und 3,49 Tage, außerdem exakte Brüche und positive Wurzeln. Falsche Methoden sowie die negative Basis wurden geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m10b07": "src/m10b07/tour.js · Der erste Fall prüft Verdopplung zwischen zwei Aufnahmen. Die getrennte Probe widerlegt mit einer Halbierung das Runden auf den nächsten ganzen Tag. Acht Ascent-Ansichten, strict bestanden."
+    "m10b07": "src/m10b07/tour.js · Der erste Fall prüft Verdopplung zwischen zwei Aufnahmen. Die getrennte Probe widerlegt mit einer Halbierung das Runden auf den nächsten ganzen Tag. Acht Ascent-Ansichten, strict bestanden.",
+    "m10b08": "src/m10b08/tour.js · Zwei frei eingegebene Terme, der gemeinsame Exponent und die Fläche werden geprüft. Die Teichbilder und das Koordinatensystem nutzen dieselben beiden Modelle. Acht Ascent-Ansichten, strict bestanden.",
+    "review-10B": "tools/math/playlist-tour.js 10B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Der Lernweg führt von der Umkehrung über die Regeln und deren Grenzen zur Halbwertszeit und zum Schnitt. Das Blatt enthält zwei weitere Rechnungen und ein Modell mit Basis e."
   },
   "resume": null
 }
