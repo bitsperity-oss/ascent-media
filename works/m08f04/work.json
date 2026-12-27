@@ -1,0 +1,33 @@
+{
+  "name": "m08f04",
+  "title": {
+    "de": "Die Wurzel aus dem Produkt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers",
+    "Radicals"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Warum darf eine Wurzel bei einem Produkt auf beide Faktoren verteilt werden? Eine Rechteckfläche gibt den entscheidenden Hinweis."
+  },
+  "description": {
+    "de": "Aus zwei nichtnegativen Wurzeln entsteht die Maßzahl einer Rechteckfläche. Ordne vier Faktoren neu und prüfe das Vorzeichen. Der Beweis erklärt das teilweise Wurzelziehen und den Sonderfall null."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
