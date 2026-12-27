@@ -264,7 +264,8 @@
     "m09e01": "src/m09e01/tour.js · Drei Schnittzahlen, Animation nach Prognose, Zehntelpegel oberhalb und genau am Minimum sowie Quadratbegründung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09e02": "src/m09e02/main.js · 21 Zeitmarken mit beiden Nullfaktoren, Beweis durch Falltrennung, Produktfeldern und doppelter Wurzel geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09e03": "src/m09e03/tour.js · Beweiskette und eigene Begründung, verlorener Wurzelzweig und umgekehrte Reihenfolge bei a < 0 geprüft. Diskriminante in der Nähe von null exakt getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m09e04": "src/m09e04/main.js · Pegel, zugehörige Diskriminante, Differenzgraph und doppelte Nullstelle beim Springen durch die Kapitel geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09e04": "src/m09e04/main.js · Pegel, zugehörige Diskriminante, Differenzgraph und doppelte Nullstelle beim Springen durch die Kapitel geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09e05": "src/m09e05/tour.js · Ausmultiplizierten Term als Produkt zurückgewiesen, Faktorfolge und Wurzelreihenfolge vertauscht, normierte Koeffizienten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

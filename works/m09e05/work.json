@@ -1,0 +1,32 @@
+{
+  "name": "m09e05",
+  "title": {
+    "de": "Zwei Wege zum selben Paar"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Quadratic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Rekonstruiere aus zwei Nullstellen die normierte Gleichung. Löse sie mit dem Nullprodukt und der Formel und kontrolliere die Vorzeichen mit Vieta."
+  },
+  "description": {
+    "de": "Zwei Markierungen auf der x-Achse legen noch keine Parabel fest. Untersuche, was die Vorgabe a = 1 ändert. Rechne in der Produktform und mit der Diskriminante, dann prüfe eine Aussage über eine gestreckte Parabel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
