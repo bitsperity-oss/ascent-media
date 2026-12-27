@@ -1,0 +1,32 @@
+{
+  "name": "m08k06",
+  "title": {
+    "de": "Drei unabhängige Richtungen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Wenn alle Kanten mit k wachsen, wie ändern sich die Oberfläche und der Rauminhalt? Begründe die beiden Exponenten für einen beliebigen Quader."
+  },
+  "description": {
+    "de": "Verfolge drei senkrechte Richtungen, während ein Quader seine Maße ändert. Du gibst zuerst für die Oberfläche und das Volumen je einen Faktor an. Dann beweist du die Regeln für jeden positiven Maßstab und prüfst sie an einer Verkleinerung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
