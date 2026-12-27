@@ -1,0 +1,32 @@
+{
+  "name": "m08c06",
+  "title": {
+    "de": "Die Pegelschreiberin"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Representations"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Vier Pegelstände und eine Lücke zwischen den Messungen. Zeichne einen Graphen und unterscheide Messwerte von einer Schätzung."
+  },
+  "description": {
+    "de": "Trage die Pegel um sechs, acht, zehn und zwölf Uhr ein und verbinde sie geradlinig. Bestimme höchste und niedrigste Stelle, die Abnahme und einen Zwischenwert. Erkläre, was außerhalb der Messungen offenbleibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
