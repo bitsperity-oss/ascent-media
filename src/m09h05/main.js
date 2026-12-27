@@ -107,7 +107,7 @@ sequence([
   [121,"Das Wurzelzeichen allein meint immer den nichtnegativen Wert. Für die Ausgangsgleichung zählt nur der obere Bogen."]]},
  {paint:inspect,paper:"clay",lines:[
   [130,"Setzen wir −2 ein. Unter der Wurzel steht 4, deren Quadratwurzel ist 2. Rechts bleibt −2 stehen."],
-  [138,"Eine Scheinlösung. Das Einsetzen war erlaubt, aber die Ausgangsgleichung ist falsch. Der Verlust des Vorzeichens hat den zusätzlichen Kandidaten erzeugt."],
+  [138,"Eine Scheinlösung. Einsetzen ist erlaubt, doch die Gleichung stimmt nicht. Beim Quadrieren ging das Vorzeichen verloren."],
   [146,"Setzen wir 3 ein, erhalten wir auf beiden Seiten genau 3. Diese Lösung besteht die Probe.","L = {3}"]]},
  {paint:safe,paper:"linen",lines:[
   [154,"Können wir den Rückweg retten? Links steht eine nichtnegative Zahl, also muss auch rechts x ≥ 0 gelten. Das ist stärker als die Definitionsbedingung."],
