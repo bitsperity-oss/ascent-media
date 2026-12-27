@@ -113,7 +113,8 @@
     "m07k06": "src/m07k06/tour.js · Falsches Feld und fehlende Spiegelpaare mit Rückmeldung. 6/36, 1/36 und Sechsfaches durch eigene Markierungen gezeigt. Acht Ascent-Ansichten, strict bestanden.",
     "m07k07": "src/m07k07/tour.js · Alle 2048 möglichen Zuteilungen gegen die 36 Paare geprüft. Im Player Teilung nach Parität und eine weitere faire Aufteilung mit sieben gegen vier Summen bestanden. Acht Ascent-Ansichten, strict bestanden.",
     "review-7K": "tools/math/playlist-tour.js 7K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Fünf Schriftlösungen inklusive zwei Ziehungen ohne Zurücklegen und reproduzierbarer Münzserien, DWD-Quelle ergänzt.",
-    "m07l01": "src/m07l01/main.js · Wasserwege und Pegel im Zeitverlauf geprüft. Erste Eichenlatte. Exakte Tests trennen Niederschlag, Sammelverlust, Vorrat und Überlauf. Acht Ascent-Ansichten, strict bestanden."
+    "m07l01": "src/m07l01/main.js · Wasserwege und Pegel im Zeitverlauf geprüft. Erste Eichenlatte. Exakte Tests trennen Niederschlag, Sammelverlust, Vorrat und Überlauf. Acht Ascent-Ansichten, strict bestanden.",
+    "m07l02": "src/m07l02/main.js · 100 reale Modellschichten in zwei Stapelvorgängen. 351 Zeitpunkte auf Durchdringung, Volumen, Projektionsanker und Einheiten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
