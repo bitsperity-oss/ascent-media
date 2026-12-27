@@ -1,0 +1,32 @@
+{
+  "name": "m13g05",
+  "title": {
+    "de": "Ein zweiter Blick auf die Münze"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.316666666666666,
+  "summary": {
+    "de": "Ziehe die linke und die rechte Grenze auf der Münzverteilung. Welche Regel hält beide 2,5-Prozent-Grenzen ein, und was bedeuten 16 Köpfe?"
+  },
+  "description": {
+    "de": "Bestimme bei 20 unabhängigen Münzwürfen den beidseitigen Verwerfungsbereich mit gleich aufgeteiltem Niveau. Begründe beide Nachbargrenzen, berechne das Gesamtrisiko und grenze danach den p-Wert zu 16 Köpfen davon ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

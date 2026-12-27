@@ -1,0 +1,31 @@
+import { attempt,proceed,worksheet } from "../../tools/math/worksheet.js";
+import { dial } from "../../tools/math/scale.js";
+import { drag } from "../../tools/math/drag.js";
+export default async function(ctx){
+  const {frame,assert,snap,bounds}=ctx;
+  const x=k=>83+(k+.5)*617/21;
+  const a="Links bis a",b="Rechts ab b";
+  const set=async (l,r)=>{await dial(frame,a,l);await dial(frame,b,r);};
+  const msg=()=>frame.locator(".result:visible").innerText();
+  await set(12,9);
+  await attempt(frame,{risk:5,bound:"symmetry"});
+  assert.match(await msg(),/überlappen/);
+  await set(6,14);await attempt(frame,{});
+  assert.match(await msg(),/linke Rand/);
+  await drag(ctx,[x(6),302],[x(5),302]);
+  await attempt(frame,{});
+  assert.match(await msg(),/rechte Rand/);
+  await drag(ctx,[x(14),366],[x(15),366]);
+  await attempt(frame,{risk:"43400*100/1048576",bound:"next"});
+  assert.match(await msg(),/gezeigt/);
+  await frame.locator(".illustration").scrollIntoViewIfNeeded();
+  await bounds();await snap("beidseitig");await proceed(frame);
+  await worksheet(ctx,[{mistake:{first:5,last:15,out:"keep"},answer:{first:6,last:14,out:"reject"}}]);
+  await proceed(frame);
+  await attempt(frame,{pv:"4,14",why:"same"});
+  assert.match(await msg(),/Abstand/);
+  await set(4,16);
+  await attempt(frame,{pv:"1,18",why:"twice"});
+  assert.match(await msg(),/gezeigt/);
+  await bounds();await snap("pwert");
+}
