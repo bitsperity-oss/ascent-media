@@ -1,0 +1,32 @@
+{
+  "name": "m08h07",
+  "title": {
+    "de": "Die Fichte am Hangfuß"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 1.8333333333333333,
+  "summary": {
+    "de": "Ein 1,5 m langer Stab wirft 2 m Schatten. Was lässt sich aus einem 12 m langen Baumschatten schließen? Prüfe auch das Gelände."
+  },
+  "description": {
+    "de": "Verknüpfe den Stab aus dem ersten Film mit einer Höhenmessung. Finde den Faktor, berechne die Baumhöhe und entscheide, welche Annahmen du für das Modell brauchst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
