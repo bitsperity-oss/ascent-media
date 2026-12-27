@@ -282,7 +282,8 @@
     "m09g02": "src/m09g02/main.js · Unveränderte Mantellinien und Bogenlängen während des Öffnens geprüft, 216° und beide Mantelflächen gesichtet. Acht Ascent-Ansichten, strict bestanden.",
     "m09g03": "src/m09g03/tour.js · Direkte Punktwahl per Maus und Touch sowie Tasten, Rücknahme, Fehlpaare, Doppelnennung, beide Faltungen und verdeckte Schrägbildkanten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09g04": "src/m09g04/main.js · Drei kongruente Raumteile, vollständige Überdeckung per Strahl und Schnittflächen vor und nach Scherung am Modell geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09g05": "src/m09g05/tour.js · Ebenenlage und Term u²G geprüft, Deckungsgleichheit verworfen, freie und geführte Begründung und Wechsel der Höhenreferenz erprobt. Acht Ascent-Ansichten, strict bestanden."
+    "m09g05": "src/m09g05/tour.js · Ebenenlage und Term u²G geprüft, Deckungsgleichheit verworfen, freie und geführte Begründung und Wechsel der Höhenreferenz erprobt. Acht Ascent-Ansichten, strict bestanden.",
+    "m09g06": "src/m09g06/main.js · Halbkugel und Restzylinder geometrisch geschnitten. Gleiche Scheiben- und Ringinhalte in 404 Querschnitten samt Randfällen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
