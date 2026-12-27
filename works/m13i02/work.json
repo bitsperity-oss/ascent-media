@@ -1,0 +1,32 @@
+{
+  "name": "m13i02",
+  "title": {
+    "de": "Zwei Pfeile genügen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Basis and Dimension"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 4.866666666666666,
+  "summary": {
+    "de": "Was muss eine Zeichenmaschine wissen, um ein ganzes Farnblatt abzubilden? Zwei Pfeile genügen, wenn die Maschine linear arbeitet."
+  },
+  "description": {
+    "de": "Verfolge die Bilder zweier Basisvektoren und ihrer Linearkombinationen. Leite die Spaltenregel her, prüfe einen gebrochenen Rückwärtsschritt und entlarve eine Abbildung, die trotz gleicher Achsenbilder vom linearen Weg abweicht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
