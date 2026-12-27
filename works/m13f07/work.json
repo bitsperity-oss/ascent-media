@@ -1,0 +1,32 @@
+{
+  "name": "m13f07",
+  "title": {
+    "de": "Wie sicher sind achtzig Keimlinge?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.633333333333334,
+  "summary": {
+    "de": "Löse die Wilson-Ungleichung und prüfe eine Gegenprobe. 80 Keimlinge aus 100 Plätzen können auch aus nur zehn unabhängigen Gruppen stammen."
+  },
+  "description": {
+    "de": "Forme die Bedingung für die unbekannte Keimchance in eine quadratische Ungleichung um. Prüfe Richtung und Grenzen mit Graph und Rechnung. In einer zweiten Schale sind die Samen gruppenweise abhängig. Bestimme, was das für die Streuung des Anteils ändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
