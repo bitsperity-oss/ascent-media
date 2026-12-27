@@ -82,7 +82,7 @@ sequence([
   ]},
   {paint:both,paper:"tide",lines:[
     [43,"Prüfen wir n. Das Skalarprodukt mit u enthält die Beiträge minus sechs und plus sechs. Sie heben einander auf."],
-    [51,"Bei v liefert die letzte Koordinate die positive sechs. Wieder kommt null heraus. Die Winkelmarken liegen im Raum. In der Ansicht sind sie verkürzt."],
+    [51,"Bei v kommt die +6 aus der letzten Koordinate. Wieder ergibt sich null. Im Raum sind die markierten Winkel recht."],
     [59,"Auch der Gegenpfeil ist eine Normale. Jede Skalierung außer null ist zulässig. Der Nullvektor selbst würde überhaupt keine Richtung festlegen."]
   ]},
   {paint:any,paper:"night",lines:[
@@ -91,7 +91,7 @@ sequence([
     [85,"Beide Produkte mit n sind null. Also ist das Ergebnis für jedes Zahlenpaar null. Auch am Startpunkt A stimmt die Gleichung."]
   ]},
   {paint:rows([[0,"n · (X − A) = 0","Normalenform"],[8,"n · X − n · A = 0"],[15,"n · X = n · A","fester Wert"]]),paper:"linen",lines:[
-    [94,"Die Normalenform beschreibt die Ebene mit einem bekannten Punkt und einer Normalen. Der zweite Faktor ist eine Verschiebung innerhalb der Ebene."],
+    [94,"Für die Normalenform genügen ein Punkt und eine Normale. Der zweite Faktor beschreibt einen Weg in der Ebene."],
     [102,"Löse die Differenz im Skalarprodukt auf. Rechts steht noch null."],
     [110,"Bringe das feste Skalarprodukt mit A auf die andere Seite. Alle Punkte der Ebene haben denselben Wert, wenn wir ihren Ortsvektor mit n multiplizieren."]
   ]},
