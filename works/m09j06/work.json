@@ -1,0 +1,32 @@
+{
+  "name": "m09j06",
+  "title": {
+    "de": "Gemeinsam auf Tour"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 1.5833333333333333,
+  "summary": {
+    "de": "Sechs Personen suchen ein Zweierteam. Welche Einträge einer Liste sind doppelt und wann zählt die andere Reihenfolge doch?"
+  },
+  "description": {
+    "de": "Zähle eine ungeordnete Auswahl über geordnete Paare. Nach der ersten Probe wechseln die Aufgaben im Team. Zeige an einer neuen Gruppengröße, welche Rechnung die unterschiedlichen Rollen verlangt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
