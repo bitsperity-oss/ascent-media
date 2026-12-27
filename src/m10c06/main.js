@@ -124,7 +124,7 @@ sequence([
    [15,"Wie weit ist es von B bis C? Das Dreieck hat keinen rechten Winkel. Eine Hilfslinie wird zwei rechtwinklige Dreiecke schaffen."]
  ]},
  {paper:"linen",paint:height,lines:[
-   [24,"Zuerst ein beliebiges Beispiel mit zwei spitzen Basiswinkeln. Die Seite a liegt gegenüber von A, b gegenüber von B, c gegenüber von C."],
+   [24,"Zuerst sind beide Basiswinkel spitz. Den Ecken A, B und C liegen die Seiten a, b und c gegenüber."],
    [31,"Fälle das Lot von C auf die Gerade AB. Seine Länge h ist die Höhe auf c. Sie gehört zu beiden Teildreiecken."],
    [40,"Links ist h die Gegenkathete zu α. Die Hypotenuse ist AC mit Länge b. Also ist h gleich b mal Sinus α."],
    [49,"Rechts ist dieselbe Höhe die Gegenkathete zu β. Die Hypotenuse BC hat Länge a. Daher ist h auch gleich a mal Sinus β."],
