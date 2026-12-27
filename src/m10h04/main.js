@@ -43,7 +43,7 @@ function back({ctx,p,index,m}){
 sequence([
   {paint:balance,lines:[
     [0,"X zählt die Früchte einer Pflanze. Die Schalen stehen für null, eine oder zwei Früchte. Jede Holzfigur ist ein gleich schweres Gewicht."],
-    [9,"Fünf Gewichte vertreten das ganze Modell. Eins links, zwei in der Mitte, zwei rechts. Ein Gewicht entspricht einem Fünftel der Wahrscheinlichkeit.","P(X = 0) = 0,2     P(X = 1) = P(X = 2) = 0,4"],
+    [9,"Ein Gewicht liegt links, zwei in der Mitte und zwei rechts. Jedes steht für ein Fünftel der Wahrscheinlichkeit.","P(X = 0) = 0,2\nP(X = 1) = P(X = 2) = 0,4"],
     [18,"Die Auflage sucht die Balance. Im Gleichgewicht heben sich die Drehwirkungen aus Masse mal gerichtetem Hebelarm auf.","Σ Gewicht · (Ort − Mitte) = 0"],
     [28,"Nenne die Mitte μ. Verschiebe beim Ausmultiplizieren alle Terme mit μ auf eine Seite. Teile durch das Gesamtgewicht.","μ = (1 · 0 + 2 · 1 + 2 · 2) / 5"]
   ]},
