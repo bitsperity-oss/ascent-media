@@ -1,0 +1,32 @@
+{
+  "name": "m12j02",
+  "title": {
+    "de": "Hundert kleine Gärten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Statistical Inference"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.433333333333334,
+  "summary": {
+    "de": "Hundert Schalen wandern ins Diagramm. Verfolge, was eine Schale über p verrät und wie sich mehr Schalen von mehr Samen pro Schale unterscheiden."
+  },
+  "description": {
+    "de": "Eine Simulation verbindet das Zählen mit der Verteilung des Stichprobenanteils. Aus dem Binomialmodell folgen Erwartungswert und Standardabweichung des Anteils. Mehr Wiederholungen und ein größerer Stichprobenumfang werden getrennt betrachtet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
