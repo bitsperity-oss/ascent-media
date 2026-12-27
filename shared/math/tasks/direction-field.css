@@ -1,0 +1,4 @@
+.field-rows{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:12px 0 4px}
+.field-rows button{padding:7px 2px;min-width:0;font:500 17px/1.1 var(--sans);font-variant-numeric:tabular-nums}
+.field-rows [aria-pressed=true]{color:var(--paper,#fffbe9);background:var(--pine)}
+.field-rows~.adjust-row[hidden]{display:none}

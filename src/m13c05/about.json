@@ -1,0 +1,32 @@
+{
+  "name": "m13c05",
+  "title": {
+    "de": "Eine Wiese mit Grenze"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Zeichne das Richtungsfeld einer Wiese. Wann bleibt der Bestand gleich und wann wächst er am schnellsten?"
+  },
+  "description": {
+    "de": "Stelle sechs Tangentensteigungen für logistisches Wachstum ein. Finde die Gleichgewichte und beweise das Maximum der Änderungsrate für alle nichtnegativen Bestände. Das fertige Feld zeigt auch einen Bestand oberhalb des Gleichgewichts."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

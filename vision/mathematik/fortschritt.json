@@ -653,7 +653,8 @@
     "m13c01": "src/m13c01/main.js · Gleicher Anfang und gleicher erster Zuwachs, dann exakte getrennte Jahresfolgen. Radius nach Flächenanteil, gerundete Anzeigen und Scheitern des festen Faktors an der Flächengrenze geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13c02": "src/m13c02/main.js · Anfangswert, Einheiten, Halbtagsschritt, Verfeinerung bis 256 Schritte und Eindeutigkeit geprüft. Pfeilsteigungen auch bei ungleichen Maßstäben getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m13c03": "src/m13c03/tour.js · Tagesbilanz 14,4 g, 10e^0,4, gerundeter Vorsprung und exakter Abgleich k = ln(1,2). Alternative Terme und getrennte Rechenfelder erprobt. Acht Ascent-Ansichten, strict bestanden.",
-    "m13c04": "src/m13c04/main.js · Zielwert unter physischer Kapazität. Vorzeichen der Lücke, gegenläufige Ströme bei konstantem Pegel und Richtungsfeld auf beiden Seiten geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13c04": "src/m13c04/main.js · Zielwert unter physischer Kapazität. Vorzeichen der Lücke, gegenläufige Ströme bei konstantem Pegel und Richtungsfeld auf beiden Seiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13c05": "src/m13c05/tour.js · Zeilen über Feld und Tasten gewählt. Pfeil steigend, waagerecht und fallend gezeichnet. Beide Gleichgewichte und Maximum per Ableitung getrennt geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
