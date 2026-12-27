@@ -1,11 +1,11 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { proof } from "../../shared/math/tasks/proof.js";
 import { choice } from "../../shared/math/tasks/answer.js";
 import { mosaic } from "../../shared/math/view/root-tiles.js";
 import { fraction } from "../../shared/math/view/algebra.js";
 import { label } from "../../shared/math/view/draw.js";
 
-exercise({decoration:false,lead:"Die vier halben Platten aus dem Moos ergeben ein Quadrat mit 2 cm² Fläche. Seine Seite misst √2 cm. Kann diese Maßzahl ein Bruch sein?",
+shortTest({decoration:false,lead:"Die vier halben Platten aus dem Moos ergeben ein Quadrat mit 2 cm² Fläche. Seine Seite misst √2 cm. Kann diese Maßzahl ein Bruch sein?",
   steps:[
     {tag:"Annahme",title:"Was dürfen wir voraussetzen?",
       question:"Nimm für den Beweis an, √2 sei eine rationale Zahl. Welche Bruchdarstellung darfst du dann wählen? Welche Gleichung entsteht nach dem Quadrieren und Beseitigen des Nenners?",
@@ -35,4 +35,9 @@ exercise({decoration:false,lead:"Die vier halben Platten aus dem Moos ergeben ei
       hint:"Ist das Quadrat einer ungeraden Zahl gerade oder ungerade? Wende dieselbe Folgerung auf p und danach noch einmal auf q an.",
       solution:"p² = 2q² ist gerade. Da ungerade Zahlen ungerade Quadrate haben, muss p gerade sein. Für p = 2k folgt 4k² = 2q², also q² = 2k². Folglich ist auch q gerade. Beide wären durch 2 teilbar. Das widerspricht der Wahl eines vollständig gekürzten Bruchs. Darum kann kein Bruch √2 darstellen.",
       criteria:["Ich verwende einen vollständig gekürzten Bruch und begründe die Gleichung p² = 2q².","Ich nutze die Aussage über ungerade Quadrate für p und für q.","Ich leite nach p = 2k die Gleichung q² = 2k² her.","Ich benenne den Widerspruch zur Teilerfremdheit und verwerfe die Bruchannahme."]})],
-  ending:"Das Quadrat existiert und die Länge ist messbar. Die Zahl √2 gehört zu den reellen Zahlen, liegt aber außerhalb der rationalen Zahlen."});
+  ending:"Das Quadrat existiert und die Länge ist messbar. Die Zahl √2 gehört zu den reellen Zahlen, liegt aber außerhalb der rationalen Zahlen."}, {title:"Ein größeres Quadrat",
+  question:"Ein anderes Quadrat hat eine Fläche von 18 cm². Seine Seitenlänge in Zentimetern ist √18. Zeige mit der Irrationalität von √2, warum auch diese Zahl kein Bruch ist.",
+  fields:[choice("rewrite","Welche Zerlegung passt?",{third:"√18 = 3√2",plus:"√18 = 9 + √2",nine:"√18 = 9√2"},"third",{wrong:"Quadriere den vorgeschlagenen Ausdruck. Nur ein Vorschlag liefert 18."}),
+    choice("proof","Wo liegt der Widerspruch bei einem Bruch für √18?",{size:"Ein Bruch kann nie größer als vier sein.",division:"Dann wäre auch √18 geteilt durch 3 ein Bruch. Das ist aber √2.",decimal:"Die angezeigte Dezimalzahl ist zu lang."},"division",{wrong:"Ein Bruch geteilt durch eine von null verschiedene ganze Zahl bleibt ein Bruch. Was erhältst du nach der Division durch drei?"})],
+  hint:"Schreibe 18 als 9 · 2 und ziehe die Wurzel aus dem Quadratfaktor.",
+  solution:"Weil (3√2)² = 18 und 3√2 positiv ist, gilt √18 = 3√2. Wäre √18 = p/q, so wäre √2 = p/(3q) rational. Das widerspricht dem Beweis."});
