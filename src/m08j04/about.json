@@ -1,0 +1,32 @@
+{
+  "name": "m08j04",
+  "title": {
+    "de": "Der ungewöhnliche Fleck"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Im letzten Feld stehen plötzlich 28 statt 8 Blüten. Welche Marken des Boxplots bleiben stehen? Prüfe die obere Ausreißergrenze."
+  },
+  "description": {
+    "de": "Ein einzelner hoher Wert bewegt die rechte Grenze des Min-Max-Boxplots. Vergleiche zwei Darstellungsregeln auf derselben Skala und entscheide, was man aus einem auffälligen Wert schließen darf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
