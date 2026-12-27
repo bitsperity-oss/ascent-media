@@ -1,0 +1,32 @@
+{
+  "name": "m12a08",
+  "title": {
+    "de": "Die Farbe verblasst"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.916666666666667,
+  "summary": {
+    "de": "Ein Farbstoff verblasst im Licht. Wann ist die Menge auf fünf Milligramm gesunken, und wann meldet es eine Uhr im Minutentakt?"
+  },
+  "description": {
+    "de": "Bestimme eine Zeit mit dem natürlichen Logarithmus und prüfe sie am Ausgangsmodell. Die Lösung liegt zwischen zwei Kontrollen. Wähle die erste passende Messminute und unterscheide eine kontinuierliche Rate vom prozentualen Verlust in einer Stunde."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
