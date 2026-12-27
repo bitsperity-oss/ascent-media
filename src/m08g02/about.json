@@ -1,0 +1,33 @@
+{
+  "name": "m08g02",
+  "title": {
+    "de": "Ein Durchmesser, zwei Dreiecke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Warum bleibt der Blickwinkel im Boot ein rechter? Eine einzige Strecke zum Kreismittelpunkt macht aus der Beobachtung einen Beweis."
+  },
+  "description": {
+    "de": "Ein bewegter Punkt, zwei gleichschenklige Dreiecke und vier Basiswinkel. Ordne die Winkel in der Summe des großen Dreiecks neu. Prüfe den Satz des Thales auch auf dem anderen Halbkreis und an seinen Grenzen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
