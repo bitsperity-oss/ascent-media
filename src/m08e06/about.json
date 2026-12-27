@@ -1,0 +1,32 @@
+{
+  "name": "m08e06",
+  "title": {
+    "de": "Der offene Punkt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Rational Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 1.6666666666666667,
+  "summary": {
+    "de": "Die Rechnung wird kürzer. Bleibt auch die Funktion dieselbe? Prüfe den fehlenden Punkt und die Grenze der Vereinfachung."
+  },
+  "description": {
+    "de": "Welche reelle Zahl ist im ursprünglichen Bruch verboten? Zerlege den Zähler, gib den gemeinsamen Faktor an und prüfe, ob er auf allen reellen Zahlen dieselbe Funktion darstellt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
