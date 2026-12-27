@@ -1,0 +1,32 @@
+{
+  "name": "m10e04",
+  "title": {
+    "de": "Was beim Spiegeln vertauscht wird"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Inverse Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.6333333333333333,
+  "summary": {
+    "de": "Vom Mosaik zur Umkehrfunktion. Falte die Parabel samt Testlinie und entdecke, weshalb die Quadratwurzel nur einen Ast zurückverfolgt."
+  },
+  "description": {
+    "de": "Einer quadratischen Fläche entspricht genau eine nichtnegative Seitenlänge. Die ganze Normalparabel lässt beim Rückweg zwei Möglichkeiten offen. Auf einer Hälfte beweisen wir Eindeutigkeit, vertauschen die Koordinaten und prüfen beide Verkettungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
