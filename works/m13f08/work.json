@@ -1,0 +1,32 @@
+{
+  "name": "m13f08",
+  "title": {
+    "de": "Viele mögliche Intervalle"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.683333333333333,
+  "summary": {
+    "de": "Zwanzig Messreihen und eine goldene Linie. Zähle Treffer, deute das Niveau und prüfe eine zweite Reihe ohne übernommene Hilfe."
+  },
+  "description": {
+    "de": "Unterscheide die Trefferquote einer kurzen Simulation von der Überdeckungswahrscheinlichkeit. Beurteile in einem zweiten Fall die Bedeutung eines bereits berechneten Intervalls und die erwartete Zahl der Fehlschläge."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

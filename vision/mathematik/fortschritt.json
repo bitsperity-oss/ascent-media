@@ -680,7 +680,8 @@
     "m13f04": "src/m13f04/main.js · Einzelmessung, Kopien und gemischte Reihe getestet, Randflächen, Inversion und Breiten bei n = 4, 16, 64 auch im Zwischenbild geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13f05": "src/m13f05/tour.js · Beide Marken per Wischgeste bewegt, vertauschte Enden und falsche Breite abgefangen, per Taste und ± auf Hundertstel justiert. Zwei Fallgrößen und Einzelwertdeutung getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m13f06": "src/m13f06/main.js · Wilson-Ränder mit der quadrierten Bedingung abgeglichen, Randtreffer und leere Bereiche geprüft. Die Binomialsumme ergibt 94,05 % für p = 0,8 und 95,13 % für p = 0,75. Acht Ascent-Ansichten, strict bestanden.",
-    "m13f07": "src/m13f07/tour.js · Vorzeichenfehler, Wurzelterm, Rundung und offene Grenzen geprüft. Zehn gekoppelte Zehnergruppen mit eigener Varianzbegründung und Kriterien verglichen. Acht Ascent-Ansichten, strict bestanden."
+    "m13f07": "src/m13f07/tour.js · Vorzeichenfehler, Wurzelterm, Rundung und offene Grenzen geprüft. Zehn gekoppelte Zehnergruppen mit eigener Varianzbegründung und Kriterien verglichen. Acht Ascent-Ansichten, strict bestanden.",
+    "m13f08": "src/m13f08/tour.js · 18 von 20 am Sensor, sieben von acht im neuen Längenversuch und erwartete Fehlschläge. Unabhängige Probe nach Hilfe und auf Anhieb geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
