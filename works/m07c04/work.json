@@ -1,0 +1,32 @@
+{
+  "name": "m07c04",
+  "title": {
+    "de": "Warum Minus mal Minus positiv wird"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 4.05,
+  "summary": {
+    "de": "Eine Tafel macht plus sechs plausibel. Das Verteilungsgesetz erklärt, warum kein anderer Wert funktioniert."
+  },
+  "description": {
+    "de": "Verfolge eine Messung im Rückwärtslauf. Prüfe dann das Produkt zweier negativer Zahlen an der Null. Mit zwei Gegenbewegungen, einem absichtlich falschen Ergebnis und einer allgemeinen Begründung wird aus der Beobachtung eine Regel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
