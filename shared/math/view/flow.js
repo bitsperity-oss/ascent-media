@@ -1,4 +1,4 @@
-import { massFlow } from "../models/flow.js";
+import { massFlow } from "../models/probability-flow.js";
 import { box,label,group } from "./draw.js";
 import { gradient } from "./surface.js";
 
