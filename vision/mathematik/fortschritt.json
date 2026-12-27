@@ -298,7 +298,8 @@
     "m09h06": "src/m09h06/tour.js · Erstversuch und getrennte neue Probe zu Definitionsgrenze, Scheinlösung, Wurzelwert und Umkehrbarkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09h07": "src/m09h07/tour.js · Substitution in allgemeiner Termform, beide Rückwege, paarweise Probe aller vier Stellen und Entfernungen am Messseil geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-9H": "tools/math/playlist-tour.js 9H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Pol und Lücke, Potenz- und Wurzelgleichungen bis zum Transfer. Vier Kontrollaufgaben mit Lösungswegen.",
-    "m09i01": "src/m09i01/main.js · Gleicher Start, gemeinsamer Maßstab und diskrete Jahresschritte. Rekursion, geschlossene Glieder und Summen für beide Indexursprünge und Sonderfälle getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m09i01": "src/m09i01/main.js · Gleicher Start, gemeinsamer Maßstab und diskrete Jahresschritte. Rekursion, geschlossene Glieder und Summen für beide Indexursprünge und Sonderfälle getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m09i02": "src/m09i02/main.js · Zwei Bestände aus gemeinsamem Anfang, fünf Glieder und vier Übergänge bis zur expliziten Folge geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

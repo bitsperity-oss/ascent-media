@@ -1,0 +1,32 @@
+{
+  "name": "m09i02",
+  "title": {
+    "de": "Schritt oder Faktor"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Zwei Kiesel, dann vier. Was kommt danach? Übersetze einen festen Zuwachs und einen festen Faktor in zwei direkte Rechenregeln."
+  },
+  "description": {
+    "de": "Vom Startwert mit Index null führen vier Schritte zu zwei unterschiedlichen Beständen. Eine Pfeilkette trennt Werte von Übergängen. Aus wiederholtem Addieren oder Multiplizieren ergeben sich die Formeln der arithmetischen und der geometrischen Folge."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
