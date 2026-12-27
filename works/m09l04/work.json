@@ -1,0 +1,32 @@
+{
+  "name": "m09l04",
+  "title": {
+    "de": "Ein Viertel vom Ganzen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Ein Sensor zeigt ¼. Bestimme, was er misst, und entwickle eine zweite Messung, die deine Deutung prüfen kann."
+  },
+  "description": {
+    "de": "Aus einer Zahl und der Form einer Schale lässt sich auf die Messgröße schließen. Unterscheide Radius, Querschnitt und Volumen. Prüfe danach, unter welchen Bedingungen ein einziger Messwert mehrdeutig bleibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
