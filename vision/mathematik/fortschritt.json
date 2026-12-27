@@ -226,7 +226,8 @@
     "m08l07": "src/m08l07/tour.js · Knick beider Graphen bei Minute sieben und Bilanz zu Minute neun und zehn. Falsche Restmenge und Verwechslung von Rate und Überlaufmenge geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-8L": "tools/math/playlist-tour.js 8L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Fass, Skalen, Funktion, Pegelmarken, Gleichstand, Rückfrage und Kapazitätsgrenze mit Abruf zum Abfluss im Aquarium.",
     "jahr-8": "tools/math/year-tour.js 8 · 91 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Einstieg über Rate und Gleichung, Beweis des Satzes von Thales mit gleichen Radien. Wasserbilanz und zwei graphische Darstellungen des Überlaufs geprüft.",
-    "m09a01": "src/m09a01/main.js · Ruhendes und angehobenes Seil über Bogenlänge parametrisiert. 33 Lagen mit festen Endpunkten geprüft. Gespannte Idealisierung und Mittelsenkrechte in Seitenansicht. Acht Ascent-Ansichten, strict bestanden."
+    "m09a01": "src/m09a01/main.js · Ruhendes und angehobenes Seil über Bogenlänge parametrisiert. 33 Lagen mit festen Endpunkten geprüft. Gespannte Idealisierung und Mittelsenkrechte in Seitenansicht. Acht Ascent-Ansichten, strict bestanden.",
+    "m09a02": "src/m09a02/main.js · Innenwinkel über Nebenwinkel begründet. Für vier Seitenpaare jeweils 101 Posen auf Rahmen, freie Flächen, Länge und Überschneidungen geprüft. Umkehrung über SSS. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

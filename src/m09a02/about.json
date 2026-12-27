@@ -1,0 +1,33 @@
+{
+  "name": "m09a02",
+  "title": {
+    "de": "Vier Dreiecke im Rahmen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Vier dreieckige Fliesen im selben Rahmen. Durch Verschieben wird aus einem freien Quadrat ein Paar. Warum haben die Lücken dieselbe Fläche?"
+  },
+  "description": {
+    "de": "Ein Flächenbeweis des Satzes von Pythagoras. Wir zeigen zuerst, dass die vier Hypotenusen tatsächlich ein Quadrat einschließen. Dann verschieben wir die Fliesen mit unveränderten Seitenlängen, vergleichen die zwei Restflächen und prüfen die Umkehrung des Satzes."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
