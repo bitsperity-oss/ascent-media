@@ -1,0 +1,32 @@
+{
+  "name": "m11j01",
+  "title": {
+    "de": "Drei Fenster im Fels"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.2833333333333334,
+  "summary": {
+    "de": "Zwischen Quarzkristallen schweben drei farbige Ebenen. Was müssen sie gemeinsam haben, damit sich drei Gleichungen zugleich erfüllen lassen?"
+  },
+  "description": {
+    "de": "Folge der leuchtenden Schnittgeraden. Drehe eine dritte Ebene durch die Mitte und verschiebe sie. Ein Blick längs der Geraden macht sichtbar, warum selbst drei paarweise Schnitte keinen gemeinsamen Punkt garantieren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
