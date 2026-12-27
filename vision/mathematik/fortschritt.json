@@ -468,7 +468,8 @@
     "m11e02": "src/m11e02/main.js · Geschachtelte Intervalle, Vollständigkeit und Vorzeichen beider Differenzenquotienten einschließlich einseitiger Intervallenden. Acht Ascent-Ansichten, strict bestanden.",
     "m11e03": "src/m11e03/tour.js · Vorzeichenfolge +, −, +, lokale Koordinaten per Touch und Eingabe, globaler Randvergleich mit veränderter Skala. Acht Ascent-Ansichten, strict bestanden.",
     "m11e04": "src/m11e04/main.js · Gleiche Einheiten beider Achsen, Steigungswinkel, x³ und x⁴ mit verschiedenen Vorzeichenfolgen der zweiten Ableitung. Acht Ascent-Ansichten, strict bestanden.",
-    "m11e05": "src/m11e05/tour.js · Zweite Ableitung, beide Biegungen, Wendepunkt, Geradeninzidenz und exakte Differenz x³ geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11e05": "src/m11e05/tour.js · Zweite Ableitung, beide Biegungen, Wendepunkt, Geradeninzidenz und exakte Differenz x³ geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11e06": "src/m11e06/tour.js · Strenges Wachstum über die Kubikdifferenz, unabhängige Probe an verschobener, gespiegelter Kurve mit frei eingegebener Ableitung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,33 @@
+{
+  "name": "m11e06",
+  "title": {
+    "de": "Ein stiller Anstieg"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Curve Analysis"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Die Tangente liegt waagerecht. Muss dort ein Hoch- oder Tiefpunkt sein? Prüfe diese Vermutung an zwei verschiedenen Kurven."
+  },
+  "description": {
+    "de": "Ein Kurztest über eine hinreichende und eine notwendige Bedingung. Zeige an x³, weshalb eine Einzelstelle mit verschwindender Steigung strenges Wachstum zulässt, und beurteile danach einen versetzten Abstieg."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
