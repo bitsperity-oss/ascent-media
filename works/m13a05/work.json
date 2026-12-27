@@ -1,0 +1,32 @@
+{
+  "name": "m13a05",
+  "title": {
+    "de": "Die Reichweite der Lupe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximation"
+  ],
+  "tags": [
+    "msc2020-97n50"
+  ],
+  "minutes": 4.1,
+  "summary": {
+    "de": "Teste dieselbe Schrittweite links und rechts. Entscheide vor dem Runden, auf welchen Hundertsteln die Tangente genau genug ist."
+  },
+  "description": {
+    "de": "Ein Rechenfeld und zwei gleich skalierte Messgläser begleiten das Übungsblatt. Du vergleichst Original, Näherung und absoluten Fehler und grenzt die zulässigen Stellen auf einem Raster ein."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

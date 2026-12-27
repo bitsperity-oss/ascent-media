@@ -637,7 +637,8 @@
     "m13a01": "src/m13a01/tour.js · Zwei Punkte mit Maus und Finger platziert, Ast per Tastatur und physischer Trefferfläche gewählt, eingeschlossene Ränder und äquivalente Wurzelvorschrift geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13a02": "src/m13a02/main.js · Talprofil, Differenz der Quadrate, Stetigkeit der Bewegung, Spiegelung im gleich skalierten Fenster, Mengenwechsel und Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13a03": "src/m13a03/tour.js · Beide Asymptoten gesetzt, Vorzeichen bei ±0,01 Abstand, unerreichbare Höhe und Ergänzung am veränderten Zähler geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13a04": "src/m13a04/main.js · Ortsfeste und wandernde Lupe, Subtraktion mit erhaltenen Abständen, Ableitung des Fehlervergleichs sowie Toleranz links und rechts geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13a04": "src/m13a04/main.js · Ortsfeste und wandernde Lupe, Subtraktion mit erhaltenen Abständen, Ableitung des Fehlervergleichs sowie Toleranz links und rechts geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13a05": "src/m13a05/tour.js · Rechenfeld mit negativer Eingabe, zwei gleich skalierte Messgläser, Geradenwerte, Vergleich vor Rundung und vier benachbarte Hundertstel geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
