@@ -1,0 +1,32 @@
+{
+  "name": "m12i07",
+  "title": {
+    "de": "Ein Flug über dem Wasser"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Isometries"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 4.766666666666667,
+  "summary": {
+    "de": "Die Libelle kehrt zurück. Baue eine gespiegelte Flugbahn auf derselben Uhr und bestimme Tempo und Kontaktstelle."
+  },
+  "description": {
+    "de": "Eine geradlinige Modellphase des Flugs führt von der Spiegelung einzelner Punkte zur Spiegelung eines ganzen zeitabhängigen Weges. Ein schnellerer Durchlauf derselben Geraden ist ein anderes Bewegungsmodell."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
