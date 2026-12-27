@@ -442,7 +442,8 @@
     "review-11A": "tools/math/playlist-tour.js 11A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Offene Bänder, Vorzeichenwechsel und Summenbeweis bis zum Transfer am Leuchtturm. Zwei ergänzende Rechenwege auf dem Blatt.",
     "m11b01": "src/m11b01/main.js · Starre Kamerafahrt, offene Endpunkte und getrennte Äste beim Übergang von den Profilen zu den Graphen. Acht Ascent-Ansichten, strict bestanden.",
     "m11b02": "src/m11b02/main.js · Messpaar, ε und δ, Schließen der Lücke, Sprungversuche und zweistufiger Maßstabswechsel bei 1/x. Acht Ascent-Ansichten, strict bestanden.",
-    "m11b03": "src/m11b03/tour.js · Treffer am Graphen und Tastatur, ungültige Konstruktion trotz passender Eingaben, Korrektur und erneutes Verstellen. Sekanten links und rechts. Acht Ascent-Ansichten, strict bestanden."
+    "m11b03": "src/m11b03/tour.js · Treffer am Graphen und Tastatur, ungültige Konstruktion trotz passender Eingaben, Korrektur und erneutes Verstellen. Sekanten links und rechts. Acht Ascent-Ansichten, strict bestanden.",
+    "m11b04": "src/m11b04/tour.js · Individueller Einsatz von 1/3 und −1, exakte Abstände und allgemeiner Widerspruch über ±1/n. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

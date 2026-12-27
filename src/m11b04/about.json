@@ -1,0 +1,32 @@
+{
+  "name": "m11b04",
+  "title": {
+    "de": "Ein Sprung bleibt ein Sprung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Wähle einen Funktionswert für die Stelle null. Berechne die Höhenunterschiede links und rechts und begründe, ob irgendeine Wahl den Sprung schließt."
+  },
+  "description": {
+    "de": "Ein eigener Versuch führt zur allgemeinen Begründung. Die einseitigen Grenzwerte lassen sich mit −1/n und 1/n testen. Über die Wahl des mittleren Punktes hinaus wird klar, warum jede Ergänzung scheitert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
