@@ -1,0 +1,33 @@
+{
+  "name": "m11k03",
+  "title": {
+    "de": "Die Menge dazwischen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Integral Calculus",
+    "Definite Integrals"
+  ],
+  "tags": [
+    "msc2020-97i50"
+  ],
+  "minutes": 5.25,
+  "summary": {
+    "de": "Baue zu einem quadratisch wachsenden Zufluss zwei Treppen. Schließe die unbekannte Wassermenge zwischen ihnen ein."
+  },
+  "description": {
+    "de": "Vier gleich breite Streifen, zwei verschiedene Messregeln. Konstruiere alle acht Höhen mit der Hand, prüfe die Zeiteinheit und begründe, warum die gesamte Menge zwischen den beiden Summen liegt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
