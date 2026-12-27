@@ -1,0 +1,33 @@
+{
+  "name": "m07h05",
+  "title": {
+    "de": "Die wandernde Grundseite"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.5166666666666666,
+  "summary": {
+    "de": "Die Grundseite gleitet bis zur Spitze. Drei Winkel, die eben noch weit auseinanderlagen, füllen auf einmal eine Gerade."
+  },
+  "description": {
+    "de": "Durch die Ecke C verläuft eine Parallele zur Grundseite. Zwei Paare von Wechselwinkeln machen die Winkelsumme verständlich. Ein stumpfes Dreieck fordert den Beweis ein zweites Mal heraus."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

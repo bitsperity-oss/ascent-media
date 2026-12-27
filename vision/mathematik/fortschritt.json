@@ -83,7 +83,8 @@
     "m07h01": "src/m07h01/tour.js · Vollkreis, Spiegelung, Umkehrung und beide Verschiebungsgrenzen geprüft. Längen und Knicklinie in 25 Faltstellungen nachgerechnet. Acht Ascent-Ansichten, strict bestanden.",
     "m07h02": "src/m07h02/main.js · Acht Winkel und nichtparallele Gegenprobe bei 121 und 156 s zusätzlich kontrolliert. Scheitelwinkel bleiben bei 73° erhalten. Acht Ascent-Ansichten, strict bestanden.",
     "m07h03": "src/m07h03/tour.js · Umkehrung statt Hinrichtung, falscher Nebenwinkel, unpassende Neigung und zweiter Versuch bei −6°. Acht Ascent-Ansichten, strict bestanden.",
-    "m07h04": "src/m07h04/tour.js · Umweg über X, räumliche Zwischenlage und Endlagen bei 85, 92, 122, 135 und 150 s geprüft, zusätzlich stumpfer Spitzenwinkel. Acht Ascent-Ansichten, strict bestanden."
+    "m07h04": "src/m07h04/tour.js · Umweg über X, räumliche Zwischenlage und Endlagen bei 85, 92, 122, 135 und 150 s geprüft, zusätzlich stumpfer Spitzenwinkel. Acht Ascent-Ansichten, strict bestanden.",
+    "m07h05": "src/m07h05/main.js · 16 Schnittmarken, je ein, zwei und drei Bögen, geänderte Spitze und stumpfer Fall ohne Messargument. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
