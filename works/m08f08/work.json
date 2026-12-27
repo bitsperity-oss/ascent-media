@@ -1,0 +1,32 @@
+{
+  "name": "m08f08",
+  "title": {
+    "de": "Gerade im Verborgenen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Divisibility"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Ein Stein bleibt übrig. Zeige für jede ungerade ganze Zahl, warum ihr Quadrat ungerade ist. Was folgt daraus für gerade Quadrate?"
+  },
+  "description": {
+    "de": "Aus einem Fünferquadrat wird ein Beweis mit einer beliebigen ganzen Zahl. Finde die Zahl der Paare und unterscheide eine Aussage von ihrer Umkehrung. Der Schluss wird später beim Beweis über √2 gebraucht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
