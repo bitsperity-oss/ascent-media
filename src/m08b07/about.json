@@ -1,0 +1,32 @@
+{
+  "name": "m08b07",
+  "title": {
+    "de": "Zwischen den Quadraten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Polynomial Identities"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Ein Mosaik wächst von einem Quadrat zum nächsten. Zeige am Rand und mit einer Rechnung, warum immer eine ungerade Anzahl Steine hinzukommt."
+  },
+  "description": {
+    "de": "Zum Abschluss der binomischen Formeln führt ein allgemeiner Beweis vom einzelnen Mosaik zu allen benachbarten Quadratzahlen. Lege eine Begründung aus Aussagen oder schreibe einen eigenen Beweis."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
