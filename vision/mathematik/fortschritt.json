@@ -551,7 +551,8 @@
     "m12c03": "src/m12c03/tour.js · Punkt mit Touch und Maus getroffen. Nullfaktor ausgeschlossen, zweite Lösung und Fallbegründung auch jenseits der Skala geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12c04": "src/m12c04/main.js · Begrenzte Tiefe verändert das Optimum. Zulässige Ränder, Vergleich der Steigung, Spiegelung zu zwei Flächen und maximale Breite geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12c05": "src/m12c05/tour.js · Zaunproblem, Scheitel per Berührung und funktionale Gleichheit der dimensionslosen Anteile 4t(1−t) geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12c06": "src/m12c06/main.js · Zeichnung ab Grat, zwei Vergrößerungen und rationale Tangentenwerte. Waagerechte Tangente, doppelte Nullstelle und Zweierzyklus unterscheiden sich im Modell. Acht Ascent-Ansichten, strict bestanden."
+    "m12c06": "src/m12c06/main.js · Zeichnung ab Grat, zwei Vergrößerungen und rationale Tangentenwerte. Waagerechte Tangente, doppelte Nullstelle und Zweierzyklus unterscheiden sich im Modell. Acht Ascent-Ansichten, strict bestanden.",
+    "m12c07": "src/m12c07/tour.js · Unabhängige neue Probe mit negativer Stelle. Äquivalente Zeilen, ausmultiplizierte und faktorisierte Lösungen, gesperrte Zeichnung geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

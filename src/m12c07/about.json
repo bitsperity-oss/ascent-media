@@ -1,0 +1,32 @@
+{
+  "name": "m12c07",
+  "title": {
+    "de": "Drei Spuren im Fels"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Polynomial Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Zwei Messpunkte und eine Steigung sind geblieben. Rekonstruiere aus ihnen die Kurve und löse einen zweiten Fall mit anderer Öffnung."
+  },
+  "description": {
+    "de": "Formuliere die Steigungsbedingung als Gleichung, bestimme die Parabel und erkläre, was die Eindeutigkeit sichert. Der zweite Versuch gibt einen neuen Messort vor. Die Kurve erscheint erst nach erfolgreicher Rekonstruktion."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
