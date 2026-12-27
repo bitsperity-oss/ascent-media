@@ -1,0 +1,32 @@
+{
+  "name": "m09e02",
+  "title": {
+    "de": "Nur ein Faktor muss fallen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Quadratic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Wie kann ein Produkt null werden? Zwei Holztafeln bewegen sich mit x. Wo eine den Wert null erreicht, schneidet die Parabel die Achse."
+  },
+  "description": {
+    "de": "Gehe vom Graphen x² + x − 6 zu den Faktoren x + 3 und x − 2. Beweise das Nullprodukt, erkenne die Gefahr beim Kürzen und lies aus der ausmultiplizierten Form die Regeln von Vieta ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
