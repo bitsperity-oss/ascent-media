@@ -88,7 +88,8 @@
     "m07h06": "src/m07h06/tour.js · 38° Spitze, 71° Basiswinkel und alle vier Vorgabewinkel rechnerisch geprüft. Flächentreue der Zerlegung bis zum 14-Eck. Acht Ascent-Ansichten, strict bestanden.",
     "m07h07": "src/m07h07/tour.js · Beweiskette mit vertauschbaren Voraussetzungen, freie Lösung am Raster und Gegenprobe mit 12° Neigung. Acht Ascent-Ansichten, strict bestanden.",
     "m07h08": "src/m07h08/tour.js · Viereck am Kriterienraster und als Kartenbeweis, fünf Diagonalen und sechs Dreiecke im Achteck, 180n−360 als äquivalent geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-7H": "tools/math/playlist-tour.js 7H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier neue Schriftlösungen zu Thales, Winkelsummen, Parallelwinkeln und Basiswinkeln. Außenwinkel zeitversetzt geprüft."
+    "review-7H": "tools/math/playlist-tour.js 7H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier neue Schriftlösungen zu Thales, Winkelsummen, Parallelwinkeln und Basiswinkeln. Außenwinkel zeitversetzt geprüft.",
+    "m07i01": "src/m07i01/main.js · Im dunkler werdenden Tal schneiden sich drei gleich große Kreise am berechneten Umkreismittelpunkt. Berührung, zwei Lösungen und SsW im Modell getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

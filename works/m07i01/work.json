@@ -1,0 +1,33 @@
+{
+  "name": "m07i01",
+  "title": {
+    "de": "Drei Häuser im Abendlicht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 1.15,
+  "summary": {
+    "de": "Drei Fenster, drei wachsende Kreise. Finde im Abendlicht den einen Punkt, der von allen Häusern gleich weit entfernt ist."
+  },
+  "description": {
+    "de": "Ein Tal wird zum Lageplan. Drei Lichtkreise mit demselben Radius treffen sich für einen Moment. Die Radien verraten, welche Bedingung ein Brunnen für alle drei Häuser erfüllen müsste."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
