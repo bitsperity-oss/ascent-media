@@ -363,7 +363,8 @@
     "m10d01": "src/m10d01/main.js · Drei Kamerafahrten folgen einem einzigen Polynom. Die Terrainschicht und die Kontaktmarken beruhen auf derselben Funktion. Exakte Tests prüfen auch Reste und Vielfachheiten. Acht Ascent-Ansichten, strict bestanden.",
     "m10d02": "src/m10d02/main.js · Vorzeichen, Leerspalten und Rest werden aus der exakten Rechnung gezeichnet. Der Film prüft denselben Term bei 2 mit Rest und bei 1 ohne Rest. Acht Ascent-Ansichten, strict bestanden.",
     "m10d03": "src/m10d03/tour.js · Die Teilrechnung akzeptiert äquivalente Terme, die Produktaufgabe verlangt Linearfaktoren. Die beiden verschiedenen Nullstellen werden getrennt von ihren Vielfachheiten erfasst. Acht Ascent-Ansichten, strict bestanden.",
-    "m10d04": "src/m10d04/main.js · Der Nahblick bewahrt auch bei kleinsten positiven und negativen Werten das Vorzeichen. Die Gesamtansicht skaliert x durch R und y durch R hoch Grad. Tests prüfen beide Enden. Acht Ascent-Ansichten, strict bestanden."
+    "m10d04": "src/m10d04/main.js · Der Nahblick bewahrt auch bei kleinsten positiven und negativen Werten das Vorzeichen. Die Gesamtansicht skaliert x durch R und y durch R hoch Grad. Tests prüfen beide Enden. Acht Ascent-Ansichten, strict bestanden.",
+    "m10d05": "src/m10d05/tour.js · Beide positiven Hilfslösungen führen zu vier Marken auf der x-Achse. Der neue Fall prüft zusätzlich null und negative Werte von z. Touch und Tastatur getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
