@@ -1,0 +1,32 @@
+{
+  "name": "m13j05",
+  "title": {
+    "de": "Die schnelle Tangente"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Newton's Method"
+  ],
+  "tags": [
+    "msc2020-97n40"
+  ],
+  "minutes": 3.9833333333333334,
+  "summary": {
+    "de": "Die Mitte und die Tangente starten am selben Punkt. Entdecke im Newton-Schritt das alte Heron-Verfahren und prüfe, wann die Tangente versagt."
+  },
+  "description": {
+    "de": "Beide Wege zur Wurzel aus zwei laufen im gleichen Maßstab. Exakte Brüche sichern die ersten elf Nachkommastellen nach drei Newton-Schritten. Eine Fehlergleichung erklärt das Tempo, eine waagerechte Tangente die Grenze der Methode."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
