@@ -1,0 +1,32 @@
+{
+  "name": "m08d03",
+  "title": {
+    "de": "Kreuzen, mitlaufen, zusammenfallen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "Ein Treffpunkt, keiner oder eine ganze Gerade? Untersuche drei Gleichungspaare und prüfe jede Vorhersage im Bild."
+  },
+  "description": {
+    "de": "Steigung und Anfangswert entscheiden über die Lage der Geraden. Begründe zu jeder zweiten Gleichung die Zahl gemeinsamer Punkte. Nach deiner Entscheidung ergänzen gestrichelte Spuren das Bild. Schau beim letzten Paar genau auf den Faktor vor y."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
