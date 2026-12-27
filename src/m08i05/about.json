@@ -1,0 +1,32 @@
+{
+  "name": "m08i05",
+  "title": {
+    "de": "Einmal jede Farbe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Baue den Baum für zwei Griffe ohne Zurücklegen. Welche Äste ändern sich nach dem ersten Zug und welche Wege liefern genau eine Kugel jeder Farbe?"
+  },
+  "description": {
+    "de": "Aus vier roten und drei gelben Kugeln wählst du zweimal blind. Zeichne die sechs Äste mit ihren Wahrscheinlichkeiten, rechne die beiden gemischten Pfade aus und begründe, warum du sie addieren darfst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

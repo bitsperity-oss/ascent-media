@@ -195,7 +195,8 @@
     "m08i01": "src/m08i01/tour.js · Zwei echte Zufallsversuche, Rückgabe, Protokoll nach Rückkehr und die verschiedenen Möglichkeiten für WW geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08i02": "src/m08i02/main.js · Astbrüche, drei Wege ohne Zurücklegen, sicherer Anschluss nach Weiß und Multiplikation der Anteile geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08i03": "src/m08i03/tour.js · Nenner 6 nach Rot, Fall mit Zurücklegen, Unterschied zwischen 3/6 und 2/7 samt ungekürzter Eingabe geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08i04": "src/m08i04/main.js · HH und DD, Rückgabe, Raster mit 16 Paaren, Summe 10/16, Kürzen und Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08i04": "src/m08i04/main.js · HH und DD, Rückgabe, Raster mit 16 Paaren, Summe 10/16, Kürzen und Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08i05": "src/m08i05/tour.js · Sechs selbst gezeichnete Äste, fehlende und fehlerhafte Fortsetzungen, Korrektur eines Nenners, beide Mischpfade und ihre Summe geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
