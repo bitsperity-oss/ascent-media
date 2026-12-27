@@ -1,0 +1,33 @@
+{
+  "name": "m11f06",
+  "title": {
+    "de": "Eine Luftlinie"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Zwei Orte, eine Luftlinie. Was ändert sich, wenn du beide Orte um denselben Schritt versetzt?"
+  },
+  "description": {
+    "de": "Berechne eine Verschiebung und ihren Betrag. Prüfe danach mit einem anderen Flug, was eine gemeinsame Verschiebung und die Umkehr der Richtung bewirken."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
