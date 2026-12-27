@@ -1,0 +1,32 @@
+{
+  "name": "m09c01",
+  "title": {
+    "de": "Vom Grat bis zum Pollen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Scale Factors"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 1.0833333333333333,
+  "summary": {
+    "de": "Acht Schnitte führen von einer Bergwand bis zu einem einzigen Pollenkorn auf einer Blattrippe. Der Balken im Bild bleibt gleich lang."
+  },
+  "description": {
+    "de": "Die Bildbreite in dieser Modellreise sinkt mit jedem Schnitt auf ein Zehntel. Verfolge den Weg von zwanzig Kilometern bis zu zweihundert Mikrometern und entdecke die Größenordnung eines Pollenkorns."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

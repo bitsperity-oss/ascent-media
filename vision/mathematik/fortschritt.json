@@ -242,7 +242,8 @@
     "m09b05": "src/m09b05/main.js · Grad und Prozent, am beweglichen Strahl eingegrenzter Winkel, DEG und RAD sowie Vorwärtsprobe an der Rampe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09b06": "src/m09b06/tour.js · Steg mit Markierung aller drei Seiten, Fehlvorstellung 3/4 und Korrektur durch Pythagoras sowie beide Quotienten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09b07": "src/m09b07/tour.js · Zahlen und Winkelausdrücke im Gradmodus, rückgerechnete 11,99° und 18,003 m auf gerundeten Katheten sowie Definitionsfehler geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-9B": "tools/math/playlist-tour.js 9B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Richtungswechsel bis zur Winkelprobe, drei Identitäten und Brücke zur Tangentensteigung auf dem Blatt geprüft."
+    "review-9B": "tools/math/playlist-tour.js 9B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Richtungswechsel bis zur Winkelprobe, drei Identitäten und Brücke zur Tangentensteigung auf dem Blatt geprüft.",
+    "m09c01": "src/m09c01/main.js · Neun Maßstäbe bis 200 µm Bildbreite, Pollendurchmesser 73 µm, Fünftelbalken, Tastensprünge und metrische Einheiten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
