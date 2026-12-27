@@ -49,7 +49,8 @@
     "m07c02": "src/m07c02/main.js · 183 s. Kamera bei der Null, Abstand zur Null, Wechsel der Richtung und gleich bleibende Änderung +2. Alle Schnitte geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07c03": "src/m07c03/tour.js · Gleich lange Pfeile verworfen. +5/−3 und −1/+3 akzeptiert. Weglänge 8 statt Änderung 2 zurückgemeldet. Acht Ascent-Ansichten, strict bestanden.",
     "m07c04": "src/m07c04/tour.js · 243 s, Zahlentafel, Multiplikation mit null, Widerspruch bei −12, allgemeiner Beweis und vier Vorzeichenfälle. Alle Schnitte und Pause zwischen den Zeilen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07c05": "src/m07c05/tour.js · −10/15 und −9/15, Richtungsumkehr, falsches Produktvorzeichen und rückwärts gerechneter Quotient mit −4 geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07c05": "src/m07c05/tour.js · −10/15 und −9/15, Richtungsumkehr, falsches Produktvorzeichen und rückwärts gerechneter Quotient mit −4 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07c06": "src/m07c06/tour.js · Richtiger Unterschied ohne Marke bleibt offen. −2 zurückgewiesen, Endstand −0,5 und Rechnung −0,5−(−2,5) angenommen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

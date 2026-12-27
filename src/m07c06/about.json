@@ -1,0 +1,32 @@
+{
+  "name": "m07c06",
+  "title": {
+    "de": "Höher als gestern"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Die neue Wasserlinie liegt noch unter null. Ist der Pegel trotzdem gestiegen?"
+  },
+  "description": {
+    "de": "Markiere den Endstand am Pegel und trage die gerichtete Änderung in Zentimetern ein. Beachte den Unterschied zwischen der Höhe eines Messpunkts und dem Weg vom ersten zum zweiten Strich."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
