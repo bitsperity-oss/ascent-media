@@ -1,0 +1,32 @@
+{
+  "name": "m13l06",
+  "title": {
+    "de": "Was im Becken bleibt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.65,
+  "summary": {
+    "de": "Die Endrechnung scheint zu passen. Verfolge sechs Minuten lang, was in den Speicher passt und welche Menge ihn auf welchem Weg verlässt."
+  },
+  "description": {
+    "de": "Nutze vorzeichenbehaftete Flächen und die Randbedingung in einem Kurztest. Überprüfe anschließend in einem neuen Fall, ob eine Außenbilanz von null auch einen unveränderten Inhalt bedeutet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

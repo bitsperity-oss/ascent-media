@@ -730,7 +730,8 @@
     "m13l02": "src/m13l02/main.js · Zweiter Startwert, vorzeichenbehaftete Flächen, Trapez bei Minute drei, gleiche Steigung beim Entnehmen und Gedächtnis des Überlaufs geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13l03": "src/m13l03/tour.js · Quader, Schicht, Kehrwert, Teilung der ganzen Skala und eigene Marke mit Touch oder Tastatur sowie 40 ml durch Rundung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13l04": "src/m13l04/tour.js · Vorrat in Scheitelform, beide Wurzeln inklusive √8/2, Ratenvorzeichen und Trennung der zweiten Lösung vom wirklichen Bestand geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13l05": "src/m13l05/tour.js · Spitzen beider Fälle, erwarteter Höchststand, gleiches Risiko bei veränderten Verlustmengen und reine Berührung bei 13 l geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13l05": "src/m13l05/tour.js · Spitzen beider Fälle, erwarteter Höchststand, gleiches Risiko bei veränderten Verlustmengen und reine Berührung bei 13 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13l06": "src/m13l06/tour.js · Flächen und Überlauf im Ursprungsfall, Erklärung zur falschen Endbilanz und unabhängige Probe mit Nettoänderung null in beiden Hilfepfaden geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
