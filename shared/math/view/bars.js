@@ -1,4 +1,4 @@
-import { label,line,box } from "./draw.js";
+import { label,line,box,dot } from "./draw.js";
 import { decimal } from "./plot.js";
 import { clamp } from "../core/numbers.js";
 
@@ -38,8 +38,11 @@ export function column(ctx,p,s,i,value,{name,text,ink=p.other,fill=ink,weight=.5
   if(name!=null)label(ctx,name,x,s.baseline+offset,{color:p.ink,size,max:s.slot-3});
   if(text!=null)label(ctx,text,x,y-(handle?31:20),{color:ink,size,max:s.slot-2});
   if(handle){
-    box(ctx,x-w*.58,y-12,w*1.16,24,ink,9,p.paper);
-    line(ctx,[[x-w*.25,y],[x+w*.25,y]],p.paper,3);
+    const right=x+w/2;
+    const r=Math.min(19,(s.slot-w)*.17);
+    line(ctx,[[right,y],[right+r*1.5,y]],ink,2.4);
+    dot(ctx,right+r*1.5,y,r,ink,p.paper,2);
+    line(ctx,[[right+r*.93,y],[right+r*2.07,y]],p.paper,3);
   }
   return [x,y];
 }

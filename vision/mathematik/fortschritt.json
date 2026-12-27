@@ -100,7 +100,8 @@
     "m07j01": "src/m07j01/tour.js · Reproduzierbares Modell mit 119 Volumeneinheiten insgesamt. Ortswechsel per Zeiger und Tastatur, Pause, statische Endmessung und Rücksetzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07j02": "src/m07j02/main.js · 24 räumliche Punkte, 6 ausgeloste Messergebnisse, 5 mm Schätzung gegenüber 4,67 mm. Höhen und Volumen getrennt getestet. 12 abhängige Werke erneut geprüft, Startansichten pixelgleich. Acht Ascent-Ansichten, strict bestanden.",
     "m07j03": "src/m07j03/tour.js · 60 % gegen 50 % und zehn Prozentpunkte. Zwei verschiedene Reglerlösungen sowie freie Produkteingabe kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
-    "m07j04": "src/m07j04/main.js · Gleiche Messwerte bleiben unterscheidbar. Mittelwert 3 auf 8, Median 2, Spannweite 5 auf 30. Gerader Umfang mit mittlerem Paar geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07j04": "src/m07j04/main.js · Gleiche Messwerte bleiben unterscheidbar. Mittelwert 3 auf 8, Median 2, Spannweite 5 auf 30. Gerader Umfang mit mittlerem Paar geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07j05": "src/m07j05/tour.js · Höhen vertauscht und korrigiert, Verhältnis 2 gegen 50/48, 4,2 % Zuwachs. Abhängige Säulengrafiken erneut geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

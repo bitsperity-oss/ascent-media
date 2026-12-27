@@ -1,0 +1,32 @@
+{
+  "name": "m07j05",
+  "title": {
+    "de": "Was die Achse verschweigt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Data Visualization"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 4.833333333333333,
+  "summary": {
+    "de": "Ziehe die Säulen auf 48 und 50 Millimeter. Warum wirkt dieselbe Messung einmal beinahe gleich und einmal doppelt so groß?"
+  },
+  "description": {
+    "de": "Zeichne zwei Säulendiagramme mit unterschiedlichen Achsenanfängen. Vergleiche die sichtbaren Längen mit dem Verhältnis der Messwerte und wähle eine passende Bildunterschrift für die Schülerzeitung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
