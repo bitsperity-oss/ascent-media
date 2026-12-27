@@ -1,0 +1,32 @@
+{
+  "name": "m13l01",
+  "title": {
+    "de": "Die Reise eines Tropfens"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.7333333333333334,
+  "summary": {
+    "de": "Im Tropfen steht das Gewächshaus aus Klasse 7 auf dem Kopf. Folge dem Wasser bis in ein Glasbecken und entdecke, wo ein Teil des Vorrats bleibt."
+  },
+  "description": {
+    "de": "Du kennst die Verbindung zwischen Durchfluss und Vorrat. Auf einer Reise vom Dach bis zum Überlauf verwandelt sich die Messlatte in eine Zeitkurve. Rechne im Kopf mit, wenn sich die Flussrichtung umkehrt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
