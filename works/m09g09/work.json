@@ -1,0 +1,33 @@
+{
+  "name": "m09g09",
+  "title": {
+    "de": "Ein Dach auf vier Wänden"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Ein Hausmodell besteht aus einem quadratischen Prisma und einer Pyramide. Welche Flächen verschwinden beim Zusammenbau?"
+  },
+  "description": {
+    "de": "Berechne die Maße von Wänden und Dach und setze das Gebäude zusammen. Unterscheide die Höhe des Dachs von der Dreieckshöhe. Am Ende steht zweimal die Zahl 192 für verschiedene Größen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
