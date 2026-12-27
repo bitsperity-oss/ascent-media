@@ -1,0 +1,33 @@
+{
+  "name": "m11l05",
+  "title": {
+    "de": "Zwei verschiedene Höchstwerte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Optimization"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Beurteile die höchsten Wasserstände und Nettozuflüsse in zwei Zeitfenstern. Liegen beide Rekorde immer auseinander?"
+  },
+  "description": {
+    "de": "Ein kurzer Test zur Optimierung im Intervall. Setze Randwerte und stationäre Stellen in Beziehung. Nach deiner ersten Antwort zeichnet sich der Verlauf ab. Im zweiten Becken ändert die Parabel ihre Öffnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
