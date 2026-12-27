@@ -52,7 +52,7 @@ async function tour(id,{size,lang,calm}){
     let cues;
     if(movie){
       await frame.locator('.film-nav button[aria-label="Pause"]').click();
-      cues=await frame.locator(".script time").allInnerTexts();
+      cues=await frame.locator(".script time").allTextContents();
       assert.ok(cues.length>1);
       const target=Number(await frame.locator("main").getAttribute("data-cover"))||Math.min(work.seconds/3,10);
       await jump(target);
@@ -77,7 +77,12 @@ async function tour(id,{size,lang,calm}){
         }
       }
       await jump(work.seconds);
-    } else await frame.locator("footer .continue").last().click();
+    } else {
+      for (let tries=0; tries<24 && await frame.locator("footer .skip:visible").count(); tries++){
+        await frame.locator("footer .skip:visible").click();
+      }
+      await frame.locator("footer .continue:visible").last().click();
+    }
     await page.locator('body[data-finished="'+id+'"]').waitFor({state:"attached"});
   } catch(e) {
     await snap("error").catch(()=>{});

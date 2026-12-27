@@ -1,0 +1,32 @@
+{
+  "name": "m07f02",
+  "title": {
+    "de": "Der Stein in der Mitte"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.683333333333333,
+  "summary": {
+    "de": "Ein einziger Stein wandert durch das Bild. Aus drei ungleichen Reihen entsteht eine Rechnung für jede ganze Zahl."
+  },
+  "description": {
+    "de": "Warum lässt sich die Summe dreier aufeinanderfolgender ganzer Zahlen immer durch drei teilen? Verfolge die Abweichungen zur Mitte erst am Holzbrett und dann auf der Zahlengeraden. Alle Erklärungen kannst du anhalten und im Transkript nachlesen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
