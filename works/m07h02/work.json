@@ -1,0 +1,33 @@
+{
+  "name": "m07h02",
+  "title": {
+    "de": "Wechselnde Blickrichtungen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.433333333333333,
+  "summary": {
+    "de": "Ein heller Strahl über zwei Stegen. Aus einem einzigen Winkel lassen sich sieben weitere bestimmen."
+  },
+  "description": {
+    "de": "Zuerst betrachten wir nur eine Kreuzung. Dann verschieben wir den markierten Winkel entlang des Strahls. Ein schräg gedrehter Steg zeigt, welche Aussagen die Parallelität wirklich brauchen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
