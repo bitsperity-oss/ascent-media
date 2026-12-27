@@ -1,0 +1,32 @@
+{
+  "name": "m10f07",
+  "title": {
+    "de": "Zwei Teiche, derselbe erste Tag"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 7.333333333333333,
+  "summary": {
+    "de": "Zwei Modelle treffen die erste Messung genau. Führe beide im Tabellenblatt fort und finde die erste Messung, die sie unterscheiden könnte."
+  },
+  "description": {
+    "de": "Zwei gleich große Modellteiche starten mit je 20 m² Grün. Ein Modell ersetzt zehn Prozent der Lücke. Im anderen wächst der Bestand abhängig vom freien Anteil. Schreibe zwei kopierbare Formeln, vergleiche die Vorhersagen und prüfe den Grenzfall eines leeren Teichs."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

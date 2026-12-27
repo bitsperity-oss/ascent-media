@@ -1,0 +1,8 @@
+.copy.parallel-sheet{min-width:0}
+.parallel-sheet table{table-layout:fixed}
+.parallel-sheet thead th:first-child{width:11%}
+.parallel-sheet thead th:nth-child(2){width:23%}
+.parallel-sheet th,.parallel-sheet td{overflow-wrap:anywhere}
+.parallel-sheet td{font-variant-numeric:tabular-nums}
+.parallel-sheet td button,.parallel-sheet td button[aria-pressed=true]{padding:4px;justify-content:center;gap:4px}
+.parallel-sheet label,.parallel-sheet input{min-width:0}

@@ -382,7 +382,9 @@
     "m10f03": "src/m10f03/tour.js · Freie Punkte auf beiden Geraden einschließlich Dritteln geprüft. Die Treppe verbindet 4, 8, 11 und 13,25. Viertelliter per Touch, Klick und Texteingabe sowie Fixpunkt (20 | 20) getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m10f04": "src/m10f04/tour.js · Drei Tabellenzeilen und ihre Folgepunkte geprüft. Der allgemeine Term 2d und die Abweichung nach zehn Schritten werden getrennt von der Lage des Fixpunkts verlangt. Acht Ascent-Ansichten, strict bestanden.",
     "m10f05": "src/m10f05/main.js · Beide Prozentangaben ergänzen sich bildgenau. Anteilrechteck, quadratische Ergänzung und Zuwachsparabel gegenüber zwölf realisierten Modellschritten geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m10f06": "src/m10f06/tour.js · Vier exakte Stände und Halbierung der Lücke geprüft. Eigener Folgefall wechselt die Seite und verlangt eine neue Stabilitätsentscheidung ohne übernommene Hilfe. Acht Ascent-Ansichten, strict bestanden."
+    "m10f06": "src/m10f06/tour.js · Vier exakte Stände und Halbierung der Lücke geprüft. Eigener Folgefall wechselt die Seite und verlangt eine neue Stabilitätsentscheidung ohne übernommene Hilfe. Acht Ascent-Ansichten, strict bestanden.",
+    "m10f07": "src/m10f07/tour.js · Tabellenformeln und Zellbezüge, Übernahme ohne Rundungsfehler, verworfene Markierung nach Bearbeitung, Unterscheidung ab Tag zwei sowie beide Fixpunkte geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-10F": "tools/math/playlist-tour.js 10F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Pondmodell, Glas, Treppendiagramm, Instabilität, Zuwachsmaximum und Gegenprobe verknüpft. Eigenes Blatt zu Lücke, Abstoßung und größtem Zuwachs."
   },
   "resume": null
 }

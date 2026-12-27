@@ -1,6 +1,14 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10F":[
+    ["Ein Hochbeet speichert höchstens 40 l. Ein Modell ersetzt bei jedem Regen ein Viertel der fehlenden Menge. Anfänglich enthält das Beet 8 l. Berechne die ersten zwei neuen Stände und gib eine Formel für den Stand nach n Schauern an.",
+     "Der Lücke von 32 l bleiben nach jedem Schauer drei Viertel. Die ersten Lücken sind 24 und 18 l, die neuen Stände 16 und 22 l. Allgemein Bₙ = 40 − 32 · (3/4)ⁿ in Litern.",["10A","9I"]],
+    ["Die Regel T(x) = 18 − 2x hat einen Fixpunkt. Berechne ihn. Beginne dann eine Zehntel darüber. Untersuche den Abstand nach drei Schritten. Beschreibt die Regel langfristig einen nichtnegativen Vorrat?",
+     "T(x) = x ergibt x = 6. Für x = 6 + d gilt T(x) = 6 − 2d. Die Abweichung wechselt das Vorzeichen und verdoppelt sich im Betrag. Nach drei Schritten ist der Wert 5,2, der Abstand 0,8. Nach sieben Schritten ergibt sich 6 − 12,8 = −6,8. Das widerspricht einem nichtnegativen Vorrat.",["8D","9I"]],
+    ["Ein Teich misst 80 m². Ein Modell sagt pro Tag 0,4 B(1 − B/80) Quadratmeter zusätzlich voraus, wenn B die bisher bedeckte Fläche in Quadratmetern ist. Vergleiche B = 20, 40 und 60. Wo liegt das Maximum?",
+     "Die Zuwächse sind 6, 8 und 6 m². In Scheitelform ist der Zuwachs 8 − 0,005(B − 40)². Daher ist das Maximum 8 m² bei 40 m² vorheriger Bedeckung. Das Modell muss den Wert 40 m² bei einem gegebenen Start nie genau erreichen.",["9D","10A"]]
+  ],
   "10K":[
     ["Im Teichbecken steigt der Bestand zwischen Minute 2 und 5 von 24 auf 42 Liter. In Minute 7 sind es nur noch 34 Liter. Bestimme die mittleren Änderungsraten über beide Abschnitte und über den gesamten Zeitraum. Geht das mit dem einfachen Mittel der ersten beiden Raten?",
      "Zunächst (42 − 24)/3 = 6 l/min, dann (34 − 42)/2 = −4 l/min. Insgesamt (34 − 24)/5 = 2 l/min. Das einfache Mittel wäre 1 l/min. Die Abschnitte sind unterschiedlich lang. Gewichte mit 3 und 2 Minuten und dividiere durch 5.",["8C","8L"]],
