@@ -1,0 +1,32 @@
+{
+  "name": "m08a02",
+  "title": {
+    "de": "Eine Reihe kommt dazu"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Im Beet stehen eine, drei und fünf Pflanzen. Finde heraus, wie viele in Reihe 100 stehen, ohne vorher jede Reihe einzeln zu zählen."
+  },
+  "description": {
+    "de": "Vom wachsenden Rand zur Formel für die n-te Reihe. Das Umlegen der Töpfe macht den Unterschied zwischen einer rekursiven Regel und einer direkten Berechnung sichtbar. Auch der Startpunkt der Nummerierung zählt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

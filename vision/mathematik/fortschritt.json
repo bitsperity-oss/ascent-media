@@ -122,7 +122,8 @@
     "m07l07": "src/m07l07/main.js · Zwei gleich große Füllschritte auf zwei Teilstriche genau. Nach der Entnahme bleibt die Kerbe, daneben eine neue Gefäßform. Acht Ascent-Ansichten, strict bestanden.",
     "review-7L": "tools/math/playlist-tour.js 7L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Auffangfläche, Regenmaß, prozentualer Verlust, Anfangsvorrat, Messfehler und Entscheidungsgrenze. Maßversuch mit 120 ml und spätere Aufgabe zum Wasseräquivalent.",
     "jahr-7": "tools/math/year-tour.js 7 · 90 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Drei aufeinanderfolgende ganze Zahlen durch Umlegen und algebraisch erklärt. Zwei Bezugsgrößen und die Messentscheidung am Regenfass.",
-    "m08a01": "src/m08a01/tour.js · Neun Punkte fünfmal, Zeichnen nach Löschen per Touch, Tastatur und Ziehen. Schritt, Abstand und Farbfolge variiert. Rekursive und direkte Positionen für 120 Glieder verglichen. Acht Ascent-Ansichten, strict bestanden."
+    "m08a01": "src/m08a01/tour.js · Neun Punkte fünfmal, Zeichnen nach Löschen per Touch, Tastatur und Ziehen. Schritt, Abstand und Farbfolge variiert. Rekursive und direkte Positionen für 120 Glieder verglichen. Acht Ascent-Ansichten, strict bestanden.",
+    "m08a02": "src/m08a02/main.js · Reihe 5 zu Startpflanze und vier Paaren umgelegt. Index, rekursiver Schritt, 2n−1 und Reihe 100 geprüft. Jahreswechsel 7L → 8A im Jahrestest auf Telefon und Desktop bestanden. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
