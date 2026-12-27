@@ -584,7 +584,8 @@
     "m12g01": "src/m12g01/main.js · Senkrechte Projektion aus derselben Astgeometrie, Kamerafahrt und Translation ins 3-4-5-Dreieck geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12g02": "src/m12g02/main.js · Spitze, rechte und stumpfe Winkel, negative Projektion, Nullvektor und Koordinatenbeweis geprüft. Beschriftung von der Lotlinie getrennt. Acht Ascent-Ansichten, strict bestanden.",
     "m12g03": "src/m12g03/tour.js · Falscher Blickwinkel, räumliche Drehung nach korrekter Prognose, orthogonale Ansicht und exakter Kosinus mit beiden Winkelrichtungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12g04": "src/m12g04/main.js · Beide Orientierungen, sechs zusätzliche Filmzeiten, Lotproben, Längenidentität und paralleler Sonderfall geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12g04": "src/m12g04/main.js · Beide Orientierungen, sechs zusätzliche Filmzeiten, Lotproben, Längenidentität und paralleler Sonderfall geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12g05": "src/m12g05/tour.js · Je drei räumliche Punkte mit Maus und Touch gesetzt, Gegenvektor diagnostiziert und beide Lotproben geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

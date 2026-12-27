@@ -1,0 +1,33 @@
+{
+  "name": "m12g05",
+  "title": {
+    "de": "Ein Segel über dem Steg"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Cross Product"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.15,
+  "summary": {
+    "de": "Spanne ein Sonnensegel zwischen zwei Pfeilen auf. Setze den Flächenvektor und prüfe an beiden Kanten, ob er wirklich senkrecht steht."
+  },
+  "description": {
+    "de": "Markiere Spitzen mit der Höhe und dem räumlichen Raster oder gib die Koordinaten direkt ein. Rechne das Kreuzprodukt in der festgelegten Reihenfolge aus. Entscheide, ob zwei gelungene Lotproben allein den gesuchten Pfeil festlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
