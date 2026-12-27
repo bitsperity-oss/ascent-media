@@ -93,7 +93,7 @@ sequence([
  ]},
  {paper:"tide",paint:multiply,lines:[
    [94,"Für den Weg Rot und noch einmal Rot nehmen wir zuerst zwei Drittel aller Fälle."],
-   [101,"Davon bleibt beim zweiten Mal die Hälfte übrig. Sieh, wie nur der erste farbige Abschnitt weiter aufgeteilt wird."],
+   [101,"Teile nur den ersten roten Abschnitt. Beim zweiten Griff bleibt die Hälfte."],
    [106,"Eine Hälfte von zwei Dritteln ist ein Drittel. Das Wort „von“ bedeutet hier Multiplikation."],
    [112,"Das ist die erste Pfadregel. Multipliziere entlang des Weges die Wahrscheinlichkeiten seiner Äste."],
    [119,"Rot und dann Weiß hat dieselbe Rechnung. Einer der zwei verbleibenden Steine ist weiß."],
