@@ -1,0 +1,32 @@
+{
+  "name": "m07d06",
+  "title": {
+    "de": "Quotient oder Produkt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Zwei Tabellen beginnen mit 2, 4 und 8. Welche wächst mit, welche läuft rückwärts?"
+  },
+  "description": {
+    "de": "Menge und Füllzeit stehen untereinander. Prüfe an den eigenen Zahlen, wann ein Quotient und wann ein Produkt gleich bleibt. Die letzte Aufgabe vertauscht die Fragestellung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
