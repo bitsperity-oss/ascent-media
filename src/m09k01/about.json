@@ -1,0 +1,33 @@
+{
+  "name": "m09k01",
+  "title": {
+    "de": "Die beiden Lichter vom See"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 0.9166666666666666,
+  "summary": {
+    "de": "Zwei Uferlichter, ein Boot, eine neue Sehne. Warum bleibt der Winkel auf der Fahrt gleich und springt beim Wechsel des Bogens?"
+  },
+  "description": {
+    "de": "Das Boot vom Thaleskreis kehrt zurück. Die beiden Lichter stehen diesmal nicht gegenüber. Der Winkel zwischen den Sichtlinien bleibt auf jedem offenen Kreisbogen konstant, am Licht selbst fehlen zwei verschiedene Blickrichtungen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -314,7 +314,8 @@
     "m09j05": "src/m09j05/tour.js · Auswahl aller drei Schnitt- und vierzehn Vereinigungsblätter geprüft. Flächen der Kreise und der Linse numerisch getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m09j06": "src/m09j06/tour.js · Sechs Personen, Spiegelpaare, 15 Teams und neue Probe mit getrennten Aufgaben verifiziert. Acht Ascent-Ansichten, strict bestanden.",
     "m09j07": "src/m09j07/tour.js · Eigene Gruppe, zurückgesetzte Rolle beim Teamwechsel, zwei Zählwege zu 105 und zweite Aufgabe mit 210 Besetzungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-9J": "tools/math/playlist-tour.js 9J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Kieselspiel zur Fakultät und Kombination. Zwei eigene Kontrollaufgaben und Ausblick auf Bernoulli mit Lösungen."
+    "review-9J": "tools/math/playlist-tour.js 9J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Kieselspiel zur Fakultät und Kombination. Zwei eigene Kontrollaufgaben und Ausblick auf Bernoulli mit Lösungen.",
+    "m09k01": "src/m09k01/main.js · Vom Durchmesser zur festen Sehne. Fehlende Richtung am Anleger und Bogenwechsel von 50° auf 130° geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
