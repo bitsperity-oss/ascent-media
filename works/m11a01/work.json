@@ -1,0 +1,33 @@
+{
+  "name": "m11a01",
+  "title": {
+    "de": "Inseln im Nebel"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Zwei Lichter im Nebel. Setze weitere Inseln mit immer kleineren Abständen und zoome zwischen die letzten beiden Lichter."
+  },
+  "description": {
+    "de": "Wähle für jeden Schritt einen Bruchteil des bisherigen Abstands. Die Lichter stehen für Punkte auf einer Geraden. Beobachte, wie der Maßstab darüber entscheidet, ob du zwei verschiedene Punkte noch unterscheiden kannst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
