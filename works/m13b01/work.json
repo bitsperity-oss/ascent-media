@@ -1,0 +1,33 @@
+{
+  "name": "m13b01",
+  "title": {
+    "de": "An der Drechselbank"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Integral Calculus",
+    "Volumes of Revolution"
+  ],
+  "tags": [
+    "msc2020-97i50"
+  ],
+  "minutes": 2.45,
+  "summary": {
+    "de": "Forme in einer virtuellen Drechselbank die Innenwand einer Holzschale. Lass sie rotieren und prüfe mit einer beweglichen Lichtscheibe den Querschnitt."
+  },
+  "description": {
+    "de": "Ein Schnitt legt das Innere der vier Zentimeter tiefen Schale frei. Öffnung und Wölbung lassen sich unabhängig ändern. Die Lichtscheibe, ihre Ansicht von oben und die berechnete Füllmenge folgen derselben Kontur."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

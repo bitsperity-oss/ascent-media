@@ -1,3 +1,5 @@
+/* A longer reading must not pull the canvas up to keep the footer in view. */
+:root{overflow-anchor:none}
 .instrument canvas{touch-action:none;cursor:crosshair;outline-offset:4px}
 .instrument .keys{grid-column:1/-1;color:var(--quiet);margin:0;font:400 16px/1.48 var(--sans)}
 .instrument .content{row-gap:12px}

@@ -63,17 +63,29 @@ export function instrument({lead,initial,advance,draw,commands,touch,keys,descri
     return [width/2+(e.clientX-r.left-r.width/2)/scale,height/2+(e.clientY-r.top-r.height/2)/scale];
   }
   canvas.addEventListener("pointerdown",e=>{
-    if(held!=null||e.button!==0||!touch(state,point(e),true))return;
+    if(held!=null||!e.isPrimary||e.button!==0||!touch(state,point(e),true))return;
     held=e.pointerId;
     canvas.setPointerCapture(held);
+    // At the end of a scrolled page a shorter reading would otherwise
+    // shift the instrument relative to the finger during a stroke.
+    for(const node of [info,menu])node.style.minHeight=node.getBoundingClientRect().height+"px";
     sync();
   });
-  canvas.addEventListener("pointermove",e=>{
+  function move(e){
     if(held===e.pointerId&&touch(state,point(e),false))sync();
+  }
+  function release(e){
+    if(held!==e.pointerId)return;
+    for(const node of [info,menu])node.style.minHeight="";
+    held=undefined;sync();
+  }
+  canvas.addEventListener("pointermove",move);
+  canvas.addEventListener("pointerup",e=>{
+    // A quick stroke may arrive without a final move event.
+    move(e);release(e);
   });
-  canvas.addEventListener("lostpointercapture",e=>{
-    if(held===e.pointerId){held=undefined;sync();}
-  });
+  canvas.addEventListener("pointercancel",release);
+  canvas.addEventListener("lostpointercapture",release);
   canvas.addEventListener("keydown",e=>{
     if(keys(state,e.key)){
       e.preventDefault();sync();
