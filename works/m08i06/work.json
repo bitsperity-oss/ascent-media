@@ -1,0 +1,32 @@
+{
+  "name": "m08i06",
+  "title": {
+    "de": "Zwei dunkle Kiesel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 1.5,
+  "summary": {
+    "de": "Zwei dunkle Kiesel aus fünf, ohne Zurücklegen. Welche Chance bleibt nach dem ersten dunklen Fund, und wie wahrscheinlich ist das ganze Paar?"
+  },
+  "description": {
+    "de": "Rechne vom Beutel bis zum zweiten Griff. Im Raster der einzeln markierten Kiesel kannst du prüfen, welche Paare ohne Zurücklegen überhaupt noch vorkommen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
