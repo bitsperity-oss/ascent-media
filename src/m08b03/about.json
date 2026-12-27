@@ -1,0 +1,32 @@
+{
+  "name": "m08b03",
+  "title": {
+    "de": "Der Rand wird schmaler"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Polynomial Identities"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Oben und rechts je zwei Meter weg. Markiere, was du dabei zweimal abziehen würdest, und rette die richtige Fläche mit einer Korrektur."
+  },
+  "description": {
+    "de": "Zwei breite Streifen teilen sich eine kleine Ecke. Markiere den gemeinsamen Teil, berechne den verbleibenden Steg und übertrage die Flächenbilanz auf die zweite binomische Formel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
