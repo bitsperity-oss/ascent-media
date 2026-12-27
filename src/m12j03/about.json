@@ -1,0 +1,32 @@
+{
+  "name": "m12j03",
+  "title": {
+    "de": "Wie stark schwankt der Anteil?"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Simuliere zweimal 500 Schalen. Ermittle die Streuung der beobachteten Anteile und überprüfe die Vorhersage für 25 und 100 Samen pro Schale."
+  },
+  "description": {
+    "de": "Plane die Wiederholungen und berechne aus zwei empirischen Mittelwerten die beschreibende Standardabweichung. Vergleiche beide mit den Modellwerten und begründe, welche Änderung die theoretische Streuung halbiert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

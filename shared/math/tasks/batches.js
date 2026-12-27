@@ -39,7 +39,8 @@ export function batches({controls=[],generate,actions,initial=1,limit=500,durati
       data=generate(state,count);start=performance.now();
       update(key,count);sync();
     }
-    update(key,count);sync();
+    if(record.values[key]===undefined)update(key,count);
+    sync();
     ui.calm.addEventListener("change",view.request);
     return {request:view.request,destroy(){
       ui.calm.removeEventListener("change",view.request);view.destroy();

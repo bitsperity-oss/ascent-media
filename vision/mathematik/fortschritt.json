@@ -610,7 +610,8 @@
     "m12i09": "src/m12i09/tour.js · Frei umparametrisierte Lotgerade, quadratischer Minimalitätsnachweis, G und H innerhalb der Stege sowie √2 und √5 als exakte Terme geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12I": "tools/math/playlist-tour.js 12I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spiegelung, Winkel und Lot aus drei Perspektiven, Hesse-Normalform und Beweis der Mittellinie mit Ortsvektoren.",
     "m12j01": "src/m12j01/tour.js · Neue Reihe bei Wechsel von n oder p, eins und zwölf weitere Schalen, beide Randwahrscheinlichkeiten, Seriengrenze und Rücksetzen geprüft. Tests für empirische Streuung und stabile Stapelränge. Acht Ascent-Ansichten, strict bestanden.",
-    "m12j02": "src/m12j02/main.js · Dieselben Schalen wiedererkannt, diskrete Werte, 25/100 neben 6/10, Nichtmonotonie der Annäherung, Skalierung der Varianz sowie beide Versuchsreihen zu 500 geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12j02": "src/m12j02/main.js · Dieselben Schalen wiedererkannt, diskrete Werte, 25/100 neben 6/10, Nichtmonotonie der Annäherung, Skalierung der Varianz sowie beide Versuchsreihen zu 500 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12j03": "src/m12j03/tour.js · Beide Stichprobenumfänge, Teiler 500, gerichtete Rundungen, Rechenfeld und Erhalt von Zähler und Beleg nach Rückkehr getestet. Auch Grüne Inseln erneut in acht Ansichten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
