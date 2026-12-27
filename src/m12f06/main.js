@@ -55,12 +55,12 @@ function balance({ctx,p,m}){
 }
 sequence([
   {paint:marks,paper:"tide",lines:[
-    [0,"Blick quer durch einen zwei Meter breiten Graben. Wir messen x vom linken Rand aus in Metern. Die Tiefe in Metern ist das Quadrat dieses Zahlenwerts."],
+    [0,"Der Graben ist zwei Meter breit. Miss x von links in Metern. Quadriere den Zahlenwert, dann hast du die Tiefe in Metern."],
     [8,"In der Mitte ist der Graben einen Meter tief, am rechten Rand vier. Würdest du als mittlere Tiefe einen oder zwei Meter angeben?"],
     [16,"Ein Meter ist die Tiefe bei halber Breite. Zwei Meter ist der Durchschnitt der beiden Randmessungen. Beides lässt die meisten Stellen außer Acht."]
   ]},
   {paint:({ctx,p,m})=>draw(ctx,p,m,{caption:"Gesucht    ·    gleiche Breite, gleiche Fläche"}),paper:"tide",lines:[
-    [25,"Stell dir stattdessen einen zweiten Graben mit geradem, waagerechtem Boden vor. Er soll genauso breit sein und dieselbe Querschnittsfläche haben."],
+    [25,"Denk dir einen zweiten Graben mit waagerechtem Boden. Breite und Querschnittsfläche sollen gleich bleiben."],
     [33,"Dann würde bei einem Meter Länge und unverändertem Profil in beide genau gleich viel Wasser passen. Die Tiefe des Rechtecks ist das gesuchte Mittel."]
   ]},
   {paint:section,paper:"meadow",lines:[
@@ -81,9 +81,9 @@ sequence([
     [103,"Wir erhalten vier Drittel Meter. Das liegt zwischen den beiden ersten Vorschlägen. Keiner der beiden traf den Mittelwert."]
   ]},
   {paint:flatten,paper:"tide",lines:[
-    [111,"Die gestrichelte Waagerechte zeigt die gesuchte Tiefe. Wir gleichen nun in einem Gedankenmodell an jeder Stelle denselben Anteil der Abweichung aus."],
+    [111,"Die gestrichelte Linie zeigt die gesuchte Tiefe. An jeder Stelle gleichen wir denselben Anteil der Abweichung aus."],
     [119,"Wo der Graben flach ist, wird er tiefer. Wo er besonders tief ist, wird er flacher. Die gewonnene Fläche und die verlorene gleichen sich aus."],
-    [127,"Sogar in jedem Zwischenbild bleibt die Fläche gleich. Denn die Summe aller vorzeichenbehafteten Abweichungen ist das Integral minus Breite mal Mittelwert, also null."]
+    [127,"Die Fläche bleibt in jedem Zwischenbild gleich. Das Integral der Abweichungen ist null, denn Breite mal Mittelwert ergibt die alte Fläche."]
   ]},
   {paint:balance,paper:"meadow",lines:[
     [136,"Im Diagramm siehst du die beiden gleich großen Ausgleichsflächen. Die Gerade liegt links über der Kurve und rechts darunter."],
@@ -96,7 +96,7 @@ sequence([
     group(ctx,{opacity:m.range(11,14)},()=>notation(ctx,p,["f(ξ) =",sub("f","m"),"    für ein ξ in [a, b]"],380,342,{size:31}));
   },paper:"linen",lines:[
     [160,"Allgemein für stetiges f und a kleiner b. Teile das orientierte Integral durch die Intervallbreite. So entsteht der Mittelwert."],
-    [168,"Jeder Funktionswert liegt zwischen Minimum und Maximum. Integrieren und Teilen durch die positive Breite zeigen dieselben Schranken für das Mittel."],
+    [168,"Minimum und Maximum begrenzen alle Werte. Integriere die Ungleichung und teile durch die positive Breite."],
     [175,"Nach dem Zwischenwertsatz nimmt die stetige Funktion diesen Wert mindestens einmal an. Die passende Stelle muss nicht die Mitte sein."]
   ]}
 ],{cover:13});
