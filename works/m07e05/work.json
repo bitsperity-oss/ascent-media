@@ -1,0 +1,32 @@
+{
+  "name": "m07e05",
+  "title": {
+    "de": "Samen und Zinsen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Financial Mathematics"
+  ],
+  "tags": [
+    "msc2020-97m30"
+  ],
+  "minutes": 5.5,
+  "summary": {
+    "de": "Vom Keimbeet zum Sparglas. Wer ist das Ganze, wie groß ist der Anteil und was kommt am Jahresende dazu?"
+  },
+  "description": {
+    "de": "Bestimme eine Keimquote, wähle für eine Reserve die passende Bezugszahl und trenne Zinsen vom Gesamtbetrag. Ein abschließender Fall vergleicht zwei Jahre einfacher Verzinsung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
