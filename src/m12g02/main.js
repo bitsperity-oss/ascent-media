@@ -68,36 +68,36 @@ sequence([
   {paint:foot,paper:"meadow",lines:[
     [0,"Lege beide Pfeile an denselben Anfang. Die blaue Richtung v sei von null verschieden. Ihre ganze Gerade ist unsere Messachse."],
     [8,"Fälle von der Spitze des roten Pfeils u das Lot auf diese Achse. Der Lotfuß zeigt, wie weit u in der Richtung von v vorankommt."],
-    [16,"Diese gerichtete Länge nennen wir s. Für einen spitzen Winkel ist sie positiv. Der Kosinus im rechtwinkligen Dreieck ist s geteilt durch die Länge von u."],
+    [16,"Die gerichtete Länge s ist bei spitzem Winkel positiv. Im rechtwinkligen Dreieck ist der Kosinus gleich s geteilt durch |u|."],
     [24,"Hier hat u die Länge drei. Bei sechzig Grad bleibt in der gewählten Richtung genau die Hälfte, also eineinhalb."],
     [32,"Bei neunzig Grad trifft das Lot den Anfang. Der Pfeil ist noch gleich lang. Sein Anteil in dieser Richtung ist null."],
     [40,"Drehe über den rechten Winkel hinaus. Der Lotfuß rutscht auf die rückwärtige Hälfte der Messachse."],
-    [48,"Bei hundertzwanzig Grad liegt er eineinhalb Einheiten hinter dem Anfang. Der Kosinus ist minus ein Halb. Die gerichtete Länge beträgt minus eineinhalb."]
+    [48,"Bei 120° liegt der Lotfuß 1,5 Einheiten hinter dem Anfang. Der Kosinus beträgt −0,5. Daher ist s gleich −1,5."]
   ]},
   {paint:rows([[0,"s = |u| cos α"],[7,"u · v = s |v|"],[14,"u · v = |u| |v| cos α"]]),paper:"linen",lines:[
-    [56,"Die gerichtete Länge ist also Länge von u mal Kosinus des Winkels. Für den Winkel brauchen wir zwei von null verschiedene Pfeile."],
-    [63,"Multipliziere diese Länge mit der Länge von v. Die entstehende Zahl heißt Skalarprodukt. Ein Skalar ist hier eine einzelne reelle Zahl."],
+    [56,"Also gilt s = |u| · cos α. Damit der Winkel definiert ist, müssen beide Pfeile eine positive Länge haben."],
+    [63,"Multipliziere s mit der Länge von v. Das Ergebnis heißt Skalarprodukt. Es ist eine reelle Zahl."],
     [70,"Der Ausdruck ist symmetrisch. Wenn wir u und v vertauschen, können sich die Projektionslängen ändern. Das Produkt bleibt gleich."]
   ]},
   {paint:twoTriangles,paper:"tide",lines:[
     [78,"Wie kommen wir von dieser Zeichnung zu einer Rechnung mit Koordinaten? Nenne die Höhe über der Messachse h."],
     [85,"Verbinde die beiden Spitzen. Von der Spitze von v zur Spitze von u zeigt der Differenzvektor u minus v."],
     [92,"Im zweiten Dreieck ist die waagerechte Strecke hier die Länge von v minus s."],
-    [99,"Bei negativem s verlängert sie sich. Läuft der Lotfuß über die Spitze von v hinaus, nehmen wir den Betrag der Differenz. Beim Quadrieren ist das Vorzeichen gleichgültig."]
+    [99,"Bei s < 0 wird sie länger. Liegt der Lotfuß jenseits der Spitze, nehmen wir den Betrag der Differenz. Im Quadrat entfällt das Vorzeichen."]
   ]},
   {paint:rows([[0,[u2,"=",sq("s"),"+",sq("h")],"erstes Dreieck"],
     [7,[d2,"=",sq(parens("|v| − s")),"+",sq("h")],"zweites Dreieck"],
     [14,[d2,"=",v2,"− 2s |v| +",sq("s"),"+",sq("h")]],
     [22,[d2,"=",v2,"+",u2,"− 2s |v|"]]],36),paper:"linen",lines:[
     [108,"Pythagoras im ersten Dreieck. Die Quadrate der gerichteten Länge und der Höhe ergeben das Quadrat der Länge von u."],
-    [115,"Pythagoras im zweiten Dreieck. Das Quadrat der Spitzenentfernung ist das Quadrat der waagerechten Differenz plus das Höhenquadrat."],
+    [115,"Im zweiten Dreieck ergibt Pythagoras den Spitzenabstand zum Quadrat. Addiere die Quadrate von Differenz und Höhe."],
     [122,"Öffne die Klammer. Der mittlere Term ist minus zweimal s mal die Länge von v."],
-    [130,"Ersetze das letzte Quadratepaar durch das Längenquadrat von u. Diese Beziehung gilt in der Ebene, die beide Pfeile aufspannen. Auch bei parallelen Pfeilen stimmt sie mit h gleich null."]
+    [130,"Die letzten zwei Quadrate ergeben |u|². Wir rechnen in der Ebene der Pfeile. Für parallele Pfeile stimmt die Formel mit h = 0."]
   ]},
   {paint:rows([[0,[d2,"=",sq(parens([U[0],"−",V[0]])),"+",sq(parens([U[1],"−",V[1]])),"+",sq(parens([U[2],"−",V[2]]))]],
     [8,[sq(parens([U[0],"−",V[0]])),"=",sq(U[0]),"+",sq(V[0]),"− 2",U[0],V[0]]],
     [16,[d2,"=",u2,"+",v2,"− 2",parens(products)]]],34),paper:"meadow",lines:[
-    [138,"Berechne dieselbe Spitzenentfernung noch einmal in rechtwinkligen räumlichen Koordinaten. Quadriere jede der drei Koordinatendifferenzen und addiere."],
+    [138,"Nun der Abstand im Raum. Bilde in rechtwinkligen Koordinaten alle drei Differenzen. Quadriere sie und addiere."],
     [146,"In der ersten Koordinate entstehen zwei Quadrate und ein gemischter Term. Dasselbe passiert in den anderen beiden Koordinaten."],
     [154,"Sammle alle Quadrate von u, dann alle von v. Übrig bleiben die drei gemischten Produkte, jedes mit dem Faktor minus zwei."]
   ]},
@@ -115,7 +115,7 @@ sequence([
     [15,["P = s ·",frac("v","|v|"),"=",frac("u · v",v2),"v"]]],39),paper:"linen",lines:[
     [211,"Die Länge von v beträgt ebenfalls fünf, denn vier Quadrat plus drei Quadrat ist fünfundzwanzig."],
     [218,"Für die gerichtete Länge teilen wir das Skalarprodukt durch die Länge von v. Der Lotfuß liegt eine Einheit vor dem Ursprung."],
-    [226,"Wir wollen den Projektionsvektor P selbst. Multipliziere s mit dem Einheitsvektor in Richtung v. Jetzt wird ein zweites Mal durch die Länge von v geteilt."]
+    [226,"Für den Vektor P multipliziere s mit dem Einheitsvektor in Richtung v. Dadurch teilen wir noch einmal durch |v|."]
   ]},
   {paint:projection,paper:"meadow",lines:[
     [234,"Es bleibt ein Fünftel des ganzen Pfeils v. Seine Koordinaten sind null, vier Fünftel und drei Fünftel."],
@@ -123,7 +123,7 @@ sequence([
   ]},
   {paint:rows([[0,["cos α =",frac("u · v","|u| |v|")]],
     [7,["u · v = 0    ⇔    α = 90°"]]],39),paper:"linen",lines:[
-    [251,"Sind beide Pfeile von null verschieden, können wir auch den Winkel bestimmen. Teile das Skalarprodukt durch das Produkt der Längen und verwende den Arkuskosinus."],
-    [259,"Bei zwei solchen Pfeilen bedeutet ein Skalarprodukt von null genau einen rechten Winkel. Dann verschwindet der gerichtete Schatten auf der anderen Achse."]
+    [251,"Bei zwei Pfeilen mit positiver Länge teile das Skalarprodukt durch das Produkt der Längen. Der Arkuskosinus liefert den Winkel."],
+    [259,"Dann ist das Skalarprodukt genau beim rechten Winkel null. Der gerichtete Schatten auf der jeweils anderen Achse verschwindet."]
   ]}
 ],{cover:49});
