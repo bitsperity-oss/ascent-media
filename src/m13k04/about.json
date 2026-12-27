@@ -1,0 +1,32 @@
+{
+  "name": "m13k04",
+  "title": {
+    "de": "Ein verborgener Scheitel"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.583333333333333,
+  "summary": {
+    "de": "Eine Gerade von Hand, eine Parabel mit drei beweglichen Punkten. Welche Spur passt zu beiden Einträgen im Messbuch?"
+  },
+  "description": {
+    "de": "Du kennst Geraden und die Scheitelform. Bestimme zwei verschiedene mögliche Pegelverläufe, prüfe Endwerte und Maximum und wähle den aufschlussreichsten Zeitpunkt für eine weitere Messung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
