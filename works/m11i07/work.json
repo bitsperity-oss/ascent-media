@@ -1,0 +1,32 @@
+{
+  "name": "m11i07",
+  "title": {
+    "de": "Wie groß muss das Beet sein?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 7,
+  "summary": {
+    "de": "Für ein seltenes Kraut soll mit mindestens 95 % Chance ein Keimling wachsen. Plane die Beetgröße und prüfe eine Alternative bei begrenztem Platz."
+  },
+  "description": {
+    "de": "Leite aus dem Gegenereignis zwei Grenzen ab. Nutze logarithmische und rationale Exponenten, sichere die Rundung für die Bestellung ab und prüfe, ob deine Empfehlung auch bei gemeinsamem Frost gilt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

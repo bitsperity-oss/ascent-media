@@ -501,7 +501,9 @@
     "m11i03": "src/m11i03/main.js · Gewichtete Quadrate, gemischte Produkte, Unabhängigkeit und Vergleich der Standardabweichung bei 10, 20 und 40 Plätzen. Acht Ascent-Ansichten, strict bestanden.",
     "m11i04": "src/m11i04/tour.js · Exakte Wurzeln und gleichwertige Terme, vertauschte Maße und angeschnittene Randsäulen geprüft. Band 5 bis 7 mit 627/1024, zwei Griffe per Tastatur und Touch. Acht Ascent-Ansichten, strict bestanden.",
     "m11i05": "src/m11i05/tour.js · Inklusive Grenze in beide Richtungen verschoben, Teilmengenargument und Gegenbeispiel mit p = 0,27 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m11i06": "src/m11i06/tour.js · Gegenchancen bei vier und fünf Würfen, unabhängige Probe mit exakter Gleichheit 93,6 %, beide Hilfestände sowie Randfälle der rationalen Suche geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11i06": "src/m11i06/tour.js · Gegenchancen bei vier und fünf Würfen, unabhängige Probe mit exakter Gleichheit 93,6 %, beide Hilfestände sowie Randfälle der rationalen Suche geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11i07": "src/m11i07/tour.js · n ≥ 14 mit Vorzeichenwechsel, p ≥ 1−0,05^(1/10) als Potenzterm, Bestellstufe und Grenze bei gemeinsamem Frost. Acht Ascent-Ansichten, strict bestanden.",
+    "review-11I": "tools/math/playlist-tour.js 11I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Alle sieben Werke und vier vollständige Rechenwege auf dem Begleitblatt, spätere Testmethoden als Ausblick ausgewiesen."
   },
   "resume": null
 }
