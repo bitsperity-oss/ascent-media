@@ -1,0 +1,33 @@
+{
+  "name": "m07l03",
+  "title": {
+    "de": "Eine zweite Messlatte"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Ziehe die Sechs-Liter-Marke an einer leeren Messlatte auf die richtige Höhe. Überprüfe sie durch Füllen und Rückrechnen."
+  },
+  "description": {
+    "de": "Ein quaderförmiges Gefäß hat eine Grundfläche von 30 cm mal 20 cm. Konstruiere den Pegel zu 6 Litern, überprüfe das Volumen in Kubikzentimetern und bestimme den nächsten gleich großen Schritt auf der Latte."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
