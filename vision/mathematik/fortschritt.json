@@ -418,7 +418,8 @@
     "review-10J": "tools/math/playlist-tour.js 10J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben Werke. Quantoren, Gegenfall, Widerspruch und Induktion mit verschiedenen Summen. Zwei ergänzende Nachweise auf Papier.",
     "m10k01": "src/m10k01/tour.js · Endlicher Messstreifen mit Stromregler, Pause, Tastatur und Wiederanlauf. Abtastung bei wechselnder Bildrate getestet und Mühlrad 10C01 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10k02": "src/m10k02/main.js · Zwei Beobachtungen, mittlere Geschwindigkeit und gleichförmige Vergleichsfahrt. Beide Hälften und vertauschte Punkte einschließlich letzter Szene geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m10k03": "src/m10k03/tour.js · Vier bewegliche Höhen und drei gerichtete Geschwindigkeiten. Auf eine Antwort folgt die maßstäbliche Modellfahrt mit Halt. Acht Ascent-Ansichten, strict bestanden."
+    "m10k03": "src/m10k03/tour.js · Vier bewegliche Höhen und drei gerichtete Geschwindigkeiten. Auf eine Antwort folgt die maßstäbliche Modellfahrt mit Halt. Acht Ascent-Ansichten, strict bestanden.",
+    "m10k04": "src/m10k04/tour.js · Streckenzähler und Ort trennen sich bei der Rückfahrt. Zweite Fahrt ohne Pause mit eigenständiger Deutung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
