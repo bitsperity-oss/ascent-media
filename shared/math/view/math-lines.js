@@ -6,7 +6,9 @@ import { notation } from "./notation.js";
 export function mathLines(ctx,p,m,rows,{x=380,y=10,w=690,h=380,size=43,span=1.5}={}){
   const gap=h/rows.length;
   for(const [i,[start,formula,reason]] of rows.entries()){
-    const k=!i&&!start?1:m.range(start,start+span);
+    // At time zero a worksheet is already complete. Several initial
+    // rows can share that cue. Only later entries need a fade.
+    const k=start===0?1:m.range(start,start+span);
     if(!k)continue;
     const active=!(rows[i+1]?.[0]<=m.t);
     const v=y+gap*(i+.5);
