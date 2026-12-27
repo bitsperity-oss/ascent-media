@@ -1,0 +1,32 @@
+{
+  "name": "m08h02",
+  "title": {
+    "de": "Hinter dem Zentrum"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Was verändert ein Minus vor dem Streckfaktor? Zeichne beide Bilddreiecke im Raster und prüfe jede Koordinate."
+  },
+  "description": {
+    "de": "Setze die drei Bildpunkte durch Tippen oder Rechnen. Ein zweiter Durchgang führt auf die andere Seite des Zentrums. Vergleiche die Richtung vom Ursprung aus mit den Längen der neuen Seiten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
