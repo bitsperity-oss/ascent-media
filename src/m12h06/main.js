@@ -88,8 +88,8 @@ sequence([
     [141,"Einsetzen trennt Richtung und Start. Ist das Skalarprodukt n mal u ungleich null, können wir teilen. Sonst entscheidet allein die rechte Seite zwischen allen und keinem t."]
   ]},
   {paint:gaussStart,paper:"tide",lines:[
-    [151,"Was passiert, wenn beide Objekte nur in Parameterform vorliegen? Starte für die Wand bei vier, null, null. Gehe in Richtung minus eins, eins, null oder senkrecht nach oben."],
-    [160,"s bestimmt den Weg entlang der Wand, r bestimmt die Höhe. Für einen Treffpunkt müssen die drei Koordinaten des Wandpunkts genau die von g treffen."],
+    [151,"Nun stehen beide Objekte in Parameterform. Starte an der Wand bei (4 | 0 | 0). Gehe in Richtung (−1 | 1 | 0) oder senkrecht nach oben."],
+    [160,"s bestimmt den Weg an der Wand, r die Höhe. Am Treffpunkt müssen alle drei Koordinaten mit denen auf g übereinstimmen."],
     [168,"Ordne die Zeilen nach y, z und x. Aus y folgt s gleich eins. Aus z folgt r minus t gleich eins. Die letzte Gleichung lautet s plus t gleich vier."]
   ]},
   {paint:eliminate(0),paper:"linen",lines:[
