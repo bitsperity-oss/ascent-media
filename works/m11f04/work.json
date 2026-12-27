@@ -1,0 +1,33 @@
+{
+  "name": "m11f04",
+  "title": {
+    "de": "Zweimal Pythagoras"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.6333333333333333,
+  "summary": {
+    "de": "Ein Flug wirft seinen Schatten auf den Boden. Zwei rechtwinklige Dreiecke und eine Drehung des Blicks liefern die Länge des Flugvektors."
+  },
+  "description": {
+    "de": "Eine Draufsicht liefert die Länge des Schattens. Eine zweite, senkrechte Schnittebene verbindet ihn mit der Höhe. Verallgemeinere die beiden Rechnungen und kläre, weshalb eine negative Komponente die Länge nicht negativ macht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
