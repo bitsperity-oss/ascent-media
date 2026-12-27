@@ -1,0 +1,32 @@
+{
+  "name": "m09c05",
+  "title": {
+    "de": "Drei Wege zum Exponenten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "An einer Kette gleicher Faktoren siehst du, wie sich Produkt, Quotient und Potenz einer Potenz unterscheiden."
+  },
+  "description": {
+    "de": "Bei einer positiven Basis a bekommen die Rechenzeichen verschiedene Aufgaben. Verfolge die Faktoren, kürze über den Bruchstrich und erkläre mit Schritten auf der Exponentenachse, was negative Exponenten ändern."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
