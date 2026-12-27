@@ -1,0 +1,33 @@
+{
+  "name": "mv07",
+  "title": {
+    "de": "Die verdeckte Schicht"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Manche Würfel haben keine sichtbare Seite. Wie findest du sie trotzdem alle?"
+  },
+  "description": {
+    "de": "Rekonstruiere einen vollen Quader aus einer einzigen Schicht. Das Schrägbild öffnet sich und eine Draufsicht macht die Plätze auf der Grundfläche zählbar. Danach ändert sich das Format des Stapels."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

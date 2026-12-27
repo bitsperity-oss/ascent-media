@@ -21,7 +21,9 @@
     "mv05": "src/mv05/tour.js · 10 l und falsche Grundschicht korrigiert, 1000/1000 angenommen. Würfel und flacher Quader in gleicher Volumeneinheit. Acht Ascent-Ansichten, strict bestanden.",
     "review-V5": "tools/math/playlist-tour.js V5 · Desktop und Mobil, Rückkehr und Begleitblatt. Acht neue Heftwege zu Maßstab, Größen, Runden und Messen. Die Raumdarstellung zeigt Faktoren in drei Dimensionen.",
     "mv06": "src/mv06/tour.js · Drehung abgelehnt, 2 × 4 und zwei mögliche Gegenbeispiele bei 16 cm getestet. Die Fläche gehört jeweils zur Konstruktion. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V6": "tools/math/playlist-tour.js V6 · Desktop und Mobil, Rückkehr und Begleitblatt. Zwei Umfangsmodelle und 15 zusätzliche Heftwege zu Winkel, Achsen, Symmetrie, Figuren, Umfang und Fläche."
+    "review-V6": "tools/math/playlist-tour.js V6 · Desktop und Mobil, Rückkehr und Begleitblatt. Zwei Umfangsmodelle und 15 zusätzliche Heftwege zu Winkel, Achsen, Symmetrie, Figuren, Umfang und Fläche.",
+    "mv07": "src/mv07/tour.js · 9 statt 24, 5 statt 3 im Kern. Richtige Rechnungen 4·3·2 und 5−2. Schrägbild und Draufsicht geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V7": "tools/math/playlist-tour.js V7 · Desktop und Mobil, Rückkehr und Begleitblatt. Sechs neue Heftwege zu Körpern, Netzen und Ansichten. Übereinstimmung von Grundriss und Schicht, Zusatzfrage zum inneren Stab."
   },
   "resume": null
 }
