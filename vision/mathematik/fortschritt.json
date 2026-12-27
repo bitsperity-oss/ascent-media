@@ -728,7 +728,8 @@
     "review-13K": "tools/math/playlist-tour.js 13K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Datenherkunft, Bezug und Skalierung, Konstruktion von Hand und digital, Modellkritik, Sensitivität und vier Druckaufgaben mit Lösungen geprüft.",
     "m13l01": "src/m13l01/main.js · Dach aus 7L, Brechung im Tropfen, Glasmaß, erster Randkontakt, abnehmender Strahl, zweites Gefäß und Rückgang mit gemeinsamem Takt geprüft. Modell gegen 4 356 exakte Zustände getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m13l02": "src/m13l02/main.js · Zweiter Startwert, vorzeichenbehaftete Flächen, Trapez bei Minute drei, gleiche Steigung beim Entnehmen und Gedächtnis des Überlaufs geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13l03": "src/m13l03/tour.js · Quader, Schicht, Kehrwert, Teilung der ganzen Skala und eigene Marke mit Touch oder Tastatur sowie 40 ml durch Rundung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13l03": "src/m13l03/tour.js · Quader, Schicht, Kehrwert, Teilung der ganzen Skala und eigene Marke mit Touch oder Tastatur sowie 40 ml durch Rundung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13l04": "src/m13l04/tour.js · Vorrat in Scheitelform, beide Wurzeln inklusive √8/2, Ratenvorzeichen und Trennung der zweiten Lösung vom wirklichen Bestand geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

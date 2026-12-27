@@ -1,0 +1,32 @@
+{
+  "name": "m13l04",
+  "title": {
+    "de": "Vor dem ersten Überlauf"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.8,
+  "summary": {
+    "de": "Eine Parabel trifft die Randhöhe zweimal. Welcher Zeitpunkt gehört zum ersten vollen Becken, und was beschreibt die zweite Lösung?"
+  },
+  "description": {
+    "de": "Du kennst Stammfunktionen und quadratische Gleichungen. Bestimme den ersten Kontakt mit dem Rand exakt, begründe die Auswahl und prüfe die zweite Lösung im Speicher mit Überlauf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
