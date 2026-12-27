@@ -1,0 +1,33 @@
+{
+  "name": "m12i02",
+  "title": {
+    "de": "Der senkrechte Faden"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.966666666666667,
+  "summary": {
+    "de": "Von einem gespannten Faden am Hang zur Hesse-Normalform. Warum ist der Lotfuß zugleich die Mitte zwischen Punkt und Spiegelpunkt?"
+  },
+  "description": {
+    "de": "Der Satz des Pythagoras begründet die kürzeste Verbindung. Eine Projektion liefert den vorzeichenbehafteten Abstand. Am schrägen Hang werden Normierung, Lotfuß, Spiegelpunkt und die Gegenprobe mit umgedrehter Normalenrichtung hergeleitet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
