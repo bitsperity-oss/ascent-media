@@ -1,0 +1,32 @@
+{
+  "name": "m08a07",
+  "title": {
+    "de": "Nach der zweiten Ernte"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Recurrence Relations"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 1.6666666666666667,
+  "summary": {
+    "de": "Die Saatgutbank bekommt nach jeder Ernte mehr zurück und legt noch Saatgut dazu. Wie viel liegt nach zwei Ernten im Lager?"
+  },
+  "description": {
+    "de": "Ein kurzer Test zur Reihenfolge von Wachstum und festem Zuwachs. Erst die Ernte, dann die Zustiftung. Eine zweite Rechnung mit anderen Werten lässt sich unabhängig lösen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
