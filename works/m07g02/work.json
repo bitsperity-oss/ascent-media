@@ -1,0 +1,32 @@
+{
+  "name": "m07g02",
+  "title": {
+    "de": "Was auf beiden Seiten gilt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 4.033333333333333,
+  "summary": {
+    "de": "Was darf man mit einer Gleichung tun? Drei gleich schwere Päckchen führen von der Waage zur Probe und zu einer gefährlichen Null."
+  },
+  "description": {
+    "de": "Wir lösen 3x + 2 = 14 und gehen jeden Schritt auch zurück. Die Waage erklärt die Gleichheit. An zwei möglichen Einsetzungen wird sichtbar, wieso das Multiplizieren mit null Information vernichtet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
