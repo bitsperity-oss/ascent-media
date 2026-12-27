@@ -1,0 +1,32 @@
+{
+  "name": "m10g07",
+  "title": {
+    "de": "Das Rufen der Eule"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Bayes' Theorem"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 6.166666666666667,
+  "summary": {
+    "de": "Ein Sensor erkennt 90 Prozent der Eulenrufe. Wie sicher ist es nach einem Alarm, dass die Eule tatsächlich gerufen hat?"
+  },
+  "description": {
+    "de": "Im Modell für 1 000 Nächte rechnen wir mit echten Rufen, verpassten Rufen und Fehlalarmen. Danach zieht die Eule in eine Gegend mit selteneren Rufen. Wie ändert sich die Aussage eines Alarms bei unverändertem Sensor?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10G":[
+    ["Ein Gerät zählt Sternschnuppen. In 5 % der betrachteten Minuten gibt es eine. Das Gerät meldet 80 % dieser Minuten und 2 % der übrigen. In welchem Anteil der gemeldeten Minuten gab es eine Sternschnuppe? Zeichne beide Bäume für 1 000 Modellminuten.",
+     "50 Minuten mit Sternschnuppe ergeben 40 Meldungen und 10 ohne Meldung. 950 Minuten ohne Sternschnuppe ergeben 19 Meldungen und 931 ohne Meldung. Rückwärts hat der Baum 59 Minuten mit Meldung, darunter 40 mit Sternschnuppe, und 941 Minuten ohne Meldung, darunter 10 mit Sternschnuppe. Gesucht sind 40/59 ≈ 67,8 %.",["8I","9J"]],
+    ["Lea sagt, Unabhängigkeit bedeute, dass zwei Ereignisse nie gemeinsam eintreten. Prüfe das mit einem fairen Würfel. A sei eine gerade Zahl, B eine durch drei teilbare Zahl.",
+     "P(A) = 3/6 und P(B) = 2/6. Nur die 6 gehört zu beiden. Also ist P(A ∩ B) = 1/6 = P(A) · P(B). Die Ereignisse sind unabhängig und können zusammen eintreten. Bei zwei positiven Wahrscheinlichkeiten ist ihr Produkt sogar immer positiv.",["7K","9J"]]
+  ],
   "10F":[
     ["Ein Hochbeet speichert höchstens 40 l. Ein Modell ersetzt bei jedem Regen ein Viertel der fehlenden Menge. Anfänglich enthält das Beet 8 l. Berechne die ersten zwei neuen Stände und gib eine Formel für den Stand nach n Schauern an.",
      "Der Lücke von 32 l bleiben nach jedem Schauer drei Viertel. Die ersten Lücken sind 24 und 18 l, die neuen Stände 16 und 22 l. Allgemein Bₙ = 40 − 32 · (3/4)ⁿ in Litern.",["10A","9I"]],
