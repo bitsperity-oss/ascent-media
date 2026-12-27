@@ -1,0 +1,32 @@
+{
+  "name": "m10i05",
+  "title": {
+    "de": "Bienen im Sonnenlicht"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Correlation and Regression"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "An sonnigen Tagen beobachten wir mehr Bienen und mehr Blüten. Genügt das als Beweis, dass Bienen die Blütenzahl erhöhen?"
+  },
+  "description": {
+    "de": "Unterscheide Beobachtung, gemeinsame Ursache und Versuch. Eine zweite, unabhängige Probe führt vom Bienenflug zum Wasserverbrauch eines Parks."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
