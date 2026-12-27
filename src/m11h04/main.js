@@ -11,15 +11,15 @@ import { label,box } from "../../shared/math/view/draw.js";
 import { notation,pow,parens } from "../../shared/math/view/notation.js";
 
 const rows=patterns(4),tray=seedTray(4),group=successGroup(4,new Q(1,3),2);
-const position=i=>({x:12+184*(i%4),y:10+96*Math.floor(i/4),w:183,h:93});
+const position=i=>({x:104+184*(i%4),y:56+96*Math.floor(i/4),w:183,h:93});
 const select=collection({items:rows.map(r=>r.index),position,paper:"meadow",
   label:"Sechzehn verschiedene Beete. Wähle die Muster mit genau zwei Keimlingen.",
   name:i=>"Muster "+rows[i].bits.join(" "),summary:chosen=>"Gewählte Muster   "+chosen.length,
   paint({ctx,p,model}){
     for(const {index:i,bits} of rows){
       const {x,y}=position(i),active=model.selected.includes(i);
-      if(active)box(ctx,x+3,y+3,177,87,p.other,12);
-      tray(ctx,x+92,y+46,153,bits,{active});
+      if(active)box(ctx,x-89,y-43,177,87,p.other,12);
+      tray(ctx,x,y,153,bits,{active});
     }
   }});
 const proofStep=proof({tag:"Beweis",title:"Für beliebige n und k",question:"Leite P(X = k) für eine Bernoulli-Kette der Länge n her. Dabei gilt 0 ≤ k ≤ n und k ist ganz. C(n,k) bedeutet „n über k“. Nutze die Karten oder formuliere selbst.",

@@ -1,10 +1,24 @@
 import { worksheet,attempt,proceed } from "../../tools/math/worksheet.js";
 import { argument } from "../../tools/math/argument.js";
 export default async function(ctx){
-  const {frame,size,bounds,assert,snap}=ctx;
+  const {frame,size,bounds,assert,snap,page}=ctx;
+  const canvas=frame.locator(".spot-map canvas");
+  await canvas.scrollIntoViewIfNeeded();
+  const r=await canvas.boundingBox();
+  for(let i=0;i<16;i++){
+    const b=await frame.locator(".spot-map button").nth(i).boundingBox();
+    assert.ok(Math.abs((b.x+b.width/2-r.x)*760/r.width-(104+184*(i%4)))<1);
+    assert.ok(Math.abs((b.y+b.height/2-r.y)*400/r.height-(56+96*Math.floor(i/4)))<1);
+  }
   async function pick(bits){
     const elem=frame.getByRole("button",{name:"Muster "+bits.split("").join(" "),exact:true});
-    if(size==="phone")await elem.tap();else await elem.click();
+    await canvas.scrollIntoViewIfNeeded();
+    const bounds=await canvas.boundingBox(),i=parseInt(bits,2);
+    const x=bounds.x+(104+184*(i%4))*bounds.width/760;
+    const y=bounds.y+(56+96*Math.floor(i/4))*bounds.height/400;
+    const before=await elem.getAttribute("aria-pressed");
+    if(size==="phone")await page.touchscreen.tap(x,y);else await page.mouse.click(x,y);
+    assert.notEqual(await elem.getAttribute("aria-pressed"),before);
   }
   await pick("0111");await attempt(frame,{why:"same"});
   assert.match(await frame.locator(".result:visible").innerText(),/3 Einsen/);
