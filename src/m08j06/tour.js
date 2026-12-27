@@ -1,7 +1,8 @@
+import { nextCase } from "../../tools/math/next-case.js";
 import { attempt } from "../../tools/math/worksheet.js";
 import { dial } from "../../tools/math/scale.js";
 import { viewDrawing } from "../../tools/math/board.js";
-export default async function(ctx){
+const initial=async function(ctx){
   const {frame,size,assert}=ctx;
   await attempt(frame,{span:0,judge:"same"});
   assert.match(await frame.locator(".result").innerText(),/links/);
@@ -13,3 +14,18 @@ export default async function(ctx){
   assert.match(await frame.locator(".result").innerText(),/gezeigt/);
   await viewDrawing(ctx,"streuung");
 }
+
+export default nextCase(initial,{
+  "mistake": {
+    "median": 4,
+    "range": 7,
+    "mean": 4,
+    "equal": "same"
+  },
+  "answer": {
+    "median": 4,
+    "range": 6,
+    "mean": "14/3",
+    "equal": "higher"
+  }
+});

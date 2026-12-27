@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { handles } from "../../shared/math/tasks/handles.js";
 import { scale,baseline,swarm } from "../../shared/math/view/boxplot.js";
@@ -22,7 +22,7 @@ const graph=handles({paper:"linen",axes:"x",
     const y=[values[0]===4?238:279,values[0]===4&&values[2]===4?197:values[2]===4?238:279,279];
     for(const [i,n] of values.entries())dot(ctx,s.x(n),y[i],17,i===1?p.mark:p.glow,p.mark,3);
   }});
-exercise({decoration:false,lead:"Zwei Wiesen haben dieselbe mittlere Blütenzahl im Sinne des Medians. Sie ist jeweils 4. Beweist das, dass die Verteilungen gleich sind?",
+shortTest({decoration:false,lead:"Zwei Wiesen haben dieselbe mittlere Blütenzahl im Sinne des Medians. Sie ist jeweils 4. Beweist das, dass die Verteilungen gleich sind?",
  steps:[{title:"Zeige den Unterschied",question:"Auf Wiese A stehen 4, 4 und 4 Blüten. Ziehe für B die beiden gelben Punkte auseinander. Der kleinste Wert soll unter 4 und der größte über 4 liegen. Berechne die Spannweite deiner Reihe B.",
    widget:graph,fields:[number("span","Spannweite auf B",0,{check:(raw,v)=>{
      const [a,,b]=read(v);
@@ -34,4 +34,11 @@ exercise({decoration:false,lead:"Zwei Wiesen haben dieselbe mittlere Blütenzahl
    validate:v=>{const [a,,b]=read(v);if(a>=4||b<=4)return "Wähle für B einen Wert links und einen rechts der Vier. So bleibt der mittlere Wert erhalten.";},
    hint:"Halte die mittlere Beobachtung bei 4. Wie weit kannst du die beiden anderen auseinanderziehen?",
    solution:"Wiese A hat Spannweite 0. Bei deiner Reihe liegt ein Wert unter 4 und einer darüber. Ihre Spannweite ist also positiv. Als Beispiel liefern 1, 4, 7 den Median 4 und die Spannweite 7 − 1 = 6."}],
- ending:"Ein einziges Gegenbeispiel reicht, um die Behauptung zu widerlegen."});
+ ending:"Ein einziges Gegenbeispiel reicht, um die Behauptung zu widerlegen."}, {title:"Gleiche Mitte, gleiche Spannweite",
+  question:"Auf Wiese C wurden 1, 4, 7 Blüten gezählt. Auf Wiese D sind es 2, 4, 8. Vergleiche Median und Spannweite. Kannst du die beiden Reihen trotzdem am arithmetischen Mittel unterscheiden?",
+  fields:[number("median","Gemeinsamer Median",4,{wrong:"Lies den mittleren der jeweils drei geordneten Werte ab."}),
+    number("range","Gemeinsame Spannweite",6,{wrong:"Rechne jeweils größter minus kleinster Wert."}),
+    number("mean","Arithmetisches Mittel von D","14/3",{wrong:"Addiere 2, 4 und 8 und teile durch drei. Gib das Ergebnis als Bruch ein."}),
+    choice("equal","Vergleich der Mittelwerte",{same:"Die Mittelwerte sind gleich.",higher:"D hat den größeren Mittelwert.",lower:"C hat den größeren Mittelwert."},"higher",{wrong:"Vergleiche bei gleicher Anzahl die Summen der Messwerte."})],
+  hint:"C hat Summe 12, D hat Summe 14. Bei beiden Reihen gibt es drei Beobachtungen.",
+  solution:"Der Median ist jeweils 4, die Spannweite 6. Die Mittelwerte unterscheiden sich dennoch. C hat 12/3 = 4, D hat 14/3. Auch zwei gleiche Kennzahlen legen eine Verteilung noch nicht fest."});
