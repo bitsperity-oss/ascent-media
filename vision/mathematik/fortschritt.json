@@ -538,7 +538,8 @@
     "m12a08": "src/m12a08/tour.js · Stundenfaktor, 25,92 Prozent, exakter Logarithmusterm, gerundete Probe und Wechsel zwischen Minute 175 und 176 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12A": "tools/math/playlist-tour.js 12A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Einschließung von e und der Startsteigung, Spiegelung, Umkehrung, unabhängiger negativer Testfall und Farbstoffmessung. Vier Blattlösungen, Jahreswechsel 11 zu 12 auf beiden Breiten geprüft.",
     "m12b01": "src/m12b01/main.js · Vier Flächenteile, ursprüngliche Bezugslängen und neue Außenmaße einzeln geprüft. Modelltests für Vorzeichen und den endlichen Eckbeitrag bestanden. Acht Ascent-Ansichten, strict bestanden.",
-    "m12b02": "src/m12b02/main.js · Beide Säume mit alten Seitenlängen, Ecke nach Division, Grenzübergang via Stetigkeit, negative Änderung und Quadrat als Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12b02": "src/m12b02/main.js · Beide Säume mit alten Seitenlängen, Ecke nach Division, Grenzübergang via Stetigkeit, negative Änderung und Quadrat als Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12b03": "src/m12b03/tour.js · Beide Reihenfolgen mit Finger und Tastatur, Terme in äquivalenter Form und Eingabe −1 geprüft. Kettenmodell auch bei innerer Steigung null getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

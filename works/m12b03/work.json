@@ -1,0 +1,32 @@
+{
+  "name": "m12b03",
+  "title": {
+    "de": "Erst strecken, dann biegen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Representations"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.4166666666666665,
+  "summary": {
+    "de": "Zwei Messingtafeln, ein Startwert. Vertausche Verdoppeln und Quadrieren und prüfe, welche Funktion aus jeder Reihenfolge entsteht."
+  },
+  "description": {
+    "de": "Die Tafeln werden von links nach rechts durchlaufen. Schreibe beide Verkettungen als Terme auf. Die Eingabe zwei versteckt zunächst einen Unterschied, den ein zweiter Versuch sichtbar macht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
