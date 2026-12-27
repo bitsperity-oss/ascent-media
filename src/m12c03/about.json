@@ -1,0 +1,32 @@
+{
+  "name": "m12c03",
+  "title": {
+    "de": "Ein Bogen unter vielen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Polynomial Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.966666666666667,
+  "summary": {
+    "de": "Triff mit einer Parabel den Messpunkt und begründe, wann die ganze Schar die x-Achse verfehlt."
+  },
+  "description": {
+    "de": "Halte den Scheitel fest und bestimme den Streckfaktor mit einem zweiten Punkt. Finde die reellen Nullstellen für einen negativen Faktor. Beweise die Anzahl für beide Vorzeichen und erkläre, was bei null aus der Parabel wird."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
