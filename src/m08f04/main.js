@@ -72,7 +72,7 @@ sequence([
    [102,"Bei einer negativen Zahl unter einer einzelnen Quadratwurzel wäre schon der Ausgangsausdruck über den reellen Zahlen nicht definiert."]
  ]},
  {paper:"meadow",paint:apply,lines:[
-   [111,"Zurück zu den sechs Reihen mit je sechs Fliesen. Wir können die eben bewiesene Regel auch von rechts nach links lesen."],
+   [111,"Zurück zu den sechs mal sechs Fliesen. Lies die bewiesene Regel jetzt von rechts nach links."],
    [117,"Zerlege zweiundsiebzig in die Quadratzahl sechsunddreißig und den Faktor zwei."],
    [124,"Beide Faktoren sind positiv. Ihre Wurzeln dürfen einzeln gezogen und anschließend multipliziert werden."],
    [131,"Die erste Wurzel ist sechs. Die zweite bleibt stehen. Das erklärt den kurzen Ausdruck aus der Mosaikaufgabe.","√72 = 6√2"]
