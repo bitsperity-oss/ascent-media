@@ -123,7 +123,7 @@ sequence([
    [189,"Auf der waagerechten Achse steht die Fläche vor einem Schritt. Senkrecht lesen wir ab, wie viel in diesem Schritt hinzukommt."],
    [197,"Die Parabel steigt bis zur Mitte. Dann fällt der Zuwachs wieder. Der Bestand wächst trotzdem weiter, solange der Zuwachs positiv ist."],
    [206,"Die Nullstellen gehören zum völlig freien und zum ganz bedeckten Weiher. An beiden Enden bleibt der Stand gleich."],
-   [215,"Die markierten Punkte sind die tatsächlichen Schritte aus unserem Film. Dabei muss kein einziger Tag genau bei der Hälfte beginnen."],
+   [215,"Die Punkte zeigen die tatsächlichen Schritte. Es kann sein, dass kein Tag genau bei der Hälfte beginnt."],
    [222,"Am siebten Tag ging es von rund 44 auf 60 Quadratmeter. Das war der größte beobachtete Sprung."]
  ]}
 ],{cover:202});
