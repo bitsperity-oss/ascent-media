@@ -1,0 +1,32 @@
+{
+  "name": "m09f02",
+  "title": {
+    "de": "Von beiden Seiten an π"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximation"
+  ],
+  "tags": [
+    "msc2020-97n50"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Zwei Zäune werden zu einer Messmethode. Begründe aus rechtwinkligen Dreiecken erst den Kreisumfang und dann die Fläche."
+  },
+  "description": {
+    "de": "Der Film verknüpft Ähnlichkeit, Sinus und Tangens mit einem Grenzprozess. Warum arbeiten Umfang und Fläche mit derselben Zahl π? Vergleiche die Höhen der Teildreiecke und verfolge, wie beide Schranken zusammenrücken."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
