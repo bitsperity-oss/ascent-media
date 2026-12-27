@@ -237,7 +237,8 @@
     "review-9A": "tools/math/playlist-tour.js 9A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zwei Beweise, Umkehrung, Höhen- und Kathetensatz, Abstände und Rückkehr zum Seil. Druckbelege zu Zaun und räumlichem Flugvektor.",
     "m09b01": "src/m09b01/tour.js · Berührbare Wegmarken, Steigung, Gefälle und waagerechte Lage bei 1,6-facher Vergrößerung geprüft. Neigung und Längen rechnen ungerundet. Acht Ascent-Ansichten, strict bestanden.",
     "m09b02": "src/m09b02/main.js · Ähnliche Dreiecke und Seitennamen, Einheitenkürzung, drei Quotienten und Gegenprobe am 10-m-Weg geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09b03": "src/m09b03/tour.js · Seiten beider Standorte, Blickpfeil nach Fehlzuordnung, unveränderte Hypotenuse und Tausch der vier Brüche geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09b03": "src/m09b03/tour.js · Seiten beider Standorte, Blickpfeil nach Fehlzuordnung, unveränderte Hypotenuse und Tausch der vier Brüche geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09b04": "src/m09b04/tour.js · Andere Schreibweisen für Quadrate und Doppelbrüche, Begründung der Division und beide Beweisformen für den Ergänzungswinkel geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
