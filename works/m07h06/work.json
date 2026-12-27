@@ -1,0 +1,33 @@
+{
+  "name": "m07h06",
+  "title": {
+    "de": "Zwei Winkel bleiben offen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Die Spitze misst 38 Grad. Was bleibt für die beiden Winkel an der Basis? Danach teilt eine Diagonale ein Viereck."
+  },
+  "description": {
+    "de": "Vom gleichschenkligen Dreieck zum unregelmäßigen Viereck. Bestimme Innenwinkel mit zwei verschiedenen Sätzen und prüfe eine Messreihe durch Zerlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
