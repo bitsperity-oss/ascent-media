@@ -1,0 +1,32 @@
+{
+  "name": "m09e06",
+  "title": {
+    "de": "Unter der Wasserlinie"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Inequalities"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Färbe die x-Stellen, an denen die Rinne unter dem Wasser liegt. Schätze zuerst und bestimme danach beide Ufer als exakte Wurzelterme."
+  },
+  "description": {
+    "de": "Von der Vorschau in Zehnteln geht es zur Ungleichung (x − 1)² < 2 und zum offenen Intervall. Probiere andere Schreibweisen für die Grenzen und begründe, weshalb die Randpunkte draußen bleiben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
