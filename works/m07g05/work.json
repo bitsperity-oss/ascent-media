@@ -1,0 +1,32 @@
+{
+  "name": "m07g05",
+  "title": {
+    "de": "Die umgekehrte Ordnung"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Inequalities"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.8,
+  "summary": {
+    "de": "Beim Spiegeln an der Null wechseln links und rechts. Was passiert mit allen Zahlen einer Halbgeraden?"
+  },
+  "description": {
+    "de": "Ein Paar markierter Zahlen, ein allgemeines Argument und eine Anwendung auf −2x ≤ 6 erklären die umgekehrte Ordnung. Auch die offene Grenze einer strengen Ungleichung bleibt erhalten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
