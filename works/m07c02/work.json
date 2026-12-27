@@ -1,0 +1,32 @@
+{
+  "name": "m07c02",
+  "title": {
+    "de": "Der Stein bleibt liegen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.05,
+  "summary": {
+    "de": "Der Stein bewegt sich nicht. Trotzdem wechselt seine Koordinate von minus drei zu plus zwei."
+  },
+  "description": {
+    "de": "Verfolge, was sich ändert, wenn der Nullpunkt eines Maßstabs wandert. Die Kamera bleibt anschließend an der Null. Mit zwei Markierungen am See trennst du Lage, gerichtete Änderung und Abstand."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

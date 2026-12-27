@@ -45,7 +45,8 @@
     "m07b06": "src/m07b06/tour.js · Ergebnis ohne Modell bleibt offen. Verteilte Auswahl 3 aus 4 und 6 aus 8, Zurücksetzen beim Umteilen, 3/6 und 0,5 getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m07b07": "src/m07b07/tour.js · Fünftel und Gesamtes, Tipp bei 10/15, 300 statt 500 ml und Höhenfehler am Kegel. Vier weitere Skalen erneut in je acht Ansichten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-7B": "tools/math/playlist-tour.js 7B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Einheiten und Bezug 01/02, Vergleich 03, Division als Messen 04, vier Operationen 05, Anteile am Teil 06/07. Unabhängige Schneeprobe 3/10, negative Zahlen im Heft als Vorgriff.",
-    "m07c01": "src/m07c01/tour.js · Direktes Tippen auf die Steinhöhe, Tastatur bis zum Grund, −3, 0, +2 und Neustart ohne doppelte Zeichenfläche geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07c01": "src/m07c01/tour.js · Direktes Tippen auf die Steinhöhe, Tastatur bis zum Grund, −3, 0, +2 und Neustart ohne doppelte Zeichenfläche geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07c02": "src/m07c02/main.js · 183 s. Kamera bei der Null, Abstand zur Null, Wechsel der Richtung und gleich bleibende Änderung +2. Alle Schnitte geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
