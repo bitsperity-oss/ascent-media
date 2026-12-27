@@ -1,0 +1,32 @@
+{
+  "name": "m10a06",
+  "title": {
+    "de": "Zinsen im zweiten Winter"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Financial Mathematics"
+  ],
+  "tags": [
+    "msc2020-97m30"
+  ],
+  "minutes": 5.5,
+  "summary": {
+    "de": "Zwei Winter lang bleiben 500 Euro liegen. Der zweite bringt zwanzig Cent mehr. Verfolge diese Münze bis zu ihrem Ursprung."
+  },
+  "description": {
+    "de": "Ein kleines Rechenheft zu Zinseszins, Grundwert und Potenz. Ergänze zwei Buchungen, vergleiche mit einer Auszahlung und beschreibe den Verlauf über mehrere Jahre. Trenne zum Schluss Rechnung und Anzeige."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
