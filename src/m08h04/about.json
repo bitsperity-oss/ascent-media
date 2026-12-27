@@ -1,0 +1,32 @@
+{
+  "name": "m08h04",
+  "title": {
+    "de": "Zwei Segel und ein Spiegel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Gleicher Zuschnitt oder nur gleiche Form? Vergleiche ein Segel mit seinem Spiegelbild und zwei Angeboten der Segelmacherei."
+  },
+  "description": {
+    "de": "Prüfe, welche Lieferungen du durch Umklappen oder durch maßstäbliches Vergrößern gewinnen kannst. Eine zu kurze Kante zwingt dich, alle drei Verhältnisse zu vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
