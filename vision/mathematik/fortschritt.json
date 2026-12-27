@@ -638,7 +638,8 @@
     "m13a02": "src/m13a02/main.js · Talprofil, Differenz der Quadrate, Stetigkeit der Bewegung, Spiegelung im gleich skalierten Fenster, Mengenwechsel und Gegenprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13a03": "src/m13a03/tour.js · Beide Asymptoten gesetzt, Vorzeichen bei ±0,01 Abstand, unerreichbare Höhe und Ergänzung am veränderten Zähler geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13a04": "src/m13a04/main.js · Ortsfeste und wandernde Lupe, Subtraktion mit erhaltenen Abständen, Ableitung des Fehlervergleichs sowie Toleranz links und rechts geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13a05": "src/m13a05/tour.js · Rechenfeld mit negativer Eingabe, zwei gleich skalierte Messgläser, Geradenwerte, Vergleich vor Rundung und vier benachbarte Hundertstel geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13a05": "src/m13a05/tour.js · Rechenfeld mit negativer Eingabe, zwei gleich skalierte Messgläser, Geradenwerte, Vergleich vor Rundung und vier benachbarte Hundertstel geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13a06": "src/m13a06/tour.js · Zwei Stichproben als Scheinbeweis verworfen, freie Begründung und Beweiskarten verglichen, neue Probe für ln(1+x) mit vertauschter Differenz geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
