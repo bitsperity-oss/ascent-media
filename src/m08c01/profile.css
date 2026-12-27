@@ -1,0 +1,4 @@
+.observe.profile .illustration canvas{aspect-ratio:760/560}
+@media(min-width:761px){.observe.profile .content{grid-template-columns:minmax(0,2.4fr) minmax(205px,1fr)}
+.observe.profile .illustration{max-width:min(100%,61vh);justify-self:center;width:100%}}
+@media(max-width:760px){.profile .remark{font-size:20px}}

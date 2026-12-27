@@ -138,7 +138,8 @@
     "m08b05": "src/m08b05/tour.js · Produkte mit geänderter Reihenfolge und Quadrate mit umgedrehtem Vorzeichen geprüft. Unveränderte Summe als wertgleich, aber noch nicht faktorisiert erkannt. Acht Ascent-Ansichten, strict bestanden.",
     "m08b06": "src/m08b06/tour.js · 49² als 2500−100+1, 28² als 900−120+4. Vergrößerung zeigt in beiden Fällen dieselben fünf Randzeilen und -spalten. Acht Ascent-Ansichten, strict bestanden.",
     "m08b07": "src/m08b07/tour.js · 13 Randsteine, äquivalenter Term und zwei Beweiswege. Vier Beispiele als unzureichend zurückgewiesen, freie Begründung nur mit Selbstprüfung. Acht Ascent-Ansichten, strict bestanden.",
-    "review-8B": "tools/math/playlist-tour.js 8B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Drei binomische Formeln über Flächen und Rechnung. Korrekturecke, Faktorisierung, Kopfrechnen und Transfer sowie Webrahmen als spätere Aufgabe."
+    "review-8B": "tools/math/playlist-tour.js 8B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Drei binomische Formeln über Flächen und Rechnung. Korrekturecke, Faktorisierung, Kopfrechnen und Transfer sowie Webrahmen als spätere Aufgabe.",
+    "m08c01": "src/m08c01/tour.js · 2.000 Teilstücke ergeben 400 m Weg auf weniger als 400 m horizontaler Projektion. Gipfel, beide Stellen in 40 m Höhe, Endpunkt und Zurücksetzen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
