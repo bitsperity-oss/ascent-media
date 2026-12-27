@@ -72,18 +72,18 @@ function finale({ctx,p,m}){
 }
 sequence([
   {paint:f=>planes(f),paper:"linen",lines:[
-    [0,"Eine Gleichung mit drei Unbekannten kann eine Ebene beschreiben. Jede passende Dreiergruppe ist ein Punkt auf ihr."],
+    [0,"Eine Gleichung mit drei Unbekannten kann eine Ebene beschreiben. Ihre Punkte sind die Lösungen."],
     [6,"Wir verlangen drei Bedingungen zugleich. Der gemeinsame Punkt gehört zu jeder der drei Ebenen."],
     [13,"Probiere den Punkt P. Vier plus drei plus zwei ergibt neun, vier minus drei ergibt eins und drei plus zwei ergibt fünf.","P (4 | 3 | 2)"]
   ]},
   {paint:translate,paper:"meadow",lines:[
-    [22,"Wir schreiben jede Gleichung als Zeile. Die Plätze von x, y und z bleiben fest. Wo nur x steht, ist sein Faktor eins."],
+    [22,"Jede Gleichung wird eine Zeile. x, y und z behalten ihre Spalte. Bei x allein ist der Faktor 1."],
     [28,"Die zweite Zeile enthält minus y. An der y-Stelle steht also minus eins. Für das fehlende z halten wir den Platz mit null frei."],
     [37,"In der dritten Gleichung fehlt x. Die erste Zahl dieser Zeile ist null. Lies die Gleichung direkt aus der Zeile zurück."],
     [45,"Die senkrechte Linie trennt die Koeffizienten von den rechten Seiten. Die ganze Tabelle heißt erweiterte Matrix."]
   ]},
   {paint:transform(swap,"Reihenfolge",4,4,16,20),paper:"tide",lines:[
-    [53,"Wir möchten die Rechnung einfacher machen. Jede Änderung soll genau dieselben gemeinsamen Lösungen behalten."],
+    [53,"Vereinfache so, dass bei jedem Schritt genau dieselben gemeinsamen Lösungen bleiben."],
     [59,"Tausche Zeile eins und zwei. Dabei wandern die Zahlen rechts vom Strich mit."],
     [66,"Wer beide Bedingungen erfüllt, erfüllt sie auch in anderer Reihenfolge. Derselbe Tausch führt wieder zurück."],
     [74,"So prüfen wir jede Regel. Kommt jede alte Lösung mit? Kann jede neue Lösung zurück?"]
@@ -100,7 +100,7 @@ sequence([
     [127,"Vorher scheiterte er an vier minus null gleich eins. Die alte Bedingung ist verloren. Darum muss der Faktor ungleich null sein.","0 = 0   gilt für jeden Punkt"]
   ]},
   {paint:work,paper:"linen",lines:[
-    [136,"Zurück zur gültigen Rechnung mit Faktor minus zwei. Wir wollen das x aus Zeile zwei entfernen."],
+    [136,"Zurück zum Faktor −2. Damit entfernen wir x aus der zweiten Zeile."],
     [141,"Nimm dazu die Hälfte der ersten Zeile. Sie selbst bleibt in der Tabelle unverändert."],
     [148,"Die Kopie hat links minus x plus y und rechts minus eins. Das passt zum positiven x in Zeile zwei."],
     [155,"Addiere die Kopie auf beiden Seiten zur zweiten Zeile. Die x-Terme ergeben null. Die y-Terme addieren sich."],
