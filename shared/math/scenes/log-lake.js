@@ -1,4 +1,5 @@
-import { mirrorWater } from "../material/mirror-water.js";
+import { mirrorWater } from "../material/mirror.js";
+import { landscape } from "../material/valley.js";
 import { plane } from "../models/plane.js";
 import { expPath } from "../view/exp.js";
 import { group,dot,line } from "../view/draw.js";
@@ -7,10 +8,12 @@ import { glow } from "../material/fireflies.js";
 // y=x is horizontal in the first shot. Rotate the coordinate frame
 // around its origin, preserving the physical length of each unit.
 export function logLake(f,{bound=3.5,seed=786}={}){
-  const water=mirrorWater({seed}),g=plane([-bound,bound],[-bound,bound],[-163,-163,326,326],true);
+  const sky=landscape(),water=mirrorWater({seed,bank:200});
+  const g=plane([-bound,bound],[-bound,bound],[-163,-163,326,326],true);
   const a=expPath(g,f),b=expPath(g,f,{inverse:true});
   return (ctx,p,t,{at=0,angle=Math.PI/4,reflection=1,axis=1,guide=1,night=1,flow=1}={})=>{
-    if(night>0)group(ctx,{opacity:night},()=>water(ctx,t,{wind:flow}));
+    if(night>0)group(ctx,{opacity:night},()=>water(ctx,c=>sky(c,760,200,"night",seed),
+      {time:t,tint:"#205c64",opacity:.78,wave:flow}));
     group(ctx,{x:380,y:200,angle},()=>{
       const A=g.point(at,f.value(at)),B=g.point(f.value(at),at);
       if(axis>0)group(ctx,{opacity:axis},()=>{
