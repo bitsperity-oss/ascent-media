@@ -112,7 +112,7 @@ sequence([
    [130,"Rechts unten wird der Kosinus wieder positiv. Der Sinus bleibt bis zur waagerechten Achse negativ."]
  ]},
  {paper:"dusk",paint:traceBoth,lines:[
-   [139,"Statt der verstrichenen Zeit tragen wir jetzt den Winkel nach rechts ab. Die Höhe des Zapfens übertragen wir in unveränderter Größe."],
+   [139,"Nach rechts tragen wir nun den Winkel statt der Zeit ab. Die Höhe des Zapfens bleibt dieselbe."],
    [146,"Der Sinus beginnt bei null und steigt im ersten Viertel bis eins. Jeder Winkel liefert genau eine Höhe."],
    [155,"Oben ändert sich die Höhe für kleine Drehungen nur wenig. Deshalb flacht die Spur ab."],
    [161,"Drehen wir weiter. Bei π ist der Punkt wieder auf Achsenhöhe. Der Sinus erreicht null."],
@@ -127,6 +127,6 @@ sequence([
  {paper:"linen",paint:repeats,lines:[
    [236,"Negative Winkel messen in Gegenrichtung. Beim Spiegeln an der Waagerechten bleibt der Kosinus gleich. Nur der Sinus wechselt sein Vorzeichen."],
    [245,"Vergleiche den markierten Punkt bei π/3 mit dem nach einer halben Umdrehung. Am gegenüberliegenden Punkt wechseln beide Vorzeichen."],
-   [254,"Noch eine halbe Runde führt an denselben Ort zurück. Beide Funktionen wiederholen sich nach 2π, für jeden Startwinkel.","sin(x + 2π) = sin x   ·   cos(x + 2π) = cos x"]
+   [254,"Noch eine halbe Runde führt an denselben Ort zurück. Beide Funktionen wiederholen sich nach 2π, für jeden Startwinkel.","sin(x + 2π) = sin x\ncos(x + 2π) = cos x"]
  ]}
 ],{cover:228});
