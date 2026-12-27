@@ -341,7 +341,8 @@
     "m10a07": "src/m10a07/tour.js · Fehlschluss 22 %, exakter Zwischenradius und neue Probe mit fallender Menge geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10a08": "src/m10a08/tour.js · Differenzenquotient, Grundlinie und Vorhersage einschließlich alternativer Parabel und Gegenprüfung am vierten Wert. Acht Ascent-Ansichten, strict bestanden.",
     "review-10A": "tools/math/playlist-tour.js 10A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Formelarbeit, Zinseszins, Modellgrenze und alle vier Belegaufgaben mit Ausblick auf 10B geprüft.",
-    "m10b01": "src/m10b01/main.js · Messbild 40 % zwischen den Zeitstempeln von zwei und vier Stunden, Halbwertszeit und Uhrzeiger geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m10b01": "src/m10b01/main.js · Messbild 40 % zwischen den Zeitstempeln von zwei und vier Stunden, Halbwertszeit und Uhrzeiger geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m10b02": "src/m10b02/main.js · Lichtpunkt und Kurve mit gleicher Projektion gespiegelt. Bedingungen, fallende Basis, Rundungen und Zeitprobe geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

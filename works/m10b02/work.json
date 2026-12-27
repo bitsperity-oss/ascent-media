@@ -1,0 +1,32 @@
+{
+  "name": "m10b02",
+  "title": {
+    "de": "Die Uhr rückwärts lesen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Logarithmic Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.133333333333334,
+  "summary": {
+    "de": "Was muss ich als Exponenten einsetzen? Folge einem Lichtpunkt von der Potenz zu ihrer Umkehrung und finde den fehlenden Zeitstempel."
+  },
+  "description": {
+    "de": "Vom Wertepaar zur Spiegelung an y = x. Entdecke die Definition des Logarithmus, die Bedingungen an Basis und Argument sowie die Umkehrung für eine wachsende und eine fallende Kurve. Die Probe im Farbstoffmodell schließt den Kreis."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
