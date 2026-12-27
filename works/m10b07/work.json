@@ -1,0 +1,32 @@
+{
+  "name": "m10b07",
+  "title": {
+    "de": "Der erste volle Tag"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponential and Logarithmic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Ein Foto pro Tag und ein Modell für jede Zwischenzeit. Unterscheide das Erreichen einer Grenze vom ersten Messpunkt jenseits der Grenze."
+  },
+  "description": {
+    "de": "Ein Kurztest mit zwei unabhängigen Fällen. Bestimme zuerst die Verdopplung eines wachsenden Bestands und dann die Halbierung einer abnehmenden Menge."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
