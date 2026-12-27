@@ -1,0 +1,32 @@
+{
+  "name": "m09i07",
+  "title": {
+    "de": "Was kommt nach dem dritten Jahr?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 1.75,
+  "summary": {
+    "de": "Was folgt auf 4, 6, 8 und auf 4, 6, 9? Bestimme zwei einfache Regeln und prüfe, ob die Daten eine einzige Fortsetzung erzwingen."
+  },
+  "description": {
+    "de": "Ein Kurztest über Differenz und Quotient. Ein zusätzlicher Term entlarvt die Mehrdeutigkeit eines Zahlenmusters. Danach folgen zwei neue, abnehmende Folgen zum unabhängigen Prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
