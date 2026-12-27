@@ -1,0 +1,32 @@
+{
+  "name": "m11h06",
+  "title": {
+    "de": "Sechs Plätze am Fenster"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Binomial Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 5.416666666666667,
+  "summary": {
+    "de": "Sechs Töpfe am Fenster, vier grüne Spitzen. Berechne die Chance auf dein eigenes Muster und auf alle passenden Beete."
+  },
+  "description": {
+    "de": "Wähle vier der sechs Pflanzen. Trenne Keimchance und Gegenchance, bestimme den Faktor für die Platzwahl und unterscheide genau vier von mindestens vier. Ein ungleiches Fensterbrett prüft die Modellannahmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
