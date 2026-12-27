@@ -593,7 +593,8 @@
     "m12h02": "src/m12h02/main.js · Kippachse, Unabhängigkeit, beide Laufrichtungen, Punktprobe mit Gegenpunkt und Stützpunktwechsel an Schnitten und sieben Zwischenbildern geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12h03": "src/m12h03/tour.js · Achsen mit Maus, Touch und Tastatur platziert, vertauschte Spuren und Einzelpunkt abgefangen, umgekehrte und skalierte Parametrisierungen sowie X außerhalb des Dreiecks geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12h04": "src/m12h04/main.js · Kreuzprodukt, Kürzung, Gegenrichtung, beide Implikationen, Prüf- und Gegenpunkt sowie Verschiebung der Ebene über die rechte Seite geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12h05": "src/m12h05/tour.js · Nullrichtung und Gegenrichtung, Lotproben, Normalenform, umgestellte Bruchgleichung und Grenzen des Dachdreiecks geprüft. Exakte Gleichungstests bestanden. Acht Ascent-Ansichten, strict bestanden."
+    "m12h05": "src/m12h05/tour.js · Nullrichtung und Gegenrichtung, Lotproben, Normalenform, umgestellte Bruchgleichung und Grenzen des Dachdreiecks geprüft. Exakte Gleichungstests bestanden. Acht Ascent-Ansichten, strict bestanden.",
+    "m12h06": "src/m12h06/main.js · Sichtstrahlen gegen verdeckte Linienabschnitte geprüft, drei Kantenansichten, Zeilenübergang und unabhängige Fallunterscheidung mit n · u in sechs Zwischenbildern kontrolliert. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

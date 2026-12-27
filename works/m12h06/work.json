@@ -1,0 +1,32 @@
+{
+  "name": "m12h06",
+  "title": {
+    "de": "Eine Gerade in der Felswand"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Gaussian Elimination"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 4.3,
+  "summary": {
+    "de": "Eine Visierlinie trifft die Felswand, streift sie der Länge nach oder läuft vorbei. Lies dieselben drei Fälle im Gaußverfahren."
+  },
+  "description": {
+    "de": "Ein Kameraschwenk bis zur Kantenansicht macht verborgene und sichtbare Linien verständlich. Einsetzen und Zeilenumformungen liefern unabhängig dieselben drei Möglichkeiten für die Lage einer Geraden zu einer Ebene."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
