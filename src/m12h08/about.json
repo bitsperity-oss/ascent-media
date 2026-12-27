@@ -1,0 +1,33 @@
+{
+  "name": "m12h08",
+  "title": {
+    "de": "Mitten durchs Dach"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Planes in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 2.0166666666666666,
+  "summary": {
+    "de": "Finde den Durchstoßpunkt und prüfe, ob die Gerade senkrecht auf der Dachfläche steht."
+  },
+  "description": {
+    "de": "Zwei Kurzaufgaben zur Lage von Geraden und Ebenen. Die zweite beginnt mit einer neuen Rechnung und einem eigenen Leistungsnachweis. Auch negative Parameter und exakte Bruchkoordinaten sind möglich."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
