@@ -1,0 +1,32 @@
+{
+  "name": "m07a02",
+  "title": {
+    "de": "Der kleinste Baustein"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Prime Factorization"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.8666666666666667,
+  "summary": {
+    "de": "24 Kiesel, zwei Zerlegungen. Wie weit lassen sich die Faktoren teilen, und welche Rolle spielt die Eins?"
+  },
+  "description": {
+    "de": "Lege 24 Steine in verschiedene Rechtecke. Zwei verzweigte Zerlegungen führen zu denselben Primfaktoren. An einer einzelnen Reihe wird klar, welche positiven Teiler eine Primzahl besitzt und warum die Eins eine besondere Rolle spielt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

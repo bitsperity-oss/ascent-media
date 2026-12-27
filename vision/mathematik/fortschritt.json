@@ -28,7 +28,8 @@
     "review-V8": "tools/math/playlist-tour.js V8 · Desktop und Mobil, Rückkehr und Begleitblatt. Stellenwechsel des Platzhalters und Rückgriff aus 7F. Fünf neue Heftwege zu Geraden, Tabellen, Mustern und Hochrechnen, Potenzen aus V1.",
     "mv09": "src/mv09/tour.js · Median und Mittelwert vertauscht, 15 mit dem Mittelwert verwechselt und die korrigierten Antworten beider Datensätze getestet. Acht Ascent-Ansichten, strict bestanden.",
     "review-V9": "tools/math/playlist-tour.js V9 · Desktop und Mobil, Rückkehr und Begleitblatt. Sieben zusätzliche Heftwege zu Häufigkeit, Verteilung, Diagrammen und Spannweite. Sortieren erhält die Anzahlen, Verteilen die Summe.",
-    "m07a01": "src/m07a01/tour.js · 3 und 4 treffen sich bei 12, 3 und 3 bei 3. Start, Pause, Geräusche, Einzelschritt, Grenzwerte und Reset geprüft. Gruppenmodell testet alle 25 Paare. Acht Ascent-Ansichten, strict bestanden."
+    "m07a01": "src/m07a01/tour.js · 3 und 4 treffen sich bei 12, 3 und 3 bei 3. Start, Pause, Geräusche, Einzelschritt, Grenzwerte und Reset geprüft. Gruppenmodell testet alle 25 Paare. Acht Ascent-Ansichten, strict bestanden.",
+    "m07a02": "src/m07a02/main.js · 172 s, 23 Schnitte. 3·8, 4·6 und 2·12, Teiler von 1 bis 6, Ausklang mit Paritätsargument. Alle Sprungziele geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
