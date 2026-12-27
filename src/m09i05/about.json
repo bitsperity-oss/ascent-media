@@ -1,0 +1,32 @@
+{
+  "name": "m09i05",
+  "title": {
+    "de": "Wenn sich fast alles aufhebt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Finite Sums and Series"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Eine zweite Zeile rückt um eine Stelle. Beim Subtrahieren bleiben nur zwei Terme übrig. Was passiert beim Faktor eins?"
+  },
+  "description": {
+    "de": "Entdecke die endliche geometrische Summe. Eine verschobene Kopie erklärt die Differenz S − qS. Zwei Zahlenbeispiele und die Sonderfälle q = 1 und q = 0 prüfen, wie weit die Formel trägt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
