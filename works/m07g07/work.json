@@ -1,0 +1,32 @@
+{
+  "name": "m07g07",
+  "title": {
+    "de": "Der letzte zulässige Wert"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Inequalities"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Wo endet der zulässige Bereich? Löse die Ungleichung und prüfe einen Wert an der Grenze und einen knapp daneben."
+  },
+  "description": {
+    "de": "Eine negative Zahl dreht die Richtung um. Gib die vollständige Halbgerade ein und prüfe sie am Beispiel. Im zweiten Versuch verändert sich auch die Grenze selbst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
