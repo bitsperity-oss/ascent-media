@@ -392,7 +392,8 @@
     "m10g05": "src/m10g05/tour.js · Vollständige Summenmarkierung, Schnitt und Produkt gegen alle 36 Paare geprüft. Der Wechsel zur Summe acht verlangt ein neues Urteil. Acht Ascent-Ansichten, strict bestanden.",
     "m10g06": "src/m10g06/tour.js · Bedingung in der Tafel per Touch und Tastatur ein- und ausgeblendet. 60, 75 und 20 Prozent sowie unabhängige Anschlussprobe am Grat mit getrennten Bezugsgruppen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10g07": "src/m10g07/tour.js · Sensorangabe und gesuchte Richtung, 1 000 Nächte mit 135 Alarmen und zweite Grundrate mit 18 von 117 Alarmen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-10G": "tools/math/playlist-tour.js 10G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Die Vierfeldertafel ordnet denselben Tagen beide Baumrichtungen zu. Unabhängigkeit, Gegenbeispiel, Abdecken und Transfer zur Eule geprüft. Blatt mit drei Aufgaben."
+    "review-10G": "tools/math/playlist-tour.js 10G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Die Vierfeldertafel ordnet denselben Tagen beide Baumrichtungen zu. Unabhängigkeit, Gegenbeispiel, Abdecken und Transfer zur Eule geprüft. Blatt mit drei Aufgaben.",
+    "m10h01": "src/m10h01/tour.js · Äpfel, Birnen und Pflaumen auf drei Schalen. Geprüft sind Umschichten, leere Mitte, Vorratsgrenze, Reset und die Lage jedes Stapels bis zehn Früchte. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

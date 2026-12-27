@@ -1,0 +1,17 @@
+.harvest-art{cursor:grab;touch-action:pan-y}
+.harvest-art:active{cursor:grabbing}
+.harvest-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:8px 5px 0}
+.harvest-controls>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;text-align:center;padding:5px;font-size:17px}
+.harvest-controls strong{grid-column:span 3;font-size:15px;font-weight:550;margin-bottom:5px}
+.harvest-controls .round{background:var(--milk);border:1px solid var(--line);width:38px;min-height:38px;height:38px;padding:2px}
+.harvest-status{display:block;font-size:16px;line-height:1.35;color:var(--quiet);text-align:center;padding:7px 8px 12px}
+.harvest-shapes{display:flex;justify-content:center;gap:7px;padding:0 6px 12px}
+.harvest-shapes button{background:var(--milk);padding:7px 12px;font-size:16px}
+.harvest-shapes button[aria-pressed=true]{background:var(--pine);color:var(--milk)}
+@media(max-width:620px){
+  .harvest-controls{padding-inline:1px;gap:1px}
+  .harvest-controls>div{font-size:15px;padding-inline:1px}
+  .harvest-controls .round{min-width:31px;width:32px;height:36px}
+  .harvest-controls .icon{width:17px}
+  .harvest-shapes button{font-size:15px}
+}

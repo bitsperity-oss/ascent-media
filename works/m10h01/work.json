@@ -1,0 +1,32 @@
+{
+  "name": "m10h01",
+  "title": {
+    "de": "Die Erntewaage"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "Verschiebe Holzfrüchte auf drei Schalen. Wandert der Schwerpunkt immer zu der Schale mit den meisten Früchten?"
+  },
+  "description": {
+    "de": "Die Auflage rückt unter den gemeinsamen Schwerpunkt gleich schwerer Figuren. Du kannst Früchte verteilen, umlegen, vom Balken nehmen und ihre Form tauschen. Vergleiche zwei Anordnungen mit derselben Mitte."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
