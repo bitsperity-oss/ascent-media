@@ -1,0 +1,33 @@
+{
+  "name": "m12a07",
+  "title": {
+    "de": "Eine besondere Tangente"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 1.8,
+  "summary": {
+    "de": "Die Tangente trifft die Kurve bei null. Welche Funktion behält an jeder Stelle dieselbe Zahl als Höhe und als Steigung?"
+  },
+  "description": {
+    "de": "Finde zu einer Anfangshöhe einen Funktionsterm, der beim Ableiten erhalten bleibt. Bestimme seine Tangente und prüfe eine Verwechslung mit der Tangentengeraden. Eine zweite Anfangshöhe verändert den Verlauf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
