@@ -1,0 +1,32 @@
+{
+  "name": "m11b07",
+  "title": {
+    "de": "Ein Punkt fehlt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Kürze einen Bruch, ohne die verbotene Stelle zu verlieren. Bestimme den Grenzwert und die stetige Ergänzung. Prüfe danach eine bereits gefüllte Lücke."
+  },
+  "description": {
+    "de": "Zwei Kurzaufgaben zur hebbaren Unstetigkeit. Es zählt sowohl der Term in der Umgebung als auch der Wert am Punkt. Der Graph blendet die jeweils passende Ergänzung nach dem Nachweis ein."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

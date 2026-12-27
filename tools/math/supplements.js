@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "11B":[
+    ["Am Steg verläuft ein Profil links von x = 3 nach h(x) = x² − 5 und ab x = 3 nach h(x) = ax − 2. Bestimme a für einen stetigen Anschluss. Kann man bei a = 1 nur durch Versetzen des einzelnen Punkts bei 3 Stetigkeit herstellen?",
+     "Die linke Grenzhöhe ist 9 − 5 = 4, rechts ergibt sich 3a − 2. Aus 3a − 2 = 4 folgt a = 2. Die rechte Regel liefert dann auch h(3) = 4. Für a = 1 strebt die Höhe von rechts gegen 1. Kein einziger Funktionswert kann gleichzeitig 1 und 4 sein.",["8C","9D"]],
+    ["Prüfe den Schluss, zwischen −1 und 1 habe sowohl f(x) = x³ + 2x − 2 als auch g(x) = 2/x eine Nullstelle, da sich die Randzeichen jeweils unterscheiden. Halbiere ein zulässiges Suchintervall zweimal und begründe, ob die Nullstelle eindeutig ist.",
+     "Für f sind die Randwerte −5 und 1. Das Polynom ist stetig. f(0) = −2, also bleibt [0, 1]. Wegen f(0,5) = −0,875 bleibt danach der Bereich von 0,5 bis 1. Die Summe der streng wachsenden Funktionen x³ und 2x, um 2 verschoben, steigt streng. Die Nullstelle ist eindeutig. g hat bei 0 eine Polstelle und kann mit Zähler 2 nirgends null sein.",["8E","10D"]]
+  ],
   "11A":[
     ["Ein Signal weicht im Schritt n ≥ 1 um (−1)ⁿ · 4/(n + 1) cm von der Mitte ab. Liegen alle Werte ab n = 15 im offenen Band mit Radius 0,25 cm? Bestimme den ersten sicheren Index und begründe, ob ein Grenzwert existiert.",
      "Bei n = 15 ist der Betrag 4/16 = 0,25 cm. Er liegt noch auf dem Rand. Ab n = 16 gilt 4/(n + 1) ≤ 4/17 < 0,25. Für jedes ε > 0 genügt N > 4/ε. Für n ≥ N ist der Betrag dann kleiner als ε. Trotz wechselnder Vorzeichen konvergiert die Abweichung gegen null.",["9I","10J"]],
