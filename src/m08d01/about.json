@@ -1,0 +1,32 @@
+{
+  "name": "m08d01",
+  "title": {
+    "de": "Auf beiden Ufern"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Affine Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1,
+  "summary": {
+    "de": "Zwei Pegellatten im Mondlicht. Die tiefer gestartete Spur holt auf. Einmal schließt sich das Licht zu einer Linie über dem Wasser."
+  },
+  "description": {
+    "de": "Ein kurzer Film über zwei Lichtpunkte auf derselben Höhenskala. Für jede vergangene Minute klettert der linke um zwei Zentimeter und der rechte um einen. Beobachte den Moment, in dem sich beide Spiegelbilder treffen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
