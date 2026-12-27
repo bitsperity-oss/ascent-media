@@ -98,8 +98,8 @@ function missing({ctx,p,m}){
 sequence([
  {paper:"linen",paint:correspondence,lines:[
   [0,"Die Zeit aus dem Farbstoffbild ist im Exponenten versteckt. Beginnen wir mit der vertrauten Basis zwei. Zwei hoch zwei ergibt vier."],
-  [8,"Auch negative Exponenten sind erlaubt. Zwei hoch minus eins ergibt ein Halb. Die linke Seite der Zuordnung enthält Exponenten."],
-  [15,"Drehe die Pfeile um. Bei welchem Exponenten ist das Ergebnis ein Halb? Dieser gesuchte Exponent heißt Logarithmus von einem Halb zur Basis zwei."],
+  [8,"Links stehen die Exponenten. Auch negative sind erlaubt. Zwei hoch minus eins ergibt ein Halb."],
+  [15,"Kehre die Pfeile um. Welcher Exponent liefert ein Halb? Er heißt Logarithmus von einem Halb zur Basis zwei."],
   [23,"Die tiefgestellte Zwei ist die Basis. Die Zahl in der Klammer heißt Argument. Das Ergebnis ist ein Exponent."],
   [30,"Die Eins liefert null, denn jede positive Basis hoch null ist eins.","log₂(1) = 0"]
  ]},
