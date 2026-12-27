@@ -1,0 +1,32 @@
+{
+  "name": "m10c06",
+  "title": {
+    "de": "Über die Schlucht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 5.266666666666667,
+  "summary": {
+    "de": "Eine Strecke liegt über der Schlucht. Ein einziges Lot erschließt zwei Sätze, auch dann, wenn sein Fuß außerhalb des Dreiecks liegt."
+  },
+  "description": {
+    "de": "Die Höhe eines Dreiecks und eine gerichtete Projektion liefern Sinussatz und Kosinussatz. Folge dem Übergang zum stumpfen Winkel, prüfe die Sonderfälle und wähle für eine Peilung das passende Verfahren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
