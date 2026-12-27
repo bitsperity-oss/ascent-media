@@ -436,7 +436,8 @@
     "m11a02": "src/m11a02/main.js · Offene Toleranzbänder, Lupe auf 9 und 10, alternierender Gegenfall und Abschätzung für beliebiges ε. Acht Ascent-Ansichten, strict bestanden.",
     "m11a03": "src/m11a03/tour.js · Gegenbeispiel zur Konvergenz, engste Schranken und Vorzeichen der Differenz. Punktfolgen nach der Festlegung. Acht Ascent-Ansichten, strict bestanden.",
     "m11a04": "src/m11a04/tour.js · Holzstreifen und Subtraktion, Karten und eigener Beweis mit Kriterien, q = −2 und q = 1. Acht Ascent-Ansichten, strict bestanden.",
-    "m11a05": "src/m11a05/main.js · Offene Messlehre, wechselnde Startindizes und Umkehrung der Quantoren. Exakter Grenzfall 3/30 = 0,1. Acht Ascent-Ansichten, strict bestanden."
+    "m11a05": "src/m11a05/main.js · Offene Messlehre, wechselnde Startindizes und Umkehrung der Quantoren. Exakter Grenzfall 3/30 = 0,1. Acht Ascent-Ansichten, strict bestanden.",
+    "m11a06": "src/m11a06/tour.js · Rand bei 100, strikte Wahl und Abschätzung für alle n ≥ N. Neue Probe mit 5/(2n + 1) und Vorzeichenwechsel. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

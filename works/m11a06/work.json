@@ -1,0 +1,33 @@
+{
+  "name": "m11a06",
+  "title": {
+    "de": "Der erste sichere Index"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Finde den ersten sicheren Index für 1/n und entwickle eine Regel für jede positive Toleranz. Danach folgt eine neue Probe mit wechselndem Vorzeichen."
+  },
+  "description": {
+    "de": "Prüfe den Grenzfall am Rand eines offenen Bandes, begründe die Aussage für alle späteren Indizes und übertrage sie auf eine Folge mit ungeradem Nenner."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
