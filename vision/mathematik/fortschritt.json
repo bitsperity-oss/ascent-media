@@ -368,7 +368,8 @@
     "m10d06": "src/m10d06/tour.js · Nach der ersten Probe wechselt die Lage der Berührung. Der neue Fall enthält zusätzlich ein äußeres Minus. Die Vorzeichentabelle entsteht durch exaktes Einsetzen. Acht Ascent-Ansichten, strict bestanden.",
     "m10d07": "src/m10d07/tour.js · Die Prüfung akzeptiert die ausmultiplizierte und die faktorisierte Form. Grad, Vielfachheiten und Normierung werden einzeln kontrolliert, danach eine veränderte Höhenmessung. Acht Ascent-Ansichten, strict bestanden.",
     "review-10D": "tools/math/playlist-tour.js 10D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Die sieben Werke verbinden Profil, Teilung, Vorzeichenwechsel und minimalen Grad. Rückweg zur Nullstelle auch mit nichtpositiven Hilfswerten geprüft.",
-    "m10e01": "src/m10e01/tour.js · Alle Kombinationen sind auf Abgeschlossenheit und Abstandstreue geprüft. Doppelte Punktbilder auf Achsen werden nur einmal gezählt. Touch, Zeichnen per Tastatur und Rücknahme getestet. Acht Ascent-Ansichten, strict bestanden."
+    "m10e01": "src/m10e01/tour.js · Alle Kombinationen sind auf Abgeschlossenheit und Abstandstreue geprüft. Doppelte Punktbilder auf Achsen werden nur einmal gezählt. Touch, Zeichnen per Tastatur und Rücknahme getestet. Acht Ascent-Ansichten, strict bestanden.",
+    "m10e02": "src/m10e02/main.js · Gegenpunkte, Vorzeichen und Grenzen der getrennten Funktionsäste für positive und negative Exponenten getestet. Die bewegte Wertetafel kennzeichnet Näherungen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
