@@ -1,0 +1,32 @@
+{
+  "name": "m09c07",
+  "title": {
+    "de": "Drei Gesetze an einem Ast"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Eine Klammer, eine Wurzel und ein Bruchstrich. Entscheide an jedem Schritt, welches Potenzgesetz gerade gebraucht wird."
+  },
+  "description": {
+    "de": "Führe den Ausdruck für jede positive Basis a auf eine einzige Potenz zurück. Schreibe ihn auch mit einer Quadratwurzel und prüfe beide Wege mit a = 4."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
