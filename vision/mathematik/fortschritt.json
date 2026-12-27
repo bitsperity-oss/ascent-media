@@ -371,7 +371,8 @@
     "m10e01": "src/m10e01/tour.js · Alle Kombinationen sind auf Abgeschlossenheit und Abstandstreue geprüft. Doppelte Punktbilder auf Achsen werden nur einmal gezählt. Touch, Zeichnen per Tastatur und Rücknahme getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m10e02": "src/m10e02/main.js · Gegenpunkte, Vorzeichen und Grenzen der getrennten Funktionsäste für positive und negative Exponenten getestet. Die bewegte Wertetafel kennzeichnet Näherungen. Acht Ascent-Ansichten, strict bestanden.",
     "m10e03": "src/m10e03/tour.js · Alle drei Diagnosen mit falschen und richtigen Werten geprüft. Bei der Kürzung bleibt x = 1 ausgeschlossen. Annäherung beidseitig bis zum Abstand 0,001. Acht Ascent-Ansichten, strict bestanden.",
-    "m10e04": "src/m10e04/main.js · Horizontale und vertikale Testlinie mit allen Treffern auf gleich skalierten Achsen. Strenge Monotonie und beide Verkettungen mit Gegenprobe für negative Zahlen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m10e04": "src/m10e04/main.js · Horizontale und vertikale Testlinie mit allen Treffern auf gleich skalierten Achsen. Strenge Monotonie und beide Verkettungen mit Gegenprobe für negative Zahlen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m10e05": "src/m10e05/tour.js · Alle drei Graphen mit Zielkoordinaten, Wurzelrand und Variablenwechsel durchgerechnet. Direkter Mausklick, Touch, Bruch- und Tastatureingabe getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
