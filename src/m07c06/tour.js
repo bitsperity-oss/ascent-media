@@ -1,5 +1,6 @@
+import { nextCase } from "../../tools/math/next-case.js";
 import { attempt } from "../../tools/math/worksheet.js";
-export default async function({assert,frame,snap,bounds}){
+const initial=async function({assert,frame,snap,bounds}){
   await attempt(frame,{difference:2});
   assert.match(await frame.locator(".result:visible").innerText(),/Endstand/);
   const c=frame.locator(".scale-height"),b=await c.boundingBox();
@@ -11,3 +12,14 @@ export default async function({assert,frame,snap,bounds}){
   await snap("anstieg");
   await bounds();
 }
+
+export default nextCase(initial,{
+  "mistake": {
+    "change": "-0,5",
+    "up": 3.5
+  },
+  "answer": {
+    "change": "−2−1,5",
+    "up": 2
+  }
+});

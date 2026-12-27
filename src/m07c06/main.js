@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number } from "../../shared/math/tasks/answer.js";
 import { pointer } from "../../shared/math/tasks/pointer.js";
 import { signed } from "../../shared/math/view/walk.js";
@@ -34,10 +34,15 @@ const level=pointer({min:-6,max:1,start:-5,vertical:true,pick:(x,v)=>(100-v)/40,
       label(ctx,"Änderung +2 cm",518,228,{size:29,color:p.ink});
     }
   }});
-exercise({decoration:false,lead:"Eine feste Marke am Steg bestimmt die Null. Die Skala zählt nach oben positiv.",
+shortTest({decoration:false,lead:"Eine feste Marke am Steg bestimmt die Null. Die Skala zählt nach oben positiv.",
   steps:[{title:"Zwei Tage am Steg",question:"Gestern stand der Pegel bei −2,5 cm. Heute zeigt er −0,5 cm. Stelle den heutigen Stand ein und gib die Änderung mit der richtigen Richtung an.",
     widget:level,validate:v=>v.position===-1?null:"Stelle zuerst den Endstand ein. Ein kleiner Schritt nach unten von der Null entspricht −0,5 cm.",
     fields:[number("difference","Änderung",2,{unit:"cm",wrong:"Wandere auf der Skala vom gestrigen Stand zum heutigen. Gehst du aufwärts oder abwärts?"})],
     hint:"Ziehe den Anfangsstand vom Endstand ab. Vier kleine Schritte entsprechen hier zwei Zentimetern.",
     solution:"−0,5 cm − (−2,5 cm) = +2 cm. Der Pfeil zeigt nach oben. Der Pegel ist gestiegen, beide Messwerte liegen unter null."}],
-  ending:"Das Plus der Änderung sagt etwas über die Richtung. Der neue Stand kann trotzdem negativ sein."});
+  ending:"Das Plus der Änderung sagt etwas über die Richtung. Der neue Stand kann trotzdem negativ sein."}, {title:"Eine Nacht mit Frost",
+  question:"Am Abend zeigt das Thermometer 1,5 °C. Am Morgen steht es bei −2 °C. Berechne die Änderung mit Vorzeichen. Wie groß müsste danach der Anstieg sein, um genau 0 °C zu erreichen?",
+  fields:[number("change","Änderung über Nacht","−3,5",{unit:"°C",wrong:"Berechne Endstand minus Anfangsstand. Du überquerst die Null in Richtung kleinerer Zahlen."}),
+    number("up","Anschließender Anstieg",2,{unit:"°C",wrong:"Starte bei minus zwei. Du willst jetzt nur bis null zurück."})],
+  hint:"Die Temperatur fällt erst um 1,5 Grad bis null und dann noch um zwei Grad.",
+  solution:"Über Nacht ist die Änderung −2 − 1,5 = −3,5 °C. Von −2 °C zurück bis 0 °C steigt die Temperatur um 2 °C."});
