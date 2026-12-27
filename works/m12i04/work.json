@@ -1,0 +1,33 @@
+{
+  "name": "m12i04",
+  "title": {
+    "de": "Drei Arten von Winkeln"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.7333333333333334,
+  "summary": {
+    "de": "Geraden haben Richtungen, Ebenen Normalen. Beim Lichtstrahl kommt es auf den fehlenden Teil eines rechten Winkels an."
+  },
+  "description": {
+    "de": "Drei Winkelarten aus einer geometrischen Idee. Eine Drehung in die Schnittansicht zeigt die beiden Winkel an gefalteten Ebenen. Die Projektion des Strahls führt zur Sinusformel und zum Test der Grenzfälle."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
