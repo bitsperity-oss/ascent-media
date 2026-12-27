@@ -114,7 +114,7 @@ sequence([
    [162,"Warum bleibt die Wurzel zwischen den Seiten? Wären beide kleiner, wäre die Fläche kleiner als sieben."],
    [169,"Wären beide größer, wäre auch das Produkt größer als sieben. Die zwei Seiten schließen die Wurzel ein."],
    [176,"Nennen wir den neuen Mittelwert m. Sein Quadrat ist das Quadrat der Summe geteilt durch vier."],
-   [183,"Ziehe sieben ab, also das Produkt x mal y. Es bleibt ein Viertel vom Quadrat der Differenz. Das ist niemals negativ.","(x² + 2xy + y² − 4xy) / 4"],
+   [183,"Ziehe xy = 7 ab. Übrig bleibt ein Viertel des Differenzquadrats. Das ist nie negativ.","(x² + 2xy + y² − 4xy) / 4"],
    [190,"Daher ist m mindestens so groß wie die Wurzel, die neue andere Seite höchstens so groß."]
  ]},
  {paper:"tide",paint:finish,lines:[
