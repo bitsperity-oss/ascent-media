@@ -12,7 +12,7 @@ export function sample(items,count,rng){
 export function strata(items,by,counts,rng){
   const groups=new Map();
   for(const item of items){
-    const k=by(item);
+    const k=String(by(item));
     if(!groups.has(k))groups.set(k,[]);
     groups.get(k).push(item);
   }

@@ -1,0 +1,5 @@
+.survey-plan,.survey-rows{padding:9px 14px;background:var(--milk);font-size:16px}
+.survey-plan label{display:block;margin:6px 0}
+.survey-plan select{display:block;width:100%;border:1px solid var(--line);border-radius:8px;min-height:44px;background:white;color:var(--ink);font-size:16px;padding:5px}
+.survey-rows p{margin:8px 0;font-size:18px}
+.commit-pane+.actions{font-size:16px;background:var(--milk)}

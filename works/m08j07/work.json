@@ -1,0 +1,32 @@
+{
+  "name": "m08j07",
+  "title": {
+    "de": "Ein fairer Vergleich"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Entwirf eine faire Blütenzählung für zwei Wiesen. Wähle Flächen, Losverfahren und Zählregel, dann rechne mit deinen eigenen Stichproben."
+  },
+  "description": {
+    "de": "Ziehe je vier, acht oder zwölf gleich große Felder. Du kannst über die ganze Wiese oder innerhalb jeder Reihe losen. Die Zählungen hängen von deiner Auswahl ab. Begrenze deine Aussage auf das, was die Stichproben tatsächlich zeigen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

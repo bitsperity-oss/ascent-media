@@ -205,7 +205,9 @@
     "m08j03": "src/m08j03/tour.js · Reihenfolge der Griffe, falsch platziertes Quartil, alle fünf Kennwerte und Verwechslung von Spannweite und Quartilsabstand geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08j04": "src/m08j04/tour.js · Vier feste Marken, Spannweite 27, Prüfgrenze 12 und beide Regeln für die Arme geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08j05": "src/m08j05/main.js · 32 Modellfelder, Mittelwerte 7, 3,625, 4,25 und 3,125 sowie Vollzählung und Auswahlchance 8/32 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08j06": "src/m08j06/tour.js · Zwei eigene Gegenbeispiele mit Spannweite 6 und 7, identischer Median und Fehlversuch ohne Streuung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08j06": "src/m08j06/tour.js · Zwei eigene Gegenbeispiele mit Spannweite 6 und 7, identischer Median und Fehlversuch ohne Streuung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08j07": "src/m08j07/tour.js · Zwei Losverfahren, gleich große Flächen, Zählregeln und exakte Mittelwerte geprüft. Nummerierte Schichten und erneuter Test von 7J02. Acht Ascent-Ansichten, strict bestanden.",
+    "review-8J": "tools/math/playlist-tour.js 8J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Begleitblatt, Quartilsabstand beim Fischfang sowie Rückkehr nach dem eigenen Stichprobenplan geprüft."
   },
   "resume": null
 }

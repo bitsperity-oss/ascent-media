@@ -1,0 +1,8 @@
+{
+  "name": "m08j07",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
