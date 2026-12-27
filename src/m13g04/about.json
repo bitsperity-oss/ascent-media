@@ -1,0 +1,32 @@
+{
+  "name": "m13g04",
+  "title": {
+    "de": "Zwei Enden der Verteilung"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 3.716666666666667,
+  "summary": {
+    "de": "Dieselbe Münze, eine neue Frage. Bei Abweichungen in beide Richtungen müssen sich zwei Ränder das Fehlerrisiko teilen."
+  },
+  "description": {
+    "de": "Teile das Signifikanzniveau vorab zu gleichen Teilen auf beide Seiten auf. Prüfe jede Randsumme samt Nachbarsäule, vergleiche symmetrische und schiefe Binomialverteilungen und untersuche eine Stichprobe, die für diese Regel zu klein ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
