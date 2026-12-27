@@ -1,0 +1,32 @@
+{
+  "name": "m12c08",
+  "title": {
+    "de": "Die dritte Wurzel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Newton's Method"
+  ],
+  "tags": [
+    "msc2020-97n40"
+  ],
+  "minutes": 5.7,
+  "summary": {
+    "de": "Drei Tangentenschritte und eine Gegenprobe. Bestimme selbst, wie viele Nachkommastellen der dritten Wurzel aus fünf du sicher angeben kannst."
+  },
+  "description": {
+    "de": "Leite die Newton-Abbildung als Bruch her. Rechne ab zwei drei Schritte mit dem Rechenfeld, bestimme den Rest des gerundeten Ergebnisses und schließe die wahre Wurzel durch Vorzeichen ein. Ein vergrößerter Ausschnitt trennt Stellenfehler und Rest."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
