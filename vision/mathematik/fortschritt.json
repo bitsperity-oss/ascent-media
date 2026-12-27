@@ -256,7 +256,8 @@
     "m09d01": "src/m09d01/tour.js · Griffe für Scheitel und Öffnung, Symmetrie, konstante Spannweite beim Verschieben, Randlagen und Rücksetzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09d02": "src/m09d02/main.js · Stellenweise Flächenwerte, Zwischenwerte, offener Rand und vollständiger Graph samt Symmetrie geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09d03": "src/m09d03/tour.js · Horizontalverschiebung und negativer Faktor, Reihenfolge beim Verschieben in y-Richtung sowie S′ und P′ im Raster geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09d04": "src/m09d04/main.js · Doppelte Schraffur, Flächenkorrektur, Probe außerhalb des Schnittbilds und Scheitel bei (3 | −9) geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09d04": "src/m09d04/main.js · Doppelte Schraffur, Flächenkorrektur, Probe außerhalb des Schnittbilds und Scheitel bei (3 | −9) geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09d05": "src/m09d05/tour.js · Form und Termwert getrennt, zwei Nullstellen in beliebiger Reihenfolge, fehlender Leitkoeffizient und drei im Raster gesetzte Punkte geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

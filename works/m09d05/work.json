@@ -1,0 +1,32 @@
+{
+  "name": "m09d05",
+  "title": {
+    "de": "Drei Namen für einen Bogen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Quadratic Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Ein Graph, drei Schreibweisen. Finde den Scheitel und die beiden Nullstellen und setze sie ins Koordinatensystem."
+  },
+  "description": {
+    "de": "Forme 2x² − 8x + 6 in Scheitel- und Produktform um. Vergleiche die Aussage jeder Darstellung und überprüfe am y-Achsenabschnitt, warum der Faktor zwei vor dem Produkt stehen bleibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
