@@ -232,7 +232,9 @@
     "m09a04": "src/m09a04/main.js · p/h = h/q mit starrer Vierteldrehung und markierten Projektionen, h² = pq als Flächenbild und Probe. Abschluss mit festem Durchmesser im Thaleskreis. Acht Ascent-Ansichten, strict bestanden.",
     "m09a05": "src/m09a05/tour.js · Gleicher Abstand vom ersten Pflock allein genügt nicht. Exakte Quadrate und Umkehrung, dann für alle drei verdeckten Seiten symbolische Terme und positive Längen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09a06": "src/m09a06/tour.js · Beide richtigen Eckpunkte per Desktop und Touch gesetzt. Falsche Ecke, Vorzeichen, Umweg statt Luftlinie sowie exaktes Abstandsquadrat geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09a07": "src/m09a07/tour.js · Beide Längen vor dem Quadrieren halbiert. Exakt √1,01, dann 1,005 m geprüft. Abgerundeter Zwischenwert und falscher Größenvergleich erkannt. Acht Ascent-Ansichten, strict bestanden."
+    "m09a07": "src/m09a07/tour.js · Beide Längen vor dem Quadrieren halbiert. Exakt √1,01, dann 1,005 m geprüft. Abgerundeter Zwischenwert und falscher Größenvergleich erkannt. Acht Ascent-Ansichten, strict bestanden.",
+    "m09a08": "src/m09a08/tour.js · Höhenmarke und beide vereinfachten Wurzeln, Abgrenzung zu √52 und doppelte Flächenprobe mit 39 cm² geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9A": "tools/math/playlist-tour.js 9A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Zwei Beweise, Umkehrung, Höhen- und Kathetensatz, Abstände und Rückkehr zum Seil. Druckbelege zu Zaun und räumlichem Flugvektor."
   },
   "resume": null
 }

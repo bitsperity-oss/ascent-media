@@ -1,0 +1,33 @@
+{
+  "name": "m09a08",
+  "title": {
+    "de": "Die Höhe aus dem Schattenriss"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Ein Lot teilt die Hypotenuse in vier und neun Zentimeter. Richte die Spitze ein und rekonstruiere das Dreieck bis zu den exakten Kathetenlängen."
+  },
+  "description": {
+    "de": "Rekonstruiere die Höhe zuerst aus den beiden Abschnitten. Bestimme dann beide Katheten mit dem Kathetensatz. Prüfe deine Lösung einmal an der Summe der Quadrate und ein zweites Mal am Flächeninhalt, ohne die Wurzeln zu runden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
