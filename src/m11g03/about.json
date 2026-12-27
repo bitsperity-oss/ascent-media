@@ -1,0 +1,33 @@
+{
+  "name": "m11g03",
+  "title": {
+    "de": "Spuren auf drei Wänden"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Lines in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 5.333333333333333,
+  "summary": {
+    "de": "Finde die drei Durchstiche einer Geraden. Konstruiere sie im Raum und grenze dann ein Stück der Geraden ab."
+  },
+  "description": {
+    "de": "Die yz-, xz- und xy-Ebene bilden drei Zeichenflächen. Trage die Spurpunkte ein, verbinde sie und markiere den geforderten Abschnitt. Was passiert bei einer Richtung parallel zur Wand?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
