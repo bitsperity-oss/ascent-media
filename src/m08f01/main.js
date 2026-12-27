@@ -1,11 +1,9 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { ceramic,moss } from "../../shared/math/material/mosaic.js";
-import { group,dot,line,label,polygon,trace } from "../../shared/math/view/draw.js";
-import { rightMark } from "../../shared/math/view/angles.js";
+import { moss } from "../../shared/math/material/mosaic.js";
+import { group,dot,line,label } from "../../shared/math/view/draw.js";
+import { rootDiamond } from "../../shared/math/view/root-diamond.js";
 import { mix } from "../../shared/math/core/numbers.js";
 const floor=moss(164),L=122;
-const inner=[[0,0],[L,0],[0,L]],outer=[[L,L],[0,L],[L,0]];
-const square=[[0,0],[L,0],[L,L],[0,L]],modes=["pearl","blue","pearl","blue"];
 const edge=L*Math.SQRT2;
 function measure(ctx,x,y,w,text,ink){
   line(ctx,[[x,y],[x+w,y]],ink,5);
@@ -16,32 +14,8 @@ function scene({ctx,p,m}){
   floor(ctx);
   const slit=m.range(4,11),leave=m.range(12,21),fit=m.range(21,29),turn=m.range(34,42);
   const aside=m.range(40,47),cx=mix(380,231,aside);
-  group(ctx,{x:cx,y:200,angle:turn*Math.PI/4},()=>{
-    for(let i=0;i<4;i++){
-      group(ctx,{angle:i*Math.PI/2},()=>{
-        const gap=(1-fit)*38;
-        if(!leave){
-          group(ctx,{x:gap,y:gap},()=>{
-            ceramic(ctx,square,{mode:modes[i]});
-            line(ctx,trace([[0,L],[L,0]],slit),"#774b26",3);
-          });
-        }else{
-          group(ctx,{x:38+leave*55,y:38+leave*55,opacity:1-leave},()=>ceramic(ctx,outer,{mode:modes[i]}));
-          group(ctx,{x:gap,y:gap},()=>{
-            ceramic(ctx,inner,{mode:modes[i],shadow:5*(1-fit)});
-            const alpha=m.range(14,19)*(1-m.range(30,34));
-            group(ctx,{opacity:alpha},()=>rightMark(ctx,p,[L,0],[0,0],[0,L],{size:20,ink:"#584527",weight:2.4}));
-          });
-        }
-      });
-    }
-    group(ctx,{opacity:m.range(28,32)},()=>{
-      const contour=[[0,-L],[L,0],[0,L],[-L,0]];
-      polygon(ctx,contour,null,"#ffecaf",4.2);
-      for(const [i,c] of contour.entries())
-        rightMark(ctx,p,contour[(i+3)%4],c,contour[(i+1)%4],{size:14,ink:"#715939"});
-    });
-  });
+  rootDiamond(ctx,p,{x:cx,unit:L,slit,leave,fit,turn,
+    rightAngles:m.range(14,19)*(1-m.range(30,34)),corners:m.range(28,32)});
   group(ctx,{opacity:1-m.range(8,12)},()=>measure(ctx,418,35,L,"1","#fff3c9"));
   group(ctx,{opacity:m.range(31,35)},()=>{
     dot(ctx,cx,200,39,"#173e3ceb","#ffecb4",2);
