@@ -1,0 +1,33 @@
+{
+  "name": "m08g01",
+  "title": {
+    "de": "Lichtfäden am See"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Vom Ruderboot führen zwei Lichtfäden zu festen Laternen. Ziehe einen Kreis über das Wasser und vergleiche die Blickrichtungen."
+  },
+  "description": {
+    "de": "Ein Boot bewegt sich auf einer Kreislinie zwischen zwei gegenüberliegenden Uferlichtern. Lass die Spuren als Fächer stehen und untersuche den Winkel am Boot. Auch an den beiden Anlegestellen gibt es etwas zu entdecken."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
