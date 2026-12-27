@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { sketch,samePoint } from "../models/sketch.js";
+import { checkCenter } from "../models/triangle-center.js";
 import { incircle } from "../models/geometry.js";
 import { circumcircle } from "../models/loci.js";
 import { distance } from "../models/plane.js";
@@ -30,4 +31,19 @@ test("feet give the same radius after moving the apex and reordering sides",()=>
     assert.ok(samePoint(out.points.D,circumcircle(...Object.values(base)).center));
     assert.equal(out.points.E,undefined);
   }
+});
+test("the assessment checks actual incidence and allows independent guide orders",()=>{
+  const base={A:[106,332],B:[651,332],C:[305,55]};
+  for(const [a,b] of [["A","B"],["C","A"],["C","B"]]){
+    const make=steps=>checkCenter(base,steps,{inside:true,lots:true,circle:true}).issue;
+    const guides=[["angle",a],["angle",b],["cross",1,0]];
+    assert.match(make(guides),/Lot/);
+    const normals=[...guides,["foot","D","AB"],["foot","D","BC"],["foot","D","CA"]];
+    for(const k of ["E","F","G"])assert.equal(make([...normals,["circle","D",k]]),undefined);
+    assert.match(make([...normals,["circle","D","A"]]),/Lotfuß/);
+  }
+  const mid=[["mid","CA"],["mid","AB"],["cross",0,1]];
+  assert.equal(checkCenter(base,mid).issue,undefined);
+  assert.ok(checkCenter(base,mid,{inside:true}).issue);
+  for(const k of ["A","B","C"])assert.equal(checkCenter(base,[...mid,["circle","D",k]],{circle:true}).issue,undefined);
 });

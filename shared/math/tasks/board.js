@@ -6,6 +6,7 @@ import { group,dot,line,polygon } from "../view/draw.js";
 import { straight,vertex,sweep } from "../view/construction.js";
 import { rightMark } from "../view/angles.js";
 import { distance } from "../models/plane.js";
+import { minus,times,unit as direction } from "../models/geometry.js";
 
 const tools={
   radius:["Zirkel mit Maß","Einstich","Radius"],
@@ -57,6 +58,8 @@ export function board({base,operations,unit=1,radii=[],paper="linen",alt,underla
       const placed=[];
       for(const [name,q] of Object.entries(data.points)){
         const candidates=offsets[name]?[offsets[name]]:[[0,-28],[-26,0],[26,0],[0,28],[-21,22],[22,22]];
+        const normal=data.items.find(it=>it.op==="foot"&&it.end===name);
+        if(normal&&!offsets[name])candidates.unshift(times(direction(minus(q,normal.a)),31));
         const offset=candidates.find(([u,v])=>{
           const pt=[q[0]+u,q[1]+v];
           return pt[0]>13&&pt[0]<747&&pt[1]>15&&pt[1]<385&&

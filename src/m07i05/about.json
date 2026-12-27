@@ -1,0 +1,33 @@
+{
+  "name": "m07i05",
+  "title": {
+    "de": "Wo die Wege gleich weit sind"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Plane in einem dreieckigen Garten ein rundes Beet. Konstruiere seinen Mittelpunkt, die drei Lotstrecken und den Inkreis."
+  },
+  "description": {
+    "de": "Drei Wege, ein Beet und drei Berührpunkte. Wähle die passenden Hilfslinien im Zeichenbrett, prüfe die Abstände zu allen drei Seiten und begründe, warum zwei Winkelhalbierende den Ort schon festlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
