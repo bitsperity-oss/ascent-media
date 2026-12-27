@@ -145,7 +145,9 @@
     "m08c04": "src/m08c04/tour.js · Achsenwahl, Start, Ende und Probe bei vier Minuten getrennt geprüft. Kurze Klicks und Touch korrigiert, alle sieben weiteren abhängigen Werke in acht Ansichten nachgeprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08c05": "src/m08c05/main.js · Becken und Graph bei zwölf Litern synchron angehalten. Dreieck, Zeichenmaßstab, Einheitenwechsel und Steigung null im Film geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08c06": "src/m08c06/tour.js · Vier Messwerte einzeln prüfbar, Abnahme, Extrempunkte mit Uhrzeit und Schätzung um neun getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m08c07": "src/m08c07/tour.js · Gegenprobe mit Abfluss, Bruchrechnung, alternative richtige Terme und der Fehlansatz 11 : 2 geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08c07": "src/m08c07/tour.js · Gegenprobe mit Abfluss, Bruchrechnung, alternative richtige Terme und der Fehlansatz 11 : 2 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08c08": "src/m08c08/tour.js · Vorsprung und Gleichstand, offener rechter Rand, Test mit viereinhalb Minuten und Fehlversuche geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-8C": "tools/math/playlist-tour.js 8C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Verknüpft Darstellungen, Funktionsbegriff, Extremstellen, Maßeinheit und Vergleich. Transfer auf eine Kerze, Grenzwerte der Zeit und sieben Einzelnachweise im Begleitmaterial."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m08c08",
+  "title": {
+    "de": "Zwei offene Ventile"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Inequalities"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Ein Fass läuft leer, das andere füllt sich. Wo kippt der Vergleich? Setze zwei Grenzpunkte und entscheide, welche dazugehören."
+  },
+  "description": {
+    "de": "Zwei Fässer am Hang verändern ihren Inhalt gleichmäßig. Bestimme das Zusammentreffen, vergleiche die Geraden und markiere für die ersten zehn Minuten alle Zeiten, zu denen das obere Fass mehr Wasser enthält. Eine Probe mit einer halben Minute klärt die offene Grenze."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
