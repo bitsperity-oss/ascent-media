@@ -1,0 +1,32 @@
+{
+  "name": "m07g08",
+  "title": {
+    "de": "Formel im Nebel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Ein Speicher verschwindet im Nebel. Wie findest du seine Höhe, wenn nur Volumen und Grundfläche bekannt sind?"
+  },
+  "description": {
+    "de": "Stelle die Volumenformel eines Prismas um, prüfe die Einheiten und erläutere, warum ein verschwindender Grundflächeninhalt die Höhe nicht mehr bestimmt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

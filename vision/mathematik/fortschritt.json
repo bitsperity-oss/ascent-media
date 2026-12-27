@@ -77,7 +77,9 @@
     "m07g04": "src/m07g04/tour.js · Drei Türen, Begründungen und Proben, Null statt leer korrigiert, ℚ und äquivalente Brüche getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m07g05": "src/m07g05/main.js · 20 Stellen, Spiegelung, allgemeine Herleitung, strenge und eingeschlossene Grenze, Probe links vom Rand. Exakte Schnitt- und Abbildungstests. Acht Ascent-Ansichten, strict bestanden.",
     "m07g06": "src/m07g06/tour.js · Anfang vor null, Ende nach Überlauf und offene Grenze zurückgewiesen. Beide Ränder und 3 l Überlauf im nächsten Schritt bestätigt. Acht Ascent-Ansichten, strict bestanden.",
-    "m07g07": "src/m07g07/tour.js · 4 >= x als Lösung akzeptiert. Richtung und offener Rand getrennt geprüft, Grenzwerte und Nachbarprobe. Acht Ascent-Ansichten, strict bestanden."
+    "m07g07": "src/m07g07/tour.js · 4 >= x als Lösung akzeptiert. Richtung und offener Rand getrennt geprüft, Grenzwerte und Nachbarprobe. Acht Ascent-Ansichten, strict bestanden.",
+    "m07g08": "src/m07g08/tour.js · Umformung mit G > 0, Quaderprobe und Fälle V = 0 bzw. V ≠ 0 bei G = 0. Formeln nach Koeffizienten geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-7G": "tools/math/playlist-tour.js 7G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Sieben zusätzliche schriftliche Lösungen zu linearen Modellen, Schnittpunkten, Kürzen und Mengen. Spätere Bootsfrage."
   },
   "resume": null
 }
