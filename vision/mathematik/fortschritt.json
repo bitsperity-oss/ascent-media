@@ -475,7 +475,8 @@
     "m11f01": "src/m11f01/tour.js · Freie Zeichnung über drei wählbare Ebenen, Kamera ohne Ortsänderung, Rückprojektion, Touch, Tastatur und Rücknahme. Acht Ascent-Ansichten, strict bestanden.",
     "m11f02": "src/m11f02/main.js · Orts- und Verschiebungstripel, Vektorspalten, Drehung und Gegenvektor. Teilstriche des Lichtateliers angepasst und erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11f03": "src/m11f03/tour.js · Schrägbild mit halber x-Achse, frei gesetzte Höhen, Start- und Zielpunkte, Verschiebung und drei Koordinatenschatten. Acht Ascent-Ansichten, strict bestanden.",
-    "m11f04": "src/m11f04/main.js · Projizierte rechte Winkel im Raum und zwei unverzerrte Ansichten der Kathetenpaare 3, 4 und 5, 12. Gegenprobe an gespiegelter Richtung. Acht Ascent-Ansichten, strict bestanden."
+    "m11f04": "src/m11f04/main.js · Projizierte rechte Winkel im Raum und zwei unverzerrte Ansichten der Kathetenpaare 3, 4 und 5, 12. Gegenprobe an gespiegelter Richtung. Acht Ascent-Ansichten, strict bestanden.",
+    "m11f05": "src/m11f05/tour.js · Rang und Lösbarkeit separat geprüft, Ziel in allen drei Komponenten und Fall mit unerreichbarer Höhe. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

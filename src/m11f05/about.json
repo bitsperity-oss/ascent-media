@@ -1,0 +1,33 @@
+{
+  "name": "m11f05",
+  "title": {
+    "de": "Zwei verschiedene Flügelschläge"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.583333333333333,
+  "summary": {
+    "de": "Zwei wiederholbare Flugschritte sollen einen Zielpunkt erreichen. Der eine ändert die Höhe, der andere bleibt waagerecht. Geht jede Kombination auf?"
+  },
+  "description": {
+    "de": "Bestimme eine Linearkombination aus zwei Vektoren. Nutze zuerst die Höhe, stelle danach beide Anzahlen ein und prüfe alle drei Richtungen. Eine zweite Zielmarke darüber zeigt, warum ein Treffer im Schatten nicht genügt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
