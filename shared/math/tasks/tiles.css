@@ -1,0 +1,6 @@
+.tiles{display:grid;grid-template-columns:repeat(var(--cols),1fr);aspect-ratio:1;touch-action:none;user-select:none;isolation:isolate;width:100%;border-radius:16px;background:var(--tile-ground,#183c3f)}
+.tiles button{border:0;position:relative;display:grid;place-items:center;min-width:0;min-height:0;padding:0;background:none!important;touch-action:none}
+.tiles button::after{content:"";position:absolute;inset:0;margin:auto;width:21%;aspect-ratio:1;height:auto;border:1px solid #e6ecdb88;background:#cfeaba12;border-radius:100%}
+.tiles button[aria-pressed=true]::after{width:39%;background:var(--tile-ink,#fff7ae);box-shadow:0 0 7px #ffcf56,0 0 15px #f6db62ac}
+.tiles button:focus-visible{outline:2px solid #fcf2d2;outline-offset:-3px}
+.tiles button:hover::after{border-color:white}

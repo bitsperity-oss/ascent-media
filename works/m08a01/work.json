@@ -1,0 +1,32 @@
+{
+  "name": "m08a01",
+  "title": {
+    "de": "Glühwürmchenschrift"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Zeichne ein Zeichen aus Licht. Auf der Nachtwiese erscheint es fünfmal. Wie sieht deine Spur aus, wenn jedes Zeichen zwei Schritte höher beginnt?"
+  },
+  "description": {
+    "de": "Ein frei gestaltbares Muster wiederholt sich in gleichen Abständen. Variiere mit Finger, Maus oder Tastatur die Figur, den Höhenunterschied, die Farbe und den Abstand. Beobachte, was zwischen zwei Nachbarn gleich bleibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
