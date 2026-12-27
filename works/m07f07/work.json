@@ -1,0 +1,32 @@
+{
+  "name": "m07f07",
+  "title": {
+    "de": "Genau hundert Steine"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Divisibility"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Passen hundert Steine in drei Stapel mit aufeinanderfolgenden Anzahlen? Entscheide und begründe."
+  },
+  "description": {
+    "de": "Eine kurze Lernprobe mit einem Hinweis auf Wunsch. Vergleiche dein Argument mit zwei Lösungswegen. Dann wechselt die Aufgabe zu negativen Zahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
