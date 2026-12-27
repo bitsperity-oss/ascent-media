@@ -380,7 +380,8 @@
     "m10f01": "src/m10f01/main.js · Tagesflächen, Restfläche und die zwölf Tageszuwächse sind aus derselben Rekursion berechnet. Maximum am siebten Übergang und Flächenteilung im Weiher geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10f02": "src/m10f02/main.js · Anfangsbestand, Zufluss und Lücke teilen sich eine Skala. Rekursionsgleichung, direkte Formel und Fixpunkt gegen die exakte Folge geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10f03": "src/m10f03/tour.js · Freie Punkte auf beiden Geraden einschließlich Dritteln geprüft. Die Treppe verbindet 4, 8, 11 und 13,25. Viertelliter per Touch, Klick und Texteingabe sowie Fixpunkt (20 | 20) getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m10f04": "src/m10f04/tour.js · Drei Tabellenzeilen und ihre Folgepunkte geprüft. Der allgemeine Term 2d und die Abweichung nach zehn Schritten werden getrennt von der Lage des Fixpunkts verlangt. Acht Ascent-Ansichten, strict bestanden."
+    "m10f04": "src/m10f04/tour.js · Drei Tabellenzeilen und ihre Folgepunkte geprüft. Der allgemeine Term 2d und die Abweichung nach zehn Schritten werden getrennt von der Lage des Fixpunkts verlangt. Acht Ascent-Ansichten, strict bestanden.",
+    "m10f05": "src/m10f05/main.js · Beide Prozentangaben ergänzen sich bildgenau. Anteilrechteck, quadratische Ergänzung und Zuwachsparabel gegenüber zwölf realisierten Modellschritten geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

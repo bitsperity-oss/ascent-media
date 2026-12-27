@@ -1,0 +1,32 @@
+{
+  "name": "m10f05",
+  "title": {
+    "de": "Warum die Mitte am schnellsten wächst"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 3.8,
+  "summary": {
+    "de": "Warum wächst ein halb bedeckter Modellteich am schnellsten? Zwei Flächenanteile formen ein Rechteck und gemeinsam eine Parabel."
+  },
+  "description": {
+    "de": "Ein einfaches logistisches Modell koppelt vorhandene Fläche und freien Anteil. Eine Flächenzerlegung und eine quadratische Ergänzung erklären, wann der tägliche Zuwachs maximal ist. Wir unterscheiden das Maximum der Regel vom größten tatsächlich beobachteten Schritt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
