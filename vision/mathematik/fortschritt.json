@@ -568,7 +568,8 @@
     "m12e02": "src/m12e02/tour.js · Exakte Kurve durch drei Griffe, Hochpunkt und Rückweg zur Geraden mit Tastatur, Maus und Touch geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12e03": "src/m12e03/main.js · Drei schneebedeckte Grate in synchroner Fahrt, verschobene Tangenten und entstehender Ableitungsgraph geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12e04": "src/m12e04/main.js · Höhenmarke und Sekante, inneres Extremum, Sonderfall konstanter Restfunktion, unterbrochener Definitionsbereich und Bilanz mit zwei Stammfunktionen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12e05": "src/m12e05/tour.js · Gegenbeispiel, Differenz der Quadrate in faktorisierter Form, unmöglicher reeller Start und zwei entgegengesetzte Startwerte geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12e05": "src/m12e05/tour.js · Gegenbeispiel, Differenz der Quadrate in faktorisierter Form, unmöglicher reeller Start und zwei entgegengesetzte Startwerte geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12e06": "src/m12e06/tour.js · Karten und freier Beweis mit Kriterien. Unabhängige Folgeprobe mit innerem Minimum und vertauschten Grenzen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
