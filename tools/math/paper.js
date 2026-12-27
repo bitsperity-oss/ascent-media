@@ -2,6 +2,8 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.5.5/1-2":"Wir modellieren n unabhängige Keimversuche mit derselben Chance p. Zu H₀ gehören alle p ≤ 0,8, zu H₁ alle p > 0,8. Eine ungewöhnlich große Zahl X von Keimlingen spricht gegen H₀. Für die Regel „ab r verwerfen“ ist Pₚ(X ≥ r) bei p = 0,8 unter H₀ am größten. Die Richtung und das Niveau gehören in den Testplan vor der Aussaat. Bei n = 30 und 5 % Niveau wäre r = 28 zulässig, r = 27 mit rund 12,27 % bereits zu großzügig. Eine Entscheidung kann sich irren.",
+  "3.5.5/5-6":"Vorausgesetzt sind unabhängige Samen mit fester Keimchance p. Unter H₀ gilt p = 0,5. Von den 2¹⁰ gleich wahrscheinlichen Folgen enthalten zehn genau neun Erfolge, eine enthält zehn. Der Fehler erster Art ist die Ablehnung von H₀ bei p = 0,5. Seine Wahrscheinlichkeit ist 11/1024 ≈ 1,074 %, also kleiner als die vorgegebenen 5 %. Ein Fehler zweiter Art liegt vor, wenn bei p > 0,5 höchstens acht Samen keimen und wir H₀ nicht verwerfen. Die Wahrscheinlichkeit Pₚ(X ≤ 8) hängt vom tatsächlichen p ab.",
   "3.5.1/8":"Sei R > 1 endlich. Für 1/x ist das Integral ln R − ln 1 = ln R. Zu jedem M gibt es ein R > eᴹ, also keine obere Schranke. Für 1/x² folgt aus der Stammfunktion −1/x der Wert 1 − 1/R. Der Rest zu 1 ist kleiner als jedes ε > 0, sobald R > 1/ε. Nur das zweite Integral konvergiert.",
   "3.5.2/10":"Längen in cm. Die Schale wird von x = 0 bis 4 im Inneren vermessen. Ein Schnitt senkrecht zur Achse ist ein Kreis mit A(x) = π(√x)² = πx. Das Integral ergibt [πx²/2] von 0 bis 4, also 8π cm³ oder etwa 25,13 ml. Das ist die Hälfte des umschließenden Zylinders.",
   "3.6.5/3":"Standardisieren liefert (40 − 45)/4 = −1,25 und (48 − 45)/4 = 0,75. Mit der Verteilungsfunktion Φ der Standardnormalverteilung beträgt die Wahrscheinlichkeit Φ(0,75) − Φ(−1,25) ≈ 0,773373 − 0,105650 ≈ 0,667723. Bei 100 Halmen mit diesen Randverteilungen erwartet man rund 67 im Bereich. Eine konkrete Anzahl ist nicht garantiert.",
@@ -260,7 +262,17 @@ const wilsonCI={
   url:"https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
   text:"Die Grenzen für den unbekannten Anteil erhältst du durch Umkehren einer Prüfbedingung. Achte beim Vergleich auf den Unterschied zwischen beobachtetem Anteil und geprüftem Modellwert."
 };
-const sources={"7J":[rain],"7K":[forecast],"7L":[rain],"8J":[rain],"13F":[meanCI,wilsonCI]};
+const hypothesis={
+  label:"NIST/SEMATECH · 7.1.3 · Statistische Tests",
+  url:"https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm",
+  text:"Unterscheide die beiden Fehlentscheidungen. Um die Wahrscheinlichkeit für einen Fehler zweiter Art zu berechnen, musst du einen konkreten Wert aus der Alternative einsetzen."
+};
+const critical={
+  label:"NIST/SEMATECH · 7.1.3.1 · Kritische Werte und p-Werte",
+  url:"https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm",
+  text:"Vergleiche bei der Münze die vorher festgelegte Verwerfungsgrenze mit dem tatsächlich beobachteten Ergebnis. Wir verwenden für den zweiseitigen Test gleich große Budgets an beiden Rändern."
+};
+const sources={"7J":[rain],"7K":[forecast],"7L":[rain],"8J":[rain],"13F":[meanCI,wilsonCI],"13G":[hypothesis,critical]};
 // Shared prompts sometimes require a method introduced on a later
 // visit. A mere link to a later chapter does not make a task advanced.
 const taughtIn={

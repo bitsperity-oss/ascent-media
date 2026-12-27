@@ -1,0 +1,32 @@
+{
+  "name": "m13g09",
+  "title": {
+    "de": "Eine größere Saat"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 7.116666666666666,
+  "summary": {
+    "de": "20 oder 100 Samen? Vergleiche beide Fehlerarten bei fester 60-Prozent-Regel. Prüfe, ob schon ein einziger zusätzlicher Samen immer hilft."
+  },
+  "description": {
+    "de": "Plane einen Test für zwei vorgegebene Keimchancen. Nutze eine Binomialtabelle, vergleiche die Risiken bei 20 und 100 Samen und begründe deine Empfehlung. Eine Gegenprobe mit 21 Samen prüft den Einfluss ganzzahliger Grenzen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
