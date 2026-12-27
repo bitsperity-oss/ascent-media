@@ -80,8 +80,8 @@ sequence([
  {paper:"linen",paint:signed,lines:[
    [82,"Auf der Zahlengeraden stellen wir eine andere Frage. Welche reellen Zahlen haben das Quadrat achtundsechzig?"],
    [91,"Die positive Zahl kennen wir. Ihr Spiegelbild liegt genauso weit links von der Null."],
-   [100,"Auch diese negative Zahl liefert beim Quadrieren ein positives Ergebnis. Zwei gleiche negative Faktoren ergeben dasselbe Produkt wie ihre Beträge."],
-   [108,"Die Gleichung hat zwei Lösungen. Für die geometrische Länge bleibt allein die positive. Das Wurzelzeichen selbst liefert nur einen Wert."],
+   [100,"Auch beim Quadrieren einer negativen Zahl entsteht etwas Positives. Die beiden Minuszeichen heben sich beim Multiplizieren auf."],
+   [108,"Die Gleichung hat zwei Lösungen. Als Länge zählt hier nur die positive. Auch das Wurzelzeichen liefert nur sie."],
    [115,"Allgemein ist die Wurzel aus x zum Quadrat der Betrag von x. Die Wurzel aus dem Quadrat von minus drei ist also drei."]
  ]},
  {paper:"tide",paint:cube,lines:[
