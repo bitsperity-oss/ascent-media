@@ -331,7 +331,8 @@
     "m09l06": "src/m09l06/tour.js · Prozentanteile, Begründung und unabhängige Rückrichtung bei 27 l mit 45 cm Höhe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09l07": "src/m09l07/tour.js · Achsenschnitt und Füllkurve bis 13,5 und 32 min sowie Überlauf von 56 l geprüft. 9L05 erneut geprüft. Zusätzliche Tests mit nicht ganzzahligen Raten und Endzeiten. Acht Ascent-Ansichten, strict bestanden.",
     "review-9L": "tools/math/playlist-tour.js 9L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Drei weitere Aufgaben verbinden Ähnlichkeit, wechselnde Querschnitte und die Voraussetzungen des Modells.",
-    "jahr-9": "tools/math/year-tour.js 9 · 93 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Die beiden Rückwege zum Satz des Pythagoras verknüpfen die Flächenzerlegung und das Höhenlot. Die Skala im Tal führt Ähnlichkeit, Volumen und Zufluss zusammen."
+    "jahr-9": "tools/math/year-tour.js 9 · 93 Werke in zwölf Themen im Ascent-Fenster durchlaufen. Desktop und Mobil, Einstiegsprobe, Vorwissen, Rückweg und Vertiefung zum Jahresbeweis, Zoom und Druck geprüft. Die beiden Rückwege zum Satz des Pythagoras verknüpfen die Flächenzerlegung und das Höhenlot. Die Skala im Tal führt Ähnlichkeit, Volumen und Zufluss zusammen.",
+    "m10a01": "src/m10a01/tour.js · Kettengeometrie des Wedels, zwei Auslöser, Verlauf, Regelwechsel, Blattgrenze, Rücknahme und Neustart geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

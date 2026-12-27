@@ -1,0 +1,32 @@
+{
+  "name": "m10a01",
+  "title": {
+    "de": "Farn im Glas"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Tippe auf das Glas und lass neue Farnwedel wachsen. Bestimme das Licht, den Abstand und wie viele Wedel sich mit jedem Schritt entrollen."
+  },
+  "description": {
+    "de": "Ein frei veränderbares Modell zum Einstieg ins Wachstum. Vergleiche einen festen Zuwachs mit einer Verdopplung. Der Verlauf bleibt sichtbar, auch wenn du zwischendurch die Regel wechselst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
