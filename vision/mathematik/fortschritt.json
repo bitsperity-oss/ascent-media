@@ -376,7 +376,8 @@
     "m10e06": "src/m10e06/tour.js · Liniengriffe per Touch, Klick und Tastatur getestet. Vertauschte Asymptoten werden erkannt. Symmetrieprobe für das eingegebene Paar und beliebiges d > 0. Acht Ascent-Ansichten, strict bestanden.",
     "m10e07": "src/m10e07/tour.js · Testhöhe, beide Urbilder und zulässiger Ast geprüft. Neue Probe zum linken Betragsast mit getrenntem Nachweis nach Hilfe und bei eigenständiger Lösung. Acht Ascent-Ansichten, strict bestanden.",
     "m10e08": "src/m10e08/tour.js · Zulässige und gesperrte Position, Wurzelterm, Rand, beide Verkettungen und Bildpunkt geprüft. Exakte Gleichwertigkeit mit anders skaliertem Radikanden getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "review-10E": "tools/math/playlist-tour.js 10E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Eisblume, Parität, Lücken, Spiegelung, Punkttransport und Asymptoten führen zur eigenständig geschriebenen Umkehrfunktion. Begleitblatt mit Symmetrie, zwei Umkehrungen und Polanalyse."
+    "review-10E": "tools/math/playlist-tour.js 10E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Eisblume, Parität, Lücken, Spiegelung, Punkttransport und Asymptoten führen zur eigenständig geschriebenen Umkehrfunktion. Begleitblatt mit Symmetrie, zwei Umkehrungen und Polanalyse.",
+    "m10f01": "src/m10f01/main.js · Tagesflächen, Restfläche und die zwölf Tageszuwächse sind aus derselben Rekursion berechnet. Maximum am siebten Übergang und Flächenteilung im Weiher geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

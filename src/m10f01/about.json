@@ -1,0 +1,32 @@
+{
+  "name": "m10f01",
+  "title": {
+    "de": "Bis zum Rand des Weihers"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.4666666666666666,
+  "summary": {
+    "de": "Am Waldweiher wird der grüne Saum erst langsam breiter, dann immer schneller. Was geschieht mit der letzten freien Fläche?"
+  },
+  "description": {
+    "de": "Ein kurzer Film am Wasser. Aus gleichem Blickwinkel und in gleichen Zeitabständen sehen wir die bedeckte Fläche und ihr Gegenstück. Die neuen Streifen verraten, wie sich das Wachstum im Modell verändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
