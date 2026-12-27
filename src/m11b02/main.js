@@ -94,7 +94,7 @@ sequence([
  ]},
  {paper:"night",paint:limits,lines:[
    [76,"Das kleine Minus an der Null bezeichnet die Annäherung von links. Der Grenzwert beträgt eins."],
-   [83,"Das kleine Plus bezeichnet die rechte Seite. Das Zeichen beschreibt die Seite der Eingabe, nicht das Vorzeichen des Ergebnisses."],
+   [83,"Das kleine Plus heißt „von rechts“. Es betrifft die Eingabe. Das Ergebnis kann auch negativ sein."],
    [90,"Beide einseitigen Grenzwerte existieren und sind gleich. Deshalb gibt es den zweiseitigen Grenzwert eins."]
  ]},
  {paper:"linen",paint:stitch(false),lines:[
