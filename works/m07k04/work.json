@@ -1,0 +1,32 @@
+{
+  "name": "m07k04",
+  "title": {
+    "de": "Zwei Farben, zwei Plätze"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Events"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.8833333333333333,
+  "summary": {
+    "de": "Zwei faire Würfel, 36 Paare und elf Summen. Warum treffen manche Summen so viel häufiger ein als andere?"
+  },
+  "description": {
+    "de": "Die Zeile gehört dem roten, die Spalte dem blauen Würfel. Geordnete Paare verwandeln sich in Summen. Jedes Feld wandert an seinen Ort im Säulenbild. So bleibt sichtbar, wo die unterschiedlichen Chancen herkommen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
