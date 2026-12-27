@@ -1,0 +1,32 @@
+{
+  "name": "m10i01",
+  "title": {
+    "de": "Was der Wegrand zeigt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 1.2166666666666666,
+  "summary": {
+    "de": "Eine Biene zieht am Weg entlang. Im Schatten derselben Wiese sieht die Welt der Blüten ganz anders aus."
+  },
+  "description": {
+    "de": "Ein ungeschnittener Kameraflug über eine Modellwiese öffnet das Blickfeld von einer einzelnen Blüte bis zu vier gleich großen Zählfenstern. Welche Flächen hatten überhaupt die Chance, in die Zählung zu gelangen?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
