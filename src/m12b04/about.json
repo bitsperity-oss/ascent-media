@@ -1,0 +1,33 @@
+{
+  "name": "m12b04",
+  "title": {
+    "de": "Räder am Mühlbach"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.85,
+  "summary": {
+    "de": "Ein Riemen verbindet zwei Mühlräder. Wie schnell hebt sich ein Zapfen, wenn das erste Rad weiterdreht?"
+  },
+  "description": {
+    "de": "Die Räder übertragen eine Drehung, der Zapfen übersetzt sie in Höhe. Die Kettenregel macht aus lokalen Faktoren eine Gesamtsteigung. Der Beweis berücksichtigt auch einen stillstehenden Zwischenschritt. Zum Schluss laufen drei Funktionen hintereinander."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
