@@ -1,0 +1,32 @@
+{
+  "name": "m09h04",
+  "title": {
+    "de": "Gerade und ungerade Wege"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 2.3333333333333335,
+  "summary": {
+    "de": "Wie oft führt eine Potenz zurück? Finde die reellen Lösungen dreier Gleichungen und begründe, wann ein Vorzeichen entscheidend ist."
+  },
+  "description": {
+    "de": "Vergleiche eine gerade und eine ungerade Potenz. Die Zuordnung von Eingaben zu Ergebnissen zeigt nach dem eigenen Versuch, warum man zwei, eine oder gar keine reellen Lösungen erhalten kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
