@@ -1,0 +1,33 @@
+{
+  "name": "m11d03",
+  "title": {
+    "de": "Warum die Hochzahl nach vorn kommt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 7,
+  "summary": {
+    "de": "Woher kommt der Faktor n in der Ableitung von xⁿ? Erst verrutschen zwei Reihen Holzplättchen, dann trägt dieselbe Idee den Beweis für jedes ganze n ≥ 1."
+  },
+  "description": {
+    "de": "An der vierten Potenz entdeckst du die Differenz zweier Potenzen. Verwende die Identität für den Differenzenquotienten und begründe den Grenzübergang für alle positiven ganzen Exponenten. Prüfe danach, was bei x = 0 passiert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
