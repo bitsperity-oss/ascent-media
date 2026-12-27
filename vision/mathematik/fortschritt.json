@@ -338,7 +338,9 @@
     "m10a04": "src/m10a04/tour.js · Drei gesetzte Punkte, zwei äquivalente Exponentialterme, falsche Perioden, √72 und Vergleich mit der Geraden geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10a05": "src/m10a05/main.js · Achsenschnitt, Abstände zur Grundlinie, beide Vorzeichen und beide Richtungen der Annäherung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m10a06": "src/m10a06/tour.js · Geprüft mit falschem Grundwert, Auszahlung, Zins auf 10 €, exakter Potenz und separater Centanzeige. Acht Ascent-Ansichten, strict bestanden.",
-    "m10a07": "src/m10a07/tour.js · Fehlschluss 22 %, exakter Zwischenradius und neue Probe mit fallender Menge geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m10a07": "src/m10a07/tour.js · Fehlschluss 22 %, exakter Zwischenradius und neue Probe mit fallender Menge geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m10a08": "src/m10a08/tour.js · Differenzenquotient, Grundlinie und Vorhersage einschließlich alternativer Parabel und Gegenprüfung am vierten Wert. Acht Ascent-Ansichten, strict bestanden.",
+    "review-10A": "tools/math/playlist-tour.js 10A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Formelarbeit, Zinseszins, Modellgrenze und alle vier Belegaufgaben mit Ausblick auf 10B geprüft."
   },
   "resume": null
 }

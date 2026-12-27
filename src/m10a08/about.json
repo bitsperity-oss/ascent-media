@@ -1,0 +1,32 @@
+{
+  "name": "m10a08",
+  "title": {
+    "de": "Was der Sensor verschweigt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 6.5,
+  "summary": {
+    "de": "Ein Sensor meldet 14, dann 8, dann 5. Seine Nullmarke ist verschoben. Rekonstruiere das Modell und entscheide, was eine vierte Messung klären kann."
+  },
+  "description": {
+    "de": "Ein Transfer zu Differenzen und Quotienten. Die Messdaten verraten erst die Basis und dann den Grundwert. Ein zweites, quadratisches Modell passt zu den drei vorhandenen Zahlen. Erst eine neue Beobachtung trennt die Vorhersagen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
