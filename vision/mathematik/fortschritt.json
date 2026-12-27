@@ -66,7 +66,8 @@
     "m07e02": "src/m07e02/main.js · 21 Marken, Wechsel von 48 zu 24, 25 und 50 Hundertstel, lesbare Zwischenbilder. Bruchmodelle mit Nullfällen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07e03": "src/m07e03/tour.js · Sätze und Pegel getrennt vertauscht, dann beide Marken gesetzt. Nach dem Prüfen Abfluss bis 40 l und 10 l. Acht Ascent-Ansichten, strict bestanden.",
     "m07e04": "src/m07e04/main.js · 20 Schnittmarken, Streifen und Umkehrung, leerer Tank mit zwei möglichen Fassungsvermögen. Rahmen in 7E02 erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07e05": "src/m07e05/tour.js · Keimquote, Reserve, Zinsen und Kontostand geprüft, Zinseszins als Gegenfall zur Auszahlung. Rundungs- und Tilgungstests. Acht Ascent-Ansichten, strict bestanden."
+    "m07e05": "src/m07e05/tour.js · Keimquote, Reserve, Zinsen und Kontostand geprüft, Zinseszins als Gegenfall zur Auszahlung. Rundungs- und Tilgungstests. Acht Ascent-Ansichten, strict bestanden.",
+    "m07e06": "src/m07e06/tour.js · 48-l-Fehlschluss und falscher Prozentbezug beim Zuwachs, dann Probe mit 50 und 48 Litern. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m07e06",
+  "title": {
+    "de": "Was gestern im Fass war"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Ein Fass verliert ein Fünftel. Die restlichen vierzig Liter kennst du. Wie groß war der Vorrat gestern?"
+  },
+  "description": {
+    "de": "Bestimme Anteil und Grundwert und prüfe sie am nächsten Morgen. Im zweiten Versuch wächst der Vorrat. Rechne auch hier vom bekannten Ende zum Anfang zurück."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
