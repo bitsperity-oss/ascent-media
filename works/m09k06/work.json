@@ -1,0 +1,33 @@
+{
+  "name": "m09k06",
+  "title": {
+    "de": "Stimmt das auf beiden Bögen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Hat dieselbe Sehne von jeder Stelle aus denselben Blickwinkel? Prüfe die Aussage auf beiden Seiten und finde den Ausnahmefall."
+  },
+  "description": {
+    "de": "Ein kurzer Test über offene Kreisbögen, Ergänzungswinkel und den Durchmesser. In der zweiten Probe geht es vom stumpfen Umfangswinkel zurück zum zugehörigen Bogen und zur Sehne."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
