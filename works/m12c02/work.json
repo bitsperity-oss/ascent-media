@@ -1,0 +1,32 @@
+{
+  "name": "m12c02",
+  "title": {
+    "de": "Was ein Punkt verrät"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Polynomial Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 4.666666666666667,
+  "summary": {
+    "de": "Welche Messung legt die Höhe fest? Aus der Innenkante der Brücke werden Gleichungen und eine aufschlussreiche Nullzeile."
+  },
+  "description": {
+    "de": "Vom maßstäblichen Bogen zur Parabel. Übersetze die beiden Fußpunkte, eine waagerechte Tangente und eine dritte Höhe in Bedingungen. Prüfe ihre Unabhängigkeit mit Zeilenoperationen und kontrolliere das Ergebnis an einer weiteren Steigung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
