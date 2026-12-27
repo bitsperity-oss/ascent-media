@@ -1,0 +1,33 @@
+{
+  "name": "m07h07",
+  "title": {
+    "de": "Eine Gerade an der Spitze"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Zeige ohne Winkelmesser, dass die Innenwinkel eines ebenen Dreiecks 180° ergeben. Wo braucht der Beweis die Parallele?"
+  },
+  "description": {
+    "de": "Lege einen Beweis aus Aussagen oder schreibe ihn selbst. Eine zweite, bewusst schiefe Hilfslinie prüft, wann die Übertragung eines Winkels scheitert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

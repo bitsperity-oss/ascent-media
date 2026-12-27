@@ -85,7 +85,8 @@
     "m07h03": "src/m07h03/tour.js · Umkehrung statt Hinrichtung, falscher Nebenwinkel, unpassende Neigung und zweiter Versuch bei −6°. Acht Ascent-Ansichten, strict bestanden.",
     "m07h04": "src/m07h04/tour.js · Umweg über X, räumliche Zwischenlage und Endlagen bei 85, 92, 122, 135 und 150 s geprüft, zusätzlich stumpfer Spitzenwinkel. Acht Ascent-Ansichten, strict bestanden.",
     "m07h05": "src/m07h05/main.js · 16 Schnittmarken, je ein, zwei und drei Bögen, geänderte Spitze und stumpfer Fall ohne Messargument. Acht Ascent-Ansichten, strict bestanden.",
-    "m07h06": "src/m07h06/tour.js · 38° Spitze, 71° Basiswinkel und alle vier Vorgabewinkel rechnerisch geprüft. Flächentreue der Zerlegung bis zum 14-Eck. Acht Ascent-Ansichten, strict bestanden."
+    "m07h06": "src/m07h06/tour.js · 38° Spitze, 71° Basiswinkel und alle vier Vorgabewinkel rechnerisch geprüft. Flächentreue der Zerlegung bis zum 14-Eck. Acht Ascent-Ansichten, strict bestanden.",
+    "m07h07": "src/m07h07/tour.js · Beweiskette mit vertauschbaren Voraussetzungen, freie Lösung am Raster und Gegenprobe mit 12° Neigung. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
