@@ -1,0 +1,32 @@
+{
+  "name": "m09c04",
+  "title": {
+    "de": "Unterhalb der Null"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.4166666666666665,
+  "summary": {
+    "de": "Halbiere immer wieder einen Liter Wasser. Auf der Potenzleiter führt derselbe Schritt von acht über eins bis zu einem Achtel."
+  },
+  "description": {
+    "de": "Warum erhält man bei Exponent null eine Eins? Verfolge die Zweierpotenzen nach unten, prüfe die Rückrichtung und untersuche auch eine Basis zwischen null und eins. Die Leiter erklärt Kehrwerte und die Grenze bei Basis null."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

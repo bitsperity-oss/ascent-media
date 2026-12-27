@@ -245,7 +245,8 @@
     "review-9B": "tools/math/playlist-tour.js 9B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Richtungswechsel bis zur Winkelprobe, drei Identitäten und Brücke zur Tangentensteigung auf dem Blatt geprüft.",
     "m09c01": "src/m09c01/main.js · Neun Maßstäbe bis 200 µm Bildbreite, Pollendurchmesser 73 µm, Fünftelbalken, Tastensprünge und metrische Einheiten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09c02": "src/m09c02/main.js · Stellenwertwechsel, fünf Schritte zum Vorfaktor, Ausgleich mit dem Kehrwert und m–mm–µm geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09c03": "src/m09c03/tour.js · Normierung frei geschriebener Zehnerpotenzen, gültiger Wert in falscher Form, Vorzeichen und beide Einheitenwechsel samt Rückmeldung geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09c03": "src/m09c03/tour.js · Normierung frei geschriebener Zehnerpotenzen, gültiger Wert in falscher Form, Vorzeichen und beide Einheitenwechsel samt Rückmeldung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09c04": "src/m09c04/main.js · Halbierung bis zum Achtel, Aufstieg zum Ganzen, Basis 1/2, Kehrwert und Ausschluss der Division durch null geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
