@@ -1,0 +1,32 @@
+{
+  "name": "m10j03",
+  "title": {
+    "de": "Eine Primzahl zu viel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Reasoning",
+    "Counterexamples"
+  ],
+  "tags": [
+    "msc2020-97e50"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Zehn Treffer in Folge. Muss n² + n + 11 wirklich immer prim sein? Eine einzige vollständige Gegenrechnung kann die Frage entscheiden."
+  },
+  "description": {
+    "de": "Wähle deine eigene natürliche Zahl und liefere zwei echte Faktoren des Funktionswerts. Die Prüfung vergleicht deinen Termwert und deine Zerlegung exakt. Bestimme anschließend die logische Reichweite deines Beispiels."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
