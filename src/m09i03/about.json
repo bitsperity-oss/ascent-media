@@ -1,0 +1,32 @@
+{
+  "name": "m09i03",
+  "title": {
+    "de": "Die fünfte Saison"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Baue zwei Wachstumsfolgen ab Saison null auf. Deine Tabelle zeichnet ihre Spur, die direkte Rechnung prüft den letzten Eintrag."
+  },
+  "description": {
+    "de": "Für dieselben Anfangswerte und den gleichen ersten Schritt entstehen eine arithmetische und eine geometrische Folge. Baue beide Spalten auf und prüfe die fünfte Saison mit einem Term und einer Potenz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
