@@ -1,10 +1,10 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { group,line } from "../../shared/math/view/draw.js";
 import { notation,pow,frac,root,parens,tint } from "../../shared/math/view/notation.js";
 
-exercise({decoration:false,lead:"Ein Bruch im Exponenten beschreibt ganze und gebrochene Schritte auf einmal.",
+shortTest({decoration:false,lead:"Ein Bruch im Exponenten beschreibt ganze und gebrochene Schritte auf einmal.",
  steps:[{tag:"Kurztest",title:"Was bedeutet das Minus?",question:"Berechne zuerst die positive vierte Wurzel, dann die positive Potenz und schließlich den gesuchten Wert. Schreibe Brüche mit /.",
   widget:reveal({paper:"clay",duration:4.5,alt:"16 mit dem Exponenten minus drei Viertel.",
     explain:"16 hoch minus drei Viertel ist der Kehrwert der dritten Potenz der positiven vierten Wurzel aus 16.",
@@ -27,4 +27,10 @@ exercise({decoration:false,lead:"Ein Bruch im Exponenten beschreibt ganze und ge
     choice("op","Wie verwendest du den Wert von 16^(3/4)?",{minus:"Ich wechsle sein Vorzeichen.",inverse:"Ich bilde seinen Kehrwert.",third:"Ich teile ihn durch drei."},"inverse",{wrong:"Addierst du einen Exponenten und sein Negatives, erhältst du null. Wie groß muss dann das Produkt der Potenzwerte sein?"}),
     number("answer","16^(−3/4)","1/8",{wrong:"Das Ergebnis ist positiv und kleiner als eins. Multipliziert mit 16^(3/4) soll es eins ergeben."})],
   hint:"Der Bruch bestimmt zuerst die Teilung und dann die Anzahl der Schritte. Beim Rückweg wird aus der Multiplikation eine Division.",
-  solution:"Die vierte Wurzel ist 2, denn 2⁴ = 16. 16^(3/4) = 2³ = 8. Also ist 16^(−3/4) = 1/8. Die Probe 8 · 1/8 = 1 passt zum Exponenten null."}]});
+  solution:"Die vierte Wurzel ist 2, denn 2⁴ = 16. 16^(3/4) = 2³ = 8. Also ist 16^(−3/4) = 1/8. Die Probe 8 · 1/8 = 1 passt zum Exponenten null."}]}, {title:"Jetzt eine ungerade Wurzel",
+  question:"Berechne 27^(−2/3). Welcher Wert entsteht beim Ziehen der positiven Kubikwurzel? Gib auch die Potenz vor und nach dem Bilden des Kehrwerts an.",
+  fields:[number("root","Kubikwurzel aus 27",3,{wrong:"Welche Zahl ergibt mit sich selbst dreimal als Faktor 27?"}),
+    number("positive","27^(2/3)",9,{wrong:"Der Nenner drei liefert die Wurzel. Quadriere diese für den Zähler zwei."}),
+    number("negative","27^(−2/3)","1/9",{wrong:"Deine beiden letzten Antworten müssen multipliziert eins ergeben."})],
+  hint:"Zerlege den Rechenweg in Kubikwurzel, Quadrat und Kehrwert.",
+  solution:"Die Kubikwurzel ist 3. Quadrieren ergibt 9. Der Kehrwert ist 1/9. Die Probe 9 · 1/9 = 1 passt zum Exponenten null."});
