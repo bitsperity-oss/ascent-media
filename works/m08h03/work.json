@@ -1,0 +1,32 @@
+{
+  "name": "m08h03",
+  "title": {
+    "de": "Groß, klein und deckungsgleich"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Wann passt ein Segel genau auf das andere? Falte, vergrößere und vergleiche die Seiten und Winkel zweier durchscheinender Dreiecke."
+  },
+  "description": {
+    "de": "Von der Spiegelung zur Ähnlichkeit. Ein Segelpaar erklärt, wie drei gleiche Seitenverhältnisse auf den Kongruenzsatz SSS führen. Ein zweites Paar zeigt, warum bereits zwei übereinstimmende Winkel genügen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
