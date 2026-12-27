@@ -106,7 +106,8 @@
     "m07j07": "src/m07j07/tour.js · Übertragbarkeit der 14 Nullwerte, Gegenmessung und eigene Forschungsfrage mit Kriterienraster geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-7J": "tools/math/playlist-tour.js 7J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vier neue Schriftlösungen. Monatswerte mit Originalquelle der Hohenheimer Gärten bleiben im Druck sichtbar, Lösungen ausgeblendet.",
     "m07k01": "src/m07k01/main.js · Licht und Wasserübergang kontrolliert. Beide Blickreihenfolgen sowie beide Wiederholungen im vollständigen Raster geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07k02": "src/m07k02/main.js · Würfelserie durchgehend identisch, 9 von 12, 29 von 60 und 314 von 600. Pfad, Ereignismenge und Gegenereignis geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m07k02": "src/m07k02/main.js · Würfelserie durchgehend identisch, 9 von 12, 29 von 60 und 314 von 600. Pfad, Ereignismenge und Gegenereignis geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m07k03": "src/m07k03/tour.js · Die ausgeschlossene Fünf gezielt korrigiert, 5/6 und 1/6 geprüft. Tatsächliche 3/12 und 46/60 der Simulation ausgewertet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

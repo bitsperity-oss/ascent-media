@@ -1,0 +1,7 @@
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr));gap:7px;padding:12px;background:#fffdf6aa}
+.bin{display:flex;align-items:center;justify-content:center;gap:4px}
+.bin span{flex:0 0 25px;font-size:19px;font-weight:600;text-align:center}
+.bin button{display:inline-flex;min-width:44px;min-height:44px;padding:6px;justify-content:center;align-items:center;font-size:17px}
+.bin button[aria-pressed=true]{color:#fffdf4;background:var(--pine)}
+.bin button:nth-of-type(2)[aria-pressed=true]{background:var(--rust)}
+.bins-note{background:var(--milk);color:var(--ink);font-size:16px;padding:9px 16px}

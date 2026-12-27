@@ -1,0 +1,32 @@
+{
+  "name": "m07k03",
+  "title": {
+    "de": "Die fehlende Sechs"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Events"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Welche Augenzahlen gehören zu „höchstens fünf“? Ordne die sechs Möglichkeiten zu und prüfe deine Vorhersage an einer simulierten Serie."
+  },
+  "description": {
+    "de": "Verteile die Augenzahlen auf ein Ereignis und sein Gegenereignis. Gib beide Chancen als Brüche an. Unterscheide anschließend das Modell von den Messwerten nach zwölf und sechzig Würfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
