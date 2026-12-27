@@ -1,0 +1,33 @@
+{
+  "name": "m09a06",
+  "title": {
+    "de": "Quer über den Bach"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.0833333333333335,
+  "summary": {
+    "de": "Zwei Uferpunkte, ein Meterraster und zwei mögliche Hilfsdreiecke. Zeichne einen Weg mit rechtem Winkel und bestimme die Luftlinie."
+  },
+  "description": {
+    "de": "Auf einer Karte liegen die Uferpunkte A und B auf verschiedenen Seiten der y-Achse. Konstruiere eine waagerechte und eine senkrechte Hilfslinie. Beide möglichen Ecken werden anerkannt. Rechne den Abstand exakt aus und prüfe, ob er sich auf dem Rückweg ändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
