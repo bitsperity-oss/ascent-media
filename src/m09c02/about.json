@@ -1,0 +1,32 @@
+{
+  "name": "m09c02",
+  "title": {
+    "de": "Die wandernde Ziffer"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Was bedeuten die vier Nullen zwischen dem Komma und der Sieben? Ein Pollenkorn wandert durch die Stellenwerttafel."
+  },
+  "description": {
+    "de": "Aus 73 Mikrometern werden 0,000073 Meter. Verfolge beide Ziffern bis zur Normdarstellung und vergleiche Meter und Millimeter. Die Länge bleibt gleich, obwohl sich die Maßzahl ändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
