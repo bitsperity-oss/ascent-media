@@ -1,6 +1,8 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.5/7-8":"84 = 60 + 24 und 60 = 2 · 24 + 12. Nun teilt 12 die 24, also ist der ggT 12. Ein gemeinsamer Teiler teilt den Rest, und ein Teiler von Divisor und Rest teilt rückwärts auch den Dividend. So bleibt die Menge gemeinsamer Teiler gleich. Bei großen Zahlen spart das Listen. 391 = 299 + 92, 299 = 3 · 92 + 23, 92 = 4 · 23, also ggT 23.",
+  "3.1.1/3":"Bei 29 scheiden 2, 5 und 10 wegen der Endziffer aus, 3 und 9 wegen der Quersumme 11, damit auch 6. Da 6² > 29, genügen die Primteilerkandidaten 2, 3 und 5. Also ist 29 eine ungerade Primzahl. Bei 270 zeigen die Endziffer 0 und die Quersumme 9 alle sechs Teilbarkeiten. Es gilt 270 = 2 · 3³ · 5.",
   "2.5/3-4":"Voll sind es 80 · 50 · 40 cm³ = 160 000 cm³ = 160 l. 75 % sind drei Viertel davon. Es bleiben 120 l im Becken und 40 l Platz. Auch mit der Füllhöhe von 30 cm erhältst du 120 l.",
   "3.1.1/1-2":"Die linke Eins steht für 2² = 4 oder für 10² = 100. Insgesamt sind es fünf bzw. einhunderteins. Lies die große Zahl von rechts in Dreiergruppen. Eine Billion, zwei Milliarden und vierzig. Partnerdiktat zum Abdecken der Zahl auf dem Blatt, etwa „fünf Milliarden, sieben Millionen und zwei“ ergibt 5 007 000 002.",
   "3.1.1/12-13":"Grob rechnet man mit 1 200 und 24 oder mit 12 und 2,4. In der genannten Reihenfolge erhältst du genau 1 272, 1 224, 29 952 und 52. Im zweiten Fall sind es 14,88, 10,08, 29,952 und 5,2. Bei der Division helfen die Proben 52 · 24 = 1 248 und 5,2 · 2,4 = 12,48.",

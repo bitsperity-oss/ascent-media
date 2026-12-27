@@ -4,7 +4,7 @@ import { load } from "../../vision/mathematik/plan.mjs";
 import { chromium } from "playwright";
 import { mkdir } from "node:fs/promises";
 import assert from "node:assert/strict";
-const plan=load(), chapter=process.argv[2]??"7F";
+const plan=load(), chapter=process.argv.find(s=>s.startsWith("--topic="))?.slice(8)??process.argv[2]??"7F";
 const topics=[...plan.bridges,...plan.years.flatMap(g=>g.topics)];
 const topic=topics.find(t=>t.id===chapter);
 if(!topic) throw Error("Thema fehlt");

@@ -11,7 +11,9 @@
     "m07f08": "src/m07f08/tour.js · Positives und negatives Gegenbeispiel, allgemeiner Fünferbeweis, Rest zwei und Übergang zur Waage. Acht Ansichten und strikte Prüfung.",
     "review-7F": "tools/math/playlist-tour.js 7F · Desktop und Mobil, alle acht Wechsel und Rückkehr. Termaufbau 02–03, Verteilung 04–05, Rollen 05, Begründung 06, Übertragung 07–08. Fünf Heftaufgaben mit Wegen, Quadrat als Vorgriff auf 8B. Späterer Beweis 6k auch für negative k, Druck ohne Lösungen. Keine Lernerhebung.",
     "mv01": "src/mv01/tour.js · Vier statt vierzig, 40+2, Rest 144 und 46 Kisten mit neuer Hilfe. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V1": "tools/math/playlist-tour.js V1 · Desktop und Mobil, Rückkehr und Begleitblatt. Sieben Aufgaben zu Stellenwert und Rechengesetzen. Die Zerlegung in Zehner begründet den schriftlichen Quotienten."
+    "review-V1": "tools/math/playlist-tour.js V1 · Desktop und Mobil, Rückkehr und Begleitblatt. Sieben Aufgaben zu Stellenwert und Rechengesetzen. Die Zerlegung in Zehner begründet den schriftlichen Quotienten.",
+    "mv02": "src/mv02/tour.js · 3 teilt beide, ist zu klein. 18/3 und Differenzargument bei 20 und 30 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V2": "tools/math/playlist-tour.js V2 · Desktop und Mobil, Rückkehr und Begleitblatt. Teiler und Vielfache im Bild. Primzahlen, Parität und euklidische Restschritte im Heft. 12 und 20 widerlegen die Umkehrung."
   },
   "resume": null
 }

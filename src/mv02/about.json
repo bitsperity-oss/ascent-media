@@ -1,0 +1,32 @@
+{
+  "name": "mv02",
+  "title": {
+    "de": "Tütchen für zwei Sorten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Divisibility"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Für zwei Samensorten wird dieselbe Portionsgröße gesucht. Wie groß kann sie werden, wenn beide Reihen genau aufgehen?"
+  },
+  "description": {
+    "de": "Teile eine Saatguternte in sortenreine Portionen. Bewegte Streifen zeigen, was ein gemeinsamer Teiler leistet. Dann begründest du an einer zweiten Ernte, warum keine größere Portion passen kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

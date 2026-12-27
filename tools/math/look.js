@@ -103,3 +103,4 @@ try {
   await browser.close();
   server.close();
 }
+if(process.argv.some(s=>s.startsWith("--topic="))) await import("./playlist-tour.js");
