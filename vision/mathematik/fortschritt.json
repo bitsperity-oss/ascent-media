@@ -473,7 +473,8 @@
     "m11e07": "src/m11e07/tour.js · 20 m Zaun bei jeder Tiefe, Optimum 50 m² und neues Randmaximum 48 m² bei kurzem Ufer per Tastatur und Touch. Acht Ascent-Ansichten, strict bestanden.",
     "review-11E": "tools/math/playlist-tour.js 11E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Extrema, Wenden und neue Gartenmaße. Alle drei Aufgaben mit begründeten Lösungen.",
     "m11f01": "src/m11f01/tour.js · Freie Zeichnung über drei wählbare Ebenen, Kamera ohne Ortsänderung, Rückprojektion, Touch, Tastatur und Rücknahme. Acht Ascent-Ansichten, strict bestanden.",
-    "m11f02": "src/m11f02/main.js · Orts- und Verschiebungstripel, Vektorspalten, Drehung und Gegenvektor. Teilstriche des Lichtateliers angepasst und erneut geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11f02": "src/m11f02/main.js · Orts- und Verschiebungstripel, Vektorspalten, Drehung und Gegenvektor. Teilstriche des Lichtateliers angepasst und erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11f03": "src/m11f03/tour.js · Schrägbild mit halber x-Achse, frei gesetzte Höhen, Start- und Zielpunkte, Verschiebung und drei Koordinatenschatten. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

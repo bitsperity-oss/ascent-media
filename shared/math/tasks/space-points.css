@@ -1,0 +1,3 @@
+.space-control:not([hidden]){display:flex;align-items:center;gap:14px;background:var(--milk);padding:4px 12px 12px;font-variant-numeric:tabular-nums}
+.space-control input{flex:1;min-width:0;height:40px;accent-color:var(--pine)}
+.space-control span{min-width:86px}

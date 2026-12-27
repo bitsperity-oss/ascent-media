@@ -1,0 +1,33 @@
+{
+  "name": "m11f03",
+  "title": {
+    "de": "Halbwegs zum Nest"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Vectors"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.25,
+  "summary": {
+    "de": "Ein Vogel fliegt in gerader Linie zum Nest. Zeichne Start, Ziel und Mitte im Schrägbild und kontrolliere alle drei Schatten."
+  },
+  "description": {
+    "de": "Ein Punkt und ein Schritt haben verschiedene Rollen. Trage ihre Wirkung im Raum ein, berechne den halben Weg und überprüfe seine Lage auf den drei Koordinatenebenen. Die verstellbare Zeichenfläche verbindet Fingertipp und exakte Koordinaten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
