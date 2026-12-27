@@ -1,0 +1,33 @@
+{
+  "name": "m13a04",
+  "title": {
+    "de": "Nah am Berührungspunkt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Tangent Lines"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.816666666666666,
+  "summary": {
+    "de": "Im Messingglas sehen Kurve und Tangente fast gleich aus. Zwei fest gekoppelte Lupen machen sichtbar, wo der Fehler zuerst wächst."
+  },
+  "description": {
+    "de": "Vom Berührpunkt bei null führt ein beweglicher Messpunkt zum Fehler eˣ − 1 − x. Subtraktion erhält die senkrechten Abstände. Die Ableitungen erklären, warum die Tangente unterschätzt und gleich lange Schritte links und rechts unterschiedliche Fehler erzeugen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
