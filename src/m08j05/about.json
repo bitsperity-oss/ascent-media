@@ -1,0 +1,32 @@
+{
+  "name": "m08j05",
+  "title": {
+    "de": "Am Wegrand blüht es anders"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Die Wiese bleibt dieselbe, der Mittelwert wechselt. Vergleiche acht Felder am Weg mit acht ausgelosten Orten."
+  },
+  "description": {
+    "de": "Ein bewusst konstruiertes Beispiel macht den Einfluss der Auswahl sichtbar. Nach mehreren Zufallsstichproben zeigt eine vollständige Zählung, wie sich systematische Verzerrung und zufällige Schwankungen unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
