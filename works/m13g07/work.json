@@ -1,0 +1,32 @@
+{
+  "name": "m13g07",
+  "title": {
+    "de": "Neun von zehn"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 3.05,
+  "summary": {
+    "de": "Die versprochene Rechnung zählt nur eine einzige Folge. Finde die übersehenen Wege zu neun oder zehn Keimlingen und prüfe das Risiko."
+  },
+  "description": {
+    "de": "Korrigiere einen Denkfehler bei einer rechtsseitigen Testregel. Baue das Risiko erster Art aus den Wahrscheinlichkeiten für genau neun und genau zehn Treffer auf. Prüfe, wie sich die Entscheidung bei einem engeren Niveau ändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
