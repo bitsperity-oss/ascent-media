@@ -1,0 +1,32 @@
+{
+  "name": "m07a04",
+  "title": {
+    "de": "Was der Rest bewahrt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Greatest Common Divisor"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 3.3,
+  "summary": {
+    "de": "Bei jedem Schnitt wird der Streifen kürzer. Weshalb bleibt der größte gemeinsame Teiler derselbe?"
+  },
+  "description": {
+    "de": "Von einem Pflasterhof zu Euklids Verfahren. Lege kürzere Streifen auf einen längeren, verfolge die Reststücke und gehe den Weg rückwärts. Am zweiten Beispiel prüfst du, wie schnell die Zahlen kleiner werden und was der Rest null bedeutet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
