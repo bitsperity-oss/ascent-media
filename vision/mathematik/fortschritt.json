@@ -600,7 +600,8 @@
     "m12h09": "src/m12h09/tour.js · Normalenvergleich, umparametrisierte Gerade, Durchstoßstelle, Kreuzproduktprobe, endliche Grenzwerte und Kantenlänge √6 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12H": "tools/math/playlist-tour.js 12H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. 343 Würfelstellungen, Kippachse, verkürzte Achsen, Spuren, Ebenenäquivalenz, Sichtstrahlen, zwei Gaußwege, neue Probe und fünf Blattlösungen kontrolliert.",
     "m12i01": "src/m12i01/main.js · Spielfilm mit vier räumlichen Flügelgelenken, Wasserberührung bei 42 Sekunden und gleichen Höhenabständen. Zeitreihe beider Bewegungsmodi und sechs Zwischenschnitte geprüft. 10F01 frisch gebaut, unverändert und erneut im Player geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12i02": "src/m12i02/main.js · Faden von 6,25 m bis 5 m, Pythagoras, Vorzeichenwechsel der Höhe, Einheitsnormale, Spiegelpunkt und sieben Zwischenbilder geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12i02": "src/m12i02/main.js · Faden von 6,25 m bis 5 m, Pythagoras, Vorzeichenwechsel der Höhe, Einheitsnormale, Spiegelpunkt und sieben Zwischenbilder geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12i03": "src/m12i03/tour.js · Zeltansicht, ganzzahlige Wurzelprobe, Rest, Hesse-Normalform, Vorzeichenwechsel und beide Zeilen der Punktprobe für den Lotfuß geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

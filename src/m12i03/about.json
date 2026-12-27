@@ -1,0 +1,33 @@
+{
+  "name": "m12i03",
+  "title": {
+    "de": "Die Spitze des Zelts"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Distance and Angle"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.7,
+  "summary": {
+    "de": "Wie hoch steht die Spitze über der Zeltfläche? Normiere die Gleichung und kontrolliere das Ergebnis mit dem Lotfuß."
+  },
+  "description": {
+    "de": "Vom Modellzelt zur Hesse-Normalform. Die Rechnung unterscheidet den Wert der linken Seite, den Gleichungsrest und die Höhe. Kontrolliere anschließend den Fußpunkt und den Vorzeichenwechsel bei umgedrehter Normalenrichtung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
