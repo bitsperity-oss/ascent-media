@@ -1,0 +1,32 @@
+{
+  "name": "m12d04",
+  "title": {
+    "de": "Die Summe der Quadrate"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Finite Sums and Series"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 5.1,
+  "summary": {
+    "de": "Aus einer Quadratfolge wird eine Fläche. Erkläre den dritten Faktor zwei und führe den Beweis bis zum Grenzwert."
+  },
+  "description": {
+    "de": "Stelle die Obersumme auf dem Intervall von null bis zwei auf. Prüfe die Formel der Quadratsumme über benachbarte Werte. Ordne dann den Grenzwertbeweis oder schreibe ihn selbst und übertrage das Ergebnis auf eine andere Breite."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
