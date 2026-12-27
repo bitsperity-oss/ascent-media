@@ -1,0 +1,33 @@
+{
+  "name": "m12g03",
+  "title": {
+    "de": "Zwei Äste"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Dot Product"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.466666666666667,
+  "summary": {
+    "de": "Zwei Äste zeigen schräg in den Raum. Entscheide aus ihren drei Koordinaten, ob sie rechtwinklig stehen. Miss dann den Winkel zur Senkrechten."
+  },
+  "description": {
+    "de": "Eine Drehung zeigt, was eine Schrägansicht verbergen kann. Summiere die Koordinatenprodukte und prüfe das Lot. Nutze anschließend die Länge eines Vektors und die Projektion auf die positive z-Achse für den zweiten Winkel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

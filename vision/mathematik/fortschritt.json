@@ -582,7 +582,8 @@
     "m12f08": "src/m12f08/tour.js · Zwei Achsenbeiträge, Vorzeichen per Klick und Tastatur, sechs exakte Tabellenfelder und Fehlbetrag im Gutachten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12F": "tools/math/playlist-tour.js 12F · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Freies Flussbett, Stammfunktionen, Substitution, Querschnitt und Anwendung. Beide Aufgaben auf dem Blatt mit exakten Lösungen geprüft.",
     "m12g01": "src/m12g01/main.js · Senkrechte Projektion aus derselben Astgeometrie, Kamerafahrt und Translation ins 3-4-5-Dreieck geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12g02": "src/m12g02/main.js · Spitze, rechte und stumpfe Winkel, negative Projektion, Nullvektor und Koordinatenbeweis geprüft. Beschriftung von der Lotlinie getrennt. Acht Ascent-Ansichten, strict bestanden."
+    "m12g02": "src/m12g02/main.js · Spitze, rechte und stumpfe Winkel, negative Projektion, Nullvektor und Koordinatenbeweis geprüft. Beschriftung von der Lotlinie getrennt. Acht Ascent-Ansichten, strict bestanden.",
+    "m12g03": "src/m12g03/tour.js · Falscher Blickwinkel, räumliche Drehung nach korrekter Prognose, orthogonale Ansicht und exakter Kosinus mit beiden Winkelrichtungen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
