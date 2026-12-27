@@ -1,0 +1,32 @@
+{
+  "name": "m11b05",
+  "title": {
+    "de": "Der Wasserstand dazwischen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.9,
+  "summary": {
+    "de": "Anfangs zwei Meter, am Ende fünf. Wie oft stand das Wasser bei vier? Die Pegelkerbe führt zum Zwischenwertsatz und zur Intervallhalbierung."
+  },
+  "description": {
+    "de": "Drei stetige Pegelverläufe mit denselben Randwerten und ein springendes Messgerät trennen Existenz von Eindeutigkeit. Eine verschachtelte Folge von Zeitintervallen zeigt, wo im Beweis die Stetigkeit gebraucht wird."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
