@@ -1,0 +1,32 @@
+{
+  "name": "m12l01",
+  "title": {
+    "de": "Ein Nachmittag am Speicher"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.5666666666666667,
+  "summary": {
+    "de": "Ein Liter leuchtet im Bach. Die Kamera folgt ihm durch ein Glasrohr bis zur Skala und übersetzt die Wasserlinie in zwei Kurven."
+  },
+  "description": {
+    "de": "Vom Wehr zum Messglas führt ein schon gefülltes Rohr. Im Modell ohne Vermischung zeigt die Goldspur, wie viel vom markierten Liter wirklich angekommen ist. Der zweite Durchgang verbindet die Wasserlinie mit ihrer Steigung und endet bei einem scheinbar unveränderten Speicher."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
