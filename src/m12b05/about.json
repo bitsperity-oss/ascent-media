@@ -1,0 +1,33 @@
+{
+  "name": "m12b05",
+  "title": {
+    "de": "Der Weg zurück"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Derivatives"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.2,
+  "summary": {
+    "de": "Beweise die Ableitung des natürlichen Logarithmus mit der Kettenregel. Welche Annahme braucht dieser kurze Weg?"
+  },
+  "description": {
+    "de": "Das Spiegelbild am See liefert eine Identität. Setze ihre Ableitungen in die richtige Reihenfolge oder schreibe einen eigenen Beweis. Prüfe, wie ein Logarithmus mit großer Steigung und eine flache Exponentialkurve zusammen wieder die Identität ergeben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
