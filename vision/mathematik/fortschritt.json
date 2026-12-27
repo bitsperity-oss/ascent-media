@@ -561,7 +561,9 @@
     "m12d04": "src/m12d04/tour.js · Quadratsumme als Teleskopsumme, Beitrag 8k²/n³, Grenzwert 8/3 und b³/3. Freier Beweis mit Kriterien und geordnete Karten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12d05": "src/m12d05/main.js · Gemeinsame Wechselzeiten, Verdopplung, negatives Vorzeichen und Grenzübergang. 6 l hinein, 5 l hinaus und 11 l Gesamtbewegung getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m12d06": "src/m12d06/tour.js · Vorhersage, Gegenbeispiel und Streifenkonstruktion geprüft. Auch nach Rückmeldung bleibt die Zeichenfläche beim Ziehen stehen. Schnelles Loslassen in 11C01 und 45 bisherige Werke erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12d07": "src/m12d07/tour.js · Einzelne Streifen vor dem Addieren im Betrag geprüft. Neue Aufgabe mit negativem Saldo und Bestandsprobe unabhängig bewertet. Acht Ascent-Ansichten, strict bestanden."
+    "m12d07": "src/m12d07/tour.js · Einzelne Streifen vor dem Addieren im Betrag geprüft. Neue Aufgabe mit negativem Saldo und Bestandsprobe unabhängig bewertet. Acht Ascent-Ansichten, strict bestanden.",
+    "m12d08": "src/m12d08/tour.js · Gleichungen, Regler, eindeutige Lösung und Dreiminutenprobe. Unterscheidung des Betrags des Nettoflusses von zwei getrennten Zählern geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-12D": "tools/math/playlist-tour.js 12D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Wehr, Darboux-Summen, Integralbeweis, Linearität, Gegenbeispiel, unabhängiger Test und 4 Blattlösungen. 45 frühere Griffe in je acht Ansichten nachgeprüft."
   },
   "resume": null
 }

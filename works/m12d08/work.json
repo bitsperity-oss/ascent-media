@@ -1,0 +1,32 @@
+{
+  "name": "m12d08",
+  "title": {
+    "de": "Was der Zähler verschweigt"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Stelle zwei gleichzeitige Ströme so ein, dass zehn Liter pro Minute unterwegs sind und zwei im Teich bleiben."
+  },
+  "description": {
+    "de": "Rekonstruiere aus zwei Messwerten die getrennten Raten. Prüfe deinen Entwurf für drei Minuten. Zeige an einem zweiten Leitungspaar, welche Information ein einziger Nettozähler unwiederbringlich verliert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
