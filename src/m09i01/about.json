@@ -1,0 +1,32 @@
+{
+  "name": "m09i01",
+  "title": {
+    "de": "Das Muster der Jahresringe"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 1,
+  "summary": {
+    "de": "Zwei Stämme, acht Jahre. Beide beginnen gleich. Warum wächst der eine im Laufe der Zeit so viel schneller als der andere?"
+  },
+  "description": {
+    "de": "Zwei gedachte Bäume wachsen im Takt voller Jahre. Bei einem ist jeder neue Ring gleich breit. Beim anderen ist die Breite ein fester Anteil des bisherigen Radius. Die Querschnitte sind in jedem Bild im selben Maßstab gezeichnet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
