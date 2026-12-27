@@ -229,7 +229,8 @@
     "m09a01": "src/m09a01/main.js · Ruhendes und angehobenes Seil über Bogenlänge parametrisiert. 33 Lagen mit festen Endpunkten geprüft. Gespannte Idealisierung und Mittelsenkrechte in Seitenansicht. Acht Ascent-Ansichten, strict bestanden.",
     "m09a02": "src/m09a02/main.js · Innenwinkel über Nebenwinkel begründet. Für vier Seitenpaare jeweils 101 Posen auf Rahmen, freie Flächen, Länge und Überschneidungen geprüft. Umkehrung über SSS. Acht Ascent-Ansichten, strict bestanden.",
     "m09a03": "src/m09a03/tour.js · Lot statt Seitenhalbierender, Projektionen beider Katheten, vier symbolische Teilgleichungen und WW-Beweis auf zwei Wegen geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09a04": "src/m09a04/main.js · p/h = h/q mit starrer Vierteldrehung und markierten Projektionen, h² = pq als Flächenbild und Probe. Abschluss mit festem Durchmesser im Thaleskreis. Acht Ascent-Ansichten, strict bestanden."
+    "m09a04": "src/m09a04/main.js · p/h = h/q mit starrer Vierteldrehung und markierten Projektionen, h² = pq als Flächenbild und Probe. Abschluss mit festem Durchmesser im Thaleskreis. Acht Ascent-Ansichten, strict bestanden.",
+    "m09a05": "src/m09a05/tour.js · Gleicher Abstand vom ersten Pflock allein genügt nicht. Exakte Quadrate und Umkehrung, dann für alle drei verdeckten Seiten symbolische Terme und positive Längen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

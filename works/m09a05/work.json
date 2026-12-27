@@ -1,0 +1,33 @@
+{
+  "name": "m09a05",
+  "title": {
+    "de": "Ein rechter Zaunwinkel"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Pythagorean Theorem"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Spanne einen Zaun mit Seitenlängen von fünf, zwölf und dreizehn Metern. Beweise den rechten Winkel und rekonstruiere jede verdeckte Seite."
+  },
+  "description": {
+    "de": "Zwei Pflöcke stehen fest. Richte den dritten an den gemessenen Seillängen aus. Die Umkehrung des Satzes von Pythagoras entscheidet über den rechten Winkel. Danach musst du je nach gesuchter Seite addieren oder subtrahieren und die positive Wurzel wählen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
