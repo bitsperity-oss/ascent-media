@@ -1,0 +1,32 @@
+{
+  "name": "m10g01",
+  "title": {
+    "de": "Nur die Tage mit Wind"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Conditional Probability"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 1.0833333333333333,
+  "summary": {
+    "de": "Ein Wetterkalender aus 24 Herbstblättern. Erst siehst du nur die Regentage, dann nur die Windtage. Was bleibt gleich?"
+  },
+  "description": {
+    "de": "Ein Tropfen steht für Regen, ein heller Wirbel für Wind. Wenn sich die Blätter im Licht drehen, rückt dieselbe Gruppe von sechs Tagen in zwei verschieden große Auswahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
