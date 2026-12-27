@@ -47,7 +47,7 @@ function last({ctx,p,m}){
 }
 sequence([
  {paper:"meadow",paint:roadside,lines:[
-   [0,"Wir wollen wissen, wie viele offene Blüten der Glockenblume auf dieser Modellwiese pro Quadratmeter stehen. Der Weg verläuft am oberen Rand."],
+   [0,"Wie viele Glockenblumenblüten sind pro Quadratmeter offen? Der Weg liegt oben am Rand der Modellwiese."],
    [7,"Teilen wir die Wiese in 32 gleich große Felder zu je einem Quadratmeter. Zeit ist nur für acht Zählungen."],
    [15,"Naheliegend wäre die helle Reihe am Weg. Von hier erreichen wir alle acht Felder, ohne quer über die Wiese zu laufen."],
    [23,"Wir zählen 56 Blüten in acht Feldern. Im Mittel sind das sieben pro Quadratmeter."],
