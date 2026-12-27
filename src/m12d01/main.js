@@ -57,7 +57,7 @@ sequence([
     [6,"Das Blatt treibt nach rechts. In jeder Minute gelangen zwei Liter durch das Wehr in den Teich."],
     [13,"Drei Minuten lang strömt Wasser hinein. Beobachte das Blatt, wenn der Strom umkehrt."],
     [19,"Jetzt fließen pro Minute drei Liter hinaus. Die neue Richtung bekommt ein Minuszeichen."],
-    [25,"Nach zwei weiteren Minuten ist das Blatt fast wieder am Ausgangspunkt. Ist am Wehr überhaupt etwas passiert?"]
+    [25,"Das Blatt ist zwei Minuten später fast wieder am Start. Ist am Wehr überhaupt etwas passiert?"]
   ]},
   {paint:ledger,paper:"linen",lines:[
     [31,"Wir sehen noch einmal hin. Jede Minute hinterlässt einen Streifen. Die Breite ist die Zeit, die Höhe die Rate."],
