@@ -5,7 +5,7 @@ import { OutsideGrammar } from "./expression.js";
 // for factors known nonzero throughout the domain chosen by the author.
 // Never prove equality by trying a few favourite values.
 const ZERO=new Fraction(0),ONE=new Fraction(1);
-export function formula(raw,{symbols,nonzero=[]}){
+export function monomials(raw,{symbols,nonzero=[]}){
   if(!Array.isArray(symbols)||new Set(symbols).size!==symbols.length||
     symbols.some(x=>!/^\p{L}$/u.test(x))||nonzero.some(x=>!symbols.includes(x)))
     throw Error("Falsche Variablenliste");
@@ -99,5 +99,8 @@ export function formula(raw,{symbols,nonzero=[]}){
   }
   const result=sum();
   if(i<tokens.length)fail();
-  return result.map(([powers,value])=>powers.join(",")+":"+String(value)).sort().join("|");
+  return result;
+}
+export function formula(raw,domain){
+  return monomials(raw,domain).map(([powers,value])=>powers.join(",")+":"+String(value)).sort().join("|");
 }

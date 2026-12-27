@@ -1,6 +1,7 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.2.1/21":"Nenne die Zahl der kleinen Beutel x und die der großen y. Für die Beutel gilt x + y = 5, für die Samen 3x + 7y = 23. Ziehe das Dreifache der ersten Zeile von der zweiten ab. Dann ist 4y = 8, also y = 2 und x = 3. Beides sind nichtnegative ganze Zahlen. Die Proben ergeben 3 + 2 = 5 und 3 · 3 + 7 · 2 = 23.",
   "2.4/4-6":"Beide Zielhöhen gleichsetzen. 2t + 1 = t + 4 ergibt t = 3. Einsetzen liefert 7. Im Diagramm mit Zeit waagerecht und Höhe senkrecht schneiden sich die Geraden bei (3 | 7). Eine Tabelle hätte in der Spalte für t = 3 zweimal die 7.",
   "3.2.4/1-2":"Eine Pumpe entnimmt aus einem Becken am Bach gleichmäßig 3 l/min. Zu Beginn enthält es 18 l. Zu x = 0, 1, 2, 3, 4, 5 und 6 min gehören 18, 15, 12, 9, 6, 3 und 0 l. Trage die Zeit waagerecht und den Bestand senkrecht ein. Verbinde die Punkte zur Strecke von (0 | 18) bis (6 | 0). Auch Zwischenzeiten kommen vor. Die Entleerung dauert von 0 bis 6 Minuten einschließlich.",
   "3.2.4/3":"Waagerecht steht die Uhrzeit, senkrecht die Höhe in Zentimetern. Zeichne Strecken von (6 | 4) über (8 | 9) und (10 | 7) nach (12 | 2). Im Modell liegt das Maximum bei 9 cm um 8 Uhr, das Minimum bei 2 cm um 12 Uhr. Der Pegel fällt von 8 bis 12 Uhr, ab 10 Uhr steiler. Für einen anderen tatsächlichen Zwischenverlauf wären weitere Messungen nötig.",

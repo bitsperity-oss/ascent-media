@@ -1,0 +1,32 @@
+{
+  "name": "m08d07",
+  "title": {
+    "de": "Saatgut für fünf Beete"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Systems of Linear Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Fünf Beete, fünf Beutel und genau 23 Samen. Schreibe zwei Gleichungen, verteile die Körner und prüfe eine Änderung der Bestellung."
+  },
+  "description": {
+    "de": "Du legst fest, wie viele kleine und große Saatbeutel du brauchst. Verknüpfe die Anzahl der Beutel mit der Zahl der Samen, löse das System und packe es nach. Ein zusätzlicher Samen stellt die Grenzen des Modells auf die Probe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
