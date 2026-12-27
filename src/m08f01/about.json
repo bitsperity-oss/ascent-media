@@ -1,0 +1,32 @@
+{
+  "name": "m08f01",
+  "title": {
+    "de": "Zwei helle Platten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Systems",
+    "Real Numbers"
+  ],
+  "tags": [
+    "msc2020-97f50"
+  ],
+  "minutes": 1,
+  "summary": {
+    "de": "Vier Platten teilen ihr Licht. Aus je einer halben entsteht ein einziges Quadrat. Die Fläche kennen wir. Wie lang ist der Rand auf einer Seite?"
+  },
+  "description": {
+    "de": "Vier Einheitsquadrate aus glasierter Keramik öffnen sich an den Diagonalen. Vier gleich große Dreiecke ergeben ein Quadrat der Fläche zwei. Der offene Vergleich mit den Seitenlängen eins und zwei führt zur Quadratwurzel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
