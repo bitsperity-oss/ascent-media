@@ -1,0 +1,32 @@
+{
+  "name": "m11l01",
+  "title": {
+    "de": "Ein Jahr am Pegel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.6166666666666667,
+  "summary": {
+    "de": "Vom Farn unter Glas zum Messbecken am Teich. Eine Uhr verbindet den Wasserstand mit der Bewegung einer Tangente und zwei farbigen Flächen."
+  },
+  "description": {
+    "de": "Die Jahresbilder kommen zusammen. Beobachte zuerst einzelne Messmarken und dann ein mögliches Modell dazwischen. Die gleiche Wassermenge kann zweimal auftreten, obwohl sich die Fließrichtung umkehrt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
