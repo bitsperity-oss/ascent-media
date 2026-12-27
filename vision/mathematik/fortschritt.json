@@ -13,7 +13,9 @@
     "mv01": "src/mv01/tour.js · Vier statt vierzig, 40+2, Rest 144 und 46 Kisten mit neuer Hilfe. Acht Ascent-Ansichten, strict bestanden.",
     "review-V1": "tools/math/playlist-tour.js V1 · Desktop und Mobil, Rückkehr und Begleitblatt. Sieben Aufgaben zu Stellenwert und Rechengesetzen. Die Zerlegung in Zehner begründet den schriftlichen Quotienten.",
     "mv02": "src/mv02/tour.js · 3 teilt beide, ist zu klein. 18/3 und Differenzargument bei 20 und 30 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V2": "tools/math/playlist-tour.js V2 · Desktop und Mobil, Rückkehr und Begleitblatt. Teiler und Vielfache im Bild. Primzahlen, Parität und euklidische Restschritte im Heft. 12 und 20 widerlegen die Umkehrung."
+    "review-V2": "tools/math/playlist-tour.js V2 · Desktop und Mobil, Rückkehr und Begleitblatt. Teiler und Vielfache im Bild. Primzahlen, Parität und euklidische Restschritte im Heft. 12 und 20 widerlegen die Umkehrung.",
+    "mv03": "src/mv03/tour.js · Fahne per Tipp, Tastatur und Schrittknopf. 4/4 bei korrekter Dezimalzahl bleibt offen. 1,250 und 2/8 angenommen. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V3": "tools/math/playlist-tour.js V3 · Desktop und Mobil, Rückkehr und Begleitblatt. Lage, Einheit und Rest am Talweg. Sechs Heftaufgaben zu Operator, Darstellung, Dichte, Erweiterung und Prozent."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "mv03",
+  "title": {
+    "de": "Ein Schritt über die Eins"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Setze eine Fahne am richtigen Ort im Tal. Wie kommt ein Bruch über die Eins hinaus?"
+  },
+  "description": {
+    "de": "Vom ersten Einheitsschritt bis zum fehlenden Viertel. Auf einem Weg mit zwei gleich langen Etappen setzt du eine Fahne und übersetzt ihre Lage in eine Dezimalzahl. Danach prüfst du den Abstand zum Ziel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -1,6 +1,12 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.1/7-8":"Markiere 0, ¼, ½, ¾ und 1 l. Vier gleich lange Schritte an einer gleichmäßigen Skala führen zu einem Liter. Bei V Litern ist die Zahl der Viertelliter V ÷ ¼ = 4V. Nur ganze Portionen zählen? Dann bleibt bei nicht ganzzahligem 4V ein Rest.",
+  "3.1.1/5-6":"Vier Gläser mit je ½ l ergeben 2 l. Teile einen Zweiliterstreifen in vier gleiche Abschnitte und färbe drei davon. ¾ · 2 l = 1½ l. Ein halber Liter bleibt. Das Verhältnis Portion zu Rest ist 3 zu 1.",
+  "3.1.1/7-8":"Von links nach rechts liegen −1,2 < −¾ < 0,5. Spiegelung an null ändert nur das Vorzeichen. Spiegelbilder in der ursprünglichen Reihenfolge sind ¾, −0,5 und 1,2. Bei den Abständen zur Null gilt 0,5 < ¾ < 1,2.",
+  "3.1.1/9":"Der Mittelwert 0,205 = 41/200 liegt genau dazwischen. Für beliebige Brüche a < b ist (a+b)/2 wieder ein Bruch. Sein Abstand zu beiden Enden ist (b−a)/2 > 0. Wiederhole die Halbierung auf einer Hälfte.",
+  "3.1.1/10-11":"Erweitere 3/8 auf 375/1000. Das sind 0,375 oder 37,5 %. Bei 2/3 ergibt jede weitere Division wieder den Rest 2. Also 0,666… = 66⅔ %. Die einzelne Ziffer 6 wiederholt sich. 0,45 = 9/20 = 45 %. 12 % = 0,12 = 3/25.",
+  "3.1.1/16-17":"Jede Kanne enthält 18/24 l. Alle drei ergeben 54/24 l. Sechs gleiche Anteile ergeben je 9/24 l, gekürzt 3/8 l. Zur Probe ergeben sechs solcher Portionen wieder 9/4 l.",
   "2.5/7-8":"84 = 60 + 24 und 60 = 2 · 24 + 12. Nun teilt 12 die 24, also ist der ggT 12. Ein gemeinsamer Teiler teilt den Rest, und ein Teiler von Divisor und Rest teilt rückwärts auch den Dividend. So bleibt die Menge gemeinsamer Teiler gleich. Bei großen Zahlen spart das Listen. 391 = 299 + 92, 299 = 3 · 92 + 23, 92 = 4 · 23, also ggT 23.",
   "3.1.1/3":"Bei 29 scheiden 2, 5 und 10 wegen der Endziffer aus, 3 und 9 wegen der Quersumme 11, damit auch 6. Da 6² > 29, genügen die Primteilerkandidaten 2, 3 und 5. Also ist 29 eine ungerade Primzahl. Bei 270 zeigen die Endziffer 0 und die Quersumme 9 alle sechs Teilbarkeiten. Es gilt 270 = 2 · 3³ · 5.",
   "2.5/3-4":"Voll sind es 80 · 50 · 40 cm³ = 160 000 cm³ = 160 l. 75 % sind drei Viertel davon. Es bleiben 120 l im Becken und 40 l Platz. Auch mit der Füllhöhe von 30 cm erhältst du 120 l.",
