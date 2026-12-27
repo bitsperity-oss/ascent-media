@@ -28,7 +28,8 @@ function sheet(topic) {
   const {tasks,recall,sources}=topic.paper;
   section.className="paper";
   section.append(label("h3",topic.id+" · Im eigenen Heft"),
-    label("p","Bearbeite eine Aufgabe auf Papier und erkläre deinen Weg. Die Kürzel zeigen Verbindungen zu anderen Themen. Einiges greift vor."),
+    label("p","Bearbeite eine Aufgabe auf Papier und erkläre deinen Weg. Die Kürzel zeigen Verbindungen zu anderen Themen."+
+      (tasks.some(task=>task.preview)?" Den Ausblick kannst du aufheben, bis du das angegebene Thema kennst.":"")),
     button("Aufgaben drucken",()=>window.print()));
   const list=label("ol","");
   for(const {text,url,label:title} of sources){
@@ -43,6 +44,11 @@ function sheet(topic) {
   }
   for(const task of tasks){
     const row=label("li","");
+    if(task.preview){
+      const notice=label("strong","Ausblick · Methoden aus "+task.preview);
+      notice.className="preview-method";
+      row.append(notice);
+    }
     row.append(label("p",task.task),label("small",[(task.source??"BW")+" "+task.ref,...task.links].join(" · ")));
     if(task.check) row.append(fold("Mit einem Lösungsweg vergleichen",task.check));
     list.append(row);

@@ -28,6 +28,13 @@ try {
     assert.equal(await p.locator(".paper li").count(),tasks.length+extra.length);
     assert.equal(await p.locator(".paper li details").count(),tasks.length+extra.length);
     assert.equal(await p.locator(".paper li small").filter({hasText:/^BW /}).count(),tasks.length);
+    if(chapter==="10C"){
+      const lookAhead=p.locator(".paper .preview-method");
+      assert.deepEqual(await lookAhead.allTextContents(),Array(2).fill("Ausblick · Methoden aus 11D"));
+      await p.emulateMedia({media:"print"});
+      assert.equal(await p.locator(".paper .preview-method:visible").count(),2);
+      await p.emulateMedia({media:"screen"});
+    }
     for(const [i,[question,answer]] of extra.entries()){
       const item=p.locator(".paper li").nth(i);
       assert.equal(await item.locator(":scope > p").innerText(),question);

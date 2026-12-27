@@ -32,6 +32,7 @@ small{font-size:14px;color:#625442;margin-bottom:6px}
 .paper h3{margin:0;font:500 27px/1.2 Fraunces,Georgia,serif}
 .paper li{padding-block:16px;border-top:1px solid #26423130;break-inside:avoid}
 .paper li::marker{font-weight:bold;color:#894625}
+.paper .preview-method{display:block;color:#894625;font-size:16px;margin-bottom:7px}
 .paper ol{padding-inline-start:25px}.paper li>p{margin:0 0 7px}.paper small{padding:0}
 .paper summary{cursor:pointer;padding:9px 0;font-size:16px;color:#175d4d}
 .paper details p{margin:2px 0 14px;max-width:65ch}

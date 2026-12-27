@@ -2,6 +2,11 @@ import { supplements } from "./supplements.js";
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.3.4/16":"Stauche in x-Richtung auf ein Drittel, verschiebe um π/6 nach rechts, spiegle an der x-Achse, verdopple die Höhen und verschiebe um eins nach oben. Die Mitte liegt bei 1, die Amplitude ist 2, die Periode 2π/3. Bei π/6 fällt der Graph durch die Mitte. sin(x + π/2) = cos x beschreibt eine Verschiebung nach links um eine Viertelperiode. Hier gilt auch f(x) = 2 cos(3x) + 1.",
+  "3.3.4/17":"Der innere Winkel 2x ist bei den Nullstellen ein Vielfaches von π. Für k aus ℤ sind die Nullstellen kπ/2, die Hochpunkte (π/4 + kπ | 3) und die Tiefpunkte (3π/4 + kπ | −3). Mit k = −1 erhält man zum Beispiel den Hochpunkt bei −3π/4 und den Tiefpunkt bei −π/4.",
+  "3.3.4/18":"Zeit t in Stunden seit Mitternacht. Aus den Extremwerten folgen die Mittellage 3 m und die Amplitude 2 m. Eine ganze Periode in 12 Stunden bedeutet π/6 pro Stunde. Bei t = 3 ist der Winkel π/2. Das ergibt h(t) = 3 + 2 sin(πt/6). Um 9 Uhr ist der Winkel 3π/2 und der Pegel 1 m.",
+  "3.4.1/2-3":"Mit den Ableitungsregeln aus 11D im Bogenmaß. Die Summen-, Faktor- und Potenzregel sowie (sin x)′ = cos x und (cos x)′ = −sin x ergeben 12x² − 4x + cos x und −3 sin x. Bei 0 erhält man 1 und 0, bei π/2 erhält man 3π² − 2π > 0 und −3. Die erste Kurve steigt an beiden Stellen. Die zweite hat bei 0 eine waagerechte Tangente und fällt bei π/2.",
+  "3.4.4/13-14":"Mit Tangentensteigungen aus 11D. Beim Sinus im Bogenmaß liest man bei 0, π/2, π, 3π/2 und 2π die Steigungen 1, 0, −1, 0 und 1 ab. Zwischen den Marken ergeben sie den Kosinus. Rückwärts steigt die gesuchte Kurve, wo der Kosinus positiv ist, und fällt, wo er negativ ist. Alle Kurven sin x + C passen. Ein bekannter Punkt bestimmt C.",
   "3.6.1/1":"Durch 12 teilen, dann auf beiden Seiten ln anwenden. ln(5/12) = −0,3t liefert t = ln(12/5)/0,3 ≈ 2,918 Zeiteinheiten. Der Quotient 5/12 ist positiv und kleiner als eins. Sein Logarithmus ist negativ, die Zeit also positiv. Das Modell fällt streng, damit ist der Zeitpunkt eindeutig.",
   "3.3.1/13-14":"Teile durch 4. Gesucht ist der Exponent, für den 1,3ᵗ = 2,5 gilt. Er liegt zwischen 3 und 4, denn 1,3³ = 2,197 und 1,3⁴ = 2,8561. Diese Zahl heißt Logarithmus von 2,5 zur Basis 1,3. Mit der Regel aus 10B erhältst du t = ln(2,5)/ln(1,3) ≈ 3,49 Tage. Bei täglicher Ablesung ab Tag 0 wird die Schwelle zuerst an Tag 4 überschritten.",
   "3.3.4/11":"Bei 3 · 2ˣ − 1 liegen (0 | 2) und (1 | 5) auf der Kurve. Links nähert sie sich von oben der Geraden y = −1. Bei −2 · 0,5ˣ + 4 liegen (0 | 2) und (1 | 3) auf der Kurve. Rechts nähert sie sich von unten der Geraden y = 4. Die erste Potenz steigt. Die zweite Potenz fällt, doch das negative Vorzeichen kehrt die Ordnung um.",
@@ -170,10 +175,27 @@ const forecast={
   text:"Prüfe für die Hütte, auf welchen Ort und Zeitraum sich die Wettervorhersage bezieht und ab welcher Menge Niederschlag als Treffer zählt."
 };
 const sources={"7J":[rain],"7K":[forecast],"7L":[rain],"8J":[rain]};
+// Shared prompts sometimes require a method introduced on a later
+// visit. A mere link to a later chapter does not make a task advanced.
+const taughtIn={
+  "2.1/9-10":"8F","2.1/11-13":"8G","2.5/1-2":"8B","2.5/5-6":"8E",
+  "2.6/4-5":"8C","2.7/5":"7E","3.2.1/22-23":"8D",
+  "3.2.3/8":"8G","3.2.3/14-15":"8H","3.2.4/6-7":"8D",
+  "3.3.1/13-14":"10B","3.3.1/15":"10D","3.3.1/16-17":"10B",
+  "3.4.1/2-3":"11D","3.4.2/1-2":"11F","3.4.4/3-5":"11C",
+  "3.4.4/6-8":"11C","3.4.4/13-14":"11D","3.4.5/1":"11H","3.4.5/2-3":"11H",
+  "3.6.1/5-6":"12F","3.6.2/1-3":"12I","3.6.2/4-5":"12I","3.6.4/1-3":"12E",
+  "3.6.5/1-2":"12K","3.5.1/5-7":"12F","3.5.2/3":"12I","3.5.2/5":"12I",
+  "3.5.2/9":"12F","3.5.4/4-5":"12E","3.5.4/20":"12E","3.5.4/21-22":"12E",
+  "3.5.5/3-4":"13G","3.5.5/7":"13G","3.5.5/8":"12K"
+};
+const order=id=>id.startsWith("V")?Number(id.slice(1)):Number(id.slice(0,-1))*100+id.at(-1).charCodeAt(0);
 export function paper(plan,topic){
   const tasks=plan.standards.prompts.filter(q=>q.topics.includes(topic.id)).map(q=>{
     const ref=q.section+"/"+q.numbers;
-    return {ref,task:q.task,links:q.topics.filter(id=>id!==topic.id),check:checks[ref]};
+    const later=taughtIn[ref];
+    const preview=later&&order(later)>order(topic.id)?later:undefined;
+    return {ref,task:q.task,preview,links:q.topics.filter(id=>id!==topic.id),check:checks[ref]};
   });
   const practice=(supplements[topic.id]??[]).map(([task,check,links],i)=>({
     task,check,links,source:"Ascent",ref:topic.id+" · "+(i+1)

@@ -5,6 +5,19 @@ import { yearInfo } from "../../../tools/math/years.js";
 import { paper } from "../../../tools/math/paper.js";
 const plan=load();
 const known=new Set(plan.bridges.map(b=>b.id));
+test("Vorgriffe sind gekennzeichnet und ersetzen keine aktuelle Aufgabe",()=>{
+  const topics=[...plan.bridges,...plan.years.flatMap(year=>year.topics)];
+  for(const t of topics){
+    const {tasks}=paper(plan,t);
+    for(const row of tasks.filter(r=>r.preview)){
+      assert.ok(row.links.includes(row.preview),row.ref);
+      assert.ok(topics.findIndex(u=>u.id===row.preview)>topics.indexOf(t),row.ref);
+      assert.ok(tasks.some(q=>!q.preview),t.id+" braucht eine Übung auf dem aktuellen Stand.");
+    }
+  }
+  assert.equal(paper(plan,topics.find(t=>t.id==="10C")).tasks.filter(q=>q.preview==="11D").length,2);
+  assert.ok(paper(plan,topics.find(t=>t.id==="11D")).tasks.filter(q=>q.links.includes("10C")).every(q=>!q.preview));
+});
 for(const year of plan.years){
   const paths=new Set(known);
   for(const t of year.topics)known.add(t.id);

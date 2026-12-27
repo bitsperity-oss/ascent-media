@@ -1,6 +1,12 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "10K":[
+    ["Im Teichbecken steigt der Bestand zwischen Minute 2 und 5 von 24 auf 42 Liter. In Minute 7 sind es nur noch 34 Liter. Bestimme die mittleren Änderungsraten über beide Abschnitte und über den gesamten Zeitraum. Geht das mit dem einfachen Mittel der ersten beiden Raten?",
+     "Zunächst (42 − 24)/3 = 6 l/min, dann (34 − 42)/2 = −4 l/min. Insgesamt (34 − 24)/5 = 2 l/min. Das einfache Mittel wäre 1 l/min. Die Abschnitte sind unterschiedlich lang. Gewichte mit 3 und 2 Minuten und dividiere durch 5.",["8C","8L"]],
+    ["Ein Modell für den zurückgelegten Weg ist s(t) = t² mit t in Sekunden und s in Metern. Ermittle die Sekantensteigungen für die Intervalle [2; 3], [2; 2,1] und [1,9; 2]. Was vermutest du für das Tempo bei 2 s?",
+     "Die Quotienten sind (9 − 4)/1 = 5 m/s, (4,41 − 4)/0,1 = 4,1 m/s und (4 − 3,61)/0,1 = 3,9 m/s. Die beiden engen Intervalle legen 4 m/s nahe. Die Stichproben allein sind noch kein Beweis für einen Grenzwert.",["9D","8C"]]
+  ],
   "10B":[
     ["Ein Filter lässt bei jedem Durchgang 70 % eines Farbstoffs übrig. Ab welchem ganzen Durchgang liegt der Anteil erstmals unter 30 %? Warum hilft hier der Logarithmus, obwohl es nur ganze Durchgänge gibt?",
      "Bei der Grenze 0,7ᵗ = 0,3 gilt t = ln(0,3)/ln(0,7) ≈ 3,376. Die zugehörige Funktion fällt streng. Gesucht ist ein ganzes n mit n > t. Beim dritten Mal bleiben 34,3 %, beim vierten 24,01 %. Es sind vier Durchgänge nötig.",["10A","9H"]],

@@ -1,0 +1,32 @@
+{
+  "name": "m10c09",
+  "title": {
+    "de": "Zwischen Hoch und Tief"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Trigonometric Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Was verraten die beiden Extremwerte und der Abstand zweier Hochpunkte? Bestimme die Kenngrößen und erkenne die fehlende Information."
+  },
+  "description": {
+    "de": "Zwei getrennte Kurztests zu Mittellage, Amplitude, Kreisfrequenz und Phase. Der zweite Fall beginnt unterhalb der Nulllinie und gibt eine konkrete Anfangslage vor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
