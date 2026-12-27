@@ -514,7 +514,8 @@
     "review-11J": "tools/math/playlist-tour.js 11J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Matrixaufgaben mit Protokoll und Rückweg. Dreifachschnitt und Grenze des Messmodells getrennt geprüft.",
     "m11k01": "src/m11k01/tour.js · Eigene Tageskurve per Touch, Maus und Tastatur, Änderung zurück und erneut, Reststreifen, feinste Teilung, Pause und reduzierte Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11k02": "src/m11k02/main.js · Uhr, Wasserstrahl und Skala gekoppelt. Zwei Einheitenwege, ungleiche Breiten, konstante und gekrümmte Raten sowie Abfluss verglichen. Acht Ascent-Ansichten, strict bestanden.",
-    "m11k03": "src/m11k03/tour.js · Alle linken und rechten Höhen am Graphen per Touch, Maus und Tastatur, 14/64 l, 30/64 l, Monotonie und sichere Fehlerspanne geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11k03": "src/m11k03/tour.js · Alle linken und rechten Höhen am Graphen per Touch, Maus und Tastatur, 14/64 l, 30/64 l, Monotonie und sichere Fehlerspanne geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11k04": "src/m11k04/tour.js · Übereinanderschieben für n = 6, allgemeiner Beweis als Kette oder Freitext, R = L bei V ≥ 3/8 l als Gegenbeispiel. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,32 @@
+{
+  "name": "m11k04",
+  "title": {
+    "de": "Ein Fehler mit Obergrenze"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Estimation and Error"
+  ],
+  "tags": [
+    "msc2020-97n20"
+  ],
+  "minutes": 6.25,
+  "summary": {
+    "de": "Fast alle Höhen verschwinden beim Subtrahieren. Beweise den Abstand 1/n und finde eine Kurve, bei der die Randsummen trügen."
+  },
+  "description": {
+    "de": "Schiebe zwei Reihen von Randwerten gegeneinander. Führe die allgemeine Rechnung mit Karten oder in eigenen Worten. Unterscheide die Identität für den Abstand von einer garantierten Schranke für den Fehler."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
