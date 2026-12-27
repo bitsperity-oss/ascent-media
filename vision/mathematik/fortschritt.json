@@ -674,7 +674,8 @@
     "m13e06": "src/m13e06/tour.js · Beweiskette mit Gewichtungsfehler, freier Beweis mit Kriterien und neue Probe mit fehlender Ecke, Seitenmitte und umgekehrtem Verhältnis getestet. Acht Ascent-Ansichten, strict bestanden.",
     "m13e07": "src/m13e07/tour.js · Kugelgleichung ausmultipliziert und in Mittelpunktform, skalierte Normale, Ebenengleichung in Punktform, Parallelverschiebung und beide offenen Grenzen im Transfer geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-13E": "tools/math/playlist-tour.js 13E · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beweis der Mittellinie und drei ergänzende Aufgaben zu Gewichten, Schnitten und Normalen samt Lösungen. Alle sieben Werke im Zusammenhang und beide Beweiswege geprüft.",
-    "m13f01": "src/m13f01/main.js · 23 unabhängige simulierte Messreihen mit je 16 Werten. Offene Bögen 13 und 18, geschlossene Intervallgrenzen und feste Parameterposition auf beiden Geräten geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13f01": "src/m13f01/main.js · 23 unabhängige simulierte Messreihen mit je 16 Werten. Offene Bögen 13 und 18, geschlossene Intervallgrenzen und feste Parameterposition auf beiden Geräten geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13f02": "src/m13f02/main.js · Originale 23 Messreihen erneut verwendet. Senkrechter und waagerechter Schnitt bei Treffer und Fehlschlag sowie Zähler, Skala und Lesbarkeit geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

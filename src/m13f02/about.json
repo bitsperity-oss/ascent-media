@@ -1,0 +1,32 @@
+{
+  "name": "m13f02",
+  "title": {
+    "de": "Was bleibt fest?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Confidence Intervals"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.6,
+  "summary": {
+    "de": "Eine Vorhersage für die nächste Messreihe und eine Schätzung für den unbekannten Mittelwert. Lies dasselbe Band in zwei Richtungen."
+  },
+  "description": {
+    "de": "Dieselben 23 simulierten Reihen aus dem Regenfilm erscheinen mit Zahlen. Senkrechte und waagerechte Schnitte durch ein gemeinsames Diagramm unterscheiden die Prognose eines künftigen Mittelwerts von einem Konfidenzintervall."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
