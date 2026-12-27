@@ -1,0 +1,32 @@
+{
+  "name": "m08i02",
+  "title": {
+    "de": "Jeder Ast hat ein Gewicht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Zwei rote Steine, ein weißer. Aus den möglichen Griffen wächst ein Baum. Die Brüche an den Ästen und ihre Breite erzählen verschiedene Dinge."
+  },
+  "description": {
+    "de": "Ohne Zurücklegen ändert sich der Inhalt des Beutels nach dem ersten Griff. Verfolge drei mögliche Farbfolgen. Die Beschriftung beschreibt den nächsten Griff, die Breite die Wahrscheinlichkeit des ganzen bisherigen Pfads."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
