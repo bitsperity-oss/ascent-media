@@ -669,7 +669,8 @@
     "m13e01": "src/m13e01/tour.js · Ecken, halbe Koordinaten und Treffpunkt per Maus und Berührung gesetzt. Korrektur eines falschen Fadens, Pfeile mit Vorzeichen und Längenverhältnis geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13e02": "src/m13e02/main.js · Wandernde Rinde und wandernder Ursprung getrennt. Stift bei (5 | 4) und fehlende Gewichtung bei (4 | 3) sowie negative Gewichte in zusätzlichen Zwischenbildern kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
     "m13e03": "src/m13e03/tour.js · Gleichwertige Beweisreihenfolgen und freier Text. Drei gerichtete Verbindungen im räumlichen Rahmen, gemeinsames Parallelogramm und fehlender rechter Winkel geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m13e04": "src/m13e04/main.js · Äquator, Kreis bei 0,6 R, Berührung samt Lot bei 49 s und leerer Schnitt aus demselben 3D-Modell. Zusätzliche Zeitproben und fünf Kameraneigungen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13e04": "src/m13e04/main.js · Äquator, Kreis bei 0,6 R, Berührung samt Lot bei 49 s und leerer Schnitt aus demselben 3D-Modell. Zusätzliche Zeitproben und fünf Kameraneigungen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13e05": "src/m13e05/main.js · Gedrehte Kreislinie, d = 3 und r = 4 im Seitenblick, drei Lagen und eindeutige Tangentialebene samt Normalenform geprüft. Hilfslinien unter Beschriftungen ausgespart. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

@@ -1,0 +1,33 @@
+{
+  "name": "m13e05",
+  "title": {
+    "de": "Vom Kreis zur Kugel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Spheres"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.283333333333333,
+  "summary": {
+    "de": "Drehe eine Kreislinie zur Kugelfläche. Eine rechtwinklige Schnittfigur verrät, wann eine Ebene schneidet, berührt oder die Kugel verfehlt."
+  },
+  "description": {
+    "de": "Leite die Kugelgleichung aus dem räumlichen Abstand her. Bestimme den Mittelpunkt und den Radius eines Schnittkreises. Zeige mit dem Satz des Pythagoras, weshalb der Radius im Berührpunkt eine Normale der Tangentialebene ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
