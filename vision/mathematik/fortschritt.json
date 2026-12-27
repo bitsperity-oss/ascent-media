@@ -59,7 +59,9 @@
     "m07d04": "src/m07d04/tour.js · Einheitenfehler, richtige Zahlen am falschen Pflock, vertauschte Länge und Lage, dann beide Pfosten per Taste und Ziehen gesetzt. Acht Ascent-Ansichten, strict bestanden.",
     "m07d05": "src/m07d05/main.js · Zwölf unveränderte Felder, fünf Anordnungen, nichtganzzahlige Dauer, Gegenprobe mit zwei Leitungen. 20 Schnittmarken. Acht Ascent-Ansichten, strict bestanden.",
     "m07d06": "src/m07d06/tour.js · Proportionaler Fehler mit falscher Rate, Produktfehler und Rollentausch. Kommazahl und Term akzeptiert. Acht Ascent-Ansichten, strict bestanden.",
-    "m07d07": "src/m07d07/tour.js · Subtraktiver Fehler, Umlegen der Felder, richtige Zeit mit Begründung und neuer Versuch zur benötigten Hahnzahl. Acht Ascent-Ansichten, strict bestanden."
+    "m07d07": "src/m07d07/tour.js · Subtraktiver Fehler, Umlegen der Felder, richtige Zeit mit Begründung und neuer Versuch zur benötigten Hahnzahl. Acht Ascent-Ansichten, strict bestanden.",
+    "m07d08": "src/m07d08/tour.js · Zweifacher Einzelwert und fehlende fünf Liter, anschließend offene Nachricht am Kriterienraster. Acht Ascent-Ansichten, strict bestanden.",
+    "review-7D": "tools/math/playlist-tour.js 7D · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Fünf Schriftaufgaben zu Schatten, Karte, Graph und Volumen sowie zeitversetzte Webstuhlfrage."
   },
   "resume": null
 }

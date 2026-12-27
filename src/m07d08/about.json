@@ -1,0 +1,32 @@
+{
+  "name": "m07d08",
+  "title": {
+    "de": "Der Hahn am Ende der Leitung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Ein zweiter Hahn verkürzt die Wartezeit. Halbiert er sie auch? Prüfe den Vorschlag an den Messwerten."
+  },
+  "description": {
+    "de": "Eine gemeinsame Leitung begrenzt den Durchfluss. Wähle die passende Rate, prüfe einen Vorschlag für die Gießmannschaft und begründe in eigenen Worten, was sich aus den Messungen folgern lässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
