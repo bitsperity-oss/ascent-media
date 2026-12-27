@@ -79,7 +79,7 @@ sequence([
  ]},
  {paint:levels,paper:"dusk",lines:[
   [71,"Trage nach jedem Schritt den Inhalt ein. Zwischen zwei Punkten liegt kein weiterer ganzzahliger Index."],
-  [78,"Lege ein Band um zwanzig. Verlange weniger als vier Liter Abstand. Punkte im Inneren sind ausgefüllt. Der gestrichelte Rand zählt nicht mit."],
+  [78,"Das Band um 20 Liter lässt weniger als vier Liter Abstand zu. Innen sind die Punkte voll. Der Rand zählt nicht."],
   [85,"Ab Schritt fünf liegen alle weiteren Werte darin. Warum? Die Lücke ist schon kleiner als vier und wird mit jedem Schritt kleiner."],
   [93,"Verringere die erlaubte Abweichung auf einen Liter. Der Anfang des sicheren Bereichs rückt nach rechts."],
   [101,"Verschiebe das Band stattdessen zur 16. Einige Punkte liegen nahe an 16. Die Folge verlässt das Band aber wieder."],
