@@ -1,0 +1,32 @@
+{
+  "name": "m09c09",
+  "title": {
+    "de": "Der unbekannte Maßstab"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Ein kleiner Würfel hat ein Hundertfünfundzwanzigstel des großen Volumens. Wie stark schrumpfen Kanten und Flächen?"
+  },
+  "description": {
+    "de": "Rekonstruiere den Maßstab aus dem Volumen. Am zerlegbaren Würfel vergleichst du Kanten, Deckfläche und Körper. Bestimme anschließend Oberfläche und Inhalt eines konkreten Modells."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

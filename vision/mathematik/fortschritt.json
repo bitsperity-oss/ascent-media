@@ -250,7 +250,9 @@
     "m09c05": "src/m09c05/main.js · Drei Potenzgesetze mit Faktoren, negativen Exponenten und Gegenbeispiel zur Addition der Potenzwerte geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09c06": "src/m09c06/tour.js · Faktor und Drittelschritt, positiver Wurzelwert, beide Beweisformen und gemeinsames Vielfaches der angegebenen Nenner geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09c07": "src/m09c07/tour.js · Verschachtelung, Wurzelfaktor, Quotient, Vereinfachung zu a³√a und numerische Probe bei a = 4 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m09c08": "src/m09c08/tour.js · Fehlversuche mit Division und negativem Wert, vierte Wurzel, positiver Rückweg und Probe durch das Produkt eins geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m09c08": "src/m09c08/tour.js · Fehlversuche mit Division und negativem Wert, vierte Wurzel, positiver Rückweg und Probe durch das Produkt eins geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m09c09": "src/m09c09/tour.js · Gleicher Maßstab, 125 Teilwürfel, Kanten- und Flächenverhältnis, Oberfläche und 27 Liter im Modell geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-9C": "tools/math/playlist-tour.js 9C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Von acht Größenordnungen bis zur Volumenprobe, Potenzgesetze und Begleitblatt geprüft."
   },
   "resume": null
 }

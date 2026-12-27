@@ -1,6 +1,8 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.3.1/1":"0,000073 m = 7,3 · 10⁻⁵ m = 7,3 · 10⁻² mm. 84 000 000 m = 8,4 · 10⁷ m = 8,4 · 10¹⁰ mm. Weil 1 m genau 10³ mm entspricht, steigt der Exponent der Maßzahl jeweils um drei. Die Länge bleibt gleich.",
+  "3.3.1/2-3":"8^(−2/3) = 1/(∛8)² = 1/2² = 1/4. Die dritte Potenz der positiven Kubikwurzel ist acht. Das Minus führt zum Kehrwert. Bei a > 0 gilt (a²)³ · a^(1/2) ÷ a³ = a^(2 · 3 + 1/2 − 3) = a^(7/2) = a³√a. Die äußere Potenz zählt Gruppen von Faktoren, das Produkt verbindet die Gruppen und das Teilen kürzt die Nennerfaktoren.",
   "3.3.3/3":"Die Weglänge ist die Hypotenuse. h = 18 m · sin 12° ≈ 3,74 m und x = 18 m · cos 12° ≈ 17,61 m. Mit ungerundeten Werten ist arctan(h/x) = 12°. Auch h² + x² = 324 m² stimmt. Gerundete Längen liefern nur näherungsweise denselben Winkel.",
   "3.3.3/4":"Seien a und b die positive Gegenkathete und Ankathete zu α, c die Hypotenuse. Pythagoras geteilt durch c² ergibt (a/c)² + (b/c)² = 1, also sin² α + cos² α = 1. Der zweite spitze Winkel ist 90° − α. Seine Gegenkathete ist b, also sin(90° − α) = b/c = cos α. Ebenso cos(90° − α) = sin α. Wegen b/c > 0 gilt sin α / cos α = (a/c) · (c/b) = a/b = tan α.",
   "3.4.4/6-8":"f(4) = 2 und f′(4) = 1/(2√4) = 1/4. Die Tangente y = 2 + (x − 4)/4 und die Normale y = 2 − 4(x − 4) gehen durch (4 | 2). Die Steigungen haben Produkt −1. Die Tangente steigt um arctan(1/4) ≈ 14,04°. Bei 4,1 liefert sie 2,025. Wegen 2,025² = 4,100625 ist das etwas zu hoch. √4,1 ≈ 2,024846, also beträgt der Fehler etwa 0,000154.",
