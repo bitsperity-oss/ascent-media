@@ -1,0 +1,32 @@
+{
+  "name": "m13c01",
+  "title": {
+    "de": "Die Lichtung schließt sich"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Growth Models"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.2833333333333334,
+  "summary": {
+    "de": "Drei Jahre, eine Lichtung, drei Regeln. Wie lange können völlig verschiedene Modelle dasselbe zeigen?"
+  },
+  "description": {
+    "de": "Die Bäume gewinnen Fläche. Auf drei maßgleichen Karten entstehen unterschiedliche Spuren, je nachdem, ob ein fester Betrag, ein Anteil des Bestands oder ein Anteil der freien Fläche hinzukommt. Ein weiteres Modelljahr stellt die Regeln auf die Probe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

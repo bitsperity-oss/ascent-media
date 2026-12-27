@@ -649,7 +649,8 @@
     "m13b05": "src/m13b05/main.js · Endliche Schnittgrenze, Stammfunktionen und Verdopplungen verknüpft. Strenge Restschranke 1/R < ε und Rückkehr zum Volumen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13b06": "src/m13b06/tour.js · Kreisfläche, Teilvolumen und Grenzwert mit neuer unterer Grenze geprüft. Exakte π-Terme, alternative Zähler und strenge 95-%-Grenze in unabhängiger Probe. Acht Ascent-Ansichten, strict bestanden.",
     "m13b07": "src/m13b07/tour.js · Drei Fälle mit freier Reihenfolge unabhängiger Schlüsse sowie eigenem Beweis. Bei a = 0,501 liegt die halbe Füllung erst bei 2 hoch 500. Exakte Bruch- und Potenzprobe geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-13B": "tools/math/playlist-tour.js 13B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Blattlösungen ausgearbeitet. Innenquerschnitte, Kegelprobe, logarithmischer Grenzfall und getrennte ebene Fläche belegt."
+    "review-13B": "tools/math/playlist-tour.js 13B · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Beide Blattlösungen ausgearbeitet. Innenquerschnitte, Kegelprobe, logarithmischer Grenzfall und getrennte ebene Fläche belegt.",
+    "m13c01": "src/m13c01/main.js · Gleicher Anfang und gleicher erster Zuwachs, dann exakte getrennte Jahresfolgen. Radius nach Flächenanteil, gerundete Anzeigen und Scheitern des festen Faktors an der Flächengrenze geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
