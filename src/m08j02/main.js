@@ -122,8 +122,8 @@ sequence([
  ]},
  {paper:"meadow",paint:read,lines:[
    [177,"Die Breite der Box ist der Quartilsabstand. Sechs minus zwei ergibt vier. Sie beschreibt die Streuung der mittleren Hälfte."],
-   [185,"Bei gleichen Werten können mehr als die Hälfte der Punkte innerhalb der Box und auf ihren Grenzen liegen."],
-   [190,"Die ganze Spannweite reicht von eins bis acht. Sie beträgt sieben. Für sie genügen die beiden äußeren Werte."],
+   [185,"Bei gleichen Werten kann die Box samt Rändern mehr als die Hälfte enthalten."],
+   [190,"Für die Spannweite genügen die äußeren Werte. Von eins bis acht ist der Abstand sieben."],
    [196,"Was geschieht, wenn nur das größte Feld seinen Wert ändert?"]
  ]}
 ],{cover:170});
