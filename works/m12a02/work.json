@@ -1,0 +1,33 @@
+{
+  "name": "m12a02",
+  "title": {
+    "de": "Immer kürzere Sommer"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences",
+    "Limits"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 4.433333333333334,
+  "summary": {
+    "de": "Mehr Wachstumsphasen im selben Jahr bedeuten mehr Höhe. Ein kleines Experiment mit vier Faktoren erklärt, weshalb sich die Spitzen einer Grenze nähern."
+  },
+  "description": {
+    "de": "Vom Farn unter Glas zur Definition der Eulerschen Zahl. Gleiche Summen mit unterschiedlichen Produkten liefern eine steigende und eine fallende Folge. Die beiden Folgen schließen dieselbe Zahl ein. Welche Annahmen hat das Modell, und was verrät es über echte Pflanzen?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
