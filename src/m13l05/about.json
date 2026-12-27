@@ -1,0 +1,32 @@
+{
+  "name": "m13l05",
+  "title": {
+    "de": "Ein wechselhafter Nachmittag"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Random Variables"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 3.9,
+  "summary": {
+    "de": "Zwei mögliche Wetterlagen, ein fester Speicher. Berechne die Spitzen, prüfe das Überlaufrisiko und trenne Wahrscheinlichkeit von mittlerer Menge."
+  },
+  "description": {
+    "de": "Du kennst Extremwerte und Erwartungswerte. Prüfe, wie ein unauffälliger Mittelwert das Risiko eines Überlaufs verdecken kann und warum auch zwei gleiche Risiken verschiedene Kosten haben können."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
