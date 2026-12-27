@@ -76,27 +76,27 @@ function result({ctx,p,m}){
 }
 sequence([
   {paint:mountain,paper:"night",lines:[
-    [0,"Wie hoch beginnt der Grat? Aus den Steigungen kennen wir alle Höhenunterschiede. Schiebe das Profil versuchsweise nach oben und unten."],
+    [0,"Wie hoch beginnt der Grat? Die Steigungen verraten alle Höhenunterschiede. Verschiebe das Profil."],
     [7,"An einer bestimmten Stelle wurde eine Höhe von 1 840 Metern gemessen. Dieser eine Nagel verankert den ganzen Grat."],
     [15,"Genügt ein einziger Wert wirklich für jeden Graphen mit bekannter Ableitung? Dafür müssen wir klären, was beim Ableiten verloren geht."]
   ]},
   {paint:rows([[0,"F′(x) = f(x)","Stammfunktion"],[7,"(F + C)′ = f + 0","C ist fest"],
     [15,"G′(x) = f(x)","weitere Lösung"],[23,"H = G − F    ⇒    H′ = 0","Differenz"]],35),paper:"linen",lines:[
-    [23,"F heißt Stammfunktion von f auf einem Intervall, wenn F dort die Ableitung f hat. An eingeschlossenen Rändern fordern wir Stetigkeit."],
+    [23,"Auf einem Intervall heißt F Stammfunktion von f, wenn innen F′ = f gilt und F an enthaltenen Rändern stetig ist."],
     [30,"Jede Verschiebung von F um eine feste Zahl C liefert ebenfalls eine Stammfunktion. Die Ableitung einer Konstanten ist null."],
     [38,"Die schwierigere Richtung lautet so. Sei G irgendeine weitere Stammfunktion von f. Muss sie eine solche Verschiebung sein?"],
     [46,"Bilde die Differenz H gleich G minus F. Ihre Ableitung ist im Inneren überall null. Warum ist H dann konstant?"]
   ]},
   {paint:mean,paper:"meadow",lines:[
-    [54,"Betrachte zuerst eine beliebige stetige Funktion H, innen differenzierbar. Verbinde ihre Werte bei u und v durch die gestrichelte Sekante L mit Steigung m."],
-    [62,"Ziehe die Sekante an jeder Stelle von H ab. Der Abstand in senkrechter Richtung bleibt sichtbar. Die Restfunktion R hat an beiden Enden den Wert null."],
-    [70,"R nimmt auf dem abgeschlossenen Stück ein Maximum und ein Minimum an. Wenn R irgendwo positiv ist, liegt ein Maximum im Inneren. Bei negativen Werten gilt das für ein Minimum."],
+    [54,"Sei H auf [u, v] stetig und innen differenzierbar. Durch die Endpunkte geht die gestrichelte Sekante L mit Steigung m."],
+    [62,"Ziehe L an jeder Stelle von H ab. Übrig bleibt der senkrechte Unterschied mit Vorzeichen. An beiden Enden ist R null."],
+    [70,"Auf [u, v] erreicht das stetige R beide Extremwerte. Positive Werte erzwingen ein Maximum innen, negative ein Minimum innen."],
     [79,"Dort ist die Ableitung von R null. Ist R überall null, geht jede innere Stelle. Nenne eine passende Stelle ξ, gesprochen Xi."],
     [87,"Gib die Sekante zurück. Ihre Steigung m kommt überall hinzu. Die Tangente bei ξ und die Sekante sind deshalb parallel."]
   ]},
   {paint:rows([[0,["H′(ξ) =",slope],"Mittelwertsatz"],[9,"H′(ξ) = 0","für H = G − F"],
     [16,"H(v) = H(u)","u < v beliebig"],[23,"G(x) = F(x) + C","C = H(u)"]],35),paper:"tide",lines:[
-    [96,"Das ist der Mittelwertsatz der Differentialrechnung. Für jedes solche Paar u kleiner v stimmt die mittlere Steigung mit mindestens einer inneren Tangentensteigung überein."],
+    [96,"Das ist der Mittelwertsatz. Für jedes solche Paar u < v hat mindestens eine Tangente dazwischen die mittlere Steigung über [u, v]."],
     [105,"Zurück zu unserer Differenz H. Dort ist jede Tangentensteigung null, also auch die mittlere Steigung zwischen u und v."],
     [112,"Die Breite v minus u ist positiv. Der Zähler muss null sein. H hat an den beiden Stellen denselben Wert."],
     [119,"Da beide Stellen beliebig waren, ist H konstant. Die Steigungen bestimmen G bis auf ein festes C. Ein bekannter Punkt bestimmt C."]
@@ -104,12 +104,12 @@ sequence([
   {paint:broken,paper:"linen",lines:[
     [127,"Warum gehört das Wort Intervall dazu? Nimm aus der Zahlengeraden die Null heraus. Hebe nur die rechte Hälfte einer waagerechten Geraden an."],
     [135,"Überall, wo der neue Graph definiert ist, beträgt die Steigung null. Links ist H gleich eins, rechts gleich drei."],
-    [143,"Zwischen einem linken und einem rechten Punkt fehlt die Null. Auf der ganzen Strecke gilt die Voraussetzung des Mittelwertsatzes nicht. Jede Seite hat ihre eigene Konstante."]
+    [143,"Zwischen links und rechts fehlt die Null. Auf der ganzen Strecke greift der Mittelwertsatz deshalb nicht. Jede Seite hat ihre eigene Konstante."]
   ]},
   {paint:panel([[0,p=>[[A,"(x) ="],integral("a","x","f(t)","t",p.other)]],
     [7,p=>[[sub("A′","a"),"(x) = f(x) = F′(x)"]]],
     [15,p=>[[A,"(x) = F(x) + C"]]]]),paper:"meadow",lines:[
-    [152,"Sei jetzt f stetig auf einem Intervall. Fixiere einen Anfang a. Die Integralfunktion sammelt von dort bis zur veränderlichen Grenze x."],
+    [152,"Sei f auf einem Intervall stetig. Die Integralfunktion sammelt vom festen Start a bis zur beweglichen Grenze x."],
     [159,"Nach dem ersten Teil des Hauptsatzes ist ihre Ableitung f. Sie ist also selbst eine Stammfunktion. Sei F eine beliebige andere."],
     [167,"Aus dem gerade bewiesenen Satz folgt, dass die Integralfunktion gleich F plus eine Konstante ist. Ihr Startwert ist bekannt."]
   ]},
@@ -128,7 +128,7 @@ sequence([
     [211,"Benutzt du F plus C, taucht dasselbe C zweimal auf, einmal mit Plus und einmal mit Minus. Die Bilanz bleibt gleich."]
   ]},
   {paint:result,paper:"meadow",lines:[
-    [219,"Prüfen wir das an der bekannten Geraden zwei minus t. Jetzt integrieren wir von eins bis vier. Im letzten Stück fällt die Kurve unter die Achse."],
+    [219,"Prüfe die Regel an der Geraden 2 − t. Wir integrieren von eins bis vier. Im letzten Stück liegt der Graph unter der Achse."],
     [227,"Eine Stammfunktion ist zweimal t minus t Quadrat halbe. Die Ableitung liefert tatsächlich zwei minus t."]
   ]},
   {paint:rows([[0,["F(4) − F(1) = 0 −",frac(3,2),"= −",frac(3,2)]],
