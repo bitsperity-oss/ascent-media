@@ -1,0 +1,32 @@
+{
+  "name": "m09d02",
+  "title": {
+    "de": "Vom Quadrat zur Kurve"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Quadratic Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Eine quadratische Fliese bekommt die Seitenlänge x + 1. Wann passt die gezeichnete Kurve noch zum wirklichen Quadrat?"
+  },
+  "description": {
+    "de": "Aus einer Seitenlänge entsteht eine Fläche, aus der Fläche ein Punkt. Folge dem Weg vom Quadrat über die Wertetabelle zur Parabel. Unterscheide den sinnvollen Ausschnitt des Modells von der vollständigen Funktion."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
