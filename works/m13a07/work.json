@@ -1,0 +1,33 @@
+{
+  "name": "m13a07",
+  "title": {
+    "de": "Wie die Spitze wandert"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Curve Analysis"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 7.383333333333334,
+  "summary": {
+    "de": "Verschiebe die Spitze eines Messsignals. Prüfe, wie ein Parameter Lage, Krümmung und die Rückkehr zum Grundwert bestimmt."
+  },
+  "description": {
+    "de": "Du untersuchst eine ganze Schar von Funktionen mit zwei Ableitungen, belegst die waagerechte Asymptote durch Abschätzen und passt das Modell an einen Messpunkt an. Ein zweiter Messpunkt stellt die Modellwahl infrage."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
