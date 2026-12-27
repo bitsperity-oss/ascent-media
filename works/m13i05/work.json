@@ -1,0 +1,32 @@
+{
+  "name": "m13i05",
+  "title": {
+    "de": "Keine Gerade durch null"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Linear Maps"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 2.85,
+  "summary": {
+    "de": "Die Zeichenmaschine verschiebt alle Punkte einen Schritt nach rechts. Genügt es für Linearität, dass parallele Geraden parallel bleiben?"
+  },
+  "description": {
+    "de": "Lege die erste falsche Schlussfolgerung fest und teste das Bild des Nullvektors. Wähle anschließend eigene Vektoren für die Additionsprobe. Ein Gegenfall zeigt, warum selbst ein fester Ursprung keine Linearität garantiert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
