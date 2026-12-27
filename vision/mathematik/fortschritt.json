@@ -126,7 +126,8 @@
     "m08a02": "src/m08a02/main.js · Reihe 5 zu Startpflanze und vier Paaren umgelegt. Index, rekursiver Schritt, 2n−1 und Reihe 100 geprüft. Jahreswechsel 7L → 8A im Jahrestest auf Telefon und Desktop bestanden. Acht Ascent-Ansichten, strict bestanden.",
     "m08a03": "src/m08a03/tour.js · Start, Schritt, viertes Glied und Term ab Index 1 einzeln geprüft. 2n−1 zurückgewiesen, 2+2(n−1) akzeptiert. Acht Ascent-Ansichten, strict bestanden.",
     "m08a04": "src/m08a04/main.js · Sechsmal drei Cent sichtbar, 200→206→212,18→218,55 €. Einfache und zusammengesetzte Verzinsung, ungerundete Rechnung und Anzeigerundung unterschieden. Zellkoordinaten getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m08a05": "src/m08a05/tour.js · Formelbezug über fünf Jahre kopiert. Feste Zeile, falsche Reihenfolge, Zufallstreffer im ersten Jahr und Rundung vor der Zeit getrennt geprüft. B6 richtig markiert. Acht Ascent-Ansichten, strict bestanden."
+    "m08a05": "src/m08a05/tour.js · Formelbezug über fünf Jahre kopiert. Feste Zeile, falsche Reihenfolge, Zufallstreffer im ersten Jahr und Rundung vor der Zeit getrennt geprüft. B6 richtig markiert. Acht Ascent-Ansichten, strict bestanden.",
+    "m08a06": "src/m08a06/tour.js · 21 : 2,1, 120 € und 12 € geprüft. Bei 10 € Einzahlung den Zinssatz rückwärts über 132 € und durch Vergleich der Faktoren abgesichert. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

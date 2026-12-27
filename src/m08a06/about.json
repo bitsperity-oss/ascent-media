@@ -1,0 +1,32 @@
+{
+  "name": "m08a06",
+  "title": {
+    "de": "Drei fehlende Zellen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Financial Mathematics"
+  ],
+  "tags": [
+    "msc2020-97m30"
+  ],
+  "minutes": 5,
+  "summary": {
+    "de": "Zwei Jahre, zwei gleiche Einzahlungen und ein Zielbetrag. Rekonstruiere drei Zellen im Sparbuch und finde anschließend den unbekannten Zinssatz."
+  },
+  "description": {
+    "de": "Arbeite vorwärts und rückwärts. Zuerst wird die feste Einzahlung aus einer Gleichung ermittelt. Eine zweite Rechnung zeigt, warum genau ein nichtnegativer Jahreszinssatz zum Endbetrag passt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
