@@ -1,0 +1,32 @@
+{
+  "name": "m10f03",
+  "title": {
+    "de": "Treppen am Spiegel"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Recurrence Relations"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 5.083333333333333,
+  "summary": {
+    "de": "Zeichne zwei Geraden und baue daraus eine Treppe. Eine Höhe wandert nach rechts und wird zur nächsten Eingabe."
+  },
+  "description": {
+    "de": "Aus dem Glas mit vier Litern wird ein Koordinatendiagramm. Lege die Schrittgerade und die Diagonale durch selbst gewählte Punkte fest, setze die ersten drei Stufen und erkläre die Bedeutung des Schnittpunkts."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
