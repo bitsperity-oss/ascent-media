@@ -1,0 +1,32 @@
+{
+  "name": "m11l06",
+  "title": {
+    "de": "Was nach der Messung geschieht"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 8.666666666666666,
+  "summary": {
+    "de": "Führe die Pegelkurve bis zum leeren Becken weiter. Setze das Ende selbst und prüfe an beiden Übergängen die einseitigen Steigungen."
+  },
+  "description": {
+    "de": "Eine gekrümmte Messkurve wird durch eine gleichmäßige Entleerung und eine Ruhephase fortgesetzt. Konstruiere eine passende Gerade, unterscheide Dauer und Uhrzeit und prüfe, welche Übergänge stetig oder differenzierbar sind. Zum Schluss ändert sich die Pumpe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "11L":[
+    ["Ein Becken enthält bei Minute 0, 1, 2 genau 4, 9, 12 Liter. Bestimme das quadratische Modell V(t) = at² + bt + c. Reichen die Messungen aus, um den Wert bei Minute 3 unter allen denkbaren Funktionen eindeutig festzulegen?",
+     "c = 4, a + b = 5, 4a + 2b = 8. Subtraktion der doppelten zweiten Gleichung von der dritten liefert 2a = −2. Daher b = 6. V(t) = 4 + 6t − t² liefert V(3) = 13 l. Auch V(t) − t(t−1)(t−2)/6 trifft alle drei Messungen und liefert bei 3 nur 12 l. Die Eindeutigkeit hängt an der Wahl der Modellklasse.",["11J","10D"]],
+    ["Benutze das quadratische Modell der ersten Aufgabe ohne Überlauf bis Minute 5. Wann sind die Rate und wann der Bestand am größten? Zeichne den Ratengraphen. Bestimme den Endstand zusätzlich durch zwei Dreiecksflächen.",
+     "V′(t) = 6 − 2t hat rechtsseitig bei 0 die größte Rate mit 6 l/min. Der Vorzeichenwechsel von plus nach minus liegt bei t = 3. V(3) = 13 l übertrifft die Randwerte 4 l und 9 l. Die Gerade durch (0 | 6), (3 | 0), (5 | −4) schließt Beiträge von 3 · 6/2 = 9 l und −2 · 4/2 = −4 l ein. Am Ende sind es 4 + 9 − 4 = 9 l.",["11E","11K"]],
+    ["Ab Minute 5 fließen konstant 4 l/min ab, bis das Becken leer ist. Danach bleibt es leer. Bestimme die beiden neuen Abschnitte. Untersuche an beiden Nähten die Stetigkeit und die Existenz einer Ableitung.",
+     "Für 5 ≤ t ≤ 7,25 gilt 9 − 4(t − 5), danach 0. Bei 5 sind beide Werte 9 und beide Steigungen −4. Das ergibt einen stetigen, differenzierbaren Übergang. Bei 7,25 sind beide Werte null. Die einseitigen Steigungen −4 und 0 sind verschieden. Der Graph bleibt stetig, hat aber einen Knick.",["11B","11C"]],
+    ["Andere Bedingung für die ersten fünf Minuten. Der Zu- und Ablauf ist wie zuvor vorgegeben, doch das Becken fasst nur 12 l. Überschüssiges Wasser läuft sofort weg. Wie viel bleibt bei Minute 5? Erkläre, weshalb eine alleinige Prüfung der Endmenge nicht ausreicht.",
+     "Bei t = 2 sind 12 l erreicht. Bis t = 3 kommt netto noch ein Liter hinzu, der überläuft. Die Menge bleibt solange bei 12 l. Danach sinkt sie um 4 l auf 8 l. Obwohl 9 l als Endstand ohne Überlauf ins Becken passen würden, kann der verlorene Liter nicht zurückkehren.",["11K","10L"]]
+  ],
   "11H":[
     ["Drei Samen keimen unabhängig mit Wahrscheinlichkeit 1/4. Trage alle acht Muster mit ihren Chancen in eine Tabelle ein. Zeichne ein Histogramm der Keimzahl. Welche Fläche hat die gemeinsame Klasse von einem bis drei Keimlingen?",
      "Bei der Ziffer 1 für Keimung gilt in Vierundsechzigsteln 000 → 27, 001, 010, 100 → je 9, 011, 101, 110 → je 3 und 111 → 1. Die vier Säulen der Breite eins haben die Höhen 27/64, 27/64, 9/64 und 1/64. Die letzten drei tragen 37/64. Fasst man sie unter Erhalt der Fläche zusammen, ist die Höhe 37/192.",["10H","9J"]]

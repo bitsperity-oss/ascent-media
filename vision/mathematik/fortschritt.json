@@ -524,7 +524,9 @@
     "m11l02": "src/m11l02/tour.js · Drei Messzeilen, Gauß-Tafel, Scheitelform, Prognose und zweite passende Kurve mit W(3) = 6 l geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m11l03": "src/m11l03/main.js · Sekantengrenze, einseitige Randraten und Vorzeichen beim Achsenschnitt geprüft. Trapezgleichung für beliebige Teilintervalle hergeleitet. Acht Ascent-Ansichten, strict bestanden.",
     "m11l04": "src/m11l04/tour.js · Messmarken per Taste und Berührung, Beweis mit den Rändern und verschiedene gleich große Gegenströme geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m11l05": "src/m11l05/tour.js · Erster Fall mit 19 l nach 3 min, zweiter mit beiden Maxima am rechten Rand. Eigenständige Probe und Hilfestatus getrennt geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m11l05": "src/m11l05/tour.js · Erster Fall mit 19 l nach 3 min, zweiter mit beiden Maxima am rechten Rand. Eigenständige Probe und Hilfestatus getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m11l06": "src/m11l06/tour.js · Umstellung, Uhrzeit und Dauer, Anschluss mit gleicher Rate, Knick an der Leergrenze und stärkere Pumpe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-11L": "tools/math/playlist-tour.js 11L · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Extra-Aufgaben zu Gauß, Rand und Bilanz, Anschlüssen und dem ersten Überlauf mit Lösungen. Das Modell wird mit neuer Pumpenrate und neuem Tank überprüft."
   },
   "resume": null
 }
