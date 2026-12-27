@@ -718,7 +718,8 @@
     "m13j06": "src/m13j06/tour.js · Breite und Fehler nach zehn Halbierungen als Bruch und Potenz, Stetigkeitsannahme, fallender Verlauf und erster sicherer Index samt Vorgänger geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13j07": "src/m13j07/tour.js · Zyklus 0 → 1 → 0, verstellbare Klammer, abhängige Werte, verworfener und angenommener Vorschlag mit Breitenkontrolle und eigenem Gutachten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-13J": "tools/math/playlist-tour.js 13J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Stetigkeit, Schachtelung, Fehlergrenze und Newton samt vier neuen Papieraufgaben und BW-Aufgabe geprüft.",
-    "m13k01": "src/m13k01/main.js · Zwei Zeitpunkte, konstantes Modell, Parabel, Brückenberührung um neun und Rücknahme beider Modelllinien im Heft geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13k01": "src/m13k01/main.js · Zwei Zeitpunkte, konstantes Modell, Parabel, Brückenberührung um neun und Rücknahme beider Modelllinien im Heft geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13k02": "src/m13k02/main.js · Erfundene Daten mit Zeit und Bezug, gleich hohe Hilfsskalen, offene Grenzen für den Zuwachs, Vergleich der zwei Skalierungen und Bericht geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

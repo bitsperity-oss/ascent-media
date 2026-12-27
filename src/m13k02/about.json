@@ -1,0 +1,32 @@
+{
+  "name": "m13k02",
+  "title": {
+    "de": "Was im Bericht fehlt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.383333333333334,
+  "summary": {
+    "de": "Drei Wasserstände und zwei Geschichten über den Anstieg. Prüfe Quelle, Bezugshöhe, Zeit, Skala und Genauigkeit eines Pegelberichts."
+  },
+  "description": {
+    "de": "Wenn du Diagramme und Intervalle liest, kannst du vom Feldbuch bis zur fertigen Grafik prüfen, welche Aussagen die Zahlen tragen. Eine erfundene Messreihe zeigt auch, wie weit ein Rundungsfehler reicht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
