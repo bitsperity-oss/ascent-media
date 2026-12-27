@@ -1,0 +1,32 @@
+{
+  "name": "m07d03",
+  "title": {
+    "de": "Die Bedeutung von pro"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.5166666666666666,
+  "summary": {
+    "de": "Aus sechs Litern in drei Minuten wird eine Rate. Ein Hahn, eine Tabelle und eine Gerade erzählen dieselbe Geschichte."
+  },
+  "description": {
+    "de": "Wir teilen Menge und Zeit, rechnen über eine Minute auf fünf Minuten hoch und prüfen einen Start mit Restwasser. Am Schluss verrät ein zweiter Verlauf, was ein Mittelwert offenlässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

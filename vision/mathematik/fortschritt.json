@@ -54,7 +54,8 @@
     "m07c07": "src/m07c07/tour.js · 4 und 2 bestätigen, −5 und −6 verletzen die Voraussetzung. Gegenfälle −5/2 und −5/−2 und nichtnegativer Bereich geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-7C": "tools/math/playlist-tour.js 7C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Höhenbezug 01/02, Änderung 03/06, Verteilungsgesetz 04, rationale Zahlen und vier Operationen 05, Ordnung 07. Aufzugsprobe −1,5 m gegenüber −2 m, Temperatur und Vorrat im Heft.",
     "m07d01": "src/m07d01/tour.js · Alle Öffnungen, Kerbenverhältnis 1 zu 2 zu 3, Rücklauf, alle geschlossen, Pause und Neustart. 64 Stellungen im Modultest. Acht Ascent-Ansichten, strict bestanden.",
-    "m07d02": "src/m07d02/main.js · Neun Schnittmarken, gleiche Laufwege, doppelte Breite, Zeitlupe, Sprung ans Ende. Acht Ascent-Ansichten, strict bestanden."
+    "m07d02": "src/m07d02/main.js · Neun Schnittmarken, gleiche Laufwege, doppelte Breite, Zeitlupe, Sprung ans Ende. Acht Ascent-Ansichten, strict bestanden.",
+    "m07d03": "src/m07d03/main.js · 23 Schnittmarken vom Messglas über Dreisatz und Ursprungsgerade zu Startwert und mittlerer Rate. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
