@@ -1,0 +1,32 @@
+{
+  "name": "m10h05",
+  "title": {
+    "de": "Gewichte auf dem Ast"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 5.333333333333333,
+  "summary": {
+    "de": "Baue die Ernteverteilung aus zehn Gewichten und berechne, wo der Balken ruht und wie stark die Zahl der Früchte streut."
+  },
+  "description": {
+    "de": "Du bestimmst den Auflagepunkt des Balkens und prüfst deine Rechnung mit einem selbst gebauten Wahrscheinlichkeitsmodell. Die Waage zeigt ihre Mitte erst, wenn die Gewichte und alle drei Kennzahlen stimmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

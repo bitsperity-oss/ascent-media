@@ -396,7 +396,8 @@
     "m10h01": "src/m10h01/tour.js · Äpfel, Birnen und Pflaumen auf drei Schalen. Geprüft sind Umschichten, leere Mitte, Vorratsgrenze, Reset und die Lage jedes Stapels bis zehn Früchte. Acht Ascent-Ansichten, strict bestanden.",
     "m10h02": "src/m10h02/main.js · Vier mögliche Muster zweier Samen landen nach Keimzahl in drei Säulen. Pfadprodukte, disjunkte Summen, Informationsverlust und Grenze der Unabhängigkeit. Acht Ascent-Ansichten, strict bestanden.",
     "m10h03": "src/m10h03/tour.js · Eingabetabelle mit Termen und zweiter Sorte von Abhängigkeit. Bei identischen Einzelchancen fällt P(X ≥ 1) von 96 auf 80 Prozent. Acht Ascent-Ansichten, strict bestanden.",
-    "m10h04": "src/m10h04/main.js · Das Hebelgesetz führt zur Summe über die Werte. Die gerichteten Abweichungen ergeben gewichtet null. Anteile echter Quadrate stellen die Varianz dar. Acht Ascent-Ansichten, strict bestanden."
+    "m10h04": "src/m10h04/main.js · Das Hebelgesetz führt zur Summe über die Werte. Die gerichteten Abweichungen ergeben gewichtet null. Anteile echter Quadrate stellen die Varianz dar. Acht Ascent-Ansichten, strict bestanden.",
+    "m10h05": "src/m10h05/tour.js · Prüft die Konstruktion und jede Kennzahl. Abweichende Belegung trotz richtiger Rechnung und nachträgliche Änderungen getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
