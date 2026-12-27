@@ -455,7 +455,8 @@
     "m11c05": "src/m11c05/tour.js · Touch auf Halbraster, frei gewählte Bruchpunkte und Ablehnung von P als zweitem Punkt. Gleichwertige Gleichungen und Winkel mit atan. Acht Ascent-Ansichten, strict bestanden.",
     "m11c06": "src/m11c06/tour.js · Grenzwert bei 3 und neue Probe bei −1 an anderer Parabel. Getrennte Prüfung von Term, Steigung, Begründung und Gleichung. Acht Ascent-Ansichten, strict bestanden.",
     "m11c07": "src/m11c07/tour.js · Lineare Schätzung, Wurzelwerte, zwei Fehlergrößen und Identität mit Quadrat. Entscheidung zum Zuschnitt. Acht Ascent-Ansichten, strict bestanden.",
-    "review-11C": "tools/math/playlist-tour.js 11C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Pfad über beide Grenzseiten, Wurzelbeweis und Normale zur Toleranzentscheidung. Zwei Aufgaben auf dem Blatt."
+    "review-11C": "tools/math/playlist-tour.js 11C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Vom Pfad über beide Grenzseiten, Wurzelbeweis und Normale zur Toleranzentscheidung. Zwei Aufgaben auf dem Blatt.",
+    "m11d01": "src/m11d01/main.js · Pinselbahnen mit fester Tinte, gemeinsame Abszisse und vier Nullstellen der zweiten Spur. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
