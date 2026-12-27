@@ -1,0 +1,33 @@
+{
+  "name": "m09f07",
+  "title": {
+    "de": "Der Blick vom Ufer"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Zwei Uferpunkte spannen am Mittelpunkt 100° auf. Miss den Blickwinkel von drei anderen Orten und grenze deine Vermutung für 9K ein."
+  },
+  "description": {
+    "de": "Wähle drei Stellen auf dem großen Gegenbogen, halte die gemessenen Winkel fest und prüfe eine Vorhersage. Warum reichen auch perfekte Messungen noch nicht für einen Beweis?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
