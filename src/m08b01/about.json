@@ -1,0 +1,32 @@
+{
+  "name": "m08b01",
+  "title": {
+    "de": "Die doppelte Ecke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Polynomial Identities"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 0.9166666666666666,
+  "summary": {
+    "de": "Ein quadratischer Holzsteg wächst über dem Teich. Zwei neue Streifen liegen schon. Warum bleibt oben rechts ein Stück Wasser sichtbar?"
+  },
+  "description": {
+    "de": "Ein kurzer Blick senkrecht auf den Teich. Ein altes Quadrat, zwei helle Randstücke und die noch offene Ecke legen den Grund für die erste binomische Formel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
