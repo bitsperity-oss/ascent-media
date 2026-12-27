@@ -50,7 +50,9 @@
     "m07c03": "src/m07c03/tour.js · Gleich lange Pfeile verworfen. +5/−3 und −1/+3 akzeptiert. Weglänge 8 statt Änderung 2 zurückgemeldet. Acht Ascent-Ansichten, strict bestanden.",
     "m07c04": "src/m07c04/tour.js · 243 s, Zahlentafel, Multiplikation mit null, Widerspruch bei −12, allgemeiner Beweis und vier Vorzeichenfälle. Alle Schnitte und Pause zwischen den Zeilen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m07c05": "src/m07c05/tour.js · −10/15 und −9/15, Richtungsumkehr, falsches Produktvorzeichen und rückwärts gerechneter Quotient mit −4 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m07c06": "src/m07c06/tour.js · Richtiger Unterschied ohne Marke bleibt offen. −2 zurückgewiesen, Endstand −0,5 und Rechnung −0,5−(−2,5) angenommen. Acht Ascent-Ansichten, strict bestanden."
+    "m07c06": "src/m07c06/tour.js · Richtiger Unterschied ohne Marke bleibt offen. −2 zurückgewiesen, Endstand −0,5 und Rechnung −0,5−(−2,5) angenommen. Acht Ascent-Ansichten, strict bestanden.",
+    "m07c07": "src/m07c07/tour.js · 4 und 2 bestätigen, −5 und −6 verletzen die Voraussetzung. Gegenfälle −5/2 und −5/−2 und nichtnegativer Bereich geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-7C": "tools/math/playlist-tour.js 7C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Höhenbezug 01/02, Änderung 03/06, Verteilungsgesetz 04, rationale Zahlen und vier Operationen 05, Ordnung 07. Aufzugsprobe −1,5 m gegenüber −2 m, Temperatur und Vorrat im Heft."
   },
   "resume": null
 }

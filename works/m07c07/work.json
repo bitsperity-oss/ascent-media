@@ -1,0 +1,32 @@
+{
+  "name": "m07c07",
+  "title": {
+    "de": "Gleicher Abstand"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Ist die Zahl mit dem größeren Betrag auch die größere Zahl? Versuche, die Behauptung mit einem eigenen Paar zu widerlegen."
+  },
+  "description": {
+    "de": "Lege zwei Zahlen fest und vergleiche zuerst die Abstände zur Null, dann die Lage links und rechts. Entscheide, unter welcher Bedingung das Ordnen nach dem Betrag zuverlässig funktioniert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

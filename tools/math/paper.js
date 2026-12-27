@@ -1,6 +1,8 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "2.3/10-11":"Ein Modell startet mit 18 Litern und verliert gleichmäßig 2 Liter pro Minute. V wird in Litern und t in Minuten gemessen. 18 − 2t = 0 ergibt t = 9. Danach kann der Vorrat nicht negativ werden. Für einen leeren Tank ohne neuen Zufluss nimm ab dann null. Der negative Rechenwert wäre allenfalls eine ungedeckte Nachfrage.",
+  "3.1.1/4":"Start −4 °C. Der Weg um 7 °C nach oben führt über null zu 3 °C. Der Weg um 5 °C nach unten endet bei −2 °C. Die drei Temperaturen sind Stände, +7 °C und −5 °C sind Änderungen. Insgesamt ist es 2 °C wärmer als am Morgen.",
   "2.7/5":"Ein Beispiel für einen früheren Fehler wäre, 25 % mit 25 ml zu verwechseln. Nutze die Aufteilung in vier gleich große Stücke. Bei 600 ml sind 25 % gleich 150 ml. Prüfe danach ohne Hilfe 25 % von 360 ml. Das sind 90 ml. Benenne jeweils den gesamten Vorrat. Für andere Fehler wähle eine passende zweite Frage.",
   "3.2.1/1":"Vorgriff auf negative Zahlen. −3/2 + 3/4 = −3/4. Geteilt durch −1/4 ergibt das 3. Danach 3 − 2/3 = 7/3. Dezimal ergeben (−1,5 + 0,75) ÷ (−0,25) genau 3. Erst der Abzug von 0,666… bringt eine Periode ins Spiel. Mit 0,67 ist 2,33 nur ein Näherungswert.",
   "2.1/9-10":"Vorgriff auf die reellen Zahlen. Nimm an, √2 = p/q mit teilerfremden positiven ganzen Zahlen. Dann p² = 2q². Das Quadrat einer ungeraden Zahl ist ungerade, also ist p gerade. Setze p = 2k ein. Es folgt 4k² = 2q² und damit q² = 2k². Auch q ist gerade. Der gemeinsame Teiler 2 widerspricht der vollständig gekürzten Darstellung. Daher ist √2 keine rationale Zahl.",
