@@ -1,0 +1,32 @@
+{
+  "name": "m10a07",
+  "title": {
+    "de": "Zwei Wachstumsringe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Exponential Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Zwei gleiche prozentuale Schritte führen von 100 auf 144. Kannst du die fehlende Mitte finden?"
+  },
+  "description": {
+    "de": "Ein kurzer Test zur Wachstumsrate. Unterscheide Gesamtänderung und Änderung je Schritt. In der zweiten Probe geht es um eine Abnahme über zwei gleich lange Zeiträume."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
