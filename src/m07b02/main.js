@@ -153,12 +153,12 @@ sequence([
   {paint:more,paper:"tide",lines:[
     [120,"Das Messglas reicht über den Literstrich hinaus. Zähle diesmal in Viertellitern."],
     [130,"Ein Viertel, zwei Viertel, drei Viertel. Welche Zahl steht am Literstrich?"],
-    [140,"Vier Viertel. Der Nenner gibt die Einteilung an. Der Zähler zählt, wie viele Schritte wir tatsächlich gehen.","4/4 = 1"],
+    [140,"Der Nenner gibt die Einteilung an. Der Zähler zählt die Schritte.","4/4 = 1"],
     [145,"Gehe noch einen Schritt. Der Nenner bleibt vier. Die Größe eines einzelnen Schritts hat sich nicht geändert.","5/4 l"],
     [152,"Fünf Viertel sind ein ganzer Liter und ein Viertelliter. Ein Bruch kann größer als eins sein.","5/4 l = 1,25 l"]
   ]},
   {paint:axis,paper:"linen",lines:[
-    [160,"Lass nur die Strecke übrig. Jetzt reicht sie von null bis zwei. Der Abstand von null bis eins ist weiterhin unsere Einheit."],
+    [160,"Die Strecke reicht von 0 bis 2. Die Länge von 0 bis 1 bleibt unsere Einheit."],
     [167,"Gehe von null aus fünf Viertelschritte. Du landest rechts von eins. Bis zur Zwei fehlen noch drei Viertel.","5/4 + 3/4 = 2"],
     [176,"Die Skala zeigt die Zahl. Erst die Angabe Liter macht daraus eine Flüssigkeitsmenge. Mit Metern könnte dieselbe Zahl eine Länge beschreiben."]
   ]},
@@ -166,6 +166,6 @@ sequence([
     [185,"Zum Schluss kommen beide Mengen in ein Gefäß. Ein Drittel und ein Viertel. Du brauchst wieder gleich große Teile.","1/3 l + 1/4 l"],
     [193,"Jeder gefüllte Abschnitt ist jetzt ein Zwölftel. Schiebe die drei Abschnitte direkt hinter die vier anderen."],
     [201,"Vier plus drei ergibt sieben Teile. Der Nenner bleibt zwölf, denn wir zählen immer noch Zwölftel.","4/12 l + 3/12 l = 7/12 l"],
-    [208,"Zur Probe. Ein Drittel ist mehr als ein Viertel. Zusammen muss das mehr als zwei Viertel ergeben. Sieben Zwölftel liegen knapp über sechs Zwölfteln.","7/12 l > 1/2 l"]
+    [208,"Ein Drittel ist mehr als ein Viertel. Die Summe muss über einem halben Liter liegen. Passt das?","7/12 l > 1/2 l"]
   ]}
 ],{cover:75});
