@@ -1,0 +1,32 @@
+{
+  "name": "m12l06",
+  "title": {
+    "de": "Der höchste Stand"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Finde den höchsten Wasserstand und den Endbestand. Eine zweite, unabhängige Probe kehrt die Flussrichtung um."
+  },
+  "description": {
+    "de": "Am geschlossenen Zeitintervall musst du den Richtungswechsel einordnen und die Randwerte prüfen. Der Kurztest akzeptiert verschiedene Formen der Vorratsfunktion und trennt die zweite Aufgabe von der Hilfe im ersten Fall."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

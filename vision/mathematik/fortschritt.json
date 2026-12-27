@@ -629,7 +629,8 @@
     "m12l02": "src/m12l02/main.js · Minutenstreifen, Stammfunktion und verschobener Vorrat, Nullstelle ohne Richtungswechsel, Höchstwert am Rand und zwei Zeitgrenzen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12l03": "src/m12l03/tour.js · Zeitgrenze verschoben, signierte Flächen und Durchsatz im Blatt, Vorratsparabel mit drei Griffen und Scheitelform, zweimal 35 m³ geprüft. 12E.02 mit ursprünglichen Achsen erneut in acht Ansichten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m12l04": "src/m12l04/tour.js · Korrekturrichtung vor Nullabgleich, feinere Zeittakte, integrierter konstanter Fehler und negatives Protokoll geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12l05": "src/m12l05/tour.js · Zentimeter und Kubikzentimeter, alternative Terme, Füllhöhe im Zylinder und Kegel, Schichtenintegral bei halber Höhe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12l05": "src/m12l05/tour.js · Zentimeter und Kubikzentimeter, alternative Terme, Füllhöhe im Zylinder und Kegel, Schichtenintegral bei halber Höhe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12l06": "src/m12l06/tour.js · Höchststand 13 l, Endstand 11 l, Scheitelform, interne Tiefstelle und Maximum am Rand im unabhängigen zweiten Fall geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
