@@ -1,0 +1,32 @@
+{
+  "name": "m07e08",
+  "title": {
+    "de": "Der nächste Morgen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 0.8,
+  "summary": {
+    "de": "Ein Blatt wächst zweimal um denselben Prozentsatz. Im Morgenlicht bleiben die alten Umrisse sichtbar."
+  },
+  "description": {
+    "de": "An zwei modellierten Wachstumsschritten wandert die Bezugsfläche von 80 auf 100 Quadratzentimeter. Die Blattspur macht sichtbar, warum der zweite Zuwachs größer ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

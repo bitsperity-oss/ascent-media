@@ -1,6 +1,8 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.2.1/2":"Der ganze Streifen entspricht G = 80 Samen. Der gefüllte Teil W umfasst 56. Anteil 56/80 = 7/10, also p = 70. Für einen verdeckten Wert gilt W = 0,7 · 80 = 56, G = 56 : 0,7 = 80 oder p = 100 · 56 : 80 = 70. Die Prozentangabe lautet 70 %.",
+  "3.2.1/3":"Im Modell mit jährlicher Gutschrift und Rundung auf Cent wächst der Kontostand im ersten Jahr um 6,00 € auf 206,00 €. Im zweiten Jahr kommen 6,18 € hinzu, Stand 212,18 €. Im dritten Jahr ergeben 212,18 € · 0,03 gerundet 6,37 €, Stand 218,55 €. Die gutgeschriebenen Zinsen gehören im Folgejahr zum Grundwert. Der Prozentsatz bleibt unverändert.",
   "2.2/9-10":"Bei gleicher Sonnenrichtung und ebenem Boden sind die beiden rechtwinkligen Schattendreiecke ähnlich. Beispiel mit einem 1,2 m hohen Stab, 0,8 m Stabschatten und 6 m Baumschatten. Ein Meter Schatten entspricht 1,5 m Höhe. Also ist der Baum 9 m hoch. Die Längen sind wie bei einer Karte im selben Verhältnis vergrößert.",
   "2.3/6-7":"Bei gleichzeitiger Öffnung und unabhängigem, konstantem Durchfluss q jedes Hahns braucht man für das feste Volumen V die Zeit V/(nq). Von drei auf vier Hähne ändert sie sich um den Faktor 3/4. Bei einer gemeinsamen engen Zuleitung kann der Durchfluss pro Hahn sinken.",
   "2.6/1-3":"Leitgedanke für den Vortrag ist das gemeinsame Verhältnis aus Höhe und Schattenlänge. Halte den Stab senkrecht. Miss zeitgleich Stabhöhe h und beide Schattenlängen s und S. Die geschätzte Baumhöhe ist h · S/s. Nenne Einheiten und Unsicherheiten durch Hanglage, unscharfen Schattenrand oder schiefen Stamm.",
