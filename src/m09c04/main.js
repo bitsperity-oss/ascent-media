@@ -100,6 +100,6 @@ sequence([
  {paper:"linen",paint:signs,lines:[
    [184,"Ein Minus im Exponenten bildet den Kehrwert. Ein Minus vor der Potenz wechselt ihr Vorzeichen."],
    [191,"Die Basis null scheidet für negative Exponenten aus. Der Nenner des Kehrwerts wäre null."],
-   [198,"Durch null können wir nicht teilen. Auch null hoch null legen wir hier nicht fest. Für positive Basen trägt die Leiter in beide Richtungen."]
+   [198,"Durch null dürfen wir nie teilen. 0⁰ bleibt hier offen. Bei positiven Basen trägt die Leiter in beide Richtungen."]
  ]}
 ],{cover:79});
