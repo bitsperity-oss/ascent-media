@@ -1,0 +1,33 @@
+{
+  "name": "m11g04",
+  "title": {
+    "de": "Vier Lagen im Raum"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Lines in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.183333333333334,
+  "summary": {
+    "de": "Eine Kreuzung im Bild kann im Raum verschwinden. Zwei Fragen trennen die vier möglichen Lagen von Geraden."
+  },
+  "description": {
+    "de": "Untersuche zuerst die Richtungen und suche dann gemeinsame Punkte. Prüfe mit zwei Parametern, ob tatsächlich alle drei Koordinaten passen. Auch entgegengesetzte Pfeile können dieselbe Gerade aufspannen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
