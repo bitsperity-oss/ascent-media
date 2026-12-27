@@ -189,7 +189,9 @@
     "m08h04": "src/m08h04/tour.js · Spiegelbild, Maßstab zwei, Maßfehler an der längsten Seite und exakter Quotient 9/5 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08h05": "src/m08h05/main.js · Stufenwinkel, gleichförmige Streckung, Zahlenbeispiel, Zwischenstücke und gekreuzte Figur geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08h06": "src/m08h06/tour.js · Aktualisierte Beweisfigur, SWS und Nebenwinkel, unzulässige Verallgemeinerung und Breite 4 cm nach Ähnlichkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08h07": "src/m08h07/tour.js · Sechsfacher Weg, Höhe 9 m, vertauschte Verhältnisse und notwendige Modellannahmen geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08h07": "src/m08h07/tour.js · Sechsfacher Weg, Höhe 9 m, vertauschte Verhältnisse und notwendige Modellannahmen geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08h08": "src/m08h08/tour.js · Hilfspunkt, Mittelsenkrechte, Vierteldrehung und exakte Unterscheidung von Satz und Umkehrung geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "review-8H": "tools/math/playlist-tour.js 8H · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Lösungen zu allen drei Druckaufgaben ergänzt. Rückfrage zum parallelen Schnitt am Dreiecksfenster."
   },
   "resume": null
 }
