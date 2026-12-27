@@ -1,0 +1,32 @@
+{
+  "name": "m12j01",
+  "title": {
+    "de": "Grüne Inseln"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 2.183333333333333,
+  "summary": {
+    "de": "Zieh Samen in Tonschalen groß. Jede Schale hinterlässt ein Zeichen bei ihrer Keimzahl. Verändere Samenanzahl und Keimchance und beobachte die Stapel."
+  },
+  "description": {
+    "de": "In der simulierten Gärtnerei entstehen unabhängige Gruppen unter gleichen Bedingungen. Die zuletzt bepflanzte Schale wird im Diagramm wiedererkennbar. Jede Änderung der Keimchance oder Gruppengröße beginnt eine neue Versuchsreihe."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
