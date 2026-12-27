@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { matrix } from "../../shared/math/tasks/matrix.js";
 import { faces,pairs,sum,laplace } from "../../shared/math/models/outcomes.js";
@@ -28,7 +28,7 @@ function collect(target){
     solution:target===7?"Von (1 | 6) bis (6 | 1) gibt es genau einen blauen Partner je roter Zahl. Das ergibt 6/36 = 1/6.":
       "Die einzige Möglichkeit ist (1 | 1). Sie besetzt genau eines der 36 Felder. Das Tauschen ergibt dasselbe Paar."};
 }
-exercise({decoration:false,lead:"Ein roter und ein blauer Würfel sind fair und fallen unabhängig. Ist die Augensumme 7 genauso wahrscheinlich wie die Augensumme 2?",
+shortTest({decoration:false,lead:"Ein roter und ein blauer Würfel sind fair und fallen unabhängig. Ist die Augensumme 7 genauso wahrscheinlich wie die Augensumme 2?",
  steps:[collect(7),collect(2),{tag:"Vergleich",title:"Elf Summen, elf gleiche Chancen?",paper:"night",
    alt:"Die Summe 7 belegt sechs markierte Felder. Die Summe 2 belegt nur das Feld links oben.",
    paint({ctx,p}){
@@ -45,4 +45,10 @@ exercise({decoration:false,lead:"Ein roter und ein blauer Würfel sind fair und 
       pair:"Die 36 geordneten Paare, weil beide Würfel fair und unabhängig sind.",
       sorted:"Die ungeordneten Paare, weil die Farbe beim Addieren egal ist."},"pair",
       {wrong:"(1 | 6) und (6 | 1) haben dieselbe Summe, aber verschiedene Würfel zeigen die Eins."})],
-   solution:"Die Summe 7 ist sechsmal so wahrscheinlich wie die Summe 2. Durch Addieren werden unterschiedlich viele gleich wahrscheinliche Ergebnisse zusammengefasst."}]});
+   solution:"Die Summe 7 ist sechsmal so wahrscheinlich wie die Summe 2. Durch Addieren werden unterschiedlich viele gleich wahrscheinliche Ergebnisse zusammengefasst."}]}, {title:"Zwei seltene Summen",
+  question:"Wirf einen roten und einen blauen fairen Würfel mit je sechs Seiten unabhängig voneinander. Wie viele geordnete Paare liefern die Summe 4? Vergleiche ihre Wahrscheinlichkeit mit der von Summe 11.",
+  fields:[number("n","Paare mit Summe 4",3,{wrong:"Beginne mit Rot 1 und Blau 3. Zähle vertauschte Farben getrennt, falls die beiden Zahlen verschieden sind."}),
+    number("four","Wahrscheinlichkeit für 4","1/12",{wrong:"Verteile die günstigen Fälle auf die 36 gleich wahrscheinlichen Paare."}),
+    number("eleven","Wahrscheinlichkeit für 11","1/18",{wrong:"Es gibt keine Sieben auf dem Würfel. Welche Möglichkeiten bleiben am oberen Ende der Skala?"})],
+  hint:"Schreibe alle Summen als Rot plus Blau. Für elf kann Rot nur fünf oder sechs sein.",
+  solution:"Für 4 passen (1,3), (2,2), (3,1), für 11 nur (5,6), (6,5). Also gilt 3/36 = 1/12 > 2/36 = 1/18."});
