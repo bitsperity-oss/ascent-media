@@ -1,0 +1,33 @@
+{
+  "name": "m10k03",
+  "title": {
+    "de": "Anhalten am Steg"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Rates of Change"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 4.333333333333333,
+  "summary": {
+    "de": "Zeichne die Fahrt eines Modellboots als Zeit-Ort-Diagramm und berechne die drei Geschwindigkeiten mit dem richtigen Vorzeichen."
+  },
+  "description": {
+    "de": "Vier Messpaare beschreiben die Fahrt zu einem Steg mit Halt und Rückkehr. Du baust den Graphen aus Geradenstücken auf. Prüfe an der bewegten Darstellung, welche Steigung zu welchem Abschnitt gehört."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
