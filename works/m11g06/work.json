@@ -1,0 +1,33 @@
+{
+  "name": "m11g06",
+  "title": {
+    "de": "Der Vogel im Wasser"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Lines in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 5.833333333333333,
+  "summary": {
+    "de": "Ein Vogel sinkt auf den See zu. Zeichne sein Spiegelbild und entscheide, wann das Flugmodell am Wasser endet."
+  },
+  "description": {
+    "de": "Spiegle eine räumliche Bahn, zeichne ihre Seitenansicht und begrenze den sinnvollen Zeitraum. Was ändert sich am Spiegelbild, wenn das Wasser um anderthalb Meter steigt?"
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
