@@ -709,7 +709,8 @@
     "m13i05": "src/m13i05/tour.js · Nulltest, eigene Vektoren mit Bruchwerten, getrennte Additionsprobe und falsche Umkehrung geprüft. Nach einer Änderung bleiben nur unabhängige Rückmeldungen sichtbar. Acht Ascent-Ansichten, strict bestanden.",
     "m13i06": "src/m13i06/tour.js · Verschiedene Eingaben mit gleichem Bild, identische Vektoren in anderer Schreibweise, frei gewählte Kernrichtung und neue eigenständige Probe geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13i07": "src/m13i07/tour.js · Vollständige Urbildgerade mit verschobenem Start und doppelter Schrittweite, Einzelpunkt, Widerspruch und Rückweg nach Reparatur geprüft. Lupe auf fehlendem Ziel kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
-    "review-13I": "tools/math/playlist-tour.js 13I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spalten und Basiswechsel, Kern, Dimensionssatz, Gegenbeispiel und Lösbarkeit samt vier unabhängigen Papieraufgaben. Geänderte Zielfläche auch in m13i06 in acht Ansichten geprüft."
+    "review-13I": "tools/math/playlist-tour.js 13I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spalten und Basiswechsel, Kern, Dimensionssatz, Gegenbeispiel und Lösbarkeit samt vier unabhängigen Papieraufgaben. Geänderte Zielfläche auch in m13i06 in acht Ansichten geprüft.",
+    "m13j01": "src/m13j01/tour.js · Drei korrekte Schnitte mit exakten Vorzeichen und alternativem Bruchweg, Irrtümer, übersprungene Mitte, Grenzen und Fehlerschranke auf Handy und Desktop per Touch, Maus und Tastatur geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
