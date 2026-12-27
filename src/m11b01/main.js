@@ -54,7 +54,7 @@ sequence([
  {paper:"clay",paint:transform(2),lines:[
    [39,"Weiter am Ufer fällt der Fels schroff ab. Auf der anderen Seite ragt die Wand über uns hinaus."],
    [46,"Der Stein hat eine endliche Höhe. Seine Silhouette regt ein Modell an, in dem es keine letzte Höhe gibt."],
-   [53,"Ein Ast verschwindet nach unten, der andere nach oben. Ein größeres Fenster würde nur mehr von ihnen zeigen."]
+   [53,"Ein Ast läuft nach unten, der andere nach oben. Ein größeres Fenster zeigt nur mehr davon."]
  ]},
  {paper:"night",paint:three,lines:[
    [59,"Drei unterbrochene Wege. In allen drei Bildern fehlt der Wert in der Mitte."],
