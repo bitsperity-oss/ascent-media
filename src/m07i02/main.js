@@ -114,7 +114,7 @@ sequence([
    [127,"Eine Seite kann auch zwischen zwei gegebenen Winkeln liegen.","WSW · Winkel, Seite, Winkel"],
    [133,"Trage an A einen Winkel von 50° an."],
    [140,"Von B aus zeigt der zweite Strahl auf derselben Seite der Grundlinie nach innen."],
-   [147,"Die beiden Strahlen treffen sich genau einmal. Dafür müssen die positiven Winkel zusammen kleiner als 180° sein."],
+   [147,"Zwei positive Winkel mit Summe unter 180° sichern hier genau einen Schnittpunkt."],
    [153,"Den dritten Winkel kennst du dadurch schon. Auch bei zwei Winkeln und einer anderen gegebenen Seite hilft die Winkelsumme.","180° − 50° − 50° = 80°"]
  ]},
  {paper:"night",paint:ambiguous,lines:[
