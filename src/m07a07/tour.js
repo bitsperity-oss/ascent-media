@@ -1,5 +1,6 @@
+import { nextCase } from "../../tools/math/next-case.js";
 import { attempt } from "../../tools/math/worksheet.js";
-export default async function({frame,assert,snap,bounds}){
+const initial=async function({frame,assert,snap,bounds}){
   await attempt(frame,{time:6,white:3,red:2});
   assert.match(await frame.locator(".field-note").first().innerText(),/Vielfachen/);
   await attempt(frame,{time:72,white:6,red:4});
@@ -12,3 +13,14 @@ export default async function({frame,assert,snap,bounds}){
   await bounds();
   await snap("zeit");
 }
+
+export default nextCase(initial,{
+  "mistake": {
+    "t": 112,
+    "count": 14
+  },
+  "answer": {
+    "t": "4*14",
+    "count": 7
+  }
+});

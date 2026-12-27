@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { bloom } from "../../shared/math/material/flower.js";
@@ -32,7 +32,7 @@ const flowers=reveal({paper:"dusk",alt:"Beide Blüten öffnen sich bei null. Die
       });
     }
   }});
-exercise({decoration:false,lead:"Hier folgen zwei erfundene Blüten ganz genauen Uhren.",
+shortTest({decoration:false,lead:"Hier folgen zwei erfundene Blüten ganz genauen Uhren.",
  steps:[{title:"Das erste Wiedersehen",question:"Beide beginnen jetzt, sich zu öffnen. Die helle Blüte wiederholt das alle 12 Stunden, die rote alle 18. Wann beginnen beide zum nächsten Mal gemeinsam?",
    widget:flowers,fields:[
      number("time","Zeit ab jetzt",meet,{unit:"h",wrong:s=>{
@@ -46,4 +46,9 @@ exercise({decoration:false,lead:"Hier folgen zwei erfundene Blüten ganz genauen
      number("red","Volle Abstände der roten Blüte",2,{wrong:"Wie viele Zeitabschnitte zu je 18 Stunden sind vergangen?"})],
    hint:"Schreibe die ersten positiven Vielfachen beider Abstände auf. Suche den ersten gemeinsamen Eintrag.",
    solution:"Die helle beginnt nach 12, 24 und 36 Stunden, die rote nach 18 und 36 Stunden. 36 ist das kleinste positive gemeinsame Vielfache. 3 · 12 = 2 · 18 = 36."}],
- ending:"Das Ergebnis gilt für einen gemeinsamen Start. Bei versetzten Startzeiten brauchst du auch die Startpunkte."});
+ ending:"Das Ergebnis gilt für einen gemeinsamen Start. Bei versetzten Startzeiten brauchst du auch die Startpunkte."}, {title:"Zwei Leuchtfeuer am Ufer",
+  question:"Zwei Lampen blitzen jetzt gemeinsam auf. Die erste blinkt alle 8 Sekunden, die zweite alle 14 Sekunden. Wann blitzen sie zum nächsten Mal gemeinsam? Wie oft hat die erste bis dahin nach dem Start geblinkt? Zähle den gemeinsamen Schlussblitz mit.",
+  fields:[number("t","Wartezeit",56,{unit:"s",wrong:"Dein Zeitpunkt muss durch acht und durch vierzehn teilbar sein. Suche den ersten positiven gemeinsamen Wert."}),
+    number("count","Weitere Blitze der ersten Lampe",7,{wrong:"Zähle die vollen Abschnitte von je acht Sekunden nach dem Start."})],
+  hint:"Beginne mit 14, 28, 42 und prüfe jeweils, ob die erste Lampe dann ebenfalls blinkt.",
+  solution:"14, 28 und 42 sind keine Vielfachen von 8. Nach 56 s sind bei der zweiten Lampe vier Abstände und bei der ersten sieben vergangen. 4 · 14 = 7 · 8."});
