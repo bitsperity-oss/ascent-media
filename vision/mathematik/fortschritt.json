@@ -645,7 +645,8 @@
     "m13b01": "src/m13b01/tour.js · Virtuelle Drechselbank, Rand, Wölbung, Schnitt und Innenvolumen. Gesten, Pause, Einzelschritt, Tastatur und Rücksetzen geprüft. Die Anzeige verschiebt beim Zeilenumbruch den Schnitt nicht mehr. Instrument auch in 10C und 10K erneut geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13b02": "src/m13b02/main.js · Kegel, Achse, Querschnitt und Dicke bis zur Riemannsumme. Beide Schranken, Kameradrehung, Einheiten und Kegelprobe mit zusätzlichen Zwischenbildern kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
     "m13b03": "src/m13b03/tour.js · Öffnung, Potenz und größten Schnitt mit Maus, Touch und Tastatur eingestellt. Exakte Kreisinhalte und Stammfunktion geprüft. Verdeckte Füllprobe zeigt bei 2 cm erst ein Viertel. Acht Ascent-Ansichten, strict bestanden.",
-    "m13b04": "src/m13b04/main.js · Offener Messingtrichter mit projizierten Kreisschnitten. Radius und Kreisfläche auf eigene Startwerte normiert. Verdopplung von x, Viertelung der Fläche und langer Rest numerisch geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13b04": "src/m13b04/main.js · Offener Messingtrichter mit projizierten Kreisschnitten. Radius und Kreisfläche auf eigene Startwerte normiert. Verdopplung von x, Viertelung der Fläche und langer Rest numerisch geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13b05": "src/m13b05/main.js · Endliche Schnittgrenze, Stammfunktionen und Verdopplungen verknüpft. Strenge Restschranke 1/R < ε und Rückkehr zum Volumen geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
