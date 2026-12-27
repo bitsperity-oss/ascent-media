@@ -1,4 +1,4 @@
-import { exercise } from "../../shared/math/tasks/exercise.js";
+import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { label,box,line,group } from "../../shared/math/view/draw.js";
@@ -27,7 +27,7 @@ function compare({ctx,p,m,model}){
     });
   }
 }
-exercise({decoration:false,lead:"Im Fass sind schon 5 l. Gleichmäßig kommen 3 l pro Minute hinzu. Das Fass fasst 50 l und es fließt nichts ab.",
+shortTest({decoration:false,lead:"Im Fass sind schon 5 l. Gleichmäßig kommen 3 l pro Minute hinzu. Das Fass fasst 50 l und es fließt nichts ab.",
  steps:[
  {tag:"Rückwärts",title:"Wann ist die Marke erreicht?",question:"Bei 23 l sitzt eine Kerbe. Wie viele Liter fehlen am Anfang und wie lange dauert es, bis das Wasser die Kerbe erreicht?",
   fields:[number("need","Fehlende Menge",18,{unit:"l",wrong:"Ein Teil des Ziels ist schon im Fass."}),
@@ -44,4 +44,10 @@ exercise({decoration:false,lead:"Im Fass sind schon 5 l. Gleichmäßig kommen 3 
       {wrong:"Vergleiche die Änderung gegenüber Minute null nach sechs und nach zwölf Minuten."})],
   hint:"Bei doppelter Zeit verdoppelt sich der Term 3t. Welcher Summand bleibt unverändert?",
   solution:"Zu Beginn sind es 5 l. Nach zwölf Minuten sind es 5 + 3 · 12 = 41 l, keine 46 l. Nur der Zuwachs hat sich von 18 auf 36 l verdoppelt."}],
- ending:"Ein proportionaler Zusammenhang hätte bei t = 0 den Wert null. Hier ist der Vorrat von Anfang an um 5 l größer als der proportionale Zuwachs."});
+ ending:"Ein proportionaler Zusammenhang hätte bei t = 0 den Wert null. Hier ist der Vorrat von Anfang an um 5 l größer als der proportionale Zuwachs."}, {title:"Diesmal fließt Wasser ab",
+  question:"Im Behälter sind 40 l. Pro Minute fließen gleichmäßig 4 l ab. Wann bleiben 16 l übrig? Was passiert, wenn seit dem Start doppelt so viel Zeit wie bis zu diesem Zeitpunkt vergeht?",
+  fields:[number("t","Zeit bis 16 l übrig sind",6,{unit:"min",wrong:"Bis 16 l übrig sind, müssen 24 l abfließen."}),
+    number("empty","Zeit bis zum leeren Behälter",10,{unit:"min",wrong:"Verteile die gesamten 40 l auf Abschnitte von je 4 l."}),
+    choice("end","Nach der doppelten Zeit",{neg:"Die Formel ergibt einen negativen Vorrat. So viel Wasser fehlt im Behälter.",zero:"Der Behälter ist schon leer. Der Abfluss hat aufgehört.",twice:"Es sind 32 l übrig."},"zero",{wrong:"Können jede Minute noch vier Liter abfließen, wenn kein Wasser mehr vorhanden ist?"})],
+  hint:"Vergleiche die doppelte Zeit mit der Zeit bis zum vollständigen Leerlaufen.",
+  solution:"40 − 4t = 16 liefert t = 6 min. Nach 10 min ist der Behälter leer. Bei 12 min sind es weiterhin null Liter. Die einfache lineare Formel gilt hier nur bis zur Leerung."});
