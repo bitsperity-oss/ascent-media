@@ -1,0 +1,32 @@
+{
+  "name": "m08e07",
+  "title": {
+    "de": "Wer hat recht gekürzt?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Rational Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Für jede Zahl gleich drei? Erfinde ein Gegenbeispiel, korrigiere die falsche Kürzung und finde die eine Zahl, bei der es stimmt."
+  },
+  "description": {
+    "de": "Du wählst selbst einen zulässigen Bruch oder eine ganze Zahl und prüfst den behaupteten Termwert. Anschließend löst du die Gleichung und deutest ihren einzigen Treffer am Graphen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
