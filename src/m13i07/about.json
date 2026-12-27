@@ -1,0 +1,32 @@
+{
+  "name": "m13i07",
+  "title": {
+    "de": "Welche Bilder gibt es?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Linear Maps"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 5.75,
+  "summary": {
+    "de": "Die Zeichenmaschine druckt einen Farn als einzigen Strich. Finde alle Steuerbefehle für eine Marke und kläre, ob eine zweite überhaupt erreichbar ist."
+  },
+  "description": {
+    "de": "Bestimme das Bild eines linearen Antriebs, berechne eine vollständige Urbildgerade und begründe den Widerspruch bei einem Ziel daneben. Nach einer kleinen Reparatur prüfst du, ob sich nun jede Bewegung eindeutig steuern lässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

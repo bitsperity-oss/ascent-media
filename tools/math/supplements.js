@@ -1,6 +1,16 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "13I":[
+    ["Ein Gitter hat die Pfeile b₁ = (2 | 1) und b₂ = (1 | 2). Ist es eine Basis von ℝ²? Gib die Koordinaten von (4 | 5) an. Ist (1 | 0) auch mit ganzen Schritten erreichbar?",
+     "Die Determinante 4 − 1 = 3 ist ungleich null, also sind beide Spalten unabhängig. (4 | 5) = b₁ + 2b₂. Für (1 | 0) erhält man eindeutig 2/3 und −1/3. Es gibt keine zweite Lösung mit ganzen Schritten. Eine reelle Basis erlaubt alle reellen Gewichte.",["11J","13D"]],
+    ["Die Regel L(x, y, z) = (x − z, y + z) beschreibt eine Projektion auf ein Blatt. Begründe, welche Punkte erreichbar sind, und gib sämtliche Eingaben für (2 | −1) an. Prüfe den Dimensionssatz.",
+     "L(a, b, 0) = (a | b) trifft jedes Ziel. L(x, y, z) = (2 | −1) gilt genau bei (2+t | −1−t | t) für reelles t. Der Kern hat die Basis (1 | −1 | 1). Die Bilddimension 2 und die Kerndimension 1 addieren sich zur Dimension 3 des Ausgangsraums.",["11J","12G"]],
+    ["Die Steuerung A(x, y) = (x + 2, 3y) soll linear sein. Widerlege das mit zwei verschiedenen notwendigen Eigenschaften. Beweist B(0, 0) = (0 | 0), dass B(x, y) = (xy, y) linear ist?",
+     "A(0, 0) = (2 | 0) widerspricht der Nulltreue. Für u = (1 | 0) gilt außerdem A(2u) = (4 | 0), aber 2A(u) = (6 | 0). Auch B ist trotz des festen Ursprungs nicht linear. B(1, 0) + B(0, 1) = (0 | 1), während B(1, 1) = (1 | 1).",["13D"]],
+    ["Eine lineare Maschine trifft mit den Befehlen (1 | 0) und (0 | 1) die Punkte (3 | −1) und (−6 | 2). Ein Auftrag verlangt (9 | −3), ein zweiter (9 | 3). Bestimme jeweils die vollständige Menge der Befehle.",
+     "Jede Ausgabe ist (x−2y) · (3 | −1). Für den ersten Auftrag muss x − 2y = 3 gelten. Alle Lösungen sind (3+2t | t) mit reellem t. Beim zweiten Auftrag erzwingt die erste Koordinate den Faktor 3 und damit die zweite Koordinate −3. Die Lösungsmenge ist leer.",["11J","13D"]]
+  ],
   "13H":[
     ["Ein Bachlicht steht bei z = 1 − 2i. Berechne z + w, zw und z/w für w = 2 + i. Prüfe den Quotienten durch Multiplikation und vergleiche die Abstände der beiden ersten Ergebnisse vom Ursprung.",
      "Die Summe ist 3 − i mit Betrag √10. Das Produkt ist 2 + i − 4i − 2i² = 4 − 3i mit Betrag 5. Für z/w erweitere mit 2 − i. Der Nenner ist 5, der Zähler −5i, das Ergebnis −i. Die Probe (−i)(2 + i) = 1 − 2i stimmt.",["10C","12G"]],

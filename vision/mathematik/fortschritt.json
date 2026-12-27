@@ -707,7 +707,9 @@
     "m13i03": "src/m13i03/tour.js · Spaltenfolge, Determinante, rechter Winkel, vertauschte Gewichte, äquivalente Terme, halbe Schritte und zwei Ziele bei linear abhängigen Spalten geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13i04": "src/m13i04/main.js · Projektion und Urbildgerade, verschobene und durch null laufende Fäden, zwei Richtungen im Bild und Beweis durch Basisergänzung einschließlich Unabhängigkeit geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m13i05": "src/m13i05/tour.js · Nulltest, eigene Vektoren mit Bruchwerten, getrennte Additionsprobe und falsche Umkehrung geprüft. Nach einer Änderung bleiben nur unabhängige Rückmeldungen sichtbar. Acht Ascent-Ansichten, strict bestanden.",
-    "m13i06": "src/m13i06/tour.js · Verschiedene Eingaben mit gleichem Bild, identische Vektoren in anderer Schreibweise, frei gewählte Kernrichtung und neue eigenständige Probe geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m13i06": "src/m13i06/tour.js · Verschiedene Eingaben mit gleichem Bild, identische Vektoren in anderer Schreibweise, frei gewählte Kernrichtung und neue eigenständige Probe geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m13i07": "src/m13i07/tour.js · Vollständige Urbildgerade mit verschobenem Start und doppelter Schrittweite, Einzelpunkt, Widerspruch und Rückweg nach Reparatur geprüft. Lupe auf fehlendem Ziel kontrolliert. Acht Ascent-Ansichten, strict bestanden.",
+    "review-13I": "tools/math/playlist-tour.js 13I · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spalten und Basiswechsel, Kern, Dimensionssatz, Gegenbeispiel und Lösbarkeit samt vier unabhängigen Papieraufgaben. Geänderte Zielfläche auch in m13i06 in acht Ansichten geprüft."
   },
   "resume": null
 }

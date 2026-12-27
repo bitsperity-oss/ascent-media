@@ -15,7 +15,7 @@ const position=v=>v.map(t=>t.number());
 // A rank-one plane map sends a whole affine line to a single point.
 // Draw both spaces with their own scale. Compute membership and the
 // preimage in Q, then clip each infinite line to the visible window.
-export function fibrePair(T,{left=3,right=3,name="T"}={}){
+export function fibrePair(T,{left=3,right=3,name="T",output=["x","y"]}={}){
   if(T.domain!==2||T.codomain!==2||T.rank!==1)throw RangeError("Rang eins in der Ebene benötigt");
   const source=panel(184,left),target=panel(565,right);
   const image=target.ends(lineThrough([0,0],T.image[0]));
@@ -29,7 +29,7 @@ export function fibrePair(T,{left=3,right=3,name="T"}={}){
     const {ends,result,point}=locate(goal);
     const empty=result.kind==="empty";
     for(const [g,title] of [[source,"Eingaben"],[target,"Zielraum"]]){
-      g.axes(ctx,p,{gridLines:true,tick:g.r>5?2:1});
+      g.axes(ctx,p,{gridLines:true,tick:g.r>5?2:1,names:g===target?output:["x","y"]});
       label(ctx,title,g.center[0],28,{size:29,face:"Fraunces",color:p.ink});
     }
     label(ctx,name,376,184,{size:31,color:p.ink,weight:600});
@@ -46,7 +46,7 @@ export function fibrePair(T,{left=3,right=3,name="T"}={}){
       }
     });
     if(showGoal||t>=1){
-      dot(ctx,...point,8,p.mark,p.paper,2.4);
+      dot(ctx,...point,empty?4.7:8,p.mark,p.paper,empty?1.6:2.4);
       if(mark&&show>0)dot(ctx,...point,15,null,p.mark,2.5);
       if(caption)haloLabel(ctx,p,caption,point[0]+offset[0],point[1]+offset[1],{size:25,color:p.mark});
     }
