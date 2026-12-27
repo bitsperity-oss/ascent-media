@@ -1,0 +1,32 @@
+{
+  "name": "m12k03",
+  "title": {
+    "de": "Fünf auf zwei Skalen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Normal Distribution"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 2.783333333333333,
+  "summary": {
+    "de": "Zwei Modelle, beide mit Mittelwert fünf. Vergleiche genau fünf Köpfe mit einem Messfehler von exakt fünf Millimetern und prüfe eine gerundete Anzeige."
+  },
+  "description": {
+    "de": "Trefferzahl und Messfehler teilen sich dieselbe Zahl im Zentrum. Die Denkprobe verlangt eine begründete Vorhersage, zwei genaue Wahrscheinlichkeiten und die Übersetzung einer Anzeige in einen Messbereich."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -618,7 +618,8 @@
     "m12j07": "src/m12j07/tour.js · Fünf Einzelwahrscheinlichkeiten per Term und Rundung, Grenzen 7 und 5 verworfen, 6 per Touch und Maus festgelegt, 87,91 % und 96,72 % sowie beide Gegenereignisse geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12J": "tools/math/playlist-tour.js 12J · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Alle sieben Werke samt vier eigenen Aufgaben zu Streuung, Auswahl, diskreter Prognose und Punktschätzung.",
     "m12k01": "src/m12k01/main.js · Windbiegung mit konstanter Länge, 160 zugeordnete Messspitzen, vier Klassenbreiten und Übergänge mit Flächenerhalt geprüft. 11 zusätzliche Schnittbilder und Modelltests bis in schmale Randintervalle. Acht Ascent-Ansichten, strict bestanden.",
-    "m12k02": "src/m12k02/main.js · Gezählte Köpfe, verschieden breite Klassen, Dichte 2 pro cm, Band bis Breite null, Integral und Anzeige auf Messingmaßstab geprüft. Anzeige und Zeiger runden aus derselben Position. Acht Ascent-Ansichten, strict bestanden."
+    "m12k02": "src/m12k02/main.js · Gezählte Köpfe, verschieden breite Klassen, Dichte 2 pro cm, Band bis Breite null, Integral und Anzeige auf Messingmaßstab geprüft. Anzeige und Zeiger runden aus derselben Position. Acht Ascent-Ansichten, strict bestanden.",
+    "m12k03": "src/m12k03/tour.js · Freigabe nach begründeter Vorhersage, zwei identische Achsenpositionen, 252/1024, Einzelpunkt und Rundungshalbintervall geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
