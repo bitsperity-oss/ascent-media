@@ -1,0 +1,33 @@
+{
+  "name": "m07h08",
+  "title": {
+    "de": "Zwei Dreiecke im Viereck"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 4.166666666666667,
+  "summary": {
+    "de": "Eine Diagonale öffnet das Viereck. Wie viele Dreiecke stecken auf dieselbe Weise in einem Achteck und in einem n-Eck?"
+  },
+  "description": {
+    "de": "Beweise die Winkelsumme eines konvexen Vierecks. Übertrage das Argument auf ein beliebiges konvexes Vieleck und begründe die Anzahl der Dreiecke durch Zählen der gegenüberliegenden Seiten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
