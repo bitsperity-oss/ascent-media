@@ -1,0 +1,32 @@
+{
+  "name": "m08j02",
+  "title": {
+    "de": "Aus Punkten wird eine Schachtel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Data Visualization"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Acht Blütenzahlen werden zum Boxplot. Verfolge, wie drei Mitten und zwei Randwerte aus einer sortierten Reihe entstehen."
+  },
+  "description": {
+    "de": "Ein Film über Quartile nach der Halbmedian-Methode. Aus acht gleich großen Feldern werden geordnete Plätze, dann Punkte auf der Zahlengeraden. Die fünf Kennwerte ergeben einen Boxplot mit Minimum und Maximum an den Enden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
