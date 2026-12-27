@@ -1,0 +1,33 @@
+{
+  "name": "m07h03",
+  "title": {
+    "de": "Ein zweiter Steg"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Richte den zweiten Steg aus. Warum reichen zwei Winkel aus, um Parallelität nachzuweisen?"
+  },
+  "description": {
+    "de": "Stelle die markierten Wechselwinkel gleich groß ein und wähle die richtige Schlussrichtung. Eine zweite, anders geneigte Konstruktion prüft, ob die Begründung auch dann trägt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
