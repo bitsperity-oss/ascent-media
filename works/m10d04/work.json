@@ -1,0 +1,32 @@
+{
+  "name": "m10d04",
+  "title": {
+    "de": "Berühren und durchqueren"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Polynomial Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 3.2666666666666666,
+  "summary": {
+    "de": "Eine dreifache Nullstelle wirkt fast eben. Warum wechselt der Graph trotzdem die Seite? Zoome anschließend weit aus dem Kiesbett heraus."
+  },
+  "description": {
+    "de": "Die Vielfachheit bestimmt das lokale Vorzeichen. In der Ferne entscheidet dagegen der höchste Potenzterm. Vergleiche die Formen am Ursprung, wechsle den Maßstab und begründe beide Regeln."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
