@@ -61,6 +61,6 @@ sequence([{paint:chamber,paper:"night",lines:[
   [43,"Zurück in die alte Lage. Die ganze Gerade gehört wieder zu allen drei Ebenen."],
   [52,"Nun verschieben wir die violette Ebene parallel zu sich selbst. Sie verfehlt die gemeinsame Gerade.","x − z = 1,05"],
   [59,"Sieh genau längs der gestrichelten Geraden. Gleich schauen wir auf die Kanten aller drei Fenster."],
-  [66,"Je zwei Kanten treffen sich. Doch die drei zugehörigen Schnittgeraden liegen auseinander. Es gibt keinen Punkt auf allen dreien."],
+  [66,"Je zwei Ebenen schneiden sich. Die drei Schnittgeraden sind parallel und verschieden. Kein Punkt passt zu allen."],
   [73,"Welche Rechnung verrät uns das auch ohne Bild?"]
 ]}],{cover:38});
