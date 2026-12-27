@@ -1,0 +1,32 @@
+{
+  "name": "m10h04",
+  "title": {
+    "de": "Abstand vom Gleichgewicht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 3.95,
+  "summary": {
+    "de": "Warum helfen bei der Streuung Quadrate? Eine Erntewaage verwandelt sich erst in Pfeile, dann in drei messbare Flächen."
+  },
+  "description": {
+    "de": "Die Holzfrüchte stehen für Wahrscheinlichkeiten. Aus dem Hebelgesetz folgt die Formel des Erwartungswerts. Vorzeichen heben sich auf, gewichtete Flächen bleiben. Über die Wurzel kehren wir zur Einheit der Ernte zurück."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
