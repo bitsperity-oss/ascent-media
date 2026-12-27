@@ -1,0 +1,32 @@
+{
+  "name": "m07g01",
+  "title": {
+    "de": "Die Waage am Markt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.25,
+  "summary": {
+    "de": "Im Wind schwankt eine Marktwaage. Zwei gleiche Gewichte verschwinden gleichzeitig. Warum bleibt der Balken ruhig?"
+  },
+  "description": {
+    "de": "Apfelkorb und Messinggewichte in einer stummen Marktszene. Wenn der Wind sich legt, wird eine stille Veränderung auf beiden Seiten sichtbar."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

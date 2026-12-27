@@ -27,4 +27,25 @@ Das Modell enthält mathematische Größen mit Einheiten. Die Darstellung übers
 
 Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrollen. `m.range(2, 5)` ist vor Sekunde 2 null, ab Sekunde 5 eins und dazwischen ein weicher Übergang. Bei reduzierter Bewegung springt es zwischen den Endzuständen. Erst nach dem Zeichnen wird auf die tatsächliche Bildschirmgröße skaliert. Für exakte Winkel gilt in `plane` immer `sameScale=true`. Ausschlüsse einer Funktion einzeln mit `exclude` setzen. Ein Schnitt oder Sprung darf keine verdeckten Datenpunkte erzeugen.
 
+## Bausteine nach Lernziel
+
+| Lernhandlung | Einstieg in den Quellcode | Entscheidende Eigenschaft |
+|---|---|---|
+| Eine Vermutung durch Spielen entwickeln | [Wasserteiler](../../src/m07d01/main.js), [Insel im Glas](../../src/m07e01/main.js) | `live` verbindet diskrete Schalter mit der Simulationszeit. `observe` nimmt auch dieselben Instrumente wie ein späteres Arbeitsblatt an. `instrument` trennt Ziel und bewegte Anzeige. |
+| Einen Vorgang in Ruhe ansehen | [Wasserportionen](../../src/m07d02/main.js), [Grundwert](../../src/m07e04/main.js) | `sequence` schneidet Kapitel aus derselben Zeitleiste. `shot.t` bezeichnet Filmzeit, `m.t` Kapitelzeit, `beat.t` Zeit seit Beginn der Zeile. Alle drei lassen sich direkt anspringen. |
+| Etwas konstruieren | [Steg](../../src/m07d04/main.js) | `handles` nimmt die Griffposition in Bildkoordinaten entgegen und schreibt über dieselben Felder wie Tastatur und Regler. Prüfe für die Abgabe die Modellwerte. |
+| Erst vorhersagen, dann beobachten | [Wasserstand](../../src/m07e03/main.js) | `afterAnswer` spielt eine Folge der bestätigten Konstruktion ab. Eine Änderung der Werte nimmt die Bestätigung zurück. `reveal` kann schon nach einem fachlichen Fehlversuch visuell helfen. |
+| Eigene Zahlen miteinander vergleichen | [Quotient oder Produkt](../../src/m07d06/main.js) | `columns` kombiniert `table` mit einer Prüfzeile aus den eingegebenen Brüchen. Ein leerer Eintrag hat keinen Zahlenwert. |
+| Einen Beweis legen oder formulieren | [Fünf gute Beispiele](../../src/m07f06/main.js) | `proof` speichert Abhängigkeiten zwischen Schritten. Offene Texte bleiben der Auswertung am Kriterienraster vorbehalten. |
+
+### Eine Darstellung mit einer anderen verbinden
+
+Aus derselben Größe lassen sich mehrere Ansichten gewinnen. Im [Film über Raten](../../src/m07d03/main.js) geht eine konstante Rate über die Funktion `supply` in den Wasserstand ein. Eine Uhr, eine Tabelle und eine Gerade zeigen daraufhin Zeit, Menge und deren Verhältnis. Die beiden Achsen können verschiedene Einheiten verwenden. Das [Beet](../../src/m07e02/main.js) dagegen behält seine festen Zellen, während `frame` den Grundwert wechselt. Dieselbe Auswahl liefert zwei Anteile.
+
+Mathematisch wesentliche Größen haben eigene Tests. Beispiele sind alle 64 Wehrstellungen, die Grenze des Durchflusses, der Bezugswert null und die Unterscheidung zwischen jährlicher Rundung und reiner Anzeige in Cent. `core/transitions.js` interpoliert nur Bewegungen. Eine neue Einstellung beginnt am gerade sichtbaren Bild. Die Gegenrechnung verwendet das exakte Ziel.
+
+### Im Ascent-Fenster prüfen
+
+`npm run mathematics` startet lokal den nach Jahrgang und Thema geordneten Player. Ein einzelnes Werk prüft `node tools/math/look.js m07e03`. Mit `--cover` schreibt die Desktopansicht nach dem Laden der lokalen Schriften ein neues Vorschaubild. `node tools/math/playlist-tour.js 7E` prüft die Folge bis zum Ende, die Rückkehr, das Begleitblatt und das Verhalten beim Drucken. Die Testdateien liegen unter `.look/`. Die deutsche Fassung bleibt auch bei englischer Hostsprache deutsch.
+
 Vor der Produktion die [Bildsprache und mathematischen Verträge](../../vision/mathematik/Bibliothek.md) und die [Abnahmeregeln](../../AGENTS.md) lesen.
