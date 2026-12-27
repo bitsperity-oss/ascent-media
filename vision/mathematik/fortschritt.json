@@ -556,7 +556,8 @@
     "m12c08": "src/m12c08/tour.js · Tangentenform und rationale Newton-Abbildung, drei Iterationen, Rest in Millionsteln und Intervallschluss mit vergrößerten Achsen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-12C": "tools/math/playlist-tour.js 12C · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Bögen, Gleichungsrang, Grenzfälle der Optimierung und Fehlerkontrolle bei Newton. Drei Blattlösungen, unabhängige Probe, Maus und echte Berührung geprüft.",
     "m12d01": "src/m12d01/main.js · Durchflossene Querschnitte steuern das Blatt ohne Sprung bei Richtungswechsel. Minutenstreifen, Nullbilanz und 12 l Bewegung geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m12d02": "src/m12d02/main.js · Exakte Darboux-Summen mit inneren Extremstellen, Supremumsargument und Beispiel gegen unzulässige Randhöhen. Neues Integralzeichen mit Grenzen und Variable geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m12d02": "src/m12d02/main.js · Exakte Darboux-Summen mit inneren Extremstellen, Supremumsargument und Beispiel gegen unzulässige Randhöhen. Neues Integralzeichen mit Grenzen und Variable geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m12d03": "src/m12d03/tour.js · Fünferteilung berechnet, n = 100 und 102 mit unterschiedlicher Rückmeldung. 101 für die Spanne und 51 für die Mittelpunktgarantie geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
