@@ -115,7 +115,7 @@ sequence([
   {paint:loop,paper:"meadow",lines:[
     [201,"Noch eine Gefahr. Bei der anderen Funktion x hoch drei minus zwei x plus zwei starten wir bei null. Die Steigung minus zwei führt zur Eins."],
     [210,"Bei eins sind Höhe und Steigung beide eins. Der nächste Schritt führt zurück zur Null. Die Folge wiederholt sich.","0 → 1 → 0 → 1"],
-    [218,"Jeder Schritt ist erlaubt, trotzdem kommen wir der Nullstelle nicht näher. Achte auf Wiederholungen und die Resthöhe."],
+    [218,"Alle Schritte sind erlaubt. Dennoch kreisen wir. Prüfe Wiederholungen und die Resthöhe."],
     [224,"Ein kleiner Rest und ein kleiner Fehler der Stelle sind zwei verschiedene Aussagen."]
   ]}
 ],{cover:16});
