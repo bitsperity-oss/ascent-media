@@ -107,7 +107,7 @@ sequence([
   [24,"Was, wenn wir die Bänder in umgekehrter Reihenfolge angebracht hätten? Der Weg wäre anders. Die markierten Bäume wären dieselben."]]},
  {paint:ordered,paper:"linen",lines:[
   [32,"Zählen wir zuerst die Wege. Der erste Buchstabe darf jeder aus der Liste sein."],
-  [39,"Wenn A schon gewählt ist, fällt er für die zweite Stelle weg. Nach jeder anderen ersten Wahl blieben ebenfalls vier Möglichkeiten."],
+  [39,"Ist A gewählt, bleibt A für Platz zwei gesperrt. Nach jeder ersten Wahl bleiben vier Möglichkeiten."],
   [46,"In der dritten Spalte sind zwei Bäume vergeben. Für jede der bisherigen Kombinationen bleiben drei Möglichkeiten."],
   [53,"Wir haben 60 geordnete Dreierlisten. Jetzt müssen wir herausfinden, wie oft dieselbe Gruppe darin vorkommt.","5 · 4 · 3 = 60"]]},
  {paint:reorder,paper:"meadow",lines:[
