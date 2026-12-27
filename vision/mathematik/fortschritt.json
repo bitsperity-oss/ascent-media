@@ -439,7 +439,8 @@
     "m11a05": "src/m11a05/main.js · Offene Messlehre, wechselnde Startindizes und Umkehrung der Quantoren. Exakter Grenzfall 3/30 = 0,1. Acht Ascent-Ansichten, strict bestanden.",
     "m11a06": "src/m11a06/tour.js · Rand bei 100, strikte Wahl und Abschätzung für alle n ≥ N. Neue Probe mit 5/(2n + 1) und Vorzeichenwechsel. Acht Ascent-Ansichten, strict bestanden.",
     "m11a07": "src/m11a07/tour.js · Einzeldauer, endliche Summe, Grenzwert, Rest nach sieben und acht Signalen sowie Pausen getrennt geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-11A": "tools/math/playlist-tour.js 11A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Offene Bänder, Vorzeichenwechsel und Summenbeweis bis zum Transfer am Leuchtturm. Zwei ergänzende Rechenwege auf dem Blatt."
+    "review-11A": "tools/math/playlist-tour.js 11A · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Offene Bänder, Vorzeichenwechsel und Summenbeweis bis zum Transfer am Leuchtturm. Zwei ergänzende Rechenwege auf dem Blatt.",
+    "m11b01": "src/m11b01/main.js · Starre Kamerafahrt, offene Endpunkte und getrennte Äste beim Übergang von den Profilen zu den Graphen. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

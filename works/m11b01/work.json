@@ -1,0 +1,32 @@
+{
+  "name": "m11b01",
+  "title": {
+    "de": "Ein Steg mit einer Lücke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Continuity and Limits of Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1.1666666666666667,
+  "summary": {
+    "de": "Eine fehlende Bohle, eine Stufe und ein Fels über dem See. Ihre Kanten werden zu drei Graphen. Wo genügt ein einziger Punkt?"
+  },
+  "description": {
+    "de": "Eine Kamerafahrt zeigt drei Unterbrechungen. Beim Wechsel zum mathematischen Modell schrumpft eine Lücke, eine Stufe behält ihre Höhe und die Äste an einer Polstelle verlassen den sichtbaren Ausschnitt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
