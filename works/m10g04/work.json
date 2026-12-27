@@ -1,0 +1,32 @@
+{
+  "name": "m10g04",
+  "title": {
+    "de": "Den Baum rückwärts lesen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Bayes' Theorem"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 3.966666666666667,
+  "summary": {
+    "de": "Zwei Baumdiagramme beschreiben denselben Kalender. Über die unveränderte Schnittmenge findest du den Rückweg zur Formel von Bayes."
+  },
+  "description": {
+    "de": "Sortiere die 24 Tage einmal nach Regen und einmal nach Wind. Ein Flussdiagramm macht den Wechsel der Reihenfolge sichtbar. Die beiden Pfadprodukte führen zur Umkehrung einer bedingten Wahrscheinlichkeit samt passendem Nenner."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
