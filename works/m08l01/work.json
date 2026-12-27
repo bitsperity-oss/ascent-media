@@ -1,0 +1,32 @@
+{
+  "name": "m08l01",
+  "title": {
+    "de": "Der erste Regen seit Wochen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.25,
+  "summary": {
+    "de": "Nach Wochen regnet es wieder auf das Gewächshaus. Die Rinne teilt das Wasser gleichmäßig. Wo wird es höher stehen?"
+  },
+  "description": {
+    "de": "Zwei leere Fässer stehen unter demselben Dach. Am schmalen und am breiten Fass zeigen helle Bänder, wie weit das Wasser steigt. Eine Einladung, vor dem Rechnen genau hinzusehen und eine Vermutung über Grundfläche, Vorrat und Wasserhöhe zu formulieren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
