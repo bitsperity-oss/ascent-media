@@ -101,7 +101,7 @@ sequence([
   [21,"Im ersten Vergleich zählt jeder Platz im Rahmen, auch der leere Boden. Zwölf von 48 Plätzen tragen Blüten."]
  ]},
  {paint:bars,paper:"tide",lines:[
-  [31,"Lege die Spalten paarweise nebeneinander. Jedes Paar von Spalten ergibt zwölf Plätze. Vier solche Stücke bilden das ganze Beet."],
+  [31,"Fasse je zwei Spalten zusammen. Das gibt zwölf Plätze pro Stück. Vier Stücke bilden das ganze Beet."],
   [38,"Ein Stück von vier trägt Blüten. Anders gesagt, ein Viertel aller Plätze.","12/48 = 1/4"],
   [45,"Nun zählen nur die Plätze, auf denen etwas wächst. Nimm die zwei leeren Stücke aus dem Rahmen."],
   [53,"Die zwölf Blüten bleiben. Vom kleineren Ganzen bedecken sie eine Hälfte.","12/24 = 1/2"]
