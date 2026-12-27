@@ -5,7 +5,7 @@ import "./sheet.css";
 // The formula and the selected row are independent evidence. A row is
 // cleared on every edit so an old mark cannot certify a new calculation.
 export function sheet({initial,n,display,period="Jahr",quantity="Bestand",label="Formel in B3",expected,
-  wrong="Prüfe, wie du den neuen Wert aus dem vorigen erhältst.",mark,marked,wrongRow}){
+  wrong="Prüfe, wie du den neuen Wert aus dem vorigen erhältst.",mark,marked,wrongRow,parse}){
   const widget=({container,record,update})=>{
     const rows=[];
     const input=el("input",{"aria-label":label,spellcheck:"false",type:"text",maxlength:140,
@@ -41,7 +41,7 @@ export function sheet({initial,n,display,period="Jahr",quantity="Bestand",label=
     }
     function copy(){
       let result;
-      try{result=fill(input.value,initial,n);}
+      try{result=fill(input.value,initial,n,"B2",parse);}
       catch(error){
         update("book",null);update("row",null);render();
         note.textContent=error.message;input.focus();return;

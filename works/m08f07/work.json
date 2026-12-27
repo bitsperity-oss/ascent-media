@@ -1,0 +1,32 @@
+{
+  "name": "m08f07",
+  "title": {
+    "de": "Drei sichere Stellen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximating Square Roots"
+  ],
+  "tags": [
+    "msc2020-97n40"
+  ],
+  "minutes": 4.666666666666667,
+  "summary": {
+    "de": "Formel schreiben, ausfüllen, Schranken setzen. Wie sicher ist die dritte Nachkommastelle von √7 wirklich?"
+  },
+  "description": {
+    "de": "Ein Rechenschritt von Hand führt in ein kleines Tabellenblatt mit relativen Zellbezügen. Zwei selbst gewählte Grenzen und ihre exakten Quadrate belegen die Rundung auf drei Nachkommastellen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
