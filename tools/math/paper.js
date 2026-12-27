@@ -1,6 +1,8 @@
 // The catalogue serves these checks only once the work sequence exists.
 // Each exercise is identified by its curriculum reference, even if several topics share it.
 const checks={
+  "3.1.1/14":"1,25 · 0,4 = (125 · 4)/1000 = 0,5. Beim Produkt müssen beide Vergrößerungen rückgängig werden. Beim Quotienten bleibt das Verhältnis erhalten, wenn du beide Zahlen mit 100 multiplizierst. 125 ÷ 40 = 25/8 = 3,125.",
+  "3.1.1/18":"Setze (−3/4) und 1/2 ein. Die Summe ist −1/4, die Differenz −5/4, das Produkt −3/8, der Quotient −3/2. Mit −0,75 und 0,5 erhältst du entsprechend −0,25, −1,25, −0,375 und −1,5. Bei der Division passt der halbe Liter dem Betrag nach eineinhalbmal hinein.",
   "2.1/7-8":"Markiere 0, ¼, ½, ¾ und 1 l. Vier gleich lange Schritte an einer gleichmäßigen Skala führen zu einem Liter. Bei V Litern ist die Zahl der Viertelliter V ÷ ¼ = 4V. Nur ganze Portionen zählen? Dann bleibt bei nicht ganzzahligem 4V ein Rest.",
   "3.1.1/5-6":"Vier Gläser mit je ½ l ergeben 2 l. Teile einen Zweiliterstreifen in vier gleiche Abschnitte und färbe drei davon. ¾ · 2 l = 1½ l. Ein halber Liter bleibt. Das Verhältnis Portion zu Rest ist 3 zu 1.",
   "3.1.1/7-8":"Von links nach rechts liegen −1,2 < −¾ < 0,5. Spiegelung an null ändert nur das Vorzeichen. Spiegelbilder in der ursprünglichen Reihenfolge sind ¾, −0,5 und 1,2. Bei den Abständen zur Null gilt 0,5 < ¾ < 1,2.",

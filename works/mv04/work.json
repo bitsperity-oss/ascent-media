@@ -1,0 +1,32 @@
+{
+  "name": "mv04",
+  "title": {
+    "de": "Wie oft passt das Glas hinein?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Wie oft passt ein kleiner Becher in die große Kanne? Aus vielen gleichen Schlucken wird eine Division durch einen Bruch."
+  },
+  "description": {
+    "de": "Miss anderthalb Liter in zwei verschiedenen Portionsgrößen ab. Die Gefäße haben dieselbe Grundfläche, so lässt sich jede Portion direkt an der Höhe ablesen. Prüfe die zweite Aufteilung mit der Gegenrechnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

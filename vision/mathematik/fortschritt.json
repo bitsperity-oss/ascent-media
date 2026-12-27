@@ -15,7 +15,9 @@
     "mv02": "src/mv02/tour.js · 3 teilt beide, ist zu klein. 18/3 und Differenzargument bei 20 und 30 geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-V2": "tools/math/playlist-tour.js V2 · Desktop und Mobil, Rückkehr und Begleitblatt. Teiler und Vielfache im Bild. Primzahlen, Parität und euklidische Restschritte im Heft. 12 und 20 widerlegen die Umkehrung.",
     "mv03": "src/mv03/tour.js · Fahne per Tipp, Tastatur und Schrittknopf. 4/4 bei korrekter Dezimalzahl bleibt offen. 1,250 und 2/8 angenommen. Acht Ascent-Ansichten, strict bestanden.",
-    "review-V3": "tools/math/playlist-tour.js V3 · Desktop und Mobil, Rückkehr und Begleitblatt. Lage, Einheit und Rest am Talweg. Sechs Heftaufgaben zu Operator, Darstellung, Dichte, Erweiterung und Prozent."
+    "review-V3": "tools/math/playlist-tour.js V3 · Desktop und Mobil, Rückkehr und Begleitblatt. Lage, Einheit und Rest am Talweg. Sechs Heftaufgaben zu Operator, Darstellung, Dichte, Erweiterung und Prozent.",
+    "mv04": "src/mv04/tour.js · Erster Fall 1,5/(1/4), zweite Probe 4 · 3/8, wertgleiches Produkt mit falschen Faktoren verworfen. Acht Ascent-Ansichten, strict bestanden.",
+    "review-V4": "tools/math/playlist-tour.js V4 · Desktop und Mobil, Rückkehr und Begleitblatt. Kanne in Vierteln und Achteln. Skript und Heft verbinden Grundoperationen, Klammern und Gegenrechnung."
   },
   "resume": null
 }
