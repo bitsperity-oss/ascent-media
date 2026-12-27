@@ -1,0 +1,33 @@
+{
+  "name": "m10k06",
+  "title": {
+    "de": "Die kürzere Messung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Rates of Change"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Eine Sekunde oder eine Zehntelsekunde messen? Bestimme für beide Zeitfenster die mittlere Geschwindigkeit und prüfe eine Vermutung."
+  },
+  "description": {
+    "de": "Berechne die Steigungen zweier Sekanten ohne den Nenner zu vergessen. Im neuen Fall ermittelst du die Abkühlung auf beiden Seiten eines Messzeitpunkts."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
