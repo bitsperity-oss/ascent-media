@@ -1,0 +1,33 @@
+{
+  "name": "m12h04",
+  "title": {
+    "de": "Die stille Senkrechte"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Planes in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 4.1,
+  "summary": {
+    "de": "Eine Normale an zwei Kanten genügt. Lerne, wie aus der ganzen Schar von Wegen eine einzige Gleichung wird."
+  },
+  "description": {
+    "de": "Vom Kreuzprodukt über die wandernde Lotprobe zur Koordinatenform. Die Rückrichtung wird am Dreieck über die freien Koordinaten bewiesen. Zwei gleich gerichtete Flächen zeigen zuletzt, was die rechte Seite bedeutet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
