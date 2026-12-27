@@ -75,7 +75,8 @@
     "m07g02": "src/m07g02/main.js · 27 Schnittmarken, Rückweg und Probe, richtig und falsch vor der Nullmultiplikation. 6125 Mitgliedschaftstests unter Umformungen. Acht Ascent-Ansichten, strict bestanden.",
     "m07g03": "src/m07g03/tour.js · Vier Einsetzungen geprüft. Zusatzlösung 0 getrennt vom zulässigen Rückweg für x ungleich 0. Acht Ascent-Ansichten, strict bestanden.",
     "m07g04": "src/m07g04/tour.js · Drei Türen, Begründungen und Proben, Null statt leer korrigiert, ℚ und äquivalente Brüche getestet. Acht Ascent-Ansichten, strict bestanden.",
-    "m07g05": "src/m07g05/main.js · 20 Stellen, Spiegelung, allgemeine Herleitung, strenge und eingeschlossene Grenze, Probe links vom Rand. Exakte Schnitt- und Abbildungstests. Acht Ascent-Ansichten, strict bestanden."
+    "m07g05": "src/m07g05/main.js · 20 Stellen, Spiegelung, allgemeine Herleitung, strenge und eingeschlossene Grenze, Probe links vom Rand. Exakte Schnitt- und Abbildungstests. Acht Ascent-Ansichten, strict bestanden.",
+    "m07g06": "src/m07g06/tour.js · Anfang vor null, Ende nach Überlauf und offene Grenze zurückgewiesen. Beide Ränder und 3 l Überlauf im nächsten Schritt bestätigt. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

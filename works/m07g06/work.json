@@ -1,0 +1,32 @@
+{
+  "name": "m07g06",
+  "title": {
+    "de": "Genug Platz für den Regen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Inequalities"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Wie lange darf es regnen, ohne dass das Fass überläuft? Markiere alle zulässigen Zeiten und entscheide über beide Grenzen."
+  },
+  "description": {
+    "de": "Acht Liter stehen im Fass, drei Liter pro Minute kommen hinzu. Stelle das Zeitintervall für ein Fass mit 29 Litern Fassungsvermögen her und begründe den letzten möglichen Zeitpunkt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
