@@ -186,7 +186,8 @@
     "m08h01": "src/m08h01/main.js · Kamerafahrt und Projektion, zueinander parallele Strahlen, rechte Winkel, überlagerte Dreiecke und ruhige Ansicht geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08h02": "src/m08h02/tour.js · Tippen und Eintragen, vertauschte Vorzeichen, Bruchwert, beide Bilder und positive Seitenlängen geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m08h03": "src/m08h03/main.js · Spiegelung, alle Seitenverhältnisse, SSS und WSW nach Streckung sowie ungleiche Faktoren und Rückkehr zu k = 1 geprüft. Acht Ascent-Ansichten, strict bestanden.",
-    "m08h04": "src/m08h04/tour.js · Spiegelbild, Maßstab zwei, Maßfehler an der längsten Seite und exakter Quotient 9/5 geprüft. Acht Ascent-Ansichten, strict bestanden."
+    "m08h04": "src/m08h04/tour.js · Spiegelbild, Maßstab zwei, Maßfehler an der längsten Seite und exakter Quotient 9/5 geprüft. Acht Ascent-Ansichten, strict bestanden.",
+    "m08h05": "src/m08h05/main.js · Stufenwinkel, gleichförmige Streckung, Zahlenbeispiel, Zwischenstücke und gekreuzte Figur geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }

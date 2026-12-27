@@ -1,0 +1,32 @@
+{
+  "name": "m08h05",
+  "title": {
+    "de": "Zwei Schnitte durchs Tal"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Zwei Talwege, zwei parallele Stege. Entdecke die Strahlensätze und prüfe, welche Strecken beim Vergleichen zusammengehören."
+  },
+  "description": {
+    "de": "Vom Talplan zum Strahlenpaar. Die Ähnlichkeit zweier Dreiecke begründet den gemeinsamen Streckfaktor. Du siehst, wie der erste Strahlensatz die Wege und der zweite die Querstrecken verbindet. Auch die gekreuzte Figur kommt vor."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
