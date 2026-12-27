@@ -1,0 +1,33 @@
+{
+  "name": "m11c04",
+  "title": {
+    "de": "Senkrecht zum Hang"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Tangent Lines"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 3.433333333333333,
+  "summary": {
+    "de": "Eine Stange soll genau senkrecht zum Hang stehen. Wie unterscheiden sich die Richtung des Hangs, die Lotrichtung und die Normale?"
+  },
+  "description": {
+    "de": "Ein maßstäbliches Steigungsdreieck führt von der Ableitung zum Winkel. Eine Vierteldrehung liefert die Normale. Für eine waagerechte Tangente wird klar, weshalb eine Geradengleichung ohne endliche Steigung nötig ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
