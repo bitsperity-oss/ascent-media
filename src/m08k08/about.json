@@ -1,0 +1,33 @@
+{
+  "name": "m08k08",
+  "title": {
+    "de": "Ein Zelt ohne Boden"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Ein Zelt ist ein liegendes Prisma. Bestimme, welche Rechtecke und Dreiecke zur Plane gehören. Der Boden bleibt frei."
+  },
+  "description": {
+    "de": "Die Vorderseite ist ein rechtwinkliges Dreieck. Prüfe, welche Flächen beim Drehen des Prismas zu Dach, Stirnwänden und Boden werden. Lege die passenden Zuschnitte fest und berechne den Stoffbedarf für beide Dachbahnen und beide Stirnwände."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
