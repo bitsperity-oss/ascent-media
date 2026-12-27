@@ -92,7 +92,7 @@ function close({ctx,p,m}){
 }
 sequence([
  {paper:"linen",paint:map,lines:[
-   [0,"Blick ins Tal. Vom selben Abzweig aus laufen zwei gerade Wege auseinander. Ein Bach schlängelt sich dazwischen."],
+   [0,"Am Abzweig trennen sich zwei gerade Wege. Dazwischen schlängelt sich ein Bach."],
    [6,"Von oben wird aus jedem Weg ein Strahl. Beide haben denselben Anfangspunkt S."],
    [13,"Zwei gerade Stege verbinden die Wege. Sie sind parallel zueinander. Ob sie quer oder schräg zu den Wegen stehen, spielt keine Rolle."],
    [21,"Blende die Landschaft aus. Auf dem oberen Strahl treffen wir zuerst A, dann C. Unten gehören B und D dazu."]
@@ -100,7 +100,7 @@ sequence([
  {paper:"tide",paint:scale,lines:[
    [30,"Die Stege AB und CD liegen auf parallelen Geraden. Darum stimmen die beiden markierten Winkel oben überein. Sie sind Stufenwinkel."],
    [38,"Auch unten liefert die zweite Gerade durch S gleiche Stufenwinkel. Den Winkel bei S teilen sich beide Dreiecke."],
-   [45,"Nach dem Winkelkriterium sind die Dreiecke SAB und SCD ähnlich. Lies die Reihenfolge der Ecken in beiden Namen gleich."],
+   [45,"SAB und SCD sind nach dem Winkelkriterium ähnlich. A gehört also zu C."],
    [50,"Vergrößere das erste Dreieck von S aus. A erreicht C in demselben Moment, in dem B den Punkt D erreicht."],
    [59,"Wie weit der zweite Steg entfernt ist, ändert den Faktor k. Die Richtung der Stege bleibt gleich."],
    [67,"Stellen wir den zweiten Steg doppelt so weit hinaus. Jede Entfernung von S wird verdoppelt."],
@@ -112,7 +112,7 @@ sequence([
    [95,"Die beiden Verhältnisse auf den Strahlen sind gleich. Das ist der erste Strahlensatz. Vergleiche jeweils groß mit klein."],
    [103,"Zähle von S aus. Bis zum zweiten Steg zählt auch der Teil vor dem ersten Steg."],
    [109,"Nun geht es um die Querstrecken. Der nahe Steg misst zwei. Wie lang muss der ferne sein?"],
-   [116,"AB und CD sind entsprechende Seiten der ähnlichen Dreiecke. Ihr Verhältnis stimmt mit dem Verhältnis auf jedem Strahl überein."],
+   [116,"Der Faktor von AB zu CD ist derselbe wie von SA zu SC und von SB zu SD."],
    [122,"Das ist der zweite Strahlensatz. Sechs geteilt durch drei ergibt zwei. Der zweite Steg muss also vier Einheiten lang sein."],
    [130,"Man kann auch alle Vergleiche umdrehen. Dann ist jedes Verhältnis ein Halb. Nur einen Bruch umzudrehen würde die Zuordnung zerstören."]
  ]},
