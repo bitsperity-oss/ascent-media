@@ -323,7 +323,8 @@
     "m09k06": "src/m09k06/tour.js · Gleichheit, Ergänzung, Sonderfall und neuer unabhängiger Rückweg von 124° geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "m09k07": "src/m09k07/tour.js · Winkelherleitung, Eindeutigkeit, Beweis in zwei Formen und gespiegeltes Gegenbeispiel geprüft. Acht Ascent-Ansichten, strict bestanden.",
     "review-9K": "tools/math/playlist-tour.js 9K · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Die ergänzenden Aufgaben trennen Gleichheit auf demselben Bogen, Seitenwechsel und Sonderfall Durchmesser.",
-    "m09l01": "src/m09l01/main.js · Gleiche Höhe und Kapazität, konstanter Zufluss, kalibrierte Kerbe und Spuren je Liter sowie eigene Prüfungen zum Füllmodell. Acht Ascent-Ansichten, strict bestanden."
+    "m09l01": "src/m09l01/main.js · Gleiche Höhe und Kapazität, konstanter Zufluss, kalibrierte Kerbe und Spuren je Liter sowie eigene Prüfungen zum Füllmodell. Acht Ascent-Ansichten, strict bestanden.",
+    "m09l02": "src/m09l02/main.js · Gemeinsame Schnittebene für Radien und Höhe, maßstäbliche Draufsicht, Ähnlichkeit, Flächen- und Volumengesetz im Film geprüft. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
