@@ -1,0 +1,32 @@
+{
+  "name": "m09h01",
+  "title": {
+    "de": "Ein Vorzeichen geht verloren"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.6666666666666667,
+  "summary": {
+    "de": "Stimmt x² = 9 genau dann, wenn x = 3 gilt? Prüfe beide Richtungen mit einem Gegenbeispiel und rette die Aussage durch eine Bedingung."
+  },
+  "description": {
+    "de": "Beim Quadrieren können zwei verschiedene Zahlen denselben Wert bekommen. Entscheide, welche Folgerung umkehrbar ist und welche Aussage das Wurzelzeichen wirklich macht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
