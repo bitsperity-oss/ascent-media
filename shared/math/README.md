@@ -81,6 +81,27 @@ Für eine neue räumliche Szene zuerst Scharniere, Kantenpaare und die Längen d
 
 Eine Antwort kann aus einem Bauplan, einer Zeichnung und einer Rechnung bestehen. Ein Schritt mit `validate` prüft zusätzlich zur Rechnung die Konstruktion. Mit `afterAnswer` lässt sich danach die physische Konsequenz zeigen. Die Abnahmetour sollte auch eine richtige Rechnung mit einer falschen Zeichnung versuchen und die Rückmeldung prüfen.
 
+### Werkzeuge ab Klasse 9
+
+| Was soll sichtbar werden? | Einstieg | Gemeinsam verwendete Teile |
+|---|---|---|
+| Von einer Bewegung zum Beweis | [Seil](../../src/m09a01/main.js), [Fußpunkt](../../src/m09a04/main.js) | `rope` erhält die Länge des Seils. `pythagoras` setzt Projektionen und Höhe aus derselben rechtwinkligen Figur zusammen. Geometrie vor der Projektion prüfen. |
+| Messen und Runden | [Rampe](../../src/m09b06/main.js) | `trig` liefert die Seiten und den Winkel. `measured` wertet trigonometrische Ausdrücke im gewählten Winkelmaß aus. Den Toleranzbereich in der jeweiligen Einheit festlegen. |
+| Größenordnungen und Potenzen | [Ziffer](../../src/m09c02/main.js), [Exponent](../../src/m09c08/main.js) | `decades` hält Dezimalstellen exakt. `notation` setzt Brüche, Potenzen und Wurzeln verschachtelt mit gemeinsamer Mittelachse. |
+| Denselben Graphen wiedererkennen | [Drei Namen](../../src/m09d05/main.js) | `quadratic` erlaubt drei Ausgangsformen. `parabola` zeichnet einen exakten Bézierbogen. `asVertex` prüft, ob die verlangte Form tatsächlich vorliegt. |
+| Welche Lösungen sind möglich? | [Diskriminante](../../src/m09e04/main.js), [Wurzeln](../../src/m09e07/main.js) | `discriminant` entscheidet über die Anzahl exakt. `exactRoot` vergleicht auch unterschiedlich geschriebene Wurzelterme. |
+| Schranken oder Messungen am Kreis | [Vielecke](../../src/m09f03/main.js), [Ufer](../../src/m09f07/main.js) | `circle-bounds` vergleicht ein- und umbeschriebene Vielecke. `chord` bestimmt die beiden Blickrichtungen direkt aus den Kreispunkten. |
+| Drehkörper und Schnitte | [Drehbank](../../src/m09g01/main.js), [Kugel](../../src/m09g06/main.js), [Papier](../../src/m09g03/main.js) | `revolution` liefert Radius und Normalen. `turned` zeichnet mit Tiefenpuffer auch offene Ausschnitte. Bei Papiermodellen mit `seams`, `folding` und `wire` echte Kanten und Nachbarschaften abfragen. |
+| Eine unzulässige Umkehrung | [Rückweg](../../src/m09h05/main.js) | `equivalences` trennt Folgerung und Äquivalenz. Bei jeder Umformung die zulässigen Werte und die Richtung festlegen. |
+| Folge, Summe und Tabelle | [Saison](../../src/m09i03/main.js), [Summe](../../src/m09i05/main.js) | `series` unterscheidet den Startindex vom Zähler der Summanden. `ledger` verwendet dieselben Eingabefelder und Prüfungen wie das Übungsblatt. |
+| Reihenfolge oder Auswahl | [Vögel](../../src/m09j03/main.js), [Fernglas](../../src/m09j07/main.js) | `counting` zählt mit ganzen Zahlen. `arrange` vertauscht Objekte. `collection` hält die einzelnen Entscheidungen für eine nächste Aufgabe fest. |
+| Vom Versuch zum allgemeinen Argument | [Uferwechsel](../../src/m09k02/main.js), [Lagen](../../src/m09k04/main.js) | `observations` protokolliert unterschiedliche Messpunkte. `splitSight` trennt Innenlage, Außenlage und Randfall. Beim Beweis mehrere zulässige Reihenfolgen berücksichtigen. |
+| Höhen, Volumina und Zeiten verknüpfen | [Skala](../../src/m09l03/main.js), [Uhr](../../src/m09l05/main.js) | `basin` erweitert das Gefäß aus Klasse 7. `gauge` setzt zwei Marken, `levelCurve` verbindet sie mit `storage` aus Klasse 8. Das Diagramm wird in gleichmäßigen Höhen abgetastet, damit die steile Anfangsphase erhalten bleibt. |
+
+Ein [Kurztest](../../src/m09l06/main.js) führt nach der ersten Lösung mit `shortTest` zu einer unabhängigen Probe. Variiere neben den Zahlen auch die Blickrichtung oder die gesuchte Größe. Die zweite Probe beginnt ohne eingeblendete Hilfen der ersten. Bei der Abnahme beide Aufgaben richtig und mit einem typischen Irrtum durchspielen.
+
+Die [Zeitkurve](models/level-curve.js) zeigt den Übergang von der Rechnung zur Darstellung. Einen `Fraction`-Wert erst an der Grenze zur Zeichnung mit `.number()` umwandeln. Ein Bruch wie `27/2` ist als Zeichenkette ein mathematischer Ausdruck. Die reine JavaScript-Zahlenumwandlung kann ihn nicht lesen.
+
 ### Im Ascent-Fenster prüfen
 
 `npm run mathematics` startet lokal den nach Jahrgang und Thema geordneten Player. Ein einzelnes Werk prüft `node tools/math/look.js m07e03`. Mit `--cover` schreibt die Desktopansicht nach dem Laden der lokalen Schriften ein neues Vorschaubild. `node tools/math/playlist-tour.js 7E` prüft die Folge bis zum Ende, die Rückkehr, das Begleitblatt und das Verhalten beim Drucken. `node tools/math/year-tour.js 7` öffnet die zwölf Listen und jedes Werk im Jahreslauf, wechselt an allen Themengrenzen automatisch und prüft Jahresbeweis, Rückwege und gegebenenfalls den Anschluss an das nächste Jahr. Die Testdateien liegen unter `.look/`. Die deutsche Fassung bleibt auch bei englischer Hostsprache deutsch.
