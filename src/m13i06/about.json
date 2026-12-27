@@ -1,0 +1,32 @@
+{
+  "name": "m13i06",
+  "title": {
+    "de": "Ein verlorener Wert"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Linear Maps"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 2.6,
+  "summary": {
+    "de": "Finde zwei verschiedene Eingaben mit demselben Bild. Prüfe danach, ob auch eine Abbildung ohne Nullspalte Information verlieren kann."
+  },
+  "description": {
+    "de": "Eine Projektion löscht eine Koordinate. Du bestimmst das Bild der zweiten Basisrichtung, lieferst ein eigenes Gegenbeispiel zur Umkehrbarkeit und begründest den Kern. In der zweiten Probe verlieren zwei gleiche Spalten zusammen eine Richtung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
