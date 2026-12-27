@@ -487,7 +487,8 @@
     "m11g05": "src/m11g05/tour.js · Unabhängige Vorhersagen für drei Lagen, Kameraschwenk nach Abgabe, Gegenbeispiel zur Höhenregel. Acht Ascent-Ansichten, strict bestanden.",
     "m11g06": "src/m11g06/tour.js · Spiegelterm, Zeichnung in der Seitenansicht, Wasserkontakt, Zeitfenster und angehobene Spiegelebene bei 1,5 m. Acht Ascent-Ansichten, strict bestanden.",
     "m11g07": "src/m11g07/tour.js · Zwei Wege, ein Ort, verschiedene Zeiten und zweite unabhängige Probe mit Begegnung in der Luft. Acht Ascent-Ansichten, strict bestanden.",
-    "review-11G": "tools/math/playlist-tour.js 11G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spurpunkte und Schnitt, Wasserspiegel, Flugtempo und als Ausblick Abstände zu Punkt, Geraden und Ebene."
+    "review-11G": "tools/math/playlist-tour.js 11G · Desktop und Mobil, alle Werke in Folge, Rückkehr und Begleitblatt. Spurpunkte und Schnitt, Wasserspiegel, Flugtempo und als Ausblick Abstände zu Punkt, Geraden und Ebene.",
+    "m11h01": "src/m11h01/main.js · Vier Saatplätze, 16 Muster mit stabilen Positionen, sechs mittlere Fälle. Pfadgewichte, Ränder und unabhängige Momentenrechnung separat getestet. Acht Ascent-Ansichten, strict bestanden."
   },
   "resume": null
 }
