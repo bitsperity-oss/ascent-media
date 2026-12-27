@@ -44,7 +44,7 @@ sequence([{paper:"night",paint:light,lines:[
   [14,"Wie viele Zentimeter liegt die rechte Marke jetzt höher?","3 cm < 5 cm"],
   [18,"In der zweiten Minute wächst die linke Spur wieder doppelt so schnell."],
   [25,"Es fehlt noch ein Zentimeter. Wohin wandern die zwei Marken in der nächsten Minute?"],
-  [34,"Da. Die Linie ist durchgehend. Auch unten im Wasser.","3 min  ·  7 cm"],
+  [34,"Da. Die Linie ist durchgehend. Auch unten im Wasser.","Nach 3 min beide bei 7 cm"],
   [42,"Der linke Punkt steigt weiter. Aus dem Rückstand wird ein Vorsprung."],
   [50,"Halten wir die Zeit an. Gehen wir die letzte Minute noch einmal zurück."],
   [56,"Ein Zeitpunkt. Eine Höhe. Zwei Regeln.","2 · 3 + 1 = 3 + 4"]
