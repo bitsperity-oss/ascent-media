@@ -1,0 +1,32 @@
+{
+  "name": "m09l01",
+  "title": {
+    "de": "Ein Liter steigt verschieden hoch"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Flow and Accumulation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.1666666666666667,
+  "summary": {
+    "de": "Zwei Gläser, je acht Liter. In welchem erreicht der allererste Liter die alte Kerbe im Holz?"
+  },
+  "description": {
+    "de": "Eine stumme Beobachtung am Fenster im Tal. Beide Gefäße füllen sich gleich schnell mit Regenwasser. Lichtspuren und die wiederkehrende Messlatte machen sichtbar, was die innere Form verändert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
