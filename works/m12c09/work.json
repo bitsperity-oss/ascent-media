@@ -1,0 +1,32 @@
+{
+  "name": "m12c09",
+  "title": {
+    "de": "Wo sich immer drei treffen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Newton's Method"
+  ],
+  "tags": [
+    "msc2020-97n40"
+  ],
+  "minutes": 1.5333333333333334,
+  "summary": {
+    "de": "Drei Ziele, drei Farben, eine einzige Rechenregel. Was geschieht genau an der Grenze?"
+  },
+  "description": {
+    "de": "Das Newton-Verfahren springt von jedem Startpunkt zu einer Nullstelle. Färbt man die Startpunkte nach ihrem Ziel, entsteht eine Landkarte, auf der sich nie nur zwei Farben berühren. Eine Reise in eine Grenze ohne Ende."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

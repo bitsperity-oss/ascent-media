@@ -1,0 +1,33 @@
+{
+  "name": "m12h10",
+  "title": {
+    "de": "Dreh den Tisch"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Analytic Geometry",
+    "Planes in Space"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 1.5,
+  "summary": {
+    "de": "Der Tisch wackelt. Du brauchst keinen Bierdeckel, nur eine Vierteldrehung und einen Gedanken."
+  },
+  "description": {
+    "de": "Drei Beine stehen immer, das vierte schwebt. Dreht man einen quadratischen Tisch, wandert die Lücke unter dem Bein von plus nach minus. Dazwischen muss es eine Stellung geben, in der alle vier Füße stehen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

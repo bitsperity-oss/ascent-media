@@ -1,0 +1,32 @@
+{
+  "name": "m12j08",
+  "title": {
+    "de": "Der erfundene Zufall"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 1.4666666666666666,
+  "summary": {
+    "de": "Zwei Klassen notieren 200 Münzwürfe. Eine hat nie geworfen. Siehst du, welche?"
+  },
+  "description": {
+    "de": "Echter Zufall sieht oft verdächtig aus, erfundener zu ordentlich. Die längste Serie verrät, wer geschummelt hat, und tausend simulierte Klassen zeigen, wie sicher das Urteil ist."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
