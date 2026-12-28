@@ -33,4 +33,5 @@ export default {
   m06c07:"Für ein Fest fehlt Band. Einmal kennst du die beiden Stücke, ein anderes Mal nur die gewünschte Länge oder den Rest. Entscheide jeweils zuerst, was du auf dem Tisch sehen müsstest.",
   m06c08:"Der Rest eines Bandes soll für einen Tragegriff reichen. Du kennst die Länge vor dem ersten Schnitt und beide abgeschnittenen Stücke. Am Ende entscheiden wenige Zentimeter.",
   m06c09:"Die Schule möchte sechs Bohnen für Freitag zurücklegen. Schon am Mittwoch und Donnerstag wird gesät. Zwei fast gleiche Zettel liegen beim Saatgut. Ein einziges Wort entscheidet, ob am Freitag noch genug da ist.",
+  m06d01:"Einige Pflanzen brauchen beides, Schutz hinter dem Zaun und Schatten. Ziehe den goldenen Griff unten und den blauen rechts. Wie viele Plätze passen? Probiere dann, zuerst auf den Schatten zu achten.",
 };

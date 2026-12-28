@@ -1,0 +1,32 @@
+{
+  "name": "m06d01",
+  "title": {
+    "de": "Das schmale Beet im Beet"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.9166666666666667,
+  "summary": {
+    "de": "Verschiebe Zaun und Schattengrenze im Garten. Entdecke, welche Blumen zu beiden Bereichen gehören."
+  },
+  "description": {
+    "de": "Wähle die Breite des umzäunten Teils und die Tiefe des Schattens. Zähle erst vom Zaun und dann vom Schatten aus. Die hellen Ringe markieren dieselben Felder im ganzen Beet."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
