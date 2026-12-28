@@ -8,6 +8,18 @@ import { radical } from "../../shared/math/view/radical.js";
 import { dot,line } from "../../shared/math/view/draw.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 
+const wider=reveal({paper:"meadow",duration:3.4,alt:"Quadratwurzel aus x + 12 gleich x.",
+  explain:({done})=>done?"Bei −3 liegt die Wurzel über der x-Achse, die Gerade darunter. Nur bei 4 treffen sie sich.":"Die Wurzel verläuft nie unter der x-Achse. Wo kann die Gerade sie treffen?",
+  paint({ctx,p,m,model}){
+    if(!model.show){notation(ctx,p,[root("x + 12"),"=","x"],380,200,{size:79});return;}
+    const g=plane([-14,8],[-4,5],[84,50,590,290]);
+    coordinateWindow(ctx,p,g,{dx:2});
+    radical(ctx,p,g,-12,{progress:m.range(0,1.8)});
+    straight(ctx,g,[1,-1,0],p.mark,{dash:[10,5]});
+    if(!model.done)return;
+    line(ctx,[g.point(-3,3),g.point(-3,-3)],p.ink,2,[7,6]);
+    for(const [x,y] of [[-3,3],[-3,-3],[4,4]])dot(ctx,...g.point(x,y),10*m.range(1.4,2.6),y<0?p.paper:p.glow,p.ink,3);
+  }});
 shortTest({decoration:false,lead:"Löse √(x + 2) = x über den reellen Zahlen. Gib mehrere Zahlen mit Strichpunkt getrennt an.",
  steps:[{title:"Welche Zahl besteht die Probe?",question:"Gib erst die Lösungen der quadrierten Gleichung an. Berechne beim kleineren Kandidaten die linke Seite der ursprünglichen Gleichung und bestimme deren Lösungsmenge.",
    widget:reveal({paper:"tide",alt:"Quadratwurzel aus x + 2 gleich x.",explain:"Bei −1 ist die Wurzel 1. Die Gerade trifft den oberen Bogen nur in (2 | 2).",
@@ -26,7 +38,7 @@ shortTest({decoration:false,lead:"Löse √(x + 2) = x über den reellen Zahlen.
      choice("why","Was scheitert beim kleineren Kandidaten?",{dom:"Die Zahl unter der Wurzel ist negativ.",sign:"Die rechte Seite ist negativ, die Wurzel positiv.",sq:"Die quadrierte Gleichung ist falsch."},"sign",{wrong:"Unterscheide den Wert unter der Wurzel vom Wert auf der rechten Seite."})],
    hint:"Eine reelle Quadratwurzel hat immer einen nichtnegativen Wert. Prüfe bei jedem Kandidaten die ursprüngliche Gleichung.",
    solution:"x² − x − 2 = (x + 1)(x − 2) = 0. Bei −1 steht links √1 = 1 und rechts −1. Bei 2 gilt √4 = 2. Nur 2 löst die Aufgabe."}]},
- {title:"Eine neue Gleichung",question:"Löse √(x + 12) = x. Gib die untere Grenze der Definitionsmenge und den durch Quadrieren hinzugekommenen Wert an. Bestimme dann die Lösung und eine Bedingung, die den Rückweg sichert.",
+ {title:"Eine neue Gleichung",widget:wider,question:"Löse √(x + 12) = x. Gib die untere Grenze der Definitionsmenge und den durch Quadrieren hinzugekommenen Wert an. Bestimme dann die Lösung und eine Bedingung, die den Rückweg sichert.",
    fields:[number("bound","Kleinster zulässiger Eingangswert",-12,{wrong:"x + 12 muss mindestens null sein. Eine definierte Wurzel allein garantiert noch keine Lösung."}),
      number("fake","Scheinlösung",-3,{wrong:"Zerlege x² − x − 12 und setze beide Kandidaten in die Ausgangsgleichung ein."}),
      solutionSet("answer","Lösungsmenge",[4],{domain:"R",wrong:"Bei einer Lösung stimmen beide Seiten auch vor dem Quadrieren überein."}),

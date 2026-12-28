@@ -28,10 +28,10 @@ function factors({ctx,p,m}){
   const a=x+3,b=x-2;
   const relation=Number.isInteger(x)?"= ":"≈ ";
   const at=(u,n,form,seed,tint)=>{
-    const to=193-27*n;
+    const to=193-24*n;
     line(ctx,[[u,29],[u,359]],p.grid,3);
     slat(ctx,u,to,form,{w:188,h:64,seed,tint,pin:true,size:34});
-    label(ctx,relation+decimal(n,2),u,to+63,{color:p.ink,size:27});
+    label(ctx,relation+decimal(n,2),u,to+58,{color:p.ink,size:27});
   };
   line(ctx,[[28,193],[732,193]],p.ink,2.1,[7,9]);
   at(137,a,"x + 3",102,"#e1ffed");
