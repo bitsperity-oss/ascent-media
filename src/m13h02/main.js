@@ -189,7 +189,7 @@ sequence([
     [146,"Ersetze i² durch −1. So wird aus dem Produkt der beiden imaginären Anteile eine reelle Zahl."],
     [153,"Fasse die reellen Teile zusammen. Klammere in den beiden übrigen Termen i aus."]]},
   {paint:check,paper:"dusk",lines:[
-    [161,"Diese Paarregel definieren wir jetzt als Produkt. Zusammen mit der Addition erhalten wir die komplexen Zahlen ℂ."],
+    [161,"Diese Paarregel definiert das Produkt. Zusammen mit der Addition ergibt das die komplexen Zahlen ℂ."],
     [167,"Prüfe zuerst die alte Gerade. Bei zwei reellen Zahlen bleibt das Produkt reell, mit dem vertrauten Wert."],
     [174,"Jetzt das Paar (0, 1) mal sich selbst. Links entsteht 0 − 1, rechts 0. Die Regel leistet genau das Gewünschte.","i² = −1"]]},
   {paint:example,paper:"meadow",lines:[
