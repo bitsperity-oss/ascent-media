@@ -129,4 +129,5 @@ export default {
   m06l04:"Ein Messbecher steht im Schrank, am Zaun hängt nur ein leeres Gefäß. Baue daraus einen Regenmesser. Wie kannst du seine Skala selbst prüfen?",
   m06l05:"Ein Nachbar glaubt der Litermarke auf dem Glas nicht. Wie überzeugst du ihn einmal mit dem Stapel und einmal mit einer Rechnung auf Papier?",
   m06l06:"Im Regenheft fehlt der Mittwoch. Freitag lief das Glas über. Die Gärtnerei möchte trotzdem wissen, ob mehr als 21 mm gefallen sind. Was kannst du sicher sagen?",
+  m06l07:"Du übernimmst drei Abende lang die Pflege der jungen Bohnen. Montags sind noch vier Liter da. Kannst du alle fünf Reihen versorgen, wenn ein Teil des Regens unterwegs verloren geht?",
 };

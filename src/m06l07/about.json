@@ -1,0 +1,32 @@
+{
+  "name": "m06l07",
+  "title": {
+    "de": "Wasser für die jungen Pflanzen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Fünf Reihen Bohnen und eine Tonne. Wie viel Wasser bleibt nach drei Abenden?"
+  },
+  "description": {
+    "de": "Liter und Milliliter verbinden, den täglichen Bedarf aus den Reihen bestimmen und einen Verlust auf dem Weg zur Tonne berücksichtigen. Den Vorrat über drei Tage in einer Tabelle fortführen und über die gesamte Zeit prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
