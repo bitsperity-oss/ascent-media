@@ -68,6 +68,17 @@ Schreibt 1,76 € und 48 ct nebeneinander. Wie viel kosten beide Dinge zusammen?
 **Später, ohne Messlupe**
 „Auf einem Wegweiser steht 0,8 km, gerundet auf Zehntelkilometer. Könnte der Weg 749 m, 750 m oder 850 m lang sein?“ Bei kaufmännischer Rundung passt nur 750 m. Der Bereich beginnt genau dort und endet vor 850 m. Wenn das Kind beide Ränder einschließt, vergleicht **6E09 · Wie genau sind zwei Meter?** und prüft dann den Wegweiser erneut. Wer selbst einen Grenzfall erfinden möchte, kann mit den beiden Waagen in **6E11** weiterarbeiten.
 
+## Dieselbe Zahl, zwei Geschichten · 6F
+
+**Am See, etwa sechs Minuten**
+Haltet **6F01 · Der See bei null Grad** nach zwölf Sekunden an. Beide Anzeigen melden −3. „Was weißt du über das Wetter, wenn ich die linke Anzeige verdecke?“ Probiert mehrere Temperaturen für gestern aus. Mit 5 °C gestern bleibt es heute bei 2 °C über null, mit 1 °C gestern landet ihr bei −2 °C. Erst nach der eigenen Vermutung weiterschauen. In **6F04** übernimmt das Kind die fehlende Messung rückwärts.
+
+**Mit einem Lineal oder einem Papierstreifen**
+Zeichnet eine Skala von −6 bis +6, die nach oben größer wird. Legt einen Stift quer neben die −1 und haltet ihn fest. Schiebt das Papier zwei Striche nach oben. „Wo liest du den Stift jetzt ab? Was hat sich bewegt?“ Die Anzeige fällt auf −3. In **6F11** rückt genau so eine Pegellatte nach oben. Beobachtet, ob das Kind die Wasseroberfläche von der Nullmarke trennt.
+
+**Später, ohne Skala**
+„Der Fahrstuhl fährt ab Etage −2 erst vier Etagen nach oben und danach sechs nach unten. Wo hält er, wie weit ist er vom Start entfernt und wie viele Etagen ist er gefahren?“ Er hält auf −4, zwei Etagen unter seinem Start. Gefahren ist er zehn Etagen. Eine kleine Skizze mit zwei Pfeilen und einem dritten für die direkte Verbindung zeigt, was hinter den drei Antworten steckt.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
