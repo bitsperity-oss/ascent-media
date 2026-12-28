@@ -28,7 +28,8 @@ function mass({ctx,p,m}){
   group(ctx,{opacity:m.range(10,13)},()=>notation(ctx,p,["P(X = 4) =",frac(70,256),"≈ 27,34 %"],380,315,{size:37,ink:p.mark}));
 }
 function extend({ctx,p,index,beat}){
-  const step=band.steps[Math.min(4,index)];
+  // Briefly remove the fifth bar. The best group of four cannot reach 90 %.
+  const step=band.steps[index===5?3:Math.min(4,index)];
   band.paint(ctx,p,step,{pulse:1-beat.range(0,3)});
 }
 function rows({ctx,p,m}){
@@ -62,38 +63,38 @@ function other({ctx,p,m}){
 }
 sequence([
   {paint:forecast,paper:"night",lines:[
-    [0,"Im Gewächshaus liegt ein neuer Kasten mit acht Samen bereit. Wir nehmen an, dass jeder unabhängig mit Chance ein halb keimt. Wie viele werden es bis zum Stichtag sein?"],
-    [8,"Wir wollen uns vor dem Öffnen festlegen. Ein möglichst enger Bereich ganzer Trefferzahlen soll mit mindestens 90 Prozent Wahrscheinlichkeit die künftige Anzahl X enthalten."],
+    [0,"Acht Samen im Gewächshaus. Jeder keimt im Modell unabhängig mit Chance 1/2. Wie viele keimen bis zum Stichtag?"],
+    [8,"Lege vorab ein möglichst schmales Intervall ganzer Zahlen fest. Es soll X mit mindestens 90 % Wahrscheinlichkeit enthalten."],
     [16,"Ein solcher Bereich heißt Prognoseintervall. Die Chance p ist hier vorgegeben. Die Trefferzahl X kommt erst noch.","X ∼ B(8, 0,5)"]
   ]},
   {paint:mass,paper:"clay",lines:[
     [24,"Die mittlere und zugleich wahrscheinlichste Zahl ist hier vier. Für genau vier grüne Plätze unter acht gibt es 70 Möglichkeiten."],
-    [32,"Die acht Ja-oder-Nein-Entscheidungen ergeben insgesamt 256 gleich wahrscheinliche Muster. Das liegt an der Unabhängigkeit und an p gleich ein halb."],
-    [40,"Mit vier als einziger Vorhersage träfen wir in diesem Modell nur mit rund 27 Prozent Wahrscheinlichkeit. Also nehmen wir benachbarte Werte dazu."]
+    [32,"Acht Plätze mit je zwei Ausgängen ergeben 256 Muster. Bei unabhängigen Versuchen mit p = 1/2 sind sie gleich wahrscheinlich."],
+    [40,"Mit der Vier allein träfen wir nur in rund 27 % der Fälle. Nehmen wir benachbarte Werte dazu."]
   ]},
   {paint:extend,paper:"meadow",lines:[
-    [48,"Der Balken über vier ist am höchsten. Unten steht seine Wahrscheinlichkeit als Länge auf einer Skala von null bis eins. Der Strich markiert 90 Prozent."],
-    [56,"Von den beiden Nachbarn nehmen wir jeweils den wahrscheinlicheren. Bei Gleichstand wählen wir den kleineren Wert zuerst. Jetzt kommt die Drei dazu.","(70 + 56) / 256 = 126 / 256"],
+    [48,"Der höchste Balken steht über der Vier. Unten siehst du die Wahrscheinlichkeit als Länge. Ziel ist die Marke bei 90 %."],
+    [56,"Nimm den wahrscheinlicheren Nachbarn. Bei Gleichstand zuerst den kleineren. Also kommt die Drei dazu.","(70 + 56) / 256 = 126 / 256"],
     [64,"Rechts wartet noch die Fünf mit 56 Mustern. Die Zwei links hat nur 28. Mit der Fünf landen wir bei 182 von 256.","3 ≤ X ≤ 5"],
     [72,"Zwei und sechs sind gleich wahrscheinlich. Die Zwei bringt uns auf 210 von 256, also gut 82 Prozent. Noch zu wenig.","2 ≤ X ≤ 5"],
     [80,"Mit der Sechs sind es 238 von 256. Die Zielmarke ist überschritten. Wir halten an. Beide Grenzen des Intervalls gehören dazu.","2 ≤ X ≤ 6"],
-    [88,"Sogar die vier höchsten Balken zusammen reichen nicht aus. Deshalb kann in diesem Beispiel kein Bereich mit nur vier möglichen Trefferzahlen das Ziel erreichen."],
-    [96,"Schon 90 Prozent von 256 wären 230,4 Muster. Einen Teil eines Musters können wir durch die Auswahl ganzer Trefferzahlen nicht einschließen."]
+    [88,"Vier Balken erfassen höchstens 210 Muster. Die zwei Randbalken bei 2 und 6 sind gleich hoch. Einer davon zählt hier mit.","210 / 256 ≈ 82,03 %"],
+    [96,"Für 90 % brauchen wir mindestens 231 ganze Muster. Fünf Werte reichen dafür, vier können es nicht.","0,9 · 256 = 230,4 < 238"]
   ]},
   {paint:rows,paper:"linen",lines:[
     [104,"Noch eine Kontrolle von außen. Alle Trefferzahlen von zwei bis einschließlich sechs sind erfasst."],
     [112,"Außerhalb bleiben null und eins sowie sieben und acht. Die Randfälle null und acht haben jeweils genau ein Muster."],
-    [120,"Für einen einzigen Keimling gibt es acht mögliche Plätze. Dasselbe gilt für eine einzige Lücke bei sieben Keimlingen. Zusammen bleiben 18 Muster draußen."],
+    [120,"Ein Keimling hat acht mögliche Plätze, eine einzelne Lücke ebenso. Mit ganz leer und ganz voll bleiben 18 Muster draußen."],
     [128,"Das Gegenereignis liefert wieder 238 von 256, rund 92,97 Prozent. Mindestens 90 Prozent bedeutet hier etwas mehr als gefordert.","P(2 ≤ X ≤ 6) = 119/128"]
   ]},
   {paint:f=>forecast(f,true),paper:"night",lines:[
     [136,"Das Intervall ist festgelegt. Wir öffnen den ersten Kasten der Simulation und zählen die Keimlinge."],
-    [144,"Zwei Treffer. Der kleinste zulässige Wert liegt genau auf der Grenze. Die Prognose trifft. Auch ein Ergebnis außerhalb wäre im Modell möglich gewesen."]
+    [144,"Zwei Keimlinge. Die untere Grenze zählt mit. Die Prognose trifft. Auch ein Ergebnis außerhalb wäre möglich gewesen."]
   ]},
   {paint:repeat,paper:"night",lines:[
     [152,"Jetzt hundert unabhängige Kästen, jedes Mal mit derselben vorab gewählten Prognose. In jedem Feld steht die Zahl der Keimlinge."],
-    [160,"Ein Kreis bedeutet, dass die Zahl in unserem Intervall liegt. Ein Quadrat zeigt einen Kasten mit weniger als zwei oder mehr als sechs Keimlingen."],
-    [168,"Hier liegen 91 von 100 Kästen im Bereich. Die Modellwahrscheinlichkeit beträgt weiterhin rund 92,97 Prozent. Keine konkrete Serie muss diese Zahl genau treffen."],
+    [160,"Kreise zeigen Kästen im Bereich. Bei den Quadraten keimten weniger als zwei oder mehr als sechs Samen."],
+    [168,"91 von 100 Kästen liegen im Bereich. Die Modellchance bleibt bei rund 92,97 %. Eine einzelne Serie kann davon abweichen."],
     [176,"Auch eine Serie mit weniger als 90 Treffern unter hundert Kästen ist möglich. Die Mindestchance ist eine Aussage über das Verfahren unter den Modellannahmen."]
   ]},
   {paint:other,paper:"tide",lines:[
