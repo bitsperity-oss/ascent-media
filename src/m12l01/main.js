@@ -48,16 +48,16 @@ sequence([
     [13,"Hinter dem Wehr wird es kürzer und breiter. Immer noch derselbe Liter. Wir verfolgen ihn ohne Vermischung bis zum Messglas."]
   ]},
   {paint:glass,paper:"tide",lines:[
-    [20,"Das Rohr fasst vier Liter und ist schon voll. Ganz hinten am Eingang liegt unser Liter. Im Glas stehen zwei weitere."],
+    [20,"Das volle Rohr fasst 4 Liter. Am Eingang liegt unser Liter. Im Glas stehen schon 2 Liter."],
     [26,"Pro Minute schiebt ein Liter nach. Obwohl das Gold noch im Rohr steckt, steigt der Pegel sofort."],
     [35,"Vorn weichen erst drei Liter klares Wasser ins Glas aus. An der Skala sind es dann schon fünf."],
     [42,"Jetzt berührt das Gold den Auslass. Eine Minute lang tritt es unten ein und hebt das Wasser darüber an."],
-    [48,"Die beiden goldenen Mengen ergeben zusammen stets einen Liter. Am Ende steht die Skala auf sechs."]
+    [48,"Zusammen bleibt es ein goldener Liter. Am Ende zeigt das Glas 6 l."]
   ]},
   {paint:panels([2,1]),paper:"linen",lines:[
     [52,"Noch einmal dieselben vier Minuten. Die Wasserlinie aus Klasse 8 wird zur Kurve des Vorrats."],
     [58,"Dazu kommt die Steigung aus Klasse 11. Die untere Spur bleibt waagerecht. Jede Minute bringt genau gleich viel Wasser."],
-    [65,"Der Streifen wächst vier Minuten lang. Zu den zwei Litern vom Anfang kommen vier hinzu.","2 l + 4 l = 6 l"]
+    [65,"Der Streifen wächst vier Minuten. Zu den zwei Litern kommen vier hinzu.","2 l + 4 l = 6 l"]
   ]},
   {paint:panels([6,2,-.5]),paper:"linen",lines:[
     [70,"Jetzt startet die Uhr neu. Sechs Liter sind da. Der Zufluss beginnt bei zwei Litern pro Minute und lässt stetig nach."],
