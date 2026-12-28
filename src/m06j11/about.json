@@ -1,0 +1,33 @@
+{
+  "name": "m06j11",
+  "title": {
+    "de": "Das Fach im Regal"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.7333333333333334,
+  "summary": {
+    "de": "Bestimme das Fassungsvermögen eines offenen Behälters und die Höhe des Wassers bei 1,5 Litern."
+  },
+  "description": {
+    "de": "Zwei eigenständige Proben mit verschiedenen Bodenmaßen. Aus Innenlängen erst die Menge je Zentimeter Füllhöhe ableiten. Gesamte Füllung in Liter und Teilfüllung als Wasserstand in Zentimetern angeben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
