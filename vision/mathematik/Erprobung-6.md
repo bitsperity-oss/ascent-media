@@ -90,6 +90,20 @@ Haltet **6G03 · Lässt sich der fünfte Punkt wissen?** nach der Tabelle an. �
 **Später, ohne Bild**
 „Ein Rucksack wurde von 40 € auf 30 € verbilligt. Sind 25 % teurer danach wieder 40 €?“ Lasst euch zuerst zeigen, für welchen Preis die 100 % gelten. 25 % von 30 € sind 7,50 €. Der Preis läge bei 37,50 €. Für den ganzen Rückweg fehlen ab 30 € genau 10 €, ein Drittel des neuen Ausgangspreises. Den Wechsel des Bezugswertes zeigt **6G10** mit einer Pflanzkiste.
 
+## Eine Kerbe und zwei Faltungen · 6H
+
+**Mit Papier und Bleistift, etwa acht Minuten**
+Zeichnet auf ein Stück Papier ein Blatt mit einer Kerbe links oben. Die Spitze zeigt nach oben. Zieht rechts daneben eine senkrechte Linie. „Du klappst das Papier an der Linie um. Zeig vorher mit dem Finger, wo Spitze und Kerbe landen.“ Nach dem Falten könnt ihr die Punkte gegen das Licht durchpausen. Legt daneben ein zweites Blatt, das um eine halbe Runde gedreht wurde. Die Kerbe ist beide Male rechts. Wohin zeigt jeweils die Spitze? In **6H09 · Wenn aus rechts links wird** lässt sich das Falten anhalten und zurückspulen.
+
+**Eine Probe am Werkzeug**
+Nutzt **6H03 · Welcher Zahlenkranz stimmt?** einmal am Gerät. Gebt dem Kind dann ein echtes Geodreieck. „Zeichne einen Winkel von 65°. Wie hast du entschieden, bei welcher Null du beginnst?“ Wählt einen Punkt abseits des ersten Schenkels. Lasst durch ihn eine Parallele zeichnen und ein Lot auf die Gerade des Schenkels fällen. Beim Kreis mit 6 cm Durchmesser ist interessant, ob die Zirkelöffnung von selbst auf 3 cm gestellt wird. Wenn die Handhabung des Werkzeugs schwerfällt, lasst das Kind die Schritte erklären und führt sie selbst aus.
+
+**Später, ohne Gerät**
+„Spiegle P(−3 | 2) an der y-Achse. Wie weit liegt der neue Punkt vom alten entfernt? Was passiert, wenn der erste Punkt auf der Achse liegt?“ Erwartet werden (3 | 2), sechs Einheiten und ein Punkt, der am Platz bleibt. Eine zweite Wahl ist ein Dreieck mit A(−20 | 10), B(10 | 0), C(0 | 30). Lasst selbst eine geeignete Schrittweite wählen, etwa zehn pro Kästchen. Spiegelt das **Ausgangsdreieck** einmal an der x-Achse und gesondert am Ursprung. Eine gute Kontrolle ist B. Bei der ersten Spiegelung bleibt B an Ort und Stelle, bei der zweiten liegt das Bild bei (−10 | 0).
+
+**Für eine weitere Runde**
+„Kann ein Dreieck zwei gleich lange Seiten und einen stumpfen Winkel haben?“ Zwei gleich lange Stifte mit einer Öffnung über 90° und eine Verbindung der freien Enden genügen. Beim Rechteck und Quadrat könnt ihr außerdem die halbe Drehung um den Schnitt der Diagonalen testen. Bei beiden gelingt sie. Die Faltung an einer Diagonalen gelingt beim Quadrat, beim länglichen Rechteck verfehlen die Ecken einander. Das zeigt **6H10**.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |

@@ -61,10 +61,9 @@ export function foldedSheets(){
       polygon(ctx,pts,"#b5d5ba",ink,4);
       line(ctx,[A,C],blue,4.5);line(ctx,[B,D],red,4.5);
       for(const [i,v] of pts.entries()){
-        point(ctx,v,i);segmentMarks(ctx,Z,v,i%2?red:blue,1+i%2,10);
+        segmentMarks(ctx,Z,v,i%2?red:blue,1+i%2,10);
       }
       wedge(ctx,p,C,Z,B,{r:39,ink,weight:3.4});
-      label(ctx,"Z",380,249,{size:30,color:ink,halo:cream});
       group(ctx,{opacity:1-m.range(0,.5)*Number(model.show)},()=>{
         label(ctx,"AC ≈ 8,5 cm",194,72,{color:blue,size:30});
         label(ctx,"BD = 5 cm",557,72,{color:red,size:30});
@@ -76,6 +75,10 @@ export function foldedSheets(){
         dot(ctx,...transform(A),12,gold,red,4);
         if(k===1)label(ctx,"A auf C    ·    B auf D",380,337,{color:ink,size:32});
       }
+      // Keep the fixed diagram legible while the translucent copy passes.
+      for(const [i,v] of pts.entries())point(ctx,v,i);
+      if(k===1)dot(ctx,...C,13,null,red,4);
+      label(ctx,"Z",380,249,{size:30,color:ink,halo:cream});
       dot(ctx,...Z,8,gold,ink,3.2);
     }};
   return {diagonal,stone};

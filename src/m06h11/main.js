@@ -9,7 +9,7 @@ import { reflect,rotate } from "../../shared/math/models/geometry.js";
 import { plane } from "../../shared/math/models/plane.js";
 import { dot,group,line,label } from "../../shared/math/view/draw.js";
 
-const leaf=notchedLeaf(),grid=plane([-6,6],[-5,5],[206,52,348,290],true);
+const leaf=notchedLeaf(),grid=plane([-6,6],[-5,7],[224,43,312,312],true);
 const Z=grid.point(0,0);
 const format=([x,y])=>"("+x+" | "+y+")";
 function motion(name,a,x){
