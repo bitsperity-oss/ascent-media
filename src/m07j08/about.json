@@ -1,0 +1,33 @@
+{
+  "name": "m07j08",
+  "title": {
+    "de": "Im Mittel einen Meter tief"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics",
+    "Measures of Center"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 1.9166666666666667,
+  "summary": {
+    "de": "Ein See ist im Mittel einen Meter tief. Kann man da einfach durchlaufen?"
+  },
+  "description": {
+    "de": "Auf dem Schild am See steht nur eine Zahl. Der Film misst an zehn Stellen nach und zeigt, wie aus flachem Ufer und einem tiefen Loch ein harmloser Mittelwert wird. Danach weißt du, was Mittel und Median verraten und was sie verschweigen. Der See ist erfunden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "m07c08",
+  "title": {
+    "de": "Der Berg unter dem Meer"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.2333333333333334,
+  "summary": {
+    "de": "Ein Berg ragt 4200 Meter aus dem Meer. Wie kann er größer sein als der Mount Everest?"
+  },
+  "description": {
+    "de": "Der Mauna Kea auf Hawaii beginnt tief unter Wasser. Der Film taucht an ihm hinab bis zum Meeresgrund und misst dann vom Fuß bis zum Gipfel. Danach weißt du, wozu negative Zahlen gut sind und warum minus minus sechstausend mehr ergibt. Höhen sind gerundet und maßstäblich gezeichnet, die Breite der Berge ist gestaucht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
