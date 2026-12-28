@@ -3,6 +3,7 @@ import { track,linear } from "../../shared/math/core/motion.js";
 import { hornStage } from "../../shared/math/scenes/horn.js";
 import { tailWindow,restBar } from "../../shared/math/view/tail-window.js";
 import { decimal } from "../../shared/math/view/plot.js";
+import { fixedBar } from "../../shared/math/view/fixed-bar.js";
 import { line,box,label,group } from "../../shared/math/view/draw.js";
 import { frac,pow,sub,notation } from "../../shared/math/view/notation.js";
 import { integralLine,integral,evaluateAt } from "../../shared/math/view/integral.js";
@@ -50,8 +51,8 @@ function blocks({ctx,p,m}){
     const u=m.stagger(i,4,0,2.1);
     line(ctx,[[x,192],[x+115,192]],p.ink,1.8);
     line(ctx,[[x,341],[x+115,341]],p.ink,1.8);
-    box(ctx,x,192-139*A*u,115,139*A*u,p.mark+"94");
-    box(ctx,x,341-139*B*u,115,139*B*u,p.other+"bf");
+    fixedBar(ctx,x,x+115,192,192-139*A,p.mark,{phase:u,fill:p.mark+"94",outline:0,cap:1.8});
+    fixedBar(ctx,x,x+115,341,341-139*B,p.other,{phase:u,fill:p.other+"bf",outline:0,cap:1.8});
     label(ctx,a+" → "+b,x+57,372,{size:21,color:p.ink});
     group(ctx,{opacity:u},()=>{
       label(ctx,"ln 2",x+57,74,{color:p.mark,size:24});
@@ -78,11 +79,11 @@ function back({ctx,p,m}){
 sequence([
   {paint:cut,paper:"night",lines:[
     [0,"Wo schneiden wir einen Trichter ab, der kein Ende hat? Zunächst an einer Stelle, die wir erreichen können. Sie heißt R."],
-    [8,"Bis zum Schnitt messen wir ganz gewöhnlich. Dahinter lassen wir alles liegen. Für jedes größere R beginnt die Rechnung wieder an derselben Stelle eins."],
+    [8,"Wir messen von 1 bis zum Schnitt. Alles dahinter lassen wir weg. Auch für ein größeres R beginnen wir wieder bei 1."],
     [16,"Wir betrachten zwei Größen. Unter dem Profil liegt eine ebene Fläche. Der rotierte Körper besteht aus Querschnitten mit der Fläche π mal dem Quadrat des Radius."]
   ]},
   {paint:define,paper:"linen",lines:[
-    [25,"Sei f auf jedem endlichen Abschnitt ab eins stetig. Ein endliches Integral von eins bis R liefert eine Zahl. Als Funktion der Grenze nennen wir sie F."],
+    [25,"Sei f auf jedem [1, R] stetig. Nenne den Wert des Integrals von 1 bis R kurz F(R). Er hängt von der Grenze R ab."],
     [32,"Nun lassen wir R ohne obere Schranke wachsen. Genau diesen Grenzübergang bezeichnet das Integral mit dem Unendlichzeichen."],
     [41,"Wir nennen das uneigentliche Integral konvergent, wenn der Grenzwert existiert und endlich ist. Unendlich ist hier keine einzusetzende Zahl."]
   ]},
@@ -108,7 +109,7 @@ sequence([
     [157,"Beim Einsetzen der unteren Grenze wird minus eins abgezogen. Es bleibt eins minus eins durch R. Dieser Wert ist immer kleiner als eins."]
   ]},
   {paint:blocks,paper:"night",lines:[
-    [167,"Vergleiche die Beiträge der Abschnitte von a bis 2a. Hier steht jede Säule für einen vollständigen Flächenzuwachs. Die Höhen benutzen denselben Maßstab."],
+    [167,"Vergleiche die Abschnitte von a bis 2a. Jede Säule zeigt den ganzen Flächenzuwachs. Der Maßstab ist für alle gleich."],
     [175,"Oben liefert die Differenz ln(2a) minus ln a immer ln 2. Die Beiträge bleiben gleich groß."],
     [183,"Unten liefert die Differenz 1/a minus 1/(2a) nur noch 1/(2a). Die Beiträge halbieren sich. Du erkennst die geometrische Reihe wieder."]
   ]},
