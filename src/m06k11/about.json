@@ -1,0 +1,32 @@
+{
+  "name": "m06k11",
+  "title": {
+    "de": "Was können wir der Gärtnerei sagen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Insgesamt liegt Sorte A vorn, an beiden Standorten Sorte B. Erkläre der Gärtnerei, wie das sein kann."
+  },
+  "description": {
+    "de": "Zwei Sorten an zwei Standorten vergleichen. Ein umgekehrtes Ergebnis beim Zusammenfassen durch die Verteilung der Samen erklären. Eine Modellrechnung mit gleicher Verteilung prüfen und einen neuen Versuch mit zufällig vergebenen Plätzen entwerfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
