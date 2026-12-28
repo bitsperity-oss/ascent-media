@@ -1,0 +1,33 @@
+{
+  "name": "m06l03",
+  "title": {
+    "de": "Hundert Plättchen werden ein Liter"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.45,
+  "summary": {
+    "de": "Kann aus einem Millimeter Regen ein Literwürfel werden? Behalte das goldene Eckstück im Auge."
+  },
+  "description": {
+    "de": "Ein Quadratmeter Regen von einem Millimeter Höhe wird in Gedanken zerlegt. Verfolge ein einziges Plättchen über zwei Stapelvorgänge und begründe an den Kanten des Würfels, warum das Wasser genau einen Liter füllt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
