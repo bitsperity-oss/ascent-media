@@ -22,7 +22,7 @@ export function datumPair(ctx,p,readings,{lo=180,hi=230,common=false,compare=fal
     staff(ctx,{x:x+41,y:y(base),height:y(base)-y(hi),w:78,ticks,size:21});
     line(ctx,[[x-112,level],[x+29,level]],ink,3.8);
     line(ctx,[[x+80,level],[x+112,level]],ink,3.8);
-    label(ctx,name+"  ·  "+decimal(base/100)+" m",x,375,{size:25,color:p.ink});
+    label(ctx,name+"  ·  "+decimal(base/100)+" m",x-64,375,{size:25,color:p.ink});
   }
   if(common)group(ctx,{opacity:Number(common)},()=>{
     for(let i=lo;i<=hi;i+=10){

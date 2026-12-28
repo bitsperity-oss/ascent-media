@@ -4,7 +4,7 @@ import { proof } from "../../shared/math/tasks/proof.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { complexPlane } from "../../shared/math/view/complex-plane.js";
 import { numberLine } from "../../shared/math/view/plot.js";
-import { label,dot,line,group } from "../../shared/math/view/draw.js";
+import { label,dot,line,group,box } from "../../shared/math/view/draw.js";
 
 function shift({ctx,p,m,model}){
   const k=model.show?m.range(.1,2.4):0;
@@ -33,6 +33,27 @@ function dictionary({ctx,p,m,model}){
   const end=[-Math.sin(t*Math.PI/2),Math.cos(t*Math.PI/2)];
   plane.vector(ctx,p,end);
   group(ctx,{opacity:t},()=>plane.mark(ctx,p,end,{ring:true}));
+}
+function reach({ctx,p,m,model}){
+  const t=model.show?m.range(.1,2.6):0,k=model.done?m.range(2.2,3.6):0;
+  const at=n=>380+n*66;
+  group(ctx,{opacity:k},()=>{
+    box(ctx,at(0),226,at(5)-at(0),30,p.other+"26",3);
+    label(ctx,"alle Quadrate",at(2.5),318,{size:25,color:p.other,weight:600});
+  });
+  const x=numberLine(ctx,-5,5,at(-5),241,at(5)-at(-5),p,{size:23});
+  label(ctx,"u² = −4",x(-4),150,{size:33,color:p.mark,face:"Fraunces"});
+  line(ctx,[[x(-4),173],[x(-4),226]],p.mark,2.1,[6,6]);
+  dot(ctx,x(-4),241,10,p.mark,p.paper,2.5);
+  for(let i=0;i<4;i++){
+    const s=Math.min(1,Math.max(0,t*4-i));
+    if(!s)continue;
+    const n=Math.ceil(24*s);
+    line(ctx,Array.from({length:n+1},(_,j)=>[x(i+s*j/n),241-48*Math.sin(Math.PI*s*j/n)]),p.other,3.2);
+    group(ctx,{opacity:s},()=>label(ctx,"+1",x(i+.5),172,{size:23,color:p.other,weight:600}));
+  }
+  dot(ctx,x(4*t),241,10,p.other,p.paper,2.5);
+  label(ctx,"0 < 1",x(2),92,{size:33,color:p.ink,face:"Fraunces"});
 }
 exercise({decoration:false,lead:"Eine Körperordnung muss verschiedene Zahlen eindeutig vergleichen. Addiert man auf beiden Seiten dasselbe, bleibt < erhalten. Auch das Produkt zweier positiver Zahlen muss positiv sein.",
   steps:[
@@ -70,6 +91,8 @@ exercise({decoration:false,lead:"Eine Körperordnung muss verschiedene Zahlen ei
       solution:"Angenommen, ℂ wäre ein geordneter Körper. Für jedes z ≠ 0 ist entweder z positiv oder −z positiv. Beide haben dasselbe Quadrat. Das Produktgesetz liefert also z² > 0. Daher 1 = 1² > 0 und nach Addition von −1 folgt −1 < 0. Doch i ≠ 0 erzwingt i² > 0, im Widerspruch zu i² = −1.",
       criteria:["Ich nehme eine beliebige verträgliche Totalordnung an.","Ich begründe den Vorzeichenwechsel durch Addition und behandle beide Fälle für jedes z ≠ 0.","Ich leite 1 > 0 und −1 < 0 her und wende die Quadratregel auch auf i an.","Mein Widerspruch betrifft die Körperordnung. Andere Sortierungen bleiben möglich."]}),
     {tag:"Grenze",title:"Wie weit reicht das Argument?",question:"Ein anderer Körper enthält ein Element u mit u² = −4. Könnte er eine Körperordnung besitzen? Entscheide mithilfe des Beweises.",
+      widget:reveal({paper:"meadow",paint:reach,duration:4,alt:"Eine Zahlengerade von −5 bis 5. Die Zahl −4 ist als Quadrat von u markiert. Rechts steht, dass 1 größer als 0 ist.",
+        explain:({done})=>done?"Vier Einsen führen von 0 nach rechts zu 4. Alle Quadrate liegen bei 0 oder rechts davon. −4 liegt links.":"Vier Schritte der Länge 1 führen von 0 nach rechts zu 4."}),
       fields:[choice("extra","Schluss",{maybe:"Ja, denn der Beweis benutzte nur die Zahl i.",no:"Nein. Die 1 müsste positiv sein, also auch 4. Dann wäre −4 negativ und zugleich ein Quadrat.",plane:"Nein, weil jeder Körper aus Zahlenpaaren besteht."},"no",
         {wrong:"Welche Teile des Beweises gelten in jedem geordneten Körper? Schreibe 4 als Summe von Einsen."})],
       hint:"In einem geordneten Körper ist 1 positiv. Wiederholte Addition zeigt dasselbe für 4.",

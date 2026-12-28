@@ -102,11 +102,14 @@ function loss({ctx,p,m}){
   const g=columnSheet({center:[214,217],unit:41,rx:4,ry:3.64});
   g.axes(ctx,p);
   const k=m.range(1,9),basis=collapse.frame(k);
-  basisNet(ctx,p,g,basis,{names:k===1?[]:["a","b"]});
-  if(k===1){
-    const end=g.at(basis.first);
-    haloLabel(ctx,p,"a = b",end[0]+37,end[1]-24,{color:p.mark});
-  }
+  basisNet(ctx,p,g,basis,{names:[]});
+  // The tips follow x = 1 and y = 1. Keep the two letters on the
+  // outside of those lines until the columns are exactly equal.
+  const [x,y]=g.at(basis.first),[u,v]=g.at(basis.second);
+  if(k<1){
+    haloLabel(ctx,p,"a",x+25,y,{size:25,color:p.mark});
+    haloLabel(ctx,p,"b",u,v-25,{size:25,color:p.other});
+  }else haloLabel(ctx,p,"a = b",x+37,y-24,{color:p.mark});
   arrayMath(ctx,p,["A =",arrayOf(collapse.A)],584,78,{size:37});
   group(ctx,{opacity:m.range(8,10)},()=>arrayMath(ctx,p,[col(["x","y"]),"↦",col(["x+y","x+y"])],584,204,{size:32,width:295}));
   group(ctx,{opacity:m.range(14,16)},()=>notation(ctx,p,["T(",e1,") = T(",e2,")"],584,322,{size:30,width:303,ink:p.mark}));
