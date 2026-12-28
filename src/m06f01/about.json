@@ -1,0 +1,32 @@
+{
+  "name": "m06f01",
+  "title": {
+    "de": "Der See bei null Grad"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.2,
+  "summary": {
+    "de": "Zweimal minus drei am selben Morgen. Eine Zahl beschreibt die Lufttemperatur, die andere den Unterschied zu gestern."
+  },
+  "description": {
+    "de": "Am See öffnet die Wetterstation ihre Anzeigen. Auf der Skala wird aus einem Messwert ein Punkt und aus der Änderung ein Pfeil. In einer zweiten Wetterlage landet derselbe Pfeil an einer anderen Stelle."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
