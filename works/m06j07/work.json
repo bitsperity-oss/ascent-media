@@ -1,0 +1,33 @@
+{
+  "name": "m06j07",
+  "title": {
+    "de": "Wie viel Papier für die Schachtel?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.0833333333333335,
+  "summary": {
+    "de": "Falte die Schachtel im Kopf auseinander und zähle ihre Flächen paarweise. Wie viel Papier spart ein fehlender Deckel?"
+  },
+  "description": {
+    "de": "Alle sechs Rechtecke eines Quaders im Netz über ihre Maße identifizieren. Die Oberfläche als Summe der Flächen verstehen und die offene Schachtel korrekt berechnen. Laschen von den geometrischen Außenflächen unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
