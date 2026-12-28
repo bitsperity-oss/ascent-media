@@ -104,6 +104,25 @@ Nutzt **6H03 · Welcher Zahlenkranz stimmt?** einmal am Gerät. Gebt dem Kind da
 **Für eine weitere Runde**
 „Kann ein Dreieck zwei gleich lange Seiten und einen stumpfen Winkel haben?“ Zwei gleich lange Stifte mit einer Öffnung über 90° und eine Verbindung der freien Enden genügen. Beim Rechteck und Quadrat könnt ihr außerdem die halbe Drehung um den Schnitt der Diagonalen testen. Bei beiden gelingt sie. Die Faltung an einer Diagonalen gelingt beim Quadrat, beim länglichen Rechteck verfehlen die Ecken einander. Das zeigt **6H10**.
 
+## Eine Schnur und ein Deckel · 6I
+
+**Vor dem Bildschirm, etwa fünf Minuten**
+Nehmt eine Schnur, einen runden Deckel und ein Blatt Papier. „Einmal um den Deckel herum oder dreimal quer durch die Mitte – wofür brauchst du mehr Schnur?“ Lasst erst schätzen, dann beide Längen markieren. Mit einem Punkt am Rand kann man den Deckel ohne Rutschen einmal am Lineal entlangrollen. In **6I07 · Ein Rad rollt genau einmal** ist dasselbe gut in Zeitlupe zu sehen. Wenn der Quotient zu Hause 3,1 oder 3,2 beträgt, fragt nach der Genauigkeit beider Messungen.
+
+**Eine zweite Sitzung mit Papier**
+Umfahrt den Deckel auf Papier. Faltet den ausgeschnittenen Papierkreis dreimal durch die Mitte zur Hälfte. Jetzt entstehen beim Aufklappen acht Keile. Schneidet sie auseinander und legt sie wie in **6I08** abwechselnd hin. „Wo ist der frühere Rand? Wo findest du den Radius? Ist das schon ein Rechteck?“ Die acht Bögen liegen zur Hälfte oben und unten. Die schrägen Außenkanten sind Radien. Beim feineren Teilen werden die Bögen flacher und die Seiten richten sich auf. Die Fläche bleibt während des Umlegens gleich.
+
+**Später, ohne Gerät**
+„Ein Dreieck und ein Parallelogramm haben die gleiche Grundseite und liegen zwischen denselben parallelen Geraden. Das Dreieck bedeckt 17 cm². Was kannst du über das Parallelogramm sagen?“ Mit einer um eine halbe Runde gedrehten Kopie kann man die 34 cm² erklären. Ob die schrägen Seiten lang oder kurz sind, bleibt offen. Der Umfang ist nicht bestimmt.
+
+**Eine Frage zum Garten**
+Schneidet an einem Rechteck aus Karopapier mittig eine 2 mal 2 Kästchen große Nische aus, die an der langen oberen Seite beginnt. „Hat der Rand jetzt auch vier verloren?“ Mit dem Finger einmal ganz außen entlangfahren. Das quer verlaufende Stück hat sich verschoben. Hinzu kommen zwei Strecken zu je zwei Kästchenlängen, die Fläche sinkt um vier Kästchen. Wer an der Nische Luftlinie geht, kann in **6I09** die Spur noch einmal mitfahren.
+
+**Drei weiterführende Aufgaben im Heft**
+- Messt an drei verschieden großen Deckeln Umfang und Durchmesser und vergleicht die Quotienten. Für einen Zaun kommt an das kurze Ende eines 6 m mal 4 m großen Rechtecks ein Halbkreis. Außen bleiben 16 m gerade Strecken und 2π m Bogen, zusammen rund 22,28 m. In **6I10** ist die lange Seite um einen Meter kürzer. Warum spart das zwei Meter Zaun?
+- Entwerft auf Karopapier sechs getrennte Beete. Jede Seitenlänge eines Kästchens steht für 1 m. Ein möglicher Kontrollplan enthält ein Quadrat mit Seite 2, ein Rechteck 3 mal 2, ein Parallelogramm mit Grundseite 3 und Höhe 2, ein Trapez mit parallelen Seiten 4 und 2 und Höhe 2, ein Dreieck mit Grundseite 3 und Höhe 2 und einen Kreis mit Radius 1. Zusammen sind das 4 + 6 + 6 + 6 + 3 + π = 25 + π Quadratmeter. Lasst zu jeder Regel das passende Umlegen erzählen.
+- Zeichnet A(0 | 0), B(4 | 0) und C(−2 | 3) auf ein Kästchenraster. Zeichnet die drei Höhen ein. Wer nur das Innere betrachtet, kann die Seiten über die Ecken hinaus verlängern. Das Lot von C landet bei (−2 | 0). Die Höhe ist drei Kästchen lang, genau wie der Abstand der Parallelen durch C und durch A und B. Auch das Lot von B fällt außerhalb der Strecke AC. Vergleicht mit **6I05**.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
