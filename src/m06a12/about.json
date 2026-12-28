@@ -1,0 +1,32 @@
+{
+  "name": "m06a12",
+  "title": {
+    "de": "Nur eine Reihe möglich?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Prime Factorization"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Welche Zahlen lassen sich nur als eine einzige Reihe auslegen?"
+  },
+  "description": {
+    "de": "Zwölf und dreizehn Bohnen führen zu den Teilerpaaren und zur Definition einer Primzahl. Ein verzweigter Weg führt bis zu den Primfaktoren von 60. Zum Schluss widerlegst du eine falsche Regel mit einem eigenen Rechteck."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
