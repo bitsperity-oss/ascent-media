@@ -1,0 +1,32 @@
+{
+  "name": "m06b03",
+  "title": {
+    "de": "Drei Laibe für vier Kinder"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.75,
+  "summary": {
+    "de": "Vier Kinder teilen drei Brote. Wem gehört jede Scheibe?"
+  },
+  "description": {
+    "de": "Die senkrechte Richtung zeigt den Anteil eines Kindes, die waagerechte bringt jedes einzelne Brot zurück. So verbindet die Aufteilung drei geteilt durch vier mit dem Bruch drei Viertel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
