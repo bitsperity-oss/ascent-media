@@ -1,0 +1,32 @@
+{
+  "name": "m06l06",
+  "title": {
+    "de": "Was eine leere Zeile bedeutet"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Ein leeres Feld, ein trockener Tag und ein übergelaufener Regenmesser. Was lässt sich trotzdem über die Woche sagen?"
+  },
+  "description": {
+    "de": "Nullwerte von fehlenden und nur nach unten beschränkten Messungen unterscheiden. Die gesicherte Schwelle einer Wochensumme begründen und mit zwei möglichen Wochen zeigen, warum ihre genaue Summe offenbleibt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
