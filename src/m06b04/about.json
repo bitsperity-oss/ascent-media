@@ -1,0 +1,32 @@
+{
+  "name": "m06b04",
+  "title": {
+    "de": "Der Weg über die Eins"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Drei Pfähle an einem Teich. Setze einen Ring auf sieben Viertel und finde denselben Ort als gemischte Zahl."
+  },
+  "description": {
+    "de": "Teile das Seil gedanklich ein, setze die Marke über die Eins hinaus und bewege sie eine halbe Einheit zurück. Entscheidend ist, die Zwischenräume zu zählen. Das Seil lässt sich mit dem Finger, dem Schieber und den Pfeiltasten bedienen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
