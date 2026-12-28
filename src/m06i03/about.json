@@ -1,0 +1,32 @@
+{
+  "name": "m06i03",
+  "title": {
+    "de": "Hundert kleine Quadrate"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.966666666666667,
+  "summary": {
+    "de": "Belege einen Quadratmeter mit kleinen Platten und übertrage das Muster bis zur Fläche eines ganzen Waldstücks."
+  },
+  "description": {
+    "de": "In zwei Richtungen dieselbe Unterteilung vornehmen. Bei Quadratmillimeter, Quadratzentimeter, Quadratdezimeter, Quadratmeter, Ar, Hektar und Quadratkilometer die Faktoren aus dem Zehnerraster begründen. Auch in die größere Einheit zurückrechnen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
