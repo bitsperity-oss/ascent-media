@@ -1,0 +1,32 @@
+{
+  "name": "m06k04",
+  "title": {
+    "de": "Mehr Keime und doch seltener"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "In Beet B keimen mehr Samen. In Beet A ist der Keimanteil größer. Finde die zwei Fragen dazu."
+  },
+  "description": {
+    "de": "Acht von zehn und zwölf von zwanzig Samen vergleichen. Von einzelnen Pflanzen zu den absoluten Häufigkeiten, über gleich lange Streifen zu relativen Häufigkeiten und Prozenten gelangen. Die Grenzen des Versuchs benennen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
