@@ -36,6 +36,12 @@ const proofStep=proof({tag:"Beweis",title:"Für beliebige n und k",question:"Lei
   hint:"Trenne das Zählen der Wege von ihrem Gewicht. Die Permutationen innerhalb der k Treffer und innerhalb der n − k Nieten verändern das Muster nicht.",
   solution:"Jede k-elementige Teilmenge der Plätze beschreibt genau eine passende Folge. Aus n! Anordnungen erhält man durch Division durch k! und (n − k)! genau C(n,k) Folgen. Jede wiegt wegen der unabhängigen Versuche k Faktoren p und n − k Faktoren 1 − p. Verschiedene Folgen sind unvereinbar. Die Summe ihrer gleichen Wahrscheinlichkeiten ist C(n,k) · pᵏ · (1 − p)ⁿ⁻ᵏ. Eine leere Faktorengruppe trägt das leere Produkt 1 bei.",
   criteria:["Ich ordne jeder Auswahl genau eine Folge zu.","Ich begründe die Anzahl C(n,k) ohne Doppelzählung.","Ich nutze Unabhängigkeit und konstantes p für das Weggewicht.","Ich begründe die Summe durch disjunkte Fälle und erhalte die Formel."]});
+function empty({ctx,p,model}){
+  tray(ctx,380,122,470,[0,0,0,0]);
+  for(let i=0;i<4;i++)label(ctx,model.done?"2/3":"1 − p",380+(i-1.5)*110.2,238,{size:31,color:p.ink});
+  if(model.done)notation(ctx,p,[pow(parens("2/3"),4),"= 16/81"],380,330,{size:44,ink:p.mark});
+  else label(ctx,"Wie oft gibt es dieses Muster?",380,326,{size:29,color:p.mark});
+}
 exercise({decoration:false,
   lead:"Vier Samen keimen unabhängig mit derselben Wahrscheinlichkeit p. X zählt die Keimlinge. Kannst du die Formel für genau k Treffer bei n Versuchen aus dem Beet heraus begründen?",
   steps:[{tag:"Auswahl",title:"Genau zwei grüne Plätze",question:"Markiere alle passenden Beete. Ein grüner Platz steht für eine Eins, ein ungekeimtes Korn für eine Null. Weshalb zählt die Wahl der Plätze 1 und 3 nur einmal?",
@@ -63,7 +69,7 @@ exercise({decoration:false,
         label(ctx,"P(X = k)",380,53,{color:p.ink,size:36,face:"Fraunces"});
         binomialMass(ctx,p,{y:191,size:48});
       }}),
-    {tag:"Rand",title:"Ein Beet ohne Treffer",question:"Nutze die Herleitung bei k = 0. Wie viele Muster gibt es dann bei n Versuchen? Berechne die Wahrscheinlichkeit für keinen Treffer bei vier unabhängigen Versuchen mit p = 1/3.",
+    {tag:"Rand",title:"Ein Beet ohne Treffer",paper:"meadow",paint:empty,alt:"Vier Plätze, auf denen kein Samen gekeimt ist.",question:"Nutze die Herleitung bei k = 0. Wie viele Muster gibt es dann bei n Versuchen? Berechne die Wahrscheinlichkeit für keinen Treffer bei vier unabhängigen Versuchen mit p = 1/3.",
       fields:[number("patterns","Muster bei k = 0",1,{wrong:"Auch die leere Auswahl ist eine Möglichkeit. Schreibe die Folge aus lauter Nullen hin."}),
         number("none","P(X = 0)",String(successGroup(4,new Q(1,3),0).mass),{wrong:"Viermal hintereinander muss eine Niete auftreten. Jede hat Wahrscheinlichkeit 2/3."})],
       hint:"C(n,0) zählt die Möglichkeit, keinen Platz zu wählen. Es bleibt nur das Produkt der n Nietenchancen.",

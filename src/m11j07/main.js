@@ -50,6 +50,10 @@ function real({ctx,p,model}){
     if(model.done)spot3(ctx,p,c,section.at(t),{name,offset});
   }
 }
+function trace({ctx,p,model}){
+  real({ctx,p,model:{done:true}});
+  label(ctx,model.done?"|AB| = 2√3 m":"|AB| = ?",380,368,{size:32,face:"Fraunces",color:p.mark});
+}
 exercise({decoration:false,lead:"Im Tal modellieren wir drei Gesteinsgrenzen als Ebenen. Die Koordinaten messen wir in Metern. Es gelten I  x + y = 2, II  y + z = 3 und III  x − z = a.",steps:[
   {tag:"Lage",title:"Welche Lage ist möglich?",question:"Blicke entlang der Schnittgeraden von I und II. Ihr Bild ist der helle Punkt. Stelle die violette Ebene so ein, dass sie ihn enthält. Welche Rechnung beweist, dass keine andere Lage geht?",
     widget:pointer({key:"shift",label:"Lage von III",min:-6,max:6,start:3,alt:"Linien für drei Ebenen in Kantenansicht. Bestimme a rechnerisch aus der Differenz von I und II.",
@@ -71,7 +75,7 @@ exercise({decoration:false,lead:"Im Tal modellieren wir drei Gesteinsgrenzen als
       tripleField("a","A bei kleinstem t",g.point(section.low)),tripleField("b","B bei größtem t",g.point(section.high))],
     hint:"Schneide die drei Intervalle aus 0 ≤ 2−t ≤ 4, 0 ≤ t ≤ 4 und 0 ≤ 3−t ≤ 4.",
     solution:"Für x gilt −2 ≤ t ≤ 2, für y gilt 0 ≤ t ≤ 4, für z gilt −1 ≤ t ≤ 3. Gemeinsam bleibt [0,2]. Die Endpunkte sind A (2 | 0 | 3) und B (0 | 2 | 1)."},
-  {tag:"Befund",title:"Ein Satz für die Feldkarte",question:"Berechne die Länge von A (2 | 0 | 3) bis B (0 | 2 | 1) exakt. Formuliere den Befund für alle a und erläutere, woher die Begrenzung der Spur kommt.",
+  {tag:"Befund",title:"Ein Satz für die Feldkarte",paper:"tide",paint:trace,alt:"Die Strecke von A nach B im Messwürfel. Ihre Länge ist gesucht.",question:"Berechne die Länge von A (2 | 0 | 3) bis B (0 | 2 | 1) exakt. Formuliere den Befund für alle a und erläutere, woher die Begrenzung der Spur kommt.",
     fields:[exactRoot("length","Länge der Spur","2√3",{unit:"m",wrong:"Berechne √(Δx² + Δy² + Δz²). Zwei Meter sind nur die Änderung in y-Richtung."}),writing("report","Befund für die Karte")],
     hint:"Unterscheide die unendlichen Modellflächen vom Ausschnitt der Vermessung.",
     criteria:["Für a ≠ −1 begründe ich den leeren Schnitt.","Für a = −1 unterscheide ich die ganze Gerade von der Strecke im Messfeld.","Ich nenne die räumliche Länge und die Einheit."],

@@ -28,6 +28,20 @@ function view(i,paper,explain){
 const options={parallel:"echt parallel",same:"identisch",skew:"windschief",point:"schneidend"};
 const kind=i=>choice("position","Lage zu g",options,answers[i].kind,{wrong:i===2?
   "Die Richtungen sind gleich. Liegt der Stützpunkt von h auf g?":"Die Richtungen sind unabhängig. Gibt es ein Paar, das alle drei Zeilen erfüllt?"});
+const lifted=spaceLine([0,2,4],[1,0,0]);
+const counter=reveal({paper:"linen",duration:4.3,alt:"Draufsicht. Zwei Geraden laufen nebeneinander, eine in Höhe 0, die andere in Höhe 4.",
+  explain:({done})=>done?"Verschiedene Höhen, dieselbe Richtung. Der Satz ist widerlegt.":"Wohin zeigen beide Geraden, und in welcher Höhe liegen sie?",
+  paint({ctx,p,m,model}){
+    const k=m.range(0,3.8);
+    const c=spaceFrame({box:[[-3,3],[-3,3],[0,4]],view:[17,27,408,335],yaw:.48*k,pitch:Math.PI/2-1.19*k});
+    pair3(ctx,p,c,g,lifted,{pins:[],gap:0,shadows:0});
+    for(const [j,s] of ["(t | 0 | 0)","(s | 2 | 4)"].entries()){
+      const y=95+101*j,ink=j?p.other:p.mark;
+      line(ctx,[[434,y],[487,y]],ink,5,j?[9,5]:[]);
+      label(ctx,s,607,y,{color:ink,size:33,face:"Fraunces"});
+    }
+    if(model.done)label(ctx,"echt parallel",583,316,{size:35,color:p.ink});
+  }});
 exercise({decoration:false,
   lead:"Die feste Gerade g(t) = (t | 0 | 0) ist die x-Achse. Vergleiche sie mit drei Geraden h. Entscheide jeweils vor dem Kameraschwenk und belege deine Antwort.",
   steps:[{tag:"Am Boden",title:"h(s) = (1 | s | 0)",question:"Welche Lage haben g und h? Gib den Richtungsvektor von h als Änderung bei s → s + 1 und den gemeinsamen Ort an, falls du in der Draufsicht eine Kreuzung siehst.",
@@ -49,7 +63,7 @@ exercise({decoration:false,
         choice("axis","Entscheidende Bedingung",{x:"t und s müssen verschiedene Zahlen sein.",z:"Beide liegen bei z = 0, also sind sie dieselbe Gerade.",y:"Auf g gilt y = 0, auf h gilt y = 2."},"y",{wrong:"Für Identität bei kollinearen Richtungen genügt ein gemeinsamer Ort. Welche Zeile verhindert ihn?"})],
       hint:"Vergleiche die Stützpunkte, nachdem du die Richtungen verglichen hast. Liegt (0 | 2 | 0) auf der x-Achse?",
       solution:"Beide Richtungen sind (1 | 0 | 0). Die y-Werte widersprechen sich für alle Parameter. Damit sind die Geraden echt parallel."},
-    {tag:"Gegenbeispiel",title:"Verschiedene Höhen, also windschief?",question:"Widerlege den Satz „Zwei Geraden in verschiedenen festen Höhen sind stets windschief“. Ersetze in der letzten Geraden die Höhe 0 durch 4. Welche Lage hat sie nun zu g und warum?",
+    {tag:"Gegenbeispiel",title:"Verschiedene Höhen, also windschief?",widget:counter,question:"Widerlege den Satz „Zwei Geraden in verschiedenen festen Höhen sind stets windschief“. Ersetze in der letzten Geraden die Höhe 0 durch 4. Welche Lage hat sie nun zu g und warum?",
       fields:[choice("rule","Für h(s) = (s | 2 | 4)",{tilt:"Windschief, weil die Höhen verschieden sind.",parallel:"Echt parallel, denn die Richtung ist unverändert und die Höhen schließen gemeinsame Punkte aus.",cross:"Schneidend, weil beide x-Werte frei wählbar sind."},"parallel",{wrong:"Die Höhenänderung des gesamten Wegs verschiebt die Gerade. Was geschieht mit der Differenz zweier ihrer Punkte?"})],
       hint:"Subtrahiere h(0) von h(1). Vergleiche dann die Höhe von h mit der von g.",
       solution:"Auch h(s) = (s | 2 | 4) hat die Richtung (1 | 0 | 0). Verschiedene feste Höhen schließen einen Schnitt aus. Erst zusammen mit unabhängigen Richtungen könnte man auf Windschiefe schließen. Ein einziges Gegenbeispiel widerlegt die Allaussage."}

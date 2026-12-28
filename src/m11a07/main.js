@@ -33,6 +33,22 @@ function magnifier({ctx,p,model}){
   label(ctx,model.done?"Rest  1/8 s":"gesamter Rest",380,92,{color:p.mark,size:24});
   label(ctx,model.done?"Signal 8 allein · 1/16 s":"Signal 5 nimmt die Hälfte ein",380,319,{color:p.ink,size:31});
 }
+function shoreClock({ctx,p,model}){
+  const k=27.4,x=66,count=model.done?8:4;
+  label(ctx,model.done?"Vom ersten bis zum achten Signal":"Zwischen zwei Signalen bleibt es dunkel",380,48,{size:30,face:"Fraunces",color:p.ink});
+  line(ctx,[[x,190],[710,190]],p.ink,2);
+  for(let n=1;n<=count;n++){
+    const from=S(n-1).number()+n-1;
+    box(ctx,x+k*from,118,Math.max(2,k*blinks.term(n).number()),70,p.glow,2);
+    if(n<4)label(ctx,"1 s",x+k*(S(n).number()+n-.5),219,{size:21,color:p.ink});
+  }
+  if(!model.done){label(ctx,"…",672,154,{size:40,color:p.ink});label(ctx,"Was zeigt die Uhr?",380,315,{size:31,color:p.mark});return;}
+  const light=k*S(8).number();
+  box(ctx,x,262,light,50,p.glow,2);
+  box(ctx,x+light,262,k*7,50,p.other,2);
+  label(ctx,"Licht "+decimal(S(8).number(),4)+" s",x+light/2,345,{size:26,color:p.ink});
+  label(ctx,"Pausen 7 s",x+light+k*3.5,345,{size:26,color:p.ink});
+}
 exercise({decoration:false,
   lead:"Im Modell leuchtet das erste Signal 8 s, jedes weitere halb so lange wie das vorige. Wir addieren nur die hellen Zeiten. Die Streifen zeigen die Dauer, das Bild selbst bleibt ruhig.",
   steps:[{tag:"Modell",title:"Nummer und Dauer",question:"Nummeriere ab n = 1. Gib die Dauer d(n) des n-ten Signals in Sekunden als Produkt mit einer Potenz an, etwa in der Schreibweise a*q^(n−1). Bestimme die Summe der ersten vier Zeiten.",
@@ -63,7 +79,7 @@ exercise({decoration:false,
       number("after","Rest nach der gesuchten Anzahl",rest(8),{unit:"s",wrong:"Der verbleibende Rest halbiert sich mit jedem weiteren Signal."})],
     hint:"2ⁿ muss größer als 160 sein. Prüfe zwei aufeinanderfolgende Zweierpotenzen.",
     solution:"Nach sieben Signalen fehlen "+decimal(rest(7).number())+" s, nach acht noch "+decimal(rest(8).number())+" s. Der Rest fällt streng. Erst nach acht Signalen ist er kleiner als 0,1 s. Der nächste Blitz nach sieben allein wäre bereits kurz genug."},
-  {tag:"Rückbezug",title:"Was misst die Uhr am Ufer?",question:"Nun liegt zwischen zwei Signalen immer 1 s Dunkelheit. Die Stoppuhr läuft vom Beginn des ersten bis zum Ende des achten Signals. Was misst sie, und was geschieht bei beliebig vielen Signalen?",
+  {tag:"Rückbezug",title:"Was misst die Uhr am Ufer?",paper:"night",paint:shoreClock,alt:"Zeitachse mit vier immer kürzeren Lichtstreifen. Dazwischen liegt jeweils eine Sekunde Dunkelheit.",question:"Nun liegt zwischen zwei Signalen immer 1 s Dunkelheit. Die Stoppuhr läuft vom Beginn des ersten bis zum Ende des achten Signals. Was misst sie, und was geschieht bei beliebig vielen Signalen?",
     fields:[
       number("clock","Bis zum Ende des achten Signals",S(8).add(7),{unit:"s",wrong:"Acht Signale enthalten sieben Pausen. Nutze die Teilsumme, nicht die Grenzzeit."}),
       choice("limit","Grenze für die Stoppuhr",{fixed:"Sie bleibt unter 23 s, denn die Lichtdauer bleibt unter 16 s.",infinite:"Nach n Signalen sind n − 1 Pausen vergangen. Die Uhrzeit wächst unbegrenzt.",pause:"Die Pausen werden zusammen mit den Signalen halbiert."},"infinite",{wrong:"Die Dauer jeder Pause ist fest. Zähle sie getrennt von den Lichtstreifen."})],
