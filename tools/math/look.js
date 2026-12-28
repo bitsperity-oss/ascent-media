@@ -13,6 +13,7 @@ import { load } from "../../vision/mathematik/plan.mjs";
 const plan=load();
 const ids=process.argv.slice(2).filter(s=>!s.startsWith("--"));
 const cover=process.argv.includes("--cover");
+const compact=process.argv.includes("--compact");
 const contrast=process.argv.includes("--contrast");
 const inspectTasks=contrast||process.argv.includes("--ink");
 const deep=process.argv.includes("--deep");
@@ -51,7 +52,14 @@ async function tour(id,{size,lang,calm}){
   }
   async function snap(label){
     await measure(label);
-    await page.screenshot({path:".look/"+id+"/"+key+"-"+label+".png"});
+    // All eight contexts still play the real tour, including the ink
+    // and contrast probes. Only the two primary views need copies of
+    // every frame on disk. Keep failures even in secondary contexts.
+    if(!compact||primary||label==="error"){
+      await page.screenshot({path:".look/"+id+"/"+key+"-"+label+".png"});
+    }else{
+      await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
+    }
   }
   try{
     await page.goto(address+"?single&language="+lang+"#"+id);
