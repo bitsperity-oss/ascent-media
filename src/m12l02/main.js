@@ -114,7 +114,7 @@ function still({ctx,p,m}){
 sequence([
   {paint:sensor,paper:"linen",lines:[
     [0,"Im Glas stehen sechs Liter. Wir beginnen beim zweiten Versuch am Wehr. Das Glas ist groß genug, kein Tropfen läuft über."],
-    [7,"Der Sensor zählt den Zufluss abzüglich des Abflusses. Zu Beginn beträgt die Rate zwei Liter pro Minute. Pro Minute sinkt sie um eins.","q(t) = 2 − t   für 0 ≤ t ≤ 4"],
+    [7,"Der Sensor misst Zufluss minus Abfluss. Die Rate beginnt bei 2 l/min und sinkt jede Minute um 1 l/min.","q(t) = 2 − t   für 0 ≤ t ≤ 4"],
     [15,"Nach zwei Minuten steht hier null. Das Glas ist gut gefüllt. Die Null gehört zur momentanen Änderung."],
     [22,"Sobald der Sensor negative Werte meldet, fließt mehr hinaus als hinein. Wie lässt sich die Anzeige in Liter übersetzen?"]
   ]},
