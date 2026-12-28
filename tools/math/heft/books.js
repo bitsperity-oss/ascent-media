@@ -1,3 +1,4 @@
+import { fieldBook,fieldKeys } from "./field.js";
 import { paper } from "../paper.js";
 import { yearInfo } from "../years.js";
 import { firstRound } from "./entry.js";
@@ -21,10 +22,13 @@ export function books(plan){
   const {start}=yearInfo(year,year.topics[0]),{end}=yearInfo(year,year.topics.at(-1));
   const {sheets,index}=practice(topics);
   const pages=[contents(start,topics,index,sheets.length+2),...sheets,finalTask(end),roof(),cutouts()];
+  const guide=solutions(start,topics,index,end);
+  guide.pages.push(...fieldKeys());
   return new Map([
     ["Erste-Runde",firstRound()],
     ["Werkheft-6",{title:"Werkheft",label:"Werkheft 6",pages}],
     ["Karten-6",cards(topics)],
-    ["Loesungswege-6",solutions(start,topics,index,end)]
+    ["Feldheft-6",fieldBook()],
+    ["Loesungswege-6",guide]
   ]);
 }

@@ -92,7 +92,7 @@ export async function player({preview=[],port=0}={}) {
       paper:works.length===topic.works.length?paper(plan,topic):undefined});
   }
   const sheet=localSheets(plan);
-  for(const t of topics)if(t.paper)materials(t.id,t.paper.tasks);
+  for(const t of topics)if(t.paper)t.paper.field=materials(t.id,t.paper.tasks);
   prepareProbes(topics,plan);
   prepareTrials(topics,plan);
   const recent=new Map(),bundles=new Map();

@@ -24,7 +24,7 @@ try{
     const p=await context.newPage();
     const fits=async page=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+" · "+page.url());
     const deep=locale==="de"&&calm===(width===390);
-    const topics=deep?"ABCDEFGHIJKL":"AJ";
+    const topics=deep?"ABCDEFGHIJKL":"AHJK";
     for(const letter of topics){
       const topic="6"+letter;
       await p.goto(address+"#"+topic);
@@ -33,6 +33,27 @@ try{
       await chapter.waitFor();
       await links.scrollIntoViewIfNeeded();
       await fits(p);
+      if(letter==="H"||letter==="K"){
+        const edition=letter==="H"?"Lichtung":"Regenbuch";
+        const field=links.locator('a[href="/heft/6/'+edition+'"]');
+        const key=links.locator('a[href="/heft/6/Loesungswege-6#feld-'+topic+'"]');
+        for(const [a,proof] of [[field,false],[key,true]]){
+          const [view]=await Promise.all([p.waitForEvent("popup"),a.click()]);
+          const first=view.locator(proof?"#feld-"+topic:letter==="H"?"#linden":"#protokoll");
+          await first.waitFor();
+          await view.evaluate(()=>document.fonts.ready);
+          await fits(view);
+          if(!proof){
+            assert.equal(await view.locator(".page").count(),2);
+            assert.equal(await view.locator(".answer").count(),0);
+          }else assert.ok(await first.locator(".answer").count()>0);
+          await first.evaluate(el=>el.scrollIntoView());
+          await view.screenshot({path:dir+"/"+id+"-"+edition+(proof?"-weg":"")+".png"});
+          await view.emulateMedia({media:"print"});
+          assert.ok(await first.locator(".content").evaluate(el=>el.scrollHeight<=el.clientHeight+1));
+          await view.close();
+        }
+      }
       const images=p.locator(".paper-figure");
       assert.equal(await images.count(),({H:1,I:1,J:2})[letter]??0);
       await images.evaluateAll(nodes=>Promise.all(nodes.map(el=>el.decode())));

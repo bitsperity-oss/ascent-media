@@ -23,18 +23,19 @@ Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, mess
 
 **Für eine Runde mit Zirkel und Papier** öffnet `#6H13` die Lichtung. Lass die Schülerin zuerst zeigen, ob es außer der Mitte weitere Plätze gibt, und zwei gleich lange Fäden zwischen den Händen spannen. Dann auf Papier A und B mit genau 8 cm Abstand zeichnen. Bei 4 cm Zirkelöffnung berühren sich die Kreislinien. Bei 5 cm entstehen zwei Schnittpunkte. Falte A auf B und prüfe, ob beide Schnittpunkte auf der Falte bleiben. Zuletzt zwei Punkte wählen, die schräg zueinander liegen. Erklären lassen, weshalb der direkte Weg zum näheren Baum kürzer ist als der Weg über die Falte.
 
-## Vier Druckausgaben
+## Druckausgaben
 
-Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.
+Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. In 6H und 6K führen eigene Links auf die beiden passenden Seiten des Feldhefts. Du findest sie auch im Wochenplan der Wochen 24 und 32. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.
 
 | Ausgabe | Einsatz |
 |---|---|
 | Erste Runde | Heute nur die Bohnen auf Seite 1. An einem anderen Tag die Steine auf Seite 2, ohne den ersten Versuch daneben. Dafür einseitig drucken. |
 | Werkheft 6 | 77 Aufgaben in zwölf Themen, der Literbeweis und ein Blick aufs Dach der siebten Klasse. Für die eigenen Zeichnungen reicht oft ein einzelnes Blatt. Der letzte Bogen zum Falten beginnt auch bei beidseitigem Druck auf einem neuen Blatt. |
 | Karten 6 | Einseitig drucken und an den gestrichelten Linien trennen. Einige Tage später eine Frage mit neuen Zahlen ohne Vorlage bearbeiten lassen. |
-| Lösungswege 6 | Separat aufbewahren. Auf der ersten Seite stehen die Beobachtungshilfe und die Antworten zur ersten Runde. Es folgen Beispielwege mit Zeichnungen, Rückfragen und am Ende Hinweise zu den Karten. |
+| Feldheft 6 | Für 6H13 die Seiten 1 und 2 mit Zirkel und Lineal, für 6K13 die Seiten 3 und 4 mit Regenprotokoll und Zahlenkarten. Einseitig drucken. |
+| Lösungswege 6 | Separat aufbewahren. Auf der ersten Seite stehen die Beobachtungshilfe und die Antworten zur ersten Runde. Es folgen Beispielwege mit Zeichnungen und Rückfragen, dann Hinweise zu den Karten. Auf den letzten zwei Seiten stehen die Lösungen zum Feldheft. |
 
-**Für die Redaktion** erzeugt `npm run math:heft` nach `npm ci` mit installiertem Playwright-Chromium vier eigenständig lesbare HTML-Dateien und vier PDFs in `.look/math/Klasse6/`. Keine dieser Dateien gehört in Git. Der Generator prüft Schriften, Maßstab, Bildgrenzen, Überläufe und Seitenzahl. `node tools/math/heft/tour.js` testet die Themenblätter über den lokalen Player.
+**Für die Redaktion** erzeugt `npm run math:heft` nach `npm ci` mit installiertem Playwright-Chromium fünf eigenständig lesbare HTML-Dateien und fünf PDFs in `.look/math/Klasse6/`. Keine dieser Dateien gehört in Git. Der Generator prüft Schriften, Maßstab, Bildgrenzen, Überläufe und Seitenzahl. `node tools/math/heft/tour.js` testet die Themenblätter über den lokalen Player.
 
 ## Zehn Minuten am Bohnentisch
 

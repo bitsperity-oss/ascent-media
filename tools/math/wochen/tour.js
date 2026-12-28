@@ -74,11 +74,24 @@ async function tour(width,locale,calm,key){
       c.getContext("2d").getImageData(c.width/2,c.height/2,1,1).data[3]>0));
     await check("jahr",true);
     await el(".wk-head .wk-go").click();
-    const ids=all?weeks.map(w=>w.number):[1,2,6,18,29,36];
+    const ids=all?weeks.map(w=>w.number):[1,2,6,18,24,29,32,36];
     for(const n of ids){
       if(n!==1)await p.evaluate(path=>{location.hash=path;},home(n));
       const w=await show(n);
-      await check(n,[1,6,18,29,36].includes(n));
+      const field=topics.find(t=>t.id===w.topic)?.paper?.field;
+      const experiment=field?w.works.indexOf(field.work):-1;
+      if(field){
+        const copy=el('.wk-pages a[href="/heft/6/'+field.edition+'"]');
+        assert.equal(await copy.count(),experiment<0?0:1);
+        if(experiment>=0){
+          const [view]=await Promise.all([p.waitForEvent("popup"),copy.click()]);
+          await view.locator("#"+field.start).waitFor();
+          assert.equal(await view.locator(".page").count(),2);
+          assert.equal(await view.locator(".answer").count(),0);
+          await view.close();
+        }
+      }
+      await check(n,[1,6,18,29,36].includes(n)||experiment>=0);
       await el(".wk-last summary").focus();
       await p.keyboard.press("Enter");
       assert.equal(await el(".wk-last details p").innerText(),w.solution);
@@ -93,13 +106,13 @@ async function tour(width,locale,calm,key){
         await sheet.locator("#a-6A-1").waitFor();
         assert.equal(new URL(sheet.url()).hash,"#a-6A-1");await sheet.close();
       }
-      if(n===1||n===2){
+      if(n===1||n===2||experiment>=0){
         const list=topics.find(t=>t.id===w.topic).works;
         if(n===1){
           await el(".wk-works a").last().click();await el("#mount iframe").waitFor();
           await el("#leave").click();await show(1);
         }
-        const start=n===1?0:w.works.length-1;
+        const start=experiment>=0?experiment:n===1?0:w.works.length-1;
         await el(".wk-works a").nth(start).click();
         for(const work of w.works.slice(start)){
           const item=list.find(b=>b.id===work);

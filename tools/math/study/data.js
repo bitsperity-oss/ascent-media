@@ -1,5 +1,6 @@
 // The editorial document, workbook and actual lesson links share the player data.
 import assert from "node:assert/strict";
+import {fieldBook,fieldTrips} from "../heft/field.js";
 import {seedbed} from "../heft/art.js";
 import {timetable} from "../wochen/plan.js";
 import {probes} from "../primer/index.js";
@@ -55,10 +56,18 @@ export function project(plan,markdown){
       task:[task,...fields.map(fieldLine)].join("\n"),hint,solution,transfer});
   }
   assert.equal(edges.length,Object.keys(probes).length);
+  const book=fieldBook();
   const weeks=timetable(plan).map(w=>{
     const items=w.works.map(id=>works.get(id));
     const duration=isFilm=>items.reduce((sum,item)=>sum+(item.film===isFilm?item.seconds:0),0);
-    return {...w,works:items.map(item=>item.code),fixed:duration(true),estimate:duration(false)};
+    const trip=fieldTrips.find(s=>w.works.includes(s.work));
+    let field;
+    if(trip){
+      const offset=book.pages.findIndex(p=>p.id===trip.start);
+      assert.ok(offset>=0&&offset+1<book.pages.length);
+      field=[offset+1,offset+2];
+    }
+    return {...w,works:items.map(item=>item.code),fixed:duration(true),estimate:duration(false),field};
   });
   return {years:years.map(({topics,...intro})=>intro),works:[...works.values()],weeks,topics,edges,standards,
     beans:[5,10].map(seedbed),markdown};

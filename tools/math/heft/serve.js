@@ -3,6 +3,7 @@
 import { routeMap,triangle } from "./art.js";
 import { matchSheet } from "./figures.js";
 import { extra } from "./keys.js";
+import { fieldTrips } from "./field.js";
 import { books } from "./books.js";
 import { travel,weather } from "./tasks.js";
 import { documentOf } from "./layout.js";
@@ -30,6 +31,7 @@ export function materials(id,tasks){
     const detail=extra(key);
     if(detail)task.check+=" "+detail;
   });
+  return fieldTrips.find(s=>s.topic===id);
 }
 
 export function printCatalogue(plan){
@@ -42,6 +44,13 @@ export function printCatalogue(plan){
     editions.set(t.id,{title:t.title,label,pages:extract});
   }
   editions.set("Faltbogen",{title:"Faltbogen",label:"Faltbogen 6",pages:pages.filter(p=>p.id==="Bau")});
+  const field=editions.get("Feldheft-6");
+  for(const {start,label,edition} of fieldTrips){
+    const offset=field.pages.findIndex(p=>p.id===start);
+    if(offset<0)throw Error("Feldheft prüfen · "+start);
+    editions.set(edition,{title:label,label:field.label,pages:field.pages.slice(offset,offset+2).map((page,i)=>
+      ({...page,folio:field.label+" · "+(offset+i+1)+" / "+field.pages.length}))});
+  }
   return editions;
 }
 export function localSheets(plan){

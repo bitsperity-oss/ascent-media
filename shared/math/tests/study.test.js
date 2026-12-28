@@ -43,6 +43,7 @@ test("Study, workbook and published subject codes agree for each playlist",()=>{
 test("Screen time distinguishes film durations from estimates and excludes both open weeks",()=>{
   const six=works.filter(w=>w.topic.startsWith("6"));
   assert.deepEqual(weeks.flatMap(w=>w.works),six.map(w=>w.code));
+  assert.deepEqual(weeks.filter(w=>w.field).map(w=>[w.topic,...w.field]),[["6H",1,2],["6K",3,4]]);
   for(const week of weeks){
     const entries=week.works.map(id=>index.get(id));
     for(const [key,film] of [["fixed",true],["estimate",false]]){

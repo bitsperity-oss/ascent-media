@@ -238,7 +238,7 @@ def compose(data, path):
         [
             "Klasse 6",
             f"{len(weeks)} Wochen mit eigenen Versuchen",
-            "Ein verschiebbarer Vorschlag. Im lokalen Player #wochen/6 öffnen. Die Heftseiten verweisen auf die durchgehende Zählung des Werkhefts. Die Lösungsspalte lässt sich ausblenden.",
+            "Ein verschiebbarer Vorschlag. Im lokalen Player #wochen/6 öffnen. Die Seiten beziehen sich auf das Werkheft. Das Feldheft hat eigene Seitenzahlen. Die Lösungsspalte lässt sich ausblenden.",
         ],
         [
             "Lernweg",
@@ -330,7 +330,11 @@ def compose(data, path):
         hyperlink(s.cell(i, 1), "'Lernweg'!B" + str(target[str(y["grade"]) + "A"]))
 
     def practice(w):
-        return "\n".join(f"Nr. {q['no']} · S. {q['folio']}" for q in w["sheets"]) or "–"
+        lines = [f"Nr. {q['no']} · S. {q['folio']}" for q in w["sheets"]]
+        if "field" in w:
+            start, end = w["field"]
+            lines.append(f"Feldheft S. {start}–{end}")
+        return "\n".join(lines) or "–"
 
     s = add(
         "Klasse 6",
@@ -344,7 +348,7 @@ def compose(data, path):
             ("Werkcodes in Reihenfolge", 20),
             ("Filme", 12),
             ("Interaktion ca.", 16),
-            ("Werkheft", 18),
+            ("Heftseiten", 21),
             ("Karte", 12),
             ("Später", 12),
             ("Zum Schluss", 40),
