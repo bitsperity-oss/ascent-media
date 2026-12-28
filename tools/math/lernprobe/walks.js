@@ -189,6 +189,27 @@ export const walks={
     last:"Schiebe beim Trapez die ganze obere Kante auf deiner Zeichnung etwas nach rechts. Die Höhe und beide parallelen Seitenlängen bleiben gleich. Woher weißt du, ob du jetzt mehr Saat brauchst?",
     explain:"Für dieselbe Saatmenge pro Quadratmeter zählt die Fläche. Nach dem Verdoppeln bleibt es bei 10 cm Grundseite und 3 cm Höhe. Du brauchst also gleich viel Saat.",
     next:"Zwei Beete stehen zwischen denselben parallelen Linien. Kannst du die Fläche des einen aus der Fläche des anderen finden, ganz ohne Seitenlängen?"
+  },
+  "6J":{
+    name:"Innen und außen",field:"space",
+    kit:"Kariertes Papier und zwei gleich große Würfel. Für den kleinen Bauversuch sind acht Würfel schön. Zwei und eine Zeichnung reichen auch.",
+    steps:[
+      {id:"m06j08",name:"Unter der obersten Lage",
+        task:"Zeichne den Grundriss einer Kiste mit vier mal drei Plätzen. Auf jeden Platz passt genau ein kleiner Würfel. Über die erste volle Lage kommt eine zweite.",
+        cue:"Zeig, welche Würfel du von oben zählen kannst. Woher weißt du, wie viele darunter sind?",
+        check:"Oben siehst du zwölf Plätze. Weil beide Lagen vollständig gefüllt sind und genau übereinanderliegen, stehen unter den zwölf Würfeln noch einmal zwölf."},
+      {id:"m06j10",name:"Doppelt so lang in jeder Richtung",
+        task:"Lege zwei Würfel nebeneinander. Das ist schon die doppelte Länge. Verdopple jetzt auch Breite und Höhe. Baue oder zeichne den neuen Würfel.",
+        cue:"Fahre mit dem Finger eine Kante ab, überstreiche eine Seite und zeige dann den ganzen Körper. Wie viele kleine Einheiten brauchst du jedes Mal?",
+        check:"An der Kante liegen zwei kleine Kanten, auf einer Seite vier kleine Quadrate. Erst mit zwei Lagen von je vier Würfeln ist der große Würfel voll. Der Quader im nächsten Beispiel folgt derselben Regel."},
+      {id:"m06j12",name:"Welche Stellen bleiben ohne Farbe?",
+        task:"Drücke zwei Würfel mit je einer ganzen Fläche aneinander. Stell dir vor, du malst alles an, was außen liegt, auch den Boden. Trenne dann die beiden Teile.",
+        cue:"Berühre alle Stellen, an denen jetzt Farbe fehlt. Wo findest du solche Stellen beim Haus im Bild?",
+        check:"Am Kontakt fehlt auf jedem Würfel genau eine Fläche. Am Haus treffen die Unterseite des kleinen Würfels und ein gleich großes Quadrat auf dem unteren Klotz zusammen. Beide fehlen beim Anstrich."}
+    ],
+    last:"Zwei Würfel mit je 1 cm Kantenlänge kleben an einer ganzen Seite zusammen. Ein Kind zählt elf Quadratzentimeter für den Anstrich. Was hat es vermutlich gezählt?",
+    explain:"Es hat vielleicht nur eine Kontaktfläche abgezogen. An der Naht verschwinden aber zwei Quadrate. Von zwölf bleiben zehn Quadratzentimeter außen. Im Inneren bleiben es zwei Kubikzentimeter.",
+    next:"Was geschieht mit der Oberfläche, wenn du einen großen Würfel in acht kleine Würfel teilst und sie auseinanderziehst?"
   }
 };
 export function prepareTrials(topics,plan){
