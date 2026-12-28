@@ -1,0 +1,32 @@
+{
+  "name": "m06f09",
+  "title": {
+    "de": "Der Rückweg durch die Maschine"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 3.25,
+  "summary": {
+    "de": "Rekonstruiere eine Eingabe aus dem Ergebnis einer zweistufigen Rechenmaschine."
+  },
+  "description": {
+    "de": "Eine Maschinengleichung vor der Umformung aufschreiben, zwei Rückwärtstafeln tauschen und die Lösung vorwärts prüfen. Bei vertauschten Rechenschritten einen anderen Startwert finden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
