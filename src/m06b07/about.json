@@ -1,0 +1,32 @@
+{
+  "name": "m06b07",
+  "title": {
+    "de": "Mehr als die Hälfte?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Welche Portion reicht weiter? Entscheide mit der Hälfte, der Anzahl und der Größe der Teile."
+  },
+  "description": {
+    "de": "Zwei gleich große Bänder tragen unterschiedliche Markierungen. Begründe deine Prognose, lass die Bänder aneinanderlegen und prüfe eine Behauptung über große Nenner mit einem Gegenbeispiel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
