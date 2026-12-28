@@ -132,6 +132,12 @@ Haltet **6F01 · Der See bei null Grad** nach zwölf Sekunden an. Beide Anzeigen
 **Mit einem Lineal oder einem Papierstreifen**
 Zeichnet eine Skala von −6 bis +6, die nach oben größer wird. Legt einen Stift quer neben die −1 und haltet ihn fest. Schiebt das Papier zwei Striche nach oben. „Wo liest du den Stift jetzt ab? Was hat sich bewegt?“ Die Anzeige fällt auf −3. In **6F11** rückt genau so eine Pegellatte nach oben. Beobachtet, ob das Kind die Wasseroberfläche von der Nullmarke trennt.
 
+**Die Lampe im Schacht · 6F12**
+
+Zieht eine waagerechte Linie auf einem hochkant liegenden A4-Blatt. Spannt eine Schnur mit einer aufgefädelten Perle senkrecht zur Linie über das Papier. Markiert 5 cm oberhalb der Linie den Start und 15 cm darunter die Wende. Im Modell stehen 10 cm für einen Meter. Schiebt die Perle vom Start zur Wende und wieder zurück. „Kann eine Hälfte der Fahrt abwärts gehen, obwohl die Höhe sich insgesamt gar nicht ändert?“ Die fünfte Fahrt in der Kristallhöhle zeigt genau diesen Fall.
+
+Am See hängt die Lampe beim letzten Foto 1,25 m unter dem Ring. Haltet die Erklärung an, bevor der zweite Pfeil erscheint. „Müssen wir die Lampe bewegen, damit die Höhenangabe positiv wird?“ Ein Wechsel der Nullmarke reicht. Vom Wasser aus gemessen sind es 1,75 m nach oben. Der zurückgelegte Weg von 3 m bis zum Foto bleibt gleich.
+
 **Später, ohne Skala**
 „Der Fahrstuhl fährt ab Etage −2 erst vier Etagen nach oben und danach sechs nach unten. Wo hält er, wie weit ist er vom Start entfernt und wie viele Etagen ist er gefahren?“ Er hält auf −4, zwei Etagen unter seinem Start. Gefahren ist er zehn Etagen. Eine kleine Skizze mit zwei Pfeilen und einem dritten für die direkte Verbindung zeigt, was hinter den drei Antworten steckt.
 

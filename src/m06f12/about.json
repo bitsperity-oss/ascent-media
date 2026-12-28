@@ -1,0 +1,32 @@
+{
+  "name": "m06f12",
+  "title": {
+    "de": "Die Lampe im Schacht"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 7.916666666666667,
+  "summary": {
+    "de": "Eine Lampe legt vier Meter zurück und hängt wieder am selben Ort. Wie unterscheiden sich ihre Höhe, die Änderung und der Weg?"
+  },
+  "description": {
+    "de": "Fünf Fahrten zwischen den Kristallen. Zeichne die Strecke in Gedanken nach, bestimme einen vergessenen Start und sag voraus, wo die Lampe für ein Foto hält. Zwei weitere Blätter führen in den Wald und zum See."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

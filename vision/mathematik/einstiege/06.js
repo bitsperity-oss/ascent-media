@@ -76,6 +76,7 @@ export default {
   m06f07:"Kann das Ergebnis überhaupt negativ sein? Triff bei jedem Rechenauftrag zuerst eine Vorhersage. Eine gute Schätzung des Vorzeichens fängt viele Fehler ab, bevor du den letzten Bruchstrich ziehst.",
   m06f08:"Im Heft steht −2², auf der Karte daneben (−2)². Ist die Klammer bloß eine Schreibgewohnheit? Finde heraus, welcher Faktor wiederholt wird. Danach kannst du sogar das Vorzeichen von (−2)¹⁰¹ vorhersagen.",
   m06f09:"Die Maschine hat eine Zahl verschluckt und −8 ausgegeben. Ihr Weg besteht aus zwei Schritten. Beschreibe ihn mit einem Buchstaben und baue den Rückweg so, dass du die verschwundene Zahl wiederfindest.",
+  m06f12:"Wie kann eine Lampe vier Meter fahren und doch auf derselben Höhe ankommen? Die goldene Linie ist die Nullmarke. Verfolge die Höhe und zähle jeden Abschnitt des Weges.",
   m06f10:"Im Wetterbuch fehlt die erste Messung der Nacht. Rekonstruiere sie aus dem Eintrag um sechs und der Änderung. Achte beim Eintragen darauf, ob der Stand oder sein Abstand zur Null gefragt ist.",
   m06f11:"Am Steg ist die Beschriftung einer Pegellatte verblichen. Das Wetterbuch enthält noch eine einzige gemeinsame Messung. Reicht das, um die anderen Einträge zu retten? Und was passiert, wenn sich die Latte verschiebt?",
   m06g01:"Ein roter Samen, zwei goldene. Die Gärtnerei braucht mehr von derselben Mischung. Ziehe über die beiden Reihen, fülle nach und vergleiche mit ganzen Portionen. Woran erkennst du, ob der Anteil der roten Samen gleich bleibt?",

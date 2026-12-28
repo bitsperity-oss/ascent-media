@@ -42,6 +42,8 @@ Bei der Einführung bleibt Zeit für mehrere Aufgaben mit demselben Verfahren. S
 
 Im Bootshaus **6D12** kann die Zahl 3/2 für eine Länge in Metern oder für die Anzahl der Musterlängen stehen. Dieselbe Rechnung beantwortet dabei zwei verschiedene Fragen. Das Kind wählt Rechnung und Einheit und nennt den Wert. Die bewegten Bänder zeigen, wie die Größen zusammenhängen. Diese Verknüpfung von Skizze und Rechnung folgt dem [IES-Leitfaden zum Problemlösen für die Klassen 4–8, Empfehlung 3](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/MPS_PG_043012.pdf#page=32).
 
+Die Lampe im Schacht **6F12** verbindet in Woche 17 Bruchteile, Einheitenwechsel und vorzeichenbehaftete Größen. Die fünfte Fahrt kommt nach vier Metern an der Starthöhe an. Beim letzten Foto am See bleibt die Lampe stehen. Nun bekommt ein und derselbe Ort zwei unterschiedliche Höhenangaben.
+
 Für die Zeitangabe zählt der erste Durchgang. Die anderen Blätter lassen sich später verwenden. Eine ähnliche Aufgabe direkt nach einer Hilfe kann noch durch die Erinnerung an den Hinweis gelingen. Für eine stärkere Probe nach einer Pause ein ganzes neues Blatt wählen und die Rechnung vor dem Prüfen begründen lassen.
 
 Die [Zuordnung](../../tools/math/wochen/plan.js) folgt der Reihenfolge in den Playlists, auch bei später eingefügten Filmen. `node tools/math/wochen/tour.js --all 390-de-calm 1280-de` prüft alle Wochen im Browser einschließlich der Karten, der Seitenverweise und ausgewählter Wiedergabewege.

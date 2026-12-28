@@ -667,6 +667,14 @@
           "brief": "Von einer unbekannten Zahl aus verdoppeln und drei abziehen. Zum bekannten Ziel passende Umkehrschritte bauen, eine Gleichung aufschreiben und die Probe machen."
         },
         {
+          "id": "m06f12",
+          "title": "Die Lampe im Schacht",
+          "format": "U",
+          "seconds": 475,
+          "field": "signed",
+          "brief": "Höhe, Änderung und zurückgelegten Weg an derselben senkrechten Skala unterscheiden. Eine Fahrt rückwärts lesen, den Ort nach einem Bruchteil vorhersagen und nach einer Umkehr die beiden Wege zählen."
+        },
+        {
           "id": "m06f10",
           "title": "Über Nacht ist es kälter geworden",
           "format": "P",
