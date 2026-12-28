@@ -1,0 +1,32 @@
+{
+  "name": "m06f05",
+  "title": {
+    "de": "Drei Rollen für einen Strich"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.716666666666667,
+  "summary": {
+    "de": "Entschlüssle das Minuszeichen in zwei fast gleich aussehenden Rechnungen."
+  },
+  "description": {
+    "de": "Vorzeichen einer Zahl, Rechenzeichen zwischen zwei Zahlen und Gegenzahl eines Klammerwertes unterscheiden. Die Wirkung einer anderen Klammer am Ergebnis prüfen und eine irreführende Faustregel widerlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
