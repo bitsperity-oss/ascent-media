@@ -1,0 +1,32 @@
+{
+  "name": "m06g05",
+  "title": {
+    "de": "Die Ernte bleibt dieselbe"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2.2,
+  "summary": {
+    "de": "Verteile 24 Äpfel auf mehr Kisten. In welchen Fällen bedeutet doppelt so viel genau die Hälfte?"
+  },
+  "description": {
+    "de": "Dieselben Äpfel in verschiedene Rechtecke umpacken und am Flächeninhalt die umgekehrte Proportionalität erklären. Einen konstanten Quotienten vom konstanten Produkt trennen und die Teilbarkeit bei ganzen Äpfeln prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
