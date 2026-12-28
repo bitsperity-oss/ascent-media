@@ -2,7 +2,7 @@
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
   "6A":[
-    ["Auf einem Beutel steht 204. In einem Karton liegen zehn Tüten mit je zehn Bohnen. Lege 204 mit möglichst wenigen Packungen. Öffne dann einen Karton, um sieben Bohnen wegzugeben. Was liegt noch da?",
+    ["Bündle 204 Bohnen. Je zehn Bohnen füllen eine Tüte, je zehn Tüten einen Karton. Packe so viel wie möglich ein. Gib dann sieben Bohnen weg. Welche Packungen musst du öffnen? Was bleibt übrig?",
      "Anfangs zwei Kartons und vier Bohnen. Ein Karton wird zu zehn Tüten. Eine davon ergibt zehn einzelne Bohnen. Nach dem Weggeben bleiben ein Karton, neun Tüten und sieben Bohnen. 197 + 7 = 204.",["V1"]],
     ["Denk dir eine dreistellige Zahl, die durch 3 und 5, aber weder durch 2 noch durch 9 teilbar ist. Begründe jede Bedingung an deiner Zahl.",
      "Zum Beispiel 105. Die Endziffer 5 schließt 2 aus und sichert 5. Die Ziffernsumme 6 ist durch 3, aber nicht durch 9 teilbar. Auch 195 oder 345 gehen.",[]]
@@ -12,14 +12,14 @@ export const supplements={
      "Ein Rechteck aus sechs und eines aus neun gleich großen Kästchen reichen. Färbe jeweils drei Kästchen. Ein Drittel kann genauso groß wie eine Hälfte sein, wenn sich das Ganze ändert.",[]],
     ["Drei Kinder teilen fünf gleiche Brote. Alle sollen gleich viel bekommen. Zeichne zwei verschiedene Schnitte und schreibe die Menge für ein Kind einmal als Bruch und einmal mit einem ganzen Brot.",
      "Jedes Brot dritteln und jedem Kind fünf Drittel geben. Oder jedem Kind zuerst einen Laib geben und die restlichen zwei dritteln. Es gibt je 5/3 Brote, also ein ganzes und zwei Drittel.",["6A"]],
-    ["Eine Strecke ist am Anfang und bei 1 markiert. Setze 5/4, 8/6 und 3/2 darauf. Finde zwischen den Punkten 5/4 und 8/6 einen weiteren Bruch.",
+    ["Auf einer Zahlengeraden sind 0 und 1 markiert. Trage 5/4, 8/6 und 3/2 ein. Finde zwischen den Punkten 5/4 und 8/6 einen weiteren Bruch.",
      "5/4 = 30/24, 8/6 = 32/24 und 3/2 = 36/24. Dazwischen liegt zum Beispiel 31/24. Die zusätzliche Teilung verschiebt keinen Punkt.",[]]
   ],
   "6C":[
     ["Ein Pfad führt 3/8 km durch Wald und 1/3 km über eine Wiese. Vor dem Haus fehlt dann noch ein Stück bis zu einem Kilometer. Wie lang ist es?",
      "3/8 + 1/3 = 9/24 + 8/24 = 17/24. Es fehlen 7/24 km. Die drei Stücke ergeben zusammen einen Kilometer.",["6B"]],
-    ["Ein Kind behauptet, 2/7 + 3/7 sei 5/14. Zeige den Irrtum mit einer Zeichnung. Ändere nur einen Nenner rechts vom Gleichheitszeichen, damit die Aussage stimmt.",
-     "Ein einziges in Siebtel geteiltes Band reicht. Mit zwei und drei markierten Teilen sind fünf Siebtel markiert. Die Zahl der Teile wächst, die Länge eines Teils bleibt ein Siebtel.",[]],
+    ["Auf einem Zettel steht 2/7 + 3/7 = 5/14. Zeige den Irrtum mit einer Zeichnung. Ändere nur den Nenner rechts vom Gleichheitszeichen, damit die Aussage stimmt.",
+     "Ein einziges in Siebtel geteiltes Band reicht. Mit zwei und drei markierten Teilen sind fünf Siebtel markiert. Die Zahl der markierten Teile wächst, die Länge eines Teils bleibt ein Siebtel. Also gilt 2/7 + 3/7 = 5/7.",[]],
     ["Suche zwei verschiedene positive Brüche mit verschiedenen Nennern, deren Differenz 1/6 ist. Konstruiere danach ein zweites Paar, bei dem der größere Bruch über 1 liegt.",
      "Zum Beispiel 1/2 − 1/3 = 1/6 und 5/4 − 13/12 = 1/6. Ein weiterer Weg ist, zu beiden Brüchen des ersten Paars 1 zu addieren.",["6B"]]
   ],
@@ -60,15 +60,15 @@ export const supplements={
      "Die Radien sind 5 m und 6 m. Die Differenz der Kreisflächen ist (36 − 25) · π m² = 11π m². Das sind rund 34,56 m².",["6E"]]
   ],
   "6J":[
-    ["Eine verschlossene durchsichtige Kiste misst innen 40 cm mal 25 cm mal 30 cm. Ein Liter Wasser kommt hinein. Wie hoch steht das Wasser bei waagerechtem Boden? Stelle die Kiste mit einer anderen Seite nach unten und vergleiche.",
-     "Auf 1 000 cm² stehen 1 000 cm³ genau 1 cm hoch. Bei einer Bodenfläche von 25 · 30 cm² läge die gleiche Menge 4/3 cm hoch, falls die gedrehte Kiste dicht verschlossen ist.",["6I"]],
+    ["In einer durchsichtigen Kiste ist ein Liter Wasser. Innen misst der Boden 40 cm mal 25 cm, die Höhe beträgt 30 cm. Wie hoch steht das Wasser bei waagerechtem Boden? Verschließe die Kiste dicht und stelle sie auf eine andere Seite. Vergleiche.",
+     "Auf 1 000 cm² stehen 1 000 cm³ genau 1 cm hoch. Auf 25 cm mal 30 cm steht dieselbe Menge 4/3 cm hoch, auf 40 cm mal 30 cm nur 5/6 cm. Je größer die Bodenfläche, desto niedriger steht das Wasser.",["6I"]],
     ["Vier Einheitswürfel liegen in einer Reihe. Dann bildest du aus ihnen ein flaches Quadrat. Wie viele Flächen kannst du jeweils von außen berühren, auch von unten?",
      "Zusammen haben die Würfel 24 Einzelflächen. Bei drei Berührungen bleiben 24 − 6 = 18 außen. Das Quadrat hat vier Berührungen, also nur 16 Außenflächen.",["6I"]]
   ],
   "6K":[
     ["An sechs Tagen wurden 4, 5, 0, 3, 5 und 13 Käfer gezählt. Bestimme Mittelwert, Median und häufigsten Wert. Begründe, warum du den Tag mit der Null nicht weglassen darfst.",
      "Der Mittelwert ist 30/6 = 5. Sortiert stehen 4 und 5 in der Mitte. Der Median ist 4,5. Am häufigsten kommt 5 vor. Eine beobachtete Null ist ein Messwert.",[]],
-    ["Drei von zehn beschrifteten Karten zeigen eine Eiche. Du ziehst viermal mit Zurücklegen und Mischen. Jedes Mal kommt die Eiche. Ist das unmöglich? Muss jetzt eine andere Karte folgen?",
+    ["Drei von zehn Karten zeigen eine Eiche. Du ziehst viermal blind. Nach jedem Zug legst du die Karte zurück und mischst gründlich. Jedes Mal siehst du eine Eiche. Ist das unmöglich? Muss beim nächsten Mal ein anderes Bild kommen?",
      "Nein zu beiden Fragen. Bei jeder gut gemischten Ziehung sind wieder drei der zehn gleich wahrscheinlichen Karten Eichen. Eine kurze Serie muss nicht im gleichen Verhältnis ausfallen.",["6G"]]
   ],
   "6L":[

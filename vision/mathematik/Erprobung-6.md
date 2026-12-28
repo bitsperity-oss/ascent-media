@@ -5,6 +5,19 @@ Versteht ein Kind vor dem ersten Klick das Problem? Kann es hinterher mit andere
 
 Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, messen**. Die Werke lassen sich einzeln anwählen. Nimm Papier, Stift und ein paar trockene Bohnen oder kleine Steine dazu. Beim ersten Mal genügt eine kurze Strecke. Das Kind darf überspringen, pausieren oder aufhören.
 
+## Vier Druckausgaben
+
+Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.
+
+| Ausgabe | Einsatz |
+|---|---|
+| Erste Runde | Heute nur die Bohnen auf Seite 1. An einem anderen Tag die Steine auf Seite 2, ohne den ersten Versuch daneben. Dafür einseitig drucken. |
+| Werkheft 6 | 77 Aufgaben in zwölf Themen, der Literbeweis und ein Blick aufs Dach der siebten Klasse. Für die eigenen Zeichnungen reicht oft ein einzelnes Blatt. Der letzte Bogen zum Falten beginnt auch bei beidseitigem Druck auf einem neuen Blatt. |
+| Karten 6 | Einseitig drucken und an den gestrichelten Linien trennen. Einige Tage später eine Frage mit neuen Zahlen ohne Vorlage bearbeiten lassen. |
+| Lösungswege 6 | Separat aufbewahren. Auf der ersten Seite stehen die Beobachtungshilfe und die Antworten zur ersten Runde. Es folgen Beispielwege mit Zeichnungen, Rückfragen und am Ende Hinweise zu den Karten. |
+
+**Für die Redaktion** erzeugt `npm run math:heft` nach `npm ci` mit installiertem Playwright-Chromium vier eigenständig lesbare HTML-Dateien und vier PDFs in `.look/math/Klasse6/`. Keine dieser Dateien gehört in Git. Der Generator prüft Schriften, Maßstab, Bildgrenzen, Überläufe und Seitenzahl. `node tools/math/heft/tour.js` testet die Themenblätter über den lokalen Player.
+
 ## Zehn Minuten am Bohnentisch
 
 1. **6A01 · Die Bohnen auf dem Tisch**

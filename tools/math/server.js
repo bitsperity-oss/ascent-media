@@ -8,6 +8,7 @@ import { pack,isWorkFile } from "@bitsperity/ascent-work";
 import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window";
 import { load } from "../../vision/mathematik/plan.mjs";
 import { paper } from "./paper.js";
+import { localSheets,materials } from "./heft/serve.js";
 import { yearInfo } from "./years.js";
 import { prepare as prepareProbes } from "./primer/index.js";
 
@@ -16,6 +17,8 @@ const root=fileURLToPath(new URL("../../works/",import.meta.url));
 const staticFiles=new Map([
   ["/",["text/html","./player.html"]],
   ["/player.js",["text/javascript","./player.js"]],
+  ["/heft.css",["text/css","./heft/book.css"]],
+  ["/heft-druck.js",["text/javascript","./heft/press.js"]],
   ["/player.css",["text/css","./player.css"]],
   ["/approach.js",["text/javascript","./primer/approach.js"]],
   ["/primer.css",["text/css","./primer.css"]],
@@ -82,6 +85,8 @@ export async function player({preview=[],port=0}={}) {
       year:yearInfo(plan.years.find(g=>g.topics.includes(topic)),topic),
       paper:works.length===topic.works.length?paper(plan,topic):undefined});
   }
+  const sheet=localSheets(plan);
+  for(const t of topics)if(t.paper)materials(t.id,t.paper.tasks);
   prepareProbes(topics,plan);
   const recent=new Map(),bundles=new Map();
   let descriptions;
@@ -101,6 +106,13 @@ export async function player({preview=[],port=0}={}) {
     res.setHeader("cross-origin-resource-policy","same-origin");
     const send=(kind,body)=>res.setHeader("content-type",kind).end(body);
     try {
+      if(path.startsWith("/heft/")){
+        const doc=sheet(path);
+        if(doc){
+          res.setHeader("content-security-policy","default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
+          return send(...doc);
+        }
+      }
       if(path==="/shell") return res.writeHead(200,SHELL_HEADERS).end(SHELL);
       if(path==="/catalogue") return send("application/json",JSON.stringify(topics));
       if(path==="/descriptions")return send("application/json",await (descriptions??=describe(ids)));

@@ -40,6 +40,12 @@ small{font-size:14px;color:#625442;margin-bottom:6px}
 .paper .source{margin:18px 0;padding:16px;background:#f5ebd6;border-left:3px solid #97502b;break-inside:avoid}
 .paper .source p{margin:0 0 8px;max-width:66ch}
 .paper .source a{color:#175d4d;font-size:16px}
+.paper .paper-figure{width:auto;height:auto;max-width:100%;margin-block:14px;aspect-ratio:auto}
+.workbooks{margin-block:14px 22px;gap:7px 12px}
+.workbooks a{font-size:16px;line-height:1.35;color:#175d4d;border:1px solid #175d4d66;border-radius:10px;padding:11px 14px;text-decoration:none}
+.workbooks a:hover{text-decoration:underline}
+.workbooks a:focus-visible{outline:3px solid #c67427}
+.workbooks a:first-child{color:#fff;background:#174d41}
 .recall{padding:24px;border-radius:20px;break-inside:avoid}
 .intro{background:#e2ecdf;padding:24px;border-radius:20px;margin-bottom:32px}
 .intro small{padding:0 0 8px;letter-spacing:.075em;text-transform:uppercase}

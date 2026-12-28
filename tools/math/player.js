@@ -63,6 +63,24 @@ function fold(title,body) {
   details.append(label("summary",title),label("p",body));
   return details;
 }
+function printLink(text,id){
+  const link=label("a",text);
+  link.href="/heft/6/"+id;
+  link.target="_blank";
+  link.rel="noopener noreferrer";
+  return link;
+}
+function printBooks(id){
+  const nav=label("nav","");
+  nav.className="workbooks";
+  nav.setAttribute("aria-label","Druckvorlagen für Klasse 6");
+  if(id==="6A")nav.append(printLink("Erste Runde · zwei Blätter","Erste-Runde"));
+  nav.append(printLink("Zeichenblätter "+id,id));
+  if(id==="6J")nav.append(printLink("Faltbogen","Faltbogen"));
+  nav.append(printLink("Ganzes Werkheft","Werkheft-6"),printLink("Karten für später","Karten-6"),
+    printLink("Lösungswege für die Begleitung",id==="6A"?"Loesungswege-6#beobachten":"Loesungswege-6#wege-"+id+"-1"));
+  return nav;
+}
 function sheet(topic) {
   const section=label("section","");
   const {tasks,recall,sources}=topic.paper;
@@ -71,6 +89,7 @@ function sheet(topic) {
     label("p","Bearbeite eine Aufgabe auf Papier und erkläre deinen Weg. Die Kürzel zeigen Verbindungen zu anderen Themen."+
       (tasks.some(task=>task.preview)?" Den Ausblick kannst du aufheben, bis du das angegebene Thema kennst.":"")),
     button("Aufgaben drucken",()=>window.print()));
+  if(topic.grade==="6")section.append(printBooks(topic.id));
   const list=label("ol","");
   for(const {text,url,label:title} of sources){
     const source=label("figure","");
@@ -90,6 +109,12 @@ function sheet(topic) {
       row.append(notice);
     }
     row.append(label("p",task.task),label("small",[(task.source??"BW")+" "+task.ref,...task.links].join(" · ")));
+    if(task.sample)row.append(label("p",task.sample));
+    for(const {src,alt} of task.figures??[]){
+      const drawing=document.createElement("img");
+      Object.assign(drawing,{src,alt,className:"paper-figure"});
+      row.append(drawing);
+    }
     if(task.check) row.append(fold("Mit einem Lösungsweg vergleichen",task.check));
     list.append(row);
   }
