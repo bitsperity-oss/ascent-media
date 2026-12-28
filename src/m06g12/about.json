@@ -1,0 +1,32 @@
+{
+  "name": "m06g12",
+  "title": {
+    "de": "Eine Karte für die Pflanzaktion"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Scale Factors"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 4.3,
+  "summary": {
+    "de": "Vom Papierplan zum Pflanztag. Berechne die Reihen, packe Saat samt Reserve ein und überprüfe den Zeitplan."
+  },
+  "description": {
+    "de": "Maßstab und Randabstand am Beet anwenden, Reihen von Zwischenräumen unterscheiden und eine Reserve auf den Saatbedarf aufschlagen. Eine feste Vorbereitungszeit von der teilbaren Arbeitszeit trennen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
