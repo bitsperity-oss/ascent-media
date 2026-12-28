@@ -147,6 +147,27 @@ export const walks={
     last:"Im Fass sind noch sechs Liter. Beide Pumpen teilen sich einen Schlauch und schaffen zusammen nur vier Liter pro Minute. Rufst du nach vier Minuten schon „Stopp“, wenn du 24 Liter brauchst?",
     explain:"Noch nicht. Nach vier Minuten hast du 6 + 4 · 4 = 22 Liter. Für die fehlenden zwei Liter musst du die Pumpen noch eine halbe Minute laufen lassen.",
     next:"Wie lange braucht ein ganzes Becken? Denk dir für jede Minute und jeden Wasserhahn eine kleine Portion Wasser."
+  },
+  "6H":{
+    name:"Die Kerbe im Blatt",field:"isometry",
+    kit:"Ein Blatt kariertes Papier, ein Stift und ein kleines durchscheinendes Stück Papier. Als Vorlage genügt ein Pfeil mit einer Kerbe auf nur einer Seite.",
+    steps:[
+      {id:"m06h01",name:"Drehen oder spiegeln?",
+        task:"Zeichne den Umriss des Blattes mit der Kerbe links auf das durchscheinende Papier. Lege den Stiel an eine waagerechte Linie. Dreh das Blatt eine halbe Runde um das Ende des Stiels.",
+        cue:"Schau auf die Kerbe. Wo müsste sie im ruhigen Wasser zu sehen sein?",
+        check:"Beim Drehen wandert die Kerbe nach rechts. Beim Spiegeln an der Wasserlinie bleibt sie links. Die Blattspitze zeigt beide Male nach unten. Die Spitze allein reicht also nicht zum Unterscheiden."},
+      {id:"m06h09",name:"Die Linie steht jetzt aufrecht",
+        task:"Lege das Blatt wieder mit der Spitze nach oben hin. Zeichne rechts daneben eine senkrechte Linie. Falte das durchscheinende Papier genau an dieser Linie.",
+        cue:"Verfolge Spitze und Kerbe getrennt. Woran würdest du erkennen, wenn jemand das Blatt nur nach rechts geschoben hätte?",
+        check:"Beim Schieben bleiben Spitze und Kerbe an denselben Seiten des Blattes. Beim Falten an der senkrechten Linie bleibt die Spitze oben. Die Kerbe wechselt auf die rechte Seite."},
+      {id:"m06h11",name:"Zwei Bewegungen auf einmal",
+        task:"Zeichne ein Achsenkreuz. Markiere die Kerbe vier Kästchen links und drei über dem Ursprung. Spiegle sie zuerst an der waagerechten Achse. Dreh danach das Bild eine halbe Runde um den Ursprung.",
+        cue:"Schaffst du es, mit nur einer Faltung an dieselbe Stelle zu kommen?",
+        check:"Die Kerbe kommt erst zu (−4 | −3), dann zu (4 | 3). Du kannst den Weg abkürzen, indem du den Ausgangspunkt an der senkrechten Achse spiegelst."}
+    ],
+    last:"Dein Punkt liegt auf einer schrägen Faltkante. Ein zweiter Punkt liegt nur ein Kästchen daneben. Welcher Punkt bleibt beim Falten an seinem Platz? Warum?",
+    explain:"Jeder Punkt auf der Falte ist sein eigenes Spiegelbild. Ein Punkt daneben wechselt die Seite und behält seinen senkrechten Abstand zur Falte.",
+    next:"Zeichne auf der Karte zuerst das Bild der Kerbe. Wie weit sind Punkt und Bildpunkt voneinander entfernt?"
   }
 };
 export function prepareTrials(topics,plan){

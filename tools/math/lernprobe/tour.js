@@ -50,7 +50,7 @@ try{
     if(values.shots)await p.screenshot({path:out+"/"+id+"-"+key+"-"+name+".png",fullPage:true});
   }
   async function fill(field,wrong=false){
-    const value=wrong?field.options?Object.keys(field.options).find(v=>![field.answer].flat().includes(v)):"999999991":field.answer;
+    const value=wrong?field.options?Object.keys(field.options).find(v=>![field.answer].flat().includes(v)):field.type==="pair"?"999999991 | 0":"999999991":field.answer;
     const where='input[name="warm-'+field.id+'"]';
     if(field.options){
       for(const token of [value].flat())await el(where+'[value="'+token+'"]').check();
@@ -115,6 +115,12 @@ try{
     await settle();
     assert.equal(await el(".drawing-ink").getAttribute("aria-label"),picture.explain);
     await check(id,"nachher");
+    if(fields[0].type==="pair"){
+      await el('input[name="warm-'+fields[0].id+'"]').fill("999999991");
+      await el(".warm-submit").click();
+      assert.equal(await el(".field").first().getAttribute("data-check"),"syntax");
+      assert.equal(await el(".warm-result").isVisible(),false);
+    }
     await fill(fields[0],true);
     await el(".warm-submit").click();
     assert.equal(await el(".field").first().getAttribute("data-check"),"retry");
