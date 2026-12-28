@@ -12,6 +12,7 @@ import { chart } from "../../shared/math/view/chart.js";
 import { curve } from "../../shared/math/view/plot.js";
 import { line,box,dot,label } from "../../shared/math/view/draw.js";
 import { sealed } from "../../shared/math/tasks/sealed.js";
+import { reveal } from "../../shared/math/tasks/reveal.js";
 
 const f=schoolPolynomial("x³-5"),step=newton(f),s0=step(2),s1=step(s0.next),s2=step(s1.next);
 const candidate=fixed(s2.next,8),q=step(candidate);
@@ -35,6 +36,32 @@ const microscope=sealed({paper:"tide",duration:2.5,
       label(ctx,name,g.x(z),g.y(3.9),{size:24,color:p.ink});
     }
   }});
+const descent=reveal({paper:"linen",duration:4.6,
+  alt:"Der Graph von x hoch drei minus fünf zwischen 1,66 und 2,04. Bei x₀ gleich 2 beginnt die Suche.",
+  explain:({done})=>done?"Der zweite Schritt landet schon so nah an der Nullstelle, dass der dritte im Bild nicht mehr zu trennen ist.":"Von der Kurve die Tangente hinab zur Achse, dann senkrecht zurück zur Kurve. Und wieder von vorn.",
+  paint({ctx,p,m,model}){
+    const g=plane([1.66,2.04],[-.6,3.4],[72,50,616,270]);
+    chart(ctx,p,g,{dx:.1,dy:1,yTitle:"f(x)",xTitle:"x"});
+    line(ctx,[g.point(1.66,0),g.point(2.04,0)],p.ink,2.2);
+    curve(ctx,g,f.value,p.mark,{width:5});
+    if(model.show)newtonTrace(ctx,p,g,f,s0,{walk:m.range(.2,1.3),back:m.range(1.3,2)});
+    if(model.done)newtonTrace(ctx,p,g,f,s1,{tangent:m.range(2,2.4),walk:m.range(2.4,3.4),back:m.range(3.4,4)});
+    dot(ctx,...g.point(2,3),8,p.other,p.paper,2);
+    for(const [x,name] of [[2,"x₀"],...(model.done?[[s0.next.number(),"x₁"],[s1.next.number(),"x₂"]]:[])])
+      label(ctx,name,g.x(x),g.y(0)+24,{size:27,face:"Fraunces",color:p.ink,halo:p.paper});
+  }});
+const remainder=reveal({paper:"night",duration:2.4,alt:"Eine Skala von −6 bis 6 Millionsteln. Der Bereich zwischen −5 und 5 ist hell.",
+  explain:({done})=>done?"Der Rest liegt im erlaubten Bereich. Gemessen ist hier die Höhe der Kurve.":"Der helle Bereich reicht fünf Millionstel nach beiden Seiten. Wo landet z³ − 5?",
+  paint({ctx,p,m,model}){
+    const X=v=>380+v*52,y=205;
+    label(ctx,"1 000 000 · (z³ − 5)",380,62,{size:33,face:"Fraunces",color:p.ink});
+    box(ctx,X(-5),y-46,X(5)-X(-5),92,p.other+"38",6);
+    line(ctx,[[X(-6),y],[X(6),y]],p.ink,3);
+    for(let v=-6;v<=6;v++)line(ctx,[[X(v),y-(v%5?8:46)],[X(v),y+(v%5?8:46)]],p.ink,v%5?1.8:3);
+    for(const v of [-5,0,5])label(ctx,String(v).replace("-","−"),X(v),y+75,{size:27,color:p.ink});
+    if(model.done)dot(ctx,X(q.y.number()*million*m.range(.2,1.8)),y,12,p.glow,p.paper,3);
+    label(ctx,model.done?"im hellen Bereich":"erlaubter Rest",380,y+135,{size:27,color:model.done?p.glow:p.ink});
+  }});
 const scratch={example:"(1,2^3 − 5) * 1000000",digits:14};
 exercise({lead:"Gesucht ist die positive Zahl r mit r³ = 5. Verwende f(x) = x³ − 5 und den Startwert 2. Die Eingaben erlauben ^ für Potenzen und das Dezimalkomma.",decoration:false,
   steps:[{tag:"Herleitung",title:"Achsenschnitt der Tangente",
@@ -53,7 +80,7 @@ exercise({lead:"Gesucht ist die positive Zahl r mit r³ = 5. Verwende f(x) = x³
     solution:"T(u) = 3 + 12(u − 2) = 12u − 21. Für x ≠ 0 gilt u − x = −(x³ − 5)/(3x²). Daraus folgt N(x) = (2x³ + 5)/(3x²). Bei x = 0 wäre die Tangente waagerecht auf Höhe −5."},
   {tag:"Drei Schritte",title:"Immer mit dem letzten Wert",
     question:"Wende N dreimal an. Gib den ersten Wert exakt und die beiden weiteren auf acht Nachkommastellen gerundet an. Behalte beim Weiterrechnen zusätzliche Stellen oder verwende Brüche.",
-    widget:calculation(null,{example:"(2*2^3 + 5)/(3*2^2)",digits:14}),
+    widget:calculation(descent,{example:"(2*2^3 + 5)/(3*2^2)",digits:14}),
     fields:[number("one","x₁",String(s0.next),{wrong:"Der erste Treffpunkt löst 12u − 21 = 0."}),
       rounded("two","x₂",fixed(s1.next,8),{wrong:"Setze jetzt 7/4 an beiden Stellen der Formel ein. Beachte die Klammern um den Nenner."}),
       rounded("three","x₃",candidate,{wrong:"Rechne mit x₂ weiter. Prüfe, wie die neunte Nachkommastelle die achte beeinflusst."})],
@@ -61,7 +88,7 @@ exercise({lead:"Gesucht ist die positive Zahl r mit r³ = 5. Verwende f(x) = x³
     solution:"x₁ = 7/4 = 1,75. Dann x₂ = 503/294 ≈ 1,71088435. Der dritte Schritt ergibt 190793987/111576969 ≈ 1,70997643. Acht angegebene Nachkommastellen sagen noch nichts darüber, wie viele davon zur wahren Wurzel passen."},
   {tag:"Rest",title:"Einsetzen statt weiterrechnen",
     question:"Verwende jetzt genau z = 1,70997643. Berechne 1 000 000 · (z³ − 5) auf zwei Nachkommastellen. Bleibt der absolute Rest unter fünf Millionsteln?",
-    widget:calculation(null,scratch),
+    widget:calculation(remainder,scratch),
     fields:[rounded("value","Rest in Millionsteln",scaled(q),{wrong:"Ziehe zuerst fünf ab. Multipliziere erst die gesamte Differenz mit einer Million. Setze z mit genau acht Nachkommastellen ein."}),
       choice("test","Folgerung",{a:"Ja, und damit stimmen acht Nachkommastellen der Wurzel.",b:"Ja. Geprüft ist der Abstand von z³ zu 5.",c:"Nein. Der berechnete Wert ist größer als eins."},"b",
         {wrong:"Vergleiche die Millionstel mit fünf. Unterscheide die Höhe der Kurve von der Entfernung zur gesuchten Stelle."})],

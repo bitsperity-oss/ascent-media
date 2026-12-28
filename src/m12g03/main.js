@@ -12,7 +12,8 @@ import { origin,spaceFrame } from "../../shared/math/models/space-frame.js";
 import { rightCorner3 } from "../../shared/math/view/angle-space.js";
 import { vector3 } from "../../shared/math/view/space.js";
 import { vectorProjection } from "../../shared/math/view/vector-projection.js";
-import { dot,label,group } from "../../shared/math/view/draw.js";
+import { dot,label,group,arrow,line } from "../../shared/math/view/draw.js";
+import { wedge } from "../../shared/math/view/angles.js";
 import { arrayMath,col } from "../../shared/math/view/array-math.js";
 import { notation,frac } from "../../shared/math/view/notation.js";
 
@@ -27,6 +28,27 @@ function perspective(ctx,p,k){
   if(k===1)rightCorner3(ctx,p,c,u,origin,v,{mark:.36});
   label(ctx,k===1?"Senkrechter Blick auf beide Äste":"Schrägansicht",380,363,{size:25,color:p.ink});
 }
+const bothWays=reveal({paper:"night",duration:3,alt:"Der Ast u von der Seite. Die z-Achse ist nach oben und nach unten eingezeichnet, dazu die Winkel α und β.",
+  explain:({done})=>done?"Beide Winkel liegen an derselben Geraden. Zusammen sind es 180°.":"Zwei Bezugsrichtungen, zwei Winkel. Welcher ist spitz, welcher stumpf?",
+  paint({ctx,p,m,model}){
+    const o=[300,205],s=72,up=[300,35],down=[300,375],tip=[o[0]+Math.sqrt(5)*s,o[1]-2*s];
+    line(ctx,[[90,o[1]],[560,o[1]]],p.grid,2.5);
+    wedge(ctx,p,up,o,tip,{r:66,ink:p.mark,t:model.done?m.range(.2,1.3):1});
+    wedge(ctx,p,tip,o,down,{r:92,ink:p.other,t:model.done?m.range(1.3,2.6):1});
+    arrow(ctx,o,up,p.other,3,15);
+    arrow(ctx,o,down,p.other,3,15,[8,7]);
+    arrow(ctx,o,tip,p.mark,6,20);
+    dot(ctx,...o,7,p.glow,p.paper,2);
+    label(ctx,"u",tip[0]+22,tip[1]-4,{size:33,face:"Fraunces",color:p.mark});
+    label(ctx,"+z",264,48,{size:26,color:p.other});
+    label(ctx,"−z",264,360,{size:26,color:p.other});
+    label(ctx,"α",345,92,{size:33,face:"Fraunces",color:p.mark});
+    label(ctx,"β",418,254,{size:33,face:"Fraunces",color:p.other});
+    if(model.done){
+      label(ctx,"α ≈ 48,19°",620,170,{size:31,color:p.mark});
+      label(ctx,"β ≈ 131,81°",620,254,{size:31,color:p.other});
+    }
+  }});
 exercise({decoration:false,lead:"Zwei gerade Äste haben vom gemeinsamen Ansatz aus die Richtungen u = (1 | 2 | 2) und v = (2 | 1 | −2). Die Zeichnung blickt schräg auf sie. Alle drei Achsen sind rechtwinklig und gleich skaliert.",
   steps:[{tag:"Lotprobe",title:"Lass dich vom Blickwinkel nicht täuschen",
     question:"Berechne die drei einzelnen Koordinatenprodukte und gib sie in der Reihenfolge x | y | z an. Addiere sie zum Skalarprodukt. Was bedeutet der Wert für die beiden Äste?",
@@ -60,7 +82,7 @@ exercise({decoration:false,lead:"Zwei gerade Äste haben vom gemeinsamen Ansatz 
     solution:"|u| = √(1 + 4 + 4) = 3. Es gilt u · e = 2 und |e| = 1. Daher cos α = 2/3. Das Vorzeichen zeigt, dass der Winkel zur positiven z-Achse spitz ist."},
   {tag:"Deutung",title:"Aufwärts oder abwärts?",
     question:"Berechne den Winkel von u zur positiven z-Achse in Grad auf zwei Nachkommastellen. Gib auch den Winkel zur negativen z-Achse an. Für den Arkuskosinus kannst du acos(…) verwenden. Runde erst am Ende.",
-    widget:calculation(null,{mode:"deg",example:"acos(…)"}),
+    widget:calculation(bothWays,{mode:"deg",example:"acos(…)"}),
     fields:[rounded("up","Zur positiven z-Achse","48,19",{unit:"°",mode:"deg",wrong:"Berechne den Arkuskosinus von 2/3 im Gradmaß. Der Winkel zum waagerechten Boden wäre sein Ergänzungswinkel zu 90°."}),
       rounded("down","Zur negativen z-Achse","131,81",{unit:"°",mode:"deg",wrong:"Drehst du die Bezugsrichtung um, ändert sich das Vorzeichen des Kosinus. Die beiden Winkel ergänzen sich zu 180°."})],
     hint:"Der Winkel zu einer gerichteten Achse liegt zwischen 0° und 180°. Vergleiche acos(2/3) mit acos(−2/3).",
