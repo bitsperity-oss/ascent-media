@@ -840,7 +840,8 @@
     "review-6H": "Von der Kerbe am Blatt über Winkelmessung, Konstruktionen und Formfamilien zur Ortslinie. Zwölf Werke mit Rückkehr auf zwei Bildschirmgrößen, 2.468 Antwortprüfungen, 612 Aufgabenbilder und 12.859 Zeitpunkte einschließlich ruhiger Ansicht. Achsen und Punktnamen bei der Drehung freigestellt. Abruf und Hefttransfer mit echtem Geodreieck ergänzt.",
     "m06i01": "Alle fünf Rechtecke mit zwölf Metern Schnur. Rand- und Innenansicht mit gezählten Einheitsstrecken und Quadratmetern. Eckgriff, Regler, Kartenwahl, Seitentausch und Neustart in acht Ansichten geprüft.",
     "m06i02": "Käfer und Randspur aus denselben zwölf Einheitsstrecken, zwei Reihen Einheitsquadrate innen. U und A getrennt hergeleitet und bei anderem Seitenverhältnis kontrolliert. 16 Schnitte und acht Ansichten.",
-    "m06i03": "Zehn mal zehn Bodenplatten mit Maus und Finger ausgelegt. In beide Richtungen zwischen Flächenmaßen übersetzt. Alle sechs benachbarten Faktoren vom Quadratmillimeter über Ar und Hektar bis zum Quadratkilometer exakt geprüft."
+    "m06i03": "Zehn mal zehn Bodenplatten mit Maus und Finger ausgelegt. In beide Richtungen zwischen Flächenmaßen übersetzt. Alle sechs benachbarten Faktoren vom Quadratmillimeter über Ar und Hektar bis zum Quadratkilometer exakt geprüft.",
+    "m06i04": "Flächentreue Verschiebung der abgeschnittenen Ecke. Bei äußerem Lot vier echte Teilrechtecke umgelegt. Zusammenhängende Rechteckränder und Erhaltung des Flächeninhalts bei verschieden geneigten Vorlagen geprüft. 14 Schnitte, Zwischenbilder, acht Ansichten."
   },
   "resume": null
 }

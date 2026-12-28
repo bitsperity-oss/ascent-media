@@ -1,0 +1,32 @@
+{
+  "name": "m06i04",
+  "title": {
+    "de": "Das schräge Beet wird gerade"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.15,
+  "summary": {
+    "de": "Schneide in Gedanken eine Ecke des Parallelogramms ab. Beobachte, wie auch aus einem sehr schrägen Beet ein Rechteck wird."
+  },
+  "description": {
+    "de": "Die senkrechte Höhe der schrägen Seitenlänge gegenüberstellen. Eine flächentreue Verschiebung am Beet nachvollziehen und den Schnitt auf den Fall einer außen liegenden Höhe übertragen. Dafür das Parallelogramm in schmalere Streifen zerlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
