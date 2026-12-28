@@ -1,0 +1,32 @@
+{
+  "name": "m06g02",
+  "title": {
+    "de": "Die nächste Reihe im Beet"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Sequences"
+  ],
+  "tags": [
+    "msc2020-97i30"
+  ],
+  "minutes": 2.033333333333333,
+  "summary": {
+    "de": "Baue mit jeder neuen Reihe eine Dreieckszahl auf und prüfe sie mit einer gedrehten Kopie des Beets."
+  },
+  "description": {
+    "de": "Von der einzelnen Reihe zur Gesamtzahl und zur Tabelle übergehen. Die Folge 1, 3, 6, 10 mit einer angegebenen Regel fortsetzen und zwei gleich große Treppen zu einem Rechteck verbinden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
