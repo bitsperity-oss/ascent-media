@@ -1,0 +1,33 @@
+{
+  "name": "m06k07",
+  "title": {
+    "de": "Eine Handvoll Regenwerte"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics",
+    "Measures of Center"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.45,
+  "summary": {
+    "de": "Ein trockener Tag und ein Platzregen. Wie viel Regen ist typisch für diese fünf Tage?"
+  },
+  "description": {
+    "de": "Fünf Regenhöhen in zeitlicher Folge und sortiert lesen. Minimum, Maximum, Spannweite, Modalwert und Median bestimmen. Das arithmetische Mittel mit vier Umfüllungen herstellen und die Wirkung eines starken Regens untersuchen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
