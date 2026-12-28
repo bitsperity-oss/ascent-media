@@ -7,6 +7,7 @@ test("the optional reader and its design ship together, including indirectly use
   const plan=load(),active=new Set();
   for(const group of [...plan.bridges,...plan.years.flatMap(t=>t.topics)]){
     for(const {id} of group.works){
+      if(!Object.hasOwn(plan.status.completed,id))continue;
       const read=name=>readFileSync(new URL("../../../works/"+id+"/"+name,import.meta.url),"utf8");
       const present=read("main.js").includes("http://www.w3.org/1998/Math/MathML");
       assert.equal(read("style.css").includes(".formula-sheet"),present,id);

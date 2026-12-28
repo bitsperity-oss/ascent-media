@@ -16,8 +16,7 @@ const keyList=topics.flatMap(t=>t.requires.map(from=>t.id+"/"+from));
 const keys=Object.keys(probes);
 
 test("Each prerequisite has one route to a specific earlier work, with its precise subject",()=>{
-  assert.equal(keyList.length,201);
-  assert.equal(keys.length,201);
+  assert.equal(keyList.length,keys.length);
   assert.deepEqual(new Set(keys),new Set(keyList));
   assert.deepEqual(topics.filter(t=>t.requires.length&&!t.prepare).map(t=>t.id),[]);
   assert.equal(new Set(keys.map(k=>probes[k].task)).size,keys.length);
@@ -37,10 +36,14 @@ test("Each prerequisite has one route to a specific earlier work, with its preci
     assert.ok(["E","F","V","K","B","D","U","T"].includes(ref.format),key);
     assert.equal(approach(home+"/"+ref.id,topics).work,ref.id);
     assert.deepEqual(path.field,plan.fields[ref.field]);
-    const url=new URL("../../../works/"+ref.id+"/work.json",import.meta.url);
-    const {place,tags}=JSON.parse(readFileSync(url));
-    assert.deepEqual(["Science","Mathematics",...path.field.path],place);
-    assert.ok(tags.includes("msc2020-"+path.field.msc.toLowerCase()),ref.id);
+    if(Object.hasOwn(plan.status.completed,ref.id)){
+      const url=new URL("../../../works/"+ref.id+"/work.json",import.meta.url);
+      const {place,tags}=JSON.parse(readFileSync(url));
+      assert.deepEqual(["Science","Mathematics",...path.field.path],place);
+      assert.ok(tags.includes("msc2020-"+path.field.msc.toLowerCase()),ref.id);
+    }else{
+      assert.ok(!Object.hasOwn(plan.status.completed,"review-"+topic.id),key);
+    }
     const quiz=earlier.works.find(w=>w.format==="P");
     assert.equal(path.quiz,quiz?.id,key);
     if(quiz)assert.equal(approach(home+"/"+quiz.id,topics).work,quiz.id);

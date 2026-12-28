@@ -7,7 +7,7 @@ import { chromium } from "playwright";
 import { mkdir } from "node:fs/promises";
 import assert from "node:assert/strict";
 
-const plan=load(),count=[...plan.years.flatMap(y=>y.topics),...plan.bridges].flatMap(t=>t.works).length;
+const plan=load(),count=[...plan.years.flatMap(y=>y.topics),...plan.bridges].flatMap(t=>t.works).filter(w=>Object.hasOwn(plan.status.completed,w.id)).length;
 const chosen=process.argv.slice(2);
 const sizes=[[1280,800],[390,844]].flatMap(([w,h])=>
   ["de","en"].flatMap(lang=>[false,true].map(calm=>[w,h,lang,calm])));

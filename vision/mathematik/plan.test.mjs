@@ -20,7 +20,8 @@ test('Jahreslisten und Themen verweisen in beiden Ansichten auf dieselben Werke'
 
 test('alle Katalogfragmente passen ergänzt um Testdaten ins Ascent-Schema', () => {
   const { works } = catalog(source)
-  assert.equal(works.length, 634)
+  const expected = [...source.bridges, ...source.years.flatMap(y => y.topics)].flatMap(t => t.works)
+  assert.deepEqual(works.map(w => w.name), expected.map(w => w.id))
   for (const work of works) {
     const result = readWorkJson(JSON.stringify({
       ...work, summary: 'Test', description: 'Test', languages: ['de'],
@@ -29,6 +30,20 @@ test('alle Katalogfragmente passen ergänzt um Testdaten ins Ascent-Schema', () 
     assert.deepEqual(result.place.slice(0, 2), ['Science', 'Mathematics'])
     assert.equal(result.duration, Math.round(work.minutes * 60))
     assert.ok(!JSON.stringify(work).includes('"solution"'))
+  }
+})
+
+test('abgenommene Themen und Jahre haben für jedes Werk einen Prüfbeleg', () => {
+  const { completed } = source.status
+  for (const year of source.years) {
+    if (completed['jahr-' + year.grade]) {
+      for (const t of year.topics) assert.ok(completed['review-' + t.id], t.id)
+    }
+  }
+  for (const t of [...source.bridges, ...source.years.flatMap(y => y.topics)]) {
+    if (completed['review-' + t.id]) {
+      for (const w of t.works) assert.ok(completed[w.id], w.id)
+    }
   }
 })
 

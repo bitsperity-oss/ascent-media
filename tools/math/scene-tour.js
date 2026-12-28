@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { mkdir } from "node:fs/promises";
 import { chromium } from "playwright";
+import { probes } from "./primer/index.js";
 import { sceneIndex } from "./scene-index.js";
 
 const root=new URL("../../.look/math/",import.meta.url);
@@ -135,7 +136,7 @@ async function test(width,height,quiet){
     await get("#library").evaluate(e=>e.open=true);
     await get("#clear").click();
     await get("#format").selectOption("primer");
-    assert.equal(await get("#results button").count(),201);
+    assert.equal(await get("#results button").count(),Object.keys(probes).length);
     await filter("7F 7C Abstand");
     assert.equal(await get("#results button").count(),1);
     await get('[data-id="vor-7F-7C"]').click();await wait();

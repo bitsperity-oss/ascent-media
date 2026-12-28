@@ -1,14 +1,17 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { load } from "../../../vision/mathematik/plan.mjs";
+import { load, catalog } from "../../../vision/mathematik/plan.mjs";
 import { records,search,disciplines,strands,views } from "../../../tools/math/guide-index.js";
 
 const plan=load();
 const metadata={};
+const available=w=>Object.hasOwn(plan.status.completed,w.id);
+const expected=catalog(plan).works.filter(w=>Object.hasOwn(plan.status.completed,w.name));
+const quizzes=plan.years.flatMap(y=>y.topics).flatMap(t=>t.works).filter(w=>w.format==="P"&&available(w));
 const topics=[...plan.years.flatMap(y=>y.topics),...plan.bridges].map(t=>({
   ...t,grade:t.id.startsWith("V")?"Brücken":t.id.slice(0,-1),
-  works:t.works.map(w=>{
+  works:t.works.filter(available).map(w=>{
     const url=new URL("../../../works/"+w.id+"/work.json",import.meta.url);
     const {summary,description,place,tags}=JSON.parse(readFileSync(url));
     metadata[w.id]={summary:summary.de,description:description.de,place,msc:tags[0].slice(8).toUpperCase()};
@@ -32,7 +35,7 @@ test("each strand visits one real topic per grade without skipping a year",()=>{
 });
 
 test("learner search covers each package in its published Science / Mathematics classification",()=>{
-  assert.equal(data.length,634);
+  assert.deepEqual(data.map(x=>x.work.id).sort(),expected.map(x=>x.name).sort());
   assert.equal(hits("").length,data.length);
   for(const {work,place,msc} of data){
     const definition=plan.fields[work.field];
@@ -55,7 +58,7 @@ test("German spelling, roles, codes, bridge and format filters compose",()=>{
   assert.ok(hits("groessen",{grade:"Brücken"}).some(h=>h.topic.id==="V5"));
   assert.deepEqual(hits("7f",{mode:"Faszination",subject:"Algebra"}).map(h=>h.work.id),["m07f01"]);
   assert.ok(hits("97H20",{format:"Erklärfilm"}).length>0);
-  assert.equal(hits("",{format:"Kurztest"}).length,84);
+  assert.deepEqual(hits("",{format:"Kurztest"}).map(x=>x.work.id),quizzes.map(w=>w.id));
   assert.equal(hits("7F",{grade:"8"}).length,0);
   assert.equal(hits("V3",{mode:"Verstehen"}).length,1);
 });
