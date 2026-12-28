@@ -58,7 +58,7 @@ export function turningBench({h=4,scale=65,pitch=.36}={}){
       dot(ctx,...u,17,gold,dark,2.8);
       label(ctx,"↔",...u,{color:dark,size:26,weight:600});
     }
-    haloLabel(ctx,{ink:ice,paper:dark},readout(z,2,{name:"x",unit:"cm"}),210,375,{size:26,width:6,weight:500});
+    haloLabel(ctx,{ink:ice,paper:dark},readout(z,2,{name:"x",unit:"cm"}),13,383,{size:25,width:6,weight:500,align:"left"});
     if(!hide){
       box(ctx,432,14,310,372,"#0c2928d9",28,"#f7cf7240");
       label(ctx,title,587,43,{size:27,color:"#fff3c7",face:"Fraunces",max:283});
