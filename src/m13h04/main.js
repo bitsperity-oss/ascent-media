@@ -144,7 +144,7 @@ sequence([
     [157,"Ein Pfeil der Länge 2 steht bei 300°. Multipliziere mit einer Zahl der Länge 3 und des Winkels 120°."],
     [165,"Der neue Pfeil ist sechs Einheiten lang. 420° zeigen genau so wie 60°. Der Übertritt über null ist kein Sprung im Bild."]]},
   {paint:powers,paper:"night",lines:[
-    [174,"Was passiert bei immer demselben Faktor? Starte bei 1. Multipliziere mit w = 1 + i, also mit Länge √2 und Winkel 45°."],
+    [174,"Starte bei 1. Multipliziere immer mit w = 1 + i. Der Betrag ist √2, der Winkel 45°."],
     [180,"Noch einmal mit w multiplizieren. Der Winkel verdoppelt sich auf 90°. Der Betrag ist jetzt (√2)² = 2."],
     [187,"Der dritte Schritt führt nach links oben. Rechne nach. 2i mal (1 + i) ist −2 + 2i."],
     [194,"Nach vier Schritten liegt der Punkt auf der negativen reellen Achse. Vier Faktoren √2 ergeben 4, viermal 45° ergeben 180°."]]},
