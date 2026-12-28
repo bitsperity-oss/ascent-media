@@ -1,3 +1,4 @@
+import { figurePoint } from "./stroke.js";
 import "./function-brush.css";
 import { mount } from "./mount.js";
 import { button,el,icon } from "./dom.js";
@@ -63,8 +64,9 @@ export function functionBrush({lead,width=760,height=400,grid,initial,quantum,de
     run.replaceChildren(icon(playing?"pause":"play"),playing?"Pause":age>=duration?"Wiederholen":age>0?"Fortsetzen":start);
   }
   function pointer(e,inside=false){
-    const r=canvas.getBoundingClientRect(),s=Math.min(r.width/width,r.height/height);
-    const [x,y]=grid.model(width/2+(e.clientX-r.left-r.width/2)/s,height/2+(e.clientY-r.top-r.height/2)/s);
+    const pos=figurePoint(canvas.getBoundingClientRect(),e,width,height);
+    if(!pos)return null;
+    const [x,y]=grid.model(...pos);
     if(inside&&(x<grid.x0||x>grid.x1||y<grid.y0||y>grid.y1))return null;
     return [Math.round(n*clamp((x-grid.x0)/(grid.x1-grid.x0))),limit(y)];
   }
@@ -84,6 +86,7 @@ export function functionBrush({lead,width=760,height=400,grid,initial,quantum,de
     view.request();
   }
   function stroke(pt){
+    if(!pt)return;
     values=paintSamples(values,prev??pt,pt);
     prev=pt;cursor=pt[0];refresh();
   }

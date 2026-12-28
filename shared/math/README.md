@@ -216,6 +216,38 @@ Eine Vergrößerung kann einen Unterschied sichtbar machen. Ob die behauptete Gr
 
 Bei abhängigen Eingaben liest die Prüffunktion alle zur Entscheidung benötigten Werte aus ihrem zweiten Argument. So kann `evaluate` nach einer Änderung gezielt die veralteten Rückmeldungen zurücknehmen. Eine korrekte Antwort zu einem anderen, unabhängigen Teil bleibt stehen. Im [Gegenbeispiel zum Pegel](../../src/m13k06/main.js) hängt der richtige Term von der selbst gewählten Höhe ab. Die Prüfung umfasst verschiedene richtige Konstruktionen.
 
+### Zeigen und ziehen
+
+Zuerst die per Tastatur erreichbare Eingabe bauen. Dann die Bewegung auf denselben Wert führen. Im [Regenversuch](../../src/m07j01/main.js) wählt die Hand den Messort. Beim [Farn](../../src/m12a01/main.js) steuert sie die Zahl der Schritte. Die [Pegelmarken](tasks/gauge.js) dürfen aneinander vorbeilaufen.
+
+- `pointer` stellt eine einzelne ganzzahlige Skala bereit. `drag` verbindet ein bereits vorhandenes Instrument mit einem Regler. Bei mehreren Griffen entscheidet `handles` am Anfang der Bewegung, welche Felder dazugehören. `setTick` lässt den Regler seine Grenzen anwenden und löst nur bei einer Änderung ein Eingabeereignis aus.
+- `figurePoint` rechnet die Fensterposition in dieselben Bildkoordinaten wie `picture` zurück. Das gilt auch bei freien Rändern oder einer gescrollten Seite. Bei einer unsichtbaren Fläche wartet man auf die nächste messbare Größe. Erst die jeweilige Aufgabe entscheidet über zulässige Positionen.
+- Für eine eigene Eingabe liefert `withStroke(canvas,view,select)` eine Ansicht mit gemeinsamer Aufräumfunktion. `select(x,y)` wählt genau einmal eine Schreibfunktion für das weitere Ziehen. Wenn die Rückmeldung im Ziehen eine Zeile gewinnt oder verliert, bleibt der Ursprung der Skala bis zum Loslassen stehen. Bei einem Abbruch bleibt die letzte echte Eingabe erhalten. Auch sehr schnelle Bewegungen ohne Zwischenmeldung berücksichtigen den Loslasspunkt. `captureDrag` übernimmt dieselbe Folge für Elemente außerhalb einer Zeichenfläche.
+- Das [Lichtraster](../../src/m08a01/main.js) ergänzt fehlende Zellen mit `gridLine`. Vorwärts und rückwärts werden dieselben Zellen berührt. Die Anfangszelle entscheidet, ob der ganze Strich Licht setzt oder löscht.
+
+In der Bedienprobe bringt `pauseAmbient(frame)` ein beim Start bewegtes Instrument zur Ruhe. Bei reduzierter Bewegung muss es schon stillstehen. Die [Lichter auf der Wiese](../../src/m08a01/tour.js) vergleichen dafür auch das Bild vor und nach einem bewussten Start.
+
+`node tools/math/pointer-tour.js` unterdrückt im Testfenster absichtlich alle Bewegungsmeldungen zwischen Drücken und Loslassen. Die Probe prüft Maus, Touch, Abbruch, Tastatur, die Höhe der Seite und den letzten Punkt im räumlichen Zeichenfeld.
+
+### Längen anlegen, zerlegen und wieder zusammensetzen
+
+Die [Leisten](view/lengths.js) teilen sich eine Maserung und einen Maßstab.
+`unit` gibt die Breite einer Einheit im Bild an. Die Einkerbungen am Rand
+gehen immer in Einerschritten. `part` setzt eigene Schnittmarken quer dazu.
+`offset` verschiebt nur den Ausschnitt der Holztextur. Beim Abtragen des
+Rests behält das Holz so seine Maserung.
+
+Im [euklidischen Algorithmus](../../src/m07a04/main.js) bekommt `measureRods`
+jeweils eine Zeile von `remainders`, die längere Leiste oben. Der erste
+Fortschritt legt gleich lange Kopien an, der zweite führt den Rest auf die
+untere Bahn. Die ganze Länge steht links außerhalb der Teilstücke. Dieselben
+Kerben helfen beim [Gegenbeispiel](../../src/m07a06/main.js), eine verbleibende
+Lücke auch ohne Farbe zu erkennen.
+
+Bei den [Glocken](../../src/m07a08/main.js) wechselt `brook` den Himmel über
+einer einzigen Messspur. Eine Sandtextur gehört hinter die Marken. So bleibt
+die Zeitachse auch mitten in der Dämmerung lesbar.
+
 ### Beschriftungen und Lesedauer messen
 
 ```sh

@@ -1,8 +1,9 @@
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,snap,bounds}){
   const button=name=>frame.getByRole("button",{name:new RegExp("^"+name)});
   const flow=frame.locator(".readings");
   assert.match(await flow.innerText(),/2 l durch A, 4 l durch B, 6 l durch C/);
-  await button("Pause").click();
+  await pauseAmbient(frame);
   await button("Auslauf").click();
   await snap("zusammen");
   await button("Wehr C").click();

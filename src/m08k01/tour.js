@@ -1,9 +1,9 @@
 import { dial } from "../../tools/math/scale.js";
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,size,bounds,snap}){
   const note=frame.locator(".remark"),c=frame.locator("canvas");
   const click=name=>frame.getByRole("button",{name,exact:true}).click();
-  const pause=frame.getByRole("button",{name:"Pause"});
-  if(await pause.count())await pause.click();
+  await pauseAmbient(frame);
   await click("Auffalten");
   assert.match(await note.innerText(),/sieben/);
   await click("Von oben");await snap("netz");

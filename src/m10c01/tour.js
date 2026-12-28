@@ -1,7 +1,8 @@
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,size,page,bounds,snap}){
   const c=frame.locator("canvas"),read=frame.locator("output");
   const button=name=>frame.getByRole("button",{name});
-  await button("Pause").click();
+  await pauseAmbient(frame);
   assert.match(await read.innerText(),/86 %.*55 %/);
   await c.focus();await c.press("Home");
   assert.match(await read.innerText(),/0 %.*Achse/);

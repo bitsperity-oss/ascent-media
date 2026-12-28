@@ -1,4 +1,5 @@
 import { el,button } from "../stage/dom.js";
+import { withStroke } from "../stage/stroke.js";
 import { picture } from "../view/picture.js";
 import { clamp } from "../core/numbers.js";
 import { transitions } from "../core/transitions.js";
@@ -25,8 +26,9 @@ export function specimens({levels,initial=0,history=[],measure,paint,alt,stepTex
       return {playing:moving,reduced,paint,paper,model:{value:value.value,n:full(),k,kept,moving}};
     });
     function time(j){
-      k=clamp(Math.round(j),0,full());
-      sync();
+      const next=clamp(Math.round(j),0,full());
+      if(next===k)return;
+      k=next;sync();
     }
     function choose(j){
       const fraction=k/full();
@@ -53,20 +55,12 @@ export function specimens({levels,initial=0,history=[],measure,paint,alt,stepTex
       tween.change("value",height(),performance.now(),ui.calm.matches?0:340);
       view.request();
     }
-    const move=e=>{
-      const b=canvas.getBoundingClientRect();
-      time(full()*clamp((.81-(e.clientY-b.y)/b.height)/.67));
-    };
-    canvas.onpointerdown=e=>{
-      if(!e.isPrimary||e.button!==0)return;
-      canvas.setPointerCapture(e.pointerId);move(e);
-    };
-    canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))move(e);};
     count.oninput=()=>choose(count.valueAsNumber);
     clock.oninput=()=>time(clock.valueAsNumber);
     tray.append(row(variable,count,nText),row(period,clock,tText),el("div",{},last,save));
     container.append(canvas,tray);
     ui.calm.addEventListener("change",sync);sync();
-    return {request:sync,destroy(){view.destroy();ui.calm.removeEventListener("change",sync);}};
+    const instrument={request:sync,destroy(){view.destroy();ui.calm.removeEventListener("change",sync);}};
+    return withStroke(canvas,instrument,()=>((x,y)=>time(full()*clamp((.81-y/400)/.67))));
   };
 }

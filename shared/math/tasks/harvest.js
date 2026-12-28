@@ -1,3 +1,4 @@
+import { figurePoint } from "../stage/stroke.js";
 import { picture } from "../view/picture.js";
 import { el,button } from "../stage/dom.js";
 import { transitions } from "../core/transitions.js";
@@ -71,18 +72,21 @@ export function harvestBoard({key="loads",initial=[0,0,0],limit=10,variants=fals
       update(key,counts);sync();
     }
     const position=e=>{
-      const r=canvas.getBoundingClientRect();
-      return Math.max(0,Math.min(2,Math.round(((e.clientX-r.left)*760/r.width-134)/246)));
+      const pos=figurePoint(canvas.getBoundingClientRect(),e);
+      if(pos)return Math.max(0,Math.min(2,Math.round((pos[0]-134)/246)));
     };
     canvas.onpointerdown=e=>{
-      if(!e.isPrimary||e.button!==0)return;
-      pointer={id:e.pointerId,from:position(e)};
+      if(pointer||!e.isPrimary||e.button!==0)return;
+      const from=position(e);
+      if(from==null)return;
+      pointer={id:e.pointerId,from};
       canvas.setPointerCapture(e.pointerId);
     };
-    canvas.onpointercancel=canvas.onlostpointercapture=()=>{pointer=null;};
+    canvas.onpointercancel=canvas.onlostpointercapture=e=>{if(pointer?.id===e.pointerId)pointer=null;};
     canvas.onpointerup=e=>{
       if(e.pointerId!==pointer?.id)return;
       const {from}=pointer,to=position(e);pointer=null;
+      if(to==null)return;
       if(from!==to)change(from,to);
       else if(free())change(null,to);
       else change(from,null);

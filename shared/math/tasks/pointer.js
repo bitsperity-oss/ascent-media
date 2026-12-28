@@ -1,3 +1,4 @@
+import { withStroke } from "../stage/stroke.js";
 import { picture } from "../view/picture.js";
 import { el,button } from "../stage/dom.js";
 import { clamp } from "../core/numbers.js";
@@ -37,21 +38,11 @@ export function pointer({key="position",label,min=0,max,start=min,describe=Strin
       update(key,choice);
       reflect();
     }
-    function move(e){
-      const b=canvas.getBoundingClientRect();
-      const scale=Math.min(b.width/width,b.height/height);
-      const x=width/2+(e.clientX-b.left-b.width/2)/scale;
-      const y=height/2+(e.clientY-b.top-b.height/2)/scale;
+    function move(x,y){
       const chosen=typeof pick==="function"?pick(x,y):min+(x-left)/(right-left)*(max-min);
       if(Number.isFinite(chosen)) set(chosen);
     }
-    canvas.onpointerdown=e=>{
-      if(!pick||!e.isPrimary||e.button!==0) return;
-      canvas.setPointerCapture(e.pointerId);
-      move(e);
-    };
-    canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))move(e);};
     reflect();
-    return view;
+    return pick?withStroke(canvas,view,()=>move,{width,height}):view;
   };
 }

@@ -1,3 +1,4 @@
+import { figurePoint } from "../stage/stroke.js";
 import { picture } from "../view/picture.js";
 import { el,button } from "../stage/dom.js";
 import { edgeKey } from "../models/paper-solid.js";
@@ -99,7 +100,9 @@ export function wire({points,all,hidden=[],fixed=[],step=1,alt,paper="linen",pre
     function nearest(e){
       const b=canvas.getBoundingClientRect();
       const k=Math.min(b.width/760,b.height/400);
-      const x=380+(e.clientX-b.left-b.width/2)/k,y=200+(e.clientY-b.top-b.height/2)/k;
+      const pos=figurePoint(b,e);
+      if(!pos)return null;
+      const [x,y]=pos;
       const dist=([,pt])=>Math.hypot(x-pt[0],y-pt[1]);
       const best=Object.entries(positions).sort((a,b)=>dist(a)-dist(b))[0];
       return dist(best)<Math.max(28,19/k)?best[0]:null;
@@ -107,17 +110,19 @@ export function wire({points,all,hidden=[],fixed=[],step=1,alt,paper="linen",pre
     let down;
     canvas.style.touchAction="none";canvas.style.cursor="crosshair";
     canvas.onpointerdown=e=>{
-      if(opened||e.button!==0||!e.isPrimary)return;
-      down=nearest(e);
-      if(down)canvas.setPointerCapture(e.pointerId);
+      if(down||opened||e.button!==0||!e.isPrimary)return;
+      const key=nearest(e);
+      if(!key)return;
+      down={id:e.pointerId,key};
+      canvas.setPointerCapture(e.pointerId);
     };
     canvas.onpointerup=e=>{
-      if(!down||!e.isPrimary)return;
-      const k=nearest(e);
-      if(k){if(k===down)choose(k);else connect(down,k);}
+      if(down?.id!==e.pointerId)return;
+      const {key}=down,k=nearest(e);
       down=null;
+      if(k){if(k===key)choose(k);else connect(key,k);}
     };
-    canvas.onpointercancel=()=>{down=null;};
+    canvas.onpointercancel=canvas.onlostpointercapture=e=>{if(down?.id===e.pointerId)down=null;};
     container.append(canvas,tray,el("div",{class:"actions"},style,undo,replay),caption);
     sync();
     ui.calm.addEventListener("change",drawing.request);

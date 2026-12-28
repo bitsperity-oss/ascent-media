@@ -1,3 +1,4 @@
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,snap,bounds,page}){
   const slider=frame.getByRole("slider",{name:"Anteil links"});
   const text=frame.locator(".remark");
@@ -5,7 +6,7 @@ export default async function({assert,frame,snap,bounds,page}){
   await frame.getByRole("button",{name:"Rinde anheben"}).click();
   await slider.press("End");
   await slider.press("Home");
-  await frame.getByRole("button",{name:"Pause"}).click();
+  await pauseAmbient(frame);
   assert.match(await text.innerText(),/0 % links, 100 % rechts.*draußen/);
   await snap("leer");
   await page.emulateMedia({reducedMotion:"reduce"});

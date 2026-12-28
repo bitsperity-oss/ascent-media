@@ -49,7 +49,9 @@ function paint({ctx,m,model}){
 const view=picture(canvas,t=>{
   if(running&&prev!=null)clock+=Math.min(.075,(t-prev)/1000);
   prev=t;
-  return {paint,model,paper:"night",t:clock,playing:running,reduced:ui.calm.matches};
+  // Start with a steady glow under reduced motion. A deliberate start
+  // still works, and pausing preserves the last visible constellation.
+  return {paint,model,paper:"night",t:clock,playing:running,reduced:!running&&clock===0};
 });
 const pause=button("",()=>{running=!running;prev=null;sync();});
 ui.tools.append(pause,button("Abstände zurücksetzen",()=>{step.reset();gap.reset();hue=0;sync();},"reset","round"));

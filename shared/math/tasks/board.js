@@ -1,3 +1,4 @@
+import { figurePoint } from "../stage/stroke.js";
 import "./board.css";
 import { el,button } from "../stage/dom.js";
 import { sketch,sideNames } from "../models/sketch.js";
@@ -108,8 +109,8 @@ export function board({base,operations,unit=1,radii=[],paper="linen",alt,underla
     tool.onchange=()=>{status.replaceChildren();select();};
     canvas.onclick=e=>{
       if(["angle","median","line","segment","radius","circle","foot"].includes(tool.value)){
-        const {left,top,width,height}=canvas.getBoundingClientRect();
-        const q=[(e.clientX-left)*760/width,(e.clientY-top)*400/height];
+        const q=figurePoint(canvas.getBoundingClientRect(),e);
+        if(!q)return;
         const names=Object.keys(data.points).sort((a,b)=>distance(data.points[a],q)-distance(data.points[b],q));
         const name=names[0];
         if(distance(data.points[name],q)>45)return;

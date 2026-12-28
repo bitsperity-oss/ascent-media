@@ -1,9 +1,10 @@
 import { drag } from "../../tools/math/drag.js";
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function(ctx){
   const {assert,frame,snap,bounds,page}=ctx,canvas=frame.locator("canvas");
   const press=name=>frame.getByRole("button",{name}).click();
   const read=()=>frame.locator(".readings").innerText();
-  await press("Pause");
+  await pauseAmbient(frame);
   assert.match(await read(),/Exponent 0,5.*25,13 ml/);
   await canvas.press("Home");assert.match(await read(),/Schnitt bei 0 cm.*Fläche ≈ 0 cm²/);
   await canvas.evaluate(e=>{

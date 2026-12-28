@@ -28,12 +28,17 @@ export default async function({assert,frame,page,snap,bounds,size}){
   assert.equal(numbers[0],numbers[1]);
   await frame.getByRole("button",{name:"Zurücksetzen"}).click();
   await frame.getByRole("button",{name:"Mengen sammeln"}).click();
-  await page.waitForTimeout(1400);
-  await frame.getByRole("button",{name:"Pause"}).click();
-  await snap("sammeln");
-  await frame.getByRole("button",{name:"Fortsetzen"}).click();
-  await page.emulateMedia({reducedMotion:"reduce"});
-  await frame.getByRole("button",{name:"Wiederholen"}).waitFor();
+  if(await frame.evaluate(()=>matchMedia("(prefers-reduced-motion: reduce)").matches)){
+    assert.equal(await frame.getByRole("button",{name:"Pause"}).count(),0);
+    assert.equal(await frame.getByRole("button",{name:"Wiederholen",exact:true}).count(),1);
+  }else{
+    await page.waitForTimeout(1400);
+    await frame.getByRole("button",{name:"Pause"}).click();
+    await snap("sammeln");
+    await frame.getByRole("button",{name:"Fortsetzen"}).click();
+    await page.emulateMedia({reducedMotion:"reduce"});
+  }
+  await frame.getByRole("button",{name:"Wiederholen",exact:true}).waitFor();
   await c.scrollIntoViewIfNeeded();await snap("voll");await bounds();
   await frame.getByRole("button",{name:"Leeren"}).click();
   assert.match(await report.innerText(),/≈ 0 l/);

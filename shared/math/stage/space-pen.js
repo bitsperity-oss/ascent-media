@@ -1,3 +1,4 @@
+import { figurePoint } from "./stroke.js";
 import { mount } from "./mount.js";
 import { el,button } from "./dom.js";
 import { picture } from "../view/picture.js";
@@ -81,9 +82,8 @@ export function spacePen({initial,frame,paint,lead,box=[[0,6],[0,6],[0,5]],width
     cursor=q;ghost=false;sync();
   }
   function read(e){
-    const b=canvas.getBoundingClientRect(),s=Math.min(b.width/width,b.height/height);
-    const pos=[(e.clientX-b.left-b.width/2)/s+width/2,(e.clientY-b.top-b.height/2)/s+height/2];
-    return frame(angle).coords(pos,axis,cursor[axis]);
+    const pos=figurePoint(canvas.getBoundingClientRect(),e,width,height);
+    if(pos)return frame(angle).coords(pos,axis,cursor[axis]);
   }
   canvas.onpointerdown=e=>{
     if(!e.isPrimary||e.button!==0||held!==undefined)return;
@@ -97,7 +97,11 @@ export function spacePen({initial,frame,paint,lead,box=[[0,6],[0,6],[0,5]],width
     }
   };
   canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>{
-    if(e.pointerId===held){finish();sync();}
+    if(e.pointerId!==held)return;
+    if(e.type==="pointerup"&&drawing){
+      const pt=read(e);if(pt)append(pt);
+    }
+    finish();sync();
   };
   canvas.onkeydown=e=>{
     if(held!==undefined)return;

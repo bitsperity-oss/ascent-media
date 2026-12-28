@@ -1,3 +1,4 @@
+import { figurePoint } from "./stroke.js";
 import { mount } from "./mount.js";
 import { el,button } from "./dom.js";
 import { picture } from "../view/picture.js";
@@ -60,13 +61,13 @@ export function sketchpad({lead,initial,tools,paint,describe,within,width=760,he
     }
   }
   function pointer(e){
-    const r=canvas.getBoundingClientRect(),s=Math.min(r.width/width,r.height/height);
-    return [(e.clientX-r.left-r.width/2)/s,(r.height/2-e.clientY+r.top)/s];
+    const pos=figurePoint(canvas.getBoundingClientRect(),e,width,height);
+    if(pos)return [pos[0]-width/2,height/2-pos[1]];
   }
   canvas.onpointerdown=e=>{
     if(!e.isPrimary||e.button!==0||held!=null)return;
     const pt=pointer(e);
-    if(!within(pt))return;
+    if(!pt||!within(pt))return;
     if(draft)finish();
     held=e.pointerId;canvas.setPointerCapture(held);
     key=false;draft=[];append(pt);sync();
@@ -74,12 +75,12 @@ export function sketchpad({lead,initial,tools,paint,describe,within,width=760,he
   canvas.onpointermove=e=>{
     if(held!==e.pointerId||!draft)return;
     const pt=pointer(e);
-    if(within(pt))append(pt);
+    if(pt&&within(pt))append(pt);
   };
   canvas.onpointerup=e=>{
     if(held!==e.pointerId)return;
     const pt=pointer(e);
-    if(within(pt))append(pt);
+    if(pt&&within(pt))append(pt);
     finish();
   };
   canvas.onpointercancel=canvas.onlostpointercapture=e=>{

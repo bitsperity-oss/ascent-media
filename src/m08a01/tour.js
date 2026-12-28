@@ -1,4 +1,5 @@
 import { dial } from "../../tools/math/scale.js";
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,page,snap,bounds}){
   const cell=frame.locator(".tiles button").first(),caption=frame.locator(".count");
   assert.match(await caption.innerText(),/45 Lichter/);
@@ -19,7 +20,20 @@ export default async function({assert,frame,page,snap,bounds}){
   await dial(frame,"Abstand",10);await dial(frame,"Höhe je Schritt",2);
   await frame.getByRole("button",{name:/Erste Farbe/}).click();
   await snap("stufen");await bounds();
-  await frame.getByRole("button",{name:"Pause"}).click();
+  await pauseAmbient(frame,"Leuchten");
+  const glow=frame.locator(".sky canvas");
+  const changes=()=>glow.evaluate(async canvas=>{
+    const next=()=>new Promise(resolve=>requestAnimationFrame(resolve));
+    await next();await next();
+    const before=canvas.toDataURL();
+    for(let i=0;i<5;i++)await next();
+    return before!==canvas.toDataURL();
+  });
+  assert.equal(await changes(),false,"In Ruhe bleibt auch das Bild stehen");
+  await frame.getByRole("button",{name:"Leuchten",exact:true}).click();
+  assert.equal(await changes(),true,"Nach dem Start verändert sich die Helligkeit");
+  await frame.getByRole("button",{name:"Pause",exact:true}).click();
+  assert.equal(await changes(),false);
   await frame.getByRole("button",{name:"Abstände zurücksetzen"}).click();
   assert.equal(await frame.getByRole("slider",{name:"Höhe je Schritt"}).inputValue(),"1");
 }

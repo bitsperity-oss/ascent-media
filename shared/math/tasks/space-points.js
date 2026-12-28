@@ -1,3 +1,4 @@
+import { figurePoint } from "../stage/stroke.js";
 import { el,button } from "../stage/dom.js";
 import { picture } from "../view/picture.js";
 import { decimal } from "../view/plot.js";
@@ -64,8 +65,8 @@ export function spacePoints({frame:c,targets,alt,step=1,axes={},before,after,pap
       sync();
     };
     canvas.onclick=e=>{
-      const r=canvas.getBoundingClientRect(),s=Math.min(r.width/760,r.height/400);
-      const pos=[(e.clientX-r.left-r.width/2)/s+380,(e.clientY-r.top-r.height/2)/s+200];
+      const pos=figurePoint(canvas.getBoundingClientRect(),e);
+      if(!pos)return;
       const q=c.coords(pos,axis(),value());
       if(q)write(q.map((x,j)=>j===axis()?value():Math.round(x/step)*step));
     };

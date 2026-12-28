@@ -1,3 +1,4 @@
+import { gridLine } from "../core/grid-line.js";
 import { el } from "../stage/dom.js";
 import "./tiles.css";
 
@@ -12,11 +13,11 @@ export function tiles({cols,rows,points=[],label="Zeichenfeld",change}){
   const cells=new Set(points.map(([x,y])=>y*cols+x));
   const read=()=>coords.filter((_,i)=>cells.has(i));
   let active=0,stroke;
-  function set(i,on){
+  function set(i,on,batch=false){
     if(cells.has(i)===on)return;
     if(on)cells.add(i);else cells.delete(i);
     buttons[i].setAttribute("aria-pressed",String(on));
-    change(read());
+    if(!batch)change(read());
   }
   function focus(i){
     if(!buttons[i])return;
@@ -39,10 +40,10 @@ export function tiles({cols,rows,points=[],label="Zeichenfeld",change}){
         if(!e.detail)set(i,!cells.has(i));
       },
       onpointerdown:e=>{
-        if(!e.isPrimary||e.button!==0)return;
+        if(stroke||!e.isPrimary||e.button!==0)return;
         e.preventDefault();
         board.setPointerCapture(e.pointerId);
-        stroke={id:e.pointerId,on:!cells.has(i)};
+        stroke={id:e.pointerId,on:!cells.has(i),at:[x,y]};
         focus(i);
         set(i,stroke.on);
       }
@@ -50,13 +51,20 @@ export function tiles({cols,rows,points=[],label="Zeichenfeld",change}){
     board.append(b);
     return b;
   });
-  board.onlostpointercapture=e=>{if(stroke?.id===e.pointerId)stroke=null;};
-  board.onpointermove=e=>{
-    if(!stroke||stroke.id!==e.pointerId||!board.hasPointerCapture(e.pointerId))return;
+  const release=e=>{if(stroke?.id===e.pointerId)stroke=null;};
+  board.onpointercancel=board.onlostpointercapture=release;
+  function paint(e){
+    if(!stroke||stroke.id!==e.pointerId)return;
     const rect=board.getBoundingClientRect();
     const x=Math.floor(cols*(e.clientX-rect.left)/rect.width),y=Math.floor(rows*(e.clientY-rect.top)/rect.height);
-    if(x>=0&&x<cols&&y>=0&&y<rows)set(y*cols+x,stroke.on);
-  };
+    if(x<0||x>=cols||y<0||y>=rows){stroke.at=null;return;}
+    const size=cells.size;
+    for(const [u,v] of gridLine(stroke.at??[x,y],[x,y]))set(v*cols+u,stroke.on,true);
+    stroke.at=[x,y];
+    if(cells.size!==size)change(read());
+  }
+  board.onpointermove=e=>{if(board.hasPointerCapture(e.pointerId))paint(e);};
+  board.onpointerup=e=>{paint(e);release(e);};
   return {board,read,clear(){
     for(const i of cells)buttons[i].setAttribute("aria-pressed","false");
     cells.clear();

@@ -9,6 +9,16 @@ export default async function({assert,frame,page,snap,bounds,size}){
   assert.ok(await save.isDisabled());
   await dial(frame,"Teilung",5);
   await c.scrollIntoViewIfNeeded();
+  await c.evaluate(el=>{
+    const top=el.getBoundingClientRect().top;
+    el.dataset.drift="0";
+    const note=event=>{
+      if(event.type==="pointermove"&&!event.buttons)return;
+      const diff=Math.abs(el.getBoundingClientRect().top-top);
+      el.dataset.drift=String(Math.max(Number(el.dataset.drift),diff));
+    };
+    for(const type of ["pointerdown","pointermove","pointerup"])el.addEventListener(type,note,true);
+  });
   const box=await c.boundingBox(),x=box.x+box.width*.66;
   const y=k=>box.y+box.height*k;
   if(size==="phone"){
@@ -21,6 +31,7 @@ export default async function({assert,frame,page,snap,bounds,size}){
     await page.mouse.move(x,y(.82));await page.mouse.down();
     await page.mouse.move(x,y(.1),{steps:10});await page.mouse.up();
   }
+  assert.ok(+await c.getAttribute("data-drift")<1,"Zeilenumbruch unter dem Farn verschiebt den Maßstab");
   assert.equal(await time.inputValue(),"12");
   assert.match(await note.innerText(),/2,613/);
   await page.waitForTimeout(430);await snap("monat");await bounds();

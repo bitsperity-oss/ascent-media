@@ -1,3 +1,4 @@
+import { figurePoint } from "./stroke.js";
 import { mount } from "./mount.js";
 import { el,button,icon } from "./dom.js";
 import { picture } from "../view/picture.js";
@@ -58,12 +59,12 @@ export function instrument({lead,initial,advance,draw,commands,touch,keys,descri
     frame.request();
   }
   function point(e){
-    const r=canvas.getBoundingClientRect();
-    const scale=Math.min(r.width/width,r.height/height);
-    return [width/2+(e.clientX-r.left-r.width/2)/scale,height/2+(e.clientY-r.top-r.height/2)/scale];
+    return figurePoint(canvas.getBoundingClientRect(),e,width,height);
   }
   canvas.addEventListener("pointerdown",e=>{
-    if(held!=null||!e.isPrimary||e.button!==0||!touch(state,point(e),true))return;
+    if(held!=null||!e.isPrimary||e.button!==0)return;
+    const pos=point(e);
+    if(!pos||!touch(state,pos,true))return;
     held=e.pointerId;
     canvas.setPointerCapture(held);
     // At the end of a scrolled page a shorter reading would otherwise
@@ -72,7 +73,9 @@ export function instrument({lead,initial,advance,draw,commands,touch,keys,descri
     sync();
   });
   function move(e){
-    if(held===e.pointerId&&touch(state,point(e),false))sync();
+    if(held!==e.pointerId)return;
+    const pos=point(e);
+    if(pos&&touch(state,pos,false))sync();
   }
   function release(e){
     if(held!==e.pointerId)return;

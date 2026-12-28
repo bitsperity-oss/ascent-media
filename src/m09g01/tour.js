@@ -1,8 +1,9 @@
 import { dial } from "../../tools/math/scale.js";
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,snap,bounds}){
   const note=frame.locator(".remark");
   const pick=name=>frame.getByRole("button",{name,exact:true}).click();
-  await pick("Pause");
+  await pauseAmbient(frame);
   await pick("Zylinder");await dial(frame,"Schnitthöhe",100);
   assert.match(await note.innerText(),/Zylinder bei 100/);await snap("zylinder");
   await pick("Kegel");assert.match(await note.innerText(),/Punkt/);

@@ -1,4 +1,5 @@
 import { dial } from "../../tools/math/scale.js";
+import { pauseAmbient } from "../../tools/math/pause.js";
 export default async function({assert,frame,size,bounds,snap}){
   const note=frame.locator(".remark"),c=frame.locator("canvas");
   await frame.getByRole("button",{name:"Winkel messen"}).click();
@@ -12,7 +13,7 @@ export default async function({assert,frame,size,bounds,snap}){
   if(size==="phone")await c.tap(opts);else await c.click(opts);
   assert.match(await note.innerText(),/gleich weit.*90°/);
   await frame.getByRole("button",{name:"Fächer ausblenden"}).click();
-  await frame.getByRole("button",{name:"Pause"}).click();
+  await pauseAmbient(frame);
   await c.scrollIntoViewIfNeeded();await snap("wasser");await bounds();
   await frame.getByRole("button",{name:"Zurücksetzen"}).click();
   assert.match(await note.innerText(),/näher an B/);
