@@ -1,0 +1,32 @@
+{
+  "name": "m06k01",
+  "title": {
+    "de": "Wo die meisten Blüten stehen"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 1.8333333333333333,
+  "summary": {
+    "de": "Schiebe einen Zählrahmen über die Wiese. Wie viel sagt die schönste Stelle über das Ganze?"
+  },
+  "description": {
+    "de": "Mit einem Quadratmeter die Blütenköpfe erfassen. Einen gezielt gewählten Ausschnitt, drei mögliche Starts für jedes dritte Feld und die vollständige Zählung in allen 18 Feldern vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

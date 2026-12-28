@@ -112,4 +112,5 @@ export default {
   m06j10:"Ein Baustein soll in doppelter Größe entstehen. Brauchst du dann zweimal so viel Band für den unteren Rand, zweimal so viel Papier und zweimal so viel Holz? Prüfe jede Behauptung einzeln.",
   m06j11:"Ein Wasserbehälter steht im Regal. Erst liest du seine Innenmaße, dann bestimmst du, wie hoch das Wasser nach dem Eingießen steht. Beim zweiten Behälter kommt dieselbe Menge auf einen anderen Boden.",
   m06j12:"Ein Dorf aus Holz braucht Farbe. Zwei Klötze werden zusammengeleimt und das fertige Haus wird rundum bemalt. Finde heraus, warum du die Holzmengen einfach addieren kannst und bei der Farbe genauer hinsehen musst.",
+  m06k01:"Ein Quadratmeter voller Blüten mitten auf einer Wiese. Wächst nebenan genauso viel? Ziehe den Holzrahmen über das Gras und entscheide, welche Stelle du der Gärtnerei zeigen würdest.",
 };
