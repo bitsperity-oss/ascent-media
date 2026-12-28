@@ -30,15 +30,15 @@ function principal({ctx,p,m}){
   group(ctx,{opacity:m.range(18,21)},()=>label(ctx,keep>.5?"206 € auf dem Konto":"6 € Zinsen",380,366,{size:34,color:p.mark}));
 }
 function cents({ctx,p,m}){
-  const split=m.range(3,10),lower=m.range(14,20);
-  group(ctx,{opacity:split},()=>{
+  const split=m.range(4,10),lower=m.range(14,20);
+  group(ctx,{opacity:m.range(5,10)},()=>{
     box(ctx,39,23,682,109,p.soft,12);
     label(ctx,"200 €",169,76,{size:35,color:p.ink});
     arrow(ctx,[276,77],[467,77],p.mark,3,14);
     label(ctx,"3 %",370,53,{size:24,color:p.mark});
     label(ctx,"6 €",578,76,{size:37,color:p.mark});
   });
-  group(ctx,{opacity:1-split},()=>title(ctx,p,"206 €"));
+  group(ctx,{opacity:1-m.range(2.5,5)},()=>title(ctx,p,"206 €   =   200 €   +   6 €",76));
   for(let i=0;i<6;i++){
     const x=101+111*i;
     const y=mix(166,198,split);

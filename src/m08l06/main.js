@@ -2,6 +2,9 @@ import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { label,box,line,group } from "../../shared/math/view/draw.js";
+import { beaker } from "../../shared/math/view/amount.js";
+import { chart,series } from "../../shared/math/view/chart.js";
+import { plane } from "../../shared/math/models/plane.js";
 import { storage } from "../../shared/math/models/storage.js";
 
 const drum=storage({initial:5,rate:3,capacity:50});
@@ -27,6 +30,22 @@ function compare({ctx,p,m,model}){
     });
   }
 }
+const minutes=plane([0,12],[0,40],[80,56,600,262]);
+const outflow=reveal({paper:"tide",alt:"Ein Behälter mit 40 l und einer Marke bei 16 l. Jede Minute fließen 4 l ab.",
+  explain:({done})=>done?"Nach sechs Minuten sind es 16 l, nach zehn Minuten null. Danach bleibt die Linie am Boden.":"Der Pegel sinkt bis zur Marke. Zähle, wie viel bis dahin abgeflossen ist.",
+  paint({ctx,p,m,model}){
+    if(model.done){
+      chart(ctx,p,minutes,{dx:2,dy:8,yTitle:"Vorrat in l",xTitle:"Zeit in min",size:22});
+      const t=12*m.range(.1,2.2);
+      series(ctx,p,minutes,t<=10?[[0,40],[t,40-4*t]]:[[0,40],[10,0],[t,0]],{marks:[[6,16],[10,0]].filter(([a])=>a<=t)});
+      return;
+    }
+    const low=model.show?m.range(.2,2.2):0;
+    const at=beaker(ctx,p,{x:310,y:342,unit:6.9,capacity:43,w:210,volume:40-24*low,markers:[0,16,40],size:26,parts:.25});
+    line(ctx,[[190,at(16)],[468,at(16)]],p.mark,3,[9,7]);
+    label(ctx,"Marke",515,at(16),{size:27,color:p.mark});
+    label(ctx,"− 4 l je Minute",588,118,{size:30,color:p.other,face:"Fraunces"});
+  }});
 shortTest({decoration:false,lead:"Im Fass sind schon 5 l. Gleichmäßig kommen 3 l pro Minute hinzu. Das Fass fasst 50 l und es fließt nichts ab.",
  steps:[
  {tag:"Rückwärts",title:"Wann ist die Marke erreicht?",question:"Bei 23 l sitzt eine Kerbe. Wie viele Liter fehlen am Anfang und wie lange dauert es, bis das Wasser die Kerbe erreicht?",
@@ -44,7 +63,7 @@ shortTest({decoration:false,lead:"Im Fass sind schon 5 l. Gleichmäßig kommen 3
       {wrong:"Vergleiche die Änderung gegenüber Minute null nach sechs und nach zwölf Minuten."})],
   hint:"Bei doppelter Zeit verdoppelt sich der Term 3t. Welcher Summand bleibt unverändert?",
   solution:"Zu Beginn sind es 5 l. Nach zwölf Minuten sind es 5 + 3 · 12 = 41 l, keine 46 l. Nur der Zuwachs hat sich von 18 auf 36 l verdoppelt."}],
- ending:"Ein proportionaler Zusammenhang hätte bei t = 0 den Wert null. Hier ist der Vorrat von Anfang an um 5 l größer als der proportionale Zuwachs."}, {title:"Diesmal fließt Wasser ab",
+ ending:"Ein proportionaler Zusammenhang hätte bei t = 0 den Wert null. Hier ist der Vorrat von Anfang an um 5 l größer als der proportionale Zuwachs."}, {title:"Diesmal fließt Wasser ab",widget:outflow,
   question:"Im Behälter sind 40 l. Pro Minute fließen gleichmäßig 4 l ab. Wann bleiben 16 l übrig? Was passiert, wenn seit dem Start doppelt so viel Zeit wie bis zu diesem Zeitpunkt vergeht?",
   fields:[number("t","Zeit bis 16 l übrig sind",6,{unit:"min",wrong:"Bis 16 l übrig sind, müssen 24 l abfließen."}),
     number("empty","Zeit bis zum leeren Behälter",10,{unit:"min",wrong:"Verteile die gesamten 40 l auf Abschnitte von je 4 l."}),

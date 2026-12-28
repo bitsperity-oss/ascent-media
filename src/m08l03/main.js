@@ -47,8 +47,8 @@ function scale({ctx,p,m}){
   const t=m.at(track([0,0],[4,0],[28,6,linear]));
   height(ctx,p,t,{clock:m.reduced?0:m.t,marks,stream:m.t>=4});
   group(ctx,{opacity:m.range(22,27)},()=>{
-    box(ctx,400,103,276,60,p.paper,10,p.ink);
-    text(ctx,p,"h(t) = 8 + 4t",538,133,30);
+    box(ctx,550,222,200,60,p.paper,10,p.ink);
+    text(ctx,p,"h(t) = 8 + 4t",650,252,28);
   });
 }
 function brim({ctx,p,m}){
