@@ -7,18 +7,22 @@ import { mix } from "../../shared/math/core/numbers.js";
 const face={face:"Fraunces",size:32};
 function unit({ctx,p,m}){
   const first=m.range(1,6), second=m.range(9,14);
-  const a=beaker(ctx,p,{x:219,y:348,w:160,unit:221,capacity:1.35,parts:1,volume:first});
-  line(ctx,[[126,a(1)],[699,a(1)]],p.ink,2,[7,6]);
+  const vessel={y:348,w:160,unit:221,capacity:1.35,parts:1};
+  const left=219,right=540;
+  const a=beaker(ctx,p,{...vessel,x:left,volume:first});
+  // The shared level ends at the glass walls. Leave both outer scales clear.
+  const guide=mix(left,right,m.range(7,10))+vessel.w/2;
+  line(ctx,[[left-vessel.w/2,a(1)],[guide,a(1)]],p.ink,2,[7,6]);
   group(ctx,{opacity:m.range(7,10)},()=>{
-    const b=beaker(ctx,p,{x:540,y:348,w:160,unit:221,capacity:1.35,parts:1,
+    const b=beaker(ctx,p,{...vessel,x:right,
       volume:second*(1-.5*m.range(18,21)),markers:[0,1],tickRight:true,refine:4,reveal:m.range(22,25)});
     const k=m.range(24,27);
     for(let i=1;i<=4;i++)group(ctx,{opacity:k},()=>{
-      label(ctx,i,540,b((i-.5)/4),{size:25,color:p.ink});
+      label(ctx,i,right,b((i-.5)/4),{size:25,color:p.ink});
     });
   });
   group(ctx,{opacity:m.range(27,30)},()=>{
-    label(ctx,"2 von 4",540,55,{...face,color:p.mark});
+    label(ctx,"2 von 4",right,55,{...face,color:p.mark});
   });
 }
 function stripes({ctx,p,m}){
