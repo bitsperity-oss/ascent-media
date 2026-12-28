@@ -12,12 +12,18 @@ function station({ctx,p,m}){
 function anchor({ctx,p,m}){
   const d=Math.round((5-5*m.range(7,15)+5*m.range(22,27))*10)/10;
   const z=coordinate(d);
-  group(ctx,{x:245,y:192-(ice+d*unit)*.54,sx:.54},()=>lake({ctx,m,model:{depth:d,show:false,caption:false}}));
-  line(ctx,[[90,192],[717,192]],p.mark,3,[6,6]);
-  label(ctx,"0",55,192,{...face,color:p.mark});
-  const v=192-z*unit*.54;
-  arrow(ctx,[185,192],[185,v],p.other,4,14);
-  label(ctx,signed(z)+" m",117,v<175?v:v+27,{...face,color:p.ink});
+  const left=245,scale=.54;
+  group(ctx,{x:left,y:192-(ice+d*unit)*scale,sx:scale},()=>lake({ctx,m,model:{depth:d,show:false,caption:false}}));
+  // The inset has its own zero line, tick labels and zero marker.
+  line(ctx,[[51,192],[left,192]],p.mark,3,[6,6]);
+  line(ctx,[[left+760*scale,192],[717,192]],p.mark,3,[6,6]);
+  label(ctx,"0",30,192,{...face,color:p.mark});
+  const v=192-z*unit*scale;
+  if(z===0)dot(ctx,198,v,5,p.other);
+  else arrow(ctx,[198,192],[198,v],p.other,4,14);
+  // Stay level with the stone, even for the last few centimetres above zero.
+  box(ctx,52,v-23,128,46,p.paper);
+  label(ctx,signed(z)+" m",116,v,{...face,color:p.ink,max:123});
   box(ctx,251,7,260,40,"#11344df0",19);
   label(ctx,"Bezugspunkt",381,27,{...face,size:26,color:p.ink});
   if(m.t>15) group(ctx,{opacity:m.range(15,18)},()=>{
