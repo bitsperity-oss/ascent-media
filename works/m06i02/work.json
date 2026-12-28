@@ -1,0 +1,32 @@
+{
+  "name": "m06i02",
+  "title": {
+    "de": "Zwölf Schritte außen herum"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.0833333333333335,
+  "summary": {
+    "de": "Begleite den Käfer einmal um das ganze Beet. Lege danach dieselbe Fläche mit Quadratmetern aus."
+  },
+  "description": {
+    "de": "Am selben Rechteck den zurückgelegten Weg und die Anzahl ausgelegter Einheitsquadrate vergleichen. Umfang und Fläche mit ihren Einheiten aus der Addition gegenüberliegender Längen und aus gleichen Reihen ableiten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
