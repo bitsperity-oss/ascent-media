@@ -1,0 +1,33 @@
+{
+  "name": "m06j12",
+  "title": {
+    "de": "Zwei Kisten werden ein Haus"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4.05,
+  "summary": {
+    "de": "Baue zwei kleine Häuser mit gleich viel Holz. Welches braucht weniger Farbe?"
+  },
+  "description": {
+    "de": "An einem Stufenbau Volumen und Oberfläche unterscheiden. Beim Aufklappen die beiden Leimflächen erkennen und die gesamte Außenfläche einschließlich der Unterseite bestimmen. Einen alternativen Entwurf prüfen und die Entscheidung selbst begründen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
