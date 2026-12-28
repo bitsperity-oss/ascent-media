@@ -30,7 +30,7 @@ export async function sceneBook(graph,catalog,{fresh=false,primer}={}){
   let html=await read("tools/math/scenes.html");
   for(const name of [commonStyle,"shared/math/stage/detail.css","shared/math/stage/formula-reader.css","tools/math/scenes.css"]){
     const href=name.startsWith("tools/")?"./scenes.css":"../../"+name;
-    const css=(await read(name)).replaceAll("url(fonts/","url(../../shared/together/public/fonts/");
+    const css=(await read(name)).replaceAll("url(fonts/","url(../../shared/math/type/");
     html=html.replace('<link rel="stylesheet" href="'+href+'">',()=>"<style>"+css+"</style>");
   }
   html=html.replace('<script type="module" src="./scenes.js"></script>',()=>[

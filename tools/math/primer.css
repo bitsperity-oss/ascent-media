@@ -21,7 +21,9 @@
 .primer :is(.warm-home,.warm-controls,.warm-book),.detail button,.primer .drawing-tools button{
   display:flex;gap:8px;align-items:center
 }
-.primer .warm-home{justify-content:space-between;font-size:16px;margin-block:6px 12px}
+.primer .warm-home{justify-content:space-between;font-size:16px;margin-block:6px 12px;flex-wrap:wrap}
+.primer .warm-home .ear{width:44px;display:grid;place-items:center;padding:0}
+.primer .warm-home .ear[aria-pressed=false]{border-style:dashed}
 .warm-home a,.primer .warm-next,.warm-quiz{display:inline-flex;align-items:center}
 .primer nav{margin-bottom:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr));align-items:stretch}
 .primer nav a{overflow-wrap:anywhere;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;

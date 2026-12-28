@@ -1,4 +1,5 @@
 import "./film.css";
+import "./cinema.css";
 import "./detail.css";
 import "./formula-reader.css";
 import { openDetail,pointInShot,detailButton } from "./detail.js";
@@ -7,6 +8,7 @@ import { mount } from "./mount.js";
 import { clock } from "../core/time.js";
 import { filmClip } from "../models/film-clip.js";
 import { reel } from "../core/reel.js";
+import { soundtrack } from "../audio/sync.js";
 import { picture } from "../view/picture.js";
 
 // Each cut has its own drawing, caption and optional chapter or symbolic line.
@@ -17,6 +19,11 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
   const duration=Number(root.dataset.seconds);
   const clip=filmClip({cues,paint,paper},duration);
   const player=reel(duration);
+  const score=soundtrack(ui.sound,JSON.parse(root.dataset.effects??"[]"));
+  // A single quiet frame gives the question time. Starting the film
+  // is the deliberate gesture that unlocks sound in the Ascent window.
+  let opening=true;
+  root.dataset.opening="true";
   let chapter=-1, lastSecond=-1, wasPlaying=false, sent=false;
   const frame=el("canvas",{role:"img"});
   const formula=el("div",{class:"symbol"});
@@ -27,7 +34,7 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
   const parts=[];
   script.append(summary);
   const block=el("div",{class:"film-panel"},frame);
-  const lower=el("div",{class:"film-copy"},formula,caption);
+  const lower=el("div",{class:"film-copy"},ui.aim.intent,formula,caption);
   content.append(block,lower);
   const seek=el("input",{type:"range","aria-label":"Filmzeit",min:0,max:duration,step:0.1,value:0});
   const time=el("output",{class:"time","aria-live":"off"});
@@ -40,7 +47,7 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
   function enlargeAt(event){
     if(detail?.open)return;
     if(player.playing)toggle();
-    const still=pictureAt(player.read(performance.now()));
+    const still=pictureAt(opening?Number(root.dataset.still??0):player.read(performance.now()));
     const {cue}=still.model;
     const point=event&&pointInShot(frame,still,event);
     const modal=openDetail(still,{point,stamp:clock(still.t),caption:cue.say,math:cue.math,alt:cue.alt??cue.say});
@@ -48,18 +55,42 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
     modal.addEventListener("close",()=>{if(detail===modal)detail=null;},{once:true});
   }
   const enlarge=detailButton(()=>enlargeAt(),"Bildlupe öffnen und Film anhalten");
-  frame.addEventListener("click",event=>{if(!player.playing&&!dragging)enlargeAt(event);});
-  foot.replaceChildren(nav,el("div",{class:"film-options"},enlarge,script),status);
+  frame.addEventListener("click",event=>{
+    if(opening)toggle();
+    else if(!player.playing&&!dragging)enlargeAt(event);
+  });
+  const theatre=button("Kinomodus",()=>{
+    const active=root.classList.toggle("theatre");
+    theatre.setAttribute("aria-pressed",String(active));
+    theatre.title=active?"Zum hellen Bild zurück":"Kinomodus";
+    root.scrollIntoView({block:"start"});
+  },"theatre","cinema-mode round");
+  theatre.setAttribute("aria-pressed","false");
+  foot.replaceChildren(nav,el("div",{class:"film-options"},ui.ear,theatre,enlarge,script),status);
+  ui.aim.recall.addEventListener("click",()=>{
+    if(!ui.aim.intent.hidden&&player.playing)toggle();
+  });
+  function start(){
+    if(!opening)return;
+    opening=false;
+    if(parts[chapter])parts[chapter].removeAttribute("aria-current");
+    chapter=-1;
+    delete root.dataset.opening;
+    ui.aim.open(false);
+  }
   const end=button("Weiter",()=>finish(), "next","primary continue");
   function mark() {
-    const label=player.playing ? "Pause" : sent ? "Wiederholen":"Start";
+    const label=opening?"Film starten":player.playing?"Pause":sent?"Wiederholen":"Start";
     pause.setAttribute("aria-label",label);
     pause.title=label;
     pause.replaceChildren(icon(player.playing?"pause":sent?"reset":"play"));
+    if(opening)pause.append("Film starten");
     root.dataset.playing=String(player.playing);
+    if(!player.playing)score.reset();
   }
   function finish() {
     if(sent) return;
+    score.reset();
     sent=true;
     mark();
     status.textContent="Filmende";
@@ -70,6 +101,9 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
     });
   }
   function jump(t,play=player.playing) {
+    start();
+    score.reset();
+    ui.aim.open(false);
     const now=performance.now();
     if(sent && t<duration) {host.restart();sent=false;status.textContent="";}
     player.seek(t,now);
@@ -81,8 +115,12 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
     const now=performance.now();
     if(player.playing) player.pause(now);
     else {
+      start();
+      ui.aim.open(false);
+      ui.sound.enable();
       if(sent) {host.restart(); sent=false;status.textContent="";}
       player.play(now);
+      score.update(player.read(now),true,player.rate);
     }
     mark();screen.request();
   }
@@ -91,7 +129,8 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
   }
   const screen=picture(frame,now=>{
     const t=player.read(now);
-    const shot=pictureAt(t);
+    score.update(t,player.playing,player.rate);
+    const shot=pictureAt(opening?Number(root.dataset.still??0):t);
     const {index,cue}=shot.model;
     if(index!==chapter){
       if(parts[chapter]) parts[chapter].removeAttribute("aria-current");
@@ -101,7 +140,8 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
       formula.textContent=cue.math??"";
       frame.setAttribute("aria-label",cue.alt??cue.say);
       root.dataset.cue=index;
-      host.mark(index);
+      root.dataset.scene=shot.paper;
+      if(!opening)host.mark(index);
     }
     if(!dragging) seek.value=String(t);
     if(lastSecond!==Math.floor(t)){
@@ -158,7 +198,6 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
     if(detail?.open)detail.close();
     jump(cues[i].at);
   });
-  player.play(performance.now());
   mark();
   return {player,jump};
 }

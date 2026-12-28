@@ -62,6 +62,41 @@ Im Bausteinverzeichnis nach „Jahreskarte“ suchen und die Vorschau öffnen. D
 - [Kartenebenen](view/map-layers.js) zeichnen die Nachbarauflösungen im selben Koordinatensystem und blenden nur im überstehenden Rand über. Für ein einzelnes Werk genügt `mapLayers` mit einem kleinen Speicher. Für die [Jahreskarte](../../tools/math/guide-art.js) zeichnet ein [Worker](../../tools/math/guide-map.js) die sieben Raster einmal. Die Kamerafahrt verwendet nur diese Bilder. Ohne Bewegungen springt die Darstellung direkt zur Zielstufe. Es laufen keine Animationen weiter, wenn das Bild steht.
 - Die [Landschaft](scenes/catchment-map.js) ist ein gezeichnetes Modell. Fläche und Maßstab beziehen sich auf die waagerechte Projektion. Das Dach bleibt an der Stelle (0, 0), während Pflanzen, Wege und die Umgebung hinzukommen. Die Grundfläche von 3 m² entspricht der Regensituation in 7L. Der sichtbare Ausschnitt ist anfangs 11,25 m² und zuletzt 46 080 m² groß.
 
+## Den ersten Blick und den Ton planen
+
+Jedes Werk stellt beim Öffnen seinen Anlass vor. Bei einer Aufgabe gehört die Leitfrage zum ersten Versuch. Bei einem Film bleibt das gewählte Bild stehen, bis jemand **Film starten** drückt. Später holt **Worum geht’s?** die Frage zurück, ohne Eingaben oder Filmzeit zu verlieren. **Kinomodus** vergrößert das Bild im vorhandenen Ascent-Fenster und legt es auf einen dunklen Grund. Lupe, Mitlesen, Ton und Zeit bleiben zugänglich.
+
+Die [Regie](../../vision/mathematik/einstiege/index.js) ist nach Jahrgängen getrennt. Der Bau übernimmt nur den Eintrag zu diesem Werk. Während der Redaktion greift die Bühne für noch offene Einträge auf die deutsche Kurzbeschreibung zurück. Für ein neues Werk zwei Fragen klären. Wofür braucht jemand jetzt genau diese Mathematik? Was im ersten Bild hilft, das Problem zu bemerken? Beim Kurztest den Rechenweg offenlassen. Bei einem Film eine sichtbare Sache zum Verfolgen anbieten.
+
+```js
+// Interaktiver Einstieg
+m07f01: "Drei Kinder teilen sich 15 Kiesel. Können alle gleich viele bekommen, wenn du nur einen Stein umlegst?",
+// Film mit Standbild bei 4 s und Wassergeräusch bei 8 s, hier gekürzt
+m07b01: ["Darfst du nach der Wasserhöhe entscheiden, wer mehr zu trinken hat?", 4,
+  [0, "wind", -.43, .45, .65], [8, "water", -.06]]
+```
+
+Hinter der Filmfrage steht die Zeit des Standbilds in Sekunden. Darauf folgen Einträge der Form `[Sekunde, Klang, Ort, Zielort, Pegel, Abspielrate]`. Die ersten beiden Angaben genügen. Links ist −1, die Mitte 0, rechts 1. Beim Vorführen ordnet die [Tonspur](audio/sync.js) die Einträge der Filmzeit zu. Sprünge, Pausen und Tempowechsel verwerfen vorgemerkte Ereignisse. Eine Lücke im Plan darf still bleiben. Eine sichtbare Handlung wie die Landung eines Kiesels ist ein guter Grund für einen Klang. Ein Untertitelwechsel allein reicht nicht.
+
+| Anlass | Verfügbare Klänge |
+|---|---|
+| Berührung, Stein und Verriegelung | `tap`, `stone`, `scatter`, `lock` |
+| Papier, gezeichnete Linie, Flug, Drehung | `paper`, `line`, `wing`, `turn` |
+| Wasser und Luft | `drop`, `water`, `flow`, `wind` |
+| Erste Sicht, kleiner Lichtreflex | `reveal`, `glint` |
+| Bestätigung, Abschluss, Selbstkontrolle und Hilfe | `check`, `close`, `compare`, `show` |
+
+Die [Materialien](audio/material.js) verbinden vier kurze Aufnahmen von Sound mit berechneten Schwingungen und Raumreflexionen. [take-sound.js](../../tools/math/take-sound.js) schneidet, filtert und komprimiert die Geräusche bei der Herstellung einmalig. Die Aufnahme dauert nach dem Schnitt insgesamt 1,094 s. Gespeichert sind 9 846 Byte ADPCM in [takes.js](audio/takes.js). Jedes fertige Werk verwendet das gleiche eigenständige Modul `sound.js`. Git speichert denselben Dateiinhalt einmal. Im Player bleibt der Tonschalter beim Werkwechsel im selben Tab erhalten. Eine richtige Antwort, eine Selbstprüfung und eine geöffnete Lösung sind unterschiedliche Ereignisse. Fehler lösen kein Warnsignal aus. Sämtliche Informationen sind auch stumm zugänglich.
+
+Die mitgelieferten Schriften Tal Sans und Tal Text sind Teilmengen der vorhandenen OFL-Schriften. Die [Herstellung](../../tools/math/typefaces.py) erhält die verwendeten Zeichen, die variablen Strichstärken und bei Tal Text die optischen Größen. Die Dateinamen und internen CSS-Kürzel bleiben für die vorhandenen Zeichenfunktionen stabil. Beide Original-Lizenzdateien werden beigelegt. Für den normalen Bau braucht es weder Python noch FFmpeg.
+
+```sh
+node --test shared/math/tests/direction.test.js shared/math/tests/sound.test.js
+node tools/math/sound-tour.js chromium
+node tools/math/sound-tour.js firefox 390 1280
+node tools/math/sound-tour.js webkit 390 1280
+```
+
 ## Ein Werk bauen
 
 - Das [Fachverzeichnis](../../vision/mathematik/faecher.json) und der [Plan](../../vision/mathematik/README.md) liefern die Metadaten. `descriptor(id, summary, description)` erzeugt das deutsche `about.json`. Ein Werk hat eigene Texte, Aufgaben, Szenen und eine Vorschau in `src/<id>`. Die Prüfliste, Lösungen anderer Werke und Produktionsdaten werden nie in das Paket kopiert.

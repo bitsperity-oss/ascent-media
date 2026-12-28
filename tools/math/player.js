@@ -14,6 +14,9 @@ function button(text,handler,active) {
   return element;
 }
 let handle,sequence=0,map,finder,primer,returnTo;
+// Only the audio switch carries across titles, and only in this tab.
+let soundOn=true;
+const listening={get:()=>soundOn,set:value=>{soundOn=value;}};
 function page(active){
   get("show").hidden=true;
   get("library").hidden=false;
@@ -210,7 +213,7 @@ async function render() {
       page("primer");
       get("browse").href="#"+gate.topic.id;
       get("valley").href="#tal/"+(gate.topic.year?gate.topic.grade:7);
-      primer=kit.showPrimer(get("guide"),topics,gate,origin===gate.home);
+      primer=kit.showPrimer(get("guide"),topics,gate,origin===gate.home,listening);
       return;
     }
   }
@@ -246,6 +249,11 @@ async function render() {
   handle=openWork(get("mount"),parcel,{
     shell:"/shell",title:work.title,languages:[params.get("language")||"de"],
     spot:params.get("spot")??undefined,
+    stored:{"math-sound":soundOn?"on":"off"},
+    onStore(data){
+      const on=data["math-sound"];
+      if(on==="off"||on==="on")soundOn=on==="on";
+    },
     onfinished(){
       document.body.dataset.finished=work.id;
       if(!single&&ticket===sequence) advance();

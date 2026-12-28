@@ -12,7 +12,8 @@ body,h1,h2,h3,p,figure,fieldset{margin:0}
 body{min-height:100vh;min-height:100svh;isolation:isolate;position:relative;
   background:radial-gradient(ellipse at 30% 15%,#fffdefa8,transparent 58%),linear-gradient(112deg,transparent 58%,#b5b78f26),var(--paper-grain,none), var(--paper);
 }
-.fern{position:absolute;top:0;right:0;width:min(34vw,510px);height:auto;pointer-events:none;
+.fern{position:absolute;top:0;right:0;width:min(29vw,420px);height:auto;pointer-events:none;
+  mask-image:radial-gradient(ellipse at top right,#000 22%,#000b 49%,transparent 84%);
   filter:drop-shadow(1px 14px 6px #41411e3d);z-index:-1}
 .stage{display:flex;flex-direction:column;justify-content:center;position:relative;
   width:min(100%,1120px);min-height:100vh;min-height:100svh;margin:auto;
@@ -26,6 +27,25 @@ body{min-height:100vh;min-height:100svh;isolation:isolate;position:relative;
 .meta::before{content:"";height:16px;border-left:1px solid var(--line);margin-right:5px}
 .position{font-variant-numeric:tabular-nums}
 .kind{color:var(--rust)}
+.utility{display:flex;align-items:center;margin-left:auto;gap:6px;flex-shrink:0}
+.utility .ear{min-width:42px;min-height:42px;color:var(--pine);background:var(--milk)}
+.ear[aria-pressed=false]{color:var(--quiet);border-style:dashed}
+.recall-intent{font-size:14px;min-height:40px;padding:7px 12px;color:var(--pine);background:var(--milk)}
+.recall-intent[aria-expanded=true]{background:#e8ecdf}
+.intent{margin:11px 0 0;max-width:70ch;text-wrap:pretty;font-size:clamp(18px,1.9vw,22px);line-height:1.39;color:var(--ink)}
+.intent:not([hidden])+.lead{font-size:clamp(16px,1.6vw,18px);margin-top:7px;line-height:1.42}
+.stage header:has(.intent:not([hidden])) .mast{margin-bottom:10px}
+.stage header:has(.intent:not([hidden])) h1{font-size:clamp(29px,3.8vw,48px)}
+@media(max-width:700px){
+  .intent{font-size:17px;margin-top:8px}
+  .stage header:has(.intent:not([hidden])) h1{font-size:clamp(26px,6.6vw,36px)}
+  .stage .mast:has(.recall-intent:not([hidden])) .brand{display:none}
+  .stage .mast:has(.recall-intent:not([hidden])) .kind{display:none}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .intent{font-size:16px;margin-top:6px}
+  .stage:not(.cinema) header>.mast{display:flex;margin-bottom:4px}
+}
 h1,h2,h3{font-family:var(--serif);font-weight:470;line-height:1.12;letter-spacing:-.034em;text-wrap:balance}
 h1{font-size:clamp(33px,4.2vw,58px);max-width:84%}
 h2{font-size:clamp(25px,3vw,34px)}

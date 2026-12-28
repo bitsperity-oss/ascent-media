@@ -31,7 +31,7 @@ async function tour(id,{size,lang,calm}){
   const page=await context.newPage();
   const key=size+"-"+lang+(calm?"-calm":"");
   const primary=lang==="de"&&!calm;
-  page.setDefaultTimeout(7500);
+  page.setDefaultTimeout(14000);
   page.on("pageerror",error=>errors.push(id+" "+key+" "+error.message));
   page.on("console",msg=>{if(msg.type()==="error") errors.push(id+" "+key+" "+msg.text());});
   const work=all.find(w=>w.id===id);
@@ -75,7 +75,12 @@ async function tour(id,{size,lang,calm}){
       await frame.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
     };
     let cues;
+    assert.ok((await frame.locator(".intent").innerText()).trim().length>20,id+" · Einstieg fehlt");
+    assert.equal(await frame.locator(".intent").isVisible(),true);
     if(movie){
+      assert.equal(await frame.locator("main").getAttribute("data-playing"),"false");
+      if(primary)await snap("einstieg");
+      await frame.getByRole("button",{name:"Film starten",exact:true}).click();
       await frame.locator('.film-nav button[aria-label="Pause"]').click();
       cues=await frame.locator(".script time").allTextContents();
       assert.ok(cues.length>1);
@@ -84,7 +89,7 @@ async function tour(id,{size,lang,calm}){
     }
     await snap("start");
     if(primary&&size==="desktop"&&cover){
-      await page.screenshot({path:"src/"+id+"/preview.jpg",type:"jpeg",quality:88});
+      await page.screenshot({path:"src/"+id+"/preview.jpg",type:"jpeg",quality:70});
     }
     const test="src/"+id+"/tour.js";
     if((primary||deep)&&existsSync(test)) {

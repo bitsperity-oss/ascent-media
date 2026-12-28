@@ -25,8 +25,8 @@ const staticFiles=new Map([
   ["/guide.css",["text/css","./guide.css"]],
   ["/window.js",["text/javascript",sdk]],
   ["/parcel.js",["text/javascript",new URL("parcel.js",sdk)]],
-  ["/fraunces.woff2",["font/woff2","../../shared/together/public/fonts/fraunces.woff2"]],
-  ["/plex-sans.woff2",["font/woff2","../../shared/together/public/fonts/plex-sans.woff2"]]
+  ["/fraunces.woff2",["font/woff2","../../shared/math/type/fraunces.woff2"]],
+  ["/plex-sans.woff2",["font/woff2","../../shared/math/type/plex-sans.woff2"]]
 ]);
 
 // The overview is optional. Only build fixed entry points on first

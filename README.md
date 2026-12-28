@@ -21,6 +21,10 @@ Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft. Die Jahreskarte unter
 `#tal/7` führt vom Gewächshaus ins ganze Tal. Unter `#suche` lassen sich alle
 Werke nach Jahr, Lernziel, Format, Fachgebiet und MSC-Code finden.
 
+Vor dem Film bleibt Zeit für die Leitfrage. **Film starten** beginnt die
+Wiedergabe. **Worum geht’s?** holt die Frage später zurück. Auf Wunsch
+gibt es einen dunklen Kinomodus und abschaltbare [Geräusche und Rückmeldungen](shared/math/README.md#den-ersten-blick-und-den-ton-planen).
+
 **201 kurze Einstiege** verbinden die Themen im lokalen Player. `#vorwissen/7F`
 öffnet zwei Fragen zu Gegenzahlen und zur Gleichheit. Nach dem eigenen Versuch
 erklärt eine kurze Animation den Zusammenhang. Wer an einer Stelle hängen bleibt,

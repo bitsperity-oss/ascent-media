@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
 import { readWorkJson } from "@bitsperity/ascent-work";
 import { load,catalog } from "../../vision/mathematik/plan.mjs";
+import { direction } from "../../vision/mathematik/einstiege/index.js";
 
 const root=fileURLToPath(new URL("../../",import.meta.url));
 const plan=load();
@@ -20,7 +21,23 @@ for (const topic of [...plan.bridges,...plan.years.flatMap(y=>y.topics)]) {
 // Copied outside esbuild. The workshop uses this list for dependency tracing.
 export const commonStyle="shared/math/stage/style.css";
 export const fontFiles=["fraunces.woff2","plex-sans.woff2","OFL-Fraunces.txt","OFL-IBM-Plex.txt"]
-  .map(name=>"shared/together/public/fonts/"+name);
+  .map(name=>(name.endsWith(".woff2")?"shared/math/type/":"shared/together/public/fonts/")+name);
+
+// The identical sound engine and recordings are a separate module. Git
+// needs one blob, and an individual folder still plays without a server.
+let engine;
+function soundtrackModule(){
+  engine??=build({absWorkingDir:root,entryPoints:["shared/math/stage/sound.js"],
+    format:"esm",target:"es2022",minify:true,bundle:true,write:false});
+  return engine;
+}
+const localSound={
+  name:"local-sound",
+  setup({onResolve}){
+    onResolve({filter:/^\.\/sound\.js$/},args=>args.resolveDir===join(root,"shared/math/stage")?
+      {path:"./sound.js",external:true}:undefined);
+  }
+};
 function escape(s) {
   return String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll('"',"&quot;");
 }
@@ -42,7 +59,7 @@ async function standalone(options){
   const uses=path=>Object.values(first.metafile.outputs).some(output=>
     output.inputs["shared/math/"+path]?.bytesInOutput>0);
   if(!uses("stage/formula-reader.js")||uses("view/formula-areas.js"))return first;
-  return build({...options,plugins:[{
+  return build({...options,plugins:[...options.plugins,{
     name:"no-typeset-math",setup({onLoad}){
       onLoad({filter:/[/\\]shared[/\\]math[/\\]stage[/\\]formula-reader\.(?:js|css)$/},({path})=>
         path.endsWith(".css")?{contents:"",loader:"css"}:
@@ -62,7 +79,8 @@ export async function bundle(id,{draft=false}={}) {
     checked.place.join("/")!==expected.place.join("/") || !checked.topics.includes(expected.tags[0])) {
     throw new Error(id+" widerspricht dem Werkplan");
   }
-  const attrs=Object.entries(info).map(([k,v])=>'data-'+k+'="'+escape(v)+'"').join(" ");
+  const opening={intent:JSON.parse(about).summary.de,...direction(id)};
+  const attrs=Object.entries({...info,...opening}).map(([k,v])=>'data-'+k+'="'+escape(v)+'"').join(" ");
   const html=[
     "<!doctype html>",'<html lang="de">','<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
@@ -71,12 +89,13 @@ export async function bundle(id,{draft=false}={}) {
     "<main "+attrs+"></main>",'<script src="main.js" type="module"></script>','</html>',''
   ].join("\n");
   const options={absWorkingDir:root,entryPoints:[join(from,"main.js")],bundle:true,format:"esm",target:"es2022",
-    minify:true,write:false,outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"};
+    minify:true,write:false,plugins:[localSound],outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"};
   const result=await standalone(options);
   const script=result.outputFiles.find(f=>f.path.endsWith("main.js"));
   const css=result.outputFiles.find(f=>f.path.endsWith("main.css"));
   const style=await readFile(join(root,commonStyle),"utf8");
   const files=new Map([["index.html",html],["work.json",about],["main.js",script.contents],["style.css",style+(css?.text??"")]]);
+  files.set("sound.js",(await soundtrackModule()).outputFiles[0].contents);
   for(const path of fontFiles) files.set("fonts/"+path.split("/").at(-1),await readFile(join(root,path)));
   if(!draft) files.set(checked.preview,await readFile(join(from,checked.preview)));
   for(const [name,data] of files) {

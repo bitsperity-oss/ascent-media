@@ -41,6 +41,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     view=undefined;
     n=index;
     root.dataset.step=n+1;
+    ui.aim.open(n===0);
     const step=steps[n], record=state[n];
     const pane=panels[n]??=create(n);
     pane.form.hidden=false;
@@ -101,6 +102,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     const inputs=step.fields.map((f,i)=>fieldView(f,"a"+index+"-"+f.id,update));
     const submit=el("button",{type:"submit",class:"primary"},step.checkLabel??"Prüfen");
     const hint=button("Hinweis",()=>{
+      ui.sound.act("show");
       record.assisted=true;
       helpText.hidden=false;
       helpText.textContent=step.hint;
@@ -118,6 +120,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     form.append(heading,prompt,...inputs.map(x=>x.node),controls,helpText,note);
     challenge.append(form);
     function done(self=false){
+      ui.sound.act(self?"compare":index===steps.length-1?"close":"check");
       note.classList.remove("issue");
       record.done=true;
       record.self=self;
@@ -140,6 +143,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       view?.request?.();
     }
     function review(given) {
+      ui.sound.act("paper");
       note.classList.remove("issue");
       if(given) record.assisted=true;
       compare.hidden=true;

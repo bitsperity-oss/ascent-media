@@ -19,6 +19,7 @@ export function live({lead,state,controls,paint,describe,paper,width=880,height=
   });
   const commands=controls.map(({name,change,label})=>{
     const control=button("",()=>{
+      ui.sound.act("tap",{level:.57});
       values=change(values);
       update();
     });

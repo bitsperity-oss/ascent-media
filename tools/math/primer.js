@@ -1,3 +1,4 @@
+import { listening } from "../../shared/math/stage/orientation.js";
 import { probes } from "./primer/index.js";
 import { el,button,announce } from "../../shared/math/stage/dom.js";
 import { briefCheck } from "../../shared/math/tasks/brief-check.js";
@@ -59,7 +60,8 @@ function reference(previous,gate){
   return part;
 }
 
-export function showPrimer(root,topics,gate,returning=false){
+export function showPrimer(root,topics,gate,returning=false,preference){
+  const desk=listening(preference);
   const {topic,path}=gate;
   const list=topic.prepare,number=list.indexOf(path),next=list[number+1];
   const state=trial(gate),spec=probes[keyOf(topic,path)];
@@ -68,7 +70,7 @@ export function showPrimer(root,topics,gate,returning=false){
   section.dataset.topic=topic.id;
   const headline=el("h2",{tabindex:"-1"},topic.id+" · "+topic.title);
   const start=()=>link("Direkt ins Thema →",topic.works[0].id,"warm-direct");
-  const home=el("div",{class:"warm-home"},link("← Themenübersicht",topic.id),start());
+  const home=el("div",{class:"warm-home"},link("← Themenübersicht",topic.id),desk.ear,start());
   const heading=el("header",{},el("small",{},"Vorwissen für"),headline);
   const nav=el("nav",{"aria-label":"Fragen zum Vorwissen"});
   const cells=list.map((q,i)=>{
@@ -88,11 +90,13 @@ export function showPrimer(root,topics,gate,returning=false){
   const fields=inputsFor(spec,state,sync);
   const submit=el("button",{type:"submit",class:"warm-submit"},"Prüfen");
   const help=button("Hinweis",()=>{
+    desk.sound.act("show");
     state.showHint();sync();announce(live,spec.hint);
     hint.focus({preventScroll:true});hint.scrollIntoView({block:"nearest"});
   });
   const compare=button("Lösung ansehen",()=>{
     if(!state.compare())return;
+    desk.sound.act("paper");
     sync();showResult();
   });
   const hint=el("p",{class:"warm-hint",tabindex:"-1"},spec.hint);
@@ -150,7 +154,7 @@ export function showPrimer(root,topics,gate,returning=false){
     if(state.shown)return;
     const verdict=state.check();
     sync();
-    if(state.solved)return showResult();
+    if(state.solved){desk.sound.act("check");return showResult();}
     const i=verdict.pending;
     fields[i].focus();
     announce(live,verdict.evidence[i].message);
@@ -163,5 +167,5 @@ export function showPrimer(root,topics,gate,returning=false){
     window.scrollTo(0,0);
     headline.focus({preventScroll:true});
   }
-  return {destroy(){picture?.destroy();}};
+  return {destroy(){desk.close();picture?.destroy();}};
 }

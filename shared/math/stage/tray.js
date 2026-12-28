@@ -1,12 +1,10 @@
 import { stones, move } from "../models/bowls.js";
 import { board } from "../view/bowl-board.js";
 import { historyOf } from "../core/history.js";
-import { el, button, icon, announce } from "./dom.js";
-import { contacts } from "./sound.js";
+import { el, button, announce } from "./dom.js";
 
-export function trayGame({content, tools, calm}, counts) {
+export function trayGame({content, tools, calm, sound:taps}, counts) {
   const timeline = historyOf(stones(counts));
-  const taps = contacts();
   const names = ["Erste", "Zweite", "Dritte"];
   const canvas = el("canvas", {"aria-hidden":"true"});
   const live = el("div", {class:"sr", role:"status", "aria-live":"polite"});
@@ -22,14 +20,7 @@ export function trayGame({content, tools, calm}, counts) {
   const undo = button("Rückgängig",()=>restore("undo"),"undo","round");
   const redo = button("Wiederholen",()=>restore("redo"),"redo","round");
   const reset = button("Ausgangslage",()=>restore("reset"),"reset","round");
-  const audio = button("Holzklang",()=>{
-    taps.toggle();
-    audio.setAttribute("aria-pressed",String(taps.enabled));
-    audio.replaceChildren(icon(taps.enabled ? "sound":"mute"));
-    taps.tap();
-  },"sound","round");
-  audio.setAttribute("aria-pressed","true");
-  tools.append(undo,redo,reset,audio);
+  tools.append(undo,redo,reset);
   content.append(shell,strip,live);
   let source=-1, order=[], size=0, pointer=null, drag=null, hover=-1;
   const read=()=>({value:timeline.value,source,picked:order.slice(0,size),drag,hover});
@@ -98,7 +89,7 @@ export function trayGame({content, tools, calm}, counts) {
     taps.enable();
     if(source===-1) return select(i,p);
     timeline.set(move(timeline.value,source,i,read().picked));
-    for(let n=0;n<Math.min(7,size);n++) taps.tap(1+n*0.14,calm.matches ? 0.015*n : 0.21+0.03*n);
+    for(let n=0;n<Math.min(7,size);n++) taps.tap(1+n*0.14,calm.matches ? 0.015*n : 0.21+0.03*n,(i-1)*.52);
     clear();
     announce(live,formula.textContent);
   }

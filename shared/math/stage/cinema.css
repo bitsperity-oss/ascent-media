@@ -1,0 +1,73 @@
+/* Inner theatre stays inside the Ascent window. No Fullscreen API,
+   forced orientation or disappearing controls. The painting itself
+   keeps its original colours and its 760 by 400 coordinate system. */
+.cinema footer:has(.script[open]) .cinema-mode{position:absolute;left:54px;top:0}
+.cinema footer:has(.script[open]) .film-options .still-open{left:108px}
+@media(max-width:780px){
+ .cinema footer{flex-direction:column}
+ .cinema .film-nav{width:100%}
+ .film-options{gap:6px}
+}
+@media(max-width:380px){
+ .film-options{gap:4px}
+ .film-options summary,.film-options .still-open{gap:5px;padding-inline:8px;font-size:14px}
+ .cinema footer:has(.script[open]) .cinema-mode{left:48px}
+ .cinema footer:has(.script[open]) .film-options .still-open{left:96px}
+}
+@media(max-width:330px){
+ .film-options summary .icon{display:none}
+}
+body:has(.theatre){background:#0b1919}
+.theatre{
+ --wash:#94643338;--line:#c3dfcf40;--milk:#fff6e2;--ink:#fff5da;
+ --pine:#f5d399;--quiet:#bfd3c7;--rust:#ffe2ae;
+ color:var(--ink);width:min(100%,1750px);padding:10px max(16px,3vw) 14px;
+}
+.theatre::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+ background:radial-gradient(ellipse at 48% 26%,var(--wash),transparent 72%),linear-gradient(175deg,#142421,#0b1718 85%)}
+.theatre[data-scene="tide"],.theatre[data-scene="night"]{--wash:#2f829866}
+.theatre[data-scene="clay"]{--wash:#c05f3454}
+.theatre[data-scene="meadow"]{--wash:#77904157}
+.theatre[data-scene="dusk"]{--wash:#4594814a}
+.theatre .brand,.theatre .meta,.theatre .lead{display:none}
+.theatre header{width:min(100%,1300px);margin:0 auto}
+.theatre :is(h1,.mast){margin:0}
+.theatre h1{font-size:clamp(20px,2.1vw,30px);letter-spacing:-.02em;color:#ffe9bc}
+.theatre .mast{float:right;margin-left:12px}
+.theatre .content{margin:8px auto 0}
+.theatre .film-panel{
+ width:min(100%,max(55svh,calc((100svh - 258px)*1.9)));
+ border-radius:12px;box-shadow:0 12px 50px #010f12a6,0 0 0 1px #fff3
+}
+.theatre .film-panel canvas{max-height:none}
+.theatre .film-copy{padding:14px 0 8px;min-height:120px}
+.theatre .symbol{font-size:clamp(22px,2.4vw,36px);color:#f9d99d}
+.theatre .intent{color:var(--ink)}
+.theatre .caption{color:#fff8e9;line-height:1.42;max-width:76ch}
+.theatre footer{width:min(100%,1300px);margin-inline:auto}
+.theatre :is(select,button,summary){background:#152e2d;color:#eef8ec;border-color:var(--line)}
+.theatre button.primary{background:#ffdfaa;color:#19302c}
+.theatre .film-nav input[type=range]{accent-color:#fed08b}
+.theatre .script button{border-left:none;border-right:none;border-bottom:0}
+.theatre .script button[aria-current]{background:#325451}
+.theatre button.ear[aria-pressed=false]{color:#ccddd2}
+.theatre :focus-visible{outline-color:#fed393}
+@media(hover:hover){
+ .theatre :is(button:enabled,summary):hover{background:#315553;color:#fff4d8}
+ .theatre button.primary:enabled:hover{background:#ffe9bc;color:#173733}
+}
+@media(max-width:700px){
+ .theatre .film-panel{border-radius:0;width:calc(100% + 32px);max-width:100vw;margin-inline:-16px}
+ .theatre .film-copy{padding:18px 0;min-height:132px}
+ .theatre .content{margin-top:15px}
+ .theatre header .mast{display:flex}
+ .theatre .recall-intent{font-size:13px;padding:4px 10px}
+ .theatre .film-options{margin-inline:auto}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .theatre .film-copy{padding:0;min-height:0}
+ .theatre .film-panel{margin:0;width:100%;border-radius:9px}
+ .theatre .content{margin:0 auto 6px}
+ .theatre .film-panel canvas{max-height:64svh}
+ .theatre .film-options{margin-inline:0}
+}

@@ -1,7 +1,6 @@
 import { mount } from "./mount.js";
 import { el,button,icon } from "./dom.js";
 import { reel } from "../core/reel.js";
-import { contacts } from "./sound.js";
 import { picture } from "../view/picture.js";
 import "./lab.css";
 
@@ -13,7 +12,7 @@ export function lab({lead,controls,paint,paper,duration,describe,observe,hit,sta
   const {content,tools,calm}=ui;
   const time=reel(duration);
   time.speed(speed,performance.now());
-  const sound=hit?contacts():null;
+  const {sound}=ui;
   const init=()=>Object.fromEntries(controls.map(c=>[c.id,c.value]));
   let values=init(),last=-1;
   const drawing=el("canvas",{role:"img"});
@@ -37,15 +36,6 @@ export function lab({lead,controls,paint,paper,duration,describe,observe,hit,sta
   const panel=el("div",{class:"fieldwork"},drawing);
   content.append(panel,strip,info);
   tools.append(play,tick,reset);
-  if(sound){
-    const mute=button("Geräusche",()=>{
-      sound.toggle();
-      mute.replaceChildren(icon(sound.enabled?"sound":"mute"));
-      mute.setAttribute("aria-pressed",String(sound.enabled));
-    },"sound","round");
-    mute.setAttribute("aria-pressed","true");
-    tools.append(mute);
-  }
   function mark(){
     play.replaceChildren(icon(time.playing?"pause":"play"),time.playing?"Pause":start);
     tick.disabled=time.playing;
@@ -66,12 +56,13 @@ export function lab({lead,controls,paint,paper,duration,describe,observe,hit,sta
   });
   function toggle() {
     const now=performance.now();
-    if(time.playing)time.pause(now);
-    else {sound?.enable();time.play(now);}
+    if(time.playing){time.pause(now);sound.stop();}
+    else {sound.enable();if(!hit)sound.cue("wing",{level:.49});time.play(now);}
     mark();screen.request();
   }
   function one(){
-    sound?.enable();
+    sound.enable();
+    if(!hit)sound.tap(1.2);
     const now=performance.now();
     const t=time.read(now);
     const next=t>=duration?0:(Math.floor((t+1e-8)/step)+1)*step;
@@ -79,6 +70,7 @@ export function lab({lead,controls,paint,paper,duration,describe,observe,hit,sta
     screen.request();
   }
   function restart(){
+    sound.stop();
     const now=performance.now();
     time.pause(now);time.seek(0,now);last=-1;
     mark();screen.request();

@@ -106,6 +106,7 @@ async function inspect(id,t,width,height,actions,options={}){
       return state;
     }
     if(t!==null){
+      await at('.film-nav button[aria-label="Film starten"]').click();
       await at('.film-nav button[aria-label="Pause"]').click();
       await seekTo(t);
     }

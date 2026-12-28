@@ -40,6 +40,7 @@ export function rounds({lead,initial,advance,options,describe,paint,action="Näc
   function go(){
     const target=advance(states.at(-1),settings);
     if(target==null)return;
+    ui.sound.act("tap",{level:.6});
     states.push(target);
     origin=performance.now();sync();
   }

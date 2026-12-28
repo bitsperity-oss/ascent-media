@@ -35,6 +35,7 @@ try {
     };
     async function finish(w){
       if(["E","F"].includes(w.format)){
+        await frame.getByRole("button",{name:"Film starten",exact:true}).click();
         await frame.getByRole("slider",{name:"Filmzeit"}).evaluate((range,t)=>{
           range.value=t;range.dispatchEvent(new Event("input",{bubbles:true}));
         },w.seconds);

@@ -7,6 +7,7 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { bundle,commonStyle,fontFiles } from "../../shared/math/build.js";
 import { load } from "../../vision/mathematik/plan.mjs";
+import { scriptPath } from "../../vision/mathematik/einstiege/index.js";
 import { entry,folder,indexImports } from "./imports.js";
 
 const root=fileURLToPath(new URL("../../",import.meta.url));
@@ -36,7 +37,11 @@ export async function dependencies() {
     if(output.entryPoint&&output.exports?.length)files[output.entryPoint].exports=output.exports;
   }
   for(const font of fontFiles)files[font]={imports:[],exports:[]};
-  for(const w of works) files[entry(w.id)].imports.push(commonStyle,...fontFiles);
+  for(const w of works){
+    const opening=scriptPath(w.id);
+    files[opening]??={imports:[],exports:[]};
+    files[entry(w.id)].imports.push(commonStyle,...fontFiles,opening);
+  }
   return {files,works,modules};
 }
 

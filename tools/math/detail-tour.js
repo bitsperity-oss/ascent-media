@@ -86,6 +86,7 @@ async function tour(id,t,width,height,lang,calm=false,dpr=1){
       assert.ok(Math.abs(a*h-b*w)<=.51*(w+h),key+" proportions");
       return state;
     }
+    await at('.film-nav button[aria-label="Film starten"]').click();
     await at('.film-nav button[aria-label="Pause"]').waitFor();
     await wait();
     await still.click();

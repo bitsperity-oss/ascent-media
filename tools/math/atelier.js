@@ -41,7 +41,7 @@ export async function atelier({scenes=false,fresh=false}={}) {
   const ids=scenes?(await (await import("./scene-book.js")).sceneBook(graph,undefined,{fresh,primer})).items.map(item=>item.id):await existingScenes();
   // style.css is normally copied next to a work's fonts. Here the pages use
   // the original files in shared/ so font URLs need the checkout prefix.
-  const style=(await read("../../"+commonStyle)).replaceAll("url(fonts/","url(../../shared/together/public/fonts/");
+  const style=(await read("../../"+commonStyle)).replaceAll("url(fonts/","url(../../shared/math/type/");
   for(const name of ["gallery","studio","components"]) {
     const script=(await build({entryPoints:["tools/math/"+name+".js"],write:false,bundle:true,format:"iife"})).outputFiles[0].text;
     const template=await read(name+".html");

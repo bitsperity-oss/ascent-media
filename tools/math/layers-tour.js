@@ -11,7 +11,7 @@ const browser=await chromium.launch();
 try{
   const page=await browser.newPage();
   await page.setContent('<section class="film-panel"><canvas width="820" height="560"></canvas></section>');
-  const source=await readFile(new URL("../../shared/together/public/fonts/fraunces.woff2",import.meta.url));
+  const source=await readFile(new URL("../../shared/math/type/fraunces.woff2",import.meta.url));
   await page.evaluate(async data=>{
     const font=new FontFace("Fraunces","url(data:font/woff2;base64,"+data+")",{weight:"100 900"});
     document.fonts.add(await font.load());
