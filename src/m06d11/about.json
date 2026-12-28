@@ -1,0 +1,32 @@
+{
+  "name": "m06d11",
+  "title": {
+    "de": "Die Saite, die Brüche singt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.6166666666666667,
+  "summary": {
+    "de": "Halbiere eine Saite, nimm zwei Drittel davon. Hörst du die Brüche?"
+  },
+  "description": {
+    "de": "Eine Saite klingt, eine halbe Saite klingt dazu. Der Film sucht Teile, die gut zusammenpassen, und nimmt dann einen Teil von einem Teil. Aus 1, 8/9, 2/3 und 1/2 entsteht eine kleine Melodie. Schalte dafür den Ton ein."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

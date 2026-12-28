@@ -1,0 +1,32 @@
+{
+  "name": "m06g13",
+  "title": {
+    "de": "Wie weit weg ist das Gewitter?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 1.5333333333333334,
+  "summary": {
+    "de": "Es blitzt. Zähl die Sekunden bis zum Donner und rechne aus, wie weit er lief."
+  },
+  "description": {
+    "de": "Der Blitz ist sofort zu sehen, der Donner braucht Zeit. Du zählst zweimal mit, rechnest Sekunden in Kilometer um und findest eine Gerade, die auch für längere Zeiten gilt. Am Ende weißt du, wann du besser hineingehst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

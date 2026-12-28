@@ -1,0 +1,32 @@
+{
+  "name": "m06e12",
+  "title": {
+    "de": "Unendlich viele Neunen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.5166666666666666,
+  "summary": {
+    "de": "0,9 und 0,99 und 0,999. Kommt man so jemals bei der Eins an?"
+  },
+  "description": {
+    "de": "Ein Glühwürmchen fliegt immer neun Zehntel vom Rest und kommt der Eins immer näher. Dann stellt der Film die Frage nach unendlich vielen Neunen, sucht vergeblich eine Lücke und rechnet mit Dritteln nach."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

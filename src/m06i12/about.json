@@ -1,0 +1,32 @@
+{
+  "name": "m06i12",
+  "title": {
+    "de": "Durch eine Postkarte steigen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 1.4666666666666666,
+  "summary": {
+    "de": "Eine Postkarte, eine Schere. Wie kommst du mit dem ganzen Körper hindurch?"
+  },
+  "description": {
+    "de": "Mit den richtigen Schnitten wird aus einer kleinen Karte ein Ring von fast zwei Metern. Der Film zeigt jeden Schnitt zum Nachmachen und fragt, was dabei größer geworden ist und was nicht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

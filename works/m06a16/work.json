@@ -1,0 +1,32 @@
+{
+  "name": "m06a16",
+  "title": {
+    "de": "Zehn Laternen am See"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 1.5666666666666667,
+  "summary": {
+    "de": "Wie weit kannst du mit zehn Laternen zählen? Viel weiter als bis zehn."
+  },
+  "description": {
+    "de": "Zwei Dörfer schicken sich nachts Zahlen über einen See. Der Film gibt jeder Laterne einen Wert und zählt, bis alle brennen. Danach kannst du mit deinen zehn Fingern bis 1023 zählen und weißt, warum ein Computer nur an und aus braucht."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

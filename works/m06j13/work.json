@@ -1,0 +1,33 @@
+{
+  "name": "m06j13",
+  "title": {
+    "de": "Eine Million kleine Würfel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 1.4,
+  "summary": {
+    "de": "Ein Würfel, so groß wie dein Fingernagel. Wie viel Platz brauchen eine Million?"
+  },
+  "description": {
+    "de": "Zehn, hundert, tausend. Aus kleinen Zentimeterwürfeln wächst erst eine Million und dann eine Milliarde. Du siehst beide neben einem Kind und einem Haus und erfährst, wie lange du zum Hinlegen brauchst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

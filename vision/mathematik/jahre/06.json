@@ -40,6 +40,14 @@
           "brief": "Ein Lager mit der Anschrift 101 im Zweier-, Fünfer- und Zehnersystem ausstatten. Vom Bündeln zum Lesen großer Zahlen bis zur Billion."
         },
         {
+          "id": "m06a16",
+          "title": "Zehn Laternen am See",
+          "format": "F",
+          "seconds": 94,
+          "field": "natural",
+          "brief": "Zweiersystem mit zehn Laternen: Werte 1 bis 512, 3 = 2 + 1, 5 = 4 + 1, 13 = 8 + 4 + 1. Alle zusammen ergeben 1023. Jede Zahl hat genau ein Muster."
+        },
+        {
           "id": "m06a04",
           "title": "Warum der Übertrag weiterwandert",
           "format": "E",
@@ -218,6 +226,14 @@
           "brief": "Einen Bruch zwischen 3/5 und 4/5 konstruieren. Durch gemeinsames Verfeinern auch zwischen beliebigen verschiedenen positiven Brüchen Platz schaffen."
         },
         {
+          "id": "m06b11",
+          "title": "Das Brot, das nie alle wird",
+          "format": "F",
+          "seconds": 89,
+          "field": "fraction",
+          "brief": "Fortgesetztes Halbieren: Reste 1/2, 1/4, 1/8 bis 1/1024 nach zehn Abenden. Die Summe der Stücke füllt ein Quadrat bis auf eine Lücke in der Größe des letzten Stücks."
+        },
+        {
           "id": "m06b09",
           "title": "Ein Stück vom Seil",
           "format": "P",
@@ -359,6 +375,14 @@
           "brief": "3/4 einer Fläche, davon 2/3. Das Rechteckraster zählt alle und gemeinsam gefärbte Felder. Den Bezug vom zweiten auf das erste Ganze zurückholen."
         },
         {
+          "id": "m06d11",
+          "title": "Die Saite, die Brüche singt",
+          "format": "F",
+          "seconds": 97,
+          "field": "fraction",
+          "brief": "Saitenlängen 90, 45 und 60 cm als Bruchteile. 2/3 von 2/3 sind 4/9, doppelt so lang 8/9. Tonhöhen im Verhältnis der Längen, vier Saiten werden zur Melodie."
+        },
+        {
           "id": "m06d03",
           "title": "Das Produkt ist kleiner",
           "format": "D",
@@ -471,6 +495,14 @@
           "seconds": 175,
           "field": "decimal",
           "brief": "Zwischen Brüchen und Dezimalzahlen wechseln, Perioden erkennen, mit angehängten Nullen ordnen und ein Intervall durch eine weitere Stelle verfeinern."
+        },
+        {
+          "id": "m06e12",
+          "title": "Unendlich viele Neunen",
+          "format": "F",
+          "seconds": 91,
+          "field": "decimal",
+          "brief": "0,9 bis 0,99999 mit Rest und zehnfacher Vergrößerung. Keine Lücke zwischen 0,999 … und 1. Probe mit 3 · 1/3 = 3 · 0,333 … Zwei Schreibweisen derselben Zahl."
         },
         {
           "id": "m06e05",
@@ -684,6 +716,14 @@
           "seconds": 120,
           "field": "ratio",
           "brief": "Rezept von 4 auf 7 Portionen umrechnen. Über eine Portion gehen, dieselbe Mischung in einer Wertetabelle und als Gerade durch den Ursprung erkennen."
+        },
+        {
+          "id": "m06g13",
+          "title": "Wie weit weg ist das Gewitter?",
+          "format": "F",
+          "seconds": 92,
+          "field": "ratio",
+          "brief": "Schall legt in 3 s rund 1 km zurück: 9 s und 3 km, 6 s und 2 km, 12 s und 4 km, 30 s und 10 km. Proportionaler Graph durch null. Näherung mit etwa 340 m/s."
         },
         {
           "id": "m06g05",
@@ -900,6 +940,14 @@
           "brief": "Randlänge durch Abgehen, Fläche durch Auslegen mit Einheitsquadraten bestimmen. Die Rechteckformeln aus zwei verschiedenen Zählweisen entwickeln."
         },
         {
+          "id": "m06i12",
+          "title": "Durch eine Postkarte steigen",
+          "format": "F",
+          "seconds": 88,
+          "field": "length",
+          "brief": "Postkarte 14,8 cm × 10,5 cm mit 155 cm² und rund 51 cm Umfang. Neunzehn Schnitte ergeben zwanzig Streifen und einen Ring von etwa 1,9 m. Fläche bleibt, Umfang wächst."
+        },
+        {
           "id": "m06i03",
           "title": "Hundert kleine Quadrate",
           "format": "K",
@@ -1063,6 +1111,14 @@
           "brief": "Einen Dezimeterwürfel mit Zentimeterwürfeln füllen. Milliliter, Liter und Kubikmeter durch Schichten verknüpfen. Innen- und Außenmaße unterscheiden."
         },
         {
+          "id": "m06j13",
+          "title": "Eine Million kleine Würfel",
+          "format": "F",
+          "seconds": 84,
+          "field": "space",
+          "brief": "1 000 cm³ sind 1 dm³, 1 000 000 cm³ sind 1 m³, eine Milliarde cm³ sind 1 000 m³. Eine Million Sekunden sind etwa 11,6 Tage, eine Milliarde fast 32 Jahre."
+        },
+        {
           "id": "m06j10",
           "title": "Doppelt so lang, achtmal so viel",
           "format": "B",
@@ -1136,6 +1192,14 @@
           "seconds": 130,
           "field": "data",
           "brief": "Acht von zehn und zwölf von zwanzig Samen keimen. Absolute Anzahl und relativen Anteil zuerst an Feldern und dann in Prozent vergleichen."
+        },
+        {
+          "id": "m06k12",
+          "title": "Wie viele Fische sind im See?",
+          "format": "F",
+          "seconds": 84,
+          "field": "sample",
+          "brief": "Fangen, markieren, wiederfangen: 50 markiert, dann 5 von 40, also ein Achtel und geschätzt 400. Weitere Zufallsfänge streuen um den wahren Bestand von 380."
         },
         {
           "id": "m06k05",

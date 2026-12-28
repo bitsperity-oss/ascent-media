@@ -1,0 +1,32 @@
+{
+  "name": "m06k12",
+  "title": {
+    "de": "Wie viele Fische sind im See?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Sampling and Study Design"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 1.4,
+  "summary": {
+    "de": "Du kannst nicht alle Fische fangen. Trotzdem kannst du sagen, wie viele es sind."
+  },
+  "description": {
+    "de": "Fünfzig Fische bekommen einen Punkt und schwimmen zurück in den See. Beim nächsten Fang verrät ihr Anteil, wie viele Fische dort ungefähr leben. Zwölf Fänge zeigen, wie weit so eine Schätzung danebenliegen kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
