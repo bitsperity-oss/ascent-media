@@ -1,0 +1,8 @@
+{
+  "name": "m06j15",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js"
+  }
+}

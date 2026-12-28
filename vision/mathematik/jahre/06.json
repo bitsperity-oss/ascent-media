@@ -1143,6 +1143,14 @@
           "brief": "Mit der Wasserverdrängung das Volumen eines Bachkiesels bestimmen. Skalen ablesen und in zwei Gefäßen nachvollziehen, warum derselbe Stein den Spiegel verschieden hoch hebt."
         },
         {
+          "id": "m06j15",
+          "title": "Die dritte Ablesung",
+          "format": "K",
+          "seconds": 640,
+          "field": "space",
+          "brief": "Mit einem verstellbaren Faden das erste vollständige Eintauchen finden. Den freien Platz planen, einen Überlauf auswerten, drei eigene Ablesungen prüfen und das Volumen eines schwimmenden Korkens bestimmen."
+        },
+        {
           "id": "m06j10",
           "title": "Doppelt so lang, achtmal so viel",
           "format": "B",

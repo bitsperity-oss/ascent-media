@@ -169,6 +169,9 @@ Zeichnet zwei Reihen mit je drei Feldern. Hinten liegt A, vorne B. Stellt sechs 
 **Ein Stein im Messbecher**
 Nehmt einen glatten Kiesel, einen durchsichtigen Kunststoffmessbecher und Wasser. Lasst oben genug Platz. Notiert den ersten Stand auf Augenhöhe und die Menge zwischen zwei Strichen. Lasst den Stein an einem dünnen Faden langsam ins Wasser. Er soll ganz bedeckt sein. Prüft, ob Wasser übergelaufen ist oder eine Luftblase am Stein hängt. Wartet, bis die Oberfläche ruht. „Wie viele Milliliter ist der Stand gestiegen? Wie viele Kubikzentimeter sind das ungefähr?“ Probiert es wie in **6J14** mit einem weiteren Gefäß. Vergleicht auch den Anstieg in Zentimetern. Sind die Teilstriche zu grob, könnt ihr mehrere Steine zusammen untersuchen. Der Unterschied liefert dann das gemeinsame Volumen.
 
+**Die dritte Ablesung**
+Lest nach dem Herausheben noch einmal ab und tragt die drei Werte in **6J15** ein. „Sind wir wieder am Anfang?“ Wenn nicht, kann zum Beispiel Wasser am Stein hängen oder schon beim Eintauchen herausgespritzt sein. Probiert im Protokoll die drei Zahlen 180, 215 und 170 ml. Sind die fehlenden 10 ml erst nach der mittleren Ablesung verloren gegangen, passen 35 cm³ für den Stein. Waren sie schon vorher weg, passen 45 cm³. Lasst das Kind beide Bilder erklären. Eine Wiederholung mit trockener Unterlage hilft beim Beobachten. Eine nur sehr kleine Abweichung kann auch am Ablesen liegen.
+
 **Wenn Papier zur Schachtel wird**
 Zeichnet für einen Würfel von 3 cm Kantenlänge und eine Schachtel von 5 cm mal 3 cm mal 2 cm jeweils Grundriss, Aufriss, Schrägbild und Netz. Markiert vor dem Falten zwei Kanten, die sich treffen sollen. Vergleicht mit **6J04** und **6J05**. Zur Kontrolle bei der Schachtel gehören je zwei Rechtecke von 5 mal 3, 5 mal 2 und 3 mal 2 Zentimetern zum Netz. Sie bedecken zusammen 62 cm². Der Würfel braucht 54 cm². Wo liegt bei einem aufgeschnittenen Zylinder der frühere Kreisumfang? Und beim Kegel?
 
