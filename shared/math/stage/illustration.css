@@ -1,0 +1,16 @@
+.drawing-ink{cursor:zoom-in}
+.drawing-tools,.drawing-playback{display:flex;align-items:center;gap:6px;min-width:0}
+.drawing-tools{padding:5px 8px;justify-content:center;border-top:1px solid var(--line);background:#fffdf6de}
+.drawing-playback{flex:1}
+.drawing-tools .round{border-color:transparent;background:none;min-width:44px;min-height:44px}
+.drawing-tools input{accent-color:var(--pine);flex:1;width:100%;margin:0;min-height:44px;cursor:pointer}
+.drawing-tools .still-open{font-size:15px}
+.drawing-tools:has(.drawing-playback[hidden]){padding:0}
+.drawing-tools:has(.drawing-playback[hidden]) .still-open{border-radius:0;border:none;width:100%;background:transparent}
+.drawing-tools:has(.drawing-playback[hidden]) .still-open:focus-visible{outline-offset:-4px}
+.drawing-tools:has(.drawing-playback[hidden]) .still-open::after{content:"öffnen";margin-left:-4px}
+@media (hover:hover){.drawing-tools button:enabled:hover{background:#e2e8d8}}
+@media(max-width:440px){
+  .drawing-tools .still-open{padding-inline:10px;font-size:14px}
+  .drawing-tools,.drawing-playback{gap:2px}
+}

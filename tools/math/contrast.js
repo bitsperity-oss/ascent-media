@@ -51,16 +51,20 @@ export function contrastMeter({publish=false,layers}={}){
     const h=Math.min(ctx.canvas.height,Math.ceil(bounds.b)+1)-top;
     if(!(w>0&&h>0&&w*h<=2000000))return;
     mask??=surface();
-    if(mask.canvas.width<w)mask.canvas.width=w;
-    if(mask.canvas.height<h)mask.canvas.height=h;
-    mask.resetTransform();mask.clearRect(0,0,w,h);
+    // Preserve the global origin. Subtracting the integer crop from a
+    // transform before rasterisation can shift a bar of a formula by
+    // one pixel when Chromium rounds the fractional baseline. Only read
+    // and clear the small rectangle, even though the surface is larger.
+    if(mask.canvas.width<ctx.canvas.width)mask.canvas.width=ctx.canvas.width;
+    if(mask.canvas.height<ctx.canvas.height)mask.canvas.height=ctx.canvas.height;
+    mask.resetTransform();mask.clearRect(left,top,w,h);
     const m=ctx.getTransform();
-    mask.setTransform(m.a,m.b,m.c,m.d,m.e-left,m.f-top);
+    mask.setTransform(m.a,m.b,m.c,m.d,m.e,m.f);
     for(const key of ["font","textAlign","textBaseline","direction","fontKerning","letterSpacing","wordSpacing","fontStretch","fontVariantCaps","textRendering"]){
       if(key in ctx)mask[key]=ctx[key];
     }
     mask.fillStyle="#fff";mask.fillText(...args);
-    const glyphs=mask.getImageData(0,0,w,h).data,ink=rgba(ctx.fillStyle);
+    const glyphs=mask.getImageData(left,top,w,h).data,ink=rgba(ctx.fillStyle);
     const result=sample(ctx.getImageData(left,top,w,h).data,glyphs,ink,ctx.globalAlpha);
     if(result&&layers)layers.remember(ctx,bounds,args,{left,top,w,h,mask:glyphs,opacity:ink[3]/255*ctx.globalAlpha});
     if(!result)return;

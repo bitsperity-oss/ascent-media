@@ -15,7 +15,7 @@ function crates({ctx,p,model}){
     const value=harvest.term(i+1).number();
     if(i===0||model.done){
       for(let j=0;j<value/5;j++)hazelnut(ctx,x-112+j%4*48,y-27+Math.floor(j/4)*51,26,i*13+j);
-    }else label(ctx,"?",x-40,y,{size:43,color:"#fff2d6"});
+    }else label(ctx,"?",x-40,y,{size:43,color:"#fff2d6",halo:"#542d14",haloWidth:7});
     label(ctx,"Jahr "+(i+1),x+117,y,{size:24,color:p.ink});
   }
   hazelnut(ctx,207,362,26,4);

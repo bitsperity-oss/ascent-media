@@ -1,5 +1,6 @@
 import { line,arrow,group,dot,label,polygon } from "./draw.js";
 import { clipped,decimal } from "./plot.js";
+import { readRegion } from "./reading.js";
 
 // Draw a full affine line around a local anchor. This avoids computing
 // an intercept by subtracting two large nearly equal quantities.
@@ -13,6 +14,10 @@ export function secantView(ctx,p,g,rate,{base=1,rise=1,through=1,guides=false,po
   showSecond=true,ink=p.mark,triangle=true,r=8,dash=[]}={}){
   const {a,b,u,v,dx,dy,slope}=rate;
   const A=g.point(a,u),B=g.point(b,v),C=g.point(b,u);
+  if(showSecond&&pointNames.length===2){
+    readRegion(ctx,Math.min(A[0],B[0])-32,Math.min(A[1],B[1])-35,
+      Math.abs(A[0]-B[0])+32+r+3,Math.abs(A[1]-B[1])+35+r+3);
+  }
   if(guides)for(const [x,y] of [[a,u],[b,v]])
     line(ctx,[g.point(g.x0,y),g.point(x,y),g.point(x,g.y0)],p.ink+"a0",2.4,[4,6]);
   if(triangle){

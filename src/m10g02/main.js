@@ -1,35 +1,11 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { calendar,weather as table,dayPosition,weatherScreen } from "../../shared/math/scenes/weather.js";
-import { weatherLeaves } from "../../shared/math/material/weather-leaf.js";
+import { daySortScene,weatherNames as names } from "../../shared/math/scenes/sort-days.js";
+import { weather as table } from "../../shared/math/scenes/weather.js";
 import { fourFields } from "../../shared/math/view/contingency.js";
 import { label,group,line,dot } from "../../shared/math/view/draw.js";
 import { notation,tint,frac } from "../../shared/math/view/notation.js";
-import { mix } from "../../shared/math/core/numbers.js";
-import { interpolate } from "../../shared/math/models/plane.js";
 
-const screen=weatherScreen(),leaf=weatherLeaves();
-const names={rows:["Regen","trocken"],columns:["Wind","windstill"],unit:"Tage"};
-const bucket=e=>2*Number(!e.rain)+Number(!e.wind);
-const days=[0,1,2,3].map(key=>calendar.filter(e=>bucket(e)===key));
-function sort({ctx,p,m}){
-  screen(ctx,m.reduced?0:m.t,{opacity:1-m.range(1,5)});
-  if(m.t<1)return;
-  const center=fourFields(ctx,p,table,{...names,x:12,y:14,h:93,width:736,
-    weights:[1.1,1.8,1.8,1],opacity:m.range(1,5),
-    reveal:(i,j)=>i<2&&j<2?m.range(21,24):j===2&&i<2?m.range(28,31):i===2&&j<2?m.range(34,37):m.range(41,43)});
-  for(const [key,items] of days.entries()){
-    const [x,y]=center(Math.floor(key/2),key%2);
-    for(const [k,e] of items.entries()){
-      const n=items.length>6?5:items.length>2?3:2;
-      const T=[x+(k%n-(n-1)/2)*44,y+(items.length>2?Math.floor(k/n)*35-17:0)];
-      const u=m.stagger(e.id,.17,4,5),v=m.range(19,22);
-      const pt=interpolate(interpolate(dayPosition(e),T,u),[x,y],v);
-      group(ctx,{opacity:m.range(1,5)*(1-v)},()=>{
-        leaf(ctx,e,...pt,{scale:mix(1,.36,u)*(1-v),angle:-.12+Math.sin(Math.PI*u)*.85});
-      });
-    }
-  }
-}
+const sort=daySortScene();
 function condition(kind){
   return ({ctx,p,m})=>{
     const row=kind==="rain"?0:undefined,column=kind==="wind"?0:undefined;
@@ -92,9 +68,10 @@ function reverse({ctx,p,m}){
 }
 sequence([
  {paper:"linen",paint:sort,lines:[
-   [0,"Wähle im Modell einen der 24 Tage zufällig. Jeder Tag ist gleich wahrscheinlich. R bedeutet Regen, W bedeutet Wind."],
+   [0,"Alle 24 Tage sind gleich wahrscheinlich. R steht für Regen, W für Wind."],
+   [5,"Folge dem Blatt im goldenen Ring. Es trägt beide Zeichen."],
    [9,"Sortiere die Blätter in zwei Zeilen. Die mit Tropfen liegen oben, alle trockenen Tage unten. Der Wind bestimmt die Spalte."],
-   [18,"Jeder Tag gehört in genau eines der vier inneren Felder. Zähle die Blätter. Oben links treffen beide Zeichen zusammen."],
+   [18,"Jeder Tag gehört in genau ein Feld. Zähle oben links die Tage mit beiden Zeichen."],
    [27,"In der ersten Zeile stehen sechs und zwei. Zusammen sind das acht Regentage. Darunter liegen sechzehn trockene Tage."],
    [35,"In der ersten Spalte stehen sechs nasse und sechs trockene Tage mit Wind. Zusammen zwölf. Ebenso viele waren windstill."],
    [43,"Die Summen außen heißen Randsummen. Über beide Zeilen oder beide Spalten findest du wieder alle 24 Tage."]

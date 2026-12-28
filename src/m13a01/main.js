@@ -17,7 +17,7 @@ const g=plane([-2,6],[0,11],[80,48,600,297]),f=vertexForm(1,2,0),pass=stonePass(
 const [a,b]=f.intersections(9);
 function profile({ctx,p},side=-1,lights=[]){
   pass.paint(ctx,p,{left:side!==0,right:side!==1,lights});
-  coordinateWindow(ctx,p,g,{size:21});
+  coordinateWindow(ctx,p,g,{size:21,xGap:13,halo:p.paper});
   line(ctx,[g.point(-2,9),g.point(6,9)],p.ink,2.4,[11,6]);
   pebble(ctx,7,...g.point(2,0),24);
 }

@@ -36,10 +36,17 @@ function pair({ctx,p,m}){
   });
 }
 function mirror({ctx,p,m}){
-  const P=[380,m.at(track([0,91],[4,91],[11,329],[18,57]))];
+  const P=[M[0],m.at(track([0,302],[4,302],[7,M[1]],[9.5,M[1]],[14,57]))];
   segment(ctx,p);
   if(m.t<31||m.t>=53)midline(ctx,p,A,B);
   else line(ctx,[P,M],p.ink,3);
+  // The coincidence is a separate case. There is no triangle to fold.
+  const side=Math.sign(P[1]-M[1]);
+  if(!side){
+    segmentMarks(ctx,A,M,p.ink,2);segmentMarks(ctx,B,M,p.ink,2);
+    vertex(ctx,p,M,"P = M",{offset:[54,-28]});
+    return;
+  }
   const a=m.range(20,29);
   const F=fold(M,[380,55],a*Math.PI)(A).slice(0,2);
   area(ctx,p,[M,B,P],.2,p.other);
@@ -47,7 +54,7 @@ function mirror({ctx,p,m}){
   measure(ctx,p,B,P,"",{ink:p.other,n:1});
   if(m.t<20||m.t>29)measure(ctx,p,A,P,"",{n:1});
   segmentMarks(ctx,A,M,p.ink,2);segmentMarks(ctx,B,M,p.ink,2);
-  vertex(ctx,p,P,"P",{offset:[25,-9]});vertex(ctx,p,M,"M",{offset:[27,26]});
+  vertex(ctx,p,P,"P",{offset:[25,25*side]});vertex(ctx,p,M,"M",{offset:[27,-26*side]});
   if(m.t>=31){
     group(ctx,{opacity:m.range(31,35)},()=>{
       label(ctx,"PA = PB",615,95,{color:p.ink,size:32});

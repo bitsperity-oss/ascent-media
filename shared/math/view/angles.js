@@ -5,7 +5,7 @@ import { arc } from "./geometry.js";
 // Endpoints determine a signed sweep, including for a corner straddling ±π.
 // Equal angle marks can use different radii but always repeat the arc count.
 export function wedge(ctx,p,a,o,b,{r=41,ink=p.mark,arcs=1,t=1,text,offset=23,size=26,fill=.22,
-    distance=r+offset,weight=3,opacity=1}={}){
+    distance=r+offset,weight=3,opacity=1,halo}={}){
   const c=corner(a,o,b);
   if(!c.size||t<=0)return c;
   const end=c.start+c.sweep*t;
@@ -15,7 +15,7 @@ export function wedge(ctx,p,a,o,b,{r=41,ink=p.mark,arcs=1,t=1,text,offset=23,siz
       polygon(ctx,[o,...Array.from({length:count+1},(_,i)=>polar(o,r,c.start+t*c.sweep*i/count))],ink);
     });
     for(let i=0;i<arcs;i++)arc(ctx,o,r-i*6,c.start,end,ink,weight);
-    if(text&&t===1)label(ctx,text,...polar(o,distance,c.mid),{color:ink,size});
+    if(text&&t===1)label(ctx,text,...polar(o,distance,c.mid),{color:ink,size,halo});
   });
   return c;
 }

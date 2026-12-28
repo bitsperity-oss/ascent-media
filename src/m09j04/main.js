@@ -39,8 +39,8 @@ function ordered({ctx,p,m}){
         const y=110+40*j;
         const taken=trio.slice(0,i).includes(id);
         dot(ctx,x-42,y,14,taken?p.grid:id===trio[i]?p.glow:p.other,p.ink,1.5);
-        label(ctx,id,x,y,{color:taken?p.grid:p.ink,size:28});
-        if(taken)line(ctx,[[x-59,y+4],[x+20,y-5]],p.mark,2.4);
+        label(ctx,id,x,y,{color:taken?p.other:p.ink,size:28});
+        if(taken)line(ctx,[[x-54,y+12],[x-30,y-12]],p.mark,3.8);
       }
       label(ctx,5-i+" frei",x,316,{size:26,color:p.other});
     });

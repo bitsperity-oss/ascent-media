@@ -25,7 +25,7 @@ export function axisThrough(ctx,p,c,{before=.46,after=.79,origin=true,offset=[0,
   line(ctx,[a,b],ink,2.4,[9,7]);
   arrow(ctx,c.at(c.length+after*.56),b,ink,3.2,13);
   if(origin)dot(ctx,...c.at(0),4.6,ink,halo,1.8);
-  label(ctx,"x",b[0]+offset[0],b[1]+offset[1],{size:27,color:ink});
+  label(ctx,"x",b[0]+offset[0],b[1]+offset[1],{size:27,color:ink,halo,haloWidth:6});
 }
 
 // Blocks occupy their full intervals. Their radius is sampled from an

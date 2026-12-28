@@ -9,7 +9,7 @@ import { decimal } from "../view/plot.js";
 
 export function twins(){
   const table=bench("dawn",731);
-  return (ctx,left,right,{title}={})=>table(ctx,()=>{
+  return (ctx,left,right,{title,veil}={})=>table(ctx,()=>{
     shadow(ctx,380,334,250,36);
     polygon(ctx,[[171,223],[589,223],[558,333],[202,333]],gradient(ctx.createLinearGradient(170,0,583,0),
       "#693426","#ac5432","#d3844f","#7d3321"),"#5b321e",3);
@@ -20,8 +20,9 @@ export function twins(){
       sapling(ctx,x,209,(i?158:177)*t,58+i*47);
       ellipse(ctx,x,212,19-10*t,10-5*t,i?.22:-.32);
       ctx.fillStyle="#f2bc68";ctx.fill();
-      label(ctx,i?"R":"L",x,289,{size:35,color:"#fff2c3",weight:600});
     }
+    if(veil)ctx.drawImage(veil,0,0,760,400);
+    for(const i of [0,1])label(ctx,i?"R":"L",269+222*i,289,{size:35,color:"#fff2c3",weight:600,halo:"#692e1b"});
     if(title){
       box(ctx,202,342,356,49,"#173e37ef",17);
       label(ctx,title,380,366,{size:27,color:"#fff1cb",max:332});

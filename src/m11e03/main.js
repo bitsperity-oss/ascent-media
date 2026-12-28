@@ -39,7 +39,7 @@ exercise({decoration:false,
         for(const x of [-1.6,-.4]){
           const Q=g.point(x,f.value(x));
           line(ctx,[P,Q],p.other,3.8);dot(ctx,...Q,7,p.glow,p.ink,2);
-          label(ctx,x< -1?"h < 0":"h > 0",Q[0],Q[1]+35,{size:26,color:p.other});
+          label(ctx,x< -1?"h < 0":"h > 0",Q[0]+(x< -1?38:-36),Q[1]+35,{size:26,color:p.other});
         }
         dot(ctx,...P,8,p.mark,p.ink,2.4);
         label(ctx,"Δf ≤ 0",P[0],P[1]-48,{size:36,color:p.ink});

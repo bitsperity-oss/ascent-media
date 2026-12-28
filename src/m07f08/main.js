@@ -2,7 +2,10 @@ import { exercise } from "../../shared/math/tasks/exercise.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { proof } from "../../shared/math/tasks/proof.js";
 import { polynomial } from "../../shared/math/core/expression.js";
-import { box,line,label,brace } from "../../shared/math/view/draw.js";
+import { reveal } from "../../shared/math/tasks/reveal.js";
+import { illustrated } from "../../shared/math/tasks/illustrated.js";
+import { stepSums } from "../../shared/math/scenes/step-sums.js";
+import { box,line,label } from "../../shared/math/view/draw.js";
 import { pebble } from "../../shared/math/material/stone.js";
 import { decimal } from "../../shared/math/view/plot.js";
 
@@ -12,25 +15,31 @@ function first(v) {
     if(k.d===1n && k.n>=-999n && k.n<=999n) return k.number();
   } catch { /* An incomplete entry keeps the example in place. */ }
 }
-function stacks({ctx,p,model}){
-  const k=first(model.values.k)??1;
-  for(let i=0;i<4;i++){
-    const x=125+170*i, count=k+i;
-    box(ctx,x-67,53,134,229,p.soft,18);
-    if(k>=0&&k<=5) {
-      for(let j=0;j<count;j++){
-        const a=count>4?x-29+58*(j%2):x;
-        const b=count>4?Math.floor(j/2):j;
-        pebble(ctx,i*7+j,a,249-b*54,28);
-      }
-    }else label(ctx,decimal(count),x,166,{color:p.ink,size:40,face:"Fraunces"});
-    label(ctx,decimal(count),x,320,{color:p.ink,size:37,face:"Fraunces"});
-  }
-  if(model.done){
-    brace(ctx,184,568,349,18,p.mark);
-    label(ctx,"Rest 2",376,385,{color:p.mark,size:24});
-  }
+const four=stepSums(4),five=stepSums(5);
+function example(record){
+  const k=first(record.values.k)??1;
+  const {value,total}=four.board.divide(k);
+  const terms=Array.from({length:4},(_,i)=>decimal(k+i));
+  const factor=value<0?"("+decimal(value)+")":decimal(value);
+  return {base:decimal(k),terms,common:decimal(value),conclusion:decimal(total)+" = 4 · "+factor+" + 2"};
 }
+const stacks=reveal({paper:"clay",duration:four.duration,requireAnswer:true,
+  alt:r=>"Vier Zahlen ab "+example(r).base+". Jeder Holzstein trägt die Startzahl. Jeder Kiesel erhöht sie um eins.",
+  explain:r=>{
+    const {common,conclusion}=example(r);
+    return "Ein Kiesel wechselt vom letzten zum ersten Fach. Vier Gruppen mit dem Wert "+common+
+      " und zwei einzelne Kiesel bleiben. "+conclusion+".";
+  },
+  paint(frame){four.paint(frame,example(frame.model));}
+});
+const middle={paper:"clay",duration:five.duration,requireAnswer:true,
+  alt:"Fünf Zahlen mit Mitte n. Jedes Fach beginnt mit n − 2. Hinzu kommen null bis vier Kiesel.",
+  explain:"Zwei Kiesel wechseln von ganz rechts nach ganz links. Einer wechselt vom vierten ins zweite Fach. Jetzt zählt jedes Fach n.",
+  paint(frame){
+    five.paint(frame,{base:"n − 2",terms:["n − 2","n − 1","n","n + 1","n + 2"],common:"n",
+      conclusion:"5 · (n − 2) + 10 = 5n"});
+  }
+};
 function balance({ctx,p,model}){
   line(ctx,[[380,59],[314,321],[446,321],[380,59]],p.ink,6);
   line(ctx,[[100,111],[660,111]],p.mark,9);
@@ -50,7 +59,7 @@ function balance({ctx,p,model}){
 exercise({lead:"Ändere die Zahl der Stapel. Wie weit trägt die Idee mit der Mitte?",steps:[
   {tag:"Vier",title:"Gilt es immer?",
    question:"Ist die Summe von vier aufeinanderfolgenden ganzen Zahlen immer durch vier teilbar? Teste eine eigene erste Zahl und begründe dein Urteil.",
-   paint:stacks,paper:"clay",alt:"Vier aufeinanderfolgende Zahlen ab deiner gewählten Startzahl.",
+   widget:stacks,
    fields:[
      number("k","Startzahl von −999 bis 999",null,{prefix:"k =",check:v=>first(v)!==undefined||"Verwende eine ganze Zahl im angegebenen Bereich."}),
      number("sum","Summe deiner vier Zahlen",null,{check:(s,v)=>{
@@ -61,7 +70,7 @@ exercise({lead:"Ändere die Zahl der Stapel. Wie weit trägt die Idee mit der Mi
      choice("judge","Urteil",{true:"Immer wahr.",false:"Mein Beispiel widerlegt die Aussage.",maybe:"Ein Beispiel kann hier nichts entscheiden."},"false",{wrong:"Eine Behauptung über alle Zahlen scheitert bereits an einem einzigen Gegenbeispiel."})
    ],hint:"Nimm 1, 2, 3 und 4. Prüfe, ob ihr Mittelwert ganzzahlig ist.",
    solution:"Zum Beispiel ist 1+2+3+4 = 10. Das ergibt bei Division durch vier den Rest zwei. Damit ist „immer“ widerlegt. Die Mitte liegt hier zwischen zwei ganzen Zahlen."},
-  proof({tag:"Fünf",title:"Die Mitte kehrt zurück",
+  illustrated(proof({tag:"Fünf",title:"Die Mitte kehrt zurück",
     question:"Ist die Summe von fünf aufeinanderfolgenden ganzen Zahlen immer durch fünf teilbar? Lege einen Beweis. Eine Karte enthält nur ein Beispiel.",
     cards:{
       pair:{text:"Die beiden Gegenpaare −2 und +2 sowie −1 und +1 ergeben zusammen null.",needs:["five"]},
@@ -71,7 +80,7 @@ exercise({lead:"Ändere die Zahl der Stapel. Wie weit trägt die Idee mit der Mi
       center:{text:"Sei n die beliebige ganze Zahl in der Mitte."}
     },hint:"Bilde Paare mit gleichem Abstand zur Mitte.",
     solution:"Für jede ganze Mitte n gilt (n−2)+(n−1)+n+(n+1)+(n+2)=5n. Weil n ganz ist, ist 5n ein Vielfaches von fünf.",
-    criteria:["Ich rechne mit einer beliebigen Mitte oder Startzahl.","Meine Summe hat die Form fünf mal eine ganze Zahl."]}),
+    criteria:["Ich rechne mit einer beliebigen Mitte oder Startzahl.","Meine Summe hat die Form fünf mal eine ganze Zahl."]}),middle),
   {tag:"Vertiefung",title:"Bei vier vielleicht doch einmal?",
    question:"Ergänze die Rechnung für jede Startzahl k. Entscheide, was der Rest über alle Vierergruppen sagt. Die Waage gibt einen Ausblick auf 7G.",
    paint:balance,paper:"meadow",alt:"Ausblick auf die nächste Frage. Drei gleiche Portionen und zwei Steine gleichen vierzehn aus.",

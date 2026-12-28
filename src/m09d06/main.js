@@ -7,21 +7,21 @@ import { notation,pow,parens } from "../../shared/math/view/notation.js";
 import { label,group } from "../../shared/math/view/draw.js";
 
 function move({ctx,p,m,model}){
-  const at={x:83,y:126,unit:39};
+  const at={x:58,y:133,unit:33};
   const items=differenceSquare(6,2,1-m.range(0,3.8));
   for(const [i,t] of items.entries())piece(ctx,p,t,{...at,grid:1,fill:i?p.glow:p.soft});
   group(ctx,{opacity:1-m.range(0,.5)},()=>{
-    label(ctx,"8",239,381,{size:25,color:p.ink});
-    label(ctx,"4",56,282,{size:25,color:p.ink});
+    label(ctx,"8",at.x+4*at.unit,at.y+6*at.unit+24,{size:25,color:p.ink});
+    label(ctx,"4",at.x-25,at.y+4*at.unit,{size:25,color:p.ink});
   });
   group(ctx,{opacity:m.range(3.8,4.6)},()=>{
     piece(ctx,p,tile("missing",4,0,2,2),{...at,text:"2²",fill:p.paper,edge:p.mark,ink:p.mark,dash:[7,5]});
-    label(ctx,"6",200,380,{size:25,color:p.ink});
-    label(ctx,"6",56,243,{size:25,color:p.ink});
+    label(ctx,"6",at.x+3*at.unit,at.y+6*at.unit+24,{size:25,color:p.ink});
+    label(ctx,"6",at.x-25,at.y+3*at.unit,{size:25,color:p.ink});
   });
-  notation(ctx,p,["A", "=", "x",parens("12 − x")],550,107,{size:37,width:332});
-  label(ctx,"Beispiel x = 8",554,181,{size:29,color:p.other});
-  notation(ctx,p,model.show?[pow(6,2),"−",pow(2,2),"=",32]:[8,"·",4,"=",32],556,266,{size:35,width:316});
+  notation(ctx,p,["A", "=", "x",parens("12 − x")],575,107,{size:36,width:312});
+  label(ctx,"Beispiel x = 8",575,181,{size:29,color:p.other});
+  notation(ctx,p,model.show?[pow(6,2),"−",pow(2,2),"=",32]:[8,"·",4,"=",32],575,266,{size:35,width:316});
 }
 shortTest({decoration:false,lead:"Ein Rechteck hat die Seiten x und 12 − x. An den Rändern x = 0 und x = 12 lassen wir die Fläche null zu.",
  steps:[{tag:"Maximum",title:"Kann ein Zwischenwert mehr liefern?",question:"Bestimme das Maximum von A(x) = x(12 − x) auf 0 ≤ x ≤ 12. Begründe, warum es auch bei nicht ganzzahligen Seitenlängen nicht größer werden kann.",

@@ -1,4 +1,4 @@
-import { Fraction } from "../core/numbers.js";
+import { Fraction,clamp } from "../core/numbers.js";
 
 // Keep the written digits independent of both a format and a display unit.
 // A decade is an exact ratio even at and below the micrometre.
@@ -36,4 +36,29 @@ export function metricLength(coefficient,exponent){
 export function superscript(n){
   if(!Number.isSafeInteger(n))throw RangeError("Ganzzahliger Exponent erwartet");
   return [...String(n)].map(k=>k==="-"?"⁻":"⁰¹²³⁴⁵⁶⁷⁸⁹"[+k]).join("");
+}
+
+// Exponents label whole decimal places. Movement between two places
+// carries no numeral. After landing, the inverse power restores the
+// measured value exactly, including for large and sub-unit values.
+export function decadeSteps(q,{start=.5,period=1.5,travel=.75}={}){
+  const n=Math.abs(q.exponent),direction=-Math.sign(q.exponent);
+  if(!Number.isSafeInteger(n)||n>180||![start,period,travel].every(Number.isFinite)||
+    start<0||travel<=0||period<travel)throw RangeError("Zeiten der Stellenwerttafel prüfen");
+  const steps=Array.from({length:n},(_,i)=>start+i*period);
+  const end=n?steps.at(-1)+travel:0;
+  function at(m){
+    let k=0;
+    for(const t of steps)k+=m.range(t,t+travel);
+    const shift=k*direction||0;
+    return {shift,place:q.exponent+shift,count:k,readAt:Number.isInteger(k)?shift:null,arrived:k===n};
+  }
+  return {at,end};
+}
+
+// A placeholder belongs only between the decimal point and the nearest
+// significant digit. Clear the cell before the moving glyph reaches it.
+export function placeZero(column,first,length){
+  const gap=Math.max(column<=0?column-first:0,column>=0?first-length+1-column:0);
+  return clamp(2*gap-1);
 }

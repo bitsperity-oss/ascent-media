@@ -23,7 +23,7 @@ function planes({ctx,p,m},turn=false){
   const opacity=turn?[1,1,.4]:[1,m.range(5,9),m.range(8,12)];
   glassPlanes(ctx,c,rows.map((row,i)=>({row,ink:ink[i],opacity:opacity[i],alpha:.24,stroke:2.4})));
   if(turn)line(ctx,[c.project([2,1,6]),c.project([5,4,0])],p.ink,3.8,[7,5]);
-  group(ctx,{opacity:turn?1:m.range(10,13)},()=>spot3(ctx,p,c,[4,3,2],{name:"P",ink:p.ink,offset:[-15,-22]}));
+  group(ctx,{opacity:turn?1:m.range(10,13)},()=>spot3(ctx,p,c,[4,3,2],{name:"P",ink:p.ink,offset:[-15,-22],halo:p.paper}));
   for(const [i,s] of eqs.entries())group(ctx,{opacity:opacity[i]},()=>{
     if(!i&&u>0&&u<1)label(ctx,"Die Ebene dreht sich",559,102,{size:25,color:ink[i]});
     else notation(ctx,p,!i&&u===1?"2y + z = 8":s,558,102+73*i,{size:35,width:316,ink:ink[i]});

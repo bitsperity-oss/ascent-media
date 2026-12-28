@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { pebble } from "../../shared/math/material/stone.js";
 import { rings } from "../../shared/math/material/ripple.js";
@@ -80,7 +81,7 @@ function record({ctx,p,m}){
     const x=mix(i?660:514,i?514:660,switchOrder);
     const y=188+(i?1:-1)*57*Math.sin(switchOrder*Math.PI);
     rock(ctx,k,x,y,61);
-    label(ctx,k,x,y,{size:35,color:"#fff9db",weight:600});
+    haloLabel(ctx,p,k,x,y,{size:35,color:"#fff9db",halo:"#1e322d",width:6});
   }
   label(ctx,"1",514,86,{size:29,color:p.mark});
   label(ctx,"2",660,86,{size:29,color:p.other});

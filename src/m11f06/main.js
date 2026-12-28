@@ -10,7 +10,7 @@ import { line,group } from "../../shared/math/view/draw.js";
 import { col,arrayMath } from "../../shared/math/view/array-math.js";
 
 const A=[1,2,3],B=[3,5,9],shift=[2,-2,0],v=difference(B,A);
-const c=spaceFrame({box:[[0,6],[0,6],[0,10]],pitch:.26,yaw:2.5,view:[40,45,401,306]});
+const c=spaceFrame({box:[[0,6],[0,6],[0,10]],pitch:.37,yaw:2.95,view:[21,48,337,298]});
 const C=[-1,4,0],D=[1,2,-1],w=difference(C,D);
 shortTest({decoration:false,
   lead:"Im rechtwinkligen Raum mit Metern als Einheit geht ein Flug von A(1 | 2 | 3) nach B(3 | 5 | 9).",
@@ -19,9 +19,9 @@ shortTest({decoration:false,
       explain:"Eine parallel verschobene Kopie verbindet die neuen Orte. Beim Subtrahieren heben sich gleiche Verschiebungen auf.",
       paint({ctx,p,m,model}){
         planeGrid(ctx,p,c,2);
-        axes3(ctx,p,c,{originName:"",labels:true,numberEvery:2});
+        axes3(ctx,p,c,{originName:"",labels:true,numberEvery:2,shifts:[null,null,[1,0]]});
         vector3(ctx,p,c,A,B,{ink:p.other});
-        for(const [q,n] of [[A,"A"],[B,"B"]])spot3(ctx,p,c,q,{name:n,ink:p.other,offset:[20,-13]});
+        for(const [q,n] of [[A,"A"],[B,"B"]])spot3(ctx,p,c,q,{name:n,ink:p.other,offset:n==="A"?[-9,28]:[2,-25]});
         arrayMath(ctx,p,[col(B),"−",col(A),"=",model.show?col(float3(v)):"?"],566,157,{size:35,width:327});
         if(!model.show)return;
         const t=m.range(0,3);

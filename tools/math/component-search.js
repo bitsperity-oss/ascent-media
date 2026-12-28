@@ -6,7 +6,7 @@ export const groups={material:"Material",scenes:"Szenen",view:"Darstellung",mode
   tasks:"Aufgaben",stage:"Bühne",core:"Grundlagen"};
 
 const highlights=["material/crystal.js","core/motion.js","tasks/handles.js","stage/sequence.js",
-  "models/overflow-run.js","view/overflow-trace.js","scenes/roof-journey.js","material/wood.js","scenes/catchment-map.js"];
+  "models/overflow-run.js","view/overflow-trace.js","scenes/roof-journey.js","material/wood.js","scenes/catchment-map.js","core/grid-route.js"];
 
 export function componentSearch(graph) {
   const {trace,users}=indexImports(graph);

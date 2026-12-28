@@ -25,9 +25,10 @@ function approach(n){
       line(ctx,[g.point(a,g.y0),g.point(a,g.y1)],p.mark,3,[4,6]);
       notation(ctx,p,["f(x)","=",term],575,79,{size:35,width:284});
       if(!model.show){
-        for(const [i,s] of [-1,1].entries()){
-          label(ctx,s<0?"von links":"von rechts",g.x(a+s*1.1),g.y(0)-35,{size:24,color:p.ink,max:119});
-          label(ctx,"?",g.x(a+s),g.y(0)+45,{size:33,color:p.ink});
+        for(const s of [-1,1]){
+          const x=g.x(a+s*1.35);
+          label(ctx,s<0?"von links":"von rechts",x,g.y(0)-35,{size:24,color:p.ink,max:119,halo:p.paper});
+          label(ctx,"?",x,g.y(0)+39,{size:33,color:p.ink,halo:p.paper});
         }
         label(ctx,"x ≠ "+gap,575,252,{size:38,color:p.mark});
         return;

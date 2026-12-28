@@ -12,7 +12,8 @@ function shift({ctx,p,m,model}){
   label(ctx,"Abstand von 0",380,39,{color:p.ink,size:33,face:"Fraunces"});
   for(const [j,color] of [p.mark,p.other].entries()){
     const y=j?295:113,v=x(j-2*k);
-    line(ctx,[[v,201],[v,y]],color,2.1,[6,6]);
+    line(ctx,[[v,j?253:201],[v,y]],color,2.1,[6,6]);
+    if(j)line(ctx,[[v,201],[v,214]],color,2.1,[6,6]);
     line(ctx,[[x(0),y],[v,y]],color,5);
     dot(ctx,v,201,10,color,p.paper,2.5);
     for(const a of [x(0),v])dot(ctx,a,y,5.6,color);

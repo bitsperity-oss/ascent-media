@@ -55,7 +55,7 @@ function unwrap({ctx,p,m,index}){
   const {tip,rim}=openCone(ctx,p,render,net,t,{x:34,y:36,w:374,h:309,progress:m.range(23,30),strips:index>3});
   if(t===1){
     const R=rim.at(-1);
-    label(ctx,"s",(R[0]+tip[0])/2+7,(R[1]+tip[1])/2+27,{size:31,color:p.ink});
+    label(ctx,"s",(R[0]+tip[0])/2-7,(R[1]+tip[1])/2-27,{size:31,color:p.ink});
     label(ctx,"2πr",tip[0],rim[64][1]+34,{size:27,color:p.mark});
   }
   label(ctx,"Mantellinie",592,87,{size:27,color:p.ink});

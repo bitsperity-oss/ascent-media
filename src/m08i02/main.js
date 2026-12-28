@@ -1,3 +1,4 @@
+import { strike } from "../../shared/math/view/strike.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { urn } from "../../shared/math/models/urn.js";
 import { marble,pouch,inventory } from "../../shared/math/material/pouch.js";
@@ -42,8 +43,7 @@ function grow({ctx,p,m}){
     });
   }
   group(ctx,{opacity:m.range(23,26)},()=>{
-    label(ctx,"WW",645,354,{size:31,color:p.ink});
-    line(ctx,[[602,374],[683,330]],p.mark,4);
+    strike(ctx,"WW",645,354,{size:31,color:p.ink},{w:88,h:46,ink:p.mark,paper:p.paper});
   });
 }
 function multiply({ctx,p,m}){

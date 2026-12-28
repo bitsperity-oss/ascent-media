@@ -14,7 +14,7 @@ exercise({decoration:false,lead:"Im Beutel sind vier rote und drei gelbe Steine.
       explain:"Der rote Stein liegt draußen. Im Beutel sind drei rote und drei gelbe Steine.",
       paint({ctx,p,m,model}){
         const u=m.range(0,1.9);
-        label(ctx,u?"nach Rot":"vorher",198,40,{color:p.ink,size:28});
+        label(ctx,u?"nach Rot":"vorher",128,40,{color:p.ink,size:28});
         label(ctx,"Zweiter Ast",555,40,{color:p.ink,size:28});
         pouch(ctx,198,231,300,inventory(u?red.bag:tree.root.bag));
         if(u)marble(ctx,...toss([201,99],[464,113],56,u),37,"R",{lift:Math.sin(Math.PI*u)});

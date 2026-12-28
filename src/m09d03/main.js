@@ -18,9 +18,9 @@ const describe=v=>{
   const f=read(v);
   return "Seitlich "+decimal(f.h)+", Faktor in y-Richtung "+decimal(f.a)+", anschließend vertikal um "+decimal(f.k)+".";
 };
-function reference(ctx,p){
+function reference(ctx,p,marks=true){
   parabola(ctx,p,g,original,{ink:p.other,dash:[8,7],width:3.3});
-  for(const [q,n] of [[S,"S"],[P,"P"]]){
+  if(marks)for(const [q,n] of [[S,"S"],[P,"P"]]){
     const [x,y]=g.point(...q);dot(ctx,x,y,6,p.other);
     label(ctx,n,x+(n==="S"?-24:24),y+(n==="S"?21:-17),{size:23,color:p.other});
   }
@@ -54,9 +54,10 @@ exercise({decoration:false,lead:"Aus y = x² soll y = −2(x − 3)² + 1 werden
   solution:"h = 3, a = −2, k = 1. Das Minus spiegelt an der x-Achse, der Betrag 2 verdoppelt vor der Verschiebung die Abstände zur x-Achse."},
  {tag:"Spuren",title:"Wohin wandern die Punkte?",question:"Übertrage S(0 | 0) und P(1 | 1) von der gestrichelten auf die neue Parabel. Markiere S′ und P′ im Raster oder trage x | y ein. Erkläre die Reihenfolge am Punkt P.",
   widget:coordinates({grid:g,paper:"meadow",targets:[{id:"s",name:"S′",offset:[16,-20]},{id:"p",name:"P′",offset:[27,-8]}],
+    landmarks:[{at:S,name:"S",r:6,offset:[-24,21]},{at:P,name:"P",r:6,offset:[24,-17]}],
     alt:"Startpunkte S(0 | 0) und P(1 | 1). Die Zielkurve ist y = −2(x − 3)² + 1.",
     underlay({ctx,p,model}){
-      reference(ctx,p);parabola(ctx,p,g,goal);
+      reference(ctx,p,false);parabola(ctx,p,g,goal);
       if(model.done)for(const q of [S,P])arrow(ctx,g.point(...q),g.point(...goal.transform(q)),p.ink,2.4,11,[6,6]);
     }}),
   fields:[point("s","Bild des Scheitels S′",goal.transform(S),{wrong:"Der Scheitel verschiebt sich um drei nach rechts und um eins nach oben."}),

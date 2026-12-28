@@ -1,3 +1,4 @@
+import { readRegion } from "./reading.js";
 import { clamp } from "../core/numbers.js";
 import { ellipse } from "./surface.js";
 
@@ -47,7 +48,19 @@ export function label(ctx,text,x,y,options={}) {
   const family = face==="Fraunces" ? "Fraunces,Georgia,serif" : face+",system-ui,sans-serif";
   ctx.font=weight+" "+size+"px "+family;
   const w=ctx.measureText(text).width;
-  if(w>max) ctx.font=weight+" "+Math.max(1,size*max/w)+"px "+family;
+  const px=w>max?Math.max(1,size*max/w):size;
+  if(w>max)ctx.font=weight+" "+px+"px "+family;
+  if(options.read&&w>0){
+    const span=w*px/size;
+    const left=align==="center"?x-span/2:align==="right"||align==="end"?x-span:x;
+    readRegion(ctx,left,y-px*.65,span,px*1.3,px);
+  }
+  if(options.halo){
+    ctx.strokeStyle=options.halo;
+    ctx.lineJoin="round";
+    ctx.lineWidth=options.haloWidth??5;
+    ctx.strokeText(text,x,y);
+  }
   ctx.fillText(text,x,y);
   ctx.restore();
 }

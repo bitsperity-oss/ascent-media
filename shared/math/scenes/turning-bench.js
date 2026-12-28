@@ -1,3 +1,5 @@
+import { readout } from "../view/readout.js";
+import { haloLabel } from "../view/halo.js";
 import { orbit } from "../view/solid.js";
 import { meshLayer } from "../view/mesh-buffer.js";
 import { turnedShell } from "../view/turned-shell.js";
@@ -25,9 +27,10 @@ export function turningBench({h=4,scale=65,pitch=.36}={}){
     surface(ctx,c,mesh=>turnedShell(mesh,cup,{turn,sweep:open?Math.PI:tau,water:slice?z:0}));
     // The rotation axis is x in the formula. Its hidden portion is dashed.
     if(axis){
-      line(ctx,[center(-.26),center(h+.65)],"#fff3c8",2.4,[7,6]);
-      arrow(ctx,center(h+.23),center(h+.65),"#fff3c8",2.9,12);
-      label(ctx,"x",x-18,34,{size:25,color:"#fff2c1"});
+      for(const [color,width] of [[dark,5.4],["#fff3c8",2.4]]){
+        line(ctx,[center(-.26),center(h+.65)],color,width,[7,6]);
+        arrow(ctx,center(h+.23),center(h+.65),color,width,10+width);
+      }
     }
     if(open)for(const a of [0,Math.PI]){
       const arm=outline(cup,a);
@@ -49,12 +52,13 @@ export function turningBench({h=4,scale=65,pitch=.36}={}){
       dot(ctx,a,b,15,ice,dark,2.4);
       label(ctx,"↕",a,b,{size:24,color:dark,weight:600});
     }
+    if(axis)haloLabel(ctx,{ink:"#fff2c1",paper:dark},"x",x-22,19,{size:25,width:6});
     if(open&&edit)for(const z of [h/2,h]){
       const u=edge(cup,z);
       dot(ctx,...u,17,gold,dark,2.8);
       label(ctx,"↔",...u,{color:dark,size:26,weight:600});
     }
-    label(ctx,"x = "+decimal(z,2)+" cm",210,375,{color:ice,size:26});
+    haloLabel(ctx,{ink:ice,paper:dark},readout(z,2,{name:"x",unit:"cm"}),210,375,{size:26,width:6,weight:500});
     if(!hide){
       box(ctx,432,14,310,372,"#0c2928d9",28,"#f7cf7240");
       label(ctx,title,587,43,{size:27,color:"#fff3c7",face:"Fraunces",max:283});

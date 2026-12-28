@@ -9,7 +9,8 @@ const initial=async function({frame,assert,snap,bounds}){
   await frame.locator(".result:visible").waitFor();
   await frame.locator(".illustration").scrollIntoViewIfNeeded();
   await frame.page().emulateMedia({reducedMotion:"reduce"});
-  await frame.locator(".illustration button").waitFor({state:"hidden"});
+  await frame.getByRole("button",{name:"Noch einmal ansehen"}).waitFor({state:"hidden"});
+  await frame.getByRole("button",{name:"Bildlupe öffnen"}).waitFor();
   await bounds();
   await snap("zeit");
 }

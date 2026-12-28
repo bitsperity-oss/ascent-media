@@ -10,8 +10,7 @@ export function urnTable(ctx,p,balls,{x=104,y=97,step=71,replace=true,
   for(let i=0;i<n;i++){
     for(const [a,b] of [[i,-1],[-1,i]]){
       const X=x+step*a,Y=y+step*b;
-      marble(ctx,X,Y,step*.35,balls[i],{name:""});
-      label(ctx,labels[i],X,Y+2,{size:step*.31,color:["D","R"].includes(balls[i])?"#fff4d7":"#17372a",weight:600});
+      marble(ctx,X,Y,step*.35,balls[i],{name:labels[i]});
     }
     for(let j=0;j<n;j++){
       const X=x+step*j,Y=y+step*i;

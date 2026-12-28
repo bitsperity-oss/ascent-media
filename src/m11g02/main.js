@@ -1,5 +1,6 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { track,linear } from "../../shared/math/core/motion.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
+import { linear } from "../../shared/math/core/motion.js";
 import { spaceFrame } from "../../shared/math/models/space-frame.js";
 import { through3 } from "../../shared/math/models/space-line.js";
 import { lineWindow } from "../../shared/math/models/line-window.js";
@@ -18,7 +19,7 @@ const sky=landscape(),ruler=parameterAxis([-1,2],{y:334});
 const extent=[[-2,4],[-1,5],[-2,10]],path=lineWindow(g,extent);
 const c=spaceFrame({box:extent,pitch:.42,yaw:.61,view:[25,19,358,271]});
 function flight({ctx,m}){
-  const t=m.at(track([0,0],[4,0],[11,.5,linear],[16,.5],[23,1,linear]));
+  const t=m.at(decimalTrack(2,[0,0],[4,0],[11,.5,linear],[16,.5],[23,1,linear]));
   const eye=spaceFrame({box:extent,pitch:.02,yaw:Math.PI/4,target:[1,2,4],unit:59,center:[380,189]});
   sky(ctx,760,400,"lake",211);
   const a=eye.project(A),b=eye.project(B);
@@ -30,7 +31,7 @@ function flight({ctx,m}){
   }
   path3(ctx,eye,path,"#ffe2a5",{a:0,b:t,width:5});
   tern(ctx,eye,path.at(t),u,{phase:27*t,span:1.75,dark:true});
-  for(const [i,s] of ["τ = "+decimal(Math.round(t*100)/50,2)+" s","t = "+decimal(t,2)].entries()){
+  for(const [i,s] of ["τ = "+decimal(2*t,2)+" s","t = "+decimal(t,2)].entries()){
     if(i===1&&m.t<11)return;
     const x=i?611:140,y=i?329:77;
     box(ctx,x-104,y-29,208,58,"#142d37e6",17);
@@ -43,15 +44,16 @@ function form({ctx,p,m}){
   row(m.range(10,13),["X(t) =",col(A),"+ t ·",col(u,{ink:p.mark})],201);
   row(m.range(21,24),["X(t) =",col(["2t","1 + 2t","2 + 4t"],{ink:p.other})],327);
 }
-const times=track([0,0],[6,0],[11,.5],[16,.5],[21,1],[24,1],[31,1.5],[35,1.5],[41,-.5],[46,-.5],[53,1.25]);
+const times=decimalTrack(2,[0,0],[6,0],[11,.5],[16,.5],[21,1],[24,1],[31,1.5],[35,1.5],[41,-.5],[46,-.5],[53,1.25]);
 function locate(ctx,p,t,span=[0,1]){
   planeGrid(ctx,p,c,2);
-  axes3(ctx,p,c,{originName:"",steps:[2,2,2],ends:19,size:19,heads:7});
+  axes3(ctx,p,c,{originName:"",steps:[2,2,2],ends:19,size:19,heads:7,nameOffsets:[null,[28,0]]});
   path3(ctx,c,path,p.ink,{dash:[7,7],width:2.5});
   path3(ctx,c,path,p.other,{a:span[0],b:span[1],width:7});
-  for(const [q,n] of [[A,"A"],[B,"B"]])spot3(ctx,p,c,q,{name:n,ink:p.ink,offset:q===A?[30,-17]:[26,10]});
-  const q=path.at(Math.round(t*100)/100);
+  t=Math.round(t*100)/100;
+  const q=path.at(t);
   shadows3(ctx,p,c,q,{which:[2]});
+  for(const [end,n] of [[A,"A"],[B,"B"]])spot3(ctx,p,c,end,{name:n,ink:p.ink,offset:end===A?[32,-7]:[30,12]});
   spot3(ctx,p,c,q,{r:10,ink:p.mark});
   ruler.paint(ctx,p,{now:t,span,step:.5,ink:p.other});
   label(ctx,"t = "+decimal(t,2),546,46,{size:34,color:p.mark,face:"Fraunces"});
@@ -82,14 +84,14 @@ function sample({ctx,p,m,index}){
   else if(m.t>21)label(ctx,bad?"Kein gemeinsames t":"Auf der Geraden, außerhalb der Strecke",380,358,{size:28,color:p.ink});
 }
 function newUnits({ctx,p,m}){
-  const t=m.at(track([0,0],[9,1,linear],[14,1],[20,.5],[24,.5],[31,0,linear]));
+  const t=m.at(decimalTrack(3,[0,0],[9,1,linear],[14,1],[20,.5],[24,.5],[31,0,linear]));
   const axis=parameterAxis([0,1],{x:106,y:87,w:540});
   const other=parameterAxis([0,.5],{x:106,y:211,w:540});
   axis.paint(ctx,p,{step:.25,name:"t",span:[0,1],now:t});
   other.paint(ctx,p,{step:.125,name:"s",span:[0,.5],now:t/2,ink:p.other});
-  line(ctx,[[axis.at(t),103],[other.at(t/2),196]],p.ink,2,[4,6]);
+  line(ctx,[[axis.at(t),138],[other.at(t/2),196]],p.ink,2,[4,6]);
   label(ctx,"A + t·u",380,34,{size:31,color:p.mark,face:"Fraunces"});
-  label(ctx,"A + s·(2u)",380,164,{size:31,color:p.other,face:"Fraunces"});
+  label(ctx,"A + s·(2u)",380,164,{size:31,color:p.other,face:"Fraunces",halo:p.paper});
   mathLines(ctx,p,m,[[0,"t = 2s"],[18,"B + (1 − t)·(−u) = A + t·u"]],{y:264,h:130,size:32});
 }
 sequence([

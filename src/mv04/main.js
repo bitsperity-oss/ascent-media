@@ -21,15 +21,17 @@ function measure(parts){
       const a=m.stagger(i,.32,.2,.6);
       if(i>0&&a===0) continue;
       const x=385+172*(1-a);
-      const y=330-unit*(i===0?0:i*a);
+      // One horizontal lane per portion. A later glass must not pass
+      // through its predecessors or give a count before it has landed.
+      const y=330-unit*i;
       group(ctx,{opacity:i===0?1:a},()=>{
         glass(ctx,{model:small,x,y,height:unit,volume:small.capacity,flat:true});
         line(ctx,[[210,y-unit],[x-58,y-unit]],p.mark,2,[7,6]);
         if(i===0) label(ctx,fraction+" l",x,370,{size:32,color:p.mark});
-        if(a>.95) label(ctx,i+1,x,y-unit/2,{size:26,color:p.ink});
+        if(a===1) label(ctx,i+1,x,y-unit/2,{size:26,color:p.ink});
       });
     }
-    group(ctx,{opacity:m.range(2.2,2.9)},()=>{
+    group(ctx,{opacity:m.range(2.42,3.15)},()=>{
       brace(ctx,330,440,23,-12,p.mark,2.5);
       label(ctx,"1½ l",591,110,{color:p.ink,size:46,face:"Fraunces"});
       label(ctx,"÷ "+fraction+" l",591,171,{color:p.ink,size:40,face:"Fraunces"});

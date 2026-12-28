@@ -1,6 +1,5 @@
 import { patterns } from "../models/bernoulli.js";
 import { seedTray } from "../material/seed-tray.js";
-import { mix } from "../core/numbers.js";
 import { group,label,line } from "../view/draw.js";
 
 // Vertical position within a column follows the original binary order.
@@ -12,7 +11,7 @@ export function trayColumns(n,{tray=seedTray(n),x=37,w=686,y=313,height=266}={})
   const width=Math.min(pitch*.86,(58*n+20)*dy/92);
   const center=k=>x+pitch*(k+.5);
   const slot=({k,rank})=>[center(k),y-dy*(rank+.5)];
-  function draw(ctx,p,{start,amount=()=>1,focus=null,counts=true,opacity=1,axes=true}={}){
+  function draw(ctx,p,{pose,focus=null,counts=true,opacity=1,axes=true,visibility=()=>1}={}){
     if(axes)group(ctx,{opacity},()=>{
       line(ctx,[[x,y],[x+w,y]],p.ink,2.1);
       for(const [k,count] of totals.entries()){
@@ -21,12 +20,12 @@ export function trayColumns(n,{tray=seedTray(n),x=37,w=686,y=313,height=266}={})
       }
     });
     for(const row of paths){
-      const [x,y]=slot(row),[a,b,d]=start?start(row):[x,y,width];
-      const k=amount(row);
-      group(ctx,{opacity:focus!==null&&row.k!==focus ? .43 : 1},()=>{
-        tray(ctx,mix(a,x,k),mix(b,y,k),mix(d,width,k),row.bits,{active:focus===row.k});
+      const target=[...slot(row),width];
+      const [x,y,d]=pose?pose(row,target):target;
+      group(ctx,{opacity:visibility(row)*(focus!==null&&row.k!==focus ? .43 : 1)},()=>{
+        tray(ctx,x,y,d,row.bits,{active:focus===row.k});
       });
     }
   }
-  return {paths,totals,slot,draw};
+  return {paths,totals,slot,width,draw};
 }

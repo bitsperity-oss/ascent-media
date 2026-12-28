@@ -6,6 +6,8 @@ export default async function({frame,snap,assert,bounds}){
     await attempt(frame,{space:["RR"],claim:i?"both":"all"});
     assert.match(await frame.locator(".workpad:visible .result").innerText(),/beide Züge/);
     await frame.locator(".illustration").scrollIntoViewIfNeeded();
+    await frame.locator(".urn-draw button:enabled").waitFor();
+    assert.equal((await frame.locator(".draw-note").textContent()).includes("Zurückgelegt"),i===0);
     await snap("zug"+i);
     await pick.click();
     await attempt(frame,{space:["RW","WR"],claim:i?"both":"all"});
@@ -16,7 +18,10 @@ export default async function({frame,snap,assert,bounds}){
     await attempt(frame,answer);
     assert.match(await frame.locator(".workpad:visible .result").innerText(),/gezeigt/);
     await bounds();
+    if(!i)await frame.locator(".draw-note").filter({hasText:"Zurückgelegt"}).waitFor();
     await snap("beleg"+i);
+    await frame.locator(".illustration").scrollIntoViewIfNeeded();
+    await snap("protokoll"+i);
     if(!i)await proceed(frame);
   }
   await frame.getByRole("button",{name:"Zurück",exact:true}).click();

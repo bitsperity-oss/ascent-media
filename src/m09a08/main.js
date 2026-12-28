@@ -22,7 +22,7 @@ const position=handles({paper:"night",axes:"y",alt:"B, D und A liegen waagerecht
     rightMark(ctx,p,B,D,C);
     if(model.done)rightMark(ctx,p,B,C,A,{ink:p.mark,size:26,weight:3});
     dot(ctx,...C,13,p.glow,p.ink,3);
-    label(ctx,"C",C[0]+30,C[1]+3,{size:25,color:p.ink});
+    label(ctx,"C",C[0]+28,Math.max(18,C[1]-17),{size:25,color:p.ink,halo:p.paper});
     for(const [q,n] of [[A,"A"],[B,"B"],[D,"D"]]){
       dot(ctx,...q,5,p.ink);label(ctx,n,q[0],335,{size:23,color:p.ink});
     }

@@ -1,3 +1,4 @@
+import { graphNames } from "../models/point-names.js";
 import { handles } from "./handles.js";
 import { chart,series } from "../view/chart.js";
 import { decimal } from "../view/plot.js";
@@ -6,7 +7,7 @@ import { dot,line,label } from "../view/draw.js";
 // Each component is either fixed or a key in the supplied controls. The
 // coordinate system used for drawing also inverts every pointer movement.
 export function graph({grid,axes,points,controls,paper="tide",alt,underlay,overlay,
-  connect=true,names,format,check}){
+  connect=true,names,references,headroom,format,check}){
   const init=Object.fromEntries(controls.map(c=>[c.key,c.start]));
   const steps=Object.fromEntries(controls.map(c=>[c.key,c.unit??1]));
   for(const k of points.flat()){
@@ -32,17 +33,22 @@ export function graph({grid,axes,points,controls,paper="tide",alt,underlay,overl
       chart(ctx,p,grid,labels(model.values));
       underlay?.(frame,coords);
       series(ctx,p,grid,connect?coords:[],{r:0});
+      const positions=coords.map(([x,y])=>grid.point(x,y));
       coords.forEach(([x,y],i)=>{
-        const loc=grid.point(x,y);
-        line(ctx,[grid.point(grid.x0,y),loc,grid.point(x,grid.y0)],p.ink+"7a",1.9,[6,6]);
+        line(ctx,[grid.point(grid.x0,y),positions[i],grid.point(x,grid.y0)],p.ink+"7a",1.9,[6,6]);
+      });
+      for(const loc of positions){
         dot(ctx,...loc,19,p.other+"28");
         dot(ctx,...loc,10,p.glow,p.ink,3);
-        if(names?.[i]){
-          const u=loc[0]+(grid.x(grid.x1)-loc[0]<39?-26:26);
-          const z=loc[1]+(loc[1]-grid.y(grid.y1)<25?32:-23);
-          label(ctx,names[i],u,z,{color:p.mark,size:24,weight:600});
-        }
-      });
+      }
+      if(names){
+        const tags=graphNames(grid,positions,{names,connect,references,headroom});
+        tags.forEach((tag,i)=>{
+          if(!tag)return;
+          const [u,z]=tag.box;
+          label(ctx,names[i],u,z,{color:p.mark,size:24,weight:600,halo:p.paper});
+        });
+      }
       overlay?.(frame,coords);
     }});
   return {widget,validate:values=>check?.(read(values),values)};

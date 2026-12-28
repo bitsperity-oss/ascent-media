@@ -27,7 +27,7 @@ export function frameTiles(ctx,p,{a=4,b=3,x=222,y=42,size=316,phase=0,count=4,
       ceramic(ctx,[o,v,w],{mode:i%2?"amber":"pearl",shadow:0,edge:ink});
       if(marked)rightMark(ctx,p,v,o,w,{size:size*.042,ink});
       if(lengths){
-        const slot=(a,b,s,dx,dy)=>label(ctx,s,...interpolate(a,b,.5).map((u,i)=>u+(i?dy:dx)),{size:24,color:ink});
+        const slot=(a,b,s,dx,dy)=>label(ctx,s,...interpolate(a,b,.5).map((u,i)=>u+(i?dy:dx)),{size:24,color:ink,halo:"#ffe3a8"});
         const dx=[1,0,-1,0][i],dy=[0,1,0,-1][i];
         slot(o,v,"a",-dy*20,dx*20);
         slot(o,w,"b",dx*20,dy*20);

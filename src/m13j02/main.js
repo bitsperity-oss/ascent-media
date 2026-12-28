@@ -41,7 +41,7 @@ function tile({ctx,p,m,index}){
 const z=zeroWindow(f.value,[.9,2.1],[-1.28,2.4],{axes:{dx:.25,dy:1,yTitle:"f(x) = x² − 2"}});
 function crossing({ctx,p,m,index}){
   z.paint(ctx,p,{end:mix(.9,2.1,m.range(1,8)),span:[1,2]});
-  z.mark(ctx,p,1,{alpha:m.range(1,3),name:"−1",offset:[34,0]});
+  z.mark(ctx,p,1,{alpha:m.range(1,3),name:"−1",offset:[-27,-28]});
   z.mark(ctx,p,2,{alpha:m.range(6,8),name:"+2",offset:[-35,3]});
   const u=m.range(10,18),v=m.range(19,24);
   const x=mix(1,s,u);

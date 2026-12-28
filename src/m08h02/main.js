@@ -3,8 +3,7 @@ import { number } from "../../shared/math/tasks/answer.js";
 import { point,coordinates } from "../../shared/math/tasks/coordinates.js";
 import { plane } from "../../shared/math/models/plane.js";
 import { dilation } from "../../shared/math/models/similarity.js";
-import { group,dot,polygon,label,line } from "../../shared/math/view/draw.js";
-import { vertex } from "../../shared/math/view/construction.js";
+import { group,polygon,label,line } from "../../shared/math/view/draw.js";
 
 const tri=[[2,0],[0,4],[2,4]];
 function task(k){
@@ -18,6 +17,9 @@ function task(k){
   return {tag:"k = "+factor,title,
     question:"Strecke A(2 | 0), B(0 | 4), C(2 | 4) vom Ursprung aus mit k = "+factor+". Wähle den Bildpunkt und tippe ins Raster oder gib x | y ein. Bestimme auch die Länge der Seite A′C′.",
     widget:coordinates({grid,targets,connect:"closed",paper:pos?"linen":"tide",
+      landmarks:[...tri.map((at,i)=>({at,name:"ABC"[i],r:6,offset:[[23,20],[-23,-18],[21,-16]][i]})),
+        {at:[0,0],name:"O",tone:"ink",r:5,offset:[-21,16]}],
+      paths:[[...tri,tri[0]]],
       alt:"Koordinatensystem. A liegt bei 2 und 0, B bei 0 und 4, C bei 2 und 4. Das Streckzentrum ist der Ursprung.",
       underlay({ctx,p,model}){
         const points=tri.map(q=>grid.point(...q));
@@ -28,9 +30,6 @@ function task(k){
           }
         }
         polygon(ctx,points,p.other+"22",p.other,3.8);
-        for(const [i,q] of points.entries())vertex(ctx,p,q,"ABC"[i],{ink:p.other,offset:[[16,15],[-19,-11],[21,-16]][i]});
-        dot(ctx,...origin,5,p.ink);
-        label(ctx,"O",origin[0]-15,origin[1]+16,{size:20,color:p.ink});
         group(ctx,{x:pos?98:103,y:109},()=>{
           label(ctx,"k",0,0,{size:25,color:p.ink});
           label(ctx,factor,0,45,{size:37,color:p.mark,face:"Fraunces"});

@@ -19,7 +19,10 @@ function points(ctx,p,f,values,labels){
     const color=[p.other,p.mark,p.ink][j],a=g.point(x,f(x));
     line(ctx,[[g.x(-2.3),a[1]],a,[a[0],g.y(-3)]],color,2.1,[7,6]);
     dot(ctx,...a,8,color,p.paper,2.5);
-    label(ctx,labels[j],a[0]+(j===0?-21:21),a[1]-21,{color,size:28,face:"Fraunces"});
+  }
+  for(const [j,x] of values.entries()){
+    const color=[p.other,p.mark,p.ink][j],a=g.point(x,f(x));
+    label(ctx,labels[j],a[0]+(j===0?-21:21),a[1]+(j===1&&f===rising?24:-21),{color,size:28,face:"Fraunces",halo:p.paper});
   }
 }
 function compare({ctx,p,m}){

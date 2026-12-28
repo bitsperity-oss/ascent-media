@@ -31,9 +31,10 @@ export function weatherScreen(){
       }
     }
   },1.65);
-  return (ctx,time,{turn=()=>0,shine=()=>0,opacity=1}={})=>{
+  return (ctx,time,{turn=()=>0,shine=()=>0,opacity=1,leaves=true}={})=>{
     group(ctx,{opacity},()=>{
       ctx.drawImage(back,0,0,760,400);
+      if(!leaves)return;
       for(const item of calendar){
         const [x,y]=dayPosition(item);
         const rock=Math.sin(x/93+time*2.7+y/94);

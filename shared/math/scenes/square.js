@@ -18,7 +18,7 @@ export function lengths(ctx,p,x,y,a,b,{left="a",right="b",ink=p.ink,size=27}={})
     line(ctx,[[x+u,y-8],[x+v,y-8]],ink,2);
     line(ctx,[[x-8,y+a+b-u],[x-8,y+a+b-v]],ink,2);
     label(ctx,value,x+(u+v)/2,y-31,{color:ink,size});
-    label(ctx,value,x-34,y+a+b-(u+v)/2,{color:ink,size});
+    label(ctx,value,x-21,y+a+b-(u+v)/2,{color:ink,size,align:"right",max:Math.max(14,x-29)});
   }
   for(const u of [0,a,a+b]){
     line(ctx,[[x+u,y-13],[x+u,y-3]],ink,2.4);

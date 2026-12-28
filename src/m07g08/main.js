@@ -13,11 +13,11 @@ function draw({ctx,m,p,model}){
   box(ctx,0,0,760,400,"#ecf6ead1");
   const point=blocks(ctx,p,{x:176,y:315,cell:45,a:5,b:3,c:4,highlight:0,gap:.26*m.range(.3,1.9)});
   const [x,y]=point(0,0,4+.78*m.range(.3,1.9));
-  line(ctx,[[x-25,315],[x-44,315],[x-44,y],[x-25,y]],p.mark,3);
-  label(ctx,"h",x-66,(315+y)/2,{size:35,color:p.mark,face:"Fraunces"});
   group(ctx,{opacity:1-m.range(0,2.4)},()=>{
     box(ctx,0,0,760,277,gradient(ctx.createLinearGradient(0,32,0,277),"#eef2dc","#e6efebf5","#e7f2e100"));
   });
+  line(ctx,[[x-25,315],[x-44,315],[x-44,y],[x-25,y]],p.mark,3);
+  label(ctx,"h",x-66,(315+y)/2,{size:35,color:p.mark,face:"Fraunces"});
   label(ctx,"V = G · h",586,65,{size:40,color:p.ink,face:"Fraunces"});
   label(ctx,"G",288,359,{size:33,color:p.ink});
   label(ctx,model.done?"h = V / G":"h = ?",596,295,{size:35,color:p.mark});

@@ -52,7 +52,7 @@ function signed({ctx,p,m}){
   for(const z of s.pieces){
     if(z.b-z.a<.62)continue;
     const sign=z.area>0?"+":"−";
-    label(ctx,sign,board.lower.x((z.b+z.a)*.5),board.lower.y((z.u+z.v)*.25),{size:24,color:p.ink});
+    label(ctx,sign,board.lower.x((z.b+z.a)*.5),board.lower.y((z.u+z.v)*.25),{size:24,color:p.ink,halo:p.paper});
   }
 }
 function general({ctx,p,m}){
@@ -62,10 +62,13 @@ function general({ctx,p,m}){
   for(const [u,v] of [[a,Math.min(b,2)],[2,b]])if(v>u)
     polygon(ctx,[g.point(u,0),at(u),at(v),g.point(v,0)],(u<2?p.other:p.mark)+"77");
   for(const t of [a,b]){
+    const top=board.upper,stock=top.point(t,water.stock.value(t));
+    const foot=top.point(t,top.y0);
     line(ctx,[g.point(t,g.y0),g.point(t,g.y1)],p.ink,2.4,[4,4]);
+    line(ctx,[stock,foot],p.ink,2.4,[4,4]);
     dot(ctx,...at(t),7,p.glow,p.ink,2);
-    dot(ctx,...board.upper.point(t,water.stock.value(t)),7,p.glow,p.ink,2);
-    label(ctx,t===a?"a":"b",g.x(t),g.y(g.y0)-12,{size:24,color:p.mark});
+    dot(ctx,...stock,7,p.glow,p.ink,2);
+    label(ctx,t===a?"a":"b",g.x(t),foot[1]+17,{size:24,color:p.mark});
   }
   group(ctx,{opacity:m.range(1,4)},()=>slopeLine(ctx,p,board.upper,[a,water.stock.value(a)],4-a-b,{dash:[10,5]}));
 }

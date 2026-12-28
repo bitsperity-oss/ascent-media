@@ -4,7 +4,7 @@ import { spotMap } from "../../shared/math/tasks/spot-map.js";
 import { lilyPond } from "../../shared/math/material/jetty.js";
 import { woodland,token } from "../../shared/math/material/trail.js";
 import { rings } from "../../shared/math/material/ripple.js";
-import { trace,dot,line,label,box,group } from "../../shared/math/view/draw.js";
+import { trace,dot,line,label,box } from "../../shared/math/view/draw.js";
 import { pairs } from "../../shared/math/models/outcomes.js";
 import "./shore.css";
 
@@ -50,15 +50,14 @@ function widget({container,record,update,ui}){
       dot(ctx,x,200,23,"#133d34","#fff9d8",2);
       label(ctx,j+1,x,200,{size:26,color:"#fff9df"});
     }
+    rings(ctx,...target,65,m.t-1.6,{duration:2,aspect:.96,color:colors[b]});
     for(const [i,j] of routes){
       const xy=point(i,j),seen=hits.has(code(i,j)),current=a===i&&b===j;
       if(!seen){dot(ctx,...xy,7,"#fffece80");continue;}
-      group(ctx,{opacity:current?1:.8},()=>{
-        const [x,y]=xy;
-        box(ctx,x-38,y-25,76,50,"#0a2b31ea",23,current?"#fff0ae":"#89bc9b");
-        for(const [z,k] of [i,j].entries())label(ctx,"ABC"[k],x+(z?15:-15),y,{size:27,color:colors[k]});
-      });
-      if(current)rings(ctx,...xy,65,m.t-1.6,{duration:2,aspect:.96,color:colors[j]});
+      const [x,y]=xy;
+      if(current)box(ctx,x-40,y-27,80,54,"#fff0ae",24);
+      box(ctx,x-38,y-25,76,50,current?"#0a2b31":"#0a2b31ef",23,current?"#fff0ae":"#89bc9b");
+      for(const [z,k] of [i,j].entries())label(ctx,"ABC"[k],x+(z?15:-15),y,{size:27,color:colors[k]});
     }
   }
   function visit(){

@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { paperFold } from "../../shared/math/view/fold.js";
 import { rightMark,wedge } from "../../shared/math/view/angles.js";
@@ -21,12 +22,13 @@ function axis(ctx,p){
 }
 function name(ctx,p,vertex,text,x=0,y=0){
   dot(ctx,...vertex,6,p.ink);
-  label(ctx,text,vertex[0]+x,vertex[1]+y,{size:29,color:p.ink});
+  haloLabel(ctx,p,text,vertex[0]+x,vertex[1]+y,{size:29,weight:500});
 }
 function paper({ctx,p,m,index,data}){
   const first=!data;
   const t=first?m.range(7,15)-m.range(18,25):m.range(3,14)-m.range(27,34);
   ctx.drawImage(mat,0,0,760,400);
+  const oak={...p,paper:"#f7d8a4"};
   const surface=(k,point,fill)=>{
     polygon(ctx,[point,C,M],fill,p.ink,2.4);
     for(let i=1;i<9;i++){
@@ -41,12 +43,12 @@ function paper({ctx,p,m,index,data}){
   surface(1,B,"#b8ded2");
   const project=paperFold(ctx,C,M,t,()=>surface(0,A,t>.5?"#ffe09bed":"#ffedbd"));
   line(ctx,[U,D],p.ink,2,[6,6]);
-  name(ctx,p,C,"C",27,0);
+  name(ctx,oak,C,"C",27,0);
   if(t===0){
-    name(ctx,p,B,"B",24,21);name(ctx,p,A,"A",-24,21);
-  }else if(t===1)name(ctx,p,B,"A auf B",1,35);
-  else name(ctx,p,project(A),"A",0,28);
-  if(!first&&t===0)label(ctx,"∠CAB = ∠ABC",540,363,{size:28,color:p.ink,face:"Fraunces"});
+    name(ctx,oak,B,"B",24,21);name(ctx,oak,A,"A",-24,21);
+  }else if(t===1)name(ctx,oak,B,"A auf B",1,35);
+  else name(ctx,oak,project(A),"A",0,28);
+  if(!first&&t===0)haloLabel(ctx,oak,"∠CAB = ∠ABC",540,363,{size:28,face:"Fraunces",weight:500});
 }
 function criteria({ctx,p,m,index}){
   const u=m.range(0,8),v=m.range(8,15);

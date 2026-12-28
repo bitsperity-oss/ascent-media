@@ -28,8 +28,13 @@ export function pairGrid({rows,cols=rows,x=78,y=58,cell=50,gap=3}){
       const i=rows.indexOf(focus[0]),j=cols.indexOf(focus[1]);
       if(i<0||j<0)return;
       const [u,v]=center(i,j);
-      line(ctx,[[x,v],[u-cell*.48,v]],p.mark,3);
-      line(ctx,[[u,y],[u,v-cell*.48]],p.other,3);
+      // Follow both edges of each lane. A guide through the centre would
+      // bisect the numbers (or specimens) that lead to the selected pair.
+      for(const d of [-.439,.439]){
+        const du=d*cell;
+        if(j)line(ctx,[[x,v+du],[u-cell*.49,v+du]],p.mark,2.4);
+        if(i)line(ctx,[[u+du,y],[u+du,v-cell*.49]],p.other,2.4);
+      }
       box(ctx,u-cell*.5,v-cell*.5,cell,cell,null,6,p.ink);
     }
   }

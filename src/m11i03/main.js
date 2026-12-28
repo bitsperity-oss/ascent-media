@@ -5,6 +5,8 @@ import { binomialLaw } from "../../shared/math/models/bernoulli.js";
 import { unitBins } from "../../shared/math/models/histogram.js";
 import { histScale,histogram } from "../../shared/math/view/histogram.js";
 import { deviationSquares } from "../../shared/math/view/moments.js";
+import { tableWashes } from "../../shared/math/material/table-washes.js";
+import { readRegion } from "../../shared/math/view/reading.js";
 import { spread } from "../../shared/math/view/spread.js";
 import { mathLines } from "../../shared/math/view/math-lines.js";
 import { notation,pow,sub,parens,root } from "../../shared/math/view/notation.js";
@@ -45,7 +47,8 @@ function sum({ctx,p,m}){
     [32,["X − np = ",Z(1)," + … + ",Z("n")]]],{size:35});
 }
 function square({ctx,p,m}){
-  const n=4,d=69,center=i=>103+i*d;
+  const n=4,d=69,center=i=>103+i*d,wash=tableWashes(p);
+  readRegion(ctx,18,24,325,320);
   const enter=m.range(0,5),diag=m.range(7,11),mixed=m.range(15,21);
   for(let i=0;i<n;i++){
     notation(ctx,p,Z(i+1),center(i),45,{size:25});
@@ -54,7 +57,7 @@ function square({ctx,p,m}){
       const x=center(i),y=center(j),ink=i===j?p.mark:p.other;
       const phase=i===j?diag:mixed;
       group(ctx,{opacity:enter},()=>{
-        box(ctx,x-31,y-31,62,62,ink+(phase>.5?"4c":"14"),6,ink);
+        box(ctx,x-31,y-31,62,62,wash.cell(ink,phase>.5),6,ink);
         notation(ctx,p,i===j?[Z(i+1),"²"]:[Z(i+1),Z(j+1)],x,y,{size:23,width:54,ink});
       });
     }

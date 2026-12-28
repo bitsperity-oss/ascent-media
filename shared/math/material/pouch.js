@@ -1,4 +1,5 @@
-import { group,dot,line,label } from "../view/draw.js";
+import { haloLabel } from "../view/halo.js";
+import { group,dot,line } from "../view/draw.js";
 import { gradient,ellipse } from "../view/surface.js";
 import { random } from "../core/numbers.js";
 
@@ -17,7 +18,7 @@ export function marble(ctx,x,y,r,key,{name=key,lift=0}={}){
     dot(ctx,3+lift*7,6+lift*8,34,gradient(ctx.createRadialGradient(3,5,8,2,4,36),"#2d160bb9","#28170300"));
     dot(ctx,0,0,31,gradient(ctx.createRadialGradient(-13,-18,1,1,0,32),light,base,shade),shade,1.8);
     ctx.beginPath();ctx.arc(0,0,26,.1,1.85);ctx.lineWidth=1.6;ctx.strokeStyle=light+"8a";ctx.stroke();
-    if(name)label(ctx,name,0,3,{color:text,size:27,weight:600});
+    if(name)haloLabel(ctx,{ink:text,paper:key==="D"||key==="R"?shade:light},name,0,3,{size:27,width:4});
     group(ctx,{x:-13,y:-19,angle:-.55},()=>{
       ellipse(ctx,0,0,8,3.8);ctx.fillStyle="#fffef1a3";ctx.fill();
     });

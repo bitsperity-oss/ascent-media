@@ -31,10 +31,10 @@ export function budget(ctx,p,balance,{separate=1,add=1,spill=1,show=true}={}){
   bar(a,inlet,p.other,separate);
   bar(a,lost,p.mark,separate,inlet);
   note(137,"Zulauf",inlet,p.other,separate);
-  if(lost>0)group(ctx,{opacity:separate},()=>{
-    label(ctx,"Verlust"+(show?"   "+decimal(lost,3)+" l":""),680,218,{color:p.mark,size:24,align:"right"});
+  if(lost>0)group(ctx,{opacity:(separate-.94)/.06},()=>{
     const q=x+(inlet+lost/2)*u;
-    line(ctx,[[q,188],[q,199]],p.mark,2.1);
+    label(ctx,"Verlust"+(show?"   "+decimal(lost,3)+" l":""),Math.min(639,q),108,{color:p.mark,size:24,max:198});
+    line(ctx,[[q,124],[q,137]],p.mark,2.1);
   });
   const b=mix(137,275,add);
   bar(b,inlet-overflow,p.other,add,stock);

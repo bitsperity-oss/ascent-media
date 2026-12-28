@@ -1,7 +1,7 @@
 import { exercise } from "../../shared/math/tasks/exercise.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
-import { compareTriangle,canvasTriangle } from "../../shared/math/view/similarity.js";
+import { compareTriangle,canvasTriangle,triangleMeasures } from "../../shared/math/view/similarity.js";
 import { reflect } from "../../shared/math/models/geometry.js";
 import { paperFold } from "../../shared/math/view/fold.js";
 import { line,group,label } from "../../shared/math/view/draw.js";
@@ -24,11 +24,12 @@ exercise({decoration:false,lead:"Ein Segel misst an den Kanten 3 m, 4 m und 5 m.
       explain:"Die Spiegelung klappt exakt auf das ursprüngliche Dreieck.",
       paint({ctx,p,m}){
         line(ctx,seam,p.ink,2,[7,7]);
-        compareTriangle(ctx,p,first,{show,lengths});
+        compareTriangle(ctx,p,first);
         const u=m.range(0,2.4);
         paperFold(ctx,...seam,u,()=>{
           compareTriangle(ctx,p,image,{show:u?[]:show,lengths,oceanBlue:true,cloth:.58});
         },{lift:[0,.16]});
+        triangleMeasures(ctx,p,first,lengths,show);
         group(ctx,{opacity:m.range(2.4,3)},()=>label(ctx,"k = 1",555,200,{size:38,color:p.other}));
       }}),
     fields:[choice("mirror","Das Spiegelbild ist …",{

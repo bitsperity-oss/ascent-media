@@ -11,7 +11,7 @@ import { notation,pow,root,parens } from "../../shared/math/view/notation.js";
 import { decimal } from "../../shared/math/view/plot.js";
 import { track } from "../../shared/math/core/motion.js";
 
-const surface=moss(912),square=integerPower(2);
+const surface=moss(912,{inset:91}),square=integerPower(2);
 const full=plane([-3,5],[-3,5],[49,47,308,308],true);
 const half=plane([0,5],[0,5],[49,47,308,308],true);
 const paths=(g)=>square.branches(g).map(k=>k.points.map(q=>g.point(...q)));
@@ -26,13 +26,13 @@ function tile({ctx,p,m}){
   const end=107+a*83;
   line(ctx,[[107,323],[107,336],[end,336],[end,323]],p.ink,2.4);
   label(ctx,decimal(a)+" m",(107+end)/2,364,{size:31,color:p.ink});
-  text(ctx,p,[decimal(a),"m"],68,p.glow);
+  text(ctx,p,[decimal(a),"m"],68,p.mark);
   const u=m.range(4,8),v=m.range(12,16);
   arrow(ctx,[507,105],[507,105+185*u],p.ink,3.8,14);
-  arrow(ctx,[623,290],[623,290-185*v],p.glow,3.8,14);
-  group(ctx,{opacity:u},()=>text(ctx,p,[decimal(a*a,4),"m²"],325,p.glow));
+  arrow(ctx,[623,290],[623,290-185*v],p.mark,3.8,14);
+  group(ctx,{opacity:u},()=>text(ctx,p,[decimal(a*a,4),"m²"],325,p.mark));
   label(ctx,"x²",474,194,{size:31,color:p.ink});
-  group(ctx,{opacity:v},()=>label(ctx,"√x",663,194,{size:31,color:p.glow}));
+  group(ctx,{opacity:v},()=>label(ctx,"√x",663,194,{size:31,color:p.mark}));
 }
 function collision({ctx,p,m}){
   coordinateWindow(ctx,p,full,{size:20});

@@ -1,5 +1,7 @@
 import { augmented } from "../models/gauss.js";
+import { rowPass } from "../core/lanes.js";
 import { clamp,mix } from "../core/numbers.js";
+import { tableWashes } from "../material/table-washes.js";
 import { group,box,line,label } from "./draw.js";
 import { notation,frac } from "./notation.js";
 
@@ -26,14 +28,23 @@ export function rowBoard(ctx,p,input,{view=[41,23,678,350],names=["x","y","z"],r
   const ySize=Math.min(size,dy*.58);
   const side=Array.isArray(right)?right:[right],firstRight=n-side.length;
   if(!side.length||firstRight<1)throw RangeError("Spaltenzahl der rechten Seite prüfen");
-  const sep=left+firstRight*dx;
+  const sep=left+firstRight*dx,wash=tableWashes(p);
+  const pass=op?.type==="swap"?rowPass(progress):null;
   group(ctx,{opacity},()=>{
-    box(ctx,left-4,top,len+8,dy*rows.length,p.grid,12);
-    if(col>=0)box(ctx,X(col)-dx*.485,top,dx*.97,dy*rows.length,p.other+"22",9);
+    box(ctx,left-4,top,len+8,dy*rows.length,wash.ground,12);
+    if(col>=0)box(ctx,X(col)-dx*.485,top,dx*.97,dy*rows.length,wash.column(p.other),9);
     if(headings)for(let j=0;j<n;j++)
       label(ctx,j>=firstRight?side[j-firstRight]:names[j]??"x"+(j+1),X(j),.5*(t+top),{color:j===col?p.mark:p.ink,
         size:Math.min(26,h*.1),max:dx*.94,weight:600});
-    line(ctx,[[sep,top+3],[sep,t+h-3]],p.ink,2.1);
+    // The vertical separator belongs to the equation. Carry it with
+    // both moving rows so it never cuts through a passing coefficient.
+    if(!pass?.vacate)line(ctx,[[sep,top+3],[sep,t+h-3]],p.ink,2.1);
+    else for(let i=0;i<rows.length;i++){
+      if(i===op.from||i===op.to)continue;
+      const between=(i-op.from)*(i-op.to)<0;
+      const a=i?top+i*dy:top+3,b=i+1<rows.length?top+(i+1)*dy:t+h-3;
+      group(ctx,{opacity:between?1-pass.vacate:1},()=>line(ctx,[[sep,a],[sep,b]],p.ink,2.1));
+    }
     for(let i=0;i<rows.length;i++){
       const y=Y(i);
       if(i)line(ctx,[[left,y-dy/2],[left+len,y-dy/2]],p.grid,1.8);
@@ -45,7 +56,12 @@ export function rowBoard(ctx,p,input,{view=[41,23,678,350],names=["x","y","z"],r
       const source=op?.from===i;
       const ink=active?p.mark:source?p.other:p.ink;
       group(ctx,{x:left+len/2+shift,y:Y(i)+dyShift,sx,opacity:alpha},()=>{
-        if(active||source)box(ctx,-len/2,-.44*dy,len,.88*dy,ink+"17",9,ink);
+        if(pass?.vacate&&(i===op.from||i===op.to)){
+          const u=sep-left-len/2,h=dy*(.5-.1*pass.vacate);
+          group(ctx,{opacity:pass.vacate},()=>box(ctx,-len/2,-.44*dy,len,.88*dy,p.paper,9));
+          line(ctx,[[u,-h],[u,h]],p.ink,2.1);
+        }
+        if(active||source)box(ctx,-len/2,-.44*dy,len,.88*dy,wash.row(ink),9,ink);
         for(const [j,q] of row.entries()){
           const u=X(j)-left-len/2;
           const pivot=leading[i]===j;
@@ -57,12 +73,12 @@ export function rowBoard(ctx,p,input,{view=[41,23,678,350],names=["x","y","z"],r
       });
     };
     for(const [i,row] of rows.entries()){
-      if(op?.type==="swap"&&(i===op.from||i===op.to)){
-        const sign=i===op.to?1:-1,k=Math.sin(Math.PI*progress);
+      if(pass&&(i===op.from||i===op.to)){
+        const sign=i===op.to?1:-1;
         const j=i===op.to?op.from:op.to;
-        draw(row,i,(Y(j)-Y(i))*progress,1-.56*k,len*.25*sign*k);
-      }else if(op?.type==="swap"&&(i-op.to)*(i-op.from)<0){
-        draw(row,i,0,1,0,clamp(1-5*Math.sin(Math.PI*progress)));
+        draw(row,i,(Y(j)-Y(i))*pass.travel,pass.scale,len*sign*pass.shift);
+      }else if(pass&&(i-op.to)*(i-op.from)<0){
+        draw(row,i,0,1,0,1-pass.vacate);
       }else if(op&&i===op.to){
         const before=progress<.5;
         draw(before?row:step.rows[i],i,0,1,0,clamp(Math.abs(progress-.5)*5));

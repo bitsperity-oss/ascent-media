@@ -1,3 +1,4 @@
+import { withAccessory } from "../models/solution-clip.js";
 import { el,button } from "../stage/dom.js";
 import { percentage } from "../view/percentage.js";
 import "./calculation.css";
@@ -7,8 +8,7 @@ import "./binomial-table.css";
 // but looking up a probability never marks the learner's answer.
 export function binomialTable(widget,laws){
   if(!laws.length)throw Error("Mindestens eine Verteilung auswählen");
-  return args=>{
-    const {record,container}=args;
+  return withAccessory(widget,({record,container},mount)=>{
     const out=el("output",{role:"status","aria-live":"polite"});
     const select=el("select",{"aria-label":"Binomialmodell"},
       ...laws.map(({n,p},i)=>el("option",{value:i},"n = "+n+"   ·   p "+percentage(p))));
@@ -39,9 +39,9 @@ export function binomialTable(widget,laws){
     const panel=el("section",{class:"calc-strip bin-table","aria-label":"Binomialtabelle"},
       el("small",{},"Binomialtabelle · Modell und Trefferzahl wählen"),select,
       el("div",{},input,button("Nachschlagen",evaluate)),out);
-    const child=widget?.(args);
+    const child=mount();
     container.append(panel);
     if(record.countScratch?.open)evaluate();
-    return child??{};
-  };
+    return child;
+  });
 }

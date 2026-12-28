@@ -79,12 +79,13 @@ exercise({decoration:false,lead:"Die vier verschiedenen Bäume A, B, C und D mar
   paint({ctx,p,model}){
     const R=116,a=[380-R*Math.sqrt(3)/2,200],b=[760-a[0],200];
     line(ctx,[[50,200],[710,200]],p.ink,3);
-    for(const [i,sign] of [-1,1].entries()){
-      const ink=i?p.other:p.mark,o=[380,200+sign*R/2],v=polar(o,R,rad(sign*54));
+    const arcs=[-1,1].map((sign,i)=>({sign,ink:i?p.other:p.mark,o:[380,200+sign*R/2]}));
+    if(model.done)for(const {o,ink} of arcs)dot(ctx,...o,R,null,ink,2.6);
+    for(const [i,{sign,ink,o}] of arcs.entries()){
+      const v=polar(o,R,rad(sign*54));
       if(model.done){
-        dot(ctx,...o,R,null,ink,2.6);
         dot(ctx,...o,6,ink);
-        label(ctx,i?"O′":"O",o[0]+30,o[1]-sign*12,{color:ink,size:26});
+        label(ctx,i?"O′":"O",o[0]+27,o[1]+sign*21,{color:ink,size:26});
       }
       line(ctx,[a,v,b],ink,3);
       wedge(ctx,p,a,v,b,{ink,r:40});

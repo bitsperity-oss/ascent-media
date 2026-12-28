@@ -15,7 +15,7 @@ export function normalPatch(ctx,p,c,A,u,v,n,{net={},through=A,
   const draw=(point,i,t,ink)=>{
     if(!t)return;
     vector3(ctx,p,c,through,point,{ink,width:5.7,head:15,t});
-    if(t===1&&names[i])label(ctx,names[i],...move3(c.project(point),offsets[i]),{size:25,color:ink,weight:600});
+    if(t===1&&names[i])label(ctx,names[i],...move3(c.project(point),offsets[i]),{size:25,color:ink,weight:600,halo:p.paper});
   };
   if(directions){
     draw(U,0,directions,p.mark);

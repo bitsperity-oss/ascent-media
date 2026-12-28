@@ -6,7 +6,9 @@ export function reel(duration) {
   function read(now) {
     if(stamp!==null) {
       time=clamp(time + Math.max(0,now-stamp)*rate/1000,0,duration);
-      stamp=time>=duration ? null : now;
+      // A pending animation frame can carry the timestamp from just
+      // before a click. Never charge this interval a second time.
+      stamp=time>=duration ? null : Math.max(stamp,now);
     }
     return time;
   }

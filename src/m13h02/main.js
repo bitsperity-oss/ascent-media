@@ -19,7 +19,7 @@ function water({ctx,p,m}){
   for(const [j,text] of ["1","?","−1"].entries()){
     const [x,y]=frame.screen(quarter.at(j));
     group(ctx,{opacity:j===0?1:m.range(j*6-3,j*6-1)},()=>{
-      label(ctx,text,x+(j===0?36:j===1?35:-42),y,{size:35,color:p.ink,weight:600});
+      label(ctx,text,x+(j===0?36:j===1?35:-42),y,{size:35,color:p.ink,weight:600,halo:"#123837"});
     });
   }
 }

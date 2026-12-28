@@ -10,20 +10,20 @@ const meet=period(12,18);
 const flowers=reveal({paper:"dusk",alt:"Beide Blüten öffnen sich bei null. Die helle alle zwölf, die rote alle achtzehn Stunden.",
   explain:"Die erste Zeitreihe führt von null über zwölf zu vierundzwanzig Stunden. Die zweite beginnt mit null und achtzehn Stunden.",
   paint({ctx,p,m,model}) {
-    const k=m.range(0,1.3);
     for(const [j,n] of [12,18].entries()){
+      const k=m.range(.42*j,.83+.64*j);
       const x=202+j*356*(1-k)-108*k,y=175-95*k+j*181*k;
       const color=j?"poppy":"pearl";
       bloom(ctx,x,y,135-73*k,{color,n:j?7:15,rotation:j*.4});
       label(ctx,n+" h",x,y+168-82*k,{size:31,color:p.ink,face:"Fraunces"});
-      group(ctx,{opacity:k},()=>{
+      group(ctx,{opacity:m.range(1.47,1.68)},()=>{
         const v=90+j*181;
         line(ctx,[[212,v],[689,v]],p.ink,2);
         for(let t=0;t<=36;t+=6){
           const u=223+12*t;
           dot(ctx,u,v,3,p.ink);
           if(t%n===0&&t<=(model.done?36:24)){
-            group(ctx,{opacity:m.stagger(t/6,.14,1.25,.4)},()=>{
+            group(ctx,{opacity:m.stagger(t/6,.14,1.65,.4)},()=>{
               bloom(ctx,u,v,28,{color,n:j?7:15});
               label(ctx,t,u,v+53,{size:27,color:p.ink});
             });

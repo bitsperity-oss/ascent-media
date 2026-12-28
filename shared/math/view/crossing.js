@@ -38,7 +38,9 @@ export function crossings(ctx,p,{alpha=0,beta=0,light=58,deck=false,spacing=197,
   line(ctx,[a,b],deck?"#ffffc6":p.other,4);
   for(const [i,o] of [A,B].entries()){
     dot(ctx,...o,6,deck?"#81291e":p.ink);
-    label(ctx,i?"B":"A",o[0]-22,o[1]-22,{size:24,color:deck?"#fffae5":p.ink});
+    // Centre the name inside the obtuse sector, clear of the second arc.
+    const name=polar(o,deck?37:25,-rad(90+(light+(i?beta:alpha))/2));
+    label(ctx,i?"B":"A",...name,{size:24,color:deck?"#fffae5":p.ink,halo:deck?"#163837":p.paper});
   }
   const angle=(where,sector,options={})=>{
     const f=typeof where==="number"?where:where==="A"?0:1;

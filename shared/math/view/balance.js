@@ -30,11 +30,12 @@ export function balance(ctx,{x=380,y=100,arm=219,drop=173,radius=116,angle=0,bas
     const u=x+d*arm*Math.cos(angle),v=y+d*arm*Math.sin(angle);
     group(ctx,{x:u,y:v},()=>{
       line(ctx,[[0,0],[0,drop]],"#623c20",2);
-      group(ctx,{y:drop},()=>{(d<0?left:right)?.(ctx);});
       for(const sign of [-1,1]){
         line(ctx,[[sign*radius,drop],[0,0]],"#583822",3.9);
         line(ctx,[[sign*radius-1,drop],[0,0]],"#ffdb7c",1.3);
       }
+      // Rear suspension, then the load, then the lip of the pan.
+      group(ctx,{y:drop},()=>{(d<0?left:right)?.(ctx);});
       polygon(ctx,[[-radius-5,drop],[radius+5,drop],[radius-15,drop+14],[0,drop+20],[-radius+15,drop+14]],
         gradient(ctx.createLinearGradient(-radius,drop,radius,drop),"#74401d","#d09a3e","#ffeb9e","#a25927","#60381e"),ink);
       dot(ctx,0,0,9,"#f1bb5c",ink,2);
@@ -45,7 +46,7 @@ export function balance(ctx,{x=380,y=100,arm=219,drop=173,radius=116,angle=0,bas
 export function weight(ctx,x,y,{w=45,h=49,text="",shade="gold"}={}){
   const turquoise=shade==="jade";
   const fill=gradient(ctx.createLinearGradient(x-w/2,y,x+w/2,y),
-    ...(turquoise?["#1b4e49","#4e8773","#296457","#153b34"]:["#b2752f","#ffdb76","#f6c55e","#ab672a"]));
+    ...(turquoise?["#1b4e49","#3b7666","#215d52","#153b34"]:["#b2752f","#ffdb76","#f6c55e","#ab672a"]));
   const edge="#3b2916";
   box(ctx,x-w*.21,y-h-7,.42*w,14,fill,5,edge);
   box(ctx,x-w/2,y-h,w,h,fill,6,edge);

@@ -78,3 +78,15 @@ export function rankPaths(values) {
     return [a[i]+direction*.5*(1-Math.cos(theta)),-direction*.5*Math.sin(theta)];
   };
 }
+
+// Move two complete rows sideways before they can cross vertically.
+// The shift is a fraction of the full row width. Once the rows change
+// places the two 46% strips have a 4% gutter, even for adjacent rows.
+// Intermediate rows can fade in place while the moving rows are parked.
+export function rowPass(progress){
+  if(!Number.isFinite(progress))throw RangeError("Zeitpunkt der Vertauschung prüfen");
+  const t=clamp(progress);
+  const lane=ease(Math.min(t,1-t)/.28);
+  const travel=ease((t-.28)/.44);
+  return {scale:1-.54*lane,shift:.25*lane,travel,vacate:ease(lane*1.35)};
+}

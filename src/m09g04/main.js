@@ -17,7 +17,7 @@ function interlock({ctx,p,m,index}){
   paintPanels(ctx,c,panels,(f,d)=>({fill:colors[Number(f.name[1])],
     glaze:"rgba(45,28,8,"+(.42*(1-Math.abs(d)))+")",width:2.2,stroke:"#382d26"}));
   for(const body of pieces)dot(ctx,...c.project(body.tip),7.8,p.glow,p.ink,2.1);
-  if(index===0)label(ctx,"S",c.project(pieces[0].tip)[0]-22,c.project(pieces[0].tip)[1]-12,{size:31,color:p.ink});
+  if(index===0)label(ctx,"S",c.project(pieces[0].tip)[0]-22,c.project(pieces[0].tip)[1]-12,{size:31,color:p.ink,halo:p.paper});
 }
 function ray({ctx,p,m,index}){
   const parts=splitCube();
@@ -44,7 +44,7 @@ function third({ctx,p,m}){
   const c=peak(ctx,p,body,{x:34,y:63,w:292,h:255,yaw:-.59,pitch:.49,fill:colors[2]});
   const T=c.project(body.tip),B=c.project(body.base[0]);
   line(ctx,[T,B],p.ink,4.2);
-  label(ctx,"a",T[0]-23,(T[1]+B[1])/2,{size:30,color:p.ink});
+  label(ctx,"a",T[0]-23,(T[1]+B[1])/2,{size:30,color:p.ink,halo:p.paper});
   const texts=[["G","=",pow("a",2)],["3V","=",pow("a",3)],["V","=",frac([pow("a",2),"·","a"],3)]];
   for(let i=0;i<3;i++)group(ctx,{opacity:m.stagger(i,7,0,1.4)},()=>notation(ctx,p,texts[i],548,76+112*i,{size:41}));
 }
@@ -61,7 +61,7 @@ function stretch({ctx,p,m,index}){
     line(ctx,[[30,y],[44,y]],p.ink,2.8);
   }
   const v=index===0?"a":"h";
-  label(ctx,v,65,(H[1]+T[1])/2,{size:28,color:p.ink});
+  label(ctx,v,65,(H[1]+T[1])/2,{size:28,color:p.ink,halo:p.paper});
   notation(ctx,p,index<2?["Höhenfaktor",frac("h","a")]:["V","=",frac(pow("a",3),3),"·",frac("h","a")],536,110,{size:39,width:342});
   if(index>=2)notation(ctx,p,["V","=",frac([pow("a",2),"h"],3)],543,262,{size:45,ink:p.mark});
 }

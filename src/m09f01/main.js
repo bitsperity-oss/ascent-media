@@ -27,7 +27,7 @@ function opening({ctx,p,m}){
       line(ctx,[[x-42,182],[x+42,182]],ink,4.8);
       label(ctx,title,x,215,{size:26,color:ink,weight:600});
     }
-    label(ctx,n+" Seiten",380,216+40,{size:29,color:"#293b23",face:"Fraunces"});
+    label(ctx,n+" Seiten",380,256,{size:29,color:"#163019",halo:"#e8e3a288",face:"Fraunces"});
   });
 }
 function inspect({ctx,p,m}){

@@ -14,8 +14,8 @@ function whole({ctx,p,m}){
   const show=m.range(4,10);
   const {C,A,B,H}=footDiagram(ctx,p,s,{x:120,w:520,y:301,names:{H:"D"},height:show,projection:show,fill:show,arcs:m.range(10,15)});
   group(ctx,{opacity:m.range(16,21)},()=>{
-    wedge(ctx,p,H,C,A,{r:46,ink:p.other,text:"α",size:23,offset:24});
-    wedge(ctx,p,B,C,H,{r:46,ink:p.mark,text:"β",size:23,offset:24,arcs:2});
+    wedge(ctx,p,H,C,A,{r:46,ink:p.other,text:"α",size:23,offset:24,halo:p.paper});
+    wedge(ctx,p,B,C,H,{r:46,ink:p.mark,text:"β",size:23,offset:24,halo:p.paper,arcs:2});
   });
 }
 function align({ctx,p,m}){
@@ -28,8 +28,8 @@ function align({ctx,p,m}){
   rightMark(ctx,p,B,left,C,{ink:p.ink});rightMark(ctx,p,D,right,A,{ink:p.ink});
   line(ctx,[B,left],p.other,6);line(ctx,[right,A],p.mark,6);
   line(ctx,[C,left],p.ink,4,[8,5]);line(ctx,[D,right],p.ink,4,[8,5]);
-  wedge(ctx,p,left,B,C,{r:29,ink:p.other,text:"α",size:23,offset:20});
-  wedge(ctx,p,A,D,right,{r:29,ink:p.other,text:"α",size:23,offset:20});
+  wedge(ctx,p,left,B,C,{r:29,ink:p.other,text:"α",size:23,offset:20,halo:p.paper});
+  wedge(ctx,p,A,D,right,{r:29,ink:p.other,text:"α",size:23,offset:20,halo:p.paper});
   function name(s,a,b,offset,ink=p.ink){
     const [x,y]=interpolate(a,b,.5);
     text(ctx,p,s,x+offset[0],y+offset[1],28,ink);

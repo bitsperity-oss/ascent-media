@@ -20,6 +20,9 @@ function map({ctx,m,index}){
   line(ctx,stream,"#a3d8c9",6,[13,20]);
   for(const u of first.slice(0,2))bridge(ctx,u[30][0]-50,u[30][1]-18);
   if(index<3)box(ctx,450,0,310,400,"#142c26af");
+  const route=index===4||index===5;
+  const r=index===4?0:3;
+  const names=[];
   for(const [j,row] of [first,second].entries()){
     for(const [i,path] of row.entries()){
       const at=j?26+1.6*i:i<2?i*3:9+(i-2)*2.1;
@@ -27,18 +30,11 @@ function map({ctx,m,index}){
       const ink=j?"#fff1c1":i<2?"#82ffea":"#ffb960";
       line(ctx,trace(path,t),"#193335",11);
       line(ctx,trace(path,t),ink,5);
-      group(ctx,{opacity:t},()=>{
-        const [x,y]=path[30];
-        dot(ctx,x,y,22,"#142f2b",ink,3.2);
-        label(ctx,j?digits[i]:abc[i],x,y,{size:26,color:ink});
-      });
+      names.push({at:path[30],text:j?digits[i]:abc[i],ink,opacity:t,chosen:route&&i===(j?2:r)});
     }
   }
-  junction(ctx,...start,"S");junction(ctx,...fork,"Z");
-  if(index>=3)junction(ctx,...end,"F");
-  if(index===4||index===5){
+  if(route){
     const moment=index===4?35:43;
-    const r=index===4?0:3;
     const path=[...first[r],...second[2]];
     const drawn=trace(path,m.range(moment,moment+5));
     line(ctx,drawn,"#ff964a",7);
@@ -46,6 +42,14 @@ function map({ctx,m,index}){
     box(ctx,627,6,99,47,"#102d23",15);
     label(ctx,abc[r]+"3",676,30,{size:29,color:"#fff2b0"});
   }
+  // Wayposts stay above the travelling light, even as it passes a junction.
+  for(const {at,text,ink,opacity,chosen} of names)group(ctx,{opacity},()=>{
+    if(chosen)dot(ctx,...at,28,"#ff964a","#2f2818",2);
+    dot(ctx,...at,22,"#142f2b",ink,3.2);
+    label(ctx,text,...at,{size:26,color:ink});
+  });
+  junction(ctx,...start,"S");junction(ctx,...fork,"Z");
+  if(index>=3)junction(ctx,...end,"F");
 }
 function table({ctx,p,m,index}){
   const starts=[0,7,10,13,16];

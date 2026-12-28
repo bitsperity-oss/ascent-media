@@ -34,9 +34,9 @@ function lake({ctx,p,m}){
   skiff(ctx,C,{angle:-rad(start+position)-Math.PI/2,t:n,scale:.82});
   if(!endpoint&&nearest>24)wedge(ctx,p,A,C,B,{ink:"#fffceb",weight:3.2,r:Math.min(49,nearest*.65),fill:.24});
   group(ctx,{opacity:m.range(1,2.4)},()=>{
-    box(ctx,570,146,173,110,"#08282cee",15);
-    label(ctx,"Blickwinkel",657,173,{color:"#fff9df",size:23});
-    label(ctx,endpoint?"fehlt":decimal(sight,1)+"°",657,222,{color:gold,size:39,face:"Fraunces"});
+    box(ctx,588,146,158,110,"#08282cee",15);
+    label(ctx,"Blickwinkel",667,173,{color:"#fff9df",size:23});
+    label(ctx,endpoint?"fehlt":decimal(sight,1)+"°",667,222,{color:gold,size:39,face:"Fraunces"});
   });
 }
 sequence([{paint:lake,paper:"night",lines:[

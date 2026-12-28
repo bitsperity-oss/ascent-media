@@ -53,7 +53,7 @@ exercise({decoration:false,lead:"Eine Karte zeigt zwei Punkte am Bach. A liegt b
     brook({ctx,p});
     const C=g.point(4,1);
     rightMark(ctx,p,A,C,B);
-    measure(ctx,p,A,C,"6 m",{offset:-19});measure(ctx,p,C,B,"8 m",{offset:36});
+    measure(ctx,p,A,C,"6 m",{offset:-19});measure(ctx,p,C,B,"8 m",{offset:38,halo:p.paper});
     dot(ctx,...C,6,p.mark);
   },alt:"AB ist die Hypotenuse eines rechtwinkligen Dreiecks mit den Katheten 6 m und 8 m.",
   fields:[number("square","Abstandsquadrat d²",100,{unit:"m²",wrong:"Die Katheten sind 6 und 8. Quadriere beide einzeln und addiere."}),

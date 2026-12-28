@@ -1,3 +1,4 @@
+import { withAccessory } from "../models/solution-clip.js";
 import { el,button } from "../stage/dom.js";
 import { measurement } from "../core/measurement.js";
 import "./calculation.css";
@@ -8,8 +9,7 @@ import "./calculation.css";
 export function calculation(widget,{mode="rad",example="(1 + 1/4)^4",digits=12}={}){
   if(!["deg","rad"].includes(mode)||!Number.isSafeInteger(digits)||digits<1||digits>14)
     throw Error("Winkelmodus oder Stellenzahl prüfen");
-  return args=>{
-    const {record,container}=args;
+  return withAccessory(widget,({record,container},mount)=>{
     const field=el("input",{type:"text",maxlength:160,autocomplete:"off",autocapitalize:"off",spellcheck:"false",
       value:record.scratch??"",placeholder:example,"aria-label":"Eigene Rechnung"});
     const out=el("output",{role:"status","aria-live":"polite"});
@@ -37,6 +37,6 @@ export function calculation(widget,{mode="rad",example="(1 + 1/4)^4",digits=12}=
       el("small",{},"Rechenfeld · "+(mode==="rad"?"Bogenmaß":"Gradmaß")+" · ^ für Potenzen"),
       el("div",{},field,button("Berechnen",evaluate)),out);
     container.append(calculator);
-    return widget?.(args)??{};
-  };
+    return mount();
+  });
 }

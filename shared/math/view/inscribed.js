@@ -43,7 +43,7 @@ export function splitDiagram(ctx,p,v,{a=1,b=1,diameter=1,center=1,angles=1,oppos
   const dir=unit(minus(C,O));
   const shift=v.kind==="outside"?v.a.sign:1;
   const textPoint=plus(plus(O,times(dir,20)),times([-dir[1],dir[0]],shift*21));
-  label(ctx,"O",...textPoint,{size:22,color:p.ink});
+  label(ctx,"O",...textPoint,{size:22,color:p.ink,halo:p.paper});
   dot(ctx,...C,8,p.glow,p.ink,2);
   if(names)outward(ctx,p,v,C,"C");
 }

@@ -18,7 +18,7 @@ export function planeGrid(ctx,p,c,axis,{level=0,steps=[1,1,1],fill=p.grid,ink=p.
   for(const y of ticks(d,e,steps[j]))line(ctx,[q(a,y),q(b,y)],ink,stroke);
 }
 export function axes3(ctx,p,c,{steps=[1,1,1],inks=[p.ink,p.ink,p.ink],names=["x","y","z"],originName="O",
-  size=24,labels=false,tickSize=17,numberEvery=1,axisWidth=2.6,heads=11,ends=27,shifts=[],offset=[-14,22]}={}){
+  size=24,labels=false,tickSize=17,numberEvery=1,axisWidth=2.6,heads=11,ends=27,shifts=[],offset=[-14,22],nameOffsets=[]}={}){
   const P=c.project(origin);
   for(let i=0;i<3;i++){
     const [a,b]=c.box[i],col=inks[i]??p.ink;
@@ -35,20 +35,21 @@ export function axes3(ctx,p,c,{steps=[1,1,1],inks=[p.ink,p.ink,p.ink],names=["x"
       if(labels&&Math.abs(Math.round(x/steps[i]))%numberEvery===0)
         label(ctx,decimal(x),...move3(A,normal,tickSize*.96),{size:tickSize,color:col});
     }
-    label(ctx,names[i],...move3(at(b),[u,v],ends),{size,weight:600,color:col});
+    const end=move3(at(b),[u,v],ends);
+    label(ctx,names[i],...(nameOffsets[i]?move3(end,nameOffsets[i]):end),{size,weight:600,color:col});
   }
   dot(ctx,...P,4,p.ink);
   if(originName)label(ctx,originName,...move3(P,offset),{size:size*.85,color:p.ink});
 }
-export function spot3(ctx,p,c,point,{name="",ink=p.mark,r=7.5,edge=p.paper,offset=[17,-20],size=25}={}){
+export function spot3(ctx,p,c,point,{name="",ink=p.mark,r=7.5,edge=p.paper,offset=[17,-20],size=25,halo=edge}={}){
   const q=c.project(point);
   dot(ctx,...q,r,ink,edge,2.1);
-  if(name)label(ctx,name,...move3(q,offset),{size,color:ink,weight:600});
+  if(name)label(ctx,name,...move3(q,offset),{size,color:ink,weight:600,halo});
 }
-export function vector3(ctx,p,c,a,b,{ink=p.mark,width=4.8,head=14,name="",offset=[0,-25],size=26,t=1,dash=[]}={}){
+export function vector3(ctx,p,c,a,b,{ink=p.mark,width=4.8,head=14,name="",offset=[0,-25],size=26,t=1,dash=[],halo=p.paper}={}){
   const from=c.project(a),to=c.project(move3(a,delta3(a,b),t));
   arrow(ctx,from,to,ink,width,head,dash);
-  if(name)label(ctx,name,...move3(move3(from,delta3(from,to),.5),offset),{size,color:ink,weight:600});
+  if(name)label(ctx,name,...move3(move3(from,delta3(from,to),.5),offset),{size,color:ink,weight:600,halo});
 }
 export function shadows3(ctx,p,c,v,{inks=[p.other,p.other,p.other],which=[0,1,2],dash=[5,6],r=5,width=1.9}={}){
   for(const i of which){

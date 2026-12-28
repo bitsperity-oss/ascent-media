@@ -1,9 +1,12 @@
 import "./exercise.css";
+import "../stage/illustration.css";
+import "../stage/detail.css";
 import { el,button,announce } from "../stage/dom.js";
 import { mount } from "../stage/mount.js";
 import { fieldView } from "./fields.js";
 import { evaluate } from "./answer.js";
-import { picture } from "../view/picture.js";
+import { illustration } from "../stage/illustration.js";
+import { stillDrawing } from "../models/solution-clip.js";
 
 // Steps stay in this document. The host sees only the optional position in the work.
 export function exercise({lead,steps,decoration=true,ending,layout=""}) {
@@ -46,9 +49,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     if(step.widget){
       view=step.widget({container:picturePane,record,update:pane.update,ui});
     } else if(step.paint){
-      const canvas=el("canvas",{role:"img","aria-label":step.alt??step.title});
-      picturePane.append(canvas);
-      view=picture(canvas,()=>({t:0,paint:step.paint,model:record,paper:step.paper,width:step.width,height:step.height}));
+      view=illustration(stillDrawing(step),{container:picturePane,record,ui});
     }
     dots.forEach((d,i)=>d.setAttribute("aria-current",String(n===i)));
     back.hidden=n===0;

@@ -4,7 +4,7 @@ import { coordinates,point } from "../../shared/math/tasks/coordinates.js";
 import { graphMap } from "../../shared/math/models/graph-map.js";
 import { plane } from "../../shared/math/models/plane.js";
 import { curve } from "../../shared/math/view/plot.js";
-import { dot,label,arrow } from "../../shared/math/view/draw.js";
+import { label,arrow } from "../../shared/math/view/draw.js";
 import { radical } from "../../shared/math/view/radical.js";
 import { notation,pow,root,parens } from "../../shared/math/view/notation.js";
 
@@ -26,13 +26,11 @@ function mark({name,symbol,f,expr,paper,boundary},i){
   const targets=[{id:"a",name:"P′",offset:[23,21]}];
   if(boundary)targets.push({id:"start",name:"S′",offset:[-19,-20]});
   return {title:name,question:"Finde zu P auf f(x) = "+symbol+" den neuen Punkt P′ auf g. "+(boundary?"Setze auch das Bild S′ des Startpunkts (0 | 0).":""),
-    widget:coordinates({grid,targets,alt:"Der Graph von "+symbol+" mit der Marke P(1 | "+A[1]+"). Ein Teilstrich entspricht einer Einheit.",paper,
+    widget:coordinates({grid,targets,landmarks:[{at:A,name:"P",r:8,offset:[-22,-18]},
+      ...boundary?[{at:[0,0],name:"S",r:6,offset:[-23,20]}]:[]],alt:"Der Graph von "+symbol+" mit der Marke P(1 | "+A[1]+"). Ein Teilstrich entspricht einer Einheit.",paper,
       underlay({ctx,p,model}){
         if(boundary)radical(ctx,p,grid,0,{ink:p.other});
         else curve(ctx,grid,f,p.other,{width:4.7});
-        dot(ctx,...grid.point(...A),8,p.glow,p.other,3);
-        label(ctx,"P",grid.x(1)-22,grid.y(A[1])-18,{color:p.other,size:26});
-        if(boundary)dot(ctx,...grid.point(0,0),6,p.other);
         notation(ctx,p,["f(x)","=",expr("x")],614,66,{size:31,width:240,ink:p.other});
         notation(ctx,p,["g(x)","="],614,156,{size:28,ink:p.mark});
         notation(ctx,p,["−2","·",expr(boundary?"x − 1":parens("x − 1")),"+ 3"],614,223,{size:29,width:242,ink:p.mark});

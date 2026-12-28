@@ -56,7 +56,7 @@ export function boxDiagram(ctx,p,s,marks,y,{h=88,ink=p.other,labels,handles=fals
     const x=s.x(v),color=i===2?p.mark:i===1||i===3?ink:p.ink;
     const pos=i%2?y-h/2:y+h*(i===2?.5:.33);
     if(handles)dot(ctx,x,pos,12,p.glow,p.ink,3);
-    if(labels?.[i])label(ctx,labels[i],x,pos+(i%2?-1:1)*(handles?33:25),{size:24,color,weight:600});
+    if(labels?.[i])label(ctx,labels[i],x,pos+(i%2?-1:1)*(handles?33:25),{size:24,color,weight:600,halo:p.paper});
   });
   return ordered;
 }

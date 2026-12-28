@@ -5,21 +5,22 @@ import { dots,boxplot } from "../../shared/math/models/boxplot.js";
 import { ranked } from "../../shared/math/view/ranks.js";
 import { group,dot,line,label,box } from "../../shared/math/view/draw.js";
 import { paperFold } from "../../shared/math/view/fold.js";
-import { track } from "../../shared/math/core/motion.js";
+import { rankPaths } from "../../shared/math/core/lanes.js";
+import { track,linear } from "../../shared/math/core/motion.js";
 import { mix } from "../../shared/math/core/numbers.js";
 const values=[6,2,8,1,6,3,2,5],q=boxplot(values);
 const grass=meadow(values,8,{cell:83,seed:181});
-const x=i=>89+83*i;
+const x=i=>89+83*i,journey=rankPaths(values);
 function token(ctx,p,n,X,Y,active,ink=p.other){
   dot(ctx,X,Y,29,active?ink:p.soft,p.paper,2.4);
   label(ctx,n,X,Y,{size:31,color:active?p.paper:p.ink,weight:600});
 }
 function sort({ctx,p,m}){
-  const u=m.range(4,11),v=m.range(11,21);
+  const u=m.range(4,11),v=m.range(11,21,linear);
   group(ctx,{opacity:1-v},()=>grass.paint(ctx,p,48,54));
-  for(const {i,rank,value,middle} of ranked(values)){
-    const y=95+123*u+Math.sin(v*Math.PI)*(rank-i)*13;
-    group(ctx,{opacity:u},()=>token(ctx,p,value,mix(x(i),x(rank),v),y,middle&&m.t>=21,p.mark));
+  for(const {i,value,middle} of ranked(values)){
+    const [slot,rise]=journey(i,v);
+    group(ctx,{opacity:u},()=>token(ctx,p,value,x(slot),95+123*u+83*rise,middle&&m.t>=21,p.mark));
   }
   group(ctx,{opacity:m.range(21,24)},()=>{
     line(ctx,[[380,131],[380,286]],p.ink,2,[6,6]);

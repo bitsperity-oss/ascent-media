@@ -1,26 +1,34 @@
 import { exercise } from "../../shared/math/tasks/exercise.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
-import { label,box,line,group } from "../../shared/math/view/draw.js";
+import { label,box,line,group,trace } from "../../shared/math/view/draw.js";
 import { die } from "../../shared/math/material/die.js";
 import { pebble } from "../../shared/math/material/stone.js";
 import { faces } from "../../shared/math/models/outcomes.js";
-import { mix } from "../../shared/math/core/numbers.js";
 
 const history=[6,4,4,2,6,2];
 const next=reveal({paper:"linen",alt:"Sechs unabhängige Würfe eines fairen Würfels. 6, 4, 4, 2, 6, 2.",
  explain:"Für den nächsten Wurf sind 1, 2, 3, 4, 5 und 6 wieder gleich wahrscheinlich.",
- paint({ctx,p,m}){
+ paint({ctx,p,m,model}){
    label(ctx,"Schon gefallen",328,50,{color:p.ink,size:30,face:"Fraunces"});
    history.forEach((v,i)=>die(ctx,v,84+i*97,132,34,{tone:"blue"}));
    line(ctx,[[626,77],[626,180]],p.mark,2.4,[7,5]);
    box(ctx,650,95,74,74,p.soft,12);
    label(ctx,"?",687,132,{size:41,color:p.mark});
-   label(ctx,"Nächster Wurf",380,231,{color:p.mark,size:29});
+   label(ctx,model.show?"Ein Wurf · sechs Möglichkeiten":"Nächster Wurf",380,204,{color:p.mark,size:29,read:model.show});
+   // The branches are alternatives for one roll. All six emerge together
+   // below the common line, never as a continuation of the earlier series.
+   line(ctx,trace([[687,170],[687,235],[100,235]],m.range(0,.9)),p.ink,2.4);
+   const emerge=m.range(1.1,1.85);
    for(const [i,n] of faces.entries()){
-     const u=m.stagger(i,.23,0,1.3);
-     group(ctx,{opacity:u},()=>die(ctx,n,mix(687,100+i*112,u),mix(132,314,u),35,{tone:n%2?"red":"ivory"}));
+     const x=100+i*112;
+     line(ctx,trace([[x,235],[x,268]],m.range(.9,1.2)),p.ink,2.4);
+     group(ctx,{opacity:emerge},()=>die(ctx,n,x,310,25+10*emerge,{tone:n%2?"red":"ivory"}));
+     if(n%2)group(ctx,{opacity:m.range(1.8,2.4)},()=>line(ctx,[[x-30,352],[x+30,352]],p.mark,4));
    }
+   if(model.done)group(ctx,{opacity:m.range(2.4,3.1)},()=>{
+     label(ctx,"3 von 6 sind ungerade",380,378,{color:p.ink,size:26});
+   });
  }});
 exercise({decoration:false,lead:"„Nach sechs geraden Zahlen ist eine ungerade überfällig“, sagt Nora. Der Würfel ist fair und alle Würfe sind unabhängig.",
  steps:[{tag:"Würfel",widget:next,title:"Hat Nora recht?",

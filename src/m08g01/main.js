@@ -40,7 +40,7 @@ function draw({ctx,p,m,model}){
     line(ctx,[t,C],color+"37",12);
     line(ctx,[t,C],color,3.8);
     glow(ctx,...t,44+2*Math.cos(time*2+i),color);
-    label(ctx,i?"B":"A",t[0]+(i?47:-47),t[1],{color,size:30,weight:600});
+    label(ctx,i?"B":"A",t[0]+(i?47:-47),t[1],{color,size:30,weight:600,halo:"#102f35"});
   }
   skiff(ctx,C,{angle:-rad(position)-Math.PI/2,t:time,scale:.94});
   group(ctx,{opacity:measure},()=>{

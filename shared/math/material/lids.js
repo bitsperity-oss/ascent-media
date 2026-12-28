@@ -2,6 +2,7 @@ import { gradient,layer } from "../view/surface.js";
 import { tray } from "./wood.js";
 import { dot,box,group,label } from "../view/draw.js";
 import { frond } from "./botany.js";
+import { aperture } from "../view/aperture.js";
 import { clamp } from "../core/numbers.js";
 
 // Three measurement wells. Values are omitted from the drawing until
@@ -29,8 +30,13 @@ export function lids(){
       const x=X(i),u=clamp(open[i]??0);
       if(u>0&&value!=null){
         dot(ctx,x,224,91,"#ffefcc","#cf964f",4);
-        label(ctx,value,x,213,{size:46,color:"#183831",weight:600,max:158,face:"Fraunces"});
-        label(ctx,unit,x,266,{size:24,color:"#753b1b",max:132});
+        // No part of the hidden measurement leaks before the lid clears
+        // the number. Its unit becomes visible at the same instant.
+        aperture(ctx,[x-103,341-u*165,206,174],fits=>{
+          if(!fits(x,213,158,46))return;
+          label(ctx,value,x,213,{size:46,color:"#183831",weight:600,max:158,face:"Fraunces"});
+          label(ctx,unit,x,266,{size:24,color:"#753b1b",max:132});
+        });
       }
       group(ctx,{x,y:224-u*165},()=>{
         dot(ctx,4,9,108,"#30180759");

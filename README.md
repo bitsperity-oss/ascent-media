@@ -21,6 +21,21 @@ Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft. Die Jahreskarte unter
 `#tal/7` führt vom Gewächshaus ins ganze Tal. Unter `#suche` lassen sich alle
 Werke nach Jahr, Lernziel, Format, Fachgebiet und MSC-Code finden.
 `npm run math:studio` erzeugt die [Animationsgalerie, Kieselbank und Bausteinsuche](shared/math/README.md).
+Mit Playwright und Chromium erzeugt `npm run math:scenes` zusätzlich das
+[Szenenbuch](shared/math/README.md#im-szenenbuch-gestalten-und-vergleichen).
+Die Datei `.look/math/scenes.html` bietet eine Suche bis zur einzelnen Formel,
+einen Vergleich zweier Stellen und Links zu den verwendeten Bausteinen.
+Für vier und fünf aufeinanderfolgende Zahlen die Stelle
+`#m07f08/1/erfolg/3.6~m07f08/2/erfolg/6.8` öffnen.
+Die Bildlupe im Player hält eine Szene an und zeichnet sie neu. Ein Klick
+in eine angehaltene Zeichnung öffnet die Lupe direkt an der gewählten Stelle.
+
+Mit `npm run math:drawings -- --layers --width 348 7F` lassen sich die
+statischen Zeichnungen und kurzen Lösungsfilme im Piloten prüfen.
+Eine einzelne Probe lässt sich zum Beispiel mit
+`npm run math:drawings -- --step 1 --at 0.4,1.42,3.2 --png m07k05`
+als Bildfolge unter `.look/math/drawings/` ablegen.
+
 Mit Playwright und Chromium prüft `npm run math:answers -- 7F` die Eingaben
 des Piloten. Ohne Themenkürzel läuft die [Prüfung](tools/math/check-answers.js)
 über alle Aufgabenwerke. `--extended` ergänzt Grenzfälle und unvollständige Antworten.

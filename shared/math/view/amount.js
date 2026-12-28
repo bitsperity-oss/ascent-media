@@ -1,6 +1,7 @@
 import { clamp } from "../core/numbers.js";
 import { group,label,line,box } from "./draw.js";
 import { gradient } from "./surface.js";
+import { readRegion } from "./reading.js";
 
 // Scale is always per one whole, even when the displayed interval is longer.
 // Minor divisions can subdivide existing units. They never resize a whole.
@@ -41,6 +42,8 @@ export function beaker(ctx,p,{x,y,w=125,unit=190,capacity=1.5,volume=0,parts=4,
   line(ctx,[[a+8,top+7],[a+8,y-7]],"#ffffff99",4);
   if(scale){
     const u=tickRight?b:a,d=tickRight?-1:1;
+    const gutter=3.25*size+13;
+    readRegion(ctx,tickRight?a-11:a-gutter,top-5,w+gutter+11,h+size);
     for(let i=0;i<=Math.floor(capacity*refine+1e-8);i++){
       const n=i/refine, m=markers.includes(n),z=level(n);
       group(ctx,{opacity:i%(refine/parts)===0?1:reveal},()=>{

@@ -29,7 +29,7 @@ const g=plane([1,4],[0,1],[81,72,393,242]);
 const doubling=track([0,1],[2,1],[7,2],[12,2],[15,4],[26,4]);
 function trails({ctx,p,m}){
   const x=m.at(doubling),t=m.reduced?0:m.t;
-  horn(ctx,p,t,{pitch:-.42,scale:133,x:1});
+  horn(ctx,p,t,{pitch:-.42,scale:133,x:1,axis:false});
   box(ctx,0,0,760,400,"#061f2eed");
   for(const a of [1,.5,.25,0]){
     const y=g.y(a);

@@ -28,7 +28,7 @@ function side({ctx,p,m,index}){
   polygon(ctx,[A,B,C],p.mark+"22",p.ink,3.1);
   rightMark(ctx,p,A,B,C);
   label(ctx,"z",168,y-h/2,{size:27,color:p.ink});
-  label(ctx,"ρ",194+rho/2,y-h-23,{size:30,color:p.mark});
+  label(ctx,"ρ",194+rho/2,y-h+22,{size:30,color:p.mark});
   label(ctx,"r",217+rho/2,y-h/2+13,{size:28,color:p.ink});
   line(ctx,[[44,y-h],[716,y-h]],p.other,1.8,[5,6]);
   box(ctx,416,y-r,300,r,p.other+"3a",0,p.other);
@@ -36,7 +36,7 @@ function side({ctx,p,m,index}){
   for(const d of [-1,1])line(ctx,[[566+d*r,y-h],[566+d*h,y-h]],p.other,6.8);
   line(ctx,[[566,y],[566,y-h],[566+h,y-h]],p.ink,3);
   label(ctx,"z",546,y-h*.46,{size:26,color:p.ink});
-  label(ctx,index>=2?"z":"?",566+h/2,y-h-18,{size:27,color:p.other});
+  label(ctx,index>=2?"z":"?",566+h/2,y-h+22,{size:27,color:p.other});
   label(ctx,"r",641,49,{size:25,color:p.ink});
   line(ctx,[[566,69],[716,69]],p.ink,2);
   if(index>0)notation(ctx,p,["ρ²","=","r² − z²"],194,319,{size:37,ink:p.mark});

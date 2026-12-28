@@ -74,7 +74,7 @@ function verdict({ctx,p,m,index}){
   for(const [i,v] of [12,13.5].entries()){
     const x=X(v),c=i?p.mark:p.other;
     group(ctx,{opacity:m.stagger(i,7,0,1.3)},()=>{
-      label(ctx,i?"E":"L",x,165,{color:c,size:36});
+      label(ctx,i?"E":"L",x,165,{color:c,size:36,halo:p.paper});
       arrow(ctx,[x,193],[x,244],c,4,12);
       dot(ctx,x,257,8,c,p.paper,2);
     });

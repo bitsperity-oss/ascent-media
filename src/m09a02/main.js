@@ -18,8 +18,8 @@ function one({ctx,p,m}){
     note(ctx,p,"c",368,162);
   });
   group(ctx,{opacity:m.range(9,13)},()=>{
-    wedge(ctx,p,c,b,a,{r:39,ink:"#94361a",text:"α",size:26,offset:34});
-    wedge(ctx,p,a,c,b,{r:37,ink:"#134955",text:"β",size:26,offset:29});
+    wedge(ctx,p,c,b,a,{r:39,ink:"#94361a",text:"α",size:26,offset:34,halo:"#ffead3"});
+    wedge(ctx,p,a,c,b,{r:37,ink:"#134955",text:"β",size:26,offset:29,halo:"#ffead3"});
   });
   group(ctx,{opacity:m.range(15,21)},()=>{
     box(ctx,440,64,264,72,"#163733eb",13);

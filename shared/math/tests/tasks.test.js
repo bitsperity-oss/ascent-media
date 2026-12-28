@@ -57,3 +57,19 @@ test("duration cannot depend on refresh rate, speed changes or a pause",()=>{
   r.play(33000);
   assert.equal(r.read(33000),0);
 });
+
+test("queued frames from before play, seeking or a rate change cannot rewind the clock",()=>{
+  const r=reel(12);
+  r.play(1000);
+  assert.equal(r.read(986),0);
+  assert.equal(r.read(1250),.25);
+  r.speed(2,1500);
+  assert.equal(r.read(1484),.5);
+  assert.equal(r.read(1625),.75);
+  r.seek(4,1700);
+  assert.equal(r.read(1688),4);
+  assert.equal(r.read(1825),4.25);
+  r.speed(.5,6000);
+  assert.equal(r.read(6000),12);
+  assert.equal(r.playing,false);
+});

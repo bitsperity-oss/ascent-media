@@ -1,3 +1,4 @@
+import { withAccessory } from "../models/solution-clip.js";
 import { el,button } from "../stage/dom.js";
 import { normal } from "../models/normal.js";
 import { measurement } from "../core/measurement.js";
@@ -7,8 +8,7 @@ import "./calculation.css";
 // question's bounds or marks a response. Compute mass directly, even
 // when both displayed cumulative values would round to one.
 export function normalTable(widget){
-  return args=>{
-    const {record,container}=args;
+  return withAccessory(widget,({record,container},mount)=>{
     const Z=normal();
     const out=el("output",{role:"status","aria-live":"polite"});
     const inputs=["Untere z-Grenze","Obere z-Grenze"].map((label,i)=>{
@@ -44,9 +44,9 @@ export function normalTable(widget){
     const panel=el("section",{class:"calc-strip","aria-label":"Flächentabelle"},
       el("small",{},"Standardnormalverteilung · Grenzen in z"),
       el("div",{},...inputs,button("Fläche",evaluate)),out);
-    const child=widget?.(args);
+    const child=mount();
     container.append(panel);
     if(record.showZ)evaluate();
-    return child??{};
-  };
+    return child;
+  });
 }

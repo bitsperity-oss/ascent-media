@@ -1,3 +1,4 @@
+import { strike } from "./strike.js";
 import { slat } from "../material/slat.js";
 import { box,label,line,arrow,group } from "./draw.js";
 import { superscript } from "../models/decades.js";
@@ -34,9 +35,8 @@ export function factors(ctx,p,base,count,{x=380,y=171,space=85,groupSize=0,show=
     group(ctx,{opacity:show(i)},()=>{
       if(i)label(ctx,"·",u-space/2,y,{size:37,color:p.ink});
       box(ctx,u-space*.35,y-35,space*.7,70,p.soft,9);
-      label(ctx,base,u,y,{size,color:color(i),face:"Fraunces"});
-      const t=cut(i);
-      if(t>0)line(ctx,[[u-21,y+21],[u-21+42*t,y+21-42*t]],p.ink,3.8);
+      strike(ctx,base,u,y,{size,color:color(i),face:"Fraunces",haloWidth:5},
+        {progress:cut(i),w:space*.56,h:50,ink:p.ink,paper:p.paper});
       if(groupSize&&i%groupSize===groupSize-1){
         const a=u-space*(groupSize-1)-space*.33,b=u+space*.33;
         line(ctx,[[a,y+47],[a,y+58],[b,y+58],[b,y+47]],color(i),3);

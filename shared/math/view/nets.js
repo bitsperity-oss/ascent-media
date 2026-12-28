@@ -61,5 +61,5 @@ export function stripLegend(ctx,p,c,net,{width="U",height="h",parts=[],caps="G",
   const end=x+(right-x)*progress;
   line(ctx,[[x,y],[end,y]],p.mark,5);
   for(const u of [x,end])line(ctx,[[u,y-8],[u,y+8]],p.mark,3);
-  if(width)label(ctx,width,(x+right)/2,(y+top)/2+(parts.length?41:0),{color:ink,size:29,max:right-x-15});
+  if(width)label(ctx,width,(x+right)/2,(y+top)/2+(parts.length?41:0),{color:ink,size:29,max:right-x-15,halo:"#bce0d4"});
 }

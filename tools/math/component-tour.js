@@ -63,9 +63,80 @@ export async function tourComponents(page,path,label){
   await get(".map-demo output").filter({hasText:"50 % von links, 50 % von oben"}).waitFor();
   await fits();
   await get(".map-demo").screenshot({path:".look/math/"+label+"-scale.png"});
+  await tourSorting(page,label);
   await get("#query").fill("core/numbers.js");
   await get("#detail button").filter({hasText:"Weitere Beispiele"}).click();
   assert.equal(await get("article").count(),24);
   await fits();
   assert.deepEqual(failed,[]);
+}
+
+async function tourSorting(page,label){
+  const get=selector=>page.locator(".sort-demo "+selector);
+  const control=name=>get('[data-part="'+name+'"]');
+  const input=get("input[type=range]"),canvas=get("canvas"),checks=get("[type=checkbox]");
+  const press=async name=>page.locator(".sort-demo").getByRole("button",{name,exact:true}).click();
+  const shot=async name=>{
+    assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth+1),label+" "+name);
+    await page.locator(".sort-demo").screenshot({path:".look/math/"+label+"-"+name+".png"});
+  };
+  await page.locator("#query").fill("Sortierwege");
+  await page.locator("#list button").filter({hasText:"core/grid-route.js"}).click();
+  await get("summary").first().click();
+  await canvas.waitFor();
+  const rect=await canvas.boundingBox();
+  const position=(x,y)=>({position:{x:x*rect.width/760,y:y*rect.height/400}});
+  await canvas.click(position(440,77));
+  assert.equal(await control("selected").inputValue(),"3");
+  await input.press("End");
+  assert.match(await get(".sort-name").innerText(),/Tag 4 · Regen und windstill/);
+  await checks.nth(1).check();
+  await get("output").filter({hasText:"Engstes Paar"}).waitFor();
+  await shot("tage");
+  const calm=await page.evaluate(()=>matchMedia("(prefers-reduced-motion: reduce)").matches);
+  assert.equal(await checks.first().isChecked(),calm);
+  if(!calm){
+    await press("Rückwärts");
+    await page.waitForFunction(()=>+document.querySelector(".sort-demo input[type=range]").value<17800);
+    await press("Pause");
+    const at=await input.inputValue();
+    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve(true)))));
+    assert.equal(await input.inputValue(),at);
+  }
+  await checks.first().check();
+  await control("scene").selectOption("beds");
+  await checks.nth(1).uncheck();
+  await press("Schritt vor");
+  assert.equal(await input.inputValue(),"500");
+  await press("Schritt zurück");
+  assert.equal(await input.inputValue(),"0");
+  assert.match(await get(".sort-name").innerText(),/Grün an 1, 3 → X = 2 · 6 Möglichkeiten/);
+  await input.press("End");
+  await shot("beete");
+  await control("selected").selectOption("15");
+  assert.match(await get(".sort-name").innerText(),/X = 4 · 1 Möglichkeit$/);
+  await control("scene").selectOption("custom");
+  await control("width").selectOption("3");
+  await control("height").selectOption("2");
+  await press("Gleiche Plätze");
+  assert.equal(await input.isDisabled(),true);
+  await control("target").selectOption({value:"5"});
+  assert.equal(await input.isDisabled(),false);
+  await get("summary").last().click();
+  assert.match(await get("code").innerText(),/ziel = \[\[2,1\],\[1,0\],\[2,0\],\[0,1\],\[1,1\],\[0,0\]\]/);
+  await input.press("End");
+  await canvas.click(position(147,110));
+  assert.equal(await control("selected").inputValue(),"5");
+  assert.equal(await control("target").inputValue(),"0");
+  await shot("wege");
+  await control("scene").selectOption("days");
+  assert.equal(await control("selected").inputValue(),"3");
+  await control("scene").selectOption("custom");
+  assert.equal(await control("target").inputValue(),"0");
+  await press("Umkehren");
+  await control("height").selectOption("4");
+  await control("width").selectOption("7");
+  await press("Schritt vor");
+  await shot("kiesel");
+  await get("summary").first().click();
 }

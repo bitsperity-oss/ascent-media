@@ -6,7 +6,7 @@ import { frond } from "./botany.js";
 
 // Still life at a window. The board and the two near sprays are independently
 // cached, so a pan need only resample the vessels and the light.
-export function bench(mode="autumn",seed=171){
+export function bench(mode="autumn",seed=171,{foreground=true}={}){
   const sky=landscape();
   const back=layer(760,400,ctx=>{
     sky(ctx,760,400,mode,seed);
@@ -22,8 +22,9 @@ export function bench(mode="autumn",seed=171){
   },1.45);
   return (ctx,stage)=>{
     ctx.drawImage(back,0,0,760,400);
-    stage();
+    if(foreground)stage();
     ctx.drawImage(front,0,0,760,400);
+    if(!foreground)stage();
   };
 }
 export function shadow(ctx,x,y,rx,ry){

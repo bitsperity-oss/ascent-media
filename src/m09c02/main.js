@@ -1,6 +1,5 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { track } from "../../shared/math/core/motion.js";
-import { normalized,superscript } from "../../shared/math/models/decades.js";
+import { normalized,superscript,decadeSteps } from "../../shared/math/models/decades.js";
 import { pollen,veinField } from "../../shared/math/material/pollen.js";
 import { places,normalizedText } from "../../shared/math/view/places.js";
 import { arrow,group,line,box,label } from "../../shared/math/view/draw.js";
@@ -26,15 +25,17 @@ function discover({ctx,p,m,index}){
   arrow(ctx,[x(n),291],[x(n),291-46*y],p.mark,3.8,12);
   write(ctx,p,s,380,339,37,p.mark);
 }
+const walk=decadeSteps(q,{start:4,period:5,travel:3});
 function slide({ctx,p,m}){
-  const k=m.at(track([0,0],[4,0],[7,1],[9,1],[12,2],[14,2],[17,3],[19,3],[22,4],[24,4],[27,5]));
-  const n=Math.floor(k+.0001);
-  places(ctx,p,q,k,{hot:k%1===0?k-5:null});
+  const {count:k,shift,readAt,place}=walk.at(m);
+  places(ctx,p,q,shift,{hot:readAt===null?null:place});
   const x=128+101*k;
   line(ctx,[[128,274],[633,274]],p.other,2.5);
   for(let i=0;i<6;i++)line(ctx,[[128+i*101,267],[128+i*101,281]],p.other,3);
   arrow(ctx,[x,302],[x,281],p.mark,3.2,12);
-  write(ctx,p,"0,000073 · 10"+superscript(n)+" = "+q.plain(n),380,346,35);
+  const text=readAt===null?q.plain(Math.floor(k))+"  ·  10":
+    q.plain()+" · 10"+superscript(readAt)+" = "+q.plain(readAt);
+  write(ctx,p,text,380,346,35);
 }
 function balance({ctx,p,m,index}){
   const left=177,right=579;

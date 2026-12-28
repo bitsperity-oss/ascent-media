@@ -1,11 +1,13 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { group,label,line,box,arrow,brace,dot } from "../../shared/math/view/draw.js";
+import { aperture } from "../../shared/math/view/aperture.js";
 import { book } from "../../shared/math/view/book.js";
 import { token } from "../../shared/math/material/coin.js";
 import { glow } from "../../shared/math/material/fireflies.js";
 import { ledger,euros } from "../../shared/math/models/balance.js";
 import { mix } from "../../shared/math/core/numbers.js";
-import { toss } from "../../shared/math/core/motion.js";
+import { linear } from "../../shared/math/core/motion.js";
+import { lanes } from "../../shared/math/core/lanes.js";
 import { arrange,morph } from "../../shared/math/view/algebra.js";
 
 const rows=ledger({initial:200,rate:3,periods:3});
@@ -15,13 +17,13 @@ function principal({ctx,p,m}){
   title(ctx,p,keep===1?"Zum zweiten Jahresanfang":"Zu Beginn   ·   200 €");
   for(let i=0;i<2;i++){
     const x=214+i*332;
-    token(ctx,x,160,79,{text:"100"});
     for(let j=0;j<3;j++){
       const n=3*i+j;
       const t=m.stagger(n,.9,12,1.3);
-      const [u,v]=toss([x,160],[x+78*(j-1),289],54,t);
-      group(ctx,{opacity:t},()=>token(ctx,u,v,34,{text:"1",silver:true}));
+      // The interest comes out from behind the principal, which stays put.
+      if(t)token(ctx,x+78*(j-1)*t,mix(195,289,t),34,{text:t>.69?"1":"",silver:true});
     }
+    token(ctx,x,160,79,{text:"100"});
     group(ctx,{opacity:m.range(5,9)-keep},()=>label(ctx,"3 %",x+121,151,{size:29,color:p.mark}));
   }
   group(ctx,{opacity:keep},()=>box(ctx,61,72,638,262,null,19,p.mark));
@@ -58,14 +60,19 @@ function accounts({ctx,p,m}){
   const active=m.t<8?1:m.t<20?2:3;
   const start=[0,0,8,20];
   const layout=book(ctx,p,data,{weights:[.6,1.5,1.12,1.5],y:34,h:65,
-    show:(i,j)=>!i||!j?1:m.range(start[i]+(j-1)*2.5,start[i]+(j-1)*2.5+1.5),
-    active:(i,j)=>i===active&&j===3});
+    show:(i,j)=>!i||!j?1:i>1&&j===1?Number(m.t>=start[i]):m.range(start[i]+(j-1)*2,start[i]+(j-1)*2+1.3),
+    active:(i,j)=>i===active&&j===3||j===1&&i>1&&m.t>=start[i]-2.4&&m.t<start[i]});
   for(let i=1;i<=2;i++){
-    const t=m.range(start[i+1]-2,start[i+1]);
-    if(t===0||t===1)continue;
-    const [x,y]=toss(layout.cell(i,3),layout.cell(i+1,1),0,t);
-    box(ctx,x-94,y-23,188,46,p.other,12);
-    label(ctx,euros(rows[i-1].value),x,y,{color:p.paper,size:27});
+    const end=start[i+1],t=m.range(end-2.4,end-1.6,linear)+m.range(end-1.6,end,linear);
+    if(t===0||t===2)continue;
+    const from=layout.cell(i,3),to=layout.cell(i+1,1);
+    const [x,y]=lanes([from],[to],{first:"y",extent:[188,46]})(0,t);
+    // Slip a copy into the still empty row. Keep the entire old row intact.
+    const top=from[1]+layout.h/2;
+    aperture(ctx,[layout.x,top,layout.width,layout.h],fits=>{
+      box(ctx,x-94,y-23,188,46,p.other,12);
+      if(fits(x,y,178,32))label(ctx,euros(rows[i-1].value),x,y,{color:p.paper,size:27});
+    });
   }
   const msg=["","200,00 € · 0,03 = 6,00 €","6,00 € + 0,18 € = 6,18 €",
     m.t<31?"212,18 € · 0,03 = 6,3654 €":"212,18 € + 6,3654 € ≈ 218,55 €"][active];

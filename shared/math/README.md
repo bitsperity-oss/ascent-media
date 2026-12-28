@@ -17,6 +17,21 @@ node tools/math/dependencies.js --json core/motion.js tasks/handles.js
 
 Der [Index](../../tools/math/dependencies.js) verwendet die aufgelösten Importe von esbuild vor dem Entfernen ungenutzten Codes. Er berücksichtigt Stylesheets und die vom Build eingefügten Grunddateien. Pro Werk zeigt er einen kürzesten Weg zu einer der angegebenen Dateien. Ein geänderter Export kann unbenutzt sein und das Paket dadurch bytegleich bleiben. Bei Änderungen am Build, an Metadaten oder beim Entfernen von Importen den vollständigen Build ausführen. Nach Änderungen am Quelltext das Atelier neu erzeugen.
 
+## Im Szenenbuch gestalten und vergleichen
+
+Für das [Szenenbuch](../../tools/math/scene-book.js) einmal `npm run math:scenes` mit Playwright und Chromium ausführen. Das erzeugt die drei Seiten der Werkstatt und `.look/math/scenes.html`. Anschließend laufen alle vier Seiten im vorhandenen Checkout offline. Nach dem Ändern der Quellen erneut bauen. `npm run math:studio` alleine aktualisiert nur die drei kleineren Seiten.
+
+Beim erneuten Aufbau übernimmt das [Szenenverzeichnis](../../tools/math/scene-cache.js) die Einträge unveränderter Werke aus `.look/math/scene-index.json`. Eine Änderung in einem indirekten Import genügt, damit der Eintrag neu entsteht. Die Zeichenfunktionen werden bei jedem Aufruf aus den aktuellen Quellen gebaut. Ein unterbrochener Aufruf lässt sich mit demselben Befehl fortsetzen. `npm run math:scenes -- --fresh` liest alle Szenen neu ein.
+
+1. In der Bausteinsuche ein Beispiel öffnen und „Zum Szenenbuch“ wählen. Im Szenenbuch kannst du direkt nach Text, Formel, Werk-ID, MSC-Code oder einer importierten Datei suchen. Begriffe aus demselben Werk und derselben Einstellung gehören zusammen. „7F Stein weniger“ führt zur zweiten Einstellung von *Der Stein in der Mitte*.
+2. Filmzeit oder Aufgabe wählen. Mit „Bild festhalten“ den aktuellen Stand sichern. Im anderen Bild eine zweite Szene suchen oder dieselbe Aufgabe nach dem Lösen betrachten. In beiden Bildern ist die Lupe verfügbar. „Tauschen“ macht das festgehaltene Bild wieder beweglich.
+3. Über „Adresse zeigen“ einen Verweis auf die Stelle oder das Paar erhalten. Die Adresse verweist auf den eigenen Checkout. Nach dem `#` stehen nur Werk, Schritt oder Filmzeit und Anzeigeoptionen. Ein Beispiel für einen Vergleich ist `scenes.html#m07f08/1/erfolg/3.6~m07f08/2/erfolg/6.8`.
+4. Unter „Im Quelltext“ das Werk oder einen seiner direkten Importe öffnen. Dort die anderen Einsätze desselben Bausteins vergleichen. Bei „Farbwelt“ wird das gewählte Papier der Szene berücksichtigt. Ein gemalter Hintergrund kann es ganz verdecken.
+
+Die [Vorschau](../../tools/math/scene-definition.js) verwendet die tatsächlichen Zeichenfunktionen der Werke. Sie setzt am Aufruf von `film` oder `exercise` an. `filmClip` und `solutionClip` liefern für jede Zeit dieselben Bildzustände wie im Player. Die [Aufgabenansichten](../../tools/math/drawing-states.js) verwenden feste Beispiellösungen, soweit hinterlegt. Eigene Eingaben, freie Experimente, Bedienung und Lernbelege im vollständigen Werk prüfen. Für den Rundgang im Szenenbuch nach dem Erstellen `node tools/math/scene-tour.js` aufrufen. Einzelne Prüfbreiten wie `390 1280` sind möglich.
+
+Für einen genauen Schnitt auf die Zeitangabe klicken. `68,25` und `1:08,25` bezeichnen dieselbe Stelle. Mit den Tasten **−0,1 s** und **+0,1 s** die Ankunft eines Objekts prüfen. Die Anzeige rundet auf Hundertstel. Die Adresse erhält die genaue Abspielposition, damit auch kurz vor dem nächsten Abschnitt dieselbe Erklärung erscheint.
+
 ## Maßstäbe und Kamerafahrten
 
 Im Bausteinverzeichnis nach „Jahreskarte“ suchen und die Vorschau öffnen. Den Ring auf ein Gefäß setzen und den Regler bewegen. Für die sieben Schuljahre im Player `npm run mathematics` starten und die lokale Adresse mit `#tal/7` öffnen. `node tools/math/guide-tour.js` prüft die Navigation samt Suche, Rückkehr und der Variante ohne Hintergrundzeichnung.
@@ -71,6 +86,20 @@ Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrol
 | Möglichkeiten vollständig erfassen | [Zwei Farben](../../src/m07k04/main.js) | `outcomes`, `pair-grid` und `matrix` trennen ein geordnetes Paar von seiner Summe. `trials` zeigt Einzelversuch und Häufigkeiten. |
 | Den Übergang von einer Einheit zur anderen zeigen | [Ein Millimeter](../../src/m07l02/main.js) | `stack` liefert Körper zu jeder Filmzeit. `solid` projiziert die Kanten und Flächen. Tests prüfen Volumenerhalt und Kollisionen während des Umbaus. |
 | Eine Entscheidung durch Gegenbeispiel kippen | [Beet](../../src/m07l06/main.js) | `catchment` trennt Regen, Sammelverlust, Vorrat und Überlauf. `budget` hält die Einheit für alle Streifen konstant. Das Gegenbeispiel wird mit der eigenen Messung geprüft. |
+| Sortierwege gestalten | [Vorschau](../../tools/math/sort-preview.js), [24 Tage](../../src/m10g02/main.js), [16 Beete](../../src/m11h01/main.js) | `gridRoute` ordnet die Plätze neu. Mit `gridTransit` wechseln die Stücke davor und danach ihre Größe. `followPiece` markiert immer dieselbe Beobachtung. |
+| Sortierwege im Bild prüfen | [Vorschau](../../tools/math/sort-preview.js) | `boxClearance` prüft die Abstände ganzer Rechtecke. `pickBox` wählt das getroffene Stück im selben Koordinatensystem. |
+| Sortierwege in zwei Darstellungen lesen | [Vorschau](../../tools/math/sort-preview.js), [Regen und Wind](../../src/m10g02/main.js), [Keimung](../../src/m11h01/main.js) | `daySortScene` und `bedSortScene` zeichnen im Atelier und im Film dieselben Wege. `sortedDays` ordnet Beobachtungen nach zwei Merkmalen. `bedBranch` öffnet Möglichkeiten, `gatherBeds` gruppiert sie nach der Anzahl der Keimlinge. |
+| Eine Szene als Standbild untersuchen | [Tropfen](../../src/m13l01/main.js), [Würfel](../../src/m07k05/main.js) | `filmClip`, `solutionClip` und `stillDrawing` liefern eine Szene zu einem bestimmten Zeitpunkt. `openDetail` zeichnet sie im gewählten Maßstab neu. |
+| Eine Beschriftung mit ihrem Ergebnis zeigen | [Der vierte Stapel](../../src/m07f08/main.js), [Ein Wurf](../../src/m07k05/main.js) | `readTogether` gruppiert mehrere Bereiche. `readRegion` meldet die Größe einer Figur. Mit `read` kann `label` die Zeile selbst vermessen. |
+| Ganze Zahlen mit gemeinsamer Basis zerlegen | [Vier und fünf Stapel](../../src/m07f08/main.js) | `staircase` verteilt die Einheiten paarweise. `stepSums` zeigt, welche Einheiten übrig bleiben. |
+| Zehnerstellen wechseln | [Pollen](../../src/m09c02/main.js), [Zweimal umrechnen](../../src/m09c03/main.js) | `decadeSteps` liefert die bewegte Stelle und bei jeder Ankunft den ganzzahligen Exponenten. `placeZero` blendet Platzhalter rechtzeitig aus. |
+| Etwas aus einem Fach ziehen | [Zinsen](../../src/m08a04/main.js) | `aperture` gibt ein Fenster und die Prüfung auf eine vollständig sichtbare Beschriftung vor. |
+| Einen Term streichen | [Potenzen](../../src/m08e04/main.js) | `strike` lässt Exponenten, Ziffern und Strichenden unterscheidbar. |
+| Punkte und Kanten zusammen lesen | [Graphen](../../src/m08c04/main.js), [Wertepaare](../../src/m10i03/main.js) | `graphNames` und `pointNames` bevorzugen freie Stellen. `meetsLine` prüft die Lage zur Kante. `pairGuides` führt vom Wertepaar zum Punkt und zurück. |
+| Punkte und Bildpunkte setzen | [Streckung](../../src/m08h02/main.js), [Graphentransformation](../../src/m10e05/main.js) | `coordinates` verwendet `coordinateNames`, um die Namen fester und selbst gesetzter Punkte gemeinsam zu platzieren. |
+| Einzelne Rasterpunkte in der Lupe setzen | [Viertelliter](../../src/m10f03/main.js), [Wendetangente](../../src/m11e05/main.js) | `pointGrid` berechnet die Schritte. `pointLoupe` führt einen Entwurf. `tapInPicture` trennt das Tippen vom Verschieben. |
+| Eine Rechnung neben der Erklärung zulassen | [Segel](../../src/m12g07/main.js), [Messplan](../../src/m13f09/main.js) | `withAccessory` erhält das Bild und das Verhalten des eingebetteten Bausteins. |
+| Ziehen und Zurücklegen unterscheiden | [Zwei Züge](../../src/m08i01/main.js) | `urn` liefert mögliche Pfade und Bestände. `urnTrack` führt Buch über Kugeln im Beutel und außerhalb. `urnRecord` lässt beim Zurücklegen eine flache Karte als Protokoll stehen. |
 | Felder in Säulen überführen | [Paare zweier Würfel](../../src/m07k04/main.js) | `lanes` verschiebt in zwei Schritten ganze Zeilen, dann ganze Spalten. Vorab Start- und Zielmitten sowie Mindestabstand einschließlich Rand angeben. Zwischenstände sind zu jeder Zeit in beiden Richtungen abrufbar. |
 | Werte mit ihrem Ursprung bewegen | [Fünf Regentage](../../src/m07j04/main.js) | `orderedBars` lässt die Messskala ruhen, während sich Werte und Namen zu Paaren sammeln. `rankTransit` setzt die Paare über `rankPaths` um. Für `sort` die Zeit linear führen. Die einzelnen Schritte bremsen selbst ab. Bei `sort = 0` und `sort = 1` zeigen die Säulen wieder echte Höhen. |
 | Messwerte sichtbar sortieren | [Glockenblumen](../../src/m08j01/main.js) | `rankPaths` lässt nur direkte Nachbarn auf gegenläufigen Halbkreisen tauschen. Gleiche Werte behalten ihre Reihenfolge. Eine Einheit ist der Platzabstand. In beiden Richtungen gleich skalieren und eine halbe Einheit über und unter jeder Reihe freilassen. |
@@ -268,6 +297,89 @@ Bei der [Eichenlatte](material/staff.js) bezeichnet `y` die Bezugshöhe. Jeder E
 ### Lernbelege prüfen
 
 Eine noch leere Zeile oder ein unlesbarer Ausdruck fordert zur Eingabe auf. Wenn in derselben Abgabe eine andere Zeile bereits einen fachlichen Hinweis erhält, ist der neue Versuch unterstützt. Das gilt auch nach dem Lesen der Lösung oder beim Wechsel von einer aufgedeckten Begründung zu Beweiskarten. Eine revidierte Selbstprüfung muss neu erfolgen. Jeder Aufgabenschritt führt seine eigene Vorgeschichte. `node tools/math/evidence-tour.js` prüft diese Fälle und die angezeigte Rückmeldung direkt im Player.
+
+### Ein angehaltenes Bild lesen
+
+Der Film hat eine Lupe. Öffnen hält die Zeit an. Beim Schließen bleibt der Film an diesem Bild stehen. Im angehaltenen Bild lässt sich eine Stelle direkt wählen. Im kleinen Übersichtsbild zeigt der Rahmen den Ausschnitt. Touch, Maus oder Pfeiltasten verschieben ihn. Mit Umschalt gehen die Pfeile weiter. Plus und Minus ändern den Maßstab, 0 zeigt das ganze Bild, Pos1 zentriert und Escape schließt die Lupe. Die Geschwindigkeit und das Transkript bleiben erhalten.
+
+Die [Bildlupe](stage/detail.js) zeichnet aus demselben Modell mit höherer Auflösung. Beim Verschieben ist keine neue Zeichnung nötig. `openDetail(shot,{stamp,caption,math,alt,point})` erwartet einen bereits ausgewerteten Bildzustand und optional einen Bildpunkt zwischen 0 und 1 je Achse. Damit das erste vergrößerte Bild gleich die relevante Formel zeigt, darf die Szene mit `readRegion(ctx,x,y,width,height)` einen Lesebereich in lokalen Zeichenkoordinaten angeben. Verschachtelte Verschiebungen, Drehungen und Spiegelungen werden berücksichtigt. Bei mehreren Meldungen hat die letzte deutlich sichtbare Vorrang. Ein ausdrücklich angetippter Punkt geht vor. Ein zu langer Ausdruck beginnt an seinem linken Rand. Bei einem einzelnen Text genügt `label(ctx,text,x,y,{size:29,read:true})`. Wenn Ergebnis und Markierung zusammengehören, beide in `readTogether(ctx,paint)` zeichnen. Die Lupe berücksichtigt Ausrichtung und Schriftgröße nach der Anpassung an `max`. Wenn die Zeile in der Ausgangsvergrößerung knapp abgeschnitten ist, bevorzugt sie eine vollständige Ansicht mit mindestens 16 CSS-Pixeln Schriftgröße. Dies ist eine Gestaltungshilfe für die erste Ansicht. Der Maßstab lässt sich weiterhin frei wählen.
+
+`mathLines`, `arrayMath`, `integralLine` und weitere Bausteine melden ihre Bereiche selbst. Das [Beispiel mit sechzehn Produkten](../../src/m11i03/main.js) setzt einen eigenen Bereich. Mit `node tools/math/detail-tour.js` auf kleinen und großen Geräten das Öffnen, Schriftgrößen, Zoomen, Bewegungen, Drehen und Weitersehen prüfen.
+
+### Schrift auf unterschiedlichen Untergründen
+
+- Für kleine Bezeichnungen auf Holz, Wasser oder einem Körper kann `label` mit `halo` und `haloWidth` eine Kontur in der Hintergrundfarbe der Beschriftung zeichnen. `haloLabel` übernimmt dafür die Papierfarbe der gewählten Szene. Bleibt die Beschriftung über einer wichtigen Kante, ihren Ort ändern.
+- `tableWashes` stimmt Grundfläche, Zeile, Spalte und einzelne Zellen für alle sechs Farbwelten aufeinander ab. Die [Zeilenrechnung](view/gauss.js) markiert auch den Rand der aktiven Zeile. `rowPass` trennt beim Tausch erst die beiden Bahnen. Erst dann wechseln die Zeilen mit ihrem jeweiligen Trennstrich den Platz. Für Zahlen auf dunklem Grund `ink`, `mark` oder `other` verwenden. `glow` ist in Dämmerung und Nacht ein Lichtakzent.
+- Mit `npm run math:inspect -- --device phone --contrast m11i03` kann man den Zwischenstand gegenlesen. Für interaktive Aufgaben `node tools/math/look.js --deep --contrast m07b07` verwenden. Die [Messhilfe](../../README.md) läuft nur bei der Herstellung.
+
+### Dieselbe Beobachtung im nächsten Bild wiederfinden
+
+Den Gegenstand durch seine unveränderliche Nummer bestimmen. Bei einer Sortierung ändern sich nur Ort und Maßstab. Beim Aufbau einer Tabelle erst eine Beobachtung vom Ausgangsort bis in ihre Zelle verfolgen, danach die Anzahlen ablesen. Ein [Kalenderblatt](../../src/m10g02/main.js) behält Datum und beide Wettermerkmale. In [16 Saatbeeten](../../src/m11h01/main.js) bleibt auch nach dem Gruppieren erkennbar, welche von vier Stellen gekeimt haben.
+
+- Wenn die Reihenfolge innerhalb der Bahn erhalten bleibt, reicht `lanes`. Für eine sortierte Reihe nimmt `rankPaths` die Werte der ursprünglichen Plätze. Für ein beliebiges Raster mit Platzwechseln `gridRoute` benutzen.
+- In `from` und `to` stehen die Plätze in derselben Stückreihenfolge. Jeder Platz ist ein Paar ganzer Zahlen ab null in der Reihenfolge Spalte und Zeile. Lücken sind erlaubt. `gridRoute` prüft doppelte Plätze und wählt aus den beiden Achsenfolgen die mit weniger Tauschrunden.
+- Während des Tauschs dürfen Breite und Höhe **mit Rand und Markierung** jeweils höchstens die Hälfte des Rasterabstands betragen. Dann haben Nachbarn Raum zum Ausweichen. Außen zusätzlich Platz für die Ausweichbewegung lassen.
+- Den Plan einmal außerhalb von `paint` berechnen. Der Fortschritt läuft von 0 bis 1. `at(i,t)` kennt kein voriges Bild.
+
+```js
+import { gridRoute } from "../../shared/math/core/grid-route.js";
+
+const from = [[0,0],[1,0],[0,1],[1,1]];
+const to = [[1,1],[0,0],[1,0],[0,1]];
+const route = gridRoute(from, to);
+
+function position(i, m) {
+  const [col, row] = route.at(i, m.range(3, 10));
+  return [250 + 175 * col, 120 + 144 * row];
+}
+```
+
+Für große Zeichen am Anfang und Ende `gridTransit(from,to,{origin,pitch,size,times})` verwenden. Der [Kalender](scenes/sort-days.js) fährt zwischen 2 und 5 Sekunden ins Raster, sortiert bis Sekunde 14 und erreicht bis Sekunde 17 die Zielgröße. `origin` ist die erste Zellmitte, `pitch` enthält beide Abstände. `size` hat dieselbe Einheit wie die dritte Zahl in Start und Ziel. `arrange(m)(i,start,end)` liefert ein Tripel aus x, y und Größe. Den Übergang ins Raster und aus ihm separat prüfen.
+
+**Abstände prüfen**
+
+`boxClearance(start,end)` nimmt zwei Listen aus Rechtecken in derselben Reihenfolge. Ein Rechteck enthält Mittelpunkt x, Mittelpunkt y, Breite, Höhe. Für eine Einzelansicht genügt die erste Liste. Bei gemeinsamem Fortschritt aller Mittelpunkte und Maße werden auch Kollisionen *zwischen* Einzelbildern erkannt. Die vier gerichteten Abstände der Kanten sind linear im Fortschritt. Ihr Maximum kann sein Minimum an einem Ende oder einem Schnittpunkt haben. `gap < 0` bedeutet Überlappung, null Berührung und ein positiver Wert Trennung. `pair` nennt die betroffenen Stücke, `at` den Anteil des Wegs. Bei Kurven, Drehungen oder versetzten Starts einzelne Bereiche gesondert untersuchen. Für einen Rahmen um ein Blatt `followPiece` verwenden, beim Anklicken desselben Rahmens `pickBox`.
+
+Mit `npm run math:studio` die [Werkstatt](../../tools/math/atelier.js) bauen und in `components.html` nach `gridRoute` suchen. Im Beispiel ein Blatt oder Beet wählen, anhalten, umkehren und den kleinsten Abstand überprüfen. Ein eigenes Raster lässt sich durch paarweise Platzwechsel aufbauen. Der kopierbare Quelltext enthält die Anordnung für `gridRoute`. Die Tests prüfen unter anderem alle 720 Anordnungen von sechs Stücken auf drei mal zwei Plätzen.
+
+### Zeichen im richtigen Augenblick zeigen
+
+- `aperture(ctx,[x,y,w,h],draw)` begrenzt die Zeichnung auf ein Fenster ab der linken oberen Ecke. `draw` erhält die Funktion `fits(cx,cy,width,height,angle)`. Sie prüft das ganze Textrechteck um seinen Mittelpunkt, bei Bedarf gedreht im Bogenmaß. Fenster und Prüfung müssen dasselbe lokale Koordinatensystem benutzen. Im [Zinsbuch](../../src/m08a04/main.js) darf schon eine Ecke des Zettels erscheinen. Die Zahl kommt hinzu, sobald alle Ziffern Platz haben.
+- Bei einer Kürzung `strike(ctx,text,x,y,style,{progress,w,h})` benutzen. Erst die Streichlinie ziehen und darüber noch einmal den Term mit schmaler Kontur setzen. So bleibt [bei den Potenzen](../../src/m08e04/main.js) erkennbar, was gekürzt wurde.
+- Bei einem Wertepaar mit `pairGuides` die x-Stelle suchen und von dort zur y-Höhe gehen. Den Punkt erst am Ziel setzen. Im [Streudiagramm](../../src/m10i03/main.js) führt `reverse:true` wieder vom Punkt zur Beobachtung in der Tabelle.
+- `graphNames` platziert Buchstaben neben beweglichen Punkten. Mit `references` weitere Linienzüge in mathematischen Koordinaten angeben. `pointNames` verarbeitet Bildkoordinaten, Geradenstücke und gesperrte Rechtecke. Falls kein freier Platz bleibt, ist beim gewählten Vorschlag `clear` falsch. Dann Ausschnitt, Abstände oder Kandidaten ändern. Eine schlecht platzierte Beschriftung kann eine relevante Kante verdecken, auch wenn sie selbst lesbar ist.
+- Bei Achsen durch bewegliche Objekte lässt `complexPlane` mit `numbers:"outer"` die Teilstriche am Ursprungssystem und setzt die Zahlen an den Rand des Gitters. Das hilft bei [Koordinaten in einer neuen Basis](../../src/m13i03/main.js).
+- In `coordinates` bekannte Punkte als `landmarks: [{at:[0,0],name:"O",tone:"ink"}]` und feste Kanten als `paths: [[[0,0],[2,4]]]` in mathematischen Koordinaten angeben. `paths` hält diese Strecken für die Beschriftung frei. Die Strecken selbst zeichnet die Aufgabe. Schon vorhandene Schrift in `avoid` als Rechtecke in Bildkoordinaten reservieren. `coordinateNames` bevorzugt die angegebenen Abstände, wenn sie zu den Eingaben passen. Liegen Urbild und Bild auf demselben Punkt, bleiben am Ort beide Farben und beide Namen erkennbar. Das ist bei einer [negativen Streckung](../../src/m08h02/main.js) für die Diagnose wichtig. Auch absichtlich falsche Antworten, leere Felder und die Ecken des Gitters prüfen. Eine Hilfslinie zu einem weiter entfernten Namen zählt nicht als Konstruktionslinie.
+
+### Punkte in kleinen Schritten setzen
+
+In einem [Raster mit Viertellitern](../../src/m10f03/main.js) liegen auf dem Telefon zwischen zwei passenden Stellen oft nur wenige Bildpunkte. Bei `coordinates` zuerst den Namen wählen. Ein Tipp setzt diesen Punkt direkt. Die Lupe daneben öffnet das gleiche Raster mit einem Fadenkreuz. Dort kann man tippen und in der gewählten Schrittweite nachbessern. Die Pfeiltasten bewegen das Fadenkreuz, Umschalt und Pfeiltasten verschieben den Ausschnitt. Die Zahl im Entwurf ändert sich erst beim Einstellen. Eine zuvor geschriebene Zahl zwischen den Rasterstellen bleibt beim Öffnen unverändert.
+
+- `pointGrid(grid,step)` hält die Rasterindizes ganzzahlig, auch bei Zehnteln und Vierteln. Als Schrittweite sind positive Dezimalzahlen mit höchstens acht Nachkommastellen zulässig. Ganzzahlige Vielfache der Schrittweite im sichtbaren Fenster sind erreichbar. Die Lage zu den Rändern und der Maßstab stammen aus derselben `plane` wie die Zeichnung. Die freie Eingabe kann weiterhin jeden zulässigen Bruch enthalten.
+- Nur **Setzen** oder die Eingabetaste nach dem Einstellen überträgt den Entwurf. Ein Abbruch, Schieben des Bildes oder eine gleichwertige Eingabe wie `3/2` gegenüber `1,5` verändert den Lösungsnachweis nicht. Beim Zeichnen von Hilfsgeraden die übergebenen Positionen oder `model.values` lesen, damit sie auch im Entwurf stimmen.
+- `node tools/math/point-tour.js 390` prüft Berührung und Tastatur im echten Werk. Bei `1280` kommt die Maus zum Einsatz. `320 568` prüft zusätzlich enge Hoch- und Querformate. Auch beim Abbrechen und beim Ändern einer zuvor geprüften Eingabe den Nachweis kontrollieren.
+
+### Eine Zeichnung, eine Antwort, mehrere Ansichten
+
+Ein Schritt mit `paint` bekommt eine statische Zeichnung mit Lupe. Ein kurzer Lösungsfilm verwendet `widget: reveal({paint,paper,alt,explain,duration})`. Für eine getrennte Eingabe oder Beweiskette kann `illustrated(step,spec)` beides verbinden. In diesem Fall ergibt eine Angabe von `duration` eine Erklärung, ohne diese Angabe bleibt die Zeichnung statisch.
+
+- `solutionClip` entscheidet, welche Seite der Erklärung sichtbar ist. Standardmäßig schaltet eine Hilfe oder eine gelöste Aufgabe die Bewegung frei. Wenn der Film selbst die Lösung verrät, `requireAnswer:true` setzen. Dann bleibt sie auch nach einem Hinweis bis zum Abschluss gesperrt. `model.show` schützt den Inhalt einschließlich des ersten Bilds. `model.done` kennzeichnet einen abgeschlossenen Schritt.
+- `alt` und `explain` können eine Funktion des aktuellen Antwortstands sein. Im Beispiel [Der vierte Stapel](../../src/m07f08/main.js) steht die eingegebene Startzahl auch in der Bildbeschreibung. Das gesperrte Bild nennt keinen Rest. Vergrößern, Anhalten und Zurückspulen ändern die Antwort und ihre Bewertung nicht. Bei reduzierter Bewegung ist das freigeschaltete Schlussbild direkt zu sehen.
+- Die Szene `stepSums(n)` zerlegt aufeinanderfolgende Zahlen in einen gemeinsamen Holzstein und positive Einheiten. Das funktioniert auch bei negativem Startwert. `staircase(n).divide(k)` berechnet Summe, ganzzahligen Quotienten und nichtnegativen Rest. Beim Umlegen steht die Zeit in `at(t)` für die Anzahl der versetzten Kiesel. Höchstens einer ist unterwegs. Bei vier Fächern bleiben zwei Kiesel über dem Rahmen, bei fünf steht die ganze Mitte in allen fünf Fächern.
+- Bei einer kurzen Zeichnung unter einem Beweis die tatsächliche `height` angeben. Die Lupe und das Prüfwerkzeug verwenden das Seitenverhältnis der Zeichnung.
+
+```sh
+npm run math:drawings -- --layers --width 348 --frames 17 7F
+npm run math:drawings -- --layers --width 280 --calm 13I
+npm run math:drawings -- --png --step 1 --at 0.4,1.42,3.2 m07k05
+node tools/math/illustration-tour.js
+```
+
+Das [Prüfwerkzeug](../../tools/math/inspect-drawings.js) zeichnet die Schritte im Browser mit den tatsächlichen Schriftarten. Es legt die Proben in `.look/math/drawings` ab. `--frames 17` teilt die Dauer in 17 Abschnitte einschließlich Anfangs- und Endbild. `--at` wählt Sekunden, `--step` zählt ab eins. Mit `--png` jeweils ein Werk prüfen. Eine statische Zeichnung und ein gesperrter Zustand brauchen nur ein Bild. `--layers` prüft zusätzlich, ob eine spätere Farbschicht Buchstaben zudeckt.
+
+Die drei Ansichten zeigen Anfang, Hilfe und Abschluss. Für einen Abschluss setzt das Werkzeug nur hinterlegte Musterwerte ein. Abhängige Eingaben, bewegliche Instrumente, das tatsächliche Einblenden der Hilfe und die richtige oder falsche Antwort bleiben Aufgaben des jeweiligen Browserdurchlaufs. Auch eine unauffällige Messung erfordert eine Sichtprüfung der Bedeutung im Bild.
+
+Für ein Rechenfeld neben einer Erklärung `calculation(reveal({...}))` verwenden. `withAccessory` lässt einen eingebetteten Clip auch im Szenenbuch und in der Bildprüfung zugänglich. Ein Rechenfeld und eine Verteilungstabelle berechnen nur, was Lernende selbst eingeben.
 
 ### Beschriftungen und Lesedauer messen
 

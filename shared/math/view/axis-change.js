@@ -1,5 +1,6 @@
 import { group,dot,line,label,arrow,polygon } from "./draw.js";
-import { decimal } from "./plot.js";
+import { axisPartition } from "../models/axis-change.js";
+import { readout } from "./readout.js";
 
 // Both axes have the SAME screen distance per unit. Evaluate the function
 // in u once. The second graph reuses exactly the corresponding heights.
@@ -11,6 +12,7 @@ export function axisChangeView(change,f,{from=0,to=1,domain=[0,5],limit=1,partit
   const unit=56/limit;
   if(!(limit>0&&to>from&&domain[1]>domain[0]&&Number.isInteger(partitions)&&partitions>0&&partitions<100))
     throw RangeError("Maßstab und Unterteilung prüfen");
+  const ruler=axisPartition(change,from,to,partitions);
   const values=Array.from({length:401},(_,i)=>{
     const t=from+(to-from)*i/400;
     return [t,f(change.value(t))];
@@ -19,7 +21,7 @@ export function axisChangeView(change,f,{from=0,to=1,domain=[0,5],limit=1,partit
     if(k<0&&progress!==1)throw RangeError("Bei Spiegelung beide Achsen vollständig zeichnen");
     const u=t=>x(t+progress*((k-1)*t+b));
     const pen=v=>v<0?p.mark:p.other;
-    const pos=from+(to-from)*at,h=f(change.value(pos));
+    const point=ruler.at(at),pos=point.x.number(),h=f(point.u.number());
     function shape(project,base,onTop){
       const pts=values.map(([t,v])=>[project(t),base-unit*v]);
       for(let j=0;j<partitions;j++){
@@ -40,7 +42,7 @@ export function axisChangeView(change,f,{from=0,to=1,domain=[0,5],limit=1,partit
       for(const a of [from,to]){
         const v=onTop?a:a+progress*(change.value(a)-a),X=x(v);
         line(ctx,[[X,base-6],[X,base+8]],p.ink,2.3);
-        if(onTop||progress===1)label(ctx,decimal(v),X,base+82,{color:p.ink,size:22});
+        if(onTop||progress===1)label(ctx,readout(onTop?a:change.map(a),3),X,base+82,{color:p.ink,size:22,halo:p.paper});
       }
       arrow(ctx,[project(pos),base],[project(pos),base-unit*h],pen(h),4,10);
       dot(ctx,project(pos),base-unit*h,7.5,p.glow,p.ink,2.1);
@@ -49,10 +51,10 @@ export function axisChangeView(change,f,{from=0,to=1,domain=[0,5],limit=1,partit
     group(ctx,{opacity:.43},()=>line(ctx,[[x(pos),a-unit*h],[u(pos),c-unit*h]],p.ink,2,[6,6]));
     shape(x,a,true);shape(u,c,false);
     if(summary){
-      const span=(to-from)/partitions;
-      label(ctx,"Δx = "+decimal(span),535,37,{size:24,color:p.ink});
-      label(ctx,"x = "+decimal(pos,3),356,37,{size:24,color:p.ink});
-      if(progress===1)label(ctx,"u = "+decimal(change.value(pos),3)+"      Δu = "+decimal(k*span),395,182,{size:24,color:p.ink});
+      const style={size:24,color:p.ink,halo:p.paper},show=(value,name)=>readout(value,3,{name});
+      label(ctx,show(ruler.dx,"Δx"),535,37,style);
+      label(ctx,show(point.x,"x"),356,37,style);
+      if(progress===1)label(ctx,show(point.u,"u")+"      "+show(ruler.du,"Δu"),395,182,style);
     }
     if(caption)label(ctx,caption,380,377,{size:24,color:p.ink,max:691});
   };

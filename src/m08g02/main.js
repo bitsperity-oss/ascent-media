@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { track } from "../../shared/math/core/motion.js";
 import { diameter } from "../../shared/math/models/thales.js";
@@ -20,7 +21,7 @@ function lake({ctx,p,m}){
     const color=i?"#ceff9b":"#ffd47a";
     line(ctx,[C,t],color,4);
     glow(ctx,...t,44,color);
-    label(ctx,i?"B":"A",t[0]+(i?47:-47),t[1],{color,size:30});
+    haloLabel(ctx,p,i?"B":"A",t[0]+(i?47:-47),t[1],{color,size:30,halo:"#103439"});
   }
   skiff(ctx,C,{angle:-rad(a)-Math.PI/2,t});
   group(ctx,{opacity:m.range(4,8)},()=>rightMark(ctx,p,A,C,B,{ink:"#fffceb",size:32}));

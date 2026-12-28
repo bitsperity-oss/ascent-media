@@ -20,8 +20,9 @@ export function brook(){
     const ink=plain?"#cfefdc":"#d6eed0b6";
     arrow(ctx,[113,268],[707,268],ink,1.8,10);
     arrow(ctx,[410,504],[410,27],ink,1.8,10);
-    label(ctx,axes[0],683,243,{size:24,color:ink,weight:600});
-    label(ctx,axes[1],438,26,{size:24,color:ink,weight:600});
+    const caption={size:24,color:"#e5ffe0",weight:600,halo:"#102d34"};
+    label(ctx,axes[0],677,243,caption);
+    label(ctx,axes[1],438,26,caption);
     for(let j=-1;j<=1;j+=2){
       for(let k=1;k*dx<280;k++)line(ctx,[[410+j*k*dx,264],[410+j*k*dx,272]],ink,1.8);
       for(let k=1;k*dx<230;k++)line(ctx,[[406,268+j*k*dx],[414,268+j*k*dx]],ink,1.8);

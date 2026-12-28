@@ -31,8 +31,8 @@ export function trough(ctx,p,{x=169,y=318,scale=13,length=30,depth=20,height=17,
     const Y=y-scale*mark;
     line(ctx,[[x-8,Y],[x+length*scale,Y]],"#fff8d8",7);
     line(ctx,[[x-8,Y],[x+length*scale,Y]],p.mark,3);
-    dot(ctx,x-8,Y,12,p.mark,p.paper,2.5);
-    if(inscription)label(ctx,inscription,x+length*scale*.72,Y-28,{size:27,color:p.ink});
+    dot(ctx,x+9,Y,10,p.mark,p.paper,2.5);
+    if(inscription)label(ctx,inscription,x+length*scale*.72,Y-28,{size:27,color:p.ink,halo:p.paper});
   }
   if(dimensions){
     dimension(ctx,p,bottom[0],bottom[1],length+" "+unit);

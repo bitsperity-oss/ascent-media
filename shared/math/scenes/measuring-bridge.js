@@ -1,4 +1,5 @@
 import { plankway } from "../material/plankway.js";
+import { readRegion } from "../view/reading.js";
 import { box,line,group,dot,label,polygon } from "../view/draw.js";
 import { decimal } from "../view/plot.js";
 import { mix } from "../core/numbers.js";
@@ -57,6 +58,7 @@ export function measuringBridge(initial,seed){
       }
     }
     plate(ctx,410,131,200,"m = "+(known?bridgeValue(test.x):"?"),{color:amber});
+    readRegion(ctx,298,94,224,384);
     if(controls){
       for(const {id,x,y,name} of bridgeChoices){
         const lit=selected===id;

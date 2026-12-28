@@ -30,8 +30,8 @@ function cut({ctx,p,m}){
 }
 function area({ctx,p,m}){
   const u=m.at(track([0,.5],[8,.5],[17,.75],[25,.25],[31,.5],[46,.5]));
-  const s=sectionView(ctx,p,shape,u,{ratio:1,labels:1});
   const t=m.range(0,7),y=121;
+  const s=sectionView(ctx,p,shape,u,{ratio:1,labels:1,radiusLabel:m.range(3,4)});
   group(ctx,{opacity:t},()=>{
     dot(ctx,554,y,105,p.grid,p.ink,2.4);
     line(ctx,[[554,y],[659,y]],p.ink,2.7,[5,6]);
@@ -42,11 +42,12 @@ function area({ctx,p,m}){
 }
 function content({ctx,p,m}){
   const u=m.at(track([0,.5],[10,.79],[18,.5],[28,.5],[34,.67],[42,.5]));
-  const s=sectionView(ctx,p,shape,u,{ratio:1,labels:1});
+  const s=sectionView(ctx,p,shape,u,{ratio:1,labels:1,radiusLabel:0});
   for(let i=1;i<=12;i++){
     const t=m.stagger(i-1,.46,0,.8),c=shape.cut(u*i/12);
     group(ctx,{opacity:.43*t*(1-m.range(9,17))},()=>disc(ctx,p,shape.x,c.Y,shape.k*c.r,{spoke:false,aspect:.16}));
   }
+  label(ctx,"r",(s.right[0]+shape.x)/2,s.Y-34,{size:26,color:p.other});
   show(ctx,p,["V","=",frac(1,3),"·","A","·","h"],72,m.range(.1,6));
   show(ctx,p,["V","=",frac(1,3),"π",pow("r",2),tint("h",p.mark)],180,m.range(7,13));
   show(ctx,p,["V","=",frac("π",3),pow(parens(frac("R","H")),2),tint(pow("h",3),p.mark)],292,m.range(14,20));

@@ -68,7 +68,7 @@ export function ropeField({span=10,length=10.2,seed=263}={}){
         label(ctx,"5 m",380+153*i,239,{color:p.ink,size:30});
         label(ctx,"5,1 m",380+154*i,119,{color:p.mark,size:30});
       }
-      label(ctx,"h",405,168,{color:p.ink,size:24});
+      label(ctx,"h",405,168,{color:p.ink,size:24,halo:p.paper});
     }
     ctx.drawImage(foreground,-80*turn,0,840,400);
     return {A,B,C,H,pose};

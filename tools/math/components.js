@@ -1,4 +1,5 @@
 import { el,button } from "../../shared/math/stage/dom.js";
+import { sortPreview } from "./sort-preview.js";
 import { mapPreview } from "./map-preview.js";
 import { paper } from "../../shared/math/material/fibre.js";
 import { groups,short,grade,componentSearch } from "./component-search.js";
@@ -7,6 +8,8 @@ paper();
 const get=id=>document.getElementById(id);
 const graph=JSON.parse(get("data").textContent);
 const {find,byName}=componentSearch(graph);
+const scenes=new Set(graph.scenes);
+get("scenes").hidden=!scenes.size;
 const query=get("query"),group=get("group"),year=get("year"),direct=get("direct"),list=get("list"),detail=get("detail");
 const link=(text,href)=>el("a",{href,target:"_blank",rel:"noopener"},text);
 const source=(path,text)=>link(text+" ↗","../../"+path);
@@ -42,7 +45,8 @@ function example({work,route}) {
   },null,"plain");
   return el("article",{"data-work":work.id},cover,eyebrow(work.topic+" · "+work.format),
     el("h3",{},work.title),route.length===2?el("p",{},"Direkt verwendet"):pathList(route.slice(1)," → "),
-    el("div",{class:"cross"},source(route[0],work.id),related));
+    el("div",{class:"cross"},source(route[0],work.id),
+      scenes.has(work.id)?link("Zum Szenenbuch ↗","scenes.html#"+work.id):"",related));
 }
 
 function show({item,usage}){
@@ -55,6 +59,10 @@ function show({item,usage}){
   for(const [i,{title,note}] of examples.entries()){
     if(!i)box.append(el("div",{class:"note"},el("strong",{},title),el("p",{},note)));
     else box.append(el("details",{class:"note"},el("summary",{},title),el("p",{},note)));
+  }
+  if(examples.some(e=>e.demo==="sort")){
+    box.append(sortPreview(),row(source("tools/math/sort-preview.js","Vorschau"),
+      source("tools/math/route-board.js","Kieselbrett")));
   }
   const map=examples.some(e=>e.demo==="map");
   if(map){

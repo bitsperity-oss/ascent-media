@@ -12,7 +12,7 @@ export function elevation(cup,{x=193,y=344,height=288}={}){
   }
   return {x,y,k,w,height,cut,tip:cut(0),rim:cut(1)};
 }
-export function sectionView(ctx,p,v,u,{ratio=0,labels=0,marks=0,ink=p.other,fill=1}={}){
+export function sectionView(ctx,p,v,u,{ratio=0,labels=0,marks=0,ink=p.other,fill=1,radiusLabel=1}={}){
   const {tip,rim,x,w}=v,s=v.cut(u);
   polygon(ctx,[tip.left,tip.right,rim.right,rim.left],p.paper+"96");
   if(u>0)group(ctx,{opacity:fill},()=>{
@@ -32,7 +32,7 @@ export function sectionView(ctx,p,v,u,{ratio=0,labels=0,marks=0,ink=p.other,fill
     label(ctx,"R",x+w*.5,rim.Y-22,{size:27,color:p.ink});
     label(ctx,"H",x-w-18,(rim.Y+tip.Y)/2,{size:27,color:p.ink});
     if(u>.22&&u<.8){
-      label(ctx,"r",(s.right[0]+x)/2,s.Y-22,{size:26,color:ink});
+      group(ctx,{opacity:radiusLabel},()=>label(ctx,"r",(s.right[0]+x)/2,s.Y-22,{size:26,color:ink}));
       const at=s.left[0]-13;
       line(ctx,[[at+6,tip.Y],[at,tip.Y],[at,s.Y],[at+6,s.Y]],ink,2.1);
       label(ctx,"h",at-15,(s.Y+tip.Y)/2,{size:26,color:p.ink});

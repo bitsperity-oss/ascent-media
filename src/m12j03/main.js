@@ -48,7 +48,7 @@ exercise({decoration:false,lead:"Wir simulieren für p = 0,5 unabhängige Aussaa
         for(const [i,d] of runs.entries()){
           const x=193+i*374;
           pots[i](ctx,x,172,146,Array(d.n).fill(0));
-          label(ctx,"n = "+d.n,x,362,{color:"#29170e",size:37,weight:620});
+          label(ctx,"n = "+d.n,x,362,{color:"#29170e",size:37,weight:620,halo:"#f2c892",haloWidth:6});
         }
       },
       fields:[number("a","σ bei 25 Samen","0,10",{wrong:"Setze n = 25 in √(0,5 · 0,5/n) ein. Die 500 Wiederholungen stehen hier nicht im Nenner."}),

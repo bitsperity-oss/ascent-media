@@ -1,7 +1,7 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { progression,geometric } from "../../shared/math/models/series.js";
 import { pebble } from "../../shared/math/material/stone.js";
-import { label,box,line,group } from "../../shared/math/view/draw.js";
+import { label,box,line,group,dot } from "../../shared/math/view/draw.js";
 import { notation,pow,sub,tint } from "../../shared/math/view/notation.js";
 import { chain } from "../../shared/math/view/sequence.js";
 import { toss } from "../../shared/math/core/motion.js";
@@ -19,14 +19,27 @@ function pebbles({ctx,p,m}){
     box(ctx,x-164,78,328,215,"#fff8dd9e",19);
     label(ctx,j?"Verdoppeln":"Zwei dazu",x,50,{color:"#fff9df",size:32,face:"Fraunces"});
     const count=row[n],old=row[n-1]??0;
-    for(let i=0;i<count;i++){
-      const target=[x-137+i%8*39,115+Math.floor(i/8)*47];
-      const k=i<old?1:m.stagger(i-old,.13,visits[n],1.3);
-      if(!k)continue;
-      const [a,b]=toss([target[0]-40,-40],target,45,k);
-      pebble(ctx,i,a,b,21,Math.sin(k*Math.PI));
+    const seat=i=>[x-137+i%8*39,115+Math.floor(i/8)*47];
+    // In the right tray every existing stone gets exactly one partner.
+    // The pair is marked even when movement is reduced.
+    const add=i=>m.stagger(i-old,.22,visits[n],.62);
+    for(let i=old;i<count;i++){
+      const age=m.t-visits[n]-(i-old)*.22;
+      const glow=m.reduced?Number(age>=0&&age<.62):Math.sin(add(i)*Math.PI);
+      if(glow<=1e-8)continue;
+      group(ctx,{opacity:glow},()=>{
+        for(const slot of j&&old?[i-old,i]:[i])dot(ctx,...seat(slot),19,"#fff2a1","#51370c",2.5);
+      });
     }
-    group(ctx,{opacity:m.range(visits[n]+1.4+(count-old)*.13,visits[n]+2.4+(count-old)*.13)},()=>{
+    for(let i=0;i<count;i++){
+      const k=i<old?1:add(i);
+      if(!k)continue;
+      const target=seat(i);
+      const [a,b]=toss([target[0],target[1]-7],target,3,k);
+      group(ctx,{opacity:k},()=>pebble(ctx,i,a,b,18,Math.sin(k*Math.PI)));
+    }
+    const settled=visits[n]+.62+(count-old-1)*.22;
+    group(ctx,{opacity:m.range(settled,settled+.8)},()=>{
       box(ctx,x-51,314,102,61,p.paper,15);
       label(ctx,String(count),x,346,{color:p.ink,size:40,face:"Fraunces"});
     });

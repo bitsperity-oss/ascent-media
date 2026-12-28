@@ -1,12 +1,13 @@
 // Playwright installs this function in the test document. Only connected
 // canvases take part. Text baked into a texture still needs visual review.
-export function installInk({film=false,meter}={}){
-  const canvases=new WeakMap(),main=film?document.querySelector(".film-panel canvas"):null;
+export function installInk({film=false,meter,drawing}={}){
+  const canvases=new WeakMap(),main=film?document.querySelector(".film-panel canvas"):drawing;
+  if(film&&!main)throw Error("Kein Filmbild gefunden");
   const proto=CanvasRenderingContext2D.prototype;
   const original=proto.fillText,clear=proto.clearRect;
   let override;
   function reset(canvas){canvases.delete(canvas);}
-  function watched(canvas){return film?canvas===main:canvas.isConnected;}
+  function watched(canvas){return main?canvas===main:canvas.isConnected;}
   function sample(canvas){
     return {ink:canvases.get(canvas)??[],w:canvas.width,h:canvas.height,
       ratio:canvas.getBoundingClientRect().width/canvas.width};
@@ -63,7 +64,7 @@ export function installInk({film=false,meter}={}){
   const name=Symbol.for("ascent.look");
   const recorder={sample,reset,
     async replay(draw,paint){
-      if(!film||override)throw Error("Nur ein stehendes Filmbild kann erneut gezeichnet werden");
+      if(!main||override)throw Error("Nur ein stehendes Bild kann erneut gezeichnet werden");
       override=draw;
       try{await paint();}finally{override=undefined;}
     },
@@ -80,7 +81,7 @@ export function installInk({film=false,meter}={}){
       if(globalThis[name]===recorder)delete globalThis[name];
     }
   };
-  if(!film)globalThis[name]=recorder;
+  if(!main)globalThis[name]=recorder;
   return recorder;
 }
 

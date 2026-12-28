@@ -16,14 +16,14 @@ const coords=[A,B,C,D,H],letters=["A","B","C","D","B′"];
 const offsets=[[0,21],[-19,-14],[17,20],[23,1],[-12,-22]];
 const targets=letters.map((name,i)=>({id:"abcdh"[i],name,offset:offsets[i]}));
 const pt=q=>g.point(...q);
-function lines(ctx,p){
+function lines(ctx,p,origin=true){
   line(ctx,[pt(O),pt(D)],p.ink,3.8);
   line(ctx,[pt(O),pt(C)],p.ink,3.8);
   line(ctx,[pt(A),pt(B)],p.other,4.7);
   line(ctx,[pt(C),pt(H)],p.other,4.7,[9,5]);
   line(ctx,[pt(C),pt(D)],p.mark,4.7);
   for(const [a,b] of [[A,B],[C,H]])parallelMark(ctx,pt(a),pt(b),p.other,{size:11,t:.32});
-  vertex(ctx,p,pt(O),"O",{offset:[-18,18]});
+  if(origin)vertex(ctx,p,pt(O),"O",{offset:[-18,18]});
 }
 function figure({ctx,p},u=0){
   coordinateWindow(ctx,p,g);
@@ -47,10 +47,8 @@ exercise({decoration:false,lead:"Jemand behauptet, aus OC/OA = CD/AB folge immer
  steps:[{tag:"Zeichnen",title:"Zwei Kandidaten auf demselben Strahl",
    question:"Setze A(5 | 0), B(2 | 1), C(10 | 0) und D(12 | 6). O liegt im Ursprung. Strecke dann B von O mit Faktor 2 zu B′. Tippe auf das Raster oder gib die Punkte ein.",
    widget:coordinates({grid:g,targets,alt:"Leeres Koordinatenraster mit Zentrum O(0 | 0). Ein Kästchen ist eine Einheit.",
-     underlay({ctx,p,model}){
-       if(model.done)lines(ctx,p);
-       else vertex(ctx,p,pt(O),"O",{offset:[-18,18]});
-     }}),
+     landmarks:[{at:O,name:"O",tone:"ink",r:5,offset:[-21,18]}],
+     underlay({ctx,p,model}){if(model.done)lines(ctx,p,false);}}),
    fields:targets.map(({id,name},i)=>point(id,name,coords[i],{wrong:i===4?"Verdopple beide Koordinaten von B. Der Bildpunkt muss auf dem Strahl von O durch B liegen.":undefined})),
    hint:"Der Faktor 2 führt A auf C. Welcher Punkt entsteht aus B bei derselben Abbildung?",
    solution:"B′ liegt bei (4 | 2). Durch die Streckung wird AB auf CB′ abgebildet. Also ist CB′ parallel zu AB und doppelt so lang. D liegt weiter auf diesem Strahl."},

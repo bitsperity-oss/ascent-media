@@ -29,7 +29,7 @@ function figure({ctx,p,m,model},finish=false){
     });
   }
   if(finish)sweep(ctx,p,M,r,1,{color:p.mark});
-  for(const [i,pt] of [A,B,C,M].entries())vertex(ctx,p,pt,"ABCM"[i],{offset:[[-25,12],[25,-12],[-25,-12],[0,30]][i]});
+  for(const [i,pt] of [A,B,C,M].entries())vertex(ctx,p,pt,"ABCM"[i],{offset:[[-25,12],[25,-12],[-25,-12],[0,30]][i],halo:p.paper});
 }
 const fold=reveal({paint:figure,paper:"tide",duration:4,
   alt:"Rechter Winkel bei C, M in der Mitte der Hypotenuse AB. C liegt links oben, A links unten und B rechts oben.",

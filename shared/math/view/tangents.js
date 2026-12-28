@@ -12,8 +12,8 @@ export function tangents(ctx,p,O,r,P,{axis=1,mid=1,helper=1,hits=[1,1],radii=hit
   dot(ctx,...O,r,p.soft+"60",p.ink,3.8);
   measure(ctx,p,O,P,"",{ink:p.ink,t:axis});
   group(ctx,{opacity:fade},()=>{
-    if(mid)group(ctx,{opacity:mid},()=>vertex(ctx,p,d.O,names[2],{offset:[16,26]}));
     sweep(ctx,p,d.O,d.r,helper,{color:p.other,tool});
+    if(mid)group(ctx,{opacity:mid},()=>vertex(ctx,p,d.O,names[2],{offset:[21,26],halo:p.paper}));
   });
   for(const [i,t] of pair.entries()){
     if(radii[i])measure(ctx,p,O,t,"",{ink:p.ink,t:radii[i]});

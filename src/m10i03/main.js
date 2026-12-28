@@ -2,7 +2,7 @@ import { sequence } from "../../shared/math/stage/sequence.js";
 import { paired } from "../../shared/math/models/paired.js";
 import { plane } from "../../shared/math/models/plane.js";
 import { chart } from "../../shared/math/view/chart.js";
-import { scatter } from "../../shared/math/view/scatter.js";
+import { pairGuides,scatter } from "../../shared/math/view/scatter.js";
 import { causes } from "../../shared/math/view/causal.js";
 import { box,line,label,group,dot } from "../../shared/math/view/draw.js";
 import { decimal } from "../../shared/math/view/plot.js";
@@ -22,21 +22,22 @@ function title({ctx,p,m}){
   label(ctx,"Blüten     |     Besuche",380,338,{size:35,color:p.ink});
 }
 function records({ctx,p,m,index}){
-  const pos=i=>[239,84+i*50];
+  const active=index===3?3:index===2?Math.min(5,1+Math.floor((m.t-19)/2)):0;
+  const phase=i=>i?m.range(19+(i-1)*2,20.8+(i-1)*2):m.range(9,14);
   chart(ctx,p,g,axes);
   label(ctx,"Tag",48,36,{color:p.ink,size:23});
   label(ctx,"x",119,36,{color:p.other,size:26});
   label(ctx,"y",191,36,{color:p.mark,size:26});
   for(const [i,[x,y]] of data.pairs.entries()){
-    const b=pos(i)[1];
-    if(!i||i===3&&index===3)box(ctx,17,b-21,243,42,p.soft,9);
+    const b=84+i*50;
+    if(i===active)box(ctx,17,b-21,243,42,p.soft,9);
     label(ctx,"ABCDEF"[i],48,b,{color:p.ink,size:23});
     label(ctx,x,119,b,{color:p.other,size:26});
     label(ctx,y,191,b,{color:p.mark,size:26});
+    if(phase(i)===1)dot(ctx,239,b,8,p.other,p.paper,1.8);
   }
-  const t=m.range(9,12);
-  line(ctx,[g.point(1,0),g.point(1,3*t),g.point(1-t,3*t)],p.mark,2.4,[4,6]);
-  scatter(ctx,p,g,data.pairs,{origin:pos,phase:i=>i?m.stagger(i-1,2.5,20,2):m.range(10,13),active:index===3?3:0});
+  pairGuides(ctx,p,g,data.pairs[active],{reverse:index===3,progress:index===3?m.range(30,33):phase(active)});
+  scatter(ctx,p,g,data.pairs,{active,opacity:i=>Number(phase(i)===1)});
 }
 function trend({ctx,p,index,m}){
   chart(ctx,p,g,axes);

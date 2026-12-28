@@ -1,3 +1,4 @@
+import { haloLabel } from "../view/halo.js";
 import { axial } from "../view/axial.js";
 import { meshLayer } from "../view/mesh-buffer.js";
 import { turned } from "../view/turned.js";
@@ -5,7 +6,7 @@ import { landscape } from "../material/valley.js";
 import { dotProduct } from "../models/plane.js";
 import { powerHorn } from "../models/power-tail.js";
 import { gradient,layer } from "../view/surface.js";
-import { box,line,polygon,dot,group,label,arrow } from "../view/draw.js";
+import { box,line,polygon,dot,group,arrow } from "../view/draw.js";
 
 const pi=Math.PI;
 function brass(light,mark){
@@ -50,7 +51,7 @@ export function hornStage(){
       line(ctx,[start,end],"#0a1f2eb5",5.2,[8,7]);
       line(ctx,[start,end],"#fffdde",2.2,[8,7]);
       arrow(ctx,[703,origin[1]],end,p.ink,3.2,12);
-      label(ctx,"x",726,origin[1]-24,{color:p.ink,size:25});
+      haloLabel(ctx,p,"x",726,origin[1]-34,{size:25,halo:"#0a2432",width:6});
     }
     if(x!==undefined){
       const s=horn.section(z),pt=c.at(z),q=c.at(z,s.r);

@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { blade } from "../../shared/math/material/leaf.js";
 import { layer,gradient } from "../../shared/math/view/surface.js";
@@ -52,7 +53,7 @@ function scene({ctx,m,index}){
   const text=index===1||index===4?"Fläche  +25 %":n+" cm²";
   box(ctx,38,33,268,65,"#102f28d9",30);
   label(ctx,text,172,66,{size:35,color:"#fff9df",face:"Fraunces"});
-  if(index>=2&&index!==4)label(ctx,index<5?"+20 cm²":"+25 cm²",550,336,{size:33,color:"#fff9dc"});
+  if(index>=2&&index!==4)haloLabel(ctx,{ink:"#fff9dc",paper:"#143e33"},index<5?"+20 cm²":"+25 cm²",550,336,{size:33,width:6,weight:500});
 }
 sequence([{paint:scene,paper:"night",lines:[
   [0,"Gestern hatte das Blatt in unserem Modell eine Fläche von 80 Quadratzentimetern. Das ist der erste Umriss."],

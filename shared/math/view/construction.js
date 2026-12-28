@@ -33,11 +33,11 @@ export function straight(ctx,a,b,color,{length=960,t=1,width=2,dash=[8,6],center
   const v=times(unit(minus(b,a)),length*t);
   line(ctx,[minus(center,v),plus(center,v)],color,width,dash);
 }
-export function vertex(ctx,p,o,text,{offset=[0,-25],ink=p.ink,size=25,r=5}={}){
+export function vertex(ctx,p,o,text,{offset=[0,-25],ink=p.ink,size=25,r=5,halo}={}){
   dot(ctx,...o,r,ink,p.paper,1.8);
-  if(text)label(ctx,text,...plus(o,offset),{size,color:ink,weight:600});
+  if(text)label(ctx,text,...plus(o,offset),{size,color:ink,weight:600,halo});
 }
-export function measure(ctx,p,a,b,text,{ink=p.mark,t=1,n=0,offset=25,size=25}={}){
+export function measure(ctx,p,a,b,text,{ink=p.mark,t=1,n=0,offset=25,size=25,halo}={}){
   if(t<=0)return;
   const end=interpolate(a,b,t);
   line(ctx,[a,end],ink,3.5);
@@ -45,7 +45,7 @@ export function measure(ctx,p,a,b,text,{ink=p.mark,t=1,n=0,offset=25,size=25}={}
     if(n)segmentMarks(ctx,a,b,ink,n,8);
     if(text){
       const normal=times(unit(perp(minus(b,a))),offset);
-      label(ctx,text,...plus(interpolate(a,b,.5),normal),{color:ink,size});
+      label(ctx,text,...plus(interpolate(a,b,.5),normal),{color:ink,size,halo});
     }
   }
 }

@@ -59,7 +59,12 @@ function traceBoth({ctx,p,m}){
   waveWindow(ctx,p,g,{size:22});
   wavePlot(ctx,p,g,sin,{to:a});
   const q=g.point(a,sin.value(a));
-  line(ctx,[P,q],p.mark,2.2,[5,6]);
+  // Keep the numeric scale clear between the circle and the graph.
+  const link=(from,to,ink,width,dash)=>{
+    line(ctx,[from,[g.x(0)-54,from[1]]],ink,width,dash);
+    line(ctx,[[g.x(0),to[1]],to],ink,width,dash);
+  };
+  link(P,q,p.mark,2.2,[5,6]);
   dot(ctx,...q,7,p.mark,p.paper,2.1);
   label(ctx,"sin x",404,25,{size:24,color:p.mark});
   group(ctx,{opacity:k},()=>{
@@ -70,7 +75,7 @@ function traceBoth({ctx,p,m}){
     if(m.t<70)return;
     const end=g.point(a,cos.value(a));
     wavePlot(ctx,p,g,cos,{to:m.t>=78?a:0,ink:p.other,dash:[11,6]});
-    line(ctx,[v,end],p.other,2.1,[7,6]);
+    link(v,end,p.other,2.1,[7,6]);
     dot(ctx,...end,7,p.other,p.paper,2);
   });
 }

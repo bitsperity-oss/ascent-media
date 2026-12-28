@@ -13,15 +13,17 @@ const triangle=reveal({paper:"tide",alt:"Dreieck ABC mit AC gleich BC und Winkel
   explain:"Die Markierungen an AC und BC begründen zwei gleiche Basiswinkel. Beide erhalten die Hälfte des nach Abzug der Spitze verbleibenden Winkels.",
   paint({ctx,p,m,model}){
     polygon(ctx,[A,B,C],p.soft,p.ink,3);
+    group(ctx,{opacity:m.range(0,1.4)},()=>{
+      for(const [a,b] of [[55,122],[162,323]])line(ctx,[[380,a],[380,b]],p.other,2,[7,6]);
+    });
     wedge(ctx,p,A,C,B,{r:60,text:"38°",size:26,ink:p.other,offset:28});
     for(const [j,P] of [A,B].entries()){
       segmentMarks(ctx,P,C,p.ink,2,15);
       label(ctx,j?"B":"A",P[0],354,{size:31,color:p.ink});
-      wedge(ctx,p,C,P,j?A:B,{r:49,text:model.done?"71°":"?",offset:13});
+      wedge(ctx,p,C,P,j?A:B,{r:46,text:model.done?"71°":"?",offset:29});
     }
     label(ctx,"C",380,26,{size:28,color:p.ink});
     group(ctx,{opacity:m.range(0,1.4)},()=>{
-      line(ctx,[[380,55],[380,323]],p.other,2,[7,6]);
       label(ctx,"α = β",138,175,{color:p.mark,size:40,face:"Fraunces"});
       label(ctx,"180° − 38°",589,152,{color:p.ink,size:30});
       label(ctx,"= 142°",589,203,{color:p.ink,size:30});

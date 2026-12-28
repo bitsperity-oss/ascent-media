@@ -17,7 +17,8 @@ function plot(offset){
     paint({ctx,p,model}){
       chart(ctx,p,grid,axes);
       line(ctx,[grid.point(0,offset),grid.point(5,5+offset)],p.other,4);
-      if(model.done||model.assisted)errors(ctx,p,grid,data.residuals(x=>x+offset));
+      // Keep each number on the same side of the rising line as its point.
+      if(model.done||model.assisted)errors(ctx,p,grid,data.residuals(x=>x+offset),{side:r=>r>0?-1:1});
       scatter(ctx,p,grid,data.pairs,{r:8});
     }};
 }
@@ -26,7 +27,7 @@ exercise({decoration:false,
   steps:[
     {title:"Eine Gerade genügt doch?",tag:"Zeichnen",
       question:"Ein Kollege behauptet, die Gerade y = x treffe alle Werte. Die x-Werte sind schon gesetzt. Ziehe die vier Punkte auf die gemessenen Höhen. Wie viele Tage bestätigen exakte Übereinstimmung?",
-      ...graph({grid,axes,names,points:names.map((k,i)=>[i+1,k]),connect:false,
+      ...graph({grid,axes,names,points:names.map((k,i)=>[i+1,k]),connect:false,references:[[[0,0],[5,5]]],
         controls:names.map(k=>({key:k,label:"Höhe "+k,min:0,max:6,start:0})),
         alt:"Vier verschiebbare Punkte an den Stellen 1 bis 4. Die Gerade y = x zeigt gleiche Anzeigen.",
         underlay:({ctx,p})=>line(ctx,[grid.point(0,0),grid.point(5,5)],p.other,3.8),

@@ -1,7 +1,7 @@
 import { wood } from "./wood.js";
 import { layer } from "../view/surface.js";
-import { group,dot,line,label,box,trace } from "../view/draw.js";
-import { clamp } from "../core/numbers.js";
+import { group,dot,line,box } from "../view/draw.js";
+import { strike } from "../view/strike.js";
 // Standalone hardwood labels. Width is typographic and carries no
 // mathematical length. Cut marks are tied to the whole selected factor.
 const strips=new Map();
@@ -25,11 +25,7 @@ export function slat(ctx,x,y,text,{w=204,h=78,size=38,ink="#432817",tint="#fff2b
         dot(ctx,d*(w/2-14)-1,-1,1.3,"#fbdaa5");
       }
     });
-    label(ctx,text,0,0,{size,color:ink,max:w-(pin?48:18),face:"Fraunces"});
-    if(cut>0){
-      const path=trace([[-w*.46,h*.36],[w*.46,-h*.36]],clamp(cut));
-      line(ctx,path,"#fff9d6",7);
-      line(ctx,path,"#962f1d",4.1);
-    }
+    strike(ctx,text,0,0,{size,color:ink,max:w-(pin?48:18),face:"Fraunces"},
+      {progress:cut,w:w*.92,h:h*.72});
   });
 }

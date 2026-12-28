@@ -42,7 +42,7 @@ export function ceramic(ctx,points,{mode="pearl",shadow=6,edge="#724627",seam=2}
   });
   polygon(ctx,points,null,edge,seam);
 }
-export function moss(seed=94){
+export function moss(seed=94,{inset=0}={}){
   const leaf=blade(seed);
   const rug=layer(760,400,g=>{
     const r=random(seed);
@@ -51,7 +51,7 @@ export function moss(seed=94){
     for(let i=0;i<500;i++)dot(g,r()*760,r()*400,1+r()*11,"#b2c67b13");
     for(const [x,y,a,l] of [[-25,178,-.69,162],[653,431,-.69,197],[778,179,-2.16,185],[-8,318,.31,124]])
       frond(g,x,y,l,a,seed+l);
-    for(const [x,y,a,k] of [[-51,-4,.56,.52],[-30,78,1.21,.36],[785,434,-2.56,.54],[720,407,-2.91,.36]])
+    for(const [x,y,a,k] of [[-51,-4,.56,.52],[-30,78,1.21,.36],[785+inset,434,-2.56,.54],[720+inset,407,-2.91,.36]])
       leaf(g,{x,y,angle:a,area:k*k});
     grain(g,18,seed);
   },1.7);

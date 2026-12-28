@@ -2,3 +2,8 @@
 .coord-index{padding:8px;display:flex;gap:7px;flex-wrap:wrap;background:var(--milk)}
 .coord-index button{flex:1;padding:8px 12px}
 .coord-index button[aria-pressed=true]{color:var(--milk);background:var(--pine)}
+.coord-index .pin-open{padding:0;flex:0 0 44px;background:transparent}
+@media(max-width:405px){
+ .coord-index{gap:4px;padding:7px}
+ .coord-index button:not(.pin-open){padding-inline:6px;min-width:36px}
+}

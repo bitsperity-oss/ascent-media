@@ -17,7 +17,7 @@ const choose=label=>collection({items,label,name,position,height:521,paper:"line
     for(const i of items){
       const {x,y}=position(i),on=model.selected.includes(i);
       box(ctx,x-69,y-59,138,118,on?"#dceade":"#fffaf1",13,on?p.ink:p.grid);
-      specimen(ctx,x+5,y-7,50,{red:red(i),teeth:teeth(i),angle:-.59+.14*Math.sin(i*81)});
+      specimen(ctx,x+9,y-9,50,{red:red(i),teeth:teeth(i),angle:-.55+.10*Math.sin(i*81)});
       labelNumber(ctx,p,i,x,y);
       if(on){
         dot(ctx,x+45,y+36,17,p.ink);
@@ -28,7 +28,7 @@ const choose=label=>collection({items,label,name,position,height:521,paper:"line
 const tick=(ctx,x,y)=>label(ctx,"✓",x,y,{size:23,color:"#fffbea"});
 function labelNumber(ctx,p,i,x,y){
   label(ctx,i,x-48,y-37,{size:22,color:p.ink});
-  label(ctx,red(i)?"R":"G",x-40,y+37,{size:22,color:red(i)?"#96351c":"#245940"});
+  label(ctx,red(i)?"R":"G",x-51,y+42,{size:22,weight:600,color:red(i)?"#96351c":"#245940"});
 }
 function validate(match){
   return ({picked=[]})=>{

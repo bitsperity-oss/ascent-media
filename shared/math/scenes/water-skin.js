@@ -72,7 +72,7 @@ export function waterSkin(seed=115){
         const y=(Q[1]+foot[1])/2;
         line(ctx,[[Q[0]-7,y],[Q[0]+7,y]],"#ffe1aa",3.2);
         dot(ctx,...Q,5.2,"#ffca73","#61391d",1.6);
-        if(t>48)label(ctx,i?"−h":"+h",Q[0]-33,y,{size:23,color:p.ink});
+        if(t>48)label(ctx,i?"−h":"+h",Q[0]-33,y,{size:23,color:p.ink,halo:"#193f40"});
       }
     });
   };

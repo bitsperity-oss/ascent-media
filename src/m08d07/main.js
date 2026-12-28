@@ -5,7 +5,7 @@ import { solvePair } from "../../shared/math/models/system.js";
 import { packet } from "../../shared/math/material/packet.js";
 import { label,box } from "../../shared/math/view/draw.js";
 import { bench } from "../../shared/math/material/bench.js";
-const table=bench("dawn",219);
+const table=bench("dawn",219,{foreground:false});
 const sol=solvePair([1,1,5],[3,7,23]);
 const options={1:"Beutel 1",2:"Beutel 2",3:"Beutel 3",4:"Beutel 4",5:"Beutel 5"};
 const dark={ink:"#794020",tint:"#edb37e"};

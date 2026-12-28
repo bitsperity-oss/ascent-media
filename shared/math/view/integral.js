@@ -1,5 +1,6 @@
 import { group,dot,line } from "./draw.js";
 import { typeset } from "./notation.js";
+import { readRegion } from "./reading.js";
 
 export const integral=(a,b,body,variable="x",ink)=>({op:"integral",a,b,body,variable,ink});
 export const evaluateAt=(a,b,body,ink)=>({op:"brackets",a,b,body,ink});
@@ -54,5 +55,6 @@ export function integralLine(ctx,p,parts,x=380,y=200,{size=47,width=687,height=3
     let u=-w/2;
     for(const box of boxes){box.draw(u,(up-down)/2);u+=box.w+gap;}
   });
+  readRegion(ctx,x-k*w/2,y-k*(up+down)/2,k*w,k*(up+down));
   return {width:k*w,height:k*(up+down)};
 }

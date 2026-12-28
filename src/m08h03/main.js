@@ -1,6 +1,6 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { group,line,label } from "../../shared/math/view/draw.js";
-import { canvasTriangle,compareTriangle } from "../../shared/math/view/similarity.js";
+import { canvasTriangle,compareTriangle,triangleMeasures } from "../../shared/math/view/similarity.js";
 import { paperFold } from "../../shared/math/view/fold.js";
 import { sail,ocean } from "../../shared/math/material/sail.js";
 import { wedge,rightMark } from "../../shared/math/view/angles.js";
@@ -24,11 +24,13 @@ function sides({ctx,p,m}){
   const show=[m.range(6,9),m.range(22,25),m.range(14,17)];
   const u=m.range(39,49);
   compareTriangle(ctx,p,small,{lengths:["4","5","3"],show,opacity:1-u*.58});
-  compareTriangle(ctx,p,big,{lengths:["8","10","6"],oceanBlue:true,show});
+  compareTriangle(ctx,p,big,{oceanBlue:true});
   if(u){
     const from=canvasTriangle(mix(76,397,u),277,36*(1+u));
     compareTriangle(ctx,p,from,{cloth:.5,angles:m.range(50,53)});
   }
+  // Measurements belong to the fixed sail, above both layers of cloth.
+  triangleMeasures(ctx,p,big,["8","10","6"],show);
   const text=m.t<6?"entsprechende Seiten":m.t<14?"8 : 4 = 2":m.t<22?"8 : 4 = 6 : 3 = 2":"8 : 4 = 6 : 3 = 10 : 5 = 2";
   label(ctx,text,380,359,{size:32,color:p.ink});
 }

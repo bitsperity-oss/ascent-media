@@ -48,8 +48,9 @@ function paint({ctx,model:{mode,strokes,draft,cursor}}){
     ctx.drawImage(ink,0,0,760,600);
     if(draft)stroke(ctx,draft,strokes.length,maps);
   });
-  label(ctx,"x",686,300,{color:"#fff9df",size:28});
-  label(ctx,"y",312,34,{color:"#fff9df",size:28});
+  const axis={color:"#fff9df",size:28,weight:600,halo:"#183849",haloWidth:6};
+  label(ctx,"x",686,300,axis);
+  label(ctx,"y",353,18,axis);
   dot(ctx,380,300,mode.has("half")?11:5,"#ffd993","#533518",1.3);
   if(cursor){
     const [x,y]=cursor;

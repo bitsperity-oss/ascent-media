@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { track,linear } from "../../shared/math/core/motion.js";
 import { group,dot,line,label } from "../../shared/math/view/draw.js";
@@ -19,7 +20,7 @@ function boat({ctx,m}){
   const hits=lineCircle(a,b,island,radius);
   for(const q of hits)dot(ctx,...q,9,"#fbd678","#553828",2.5);
   skiff(ctx,[m.reduced?208:m.at(pass),y],{scale:1.15,t:m.reduced?0:m.t});
-  label(ctx,["Passante","Tangente","Sekante"][hits.length],376,273,{color:"#fff9d6",size:33,face:"Fraunces"});
+  haloLabel(ctx,{ink:"#fff9d6",paper:"#113b40"},["Passante","Tangente","Sekante"][hits.length],376,273,{size:33,weight:500,face:"Fraunces",width:6});
 }
 const shift=track([0,175],[19,175],[29,84]);
 function mirror({ctx,p,m}){
@@ -38,19 +39,18 @@ function mirror({ctx,p,m}){
     });
   }
   vertex(ctx,p,M,"M",{offset:[-22,22]});
-  if(pair.length===2&&m.t>=8)vertex(ctx,p,F,"F",{offset:[23,-25],ink:p.other});
+  if(pair.length===2&&m.t>=8)vertex(ctx,p,F,"F",{offset:[0,-56],ink:p.other,halo:p.paper});
   else if(pair.length===1)label(ctx,"T = F",537,335,{size:30,color:p.other});
 }
 const O=[236,200],P=[548,200];
 function construction({ctx,p,m}){
-  const s=m.t;
   const guess=1-m.range(20,25);
   const hits=[Math.max(m.range(2,5)*guess,m.range(50,53)),m.range(50,53)];
   const radii=[Math.max(m.range(6,10)*guess,m.range(54,58)),m.range(54,58)];
   const paths=[Math.max(m.range(1,5)*guess,m.range(62,66)),m.range(70,74)];
   const angles=[Math.max(m.range(8,12)*guess,m.range(58,61)),m.range(58,61)];
   tangents(ctx,p,O,142,P,{axis:m.range(13,17),mid:m.range(26,30),helper:m.range(32,43),hits,radii,paths,angles,fade:1-.73*m.range(76,80)});
-  if(s>18&&s<30)label(ctx,"MP",456,168,{color:p.ink,size:26});
+  group(ctx,{opacity:m.range(17,18)*(1-m.range(24,26))},()=>label(ctx,"MP",440,228,{color:p.ink,size:26}));
 }
 const inward=track([0,548],[3,548],[6,378],[11,378],[14,287]);
 function cases({ctx,p,m}){

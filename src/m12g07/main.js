@@ -65,7 +65,7 @@ exercise({decoration:false,lead:"Drei Anker liegen bei A(0 | 0 | 2), B(3 | 0 | 3
         line(ctx,[[278,309],[300,309],[300,331]],p.ink,2.4);
         for(const z of [a,b,c])dot(ctx,...z,7,p.glow,p.ink,2.6);
         label(ctx,"3 m",380,365,{size:28,color:p.ink});label(ctx,"4 m",233,196,{size:28,color:p.ink});
-        if(model.show)group(ctx,{opacity:m.range(0,2)},()=>label(ctx,"6 m²",339,245,{size:28,color:p.mark}));
+        if(model.show)group(ctx,{opacity:m.range(0,2)},()=>label(ctx,"6 m²",339,245,{size:28,color:p.mark,halo:p.paper}));
       }}),{example:"sqrt(10)"}),
     fields:[number("shadow","Schattenfläche",6,{unit:"m²",wrong:"Halbiere das Produkt 3 · 4 aus den waagerechten Strecken."}),
       rounded("missing","Differenz","0,32",{unit:"m²",wrong:"Ziehe die Schattenfläche von 2√10 ab. Runde erst nach der Subtraktion."}),

@@ -36,7 +36,7 @@ export function inclination(g,E,S){
     arrow(ctx,c.project(move3(A,ray,-behind)),c.project(B),ink,5.3,17);
     dot(ctx,...at,6.1,p.ink,p.paper,1.8);
     label(ctx,"n",...move3(c.project(N),[-24,0]),{color:p.ink,size:25,weight:600});
-    label(ctx,"E",...move3(c.project(move3(A,u,plate)),[-6,25]),{color:p.other,size:25,weight:600});
+    label(ctx,"E",...move3(c.project(move3(A,u,plate)),[-6,25]),{color:p.other,size:25,weight:600,halo:p.paper});
     return {start:at,tip:c.project(B),marks:[c.project(anglePoint(radii[0],alpha)),c.project(anglePoint(radii[1],Math.PI/2-beta))]};
   }
   return {q,A,n,u,v,ray,anglePoint,view,paint};

@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { linear } from "../../shared/math/core/motion.js";
 import { plane } from "../../shared/math/models/plane.js";
@@ -32,7 +33,7 @@ function tile({ctx,p,m}){
     dot(ctx,...one.point(width,4),6.6,p.mark);
   }
   beaker(ctx,p,{x:645,y:313,w:112,capacity:4,unit:58,volume:4*width,markers:[0,2,4]});
-  if(m.t>14)label(ctx,"2 l",one.x(.25),one.y(2),{size:44,face:"Fraunces",color:p.other});
+  if(m.t>14)haloLabel(ctx,p,"2 l",one.x(.25),one.y(2),{size:44,face:"Fraunces",color:p.other});
 }
 function units({ctx,p,m}){
   mathLines(ctx,p,m,[[0,["30 s = ",frac("30","60")," min = 0,5 min"]],
@@ -66,7 +67,7 @@ function steps({ctx,p,m}){
   for(const z of cells){
     const y=wide.y(z.height);
     line(ctx,[[wide.x(z.a),y],[wide.x(z.b),y]],p.other,3.8);
-    label(ctx,z.amount+" l",wide.x(z.x),wide.y(z.height/2),{color:p.ink,size:26});
+    haloLabel(ctx,p,z.amount+" l",wide.x(z.x),wide.y(z.height/2),{color:p.ink,size:26});
   }
 }
 const rate=x=>1+x*x;
@@ -98,7 +99,7 @@ function counter({ctx,p,m}){
     const x=scale.x(a),y=scale.y(Math.abs(v));
     group(ctx,{opacity:a?k:1},()=>{
       sampleBars(ctx,p,scale,strips(()=>Math.abs(v),[a,b]).cells,{ink});
-      label(ctx,a?"Abfluss":"Zufluss",x+105,y+37,{color:ink,size:27});
+      haloLabel(ctx,p,a?"Abfluss":"Zufluss",x+105,y+37,{color:ink,size:27});
     });
   }
   const v=4-2*k;

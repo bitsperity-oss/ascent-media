@@ -23,7 +23,7 @@ export function compassLines(ctx,p,g,basis,{normal=1,tangent=1,angle=false,point
     if(angle&&basis.m){
       const base=at(1,-2*basis.angle/Math.PI);
       line(ctx,[center,at(reach,-2*basis.angle/Math.PI)],p.ink,1.9,[6,6]);
-      wedge(ctx,p,base,center,at(1,0),{text:"α",r:49,distance:84,ink:p.ink});
+      wedge(ctx,p,base,center,at(1,0),{text:"α",r:49,distance:84,ink:p.ink,halo:p.paper});
     }
     if(point)dot(ctx,...center,7,p.glow,p.ink,2.4);
   });

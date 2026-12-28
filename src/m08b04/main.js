@@ -8,7 +8,7 @@ const a=8,b=3,unit=28,x=226,y=122;
 const edge=tile("bb",a-b,0,b,b);
 const patterns={base:boards(224,140,{seed:817,planks:5}),strip:boards(140,84,{seed:818,planks:3}),bb:boards(84,84,{seed:819,planks:3})};
 function plank(ctx,p,t,ink,text,opacity=1){
-  piece(ctx,p,t,{unit,x,y,pattern:patterns[t.id],fill:ink,text,opacity,edge:"#613820",ink:"#422814",size:30});
+  piece(ctx,p,t,{unit,x,y,pattern:patterns[t.id],fill:ink,text,opacity,edge:"#613820",ink:"#34200d",size:30});
 }
 function loss({ctx,p,m}){
   const cut=m.range(10,19);

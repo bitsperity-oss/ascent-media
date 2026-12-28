@@ -24,8 +24,7 @@ function fork({ctx,m,p}){
     const x=190+380*i,k=m.range(0,3.8);
     label(ctx,t,x,49,{size:35,color:p.ink,face:"Fraunces"});
     group(ctx,{x:x-183,y:88,sx:366/760},()=>{
-      pots(ctx,i*k,i*k,{});
-      if(!i)ctx.drawImage(ice,0,0,760,400);
+      pots(ctx,i*k,i*k,{veil:i?null:ice});
     });
     label(ctx,"1/2",x,328,{size:33,color:p.ink});
   }

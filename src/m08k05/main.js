@@ -20,7 +20,7 @@ function tin(round){
       if(round){
         const a=c.project([0,2,5]),b=c.project([2,2,5]);
         line(ctx,[a,b],p.ink,3);dot(ctx,...a,5,p.ink);
-        label(ctx,"2",a[0]+22,a[1]-13,{size:23,color:p.ink});
+        label(ctx,"2",a[0]+36,a[1]+11,{size:23,color:p.ink,halo:p.paper});
       }else{
         const o=c.project([0,0,0]);
         dimension(ctx,p,c.project([0,4,0]),o,"4",{dx:-14,dy:19,tx:-16,ty:13});

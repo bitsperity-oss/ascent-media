@@ -1,5 +1,7 @@
 import { gradient } from "../view/surface.js";
+import { readRegion } from "../view/reading.js";
 import { group,dot,line,label,box } from "../view/draw.js";
+import { aperture } from "../view/aperture.js";
 import { mix } from "../core/numbers.js";
 
 // Stitched linen strips. Each mathematical expression keeps a fixed text
@@ -21,11 +23,17 @@ export function ribbon(ctx,x,y,text,{w=216,h=72,ink="#215557",tint="#fff2c9",siz
       }
     }
     label(ctx,text,0,0,{size,weight,max:w-(pinned?54:24),color:ink,face:"Fraunces"});
+    if(pinned&&text)readRegion(ctx,-w/2,-h/2,w,h);
   });
 }
 export function borrow(ctx,from,to,text,t,style={}){
   if(t<=0)return;
   const h=Math.sin(t*Math.PI);
-  ribbon(ctx,mix(from[0],to[0],t),mix(from[1],to[1],t)-18*h,text,
-    {...style,pinned:false,angle:.052*h,lift:12*h});
+  const x=mix(from[0],to[0],t),y=mix(from[1],to[1],t)-18*h,angle=.052*h;
+  const {w=216,size=37,edge}=style;
+  const draw=words=>ribbon(ctx,x,y,words,{...style,pinned:false,angle,lift:12*h});
+  if(edge===undefined)return draw(text);
+  aperture(ctx,[x-w,edge,2*w,to[1]-edge+(style.h??72)],fits=>{
+    draw(fits(x,y,w-24,size,angle)?text:"");
+  });
 }

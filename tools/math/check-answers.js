@@ -1,10 +1,8 @@
 // An author check. Load the real field and validator definitions without
 // mounting each player. Neither fixtures nor test hooks enter a work.
-import { build } from "esbuild";
+import { exercises,exerciseSource } from "./exercise-source.js";
 import { chromium } from "playwright";
-import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { load } from "../../vision/mathematik/plan.mjs";
 
 const {values,positionals}=parseArgs({allowPositionals:true,options:{
   extended:{type:"boolean"},help:{type:"boolean",short:"h"}
@@ -13,35 +11,8 @@ if(values.help){
   console.log("npm run math:answers -- [--extended] [7F 12 m13k06 V8 …]");
   process.exit();
 }
-const plan=load(),ids=new Set();
-const topics=[...plan.years.flatMap(t=>t.topics),...plan.bridges];
-for(const key of positionals.length?positionals:["*"]){
-  const found=topics.flatMap(t=>t.works.filter(w=>
-    !["F","E","S"].includes(w.format)&&Object.hasOwn(plan.status.completed,w.id)&&
-    (key==="*"||key===w.id||key===t.id||key===t.id.slice(0,-1))));
-  if(!found.length)throw Error("Keine fertige Aufgabe für "+key);
-  for(const w of found)ids.add(w.id);
-}
-
-// esbuild substitutes only the rendering boundary. Some mathematical
-// instruments prepare textures at construction, so use a real canvas.
-const contents=[
-  'import {evaluate,checkAnswer} from "./shared/math/tasks/answer.js";',
-  "globalThis.engine={evaluate,checkAnswer};globalThis.examples=new Map();",
-  ...Array.from(ids,id=>{
-    if(!/^m(\d\d[a-l]|v)\d\d$/.test(id))throw Error(id);
-    return 'globalThis.authorId="'+id+'"; require("./src/'+id+'/main.js");';
-  })
-].join("\n");
-const {outputFiles}=await build({
-  stdin:{contents,resolveDir:fileURLToPath(new URL("../../",import.meta.url))},
-  bundle:true,format:"iife",write:false,target:"es2022",loader:{".css":"empty"},
-  plugins:[{name:"cases",setup({onLoad}){
-    onLoad({filter:/[/\\]tasks[/\\]exercise\.js$/},()=>({
-      contents:"export function exercise({steps}){globalThis.examples.set(globalThis.authorId,steps);}",loader:"js"
-    }));
-  }}]
-});
+const ids=exercises(positionals);
+const source=await exerciseSource(ids);
 
 function inspect({ids,extended}){
   const {examples,engine:{evaluate,checkAnswer}}=globalThis;
@@ -126,8 +97,8 @@ try{
   const errors=[];
   page.on("pageerror",error=>errors.push(String(error)));
   await page.route("**/*",route=>route.abort());
-  await page.addScriptTag({content:outputFiles[0].text});
-  const {counts:c,problems}=await page.evaluate(inspect,{ids:Array.from(ids),extended:values.extended});
+  await page.addScriptTag({content:source});
+  const {counts:c,problems}=await page.evaluate(inspect,{ids,extended:values.extended});
   const count=(n,one,many)=>n+" "+(n===1?one:many);
   console.log([count(c.works,"Werk","Werke"),count(c.steps,"Schritt","Schritte"),
     count(c.fields,"Feld","Felder"),count(c.trials,"Prüfung","Prüfungen")].join(" · "));

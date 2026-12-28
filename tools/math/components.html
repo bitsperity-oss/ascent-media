@@ -49,6 +49,24 @@ p{max-width:76ch;font-size:16px}
 .map-demo input[type=range]{accent-color:var(--pine);padding:0;min-width:0;flex:auto}
 .map-demo input[type=number]{width:100px}
 .map-demo output{display:block;margin-block:10px;font-size:16px;min-height:44px;font-variant-numeric:tabular-nums}
+.sort-demo{margin:18px 0}
+.sort-demo summary{color:var(--pine);font-weight:550}
+.sort-demo .row{margin-top:12px;gap:8px;font-size:16px}
+.sort-demo canvas{display:block;width:100%;height:auto;border-radius:12px;cursor:crosshair;margin-block:14px 10px}
+.sort-demo select{max-width:100%;padding-inline:7px}
+.sort-demo input[type=range]{accent-color:var(--pine);padding:0;min-width:0;flex:1}
+.sort-demo button{font-size:16px}
+.sort-demo output:not([hidden]){display:block;margin-block:9px;font-size:16px}
+.sort-demo code{margin-top:4px}
+.sort-demo .sort-time{min-width:100px;font-variant-numeric:tabular-nums;text-align:right}
+.sort-name{font-weight:600;min-height:1.55em}
+.sort-config{padding:1px 14px 12px;border-radius:12px;margin-top:12px;background:#d6e0d556}
+.sort-config p{margin-top:8px;font-size:15px}
+@media(max-width:540px){
+  .sort-demo button{font-size:15px;padding-inline:12px}
+  .sort-demo label:not(:has([type=checkbox])){flex:1 1 152px;justify-content:space-between}
+  .sort-demo select{flex:auto}
+}
 .related{margin:12px 0 22px;padding-bottom:7px;border-bottom:1px solid var(--line)}
 .paths{gap:6px;line-height:1.75;color:var(--quiet)}
 .paths a{overflow-wrap:anywhere}
@@ -74,6 +92,7 @@ article h3{margin:5px 0 10px}
 <header>
   <a class="brand" href="gallery.html"><span class="summit"></span>Ascent · Atelier</a>
   <a href="gallery.html">Bewegungsstudien</a>
+  <a href="scenes.html" id="scenes" hidden>Szenenbuch</a>
 </header>
 <div class="intro">
   <div><h1>Bausteine</h1><p id="info" class="lead"></p></div>

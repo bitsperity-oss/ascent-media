@@ -18,6 +18,9 @@ const term=(id,label,answer,wrong)=>expression(id,label,answer,{symbols:["a","b"
 function start({ctx,p,m,model},map=B){
   const grid=map.frame();
   g.axes(ctx,p,{numbers:true,size:19});
+  if(model.show&&map!==B)group(ctx,{opacity:m.range(0,1.8)},()=>{
+    line(ctx,[g.at([-2.6,-2.6]),g.at([2.6,2.6])],p.mark,3,[7,6]);
+  });
   basisNet(ctx,p,g,grid,{n:1,names:map===B?["u","v"]:["u","w"]});
   arrayMath(ctx,p,[map===B?"B =":"C =",arrayOf(map.A)],584,109,{width:275,size:38});
   if(!model.show)return;
@@ -26,7 +29,6 @@ function start({ctx,p,m,model},map=B){
       line(ctx,[[.25,.25],[.5,0],[.25,-.25]].map(g.at),p.mark,3);
       notation(ctx,p,["u · v = 0"],584,233,{ink:p.other,size:30});
     }else{
-      line(ctx,[g.at([-2.6,-2.6]),g.at([2.6,2.6])],p.mark,3,[7,6]);
       notation(ctx,p,["w = −2u"],584,233,{ink:p.other,size:30});
     }
     notation(ctx,p,["det = "+String(map.det).replace("-","−")],584,315,{ink:p.mark,size:33});
@@ -35,7 +37,7 @@ function start({ctx,p,m,model},map=B){
 const q=[-1,2],weights=B.coordinates(q);
 function missing({ctx,p,model,m}){
   const sheet=columnSheet({unit:45,center:[380,201],rx:5.7,ry:3.58});
-  sheet.axes(ctx,p,{numbers:true,gridLines:true,size:18});
+  sheet.axes(ctx,p,{numbers:"outer",gridLines:true,size:18});
   const grid=B.frame();
   for(let a=-4;a<=4;a++)for(let b=-4;b<=4;b++){
     const v=grid.apply([a,b]);

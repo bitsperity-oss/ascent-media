@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szenenbuch · Ascent Mathematics</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../shared/math/stage/style.css">
+<link rel="stylesheet" href="../../shared/math/stage/detail.css">
+<link rel="stylesheet" href="./scenes.css">
+</head>
+<body>
+<header class="booktop">
+  <h1><span class="summit" aria-hidden="true"></span>Szenenbuch</h1>
+  <div id="inventory"></div>
+  <nav aria-label="Werkstatt"><a href="components.html">Bausteine</a><a href="gallery.html">Galerie</a></nav>
+</header>
+<main>
+  <details id="library">
+    <summary>Im Szenenbuch suchen</summary>
+    <div class="filter">
+      <label class="sr" for="find">Suchbegriff</label>
+      <input id="find" type="search" placeholder="Thema, Formel, Werk-ID …" autocomplete="off">
+      <select aria-label="Jahrgang" id="grade"><option value="">Alle Jahre</option></select>
+      <select aria-label="Darstellung" id="format">
+        <option value="">Alle Arten</option>
+        <option value="film">Film</option>
+        <option value="clip">Lösungsweg</option>
+        <option value="still">Zeichnung</option>
+      </select>
+      <select aria-label="Farbwelt" id="color"><option value="">Alle Farben</option></select>
+      <button id="clear" type="button">Leeren</button>
+    </div>
+    <div id="amount" role="status"></div>
+    <nav id="results" aria-label="Suchergebnisse"></nav>
+  </details>
+  <section id="stage" aria-label="Ansicht">
+    <div class="board">
+      <article id="active">
+        <div class="head"><div class="small" id="which"></div><h2 tabindex="-1" id="title"></h2><p id="subtitle"></p></div>
+        <div class="art"><canvas id="canvas" role="img"></canvas></div>
+        <div id="clock">
+          <div class="travel">
+            <button type="button" class="round" id="play"></button>
+            <input id="seek" type="range" min="0" max="1" value="0" step=".01" aria-label="Zeit im Bild">
+            <button type="button" id="stamp" title="Zeit genau einstellen" aria-controls="jump" aria-expanded="false"></button>
+          </div>
+          <div class="settings">
+            <label id="speed">Tempo <select aria-label="Tempo" id="rate">
+              <option value="0.25">¼</option><option value="0.5">½</option>
+              <option selected value="1">1 ×</option><option value="2">2 ×</option>
+            </select></label>
+            <label id="quiet"><input id="calm" type="checkbox"> Bewegung reduzieren</label>
+          </div>
+          <form id="jump" hidden>
+            <label for="time">Zeit in Sekunden oder Minuten und Sekunden</label>
+            <div class="bar">
+              <input id="time" type="text" inputmode="decimal" maxlength="30" autocomplete="off" aria-describedby="interval">
+              <button type="submit">Anzeigen</button>
+              <button id="earlier" type="button">−0,1 s</button>
+              <button id="later" type="button">+0,1 s</button>
+            </div>
+            <p id="interval"></p>
+            <p id="warning" role="alert"></p>
+          </form>
+        </div>
+        <div class="rail" id="phase" role="group" aria-label="Stand der Aufgabe"></div>
+        <div class="copy">
+          <strong id="math"></strong>
+          <p id="caption"></p>
+        </div>
+        <div class="bar" id="actions"></div>
+        <input id="url" aria-label="Adresse im Szenenbuch" readonly hidden>
+      </article>
+    </div>
+    <section class="page">
+      <div class="bar"><h3 id="cutHeading"></h3><span class="count" id="count"></span></div>
+      <div id="matches" class="bar" hidden></div>
+      <div class="cutlist" id="cuts" role="group" aria-label="Stellen im Werk"></div>
+      <p class="instruction" id="note"></p>
+    </section>
+    <section class="page">
+      <h3>Im Quelltext</h3>
+      <p id="subject"></p>
+      <div id="direct"></div>
+    </section>
+    <p class="sr" role="status" id="live"></p>
+  </section>
+</main>
+<script type="module" src="./scenes.js"></script>
+</body>
+</html>

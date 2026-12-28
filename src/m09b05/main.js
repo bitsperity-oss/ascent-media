@@ -21,11 +21,14 @@ function bank({ctx,p,m,index}){
 function sweep({ctx,p,m}){
   const a=m.at(track([0,8],[9,38],[13,38],[22,14],[30,target],[37,target]));
   const h=5*Math.tan(rad(a));
-  const triangle=ramp(117,326,5,h,91);
-  line(ctx,[[117,326],[572,144],[572,326]],p.other,3,[9,8]);
-  line(ctx,[[92,144],[682,144]],p.other,2,[7,7]);
-  dot(ctx,572,144,9,p.other);
-  slopeTriangle(ctx,p,triangle,{base:"5 m",height:decimal(h,2)+" m",angle:"",radius:40,heightOffset:19});
+  // Even the steepest ray has a visible endpoint. Both ramps share a scale.
+  const shape=rise=>ramp(117,326,5,rise,75);
+  const {A,B,C}=shape(2);
+  line(ctx,[A,B,C],p.other,3,[9,8]);
+  slopeTriangle(ctx,p,shape(h),{base:"5 m",height:decimal(h,2)+" m",angle:"",radius:40,heightOffset:19});
+  line(ctx,[[92,B[1]],B],p.other,2,[7,7]);
+  label(ctx,"2 m",55,B[1],{size:25,color:p.other});
+  dot(ctx,...B,7,p.other,p.paper,2);
   text(ctx,"α ≈ "+decimal(a,1)+"°",229,62,p.ink,36);
   text(ctx,"tan α ≈ "+decimal(h/5,3),227,108,p.mark);
 }

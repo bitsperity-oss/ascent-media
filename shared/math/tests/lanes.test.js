@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { lanes,rankPaths } from "../core/lanes.js";
+import { lanes,rankPaths,rowPass } from "../core/lanes.js";
 
 test("a sheared dice table preserves all identities, sizes and endpoints in either direction",()=>{
   const pairs=Array.from({length:36},(_,i)=>[Math.floor(i/6),i%6]);
@@ -17,6 +17,23 @@ test("a sheared dice table preserves all identities, sizes and endpoints in eith
   }
   const reverse=lanes(end,start,{first:"y",extent:[51,38]});
   assert.deepEqual(end.map((_,i)=>reverse(i,2)),start);
+});
+
+test("row exchanges keep the two full strips apart and stay inside their table",()=>{
+  for(const distance of [1,2,5,12]){
+    for(let i=0;i<=2000;i++){
+      const t=i/2000;
+      const {scale,shift,travel,vacate}=rowPass(t);
+      const back=rowPass(1-t);
+      assert.ok(Math.abs(travel+back.travel-1)<1e-12);
+      assert.ok(Math.abs(scale-back.scale)<1e-12&&Math.abs(shift-back.shift)<1e-12);
+      assert.ok(scale>0&&shift>=0&&shift+scale/2<=.5);
+      assert.ok(2*shift-scale>.039||Math.abs(1-2*travel)*distance-.88*scale>.11);
+      if(travel>0&&travel<1)assert.equal(vacate,1);
+      if(t===0||t===1)assert.deepEqual({scale,shift,travel,vacate},{scale:1,shift:0,travel:t,vacate:0});
+    }
+  }
+  assert.throws(()=>rowPass(NaN),RangeError);
 });
 
 test("reject crossing lanes before a scene can start",()=>{

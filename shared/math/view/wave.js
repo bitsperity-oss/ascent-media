@@ -47,8 +47,8 @@ export function unitCircle(ctx,p,c,r,t,{side=true,height=true,sweep=true,axes=tr
     dot(ctx,x,v,5,p.mark,p.paper,1.4);
   }
   if(labels){
-    label(ctx,"1",x+r+3,y+22,{size:23,color:ink});
-    label(ctx,"1",x-18,y-r-4,{size:23,color:ink});
+    label(ctx,"1",x+r+15,y+25,{size:23,color:ink});
+    label(ctx,"1",x-22,y-r-17,{size:23,color:ink});
   }
   line(ctx,[c,P],ink,3.1);
   dot(ctx,x,y,4.7,ink);

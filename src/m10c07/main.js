@@ -47,7 +47,7 @@ exercise({decoration:false,lead:"Von Station A misst du 8 m bis B und 5 m zum Zi
     creek(ctx);box(ctx,0,0,760,400,"#091c19b8");
     const {A,B,C}=field;
     polygon(ctx,[A,B,C],"#ffe1a030",p.ink,4);
-    wedge(ctx,p,B,A,C,{r:49,text:"60°",offset:30});
+    wedge(ctx,p,B,A,C,{r:49,text:"60°",offset:30,halo:p.paper});
     for(const [i,t] of [A,B,C].entries()){
       dot(ctx,...t,8,p.glow,p.ink,2.4);
       label(ctx,"ABC"[i],t[0],t[1]+(i===2?-28:28),{size:31,color:p.ink});

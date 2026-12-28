@@ -1,3 +1,4 @@
+import { tableWashes } from "../material/table-washes.js";
 import { entry } from "./matrix-product.js";
 import { notation } from "./notation.js";
 import { box,line,label,group } from "./draw.js";
@@ -14,12 +15,13 @@ export function transitionBoard(ctx,p,M,{visible=()=>1,source=-1,destination=-1,
     label(ctx,"nach "+names[j],x-width-30,Y(j),{size:25,color:destination===j?p.other:p.ink,align:"right"});
     if(totals)label(ctx,"Summe "+M[0][j].add(M[1][j]),X(j),y+row+47,{color:ink,size:25,max:width*.95});
   }
-  box(ctx,x-width,y-row,2*width,2*row,p.grid,15);
-  if(source>=0)box(ctx,X(source)-width/2+2,y-row+3,width-4,2*row-6,p.mark+"1f",13,p.mark);
-  if(destination>=0)box(ctx,x-width+2,Y(destination)-row/2+2,2*width-4,row-4,p.other+"28",13,p.other);
+  const wash=tableWashes(p);
+  box(ctx,x-width,y-row,2*width,2*row,wash.ground,15);
+  if(source>=0)box(ctx,X(source)-width/2+2,y-row+3,width-4,2*row-6,wash.column(p.mark),13,p.mark);
+  if(destination>=0)box(ctx,x-width+2,Y(destination)-row/2+2,2*width-4,row-4,wash.row(p.other),13,p.other);
   for(const [i,values] of M.entries())for(const [j,q] of values.entries()){
     const k=visible(i,j),hot=i===destination||j===source;
-    if(!k)label(ctx,"?",X(j),Y(i),{size:33,color:p.ink+"a1"});
+    if(!k)label(ctx,"?",X(j),Y(i),{size:33,color:p.ink});
     else group(ctx,{opacity:k,y:9*(1-k)},()=>notation(ctx,p,entry(q),X(j),Y(i),
       {ink:!labels||!hot?p.ink:i===destination?p.other:p.mark,size:43,width:width*.87,height:row*.82}));
   }

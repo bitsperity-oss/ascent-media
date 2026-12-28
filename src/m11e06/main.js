@@ -17,7 +17,7 @@ function look(f,a,alt,explain){
       if(h>0)curve(ctx,g,f.value,p.mark,{width:5.6,start:a-h,end:a+h});
       for(const x of [a-h,a+h])dot(ctx,...g.point(x,f.value(x)),6,p.mark);
     }
-    label(ctx,"Tangente",588,g.y(y)-26,{size:26,color:p.other});
+    label(ctx,"Tangente",588,g.y(y)+(f.value(a+1)>y?26:-26),{size:26,color:p.other});
     dot(ctx,...g.point(a,y),8,p.glow,p.ink,3);
   }});
 }

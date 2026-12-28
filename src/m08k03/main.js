@@ -23,6 +23,7 @@ function task(mode){
     question:first?"Oben rechts fällt ein 3 m breites, 2 m hohes Stück weg. Setze den inneren Pflock D. Tippe ins Raster oder schreibe x | y. Wie groß ist das entfernte Stück?":
       "Ziehe von D(5 | 3) einen Schnitt "+(down?"nach unten":"nach links")+" bis zum äußeren Rand, indem du den Endpunkt "+name+" setzt. Berechne die einzelnen Inhalte und ihre Summe.",
     widget:coordinates({grid,paper:first?"linen":down?"meadow":"tide",targets:[{id:"end",name,offset:first?[-23,21]:down?[22,-23]:[23,-22]}],
+      avoid:first?[[530,27,51,27],[656,110,51,27]]:[[466,150,25,25]],
       alt:"Raster in Metern. Die fünf äußeren Pflöcke stehen bei (0 | 0), (8 | 0), (8 | 3), (5 | 5) und (0 | 5)."+(first?"":" Der sechste steht bei (5 | 3)."),
       underlay({ctx,p},[q]){
         const v=bed.boundary.map(pos);

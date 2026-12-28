@@ -36,6 +36,6 @@ export function token(ctx,x,y,r,i,{selected=false}={}){
     }
     pebble(ctx,[7,0,4][i],0,0,r*1.14);
     dot(ctx,0,0,r*.78,"#10231eaa",ink,3.1);
-    label(ctx,["A","B","C"][i],0,0,{size:r*1.07,face:"Fraunces",color:ink});
+    label(ctx,["A","B","C"][i],0,0,{size:r*1.07,face:"Fraunces",color:ink,halo:"#10231e",haloWidth:r*.13});
   });
 }

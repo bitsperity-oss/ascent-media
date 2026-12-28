@@ -6,13 +6,14 @@ import { reveal } from "../../shared/math/tasks/reveal.js";
 import { columnSheet } from "../../shared/math/view/column-path.js";
 import { mathLines } from "../../shared/math/view/math-lines.js";
 import { notation,pow } from "../../shared/math/view/notation.js";
-import { group,label,line,dot } from "../../shared/math/view/draw.js";
+import { label,line,dot,arrow } from "../../shared/math/view/draw.js";
+import { chain } from "../../shared/math/view/sequence.js";
 
 function shift([x,y]){return [x.add(1),y];}
 const add=(a,b)=>a.map((x,j)=>x.add(b[j]));
 const g=columnSheet({center:[342,209],unit:61,rx:4.7,ry:2.65});
 function translated({ctx,p,m,model}){
-  g.axes(ctx,p,{numbers:true,gridLines:true,size:19});
+  g.axes(ctx,p,{numbers:"outer",gridLines:true,size:19});
   const k=model.show?m.range(.1,2.4):0;
   for(const d of [0,1.14]){
     const path=t=>[[-3+t,-1.34+d],[3+t,1.34+d]].map(g.at);
@@ -30,23 +31,22 @@ function compare({ctx,p,m,model}){
   if(model.done)notation(ctx,p,["T(u) + T(v) = T(u + v) + (1, 0)"],380,330,{size:35,ink:p.mark});
 }
 function nonlinear({ctx,p,m,model}){
-  g.axes(ctx,p,{gridLines:true,numbers:true});
-  notation(ctx,p,["N(x, y) = (",pow("x",2),", y)"],380,48,{size:32});
-  for(const x of [-1,1])g.mark(ctx,p,[x,0],{name:"",ink:p.other});
-  label(ctx,"u",g.at([1,0])[0],167,{size:27,color:p.ink});
-  label(ctx,"−u",g.at([-1,0])[0],167,{size:27,color:p.ink});
-  if(model.show){
-    const t=m.range(0,2);
-    group(ctx,{opacity:t},()=>{
-      const a=g.at([-1,0]),b=g.at([1,0]);
-      const points=Array.from({length:50},(_,j)=>{
-        const h=t*j/49;
-        return [a[0]+(b[0]-a[0])*h,a[1]+101*Math.sin(h*Math.PI)];
-      });
-      line(ctx,points,p.mark,3);
-      dot(ctx,...points.at(-1),7,p.mark,p.paper,2);
-      dot(ctx,...b,14,null,p.mark,3);
-      label(ctx,"N(−u) = N(u)",538,321,{color:p.mark,size:26,weight:600});
+  notation(ctx,p,["N(x, y) = (",pow("x",2),", y)"],380,29,{size:31});
+  // The two operation orders have the same input but opposite outputs.
+  // Keep the vector origin at the centre of each card, with one common unit.
+  for(const [j,words] of [["u","−u","N(−u)"],["u","N(u)","−N(u)"]].entries()){
+    const color=j?p.other:p.mark;
+    chain(ctx,p,j?[1,1,-1]:[1,-1,1],{
+      x:99,y:112+173*j,end:661,r:55,ink:color,caption:i=>words[i],
+      link:i=>i===j+1?"mal −1":"N",advance:()=>1,
+      show:i=>i?(model.show?m.range(i*1.35-1,i*1.35-.1):0):1,
+      unknown:"?",
+      node:({x,y,v})=>{
+        label(ctx,"("+(v<0?"−1":"1")+" | 0)",x,y-19,{size:26,color:p.ink});
+        line(ctx,[[x-42,y+20],[x+42,y+20]],p.grid,2);
+        arrow(ctx,[x,y+20],[x+39*v,y+20],color,4,12);
+        dot(ctx,x,y+20,4.4,p.ink);
+      }
     });
   }
 }
@@ -70,8 +70,8 @@ exercise({decoration:false,lead:"„T(x, y) = (x + 1, y) verschiebt die ganze Eb
       hint:"Mit u = (a | b) und v = (c | d) steht links als erste Koordinate a+c+1. Wie viele Verschiebungen wirken rechts?",
       solution:"Links erhältst du (a+c+1 | b+d), rechts (a+c+2 | b+d). Die feste Differenz (1 | 0) widerlegt die Additionsregel für jedes Paar."},
     {tag:"Umkehrung",title:"Der Ursprung bleibt stehen",question:"N(x, y) = (x², y) lässt die Null fest. Prüfe die Linearität am Vektor u = (1 | 0) mit dem Faktor −1.",
-      widget:reveal({paint:nonlinear,paper:"meadow",alt:"u und −u liegen auf der waagrechten Achse auf verschiedenen Seiten von 0.",
-        explain:"Sowohl u als auch −u landen bei (1 | 0)."}),
+      widget:reveal({paint:nonlinear,paper:"meadow",alt:"Beide Wege beginnen bei u = (1 | 0). Oben zuerst mit −1 multiplizieren, unten zuerst N anwenden.",
+        explain:"Oben ergibt N(−u) den Vektor (1 | 0). Unten zeigt −N(u) in die Gegenrichtung (−1 | 0)."}),
       fields:[point("negative","N(−u)",[1,0],{wrong:"Setze −1 in die erste Komponente ein und quadriere mit Klammern."}),
         point("opp","−N(u)",[-1,0],{wrong:"Bilde zuerst N(u). Kehre erst dann beide Vorzeichen um."}),
         choice("conclusion","Folgerung",{iff:"Ein fester Ursprung genügt für Linearität.",must:"Ein fester Ursprung ist notwendig. Dieser Fall verletzt trotzdem die Regel für Vielfache.",no:"Lineare Abbildungen müssen den Ursprung nie festlassen."},"must",

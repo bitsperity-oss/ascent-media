@@ -82,9 +82,9 @@ function origin({ctx,p,m}){
   arrow(ctx,O,X,p.mark,5,19);
   dot(ctx,...X,7.5,p.mark,p.paper,2);
   label(ctx,"X",X[0],X[1]-25,{color:p.mark,size:26});
-  dot(ctx,...O,7,p.ink);
-  label(ctx,t===0?"O":"O′",O[0]-24,O[1]+4,{size:24,color:p.ink});
   if(t>0)arrow(ctx,[113,302],O,p.ink,2.5,12,[7,6]);
+  dot(ctx,...O,7,p.ink);
+  label(ctx,t===0?"O":"O′",O[0]-24,O[1]-19,{size:24,color:p.ink,halo:p.paper});
   group(ctx,{opacity:m.range(12,14)},()=>{
     label(ctx,"t",199,307,{size:26,color:p.ink});
     notation(ctx,p,["x′ = x − t"],380,358,{size:36,ink:p.mark});

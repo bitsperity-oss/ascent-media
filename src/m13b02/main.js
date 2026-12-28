@@ -1,3 +1,4 @@
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { track,linear } from "../../shared/math/core/motion.js";
 import { powerCup } from "../../shared/math/models/power-cup.js";
@@ -12,7 +13,7 @@ import { frac,pow,parens,notation,sub } from "../../shared/math/view/notation.js
 
 const pi=Math.PI,tau=2*pi,bench=turningBench(),cup=powerCup(4,2,1);
 const layer=meshLayer([],1.4),light=clay([123,237,204]),brass=clay([255,188,77]);
-const height=track([0,2.7],[9,4],[13,4],[22,2],[28,2]);
+const height=decimalTrack(2,[0,2.7],[9,4],[13,4],[22,2],[28,2]);
 const shop=({ctx,m})=>bench.draw(ctx,cup,{turn:m.at(track([0,0],[28,25,linear])),z:m.at(height)});
 function outline(ctx,p,c){
   for(const a of [0,pi])line(ctx,c.trace(cup,a),p.ink,2.3,[7,6]);

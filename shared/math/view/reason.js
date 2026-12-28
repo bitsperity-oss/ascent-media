@@ -1,4 +1,5 @@
 import { arrange,morph } from "./algebra.js";
+import { readRegion } from "./reading.js";
 import { group,label,line,dot } from "./draw.js";
 
 // Keep both equations intact while moving to a new line. An arbitrary pause
@@ -32,7 +33,9 @@ export function proofLines(ctx,p,m,rows,{top=57,gap=73,left=50,right=708,size=35
     const k=m.range(start,start+.9), y=top+gap*i;
     const active=!(rows[i+1]?.[0]<=m.t);
     group(ctx,{opacity:k,y:(1-k)*16},()=>{
-      label(ctx,formula,left,y,{color:active?p.mark:p.ink,size,align:"left",face:"Fraunces",max:reason?(right-left)*.62:right-left});
+      const width=(right-left)*(reason ? .62 : 1);
+      label(ctx,formula,left,y,{color:active?p.mark:p.ink,size,align:"left",face:"Fraunces",max:width});
+      readRegion(ctx,left,y-size*.63,width,size*1.26);
       if(reason)label(ctx,reason,right,y,{color:p.other,size:size*.7,align:"right",max:(right-left)*.34});
       line(ctx,[[left,y+gap*.5],[right,y+gap*.5]],p.grid,2);
     });

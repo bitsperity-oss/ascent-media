@@ -11,7 +11,7 @@ import { dot } from "../../shared/math/view/draw.js";
 const i=complex(0,1),start=complex(3,-2);
 function illustration({ctx,p,m,model},reverse=false){
   const g=complexPlane({unit:reverse?42:124,rx:reverse?5.8:1.9,ry:reverse?4:1.31});
-  g.axes(ctx,p,{numbers:reverse,gridLines:reverse});
+  g.axes(ctx,p,{numbers:reverse?"outer":false,gridLines:reverse});
   const z=reverse?start:complex(1);
   const orbit=turnOrbit(z.point,reverse?-90:90);
   dot(ctx,...g.center,g.unit*z.modulus,null,p.grid,3.8);

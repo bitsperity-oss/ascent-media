@@ -12,7 +12,7 @@ import { integralLine,integral,evaluateAt } from "../../shared/math/view/integra
 import { frac,pow,notation,sub,root } from "../../shared/math/view/notation.js";
 
 const f=schoolPolynomial("x²"),level=meanLevel(f,0,2);
-const depth=depthSection(level,4),g=plane([0,2],[0,4],[101,57,539,244]);
+const depth=depthSection(level,4),g=plane([0,2],[0,4],[101,57,539,215]);
 const site=Math.sqrt(level.mean.number()),mean=sub("d","m");
 const draw=(ctx,p,m,options)=>depth(ctx,p,m.reduced?0:m.t,options);
 function marks({ctx,p,m}){

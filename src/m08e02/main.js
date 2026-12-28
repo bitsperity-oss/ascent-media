@@ -43,7 +43,8 @@ function chartTable({ctx,p,m}){
 const cross=plane([-16,16],[-16,16],[54,41,427,316]);
 const follow=track([0,3],[8,3],[15,8],[21,8],[28,1.5],[35,1.5],[36,-3,"cut"],[46,-8],[55,-8]);
 function both({ctx,p,m}){
-  coordinateWindow(ctx,p,cross,{dx:4,dy:4});
+  coordinateWindow(ctx,p,cross,{dx:4,dy:4,yTitle:""});
+  label(ctx,"y",cross.x(0)-15,cross.y(cross.y1)-17,{size:21,color:p.ink,align:"right"});
   const x=Math.round(100*m.at(follow))/100,y=f.at(x);
   hyperbola(ctx,p,cross,f,{left:m.range(31,37)});
   line(ctx,[cross.point(0,y),cross.point(x,y),cross.point(x,0)],p.mark,2.8,[6,6]);

@@ -4,6 +4,7 @@ import { mountainAir } from "../material/valley.js";
 import { pebble } from "../material/stone.js";
 import { grain } from "../material/fibre.js";
 import { random } from "../core/numbers.js";
+import { readRegion } from "../view/reading.js";
 import { decimal } from "../view/plot.js";
 
 export const ice=98,unit=50;
@@ -53,6 +54,7 @@ export function lake({ctx,m,model}){
   pebble(ctx,12,551,y(level),34);
   dot(ctx,551,y(level),5,"#f9d488");
   if(!origin)return;
+  if(caption)readRegion(ctx,48,65,show?390:131,314);
   box(ctx,54,70,113,303,"#132f38eb",14);
   for(let i=0;i<=5;i++){
     const v=y(i);

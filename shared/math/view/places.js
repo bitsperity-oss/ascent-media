@@ -1,5 +1,5 @@
 import { label,line,box,group } from "./draw.js";
-import { superscript } from "../models/decades.js";
+import { superscript,placeZero } from "../models/decades.js";
 
 // The comma does not move. Only significant digits travel between places.
 // A fractional shift is an intermediate position on the way to an integer.
@@ -11,7 +11,7 @@ export function places(ctx,p,q,shift,{first=0,last=-6,cx=380,y=173,w=96,hot,head
     const marked=hot===n;
     box(ctx,x-w/2+3,y-51,w-6,102,marked?p.glow:p.soft,10);
     if(headers)label(ctx,"10"+superscript(n),x,y-83,{color:marked?p.mark:p.ink,size:Math.min(w*.45,29)});
-    const visibility=Math.max(0,Math.min(1,n<=0?n-ex:0),Math.min(1,n>=0?ex-q.digits.length+1-n:0));
+    const visibility=placeZero(n,ex,q.digits.length);
     if(visibility>0)group(ctx,{opacity:visibility},()=>{
       label(ctx,"0",x,y+3,{size:Math.min(w*.78,53),color:p.ink,weight:400});
     });

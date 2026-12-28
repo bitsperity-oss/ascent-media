@@ -26,7 +26,7 @@ function valley({ctx,p,m},end=false){
   parabola(ctx,p,shore,a.f,{left:0,right:8,width:4,ink:"#fff09f"});
   for(const [x,name] of [[0,"A"],[8,"B"]]){
     dot(ctx,...shore.point(x,0),8,"#ffebac","#1d302d",3);
-    label(ctx,name,shore.x(x),320,{size:31,color:"#fff2c6"});
+    label(ctx,name,shore.x(x),320,{size:31,color:"#fff2c6",halo:"#233e36"});
   }
   if(end){
     line(ctx,[shore.point(2,0),shore.point(2,3)],"#fff3df",4,[7,6]);

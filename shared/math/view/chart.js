@@ -4,7 +4,7 @@ import { clipped,decimal } from "./plot.js";
 
 // A labelled observation window. Ticks at the left boundary are retained
 // even if time begins at 6 am rather than at zero. Labels never cover data.
-export function chart(ctx,p,g,{dx=1,dy=1,xTitle="",yTitle="",size=23,
+export function chart(ctx,p,g,{dx=1,dy=1,xTitle="",yTitle="",titleGap=21,size=23,
   xLabel=v=>decimal(v),yLabel=v=>decimal(v),grid=true}={}){
   const {x,y,x0,x1,y0,y1}=g;
   const left=x(x0),right=x(x1),top=y(y1),bottom=y(y0);
@@ -20,7 +20,7 @@ export function chart(ctx,p,g,{dx=1,dy=1,xTitle="",yTitle="",size=23,
   }
   arrow(ctx,[left-2,bottom],[right+18,bottom],p.ink,2.4,11);
   arrow(ctx,[left,bottom+1],[left,top-18],p.ink,2.4,11);
-  if(yTitle)label(ctx,yTitle,left+13,top-21,{size,color:p.ink,align:"left",max:right-left});
+  if(yTitle)label(ctx,yTitle,left+13,top-titleGap,{size,color:p.ink,align:"left",max:right-left});
   if(xTitle)label(ctx,xTitle,right,bottom+size*2.35,{size,color:p.ink,align:"right",max:right-left});
 }
 export function series(ctx,p,g,points,{ink=p.other,width=4,dash=[],r=6,marks=points,active=-1}={}){

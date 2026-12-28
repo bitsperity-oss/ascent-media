@@ -18,10 +18,13 @@ export function peak(ctx,p,shape,{camera,ghost=false,ink=p.other,fill=p.soft,
     const T=c.project(shape.tip),H=c.project([shape.tip[0],shape.tip[1],shape.base[0][2]]);
     line(ctx,[T,H],ink,2.5,[6,5]);
     dot(ctx,...H,4.4,ink);
-    label(ctx,typeof height==="string"?height:"h",T[0]-19,(H[1]+T[1])/2,{size:25,color:ink});
   }
   for(const u of sections)group(ctx,{opacity:.43},()=>polygon(ctx,shape.slice(u).vertices.map(c.project),null,ink,1.8));
   if(section!=null&&section>0)polygon(ctx,shape.slice(section).vertices.map(c.project),sectionInk+"58",sectionInk,3.8);
+  if(height){
+    const T=c.project(shape.tip),H=c.project([shape.tip[0],shape.tip[1],shape.base[0][2]]);
+    label(ctx,typeof height==="string"?height:"h",T[0]-19,(H[1]+T[1])/2,{size:25,color:ink,halo:p.paper});
+  }
   if(tip)dot(ctx,...c.project(shape.tip),5.5,p.glow,p.ink,1.9);
   if(base)dot(ctx,...c.project(shape.center),5.5,ink);
   return c;

@@ -1,3 +1,4 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { spaceFrame,origin,move3,scale3 } from "../../shared/math/models/space-frame.js";
 import { spatialArc } from "../../shared/math/models/spatial-arc.js";
@@ -17,8 +18,8 @@ const slate=(ctx,p,c,A,B,{names=true,first="u",second="v"}={})=>{
   vector3(ctx,p,c,O,A,{ink:p.mark,width:6});
   vector3(ctx,p,c,O,B,{ink:p.other,width:6});
   if(names){
-    label(ctx,first,...move3(c.project(A),[21,16]),{color:p.mark,size:26,weight:600});
-    label(ctx,second,...move3(c.project(B),[-20,-21]),{color:p.other,size:26,weight:600});
+    haloLabel(ctx,p,first,...move3(c.project(A),[21,16]),{color:p.mark,size:26,weight:600});
+    haloLabel(ctx,p,second,...move3(c.project(B),[-20,-21]),{color:p.other,size:26,weight:600});
   }
 };
 function dawn({ctx,p,m}){
@@ -26,7 +27,7 @@ function dawn({ctx,p,m}){
   const c=spaceFrame({target:[1.5,.5,.1],center:[380,218],unit:170,pitch:.42+.71*turn,yaw:.24-.66*turn});
   group(ctx,{opacity:1-fade},()=>sky(ctx,760,400,"dawn",731));
   loomFrame(ctx,c,O,u,v,{cloth:1-.63*fade,trim:1});
-  group(ctx,{opacity:m.range(7,11)},()=>slate(ctx,{mark:"#913b17",other:"#183d6b"},c,u,v));
+  group(ctx,{opacity:m.range(7,11)},()=>slate(ctx,{mark:"#913b17",other:"#183d6b",paper:"#fff3d4"},c,u,v));
 }
 function surface({ctx,p,m}){
   const t=m.range(5,14),h=1.36-.98*t,b=Math.sqrt(2-h*h),w=[b,h,0];

@@ -29,11 +29,13 @@ export function fibrePair(T,{left=3,right=3,name="T",output=["x","y"]}={}){
     const {ends,result,point}=locate(goal);
     const empty=result.kind==="empty";
     for(const [g,title] of [[source,"Eingaben"],[target,"Zielraum"]]){
-      g.axes(ctx,p,{gridLines:true,tick:g.r>5?2:1,names:g===target?output:["x","y"]});
-      label(ctx,title,g.center[0],28,{size:29,face:"Fraunces",color:p.ink});
+      g.axes(ctx,p,{gridLines:true,tick:g.r>5?2:1,xNameAtStart:g===source,names:g===target?output:["x","y"]});
+      label(ctx,title,g.center[0],31,{size:29,face:"Fraunces",color:p.ink});
     }
-    label(ctx,name,376,184,{size:31,color:p.ink,weight:600});
-    arrow(ctx,[354,220],[403,220],p.ink,3.8,14);
+    // Give the map an arrow between the headings. The straight paths
+    // of the points are then clear of all three labels in the gap.
+    label(ctx,name,378,23,{size:30,color:p.ink,weight:600});
+    arrow(ctx,[309,46],[447,46],p.ink,3.1,14);
     group(ctx,{opacity:show},()=>{
       line(ctx,image,p.other,5);
       if(ends.length){

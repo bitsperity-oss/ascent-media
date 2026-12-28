@@ -21,7 +21,7 @@ function lathe(ctx,p,i){
   dimension(ctx,p,c.project([3,0,0]),c.project([3,0,4]),"4 cm",{dx:48,dy:0,tx:47,ty:0,size:28});
   const base=c.project([0,0,0]),q=c.project([-3,0,0]);
   line(ctx,[base,q],p.ink,3.8,[7,6]);dot(ctx,...base,5,p.ink);
-  label(ctx,"3 cm",150,base[1]+24,{size:27,color:p.ink});
+  label(ctx,"3 cm",150,base[1]+24,{size:27,color:p.ink,halo:p.paper});
   label(ctx,i?"Kegel":"Zylinder",602,141,{size:36,color:p.ink});
   label(ctx,"r = 3 cm",602,224,{size:28,color:p.other});
   label(ctx,"h = 4 cm",602,281,{size:28,color:p.other});

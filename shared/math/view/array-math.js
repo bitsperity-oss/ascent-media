@@ -1,3 +1,4 @@
+import { readRegion } from "./reading.js";
 import { typeset } from "./notation.js";
 import { group,line } from "./draw.js";
 
@@ -44,5 +45,6 @@ export function arrayMath(ctx,p,items,x,y,{size=41,width=700,height=380,ink=p.in
       u+=part.w+pad;
     }
   });
+  readRegion(ctx,x-k*w/2,y-k*(up+down)/2,k*w,k*(up+down));
   return {width:w*k,height:(up+down)*k};
 }

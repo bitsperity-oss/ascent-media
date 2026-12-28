@@ -14,9 +14,12 @@ export function complexPlane({center=[380,200],unit=48,rx=5,ry=3.5,span=3,parts=
   const at=z=>grid.screen(point(z));
   const polar=(r,a)=>at(polarPoint(r,a));
   function axes(ctx,p,{numbers=true,tick=1,names=["Re","Im"],vertical=1,gridLines=true,
-    size=23,zero=false}={}){
+    size=23,zero=false,xNameAtStart=false}={}){
     const l=x-rx*unit,r=x+rx*unit,t=y-ry*unit,b=y+ry*unit;
     if(!(Number.isFinite(tick)&&tick>0&&Math.max(rx,ry)/tick<200))throw RangeError("Teilung prüfen");
+    // Moving vectors may pass any interior tick. Keep grid values on
+    // short continuations at its left and lower edge in those shots.
+    const outer=numbers==="outer";
     const count=Math.floor(rx/tick),rows=Math.floor(ry/tick);
     group(ctx,{opacity:vertical},()=>{
       if(gridLines){
@@ -27,7 +30,8 @@ export function complexPlane({center=[380,200],unit=48,rx=5,ry=3.5,span=3,parts=
       for(let j=-rows;j<=rows;j++)if(j){
         const s=y-j*tick*unit;
         line(ctx,[[x-5,s],[x+5,s]],p.ink,1.9);
-        if(numbers)label(ctx,decimal(j*tick),x-11,s,{color:p.ink,size,align:"right"});
+        if(outer)line(ctx,[[l-4,s],[l,s]],p.ink,1.8);
+        if(numbers)label(ctx,decimal(j*tick),(outer?l:x)-11,s,{color:p.ink,size,align:"right"});
       }
       label(ctx,names[1],x+15,t-2,{size:size+1,color:p.ink,align:"left"});
     });
@@ -35,9 +39,10 @@ export function complexPlane({center=[380,200],unit=48,rx=5,ry=3.5,span=3,parts=
     for(let i=-count;i<=count;i++)if(i){
       const s=x+i*tick*unit;
       line(ctx,[[s,y-5],[s,y+5]],p.ink,1.9);
-      if(numbers)label(ctx,decimal(i*tick),s,y+size*.9,{color:p.ink,size});
+      if(outer)line(ctx,[[s,b],[s,b+4]],p.ink,1.8);
+      if(numbers)label(ctx,decimal(i*tick),s,outer?b+size*.83:y+size*.9,{color:p.ink,size});
     }
-    label(ctx,names[0],r+16,y-20,{size:size+1,color:p.ink,align:"left"});
+    label(ctx,names[0],xNameAtStart?l-9:r+16,y-20,{size:size+1,color:p.ink,align:xNameAtStart?"right":"left"});
     if(zero)label(ctx,"0",x-12,y+size*.9,{color:p.ink,size,align:"right"});
   }
   function vector(ctx,p,z,{from=[0,0],ink=p.mark,width=5,head=16,t=1,dash=[]}={}){

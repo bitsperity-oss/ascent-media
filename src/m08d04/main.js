@@ -30,7 +30,7 @@ function copy({ctx,m}){
     group(ctx,{opacity:1-m.range(21.3,22.6)},()=>label(ctx,"y",385,196,{size:43,color:first.ink}));
   });
   const t=m.range(18,25);
-  borrow(ctx,[443,66],[385,196],"2x + 1",t,item);
+  borrow(ctx,[443,66],[385,196],"2x + 1",t,{...item,edge:116.5});
   group(ctx,{opacity:m.range(28,32)},()=>{
     ribbon(ctx,380,332,"x + (2x + 1) = 7",{w:477,h:88,ink:"#493113",size:40});
   });
@@ -48,8 +48,8 @@ function two({ctx,m}){
     box(ctx,107,286,546,100,"#fff2cd",9);
     label(ctx,"=",380,334,{color:"#342815",size:44});
   });
-  borrow(ctx,[266,198],[246,336],"2x + 1",u,{...first,w:194});
-  borrow(ctx,[573,198],[513,336],"7 − x",u,{...second,w:194});
+  borrow(ctx,[266,198],[246,336],"2x + 1",u,{...first,w:194,edge:243.5});
+  borrow(ctx,[573,198],[513,336],"7 − x",u,{...second,w:194,edge:243.5});
 }
 function solveOne({ctx,p,m}){
   proofLines(ctx,p,m,[

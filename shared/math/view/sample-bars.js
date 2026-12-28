@@ -14,7 +14,7 @@ export function sampleBars(ctx,p,g,cells,{active=-1,ink=p.other,negative=p.mark,
       const a=g.x(c.a),b=g.x(c.b),y=g.y(c.height),u=phase(c);
       fixedBar(ctx,a,b,base,y,color,{phase:u,opacity:on?alpha*2:alpha,outline:Math.min(b-a,width),cap:on?5:3});
       if(values&&u>=1&&Math.abs(y-base)>34){
-        label(ctx,format(c),.5*(a+b),.5*(base+y),{size:29,color:p.ink,max:b-a-8});
+        label(ctx,format(c),.5*(a+b),.5*(base+y),{size:29,color:p.ink,max:b-a-8,halo:p.paper});
       }
     }
   });
