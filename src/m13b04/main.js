@@ -25,7 +25,8 @@ function profile({ctx,p,m}){
     mid,349,{size:31,face:"Fraunces",color:gold});
 }
 const g=plane([1,4],[0,1],[81,72,393,242]);
-const doubling=track([0,1],[2,1],[11,2],[15,2],[23,4],[26,4]);
+// Hold both exact ratios when their captions first appear.
+const doubling=track([0,1],[2,1],[7,2],[12,2],[15,4],[26,4]);
 function trails({ctx,p,m}){
   const x=m.at(doubling),t=m.reduced?0:m.t;
   horn(ctx,p,t,{pitch:-.42,scale:133,x:1});
@@ -50,6 +51,12 @@ function trails({ctx,p,m}){
     });
     line(ctx,trail,col+"2f",11,dash);line(ctx,trail,col,3.8,dash);
     glint(ctx,trail.at(-1),col,t);
+  }
+  // Keep the first doubling visible while the glints trace the second.
+  if(x>2.2){
+    line(ctx,[g.point(2,.5),g.point(2,.25)],p.ink,1.4,[4,5]);
+    for(const [ratio,ink] of [[.5,gold],[.25,frost]])
+      dot(ctx,...g.point(2,ratio),5.4,ink,p.paper,2.1);
   }
   const X=618,Y=184;
   dot(ctx,X,Y,97,"#80e5ee0d","#b6fffba6",1.9);
@@ -79,8 +86,8 @@ sequence([
   ]},
   {paint:trails,paper:"night",lines:[
     [36,"Zwei Spuren. Gold beschreibt den Radius, die gestrichelte Spur die Fläche. Jede Größe ist durch ihren eigenen Startwert geteilt."],
-    [44,"Bei zwei stehen wir mit dem Radius bei der Hälfte, mit der Fläche bei einem Viertel. Die Konstante π kürzt sich im Vergleich heraus."],
-    [51,"Bei vier beträgt die Kreisfläche nur noch ein Sechzehntel der ursprünglichen Fläche. Der Radius geht zweimal als Faktor in die Rechnung ein."],
+    [44,"Bei x = 2 bleibt der halbe Radius, also ein Viertel der Fläche. π kürzt sich heraus. Verdopple x erneut."],
+    [51,"Bei x = 4 bleibt nur ein Sechzehntel der Kreisfläche vom Anfang. Der Radius geht als Faktor zweimal ein."],
     [58,"Beide Spuren sinken. Beide bleiben an jeder endlichen Stelle über null."]
   ]},
   {paint:leave,paper:"night",lines:[
