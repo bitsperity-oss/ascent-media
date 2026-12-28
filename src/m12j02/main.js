@@ -59,64 +59,66 @@ function spread({ctx,p,m}){
     label(ctx,"n = "+d.n,131,top+19,{color:p.ink,size:25});
   }
 }
-function last({ctx,p,m}){
+function last({ctx,p,m,index}){
   const k=m.range(2,7);
   for(const [i,row] of [small.rows[0],small.rows[2]].entries()){
     pot(ctx,197+i*366,163,126,row.bits,{growth:()=>k});
     label(ctx,"H = "+decimal(row.value),197+i*366,326,{size:37,color:p.ink});
   }
-  label(ctx,"p = 0,6",380,381,{size:27,color:p.mark});
+  const note=["Im Modell gilt p = 0,6","p unbekannt    ·    Schätzwert links 0,6",
+    "Sind die Versuche unabhängig?","Für welche Plätze gilt die Schätzung?"];
+  label(ctx,note[index],380,376,{size:27,color:p.mark});
 }
 sequence([
   {paint:example,paper:"dusk",lines:[
-    [0,"Zehn Samen im ersten kleinen Garten. In unserem Modell hat jeder unabhängig von allen anderen eine Chance von 60 Prozent zu keimen. Wir prüfen immer am selben Stichtag."],
+    [0,"Zehn Samen. Jeder keimt im Modell unabhängig mit 60 % Wahrscheinlichkeit. Wir zählen stets am selben Stichtag."],
     [8,"X zählt die Keimlinge in einer Schale. Das Ergebnis kennen wir erst nach dem Versuch. Bei dieser Schale sind es sechs.","X = 6"],
     [16,"Teile die Zahl X durch die feste Samenzahl n. So entsteht der Anteil H. Die erste Schale trifft die Keimchance genau.","H = X/n"],
-    [24,"Dies ist die dritte Schale unserer Simulation. Sie liefert sieben Keimlinge. Das Modell hat sich nicht geändert. Der beobachtete Anteil schon.","p = 0,6   und   H = 0,7"]
+    [24,"In Schale drei keimen sieben Samen. Der beobachtete Anteil ändert sich, die Keimchance im Modell bleibt gleich.","p = 0,6   und   H = 0,7"]
   ]},
   {paint:transport,paper:"tide",lines:[
     [32,"Wir wiederholen die Aussaat unabhängig. Zehn Reihen mit je zehn Schalen. In jeder liegen wieder zehn Samen.","100 Schalen mit insgesamt 1 000 Samen"],
     [40,"Jede Schale hinterlässt genau einen Punkt. Seine Position auf der waagerechten Achse ist der Anteil der gekeimten Samen in dieser Schale."],
-    [48,"Die Punkte können nur auf elf Plätzen landen. Ein zusätzlicher Keimling bedeutet zehn Prozentpunkte mehr. Zwischen 60 und 70 Prozent liegt kein weiterer möglicher Anteil."],
-    [56,"Die Zahlen über den Stapeln zählen Schalen. 25 von hundert Schalen haben genau 60 Prozent Keimlinge. Zwei verschiedene Brüche im selben Bild.","6/10 je Schale   und   25/100 aller Schalen"],
-    [64,"Unser Diagramm zeigt beobachtete Häufigkeiten. Die Stichprobenverteilung beschreibt dagegen, mit welchen Wahrscheinlichkeiten H diese Werte im Modell annimmt."]
+    [48,"Es gibt nur elf Plätze. Ein Keimling mehr erhöht den Anteil um zehn Prozentpunkte. Zwischen 60 und 70 % liegt kein Wert."],
+    [56,"Die Stapel zählen Schalen. In 25 von 100 Schalen keimen genau 6 von 10 Samen.","6/10 je Schale   und   25/100 aller Schalen"],
+    [64,"Wir sehen beobachtete Häufigkeiten. Die Stichprobenverteilung gibt für jeden Wert von H die Wahrscheinlichkeit im Modell an."]
   ]},
   {paint:formula,paper:"linen",lines:[
-    [72,"Wie wahrscheinlich ist ein Anteil von genau 60 Prozent? Dazu müssen sechs von zehn Plätzen grün sein. Es gibt 210 Möglichkeiten, sechs Plätze auszuwählen."],
-    [80,"Jedes dieser Muster enthält sechs Treffer mit Chance 0,6 und vier Fehlschläge mit Chance 0,4. Wegen der Unabhängigkeit dürfen wir multiplizieren."],
+    [72,"Ein Anteil von 60 % verlangt sechs grüne Plätze unter zehn. Für deren Auswahl gibt es 210 Möglichkeiten."],
+    [80,"Jedes Muster enthält sechs Treffer mit Chance 0,6 und vier Fehlschläge mit Chance 0,4. Dank Unabhängigkeit multiplizieren wir."],
     [88,"Im Modell sind es rund 25,08 Prozent. Der Anteil 25 von hundert aus der Simulation liegt zufällig schon sehr nah daran.","P(H = 0,6) ≈ 25,08 %"]
   ]},
   {paint:distribution,paper:"meadow",lines:[
-    [96,"Auf der Achse steht wieder die Keimzahl k. Die Höhe jedes Balkens ist der beobachtete Anteil der Schalen mit k Keimlingen. Die Kreise markieren die Modellwerte."],
-    [104,"Jetzt sind es tausend Schalen. Beim Wert sechs treffen wir 227 von tausend. Das sind 22,7 Prozent. Die Abweichung ist zunächst sogar größer geworden."],
+    [96,"Unten steht die Keimzahl k. Der Balken zeigt den gemessenen Anteil der Schalen mit k Keimlingen. Der Kreis zeigt den Modellwert."],
+    [104,"Jetzt keimen in 227 von 1 000 Schalen genau sechs Samen. Das sind 22,7 %. Die Abweichung ist zunächst sogar größer."],
     [112,"Bei zehntausend Schalen stehen wir bei 24,87 Prozent. Der Nenner des Anteils H in jeder einzelnen Schale ist immer noch zehn.","2 487 / 10 000 = 0,2487"],
-    [120,"Für jede feste Keimzahl nähert sich die relative Häufigkeit bei unabhängigen Wiederholungen mit hoher Wahrscheinlichkeit dem Modellwert. Sie muss ihm nicht bei jedem Schritt näher kommen."]
+    [120,"Für festes k nähert sich die Häufigkeit bei unabhängigen Wiederholungen mit hoher Wahrscheinlichkeit dem Modellwert. Der Weg darf schwanken."]
   ]},
   {paint:rows([[0,"X ∼ B(n, p)","n Samen je Schale"],[7,["H =",frac("X","n")],"Anteil"],[15,["E(H) =",frac("E(X)","n"),"=",frac("np","n"),"= p"]]]),paper:"clay",lines:[
     [129,"Was bleibt über alle möglichen Schalen hinweg gleich? X ist binomialverteilt, weil wir n unabhängige Versuche mit gleicher Chance p zählen."],
     [137,"Der Erwartungswert der Zahl X ist n mal p. Beim Übergang zum Anteil teilen wir jeden möglichen Wert durch dieselbe feste Zahl n."],
     [145,"Deshalb teilen wir auch den Erwartungswert durch n. Er ist für H genau p. Das macht H zu einem erwartungstreuen Schätzer in diesem Modell.","E(H) = p"],
-    [153,"Erwartungstreu heißt, dass die Schätzung im Modell im Mittel richtig liegt. Eine einzelne Schale darf weit danebenliegen. Wie weit streut sie typischerweise?"]
+    [153,"Erwartungstreu heißt, dass die Schätzung im Modell im Mittel stimmt. Einzelne Schalen weichen ab. Wie weit typischerweise?"]
   ]},
   {paint:rows([[0,"Var(X) = np(1 − p)"],[7,["H − p =",frac("X − np","n")]],
     [15,["Var(H) =",frac("np(1 − p)",pow("n",2)),"=",frac("p(1 − p)","n")]],
     [23,["σ(H) =",root(frac("p(1 − p)","n"))]]]),paper:"linen",lines:[
-    [161,"Für die Trefferzahl X kennen wir die Varianz. Jeder einzelne Versuch trägt p mal eins minus p bei. Bei unabhängigen Versuchen addieren sich die Varianzen."],
+    [161,"Zur Varianz der Trefferzahl X trägt jeder Versuch p · (1 − p) bei. Wegen der Unabhängigkeit addieren sich die Varianzen."],
     [169,"Die Abweichung des Anteils von seinem Zentrum ist die Abweichung der Keimzahl geteilt durch n."],
     [177,"Die Varianz mittelt die quadrierten Abweichungen. Beim Quadrieren landet deshalb n zum Quadrat im Nenner. Ein Faktor n kürzt sich."],
-    [185,"Ziehe die Wurzel. Die Standardabweichung des Anteils hängt bei gleichem p vom Kehrwert der Wurzel aus n ab. Wer die Streuung halbieren will, braucht viermal so viele Samen je Schale."]
+    [185,"Ziehe die Wurzel. Bei festem p ist die Standardabweichung des Anteils proportional zu 1/√n. Halbe Streuung braucht viermal so viele Samen."]
   ]},
   {paint:spread,paper:"night",lines:[
-    [194,"Zwei neue Versuchsreihen mit p gleich ein halb. In beiden sammeln wir 500 Schalen. Oben sind es 25 Samen pro Schale. Die Mitte liegt bei 50 Prozent."],
-    [202,"Unten sind es hundert Samen je Schale. Die Punkte liegen auf einem feineren Raster, weil jeder zusätzliche Keimling nur noch einen Prozentpunkt ausmacht."],
-    [210,"Die Klammern zeigen jeweils eine Modellstandardabweichung nach beiden Seiten. Bei 25 Samen sind es zehn Prozentpunkte, bei hundert nur fünf.","√(0,25/25) = 0,10   und   √(0,25/100) = 0,05"],
-    [218,"Lies hier die Breite auf derselben waagerechten Skala. Die Höhen einzelner Stapel hängen zusätzlich davon ab, auf wie viele mögliche Plätze sich die Schalen verteilen."],
+    [194,"Zwei Reihen mit p = 0,5 und je 500 Schalen. Oben liegen 25 Samen pro Schale. Das Zentrum der Verteilung ist bei 50 %."],
+    [202,"Unten liegen 100 Samen je Schale. Ein zusätzlicher Keimling zählt nur einen Prozentpunkt. Deshalb ist das Raster feiner."],
+    [210,"Eine Standardabweichung je Seite. Bei 25 Samen sind es 10 Prozentpunkte, bei 100 nur 5.","√(0,25/25) = 0,10   und   √(0,25/100) = 0,05"],
+    [218,"Vergleiche die Breite auf derselben Skala. Die Stapelhöhe hängt auch davon ab, auf wie viele Werte sich die Schalen verteilen."],
     [226,"Mehr Schalen zeigen die Verteilung genauer. Mehr Samen in jeder Schale ändern die Verteilung selbst. Halte beim Vergleichen jeweils die andere Größe fest."]
   ]},
   {paint:last,paper:"meadow",lines:[
     [235,"Zurück zu den Zehnerschalen. Im Modell ist p bekannt. Wir können vor der Aussaat Chancen für mögliche Anteile berechnen."],
-    [243,"In einer echten Gärtnerei kennen wir oft nur einen beobachteten Anteil und wollen p schätzen. Aus derselben Schale sechs von zehn wird dann eine Schätzung, kein Beweis."],
-    [251,"Wenn Wärme oder Feuchtigkeit alle Samen einer Schale gemeinsam beeinflussen, kann schon die Unabhängigkeit fehlen. Dann gilt die Streuungsformel nicht ohne Weiteres."],
+    [243,"In der Gärtnerei ist p oft unbekannt. Aus sechs Keimlingen unter zehn Samen schätzen wir p auf 0,6. Der wahre Wert bleibt offen."],
+    [251,"Gemeinsame Wärme oder Feuchte können die Keimergebnisse abhängig machen. Dann müssen wir die Streuungsformel neu prüfen."],
     [259,"Wer nur die sonnigsten Plätze auswählt, kann mit vielen Samen sehr genau die falsche Frage beantworten."]
   ]}
 ],{cover:20});
