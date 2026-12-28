@@ -186,6 +186,14 @@
           "brief": "Drei jeweils gleich große ganze Laibe gerecht teilen. Vier Kopien jedes Kinderanteils ergeben wieder die drei ganzen Laibe. Den Bruchstrich als Geteiltzeichen lesen."
         },
         {
+          "id": "m06b12",
+          "title": "Vier Farben am Brunnen",
+          "format": "K",
+          "seconds": 380,
+          "field": "fraction",
+          "brief": "Ein Viertel in einem Mosaik mit vier Farben erkennen, den Entwurf reparieren und selbst eine andere Form legen. Am selben Brunnen Fliesen zählen, ihre Fläche messen und halbe Quadrate paaren."
+        },
+        {
           "id": "m06b04",
           "title": "Der Weg über die Eins",
           "format": "K",

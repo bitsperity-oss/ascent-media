@@ -1,0 +1,32 @@
+{
+  "name": "m06b12",
+  "title": {
+    "de": "Vier Farben am Brunnen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 6.333333333333333,
+  "summary": {
+    "de": "Vier Töpfe Farbe für 24 Fliesen. Rette den Entwurf für den Brunnen und lege ein Viertel, das ganz anders aussieht."
+  },
+  "description": {
+    "de": "Wie viel Platz nimmt eine Sonne ein? Verteile die Farben, verändere dein Mosaik und lege die Fliesen zur Probe um. Bei zwei weiteren Bildern am Brunnen findest du heraus, wann Zählen genügt und wofür du erst einen gemeinsamen Maßstab brauchst."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
