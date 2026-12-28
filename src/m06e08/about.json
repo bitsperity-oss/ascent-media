@@ -1,0 +1,32 @@
+{
+  "name": "m06e08",
+  "title": {
+    "de": "Die Rechnung auf dem Kassenbon"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 4.083333333333333,
+  "summary": {
+    "de": "Rechne fünf Marktbelege nach. Nutze alle vier Grundrechenarten und finde ein verrutschtes Komma mit einem Überschlag."
+  },
+  "description": {
+    "de": "Ergänze Teilprodukte, rechne Gramm in Kilogramm um, bestimme einen Portionspreis und prüfe das Wechselgeld. Der Bon übernimmt deine Eingaben. Nach der Prüfung kannst du jede Rechnung Zeile für Zeile verfolgen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
