@@ -1,0 +1,32 @@
+{
+  "name": "m06k10",
+  "title": {
+    "de": "Zwei Beete im Vergleich"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Zwei Beete, zwei Maßstäbe. Berechne die Keimanteile und bestimme, wo mehr Pflanzen stehen."
+  },
+  "description": {
+    "de": "In einem kurzen Test Anzahlen und relative Häufigkeiten bei unterschiedlichen Saatmengen gegenüberstellen. Nach der eigenen Antwort die Plätze mit gleich langen Streifen vergleichen. Ein zweiter Versuch wechselt die Anzahlen und die Richtung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
