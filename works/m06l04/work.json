@@ -1,0 +1,32 @@
+{
+  "name": "m06l04",
+  "title": {
+    "de": "Der Regenmesser am Zaun"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Units and Conversions"
+  ],
+  "tags": [
+    "msc2020-97f70"
+  ],
+  "minutes": 3.533333333333333,
+  "summary": {
+    "de": "Wo soll der Regenmesser hängen und wohin kommt der erste Strich? Setze zwei Marken und prüfe einen Trichter."
+  },
+  "description": {
+    "de": "Den Platz für ein geradwandiges Gefäß begründen. Seine Skala mit einem Messbecher an zwei Stellen kalibrieren. Für eine größere Öffnung die erwartete Höhe im Glas und die tatsächliche Regenhöhe unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
