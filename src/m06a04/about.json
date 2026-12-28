@@ -1,0 +1,32 @@
+{
+  "name": "m06a04",
+  "title": {
+    "de": "Warum der Übertrag weiterwandert"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Bei 403 sollen acht Einer weg. Doch die Zehnerspalte ist leer. Ein Hunderter lässt sich zweimal umpacken."
+  },
+  "description": {
+    "de": "Erst kommen zwei Vorräte zusammen. Dann trennen wir sie wieder. Auf der einen Seite wechseln Plättchen und Stäbe ihren Platz. Auf der anderen siehst du genau, woher die kleinen Ziffern in der schriftlichen Rechnung kommen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
