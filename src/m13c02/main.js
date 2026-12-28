@@ -101,7 +101,7 @@ sequence([
     [16,[sub("B","neu"),"=",sub("B","alt"),"· (1 + k Δt)"]],
     [24,["1 + 0,25 · 0,5 = 1,125"],"halber Tag"]
   ]),paper:"linen",lines:[
-    [70,"Solange wir die Rate für einen ganzen Schritt festhalten, ist diese Formel die Vorschrift des diskreten Modells. Die Zwischenbilder zeigen nur den Weg zwischen den Ständen."],
+    [70,"Im diskreten Modell bleibt die Rate für einen ganzen Schritt fest. Die Zwischenbilder verbinden die berechneten Stände."],
     [78,"Für unseren Versuch ist die Rate proportional zum Bestand. Der Proportionalitätsfaktor k hat die Einheit eins pro Tag."],
     [86,"Setze k mal B für die Rate ein und klammere B aus. So entsteht der Faktor für genau einen Schritt."],
     [94,"Regel zwei soll jeden Augenblick gelten. Als ersten Versuch aktualisieren wir schon nach einem halben Tag. Dann kommen zunächst nur 12,5 Prozent hinzu."]
@@ -120,7 +120,7 @@ sequence([
     [26,["B(0) =",zero],"Anfangswert"]
   ]),paper:"tide",lines:[
     [146,"Bei der stetigen Regel ist eine feste Anfangsrate über ein ganzes Zeitstück meist nur eine Näherung. Die tatsächliche mittlere Rate ist der Differenzenquotient."],
-    [155,"Wir fordern, dass die momentane Rate in jedem Augenblick durch den aktuellen Bestand bestimmt wird. Das ist eine Differentialgleichung. Gesucht ist eine ganze Funktion."],
+    [155,"Der aktuelle Bestand soll in jedem Moment die Rate bestimmen. Das ist eine Differentialgleichung. Gesucht ist eine ganze Funktion."],
     [164,"Für proportionalen Zuwachs soll ihre Ableitung an jeder Stelle k mal so groß wie der Funktionswert sein."],
     [172,"Auch der Start gehört zur Aufgabe. Ohne ihn wären viele verschiedene Höhen möglich."]
   ]},
@@ -150,7 +150,7 @@ sequence([
     [250,"Also ist das Produkt auf unserem Zeitintervall konstant, gleich dem Anfangswert. Zurückmultiplizieren lässt nur unsere eine Lösung übrig."]
   ]},
   {paint:split,paper:"tide",lines:[
-    [258,"Die gestrichelte Tagesbilanz und die glatte Kurve gehen auseinander. Die eine Regel gibt einen Tagesfaktor vor, die andere eine momentane relative Rate."],
+    [258,"Tagesbilanz und glatte Kurve laufen auseinander. Die eine Regel gibt einen Tagesfaktor vor, die andere eine momentane relative Rate."],
     [266,"Zur stetigen Rate 0,25 pro Tag gehört der Tagesfaktor e hoch 0,25, ungefähr 1,284. Für einen Tagesfaktor 1,25 müsste die stetige Rate ln(1,25) pro Tag heißen."]
   ]},
   {paint:f=>waterView(f,true),paper:"night",lines:[
