@@ -1,0 +1,32 @@
+{
+  "name": "m06e11",
+  "title": {
+    "de": "Zwei Waagen, eine Behauptung"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Estimation and Error"
+  ],
+  "tags": [
+    "msc2020-97n20"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Prüfe, ob zwei verschieden gerundete Anzeigen zum selben Apfelkorb passen. Finde selbst eine mögliche Masse und begründe den Gegenfall."
+  },
+  "description": {
+    "de": "Eine Waage rundet auf zehn Gramm, die andere auf hundert. Du bestimmst beide Bereiche mit ihren Randpunkten. In einer vergrößerten Ansicht siehst du die gemeinsamen Werte und prüfst einen zweiten Fall."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
