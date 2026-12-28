@@ -1,0 +1,32 @@
+{
+  "name": "m06d02",
+  "title": {
+    "de": "Ein Teil von einem Teil"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.1333333333333333,
+  "summary": {
+    "de": "Zwei Drittel von drei Vierteln. Sechs beleuchtete Ringe zeigen, wie aus einem Teil eines Teils ein Anteil des ganzen Gartens wird."
+  },
+  "description": {
+    "de": "Zähle die Felder erst hinter dem Zaun und dann im Schatten. Vergleiche sechs von neun mit sechs von zwölf. Der Film entwickelt die Multiplikation von Brüchen aus Reihen und Spalten und prüft das Ergebnis in umgekehrter Reihenfolge."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
