@@ -1,0 +1,32 @@
+{
+  "name": "m06k15",
+  "title": {
+    "de": "Acht Blätter, fünf Spuren"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Data Visualization"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 9.833333333333334,
+  "summary": {
+    "de": "Wie viel verrät ein Boxplot? Ordne acht Blätter, setze die fünf Marken und finde eine zweite Sammlung, die genau denselben Boxplot hat."
+  },
+  "description": {
+    "de": "Acht Messkarten sollen auf ein Plakat passen. Der Median der ganzen Reihe und die Mitten ihrer beiden Hälften führen zu den Quartilen. Du zeichnest die Box selbst. Dann änderst du zwei Längen, ohne dass sich das Bild verändert. Zum Schluss prüfst du eine Behauptung über acht Schulwege."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

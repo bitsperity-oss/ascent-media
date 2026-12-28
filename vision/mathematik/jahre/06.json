@@ -1266,6 +1266,14 @@
           "brief": "Zwei Darstellungen derselben Schulwegzeiten vergleichen. Bei Balken die abgeschnittene Grundlinie entdecken und bei einer geraden Anzahl den Median aus zwei Werten bilden."
         },
         {
+          "id": "m06k15",
+          "title": "Acht Blätter, fünf Spuren",
+          "format": "K",
+          "seconds": 590,
+          "field": "plots",
+          "brief": "Blattlängen ordnen, Quartile als Mitten der Hälften bestimmen und einen Boxplot zeichnen. Zwei Karten so ersetzen, dass die fünf Marken gleich bleiben, die Anzahl ab 60 mm aber sinkt."
+        },
+        {
           "id": "m06k09",
           "title": "Welcher Samen wird es?",
           "format": "E",
