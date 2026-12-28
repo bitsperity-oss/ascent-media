@@ -1,0 +1,32 @@
+{
+  "name": "m06j05",
+  "title": {
+    "de": "Welche Kanten treffen sich?"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.433333333333333,
+  "summary": {
+    "de": "Markiere zusammengehörige Ränder an Würfel und Quader. Finde den Fehler in einem vermeintlichen Netz aus sechs Quadraten."
+  },
+  "description": {
+    "de": "Zwei echte Netze vor dem Falten untersuchen. Nachbarkanten, Gegenflächen und die Rückseite bestimmen. Einen Gegenfall mit zwei Deckeln und fehlendem Boden durch Umsetzen eines Quadrats reparieren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

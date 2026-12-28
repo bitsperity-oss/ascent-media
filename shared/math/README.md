@@ -46,11 +46,15 @@ Im lokalen Player führt `#vorwissen/7F` zum Piloten. Für jede direkte Vorausse
 ```sh
 npm run math:uses -- --primer material/greenhouse.js
 npm run math:primer -- --width 320 --ink 7F
+npm run math:drawings -- --draft --layers --frames 36 m06j05
+npm run math:answers -- --draft --extended m06j05
 npm run math:drawings -- --primer --layers --width 348 --frames 17 7F
 npm run math:drawings -- --primer --png --at 0,1.3,1.9,3 7F/7C
 node tools/math/primer-tour.js
 node tools/math/primer-library-tour.js
 ```
+
+Mit `--draft` lassen sich einzelne geplante Aufgaben vor der Abnahme direkt aus ihrer Quelle prüfen. Die Option setzt eine oder mehrere Werk-IDs voraus und verändert keinen Produktionsbeleg.
 
 Ohne Auswahl prüfen `math:primer` und `math:drawings -- --primer` alle Einstiege. `V` wählt die Brücken, `7` die ganze siebte Klasse. Die [Feldprobe](../../tools/math/primer-fields.js) besucht jede Aufgabe, gibt eine richtige Antwort, verändert ein Feld und prüft das Zurücksetzen. `--ink` speichert die Zeichnungen, `--png` ganze Seiten. Die [Rundreise](../../tools/math/primer-tour.js) prüft zusätzlich Hilfe, Tastatur, Lupe, Rückkehr und direkte Themenwahl. Nach dem Erzeugen des Szenenbuchs vergleicht die [Bildprobe](../../tools/math/primer-library-tour.js) pro Frage fünf Ansichten mit dem vollständigen Player-Modul, einschließlich eines Zwischenbilds und der reduzierten Bewegung. Die Option `--build` bei `math:uses` bleibt den Werkpaketen vorbehalten. Für die Navigation den Player neu starten, für die lokale Werkstatt `npm run math:scenes` wiederholen.
 

@@ -853,7 +853,8 @@
     "m06j01": "Sieben Körper um die Hochachse drehen, Bauteil herauslösen, parallelen Umriss und Draufsicht vergleichen. Echtprojektion, Kantenzahl und Kegeltangenten geprüft. Acht Ansichten mit Ziehen, Tastatur und Rückkehr.",
     "m06j02": "Parallele Frontprojektionen deckungsgleich, Aufsicht trennt Quader und Zylinder. Sichtbare und verdeckte Quaderkanten sowie Vergleich der Dächer an 14 Schnitten und neun weiteren Zeitpunkten in acht Ansichten kontrolliert.",
     "m06j03": "Alle 4.096 Höhenpläne geprüft. Beide kleinsten Lösungen akzeptiert. Neue Säule, Gegenbeispiel, Rücknahme, Touch und Tastatur in acht Ansichten geprüft.",
-    "m06j04": "Die 3 cm tiefe Kiste aus dem Grundriss aufbauen und im Schrägbild verkürzt zeichnen. Tiefenkanten mit 45° und halber Länge sowie drei verdeckte Kanten geprüft. 13 Schnitte, acht weitere Zeitpunkte und acht Ansichten."
+    "m06j04": "Die 3 cm tiefe Kiste aus dem Grundriss aufbauen und im Schrägbild verkürzt zeichnen. Tiefenkanten mit 45° und halber Länge sowie drei verdeckte Kanten geprüft. 13 Schnitte, acht weitere Zeitpunkte und acht Ansichten.",
+    "m06j05": "Kanten an Würfel- und Quadernetz vor dem Falten markieren. Alle 24 Teilkanten, 37 Faltstellungen und zwei überdeckte Deckel geprüft. 150 Antwortproben, Kontrast und Ebenen in acht Ansichten kontrolliert."
   },
   "resume": null
 }

@@ -5,13 +5,13 @@ import { chromium } from "playwright";
 import { parseArgs } from "node:util";
 
 const {values,positionals}=parseArgs({allowPositionals:true,options:{
-  extended:{type:"boolean"},help:{type:"boolean",short:"h"}
+  extended:{type:"boolean"},draft:{type:"boolean"},help:{type:"boolean",short:"h"}
 }});
 if(values.help){
-  console.log("npm run math:answers -- [--extended] [7F 12 m13k06 V8 …]");
+  console.log("npm run math:answers -- [--extended] [--draft] [7F 12 m13k06 V8 …]");
   process.exit();
 }
-const ids=exercises(positionals);
+const ids=exercises(positionals,{draft:values.draft});
 const source=await exerciseSource(ids);
 
 function inspect({ids,extended}){
