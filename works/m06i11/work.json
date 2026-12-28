@@ -1,0 +1,32 @@
+{
+  "name": "m06i11",
+  "title": {
+    "de": "Ein Garten für zwei Gruppen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 4.1,
+  "summary": {
+    "de": "Vergleiche zwei Gartenpläne und entscheide, ob die Saat auch bei einer gerundeten Höhenangabe reicht."
+  },
+  "description": {
+    "de": "Rechteck und Parallelogramm bei gleicher Grundseite und Höhe vergleichen. Saatmenge nach Fläche und Kosten nach Länge berechnen. Von der gerundeten Messung zur Spanne des Bedarfs und zu einer begründeten Bestellung gelangen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

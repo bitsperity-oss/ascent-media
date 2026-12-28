@@ -847,7 +847,8 @@
     "m06i07": "Ohne Schlupf und mit fester Randmarke abgerollt. Bogenlänge, Weg, Rückkehr und Messwerte mit drei Deckeln geprüft. Die Kreiszahl bleibt von den Näherungswerten getrennt. 14 Schnitte in acht Ansichten.",
     "m06i08": "Alle acht Keile einzeln starr bewegt. 16 Schnitte und acht Ansichten geprüft. Gemeinsame Schnittkanten, Bogensummen, Vergleichsflächen und unveränderte Fläche bis 512 Keile numerisch nachgerechnet.",
     "m06i09": "Nische, innere Messlinien, Kästchenschranken und zwei halbe Randbögen auf beiden Bildgrößen geprüft. Fünf Rückmeldungen mit Gegenproben, frühe Rundung führt auf 28,84 statt 28,85 m.",
-    "m06i10": "Zwei eigenständige Rechnungen für Halbkreise rechts und links mit echtem π und Ersatzschreibweise pi. Gespeicherte Selbstständigkeit, Bogen und Bestellung auf volle Zentimeter in acht Ansichten geprüft."
+    "m06i10": "Zwei eigenständige Rechnungen für Halbkreise rechts und links mit echtem π und Ersatzschreibweise pi. Gespeicherte Selbstständigkeit, Bogen und Bestellung auf volle Zentimeter in acht Ansichten geprüft.",
+    "m06i11": "Gleiche Saatfläche und verschieden lange Ränder. Exakte Grenzen der höhenabhängigen Fläche und kleinste sichere Zugabe von 5 g erklärt. Fünf Schritte mit eigener Nachricht und Selbsteinschätzung in acht Ansichten geprüft."
   },
   "resume": null
 }
