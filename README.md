@@ -6,7 +6,7 @@
 
 **Acht Jahresplaylists** unter Science → Mathematics, je zwölf Themen und neun
 zusätzliche Brücken ins Vorwissen. Die Jahrgänge 6 bis 13 sind im lokalen
-Player spielbar. In [Klasse 6](vision/mathematik/Klasse-6.md) führen 156 Werke
+Player spielbar. In [Klasse 6](vision/mathematik/Klasse-6.md) führen 157 Werke
 vom Bohnentisch bis zum Regenmesser. Der [Atlas](vision/mathematik/Atlas.html)
 enthält den ganzen Plan.
 

@@ -132,6 +132,10 @@ Haltet **6E13 · Zwei Kerben am alten Pegel** nach 57 Sekunden an. „Wenn die n
 
 **Für eine weitere Runde** wählt **6E14 · Drei Kerben für die Schleuse**. Das letzte Bild eignet sich für einen Papiervergleich. Zeichnet zwei gleich lange Strecken mit 12 und 28 gleich großen Abschnitten. „Die erste passende Stelle hat hier die Nummer 3 und dort die Nummer 7. Liegt sie an derselben Stelle?“ Legt die Strecken übereinander. Die Marken liegen jeweils ein Viertel der Strecke vom Start entfernt. Verlängert eine der Strecken und prüft noch einmal, ob derselbe Anteil auch dieselbe Länge bedeutet.
 
+**Neun Laternen zu Hause · 6E15**
+
+Zeichnet einen 60 cm langen Strich. Jede Laterne soll ein Neuntel bekommen. „Auf dem Lineal kann ich nur ganze Millimeter ablesen. Was bleibt übrig, wenn ich bei jedem Stück nach 66 mm aufhöre?“ Markiert die neun Abschnitte nacheinander. „Was bekommt jede noch dazu?“ Die sechs Millimeter am Ende gehören **allen neun zusammen**. Gleich verteilt bekommt jede Laterne noch zwei Drittel eines Millimeters. „Wie weit kämen wir, wenn wir stattdessen neunmal auf 67 mm aufrunden?“ Zum Vergleich fehlen dann 3 mm am ganzen Band. Das ist eine kleinere Version der sechs Meter aus der Denkprobe.
+
 **Auf einem Kassenzettel**
 Schreibt 1,76 € und 48 ct nebeneinander. Wie viel kosten beide Dinge zusammen? Nehmt zum Prüfen **6E05**. Haltet vor dem Tauschen der Zehncentstücke an und fragt, was die kleine Eins in der Rechnung mit den Münzen zu tun hat. Eine Rechnung ganz in Cent ist ein gleichwertiger Weg.
 

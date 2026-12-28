@@ -1,0 +1,32 @@
+{
+  "name": "m06e15",
+  "title": {
+    "de": "Neun Laternen im Garten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 7.833333333333333,
+  "summary": {
+    "de": "Ein Periodenstrich auf dem Zettel und neun Laternen im Garten. Wie viel Band fehlt, wenn du nach drei Stellen abschneidest?"
+  },
+  "description": {
+    "de": "Vier Meter Band für neun Laternen. Aus dem wiederkehrenden Rest entsteht eine Periode. Nun lies den Zettel in der anderen Richtung. Vergleiche die exakte Länge mit einem Schnitt nach drei Stellen. Erkläre die Sonderrolle der Neun und entwirf einen eigenen Auftrag mit gekürztem Nenner drei."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

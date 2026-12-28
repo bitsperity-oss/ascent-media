@@ -545,6 +545,14 @@
           "brief": "0,9 bis 0,99999 mit Rest und zehnfacher Vergrößerung. Keine Lücke zwischen 0,999 … und 1. Probe mit 3 · 1/3 = 3 · 0,333 … Zwei Schreibweisen derselben Zahl."
         },
         {
+          "id": "m06e15",
+          "title": "Neun Laternen im Garten",
+          "format": "D",
+          "seconds": 470,
+          "field": "decimal",
+          "brief": "Die Länge eines Bands aus einer Ziffer unter dem Periodenstrich zurückgewinnen. Mit neun gleich langen Stücken erklären, weshalb die Rechnung immer wieder denselben Rest liefert. Abschneiden, Vorperiode und den Sonderfall der Neun prüfen."
+        },
+        {
           "id": "m06e05",
           "title": "Spalten für die Centstücke",
           "format": "E",
