@@ -1,0 +1,32 @@
+{
+  "name": "m06k09",
+  "title": {
+    "de": "Welcher Samen wird es?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Events"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.1,
+  "summary": {
+    "de": "Zwei Farben, vier Samen. Welchen Unterschied macht das Zurücklegen für den nächsten Zug?"
+  },
+  "description": {
+    "de": "Unter der Annahme gleich wahrscheinlicher Einzelsamen die Chancen der beiden Farben begründen. Acht Ziehungen mit Zurücklegen verfolgen. Die beobachtete Häufigkeit von der Wahrscheinlichkeit trennen und die Regel ohne Zurücklegen untersuchen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
