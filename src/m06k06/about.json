@@ -1,0 +1,32 @@
+{
+  "name": "m06k06",
+  "title": {
+    "de": "Die Zelle, die beim Kopieren mitwandert"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 3.8666666666666667,
+  "summary": {
+    "de": "Schreibe die Summe und eine kopierbare Formel. Verfolge, wie eine Korrektur das Diagramm verändert."
+  },
+  "description": {
+    "de": "Zelladressen lesen, drei Häufigkeiten mit einer Summenformel zusammenfassen und die Spalte der Anteile durch Kopieren füllen. Einen festen Zeilenbezug am Fehler in B6 verstehen. Umordnen und Hinzufügen mit dem Diagramm überprüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
