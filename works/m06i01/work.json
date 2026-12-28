@@ -1,0 +1,32 @@
+{
+  "name": "m06i01",
+  "title": {
+    "de": "Eine Schnur, viele Beete"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 1.8333333333333333,
+  "summary": {
+    "de": "Verändere ein Beet mit zwölf Metern Schnur und vergleiche Meter am Rand mit Quadratmetern innen."
+  },
+  "description": {
+    "de": "Bei festem Umfang fünf ganzzahlige Rechtecke legen. Die Randstrecken und die Einheitsquadrate getrennt verfolgen, Seiten vertauschen und den größten Flächeninhalt unter den gezeigten Beeten suchen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

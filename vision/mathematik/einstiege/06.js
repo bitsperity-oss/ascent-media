@@ -89,4 +89,5 @@ export default {
   m06h10:"Eine diagonale Falte macht aus einem Blatt Papier zwei gleich große Hälften. Decken sie sich auch? Prüfe, wann eine Faltkante eine Spiegelachse ist und wann nur eine halbe Drehung hilft.",
   m06h11:"Eine Kerbe wandert zweimal über das Papier. Du kennst nur ihren Startpunkt. Kannst du die beiden Bewegungen durch eine einzige Spiegelung ersetzen?",
   m06h12:"Eine Bank für den Schulgarten soll am geraden Weg stehen und genau fünf Meter vom Baum entfernt sein. Findest du alle passenden Plätze? Erst das Zusammenspiel von Kreis und Lot entscheidet.",
+  m06i01:"Eine einzige zwölf Meter lange Schnur steckt dein Beet ab. Zieh an der roten Ecke. Wie viel Platz kannst du den Blüten schenken, ohne einen Zentimeter Schnur dazuzunehmen?",
 };
