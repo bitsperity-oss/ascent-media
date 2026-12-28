@@ -430,6 +430,14 @@
           "brief": "Drei flache Mulden auf einem Brett. Schiebe die 15 Kiesel einzeln oder in Gruppen hin und her. Eine Spur im Holz bleibt kurz sichtbar, die Gesamtzahl bleibt erhalten."
         },
         {
+          "id": "m07f09",
+          "title": "Denk dir eine Zahl",
+          "format": "F",
+          "seconds": 172,
+          "field": "expr",
+          "brief": "Ein Zahlentrick endet immer bei drei. Ein zugebundener Beutel steht für die gedachte Zahl: 2x+6, die Hälfte x+3, minus x bleibt 3. Danach mit zehn statt sechs, Ergebnis fünf."
+        },
+        {
           "id": "m07f02",
           "title": "Der Stein in der Mitte",
           "format": "E",
