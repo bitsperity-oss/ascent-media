@@ -20,7 +20,7 @@ const map=board({base,operations:["angle","median","mid","cross","circle"],paper
     const {center}=checkCenter(base,record.values.steps);
     spokes(ctx,p,center,Object.values(base),{disk:1});
   }});
-shortTest({decoration:false,lead:"Ein Brunnen für die drei Häuser aus dem Abendfilm. Wir messen gerade Strecken im ebenen Plan. Die Häuser liegen nicht auf einer Geraden.",
+shortTest({decoration:false,lead:"Wir messen die Wege in gerader Linie. Die drei Häuser liegen nicht auf einer Geraden.",
  steps:[{tag:"Lageplan",title:"Gleiche Luftlinie",widget:map,
     question:"Wähle passende Hilfslinien und bestimme ihren Schnitt. Gesucht ist ein Punkt, von dem alle drei Häuser gleich weit entfernt sind.",
     fields:[choice("model","Warum reicht dieser Plan für echte Gehzeiten noch nicht?",{

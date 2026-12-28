@@ -38,7 +38,7 @@ const trace=reveal({paper:"linen",alt:"Zwei Streifen sind 30 und 18 Einheiten la
       });
     }
   }});
-exercise({lead:"Quadrate liegen Kante an Kante. Nichts überlappt, keine Platte wird geschnitten.",decoration:false,
+exercise({lead:"Die Platten liegen Kante an Kante. Keine überlappt.",decoration:false,
   steps:[{title:"Welche Größe passt?",tag:"Pflastern",question:"Ein Hof ist 30 Einheiten lang und 18 breit. Stelle die größte passende ganze Kantenlänge ein. Wie viele Platten brauchst du?",
     widget:field,validate:({side=7})=>{
       if(30%side||18%side)return "Es bleibt ein Rand. Die Kante muss sowohl 30 als auch 18 ohne Rest teilen.";

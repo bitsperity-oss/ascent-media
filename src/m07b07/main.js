@@ -42,7 +42,7 @@ function taper({ctx,p,model}){
     label(ctx,"weniger als ⅔ des Inhalts",383,375,{size:25,color:p.ink});
   }
 }
-exercise({decoration:false,lead:"Eine gerade Kanne hat von unten bis oben dieselbe Querschnittsfläche.",
+exercise({decoration:false,lead:"Die Kanne ist unten genauso breit wie oben.",
   steps:[{tag:"Rekonstruieren",title:"Der einzige erhaltene Strich",question:"450 ml füllen genau 3/5 der Kanne. Wie viel umfasst ein Fünftel? Wie viel passt hinein, wenn die Kanne voll ist?",
     paint:jug,paper:"linen",alt:"Eine gleichmäßige Skala mit fünf Abschnitten. Der dritte Strich bedeutet 450 ml.",
     fields:[number("fifth","Ein Fünftel",150,{unit:"ml",wrong:"Die 450 ml reichen bis zum dritten Strich. Verteile sie auf drei Abschnitte."}),

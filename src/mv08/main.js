@@ -33,7 +33,7 @@ function equal(a,b,c,first){
 const missing=(n,sum)=>number("missing","Zahl im Kästchen",n,{wrong:s=>Number(s)===sum?
   "Das ist der Wert der ganzen Seite. Rechts steckt schon ein Teil davon. Wie viel fehlt bis zur Summe?":
   "Setze deine Zahl ins Kästchen ein. Vergleiche dann die beiden Summen."});
-bridge({lead:"Ein Kiesel steht für eins. Die beiden Reihen sollen gleich viele Kiesel enthalten.",
+bridge({lead:"Ein Kiesel steht für eins.",
   first:{title:"Eine Lücke vor dem Plus",question:"8 + 4 = □ + 5. Welche Zahl muss anstelle des Kästchens stehen?",
     fields:[missing(7,12)],paint:equal(8,4,5,true),paper:"meadow",
     alt:"Obere Reihe mit acht und vier Kieseln. Unten eine verdeckte Gruppe und fünf Kiesel.",

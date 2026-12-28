@@ -189,7 +189,7 @@ export default {
     [124.3,"paper"], [133,"line",-0.1,0.1], [136,"tap"], [139.4,"glint"]],
   m07j05: "Zwei fast gleiche Zahlen, und im Bild sieht die eine doppelt so groß aus. Wie macht ein Diagramm das, ohne zu lügen?",
   m07j06: "Beim Abschreiben rutscht eine Null dazu. Welche Ergebnisse geraten dadurch völlig durcheinander, und welches lässt sich kaum stören?",
-  m07j07: "Die Zeitung meldet vierzehn trockene Tage für das ganze Dorf. Gemessen wurde unter einem Dach. Was darfst du daraus schließen?",
+  m07j07: "Vierzehnmal steht null im Messbuch. Kein einziger Tropfen. Hat es wirklich nicht geregnet, oder steckt etwas anderes dahinter?",
   m07k01: ["Zwei Steine, zwei Blicke. Ist erst Kupfer, dann Blau dasselbe wie erst Blau, dann Kupfer? Beim Zufall kommt es genau darauf an.", 3,
     [0,"flow",-0.4,0.4,0.7], [8,"flow",0.3,-0.3,0.6], [17.3,"wind",-0.3,0.3,0.4], [32,"line",-0.3,0],
     [38.3,"line",0,0.3], [47,"drop"], [52,"line",0.3,0], [56.3,"glint"], [64.9,"scatter"]],

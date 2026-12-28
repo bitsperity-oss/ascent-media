@@ -40,7 +40,7 @@ function measure(parts){
     });
   };
 }
-bridge({lead:"Kanne und Glas haben denselben geraden Querschnitt.",decoration:false,
+bridge({lead:"Kanne und Glas sind gleich breit.",decoration:false,
   first:{title:"In Viertellitern",question:"Ein Glas fasst ¼ l. Wie viele volle Gläser erhältst du aus 1½ l? Rechne ohne Rest.",
     fields:[number("cups","Anzahl der Gläser",6,{wrong:"Multiplizieren mit ¼ gäbe den vierten Teil der Kanne. Gesucht ist, wie oft ¼ l in die Kanne passt."})],
     paint:measure(6),paper:"tide",alt:"Eine Kanne mit anderthalb Litern und ein volles Viertelliterglas bilden die Maßstäbe.",

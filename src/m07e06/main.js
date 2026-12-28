@@ -44,7 +44,7 @@ const later=reveal({paper:"tide",alt:"Der neue Vorrat nach einer Zunahme von 25 
    if(model.show)brace(ctx,80,560,253,26,p.mark);
    label(ctx,model.done?"Gestern  48 l":"Gestern  ? l",model.show?320:380,322,{color:p.mark,size:34});
  }});
-exercise({decoration:false,lead:"Welcher Anteil ist bekannt? Halte deinen Ansatz fest. Für beide Versuche gibt es eine eigene Auswertung.",
+exercise({decoration:false,lead:"Überlege zuerst, welchen Anteil du schon kennst.",
  steps:[{tag:"Verlust",title:"Über Nacht",question:"Ein Fass verliert 20 % seines Wassers. Es bleiben 40 l. Wie viel Prozent der alten Menge sind noch da? Wie viele Liter waren es vorher?",
    widget:yesterday,fields:[
     number("p","Verbliebener Anteil",80,{unit:"%",wrong:"20 % sind verloren. Ergänze auf das ganze Fass von gestern."}),

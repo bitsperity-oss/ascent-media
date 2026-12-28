@@ -41,7 +41,7 @@ const portion=n=>number("size","Samen je Tütchen",n,{wrong:s=>Number(s)===n/2?
   "Diese Größe passt. Kannst du benachbarte Portionen auf beiden Seiten paarweise zusammenlegen?":
   "Prüfe beide Reihen. Die Größe muss auch den Unterschied der beiden Anzahlen teilen."});
 
-bridge({lead:"Zwei Sorten, nur eine Größe. Jeder Samen soll in ein Tütchen.",
+bridge({lead:"Erbsen und Bohnen bleiben getrennt.",
   first:{title:"Erbsen und Bohnen",question:"Du hast 18 Erbsen und 24 Bohnen. Alle Tütchen sollen gleich viele Samen und nur eine Sorte enthalten. Wie viele Samen passen dann höchstens in jedes?",
     fields:[portion(6)],paint:rows(18,24),paper:"linen",alt:"Eine Reihe mit 18 Erbsen, darunter 24 Bohnen.",
     explain:"In Dreiergruppen gehen beide Reihen auf. Fasse immer zwei Gruppen zusammen. Sechs Bohnen ragen über die Erbsenreihe hinaus.",

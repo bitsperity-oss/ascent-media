@@ -22,7 +22,7 @@ const oct=reveal({paper:"night",duration:4,
    label(ctx,model.done?"6 Dreiecke":"? Dreiecke",570,196,{size:33,color:p.mark});
    if(model.done)label(ctx,"1080°",570,279,{size:48,color:p.ink,face:"Fraunces"});
  }});
-exercise({decoration:false,lead:"Wir betrachten konvexe Vielecke mit echten Ecken. Jede Diagonale verläuft im Inneren. Zeichne zuerst ein schiefes Viereck ABCD mit der Diagonalen AC.",
+exercise({decoration:false,lead:"Keine Ecke zeigt nach innen. Solche Vielecke heißen konvex. Zeichne zuerst ein schiefes Viereck ABCD mit der Diagonalen AC.",
  steps:[proof({tag:"Viereck",title:"Warum sind es 360°?",question:"Begründe die Winkelsumme mit der Diagonalen AC. Du kannst einen eigenen Text schreiben oder die tragenden Aussagen auswählen und ordnen.",
     cards:{
      split:{text:"Die Teilwinkel bei A und C ergänzen sich zu den ursprünglichen Innenwinkeln. B und D bleiben unverändert.",needs:["cut"]},

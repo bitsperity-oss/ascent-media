@@ -32,7 +32,7 @@ const flowers=reveal({paper:"dusk",alt:"Beide Blüten öffnen sich bei null. Die
       });
     }
   }});
-shortTest({decoration:false,lead:"Hier folgen zwei erfundene Blüten ganz genauen Uhren.",
+shortTest({decoration:false,lead:"Die beiden Blüten sind erfunden. Sie halten ihre Zeiten ganz genau ein.",
  steps:[{title:"Das erste Wiedersehen",question:"Beide beginnen jetzt, sich zu öffnen. Die helle Blüte wiederholt das alle 12 Stunden, die rote alle 18. Wann beginnen beide zum nächsten Mal gemeinsam?",
    widget:flowers,fields:[
      number("time","Zeit ab jetzt",meet,{unit:"h",wrong:s=>{

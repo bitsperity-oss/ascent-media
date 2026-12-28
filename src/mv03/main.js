@@ -34,7 +34,7 @@ function mark(goal) {
 const check=goal=>({position:i})=>i==null?"Setze die Fahne auf die Strecke.":i!==goal?
   "Miss vom Start aus. Vier Abschnitte ergeben eine Einheit. Du hast "+i+" von "+goal+" Viertelschritten markiert.":null;
 
-bridge({lead:"Eine ganze Etappe geht von 0 bis 1. Dahinter geht der Weg weiter.",decoration:false,
+bridge({lead:"Eine ganze Etappe geht von 0 bis 1.",decoration:false,
   first:{title:"Wo liegt 5/4?",question:"Tippe auf die Strecke oder bewege die Fahne mit den Pfeiltasten. Markiere 5/4 und trage die zugehörige Dezimalzahl ein.",
     widget:mark(5),validate:check(5),
     fields:[number("decimal","Lage als Dezimalzahl",1.25,{check:s=>/^(?:0*1[,.]250*)$/.test(s)||"Schreibe die Lage in Dezimalschreibweise. Ein Viertel entspricht 0,25."})],

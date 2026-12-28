@@ -30,7 +30,7 @@ const next=reveal({paper:"linen",alt:"Sechs unabhängige Würfe eines fairen Wü
      label(ctx,"3 von 6 sind ungerade",380,378,{color:p.ink,size:26});
    });
  }});
-exercise({decoration:false,lead:"„Nach sechs geraden Zahlen ist eine ungerade überfällig“, sagt Nora. Der Würfel ist fair und alle Würfe sind unabhängig.",
+exercise({decoration:false,lead:"„Eine ungerade Zahl ist überfällig“, sagt Nora. Der Würfel ist fair, und kein Wurf beeinflusst den nächsten.",
  steps:[{tag:"Würfel",widget:next,title:"Hat Nora recht?",
   question:"Die letzten sechs Würfe waren 6, 4, 4, 2, 6 und 2. Wie groß ist die Chance auf eine ungerade Zahl im nächsten Wurf?",
   fields:[number("p","Wahrscheinlichkeit als Bruch", "1/2",{wrong:"Prüfe, wie viele Augenzahlen ungerade sind. Werden Seiten nach dem Wurf entfernt?"}),

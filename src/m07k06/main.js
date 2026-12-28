@@ -28,7 +28,7 @@ function collect(target){
     solution:target===7?"Von (1 | 6) bis (6 | 1) gibt es genau einen blauen Partner je roter Zahl. Das ergibt 6/36 = 1/6.":
       "Die einzige Möglichkeit ist (1 | 1). Sie besetzt genau eines der 36 Felder. Das Tauschen ergibt dasselbe Paar."};
 }
-shortTest({decoration:false,lead:"Ein roter und ein blauer Würfel sind fair und fallen unabhängig. Ist die Augensumme 7 genauso wahrscheinlich wie die Augensumme 2?",
+shortTest({decoration:false,lead:"Ein roter und ein blauer Würfel. Beide sind fair, keiner beeinflusst den anderen.",
  steps:[collect(7),collect(2),{tag:"Vergleich",title:"Elf Summen, elf gleiche Chancen?",paper:"night",
    alt:"Die Summe 7 belegt sechs markierte Felder. Die Summe 2 belegt nur das Feld links oben.",
    paint({ctx,p}){

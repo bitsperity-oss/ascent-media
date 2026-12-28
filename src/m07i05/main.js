@@ -39,7 +39,7 @@ const drawing=board({base,operations:["mid","median","angle","cross","foot","cir
       normal(ctx,p,center,base[item.y[0]],base[item.y[1]],{ink:p.ink,n:2});
     }
   }});
-exercise({decoration:false,lead:"Ein rundes Beet soll alle drei Gartenwege von innen berühren. Sie bilden die Seiten des Dreiecks ABC.",
+exercise({decoration:false,lead:"Das Beet soll alle drei Wege von innen berühren. Die Wege sind die Seiten des Dreiecks ABC.",
  steps:[{title:"Zeichne den Inkreis",widget:drawing,
    question:"Konstruiere zwei passende Hilfslinien und schneide sie. Fälle vom Schnittpunkt je ein Lot auf AB, BC und CA. Lege zuletzt den Kreis durch einen Lotfuß.",
    fields:[choice("why","Warum bestimmt schon das erste Linienpaar den Mittelpunkt?",{

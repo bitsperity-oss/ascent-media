@@ -18,7 +18,7 @@ const field=reveal({duration:5,paper:"night",
      }});
    if(model.done)label(ctx,"3 · 8 = 4 · 6",380,361,{color:p.mark,size:36});
  }});
-exercise({decoration:false,lead:"Ein Versuch, dann eine andere Frage. Du kannst einen Hinweis aufrufen und dich anschließend neu prüfen.",
+exercise({decoration:false,lead:"Alle Hähne sind gleich stark.",
  steps:[{tag:"Zeit",title:"Noch ein Hahn",question:"Drei gleiche Hähne füllen ein leeres Fass in 8 min. Wie lange brauchen vier? Alle laufen gleichzeitig und jeder liefert gleich viel pro Minute wie zuvor.",
   widget:field,fields:[number("t","Zeit mit vier Hähnen",6,{unit:"min",wrong:s=>s==="7"?
    "Ein Hahn mehr spart nicht immer eine Minute. Welche Arbeit leisten vier Hähne in sieben Minuten?":"Die Zahl der Hähne wächst um den Faktor 4/3. Die Zeit sinkt um den umgekehrten Faktor."}),
