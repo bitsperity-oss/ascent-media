@@ -89,48 +89,48 @@ sequence([
   ]},
   {paint:shape,paper:"tide",lines:[
     [24,"Der griechische Buchstabe μ, gesprochen Mü, bezeichnet den Erwartungswert. Die Normaldichte ist symmetrisch zu der Senkrechten durch μ."],
-    [32,"Beim Verschieben ändern sich alle Positionen um denselben Betrag. Die Abstände zur Mitte bleiben gleich. Auf jeder Seite liegt die Hälfte der Wahrscheinlichkeit."],
+    [32,"Verschiebe alle Werte um dieselbe Zahl. Die Abstände zur Mitte bleiben gleich. Auf jeder Seite liegen weiterhin 50 %."],
     [40,"σ, gesprochen Sigma, ist die Standardabweichung. Wird sie doppelt so groß, liegen die beiden Wendestellen doppelt so weit von der Mitte weg."],
     [48,"Die Gipfelhöhe halbiert sich beim Verdoppeln der Breite. Beim Zurückgehen verdoppelt sie sich wieder. Die gesamte Fläche bleibt eins."]
   ]},
   {paint:formula,paper:"clay",lines:[
     [56,"Die Formel bündelt beides. Die Abkürzung exp bedeutet e hoch dem gesamten Ausdruck in der Klammer. Sigma muss positiv sein."],
-    [64,"Ziehe die Mitte ab und teile durch Sigma. Das Ergebnis zählt Standardabweichungen mit Vorzeichen. Durch das Quadrieren führen gleiche Abstände links und rechts zur selben Höhe."],
+    [64,"Ziehe μ ab und teile durch σ. Das zählt Standardabweichungen mit Vorzeichen. Im Quadrat ergeben gleiche Abstände dieselbe Höhe."],
     [72,"In der Mitte steht im Exponenten null. Dort ist der Exponentialfaktor eins, sonst kleiner. Den Gipfel bestimmt also allein der Vorfaktor."],
     [80,"Für die Normierung nutzen wir hier einen Satz ohne Beweis. Das Gaußsche Integral über die unnormierte Standardglocke ist Wurzel aus zwei Pi."],
     [88,"Division durch diesen Wert macht die Fläche eins. Eine Streckung der Breite mit Sigma verlangt zusätzlich die Division der Höhe durch Sigma."]
   ]},
   {paint:turns,paper:"linen",lines:[
     [96,"Woher kennen wir die Wendestellen? Die Kettenregel liefert die erste Ableitung der Dichte. Vor μ ist sie positiv, dahinter negativ."],
-    [104,"Noch einmal ableiten. Die Produktregel liefert den Beitrag minus f durch Sigma Quadrat und einen zweiten aus der Ableitung von f. Der gemeinsame Nenner ist Sigma hoch vier."],
-    [112,"Die Dichte bleibt positiv. Das Vorzeichen der zweiten Ableitung hängt deshalb am Zähler. Seine Nullstellen liegen jeweils eine Standardabweichung von μ entfernt."],
-    [120,"Dazwischen ist die zweite Ableitung negativ, außen positiv. Beide Stellen sind echte Krümmungswechsel. Ihr Abstand zur Mitte macht Sigma in der Zeichnung sichtbar."]
+    [104,"Leite mit der Produktregel nochmals ab. Ein Term ist −f/σ², der andere enthält f′. Bringe beide auf den Nenner σ⁴."],
+    [112,"Die Dichte ist positiv. Also entscheidet der Zähler über das Vorzeichen von f″. Seine Nullstellen liegen bei μ − σ und μ + σ."],
+    [120,"Dazwischen ist f″ negativ, außen positiv. An beiden Stellen wechselt die Krümmung. Der Abstand zur Mitte zeigt jeweils σ."]
   ]},
   {paint:origin,paper:"meadow",lines:[
-    [129,"Zurück zu Halmlängen. Wir betrachten ein neues Normalmodell mit Mittelwert 40 Zentimeter und Standardabweichung 3 Zentimeter. Uns interessiert der Bereich von 37 bis 46."],
+    [129,"Für eine zweite Wiese modellieren wir die Halmlänge mit μ = 40 cm und σ = 3 cm. Wie wahrscheinlich sind 37 bis 46 cm?"],
     [137,"Zuerst verschieben wir den Nullpunkt um 40 Zentimeter. Die Form bleibt unverändert. Nur die Zahlen an den Messmarken wechseln."],
     [145,"Jetzt reicht unser Bereich von minus drei bis plus sechs Zentimeter relativ zur Mitte. Seine Breite ist immer noch neun Zentimeter."]
   ]},
   {paint:squeeze,paper:"night",lines:[
     [153,"Wir wollen statt Zentimetern Standardabweichungen zählen. Dazu ändern wir jetzt die Einheit auf der waagerechten Achse. Die Fläche wandert mit."],
-    [161,"Beim Teilen der Breiten muss jede zugehörige Höhe mit demselben Teiler multipliziert werden. Sonst hätte dasselbe Ereignis plötzlich eine andere Wahrscheinlichkeit."],
-    [169,"Am Ende teilen wir die Zentimeterwerte durch drei. Zugleich verdreifacht sich die Dichte. Aus minus drei wird minus eins, aus plus sechs wird plus zwei."]
+    [161,"Teile jede Breite durch einen positiven Faktor. Multipliziere die Dichte damit. So bleibt die Fläche gleich."],
+    [169,"Teile die Abweichungen in Zentimetern durch drei. Die Dichte verdreifacht sich. Aus −3 wird −1, aus +6 wird +2."]
   ]},
   {paint:rule,paper:"tide",lines:[
-    [177,"In einem Schritt lautet die Umrechnung z gleich x minus μ, geteilt durch σ. Die neue Variable Z hat Erwartungswert null und Standardabweichung eins."],
+    [177,"In einem Schritt gilt z = (x − μ)/σ. Die neue Variable Z hat Erwartungswert null und Standardabweichung eins."],
     [185,"Auf dem Rückweg ist x gleich μ plus σ mal z. Ein Streifen der Breite dz auf der neuen Achse entspricht also der Breite σ mal dz auf der alten."],
     [193,"Darum ist die neue Höhe φ von z gleich σ mal der alten Höhe an der zugehörigen Stelle x. Höhe mal Breite bleibt für jeden Streifen gleich."]
   ]},
   {paint:standard,paper:"linen",lines:[
-    [201,"Setze den Rückweg in die Formel ein. μ fällt in der Differenz weg, σ kürzt sich heraus. Für alle Normalverteilungen erhalten wir dieselbe Standardglocke."],
-    [209,"Das kleine Phi bezeichnet hier ihre Dichte. Das große Phi bezeichnet die Verteilungsfunktion. Sie sammelt von ganz links bis zur Grenze z die Fläche auf."],
-    [217,"Für Zahlenwerte verwenden wir eine Tabelle oder eine numerische Integration. Die Stammfunktion der Glocke lässt sich nicht durch elementare Funktionen ausdrücken."]
+    [201,"Setze den Rückweg ein. μ fällt in der Differenz weg, σ kürzt sich heraus. Für jede Normalverteilung bleibt die Standardglocke."],
+    [209,"Das kleine φ bezeichnet die Dichte, das große Φ die Verteilungsfunktion. Sie sammelt die Fläche von ganz links bis z."],
+    [217,"Die Stammfunktion der Glocke ist nicht durch elementare Funktionen darstellbar. Für Werte helfen Tabellen oder numerische Integration."]
   ]},
   {paint:interval,paper:"meadow",lines:[
     [225,"Unsere Grenzen liegen eine Standardabweichung links und zwei rechts von der Mitte. Gesucht ist die Fläche von minus eins bis plus zwei."],
-    [233,"Wir nehmen die gesamte Fläche links von zwei und ziehen die Fläche links von minus eins ab. Das ist großes Phi von zwei minus großes Phi von minus eins."],
+    [233,"Nimm die ganze Fläche links von 2. Ziehe die Fläche links von −1 ab. Das ist Φ(2) − Φ(−1)."],
     [241,"Numerisch sind das rund 0,97725 minus 0,15866. Im Modell liegen etwa 81,86 Prozent der Halme zwischen 37 und 46 Zentimetern."],
-    [249,"Das ist eine Aussage des Modells. Die Normalglocke reicht sogar in den negativen Bereich, in dem eine reale Halmlänge unmöglich ist."],
+    [249,"Das gilt im Modell. Die Normalglocke reicht sogar ins Negative. Ein Halm kann keine negative Länge haben."],
     [256,"Prüfe bei echten Messungen, ob die Glocke gerade im betrachteten Bereich eine gute Näherung ist."]
   ]}
 ],{cover:4.7});
