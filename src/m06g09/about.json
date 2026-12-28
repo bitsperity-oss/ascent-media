@@ -1,0 +1,32 @@
+{
+  "name": "m06g09",
+  "title": {
+    "de": "Ein Beet mit hundert Feldern"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2.1,
+  "summary": {
+    "de": "Zwei rote und drei helle Blüten. Erkenne den Unterschied zwischen 2 zu 3 und 2 von 5."
+  },
+  "description": {
+    "de": "Ein Pflanzmuster auf hundert Plätze übertragen, Verhältnis und Anteil unterscheiden und zwei Fünftel als 40 Hundertstel, 0,4 und 40 Prozent deuten. Abschließend die Bezugsgruppe wechseln."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
