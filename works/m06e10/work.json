@@ -1,0 +1,32 @@
+{
+  "name": "m06e10",
+  "title": {
+    "de": "Die Schnur reicht gerade eben"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.5,
+  "summary": {
+    "de": "Plane die fünf Zuschnitte. Rechne den gesamten Verlust genau einmal ein und entscheide, ob die Schnur reicht."
+  },
+  "description": {
+    "de": "Du bestimmst den Bedarf in Metern und den verbleibenden oder fehlenden Rest in Zentimetern. Die zweite Bestellung hat andere Maße. Am Schluss kannst du die Längen am gemeinsamen Nullpunkt vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
