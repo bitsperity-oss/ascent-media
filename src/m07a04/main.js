@@ -107,13 +107,13 @@ sequence([
     [64,"Der Rest ist null. Die letzte positive Länge war 6. Warum ist gerade sie die gesuchte?","12 = 2 · 6 + 0"]
   ]},
   {paint:reversible,paper:"tide",lines:[
-    [71,"Betrachte einen Schnitt. In die Länge a passt b zweimal hinein. Den Rest nennen wir r.","30 = 2 · 12 + 6"],
-    [78,"Nimm beide Kopien weg. Wenn a und b aus ganzen Stücken der Länge d bestehen, was ist dann mit dem Rest?","r = a − 2b"],
-    [85,"Probiere d gleich drei. Jeder abgezogene Streifen enthält vier solcher Stücke. Die letzten zwei Dreierstücke bleiben ungeteilt.","30 − 2 · 12 = 6"],
-    [93,"Gehe rückwärts. Die Länge d teile b und den Rest. Lege die beiden Kopien von b wieder an den Rest.","a = 2b + r"],
-    [101,"Auch der ganze Streifen besteht dann aus vollen Stücken. Wir haben also weder gemeinsame Teiler verloren noch neue hinzugewonnen."],
-    [110,"In a passen q ganze Kopien von b. Bei der Division mit Rest bleibt weniger als b übrig, manchmal auch null.","a = q · b + r       0 ≤ r < b"],
-    [119,"Ein Teiler von a und b teilt auch a − q · b, also r. Ein Teiler von b und r teilt q · b + r, also a. Der ggT bleibt gleich.","ggT(a, b) = ggT(b, r)"]
+    [71,"Jetzt schauen wir genau hin. Der lange Streifen heißt a, der kurze heißt b. Rechts bleibt ein Rest, er heißt r.","30 = 2 · 12 + 6"],
+    [78,"Stell dir vor, a und b bestehen beide aus lauter gleich langen Stücken. Nimm b zweimal weg. Was ist dann mit dem Rest?","r = a − 2b"],
+    [85,"Probier es mit Dreierstücken. In jedem kurzen Streifen stecken vier. Rechts bleiben genau zwei übrig, keines ist zerschnitten.","30 − 2 · 12 = 6"],
+    [93,"Nun rückwärts. Der kurze Streifen und der Rest gehen in Dreierstücke auf. Leg b zweimal wieder an.","a = 2b + r"],
+    [101,"Auch der lange Streifen geht dann auf. Beim Abschneiden geht also kein gemeinsamer Teiler verloren, und keiner kommt dazu."],
+    [110,"Das klappt auch, wenn b öfter hineinpasst, zum Beispiel q-mal. Der Rest ist immer kürzer als b, manchmal ist er null.","a = q · b + r       0 ≤ r < b"],
+    [119,"Darum darfst du das große Paar gegen das kleinere tauschen. Der größte gemeinsame Teiler, kurz ggT, bleibt derselbe.","ggT(a, b) = ggT(b, r)"]
   ]},
   {paint:chain(84,60,0,42),paper:"clay",lines:[
     [129,"Teste das Verfahren mit 84 und 60. Wie lang ist der erste Rest?"],

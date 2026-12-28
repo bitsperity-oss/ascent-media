@@ -28,7 +28,7 @@ function cut(a,b,c,cell){
     }
   };
 }
-bridge({lead:"Die Zahlen an den Kanten sagen dir, wie viele Würfel dort nebeneinander liegen.",
+bridge({decoration:false,lead:"Die Zahlen an den Kanten sagen dir, wie viele Würfel dort nebeneinander liegen.",
   first:{title:"Was steckt hinter der Wand?",question:"Ein voller Quader ist zwei Würfel breit, drei tief und vier hoch. Wie viele kleine Würfel enthält er insgesamt?",
     fields:[number("all","Zahl der Würfel",24,{wrong:"Sieh dir die von oben betrachtete Schicht an. Auch tief im Stapel ist jede Schicht vollständig."})],
     paint:cut(2,3,4,50),paper:"night",

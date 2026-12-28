@@ -50,7 +50,7 @@ function redraw({ctx,w,h,p,model}){
   } catch { /* Invalid text leaves the original diagram intact. */ }
   garden({ctx,w,h,p,model:{n:constant?9:8,b:narrow?3:2,check:!!model.last,variable:true}});
 }
-exercise({
+exercise({decoration:false,
   lead:"Jeder Stab ist genau eine Einheit lang.",
   steps:[
     {tag:"Rand",title:"Schließe den Zaun",

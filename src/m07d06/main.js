@@ -18,7 +18,7 @@ const wait=columns({xs,ys:[12,6,3],headings:["Rate in l/min","Zeit in min","Rate
   wrong:n=>"Wie oft passen "+n+" Liter in 24 Liter?",
   probe:(v,n)=>v.mul(n),compare:"Sind in jedem Becken 24 Liter?"});
 
-exercise({lead:"Hinter den gleichen Zahlen stecken verschiedene Größen. Lies vor dem Rechnen die Einheiten.",
+exercise({decoration:false,lead:"Hinter den gleichen Zahlen stecken verschiedene Größen. Lies vor dem Rechnen die Einheiten.",
  steps:[
   {title:"Wie viel fließt zu?",tag:"Menge",question:"Ein Bach speist ein leeres Becken gleichmäßig mit 3 l/min. Trage die Wassermengen ein.",
     widget:fill.widget,fields:[...fill.fields,

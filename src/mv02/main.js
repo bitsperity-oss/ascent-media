@@ -4,7 +4,7 @@ import { group,line,label,box,brace } from "../../shared/math/view/draw.js";
 import { ellipse,gradient } from "../../shared/math/view/surface.js";
 
 function seed(ctx,x,y,b,i) {
-  group(ctx,{x,y,angle:Math.cos(73*i)*.4},()=>{
+  group(ctx,{x,y,angle:Math.cos(73*i)*.4,sx:1.24},()=>{
     ellipse(ctx,2,4,8,11);
     ctx.fillStyle="#65391435";ctx.fill();
     ellipse(ctx,0,0,b?8:9,b?13:9);
@@ -20,12 +20,12 @@ function rows(a,b){
       const y=122+138*j;
       const move=m.range(.1,1.3);
       for(let i=0;i<count;i++){
-        const s=(1-move)*(70+576*(i+.5)/count)+move*(78+cell*(i+.5));
-        seed(ctx,s,y+Math.sin(i*42)*25*(1-move),j,i);
+        const s=(1-move)*(70+644*(i+.5)/count)+move*(78+cell*(i+.5));
+        seed(ctx,s,y+Math.sin(i*42)*31*(1-move),j,i);
       }
       label(ctx,count,39,y,{size:35,color:p.ink});
       for(let i=0;i<count/n;i++) group(ctx,{opacity:m.stagger(i,.11,1.3,.52)},()=>{
-        box(ctx,78+i*n*cell+1,y-26,n*cell-2,52,null,10,p.mark);
+        box(ctx,78+i*n*cell+1,y-29,n*cell-2,58,null,10,p.mark);
       });
     }
     group(ctx,{opacity:m.range(1.7,2.4)},()=>{
@@ -41,7 +41,7 @@ const portion=n=>number("size","Samen je Tütchen",n,{wrong:s=>Number(s)===n/2?
   "Diese Größe passt. Kannst du benachbarte Portionen auf beiden Seiten paarweise zusammenlegen?":
   "Prüfe beide Reihen. Die Größe muss auch den Unterschied der beiden Anzahlen teilen."});
 
-bridge({lead:"Erbsen und Bohnen bleiben getrennt.",
+bridge({decoration:false,lead:"Erbsen und Bohnen bleiben getrennt.",
   first:{title:"Erbsen und Bohnen",question:"Du hast 18 Erbsen und 24 Bohnen. Alle Tütchen sollen gleich viele Samen und nur eine Sorte enthalten. Wie viele Samen passen dann höchstens in jedes?",
     fields:[portion(6)],paint:rows(18,24),paper:"linen",alt:"Eine Reihe mit 18 Erbsen, darunter 24 Bohnen.",
     explain:"In Dreiergruppen gehen beide Reihen auf. Fasse immer zwei Gruppen zusammen. Sechs Bohnen ragen über die Erbsenreihe hinaus.",

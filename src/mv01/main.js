@@ -29,7 +29,7 @@ function crates(id,answer) {
       "Vier Kisten fassen erst 96 Nüsse. Wie viel passt in die zehnfache Anzahl? Ziehe das von der Ernte ab."});
 }
 
-bridge({lead:"Schätze zuerst. Rechne danach auf dem Papier oder im Kopf.",
+bridge({decoration:false,lead:"Schätze zuerst. Rechne danach auf dem Papier oder im Kopf.",
   first:{title:"Die Haselnussernte",question:"1 008 Nüsse kommen in Kisten zu je 24 Stück. Wie viele Kisten brauchst du, wenn keine Nuss übrig bleibt?",
     fields:[crates("count",42)],paint:harvest(1008),paper:"meadow",alt:"Eine Kiste mit vier Reihen zu je sechs Nüssen.",
     explain:"Vier Zehnerreihen von Kisten fassen 960 Nüsse. Was bleibt übrig?",

@@ -2,7 +2,9 @@ import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number } from "../../shared/math/tasks/answer.js";
 import { portion } from "../../shared/math/tasks/portion.js";
 import { strip } from "../../shared/math/view/amount.js";
-import { box,label,line } from "../../shared/math/view/draw.js";
+import { box,label,line,group } from "../../shared/math/view/draw.js";
+import { ellipse,gradient } from "../../shared/math/view/surface.js";
+import { reveal } from "../../shared/math/tasks/reveal.js";
 
 const pieces=portion({paper:"tide",start:2,limit:8,unit:"ausgewählt",
   alt:"Obere Strecke ein Liter, gefüllt zu zwei Dritteln. Die untere Strecke hat genau die Länge des gefüllten Anteils.",
@@ -24,7 +26,32 @@ const pieces=portion({paper:"tide",start:2,limit:8,unit:"ausgewählt",
     }
   }});
 
-shortTest({lead:"Stelle deine Lösung als Bild her. Die Strecke oben bleibt ein ganzer Liter.",
+function bowl(ctx,x,y,r,fill){
+  const inside=()=>{ctx.beginPath();ctx.moveTo(x-r,y);ctx.bezierCurveTo(x-r*.9,y+r*.92,x+r*.9,y+r*.92,x+r,y);ctx.closePath();};
+  ellipse(ctx,x,y+r*.72,r*.62,9);ctx.fillStyle="#2f1a1026";ctx.fill();
+  inside();ctx.fillStyle=gradient(ctx.createLinearGradient(x-r,0,x+r,0),"#fff8e4","#f1dcb8","#c79a68");ctx.fill();
+  ctx.strokeStyle="#7a4a2a";ctx.lineWidth=2;ctx.stroke();
+  if(fill>0){
+    ctx.save();ctx.globalAlpha*=fill;
+    ellipse(ctx,x,y+4,r*.88,13);ctx.fillStyle="#b9502c";ctx.fill();
+    ellipse(ctx,x-r*.2,y+1,r*.42,4);ctx.fillStyle="#ffd9a870";ctx.fill();
+    ctx.restore();
+  }
+  ellipse(ctx,x,y,r,17);ctx.strokeStyle="#7a4a2a";ctx.lineWidth=3;ctx.stroke();
+}
+const bowls=reveal({paper:"linen",alt:"Eine Strecke von einem Liter ist zu drei Fünfteln gefüllt. Darunter stehen drei leere Schalen.",
+  explain:"Jedes gefüllte Fünftel fließt in eine eigene Schale.",
+  paint({ctx,p,m,model}){
+    label(ctx,"1 Liter",380,40,{size:29,face:"Fraunces",color:p.ink});
+    strip(ctx,p,{x:80,y:66,unit:600,amount:3/5,parts:5,height:58,paint:"#b9502c"});
+    for(let i=0;i<3;i++){
+      const x=140+240*i,full=m.stagger(i,.7,.4,.6);
+      group(ctx,{opacity:full},()=>line(ctx,[[140+120*i,131],[x,235]],p.mark,3,[4,7]));
+      bowl(ctx,x,262,78,full);
+      if(model.done&&i<2)group(ctx,{opacity:m.range(2.4,3)},()=>label(ctx,"1/5 l",x,358,{size:30,color:p.mark,face:"Fraunces"}));
+    }
+  }});
+shortTest({decoration:false,lead:"Stelle deine Lösung als Bild her. Die Strecke oben bleibt ein ganzer Liter.",
  steps:[{title:"Ein Anteil vom Vorrat",question:"Du hast 2/3 l Saft. Wie viel sind 3/4 davon? Teile den unteren Streifen mit − oder +. Wähle die passenden Stücke über ihre Nummern aus.",
    widget:pieces,
    validate:({parts=2,selected=[]})=>{
@@ -36,6 +63,7 @@ shortTest({lead:"Stelle deine Lösung als Bild her. Die Strecke oben bleibt ein 
    solution:"Vier gleiche Stücke aus 2/3 l sind je 1/6 l groß. Drei davon ergeben 3/6 l = 1/2 l. Auch sechs von acht Stücken ergeben dieselbe Menge."}],
  ending:"Ein Viertel des Vorrats bleibt übrig. Dieses Viertel entspricht einem Sechstel des ganzen Liters."}, {title:"Zwei von drei Schalen",
   question:"Verteile 3/5 l Saft gleichmäßig auf drei Schalen. Zwei davon werden für ein Sorbet verwendet. Wie viel Saft ist in einer Schale und wie viel kommt insgesamt ins Sorbet?",
+  widget:bowls,
   fields:[number("one","Eine Schale","1/5",{unit:"l",wrong:"Denke an drei gleich große Fünftelliter. Jede Schale erhält eines davon."}),
     number("both","Zwei Schalen","2/5",{unit:"l",wrong:"Du brauchst zweimal den Inhalt einer Schale. Das Ergebnis muss kleiner als der gesamte Vorrat sein."})],
   hint:"Der Vorrat umfasst drei Fünftel eines Liters. Markiere je ein Fünftel für jede der drei Schalen.",

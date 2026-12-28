@@ -14,7 +14,7 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
         const limit=context.createDynamicsCompressor();
         limit.threshold.value=-10;limit.knee.value=6;limit.ratio.value=8;
         limit.attack.value=.002;limit.release.value=.19;
-        bus=context.createGain();bus.gain.value=.66;
+        bus=context.createGain();bus.gain.value=.85;
         bus.connect(limit).connect(context.destination);
       }
       if(context.state==="suspended")context.resume().catch(()=>{});

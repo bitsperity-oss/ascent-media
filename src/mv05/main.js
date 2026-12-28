@@ -28,7 +28,7 @@ function build(a,b,c,cell){
 }
 const liters=number("litres","Inhalt in Litern",1,{unit:"l",
   wrong:"10 cm sind ein Dezimeter. Für das Volumen brauchst du den Faktor zehn in drei Richtungen. Ein Kubikdezimeter entspricht einem Liter."});
-bridge({lead:"Ein kleiner Würfel misst in jeder Richtung einen Zentimeter.",
+bridge({decoration:false,lead:"Ein kleiner Würfel misst in jeder Richtung einen Zentimeter.",
   first:{title:"Zehn mal zehn mal zehn",question:"Ein Würfel mit 10 cm Kantenlänge umfasst 1 000 cm³. Wie viele Liter fasst ein Gefäß mit genau diesem Innenraum?",
     fields:[liters],paint:build(10,10,10,22),paper:"tide",
     alt:"Würfel mit zehn Zentimetern Kantenlänge, zerlegt in Zentimeterwürfel. Daneben ein vergrößerter Einzelwürfel.",

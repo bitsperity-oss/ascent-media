@@ -56,7 +56,7 @@ function balance({ctx,p,model}){
   label(ctx,model.done?"Was hält die Waage im Gleichgewicht?":"3x + 2 = 14",380,365,{size:30,color:p.other,face:"Fraunces"});
 }
 
-exercise({lead:"Ändere die Zahl der Stapel. Wie weit trägt die Idee mit der Mitte?",steps:[
+exercise({decoration:false,lead:"Ändere die Zahl der Stapel. Wie weit trägt die Idee mit der Mitte?",steps:[
   {tag:"Vier",title:"Gilt es immer?",
    question:"Ist die Summe von vier aufeinanderfolgenden ganzen Zahlen immer durch vier teilbar? Teste eine eigene erste Zahl und begründe dein Urteil.",
    widget:stacks,
