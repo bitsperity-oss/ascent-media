@@ -1,0 +1,32 @@
+{
+  "name": "m06l11",
+  "title": {
+    "de": "War die Rinne undicht?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 9.416666666666666,
+  "summary": {
+    "de": "Die Tonne ist voll. Fehlen wirklich vier Liter? Ein zweites Gefäß und ein späteres Foto helfen bei der Suche."
+  },
+  "description": {
+    "de": "Im Regenbuch passt etwas nicht zusammen. Vergleiche zwei Wege zum selben Wasserstand. Was ändert sich, wenn ein Eimer den Überlauf auffängt? Eine zweite Messung hilft, eine Vermutung über die Rinne zu prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

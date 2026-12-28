@@ -1413,6 +1413,14 @@
           "brief": "Aufgefangene Wassermenge, Verbrauch pro Reihe, Vorrat und Verluste über mehrere Tage in einer Tabelle mit Einheiten verrechnen."
         },
         {
+          "id": "m06l11",
+          "title": "War die Rinne undicht?",
+          "format": "U",
+          "seconds": 565,
+          "field": "model",
+          "brief": "Aus Regen, Anfangsstand und späteren Messungen den Zulauf rekonstruieren. Zwei mögliche Wege zum selben Foto vorführen. Mit einem zweiten Gefäß und einem späteren Blick fehlendes Wasser, Nachlauf und widersprüchliche Angaben unterscheiden."
+        },
+        {
           "id": "m06l08",
           "title": "Die kleine Scheibe",
           "format": "P",
