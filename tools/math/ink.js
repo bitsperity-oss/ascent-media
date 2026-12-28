@@ -4,6 +4,7 @@ export function installInk({film=false,meter}={}){
   const canvases=new WeakMap(),main=film?document.querySelector(".film-panel canvas"):null;
   const proto=CanvasRenderingContext2D.prototype;
   const original=proto.fillText,clear=proto.clearRect;
+  let override;
   function reset(canvas){canvases.delete(canvas);}
   function watched(canvas){return film?canvas===main:canvas.isConnected;}
   function sample(canvas){
@@ -16,6 +17,7 @@ export function installInk({film=false,meter}={}){
   };
   proto.fillText=function(text,x,y,...limit){
     if(watched(this.canvas)&&this.globalAlpha>.05&&String(text).trim()){
+      if(override)return override(this,original,[text,x,y,...limit]);
       if(!canvases.has(this.canvas))canvases.set(this.canvas,[]);
       const matrix=this.getTransform(),metric=this.measureText(text);
       const ratio=metric.width?Math.min(1,(limit[0]??Infinity)/metric.width):1;
@@ -60,6 +62,11 @@ export function installInk({film=false,meter}={}){
   }
   const name=Symbol.for("ascent.look");
   const recorder={sample,reset,
+    async replay(draw,paint){
+      if(!film||override)throw Error("Nur ein stehendes Filmbild kann erneut gezeichnet werden");
+      override=draw;
+      try{await paint();}finally{override=undefined;}
+    },
     collect(phase){
       // The SDK installs the work through document.open(). Attach to the
       // resulting document, after the shell's listeners have been cleared.

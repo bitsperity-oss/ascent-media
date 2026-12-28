@@ -1,16 +1,16 @@
 // Measure selected cuts in the real Ascent player. Reports stay in .look/.
 import { parseArgs } from "node:util";
-import { mkdir,writeFile } from "node:fs/promises";
+import { mkdir,writeFile,rename } from "node:fs/promises";
 import { chromium } from "playwright";
 import { player } from "./server.js";
 import { load } from "../../vision/mathematik/plan.mjs";
 import { inspectFilm,cutHints } from "./film-probe.js";
 
 const {values,positionals}=parseArgs({allowPositionals:true,options:{
-  device:{type:"string",multiple:true},calm:{type:"boolean"},contrast:{type:"boolean"},at:{type:"string"},help:{type:"boolean",short:"h"}
+  device:{type:"string",multiple:true},calm:{type:"boolean"},contrast:{type:"boolean"},layers:{type:"boolean"},at:{type:"string"},help:{type:"boolean",short:"h"}
 }});
 if(values.help||!positionals.length){
-  console.log("npm run math:inspect -- [--device phone] [--calm] [--contrast] [--at 17.9,25] m08d01 [Film, Thema oder Klasse …]");
+  console.log("npm run math:inspect -- [--device phone] [--calm] [--contrast] [--layers] [--at 17.9,25] m08d01 [Film, Thema oder Klasse …]");
   process.exit();
 }
 const devices={desktop:[1280,800],phone:[390,844],narrow:[320,640],wide:[844,390],mini:[667,375],pad:[820,713]};
@@ -40,11 +40,14 @@ try{
       await page.goto(address+"?single#"+id);
       const frame=await (await page.waitForSelector("iframe")).contentFrame();
       await frame.locator(".script time").first().waitFor({state:"attached"});
-      const shots=await inspectFilm(frame,{at,contrast:values.contrast,fractions:values.calm?[.85]:[.24,.82]});
+      const shots=await inspectFilm(frame,{at,contrast:values.contrast,layers:values.layers,fractions:values.calm?[.85]:[.24,.82]});
       if(!shots.length)throw Error(id+" ohne Schnitte");
       const report=shots.map(cutHints);
       const path=base+"/"+id+"-"+d+"-"+mode+(at.length?"-sample":"")+".json";
-      await writeFile(path,JSON.stringify(report));
+      // A review can run while the next film is being measured.
+      const pending=path+"."+process.pid+".part";
+      await writeFile(pending,JSON.stringify(report));
+      await rename(pending,path);
       console.log(path+" · "+report.length+" Schnitte");
       for(const r of report){
         if(r.extra>1)errors.push(r.at+" s · Überbreite "+r.extra+" px");
@@ -53,6 +56,7 @@ try{
         for(const sample of r.probes){
           const {t,bugs,clips,overlaps,faint=[]}=sample;
           for(const hint of faint)console.log(t+" s · Kontrast prüfen · "+hint.text+" · "+hint.low.toFixed(2)+" / "+hint.goal);
+          for(const hint of sample.covered??[])console.log(t+" s · verdeckte Schrift prüfen · "+hint.text+" · "+hint.lost+" / "+hint.core);
           if(bugs.length)errors.push(t+" s · "+bugs.join(", "));
           if(clips.length)console.log(t+" s · möglicherweise abgeschnitten",clips);
           if(overlaps.length)console.log(t+" s · mögliche Überlagerung",overlaps);

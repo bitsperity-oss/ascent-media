@@ -43,6 +43,19 @@ unterschreitet. Die Maske erfasst Pixel direkt vor dem Zeichnen. Spätere Ebenen
 Einblendungen und Schrift in Texturen gesondert ansehen. Eine Stichprobe kann
 keine Barrierefreiheit belegen. `node tools/math/contrast-tour.js` prüft die Messung im Browser.
 
+Für Standbilder prüft `npm run math:inspect -- --device phone --layers m07b04`
+zusätzlich, ob die Striche nach dem letzten Pinselzug noch zu sehen sind.
+Die [Ebenenprobe](tools/math/layers.js) zeichnet denselben Zeitpunkt in Schwarz und Weiß
+nach und stellt das Original wieder her. Überlappende Beschriftungen bekommen
+getrennte Durchgänge. `traced` zählt messbare Schriftzüge. `covered` nennt Fälle,
+in denen mindestens zwei Kernpixel und zugleich mindestens zehn Prozent der
+Kernpixel weniger als die Hälfte des erwarteten Farbunterschieds behalten.
+Das ist ein interner Prüfhinweis. Auch ein beabsichtigter Übergang kann ihn auslösen.
+Der Vergleich verlangt einen reproduzierbaren Bildaufbau. Er erfasst deckende,
+einfarbige Canvas-Schrift, keine Texturen oder auslaufenden Blenden.
+`node tools/math/layers-tour.js` prüft unter anderem weiße Schrift unter einer
+weißen Fläche und zwei genau aufeinander gesetzte Wörter.
+
 Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
 Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year map or `#suche` to search by subject.
 

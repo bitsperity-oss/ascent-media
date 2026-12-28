@@ -1,7 +1,7 @@
 // Author tool only. sRGB and contrast from https://www.w3.org/TR/WCAG22/
 // #dfn-relative-luminance and #dfn-contrast-ratio. A sampled drawing does
 // not establish conformance. Gradients, filters and later paint need review.
-export function contrastMeter({publish=false}={}){
+export function contrastMeter({publish=false,layers}={}){
   const rgb=Float64Array.from({length:256},(_,i)=>{
     const x=i/255;
     return x<=.04045?x/12.92:((x+.055)/1.055)**2.4;
@@ -60,7 +60,9 @@ export function contrastMeter({publish=false}={}){
       if(key in ctx)mask[key]=ctx[key];
     }
     mask.fillStyle="#fff";mask.fillText(...args);
-    const result=sample(ctx.getImageData(left,top,w,h).data,mask.getImageData(0,0,w,h).data,rgba(ctx.fillStyle),ctx.globalAlpha);
+    const glyphs=mask.getImageData(0,0,w,h).data,ink=rgba(ctx.fillStyle);
+    const result=sample(ctx.getImageData(left,top,w,h).data,glyphs,ink,ctx.globalAlpha);
+    if(result&&layers)layers.remember(ctx,bounds,args,{left,top,w,h,mask:glyphs,opacity:ink[3]/255*ctx.globalAlpha});
     if(!result)return;
     return {...result,ink:ctx.fillStyle,bold:/\b(bold|[789]\d\d)\b/.test(ctx.font)};
   }
