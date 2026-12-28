@@ -1,0 +1,32 @@
+{
+  "name": "m06d03",
+  "title": {
+    "de": "Das Produkt ist kleiner"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.4166666666666665,
+  "summary": {
+    "de": "Macht Multiplizieren immer größer? Sage voraus, wie ein Blatt mit vier verschiedenen Faktoren im Naturbuch aussieht."
+  },
+  "description": {
+    "de": "Vergleiche die Blattlänge mit und ohne Vergrößerung. Die Animation setzt die Strecke mit gleichem Anfangspunkt an. Prüfe Faktoren zwischen null und eins sowie die Grenzfälle null und eins."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
