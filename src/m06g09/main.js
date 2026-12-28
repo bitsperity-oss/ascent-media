@@ -25,7 +25,10 @@ function planting({ctx,m}){
   }
   group(ctx,{opacity:m.range(34.85,35.6),x:32,y:30},()=>bed.draw(ctx));
   for(let i=0;i<100;i++){
-    const a=i<5?m.stagger(i,.86,2.1,1.3):i<10?m.stagger(i-5,.38,36.2,1.1):
+    // A long stagger would still flicker with reduced motion, even
+    // with an instantaneous cut for each individual flower.
+    const calmAt=i<2?2.65:i<5?4.62:i<10?36.2:i<30?45.5:i<60?48.9:53.4;
+    const a=m.reduced?Number(t>=calmAt):i<5?m.stagger(i,.86,2.1,1.3):i<10?m.stagger(i-5,.38,36.2,1.1):
       m.stagger(i-10,.095,45.4,1.1);
     if(!(a>0))continue;
     const px=x+i%10*pitch,py=y+Math.floor(i/10)*pitch;

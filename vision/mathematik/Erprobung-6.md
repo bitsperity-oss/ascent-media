@@ -79,6 +79,17 @@ Zeichnet eine Skala von −6 bis +6, die nach oben größer wird. Legt einen Sti
 **Später, ohne Skala**
 „Der Fahrstuhl fährt ab Etage −2 erst vier Etagen nach oben und danach sechs nach unten. Wo hält er, wie weit ist er vom Start entfernt und wie viele Etagen ist er gefahren?“ Er hält auf −4, zwei Etagen unter seinem Start. Gefahren ist er zehn Etagen. Eine kleine Skizze mit zwei Pfeilen und einem dritten für die direkte Verbindung zeigt, was hinter den drei Antworten steckt.
 
+## Zwei rote, drei helle · 6G
+
+**Mit Samen oder Knöpfen, etwa acht Minuten**
+Legt zwei dunkle und drei helle Knöpfe auf einen Teller. „Auf wie viele helle kommen die beiden dunklen? Wie viele von allen sind dunkel?“ Lasst das Kind bei jeder Frage auf die Gruppe zeigen, mit der es vergleicht. In **6G01 · Ein roter Samen, zwei goldene** ist das Rezept anders. Auf einen roten Samen kommen zwei goldene. Kann das Kind die freie Mischung mit genau einem zusätzlichen Samen passend machen? Es startet mit zwei roten und drei goldenen. Ein weiterer goldener reicht. Unter „Portionen“ lassen sich nun fünf Schalen legen. Bei „Vergleich“ stehen dann zwei von sechs neben fünf von fünfzehn. Beide Male ist ein Drittel rot.
+
+**Mit einer Vorhersage**
+Haltet **6G03 · Lässt sich der fünfte Punkt wissen?** nach der Tabelle an. „Was erwartest du für morgen? Welche Annahme brauchst du dafür?“ Die Antwort darf vom gezeigten Beispiel abweichen. Wichtig ist, ob der Vorschlag zu allen beobachteten Tagen passt und ob das Kind die Vorhersage als unsicher erkennt.
+
+**Später, ohne Bild**
+„Ein Rucksack wurde von 40 € auf 30 € verbilligt. Sind 25 % teurer danach wieder 40 €?“ Lasst euch zuerst zeigen, für welchen Preis die 100 % gelten. 25 % von 30 € sind 7,50 €. Der Preis läge bei 37,50 €. Für den ganzen Rückweg fehlen ab 30 € genau 10 €, ein Drittel des neuen Ausgangspreises. Den Wechsel des Bezugswertes zeigt **6G10** mit einer Pflanzkiste.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
