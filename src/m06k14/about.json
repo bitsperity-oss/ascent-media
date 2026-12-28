@@ -1,0 +1,32 @@
+{
+  "name": "m06k14",
+  "title": {
+    "de": "Das Blatt auf der Grenze"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 2.2333333333333334,
+  "summary": {
+    "de": "In welches Fach passt ein Blatt von genau 50 mm? Acht Karten zeigen, was eine Häufigkeitstabelle verrät und welche Messwerte verloren gehen."
+  },
+  "description": {
+    "de": "Die Ausstellung beginnt am Lineal. Beim Sortieren zählt jede Blattlänge einmal. Als wir später nach Blättern ab 55 Millimetern suchen, hilft ein Blick auf die Grenzen der Klassen. Wir finden zwei verschiedene Sammlungen, die in der Tabelle genau gleich aussehen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

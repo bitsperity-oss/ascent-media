@@ -1202,6 +1202,14 @@
           "brief": "Von einer Urliste über die Strichliste zur Häufigkeitstabelle. Doppelte Meldungen, fehlende Antworten und die Summe der Anzahlen prüfen."
         },
         {
+          "id": "m06k14",
+          "title": "Das Blatt auf der Grenze",
+          "format": "E",
+          "seconds": 134,
+          "field": "data",
+          "brief": "Acht Blattlängen in Klassen einteilen. Die 50 nur einmal zählen und mit einer zweiten Sammlung zeigen, welche Fragen eine Häufigkeitstabelle offenlässt."
+        },
+        {
           "id": "m06k04",
           "title": "Mehr Keime und doch seltener",
           "format": "E",
