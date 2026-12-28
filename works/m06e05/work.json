@@ -1,0 +1,32 @@
+{
+  "name": "m06e05",
+  "title": {
+    "de": "Spalten für die Centstücke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.8833333333333333,
+  "summary": {
+    "de": "Rechne in der Marktkasse mit Euro und Cent. Beim Addieren und Abziehen zeigt jede Münze, was die kleinen Überträge bedeuten."
+  },
+  "description": {
+    "de": "Samen und ein Schildchen kosten zusammen etwas mehr als zwei Euro. Du siehst, wie Centstücke die Fächer wechseln und weshalb die Kommas untereinanderstehen. Zum Schluss prüft eine Rückgabe die Rechnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
