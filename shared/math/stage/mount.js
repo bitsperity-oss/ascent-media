@@ -6,7 +6,7 @@ import { fern } from "../material/botany.js";
 
 export function mount({ lead, layout = "", decoration = true }) {
   const root = document.querySelector("main");
-  const { topic, number, total, kind } = root.dataset;
+  const { topic, kind } = root.dataset;
   const host = connection();
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   // All current editions are written in German, including in an English-language host.
@@ -16,8 +16,7 @@ export function mount({ lead, layout = "", decoration = true }) {
   const brand = el("div", { class: "brand" }, el("span", { class: "summit", "aria-hidden": "true" }), "Ascent",
     el("span", { class: "brand-sub" }, "Mathematik"));
   const type = el("span", { class: "kind" }, kind);
-  const position = el("span", { class: "position", "aria-label": "Werk "+number+" von "+total }, number+" / "+total);
-  const meta = el("div", { class: "meta" }, el("span", {},topic), type, position);
+  const meta = el("div", { class: "meta" }, el("span", {},topic), type);
   const head = el("header", {}, el("div", { class: "mast" }, brand,meta),
     el("h1", {}, document.title));
   const {sound,ear}=listening();
