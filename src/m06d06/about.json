@@ -1,0 +1,32 @@
+{
+  "name": "m06d06",
+  "title": {
+    "de": "Der Becher wird zur Eins"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.3333333333333335,
+  "summary": {
+    "de": "Warum darfst du bei der Division den zweiten Bruch umdrehen? Begründe die Regel mit einem Wechsel der Maßeinheit."
+  },
+  "description": {
+    "de": "Du bestimmst den Kehrwert, vergleichst die Verhältnisse zweier Streifen und prüfst, was bei einer Portion der Größe null passiert. Beweise die Regel am Ende mit Karten oder eigenen Worten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
