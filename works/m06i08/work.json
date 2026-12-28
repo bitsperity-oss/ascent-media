@@ -1,0 +1,32 @@
+{
+  "name": "m06i08",
+  "title": {
+    "de": "Die Scheibe aus lauter Keilen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.3666666666666667,
+  "summary": {
+    "de": "Füge die Keile eines runden Deckels wieder zusammen. Wir verfolgen seinen Rand bis zur Formel für die Kreisfläche."
+  },
+  "description": {
+    "de": "Kreissektoren starr umlegen, Umfangshälften und Radien zuordnen. Ein inneres Parallelogramm und ein äußeres Rechteck machen die Annäherung sichtbar. Den Übergang zur Kreisfläche begründen und für dasselbe Rad Länge von Fläche unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
