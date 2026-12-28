@@ -1,0 +1,32 @@
+{
+  "name": "m06i06",
+  "title": {
+    "de": "Zwei Trapeze auf dem Arbeitstisch"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.183333333333333,
+  "summary": {
+    "de": "Drehe eine Kopie des Trapezes in Gedanken, prüfe die Fläche am rechtwinkligen Beet und begründe die Regel."
+  },
+  "description": {
+    "de": "Zwei Trapeze an einer Seite zum Parallelogramm ergänzen. Die Länge der neuen Grundseite, die unveränderte Höhe und den Faktor ein Halb erklären. Am rechtwinkligen Trapez durch Zerlegen gegenprüfen. Ein eigener Beweis oder geordnete Karten führen zur allgemeinen Formel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
