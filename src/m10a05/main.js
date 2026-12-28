@@ -1,5 +1,7 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { track,linear } from "../../shared/math/core/motion.js";
+import { track } from "../../shared/math/core/motion.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
+import { readout } from "../../shared/math/view/readout.js";
 import { exponential } from "../../shared/math/models/exp.js";
 import { landscape } from "../../shared/math/material/valley.js";
 import { staff } from "../../shared/math/material/staff.js";
@@ -13,11 +15,15 @@ import { decimal } from "../../shared/math/view/plot.js";
 import { notation,pow,tint } from "../../shared/math/view/notation.js";
 
 const sky=landscape(),water=exponential(6,.5,2);
+const day=decimalTrack(2,[0,0],[6,0],[9,1],[14,1],[17,2],[23,2],[26,3],[35,3],[43,5]);
+const lift=decimalTrack(2,[7,0],[14,2]);
+const mark=decimalTrack(2,[0,0],[15,0],[21,1],[26,1],[29,2],[34,2],[37,3],[45,3]);
+const advance=decimalTrack(2,[0,2],[7,4],[12,4],[18,8],[23,8],[33,12],[42,12]);
+const magnify=decimalTrack(1,[0,1],[8,1],[14,4],[20,4],[25,64],[34,64],[40,1024]);
 function ebb({ctx,m}){
-  const t=m.at(track([0,0],[6,0],[9,1],[14,1],[17,2],[23,2],[26,3],[35,3],[43,5]));
+  const t=m.at(day);
   const y=v=>343-31*v,h=water.value(t),Y=y(h),time=m.reduced?0:m.t;
   sky(ctx,760,400,"autumn",837);
-  staff(ctx,{x:180,y:343,height:279,w:70,ticks:Array.from({length:10},(_,i)=>[31*i,i]),notch:62});
   box(ctx,0,Y,760,401-Y,gradient(ctx.createLinearGradient(0,Y,67,402),"#8fdbca92","#18637ecc","#103949ed"));
   for(let i=0;i<78;i++){
     const u=i*71%760+4*Math.sin(time+i),v=Y+(400-Y)*(i*21%79)/79;
@@ -28,9 +34,10 @@ function ebb({ctx,m}){
     line(ctx,[[115,y(2)],[682,y(2)]],"#153931",7,[8,7]);
     line(ctx,[[115,y(2)],[682,y(2)]],"#fff3bd",3,[8,7]);
   });
+  staff(ctx,{x:180,y:y(0),height:279,w:70,ticks:Array.from({length:10},(_,i)=>[31*i,i]),notch:62,water:Y});
   box(ctx,369,27,340,122,"#112f2be8",20);
-  label(ctx,"Tag "+decimal(t,1),539,56,{color:"#ffeac8",size:26});
-  label(ctx,decimal(h,3)+" dm",539,107,{size:44,color:"#fff6dd",face:"Fraunces"});
+  label(ctx,"Tag "+decimal(t,2),539,56,{color:"#ffeac8",size:26});
+  label(ctx,readout(h,4,{unit:"dm"}),539,107,{size:44,color:"#fff6dd",face:"Fraunces"});
   frond(ctx,2,427,267,-1.23,143);frond(ctx,769,395,223,-2.14,41);
 }
 function legend(ctx,p,expr,y,ink=p.ink,size=34){
@@ -39,7 +46,7 @@ function legend(ctx,p,expr,y,ink=p.ink,size=34){
 function shifted({ctx,p,m}){
   const g=plane([-1,6],[-1,10],[54,41,354,297]);
   coordinateWindow(ctx,p,g,{dy:2});
-  const b=2*m.range(7,14),f=exponential(6,.5,b),x=m.at(track([0,0],[15,0],[21,1],[26,1],[29,2],[34,2],[37,3],[45,3]));
+  const b=m.at(lift),f=exponential(6,.5,b),x=m.at(mark);
   group(ctx,{opacity:.43*m.range(6,12)},()=>expGraph(ctx,p,g,exponential(6,.5),{ink:p.ink,dash:[5,5],width:3.1}));
   expGraph(ctx,p,g,f,{guide:true});
   for(const n of [0,1,2,3]){
@@ -48,9 +55,9 @@ function shifted({ctx,p,m}){
     line(ctx,[a,z],p.other,4);
     dot(ctx,...z,6,p.glow,p.ink,2.4);
   }
-  legend(ctx,p,["6 ·",pow("0,5","x"),"+",tint(decimal(b,1),p.other)],63);
+  legend(ctx,p,["6 ·",pow("0,5","x"),"+",tint(decimal(b,2),p.other)],63);
   label(ctx,"Abstand",586,152,{size:29,color:p.other});
-  legend(ctx,p,["6 ·",pow("0,5",decimal(x,1))],216);
+  legend(ctx,p,["6 ·",pow("0,5",decimal(x,2))],216);
   if(Number.isInteger(x))legend(ctx,p,["=",decimal(f.value(x)-b),"dm"],279,p.mark);
   group(ctx,{opacity:m.range(37,43)},()=>legend(ctx,p,["y","=",2],355,p.other));
 }
@@ -72,18 +79,17 @@ function family({ctx,p,m}){
   label(ctx,up?"steigt":"fällt",581,366,{size:24,color:p.mark});
 }
 function zoom({ctx,p,m}){
-  const x=m.at(track([0,2],[7,4],[12,4],[18,8],[23,8],[33,12],[42,12]));
+  const x=m.at(advance),scale=m.at(magnify);
   const d=water.value(x)-water.b;
-  const scale=m.at(track([0,1],[8,1],[14,4],[20,4],[25,64],[34,64],[40,1024]));
   const Y=297-d*110*scale;
   line(ctx,[[47,297],[714,297]],p.other,3.8,[9,8]);
   line(ctx,[[221,297],[221,Y]],p.mark,4.4);
   dot(ctx,221,Y,7,p.glow,p.ink,2.4);
   label(ctx,"y = 2",642,328,{size:31,color:p.other});
   label(ctx,"× "+decimal(scale,1),173,353,{size:27,color:p.ink});
-  label(ctx,"x = "+decimal(x,1),549,81,{size:32,color:p.ink});
+  label(ctx,"x = "+decimal(x,2),549,81,{size:32,color:p.ink});
   label(ctx,"Abstand",550,157,{color:p.mark,size:26});
-  label(ctx,"≈ "+d.toFixed(5).replace(".",","),550,211,{size:36,color:p.ink});
+  label(ctx,readout(d,5,{unit:"dm"}),550,211,{size:36,color:p.ink});
 }
 function summary({ctx,p,m}){
   legendAt(61,["f(x)","=",tint("a",p.mark),"·",pow("q","x"),"+",tint("b",p.other)],0);

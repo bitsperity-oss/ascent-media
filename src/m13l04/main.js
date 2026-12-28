@@ -1,3 +1,4 @@
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
 import { exercise } from "../../shared/math/tasks/exercise.js";
 import { number,choice,term } from "../../shared/math/tasks/answer.js";
 import { exactRoot } from "../../shared/math/tasks/surd.js";
@@ -11,7 +12,7 @@ import { frac,pow,parens } from "../../shared/math/view/notation.js";
 import { dot,line,label } from "../../shared/math/view/draw.js";
 
 const r=overflowRun(),chart=overflowHistory(r),both=overflowTrace(r);
-const second=4+Math.SQRT2;
+const second=4+Math.SQRT2,returnToLevel=decimalTrack(2,[0,4],[2,second]);
 const start=reveal({paper:"tide",duration:3,
   alt:"Äußere Rate als fallende Gerade. Zu Beginn vier Liter pro Minute, null bei Minute vier.",
   explain:"Über der Rate erscheint die Kurve ohne Rand. Sie beginnt bei fünf Litern und hat ihr Maximum nach vier Minuten.",
@@ -26,7 +27,7 @@ const start=reveal({paper:"tide",duration:3,
 const plus=sealed({paper:"linen",alt:"Die Kurve ohne Rand schneidet die Grenze auf dem Rückweg erneut.",
   explain:"Bei der zweiten Lösung der Gleichung enthält das wirkliche Becken bereits einen Liter weniger als die gedachte Kurve angibt.",
   paint({ctx,p,m,model}){
-    chart.paint(ctx,p,model.open?4+(second-4)*m.range(0,2):second,{real:model.open});
+    chart.paint(ctx,p,model.open?m.at(returnToLevel):second,{real:model.open});
   }});
 exercise({decoration:false,lead:"Wir kehren zum Becken mit 5 l Start und 12 l Fassungsvermögen zurück. Die äußere Nettorate lautet q(t) = 4 − t in l/min für 0 ≤ t ≤ 6. Überschuss läuft frei ab. t zählt Minuten.",
   steps:[{tag:"Vorrat",title:"Der Weg bis zum Rand",

@@ -2,6 +2,7 @@ import { shortTest } from "../../shared/math/tasks/short-test.js";
 import { number,choice } from "../../shared/math/tasks/answer.js";
 import { reveal } from "../../shared/math/tasks/reveal.js";
 import { overflowRun } from "../../shared/math/models/overflow-run.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
 import { overflowTrace } from "../../shared/math/view/overflow-trace.js";
 import { chart } from "../../shared/math/view/chart.js";
 import { plane } from "../../shared/math/models/plane.js";
@@ -9,13 +10,13 @@ import { line,label } from "../../shared/math/view/draw.js";
 
 const trial=overflowRun(),fresh=overflowRun({initial:9,a:3});
 function graph(r){
-  const pair=overflowTrace(r,{rateRange:[-4,4]});
+  const pair=overflowTrace(r,{rateRange:[-4,4]}),clock=decimalTrack(2,[0,0],[4.7,6]);
   const g=plane([0,6],[-4,4],[88,73,581,248]);
   return reveal({paper:r===trial?"tide":"meadow",duration:5,
     alt:"Die Gerade der äußeren Rate beginnt bei "+r.A+" und endet bei "+r.final.q+" Litern pro Minute.",
     explain:"Im oberen Diagramm trennen sich die Bestände am Rand. Die markierte positive Fläche ab dem ersten Kontakt geht in den Überlauf.",
     paint({ctx,p,m,model}){
-      if(model.show)return pair.paint(ctx,p,6*m.range(0,4.7),{compare:true,spill:true});
+      if(model.show)return pair.paint(ctx,p,m.at(clock),{compare:true,spill:true});
       chart(ctx,p,g,{yTitle:"Äußere Rate in l/min",xTitle:"Zeit in min",dx:1,dy:2});
       line(ctx,[g.point(0,0),g.point(6,0)],p.ink,2.4);
       line(ctx,[g.point(0,r.A.number()),g.point(6,r.final.q.number())],p.other,4.5);

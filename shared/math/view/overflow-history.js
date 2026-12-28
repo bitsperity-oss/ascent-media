@@ -1,5 +1,7 @@
+import { readout } from "./readout.js";
 import { chart } from "./chart.js";
-import { curve,decimal } from "./plot.js";
+import { overflowValues } from "./overflow-values.js";
+import { curve } from "./plot.js";
 import { plane } from "../models/plane.js";
 import { dot,line,label,brace } from "./draw.js";
 
@@ -32,11 +34,11 @@ export function overflowHistory(run,{range=[4,15],dx=1,dy=2}={}){
         brace(ctx,-v,-u,0,9,p.ink,2.2);
         ctx.restore();
       }
-      label(ctx,decimal(a.lost,2)+" l",x+27,(u+v)/2,{size:24,color:p.ink,align:"left"});
+      label(ctx,overflowValues(run,t).lost,x+27,(u+v)/2,{size:24,color:p.ink,align:"left"});
     }
     if(counter)dot(ctx,x,u,6.6,p.glow,p.mark,2.6);
     if(real)dot(ctx,x,v,6.6,p.glow,p.other,2.6);
-    label(ctx,"t = "+decimal(t,2)+" min",88,374,{size:26,color:p.ink,align:"left"});
+    label(ctx,readout(t,3,{name:"t",unit:"min"}),88,374,{size:26,color:p.ink,align:"left"});
   }
   return {g,paint};
 }

@@ -5,8 +5,9 @@ import { boards } from "../material/jetty.js";
 import { waterJet } from "../material/water-jet.js";
 import { rings } from "../material/ripple.js";
 import { gradient } from "../view/surface.js";
-import { decimal } from "../view/plot.js";
-import { box,line,dot,label,polygon } from "../view/draw.js";
+import { overflowValues } from "../view/overflow-values.js";
+import { readout } from "../view/readout.js";
+import { group,box,line,dot,label,polygon } from "../view/draw.js";
 
 function glass(ctx,x,y,w,h,depth,tint){
   const level=y-depth;
@@ -31,7 +32,7 @@ function plaque(ctx,x,y,w,text,size=25){
 
 // Front elevation, 40 × 10 cm with depth 30 cm. The separate collecting
 // glass has its own scale and holds 2 l. It never feeds the reservoir.
-export function spillBench(){
+export function spillBench(run){
   const pond=pondBench(),stand=boards(541,96,{seed:749,planks:3});
   const base=237,w=520,h=130,x=69,edge=x+w,lip=base-h;
   const level=v=>base-v*h/12,jar=v=>332-66*v;
@@ -63,10 +64,12 @@ export function spillBench(){
     }
     supplyPipe(ctx,[[80,226],[34,226],[21,240],[21,261]]);
     if(drain>0)waterJet(ctx,[21,261],[21,407],time,9*Math.sqrt(drain));
-    if(measure)staff(ctx,{x:245,y:base,height:h,w:70,ticks,size:21});
+    group(ctx,{opacity:Number(measure)},()=>staff(ctx,{x:245,y:base,height:h,w:70,ticks,size:21}));
     line(ctx,[[edge-2,lip+3],[606,lip+3]],"#574630",7);
     line(ctx,[[edge-2,lip+2],[606,lip+2]],"#f7c489",2.6);
-    if(spill>0){
+    // At first contact the right-hand spill rate is positive, yet no
+    // volume has crossed the rim. Keep the receiving glass still empty.
+    if(spill>0&&lost>0){
       line(ctx,[[edge-15,lip-2],[606,lip-2]],"#45bfc4",Math.max(1,7*Math.sqrt(spill)));
       const a=jar(lost);
       waterJet(ctx,[605,lip-2],[605+76*Math.sqrt((a-lip+2)/227),a],time,10*Math.sqrt(spill));
@@ -77,12 +80,13 @@ export function spillBench(){
       line(ctx,[[283,y],[edge,y]],"#ffe589",4);
       dot(ctx,point,y,6,"#fff2a1","#4b3724",2.2);
     }
-    if(clock)plaque(ctx,355,40,205,decimal(t,2)+" min",27);
+    if(clock)plaque(ctx,355,40,205,readout(t,3,{unit:"min"}),27);
     if(cap)plaque(ctx,538,78,97,cap,23);
     if(labels){
-      plaque(ctx,330,289,391,"Im Becken   "+decimal(volume,2)+" l",29);
-      plaque(ctx,643,367,211,"Überlauf   "+decimal(lost,2)+" l",23);
-      plaque(ctx,220,367,365,"Äußere Rate   "+decimal(q,2)+" l/min",24);
+      const values=overflowValues(run,t);
+      plaque(ctx,330,289,391,"Im Becken   "+values.volume,29);
+      plaque(ctx,643,367,211,"Überlauf   "+values.lost,23);
+      plaque(ctx,220,367,365,"Äußere Rate   "+values.rate,24);
     }
   }
   return {draw,level,jar,lip,edge,base};

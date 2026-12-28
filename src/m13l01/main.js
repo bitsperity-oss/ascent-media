@@ -1,20 +1,21 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { track,linear } from "../../shared/math/core/motion.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
 import { roofJourney } from "../../shared/math/scenes/roof-journey.js";
 import { spillBench } from "../../shared/math/scenes/spill-bench.js";
 import { overflowRun } from "../../shared/math/models/overflow-run.js";
 import { overflowTrace } from "../../shared/math/view/overflow-trace.js";
 import { box,group,label } from "../../shared/math/view/draw.js";
 
-const garden=roofJourney(),bench=spillBench(),run=overflowRun(),trace=overflowTrace(run);
-const clock=track([0,0],[6,0],[20,2,linear],[28,run.first,linear],[33,3,linear],[45,4,linear],[49,4],[61,6,linear]);
+const garden=roofJourney(),run=overflowRun(),bench=spillBench(run),trace=overflowTrace(run);
+const clock=decimalTrack(2,[0,0],[6,0],[20,2,linear],[28,run.first,linear],[33,3,linear],[45,4,linear],[49,4],[61,6,linear]);
 const focus=track([0,0],[19,0],[23,1],[26,1],[28,0],[55,0],[58,1],[65,1],[68,0]);
 function valley({ctx,p,m}){
   const t=m.at(clock),r=run.at(t),k=m.at(focus);
   const panel=k===1?trace:overflowTrace(run,{x:245-159*k});
   if(k<1){
     const time=m.reduced?0:m.t;
-    bench.draw(ctx,p,t?r:{...r,q:0},time,{golden:true,labels:t>0&&k<.18,clock:t>0&&k<.18,cap:k<.18?"12 l":"",
+    bench.draw(ctx,p,t?r:{...r,q:0},time,{golden:true,measure:1-k,labels:t>0&&k<.18,clock:t>0&&k<.18,cap:k<.18?"12 l":"",
       point:(bench.edge-10)*(1-k)+panel.g.x(t)*k});
     if(t===0){
       box(ctx,142,267,381,46,"#15332fed",7);

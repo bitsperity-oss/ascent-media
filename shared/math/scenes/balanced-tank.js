@@ -1,7 +1,7 @@
 import { oakTank,supplyPipe } from "../material/oak-tank.js";
 import { landscape } from "../material/valley.js";
 import { box,line,label,dot } from "../view/draw.js";
-import { decimal } from "../view/plot.js";
+import { readout } from "../view/readout.js";
 import { gradient } from "../view/surface.js";
 
 // Both flows remain visible at equilibrium. The sight glass uses the
@@ -16,7 +16,8 @@ export function balancedTank(law,capacity,{seed=604}={}){
     if(!(B>=0&&B<=capacity))throw RangeError("Bestand außerhalb des Behälters");
     sky(ctx,760,400,"lake",seed);
     box(ctx,0,0,760,400,gradient(ctx.createLinearGradient(0,0,0,400),"#fce2a408","#0c392a3d","#092723c4"));
-    tank(ctx,{x,y,ticks,staffWidth:66,fill:B/capacity,stream:1,time});
+    const staffWidth=66;
+    tank(ctx,{x,y,ticks,staffWidth,fill:B/capacity,stream:1,time});
     supplyPipe(ctx,[[-10,27],[port-20,27],[port,38],[port,49]]);
     supplyPipe(ctx,[[x+r-16,y-34],[351,y-34],[363,y-26],[363,y-3]]);
     const out=B*law.k;
@@ -28,20 +29,23 @@ export function balancedTank(law,capacity,{seed=604}={}){
         line(ctx,[[363-w*.2,y+80*s],[363-w*.2,y+80*s+8]],"#dcffef",w*.23);
       }
     }
-    const level=stock(law.S);
-    line(ctx,[[36,level],[319,level]],"#132b27",6,[8,6]);
-    line(ctx,[[36,level],[319,level]],"#ffdf80",3,[8,6]);
+    // Keep the target visible on both sides of the numbered inlay.
+    const level=stock(law.S),scale=x+.38*r;
+    for(const [a,b] of [[36,scale-staffWidth/2],[scale+staffWidth/2,319]]){
+      line(ctx,[[a,level],[b,level]],"#132b27",6,[8,6]);
+      line(ctx,[[a,level],[b,level]],"#ffdf80",3,[8,6]);
+    }
     dot(ctx,port,stock(B),6.2,"#b6fff1","#112d2b",2);
     box(ctx,406,30,329,339,"#0d302efa",24,"#fce3a573");
     const cx=570;
-    label(ctx,clock===undefined?"Wasserbilanz":decimal(clock,1)+" min",cx,66,{size:30,color:p.ink,face:"Fraunces"});
+    label(ctx,clock===undefined?"Wasserbilanz":readout(clock,2,{unit:"min"}),cx,66,{size:30,color:p.ink,face:"Fraunces"});
     for(const [i,[name,v]] of [["Zufluss",flow],["Abfluss",out],["Bilanz",law.rate(B)]].entries()){
       const y=125+i*47;
       label(ctx,name,430,y,{size:25,color:p.ink,align:"left"});
-      label(ctx,decimal(v,2)+" l/min",710,y,{size:24,color:i===2?p.mark:p.other,align:"right"});
+      label(ctx,readout(v,2,{unit:"l/min"}),710,y,{size:24,color:i===2?p.mark:p.other,align:"right"});
     }
     line(ctx,[[428,252],[713,252]],p.grid,2);
-    label(ctx,"Bestand    "+decimal(B,2)+" l",cx,287,{size:26,color:p.ink});
+    label(ctx,"Bestand    "+readout(B,2,{unit:"l"}),cx,287,{size:26,color:p.ink});
     label(ctx,"Ziel    "+law.S+" l",cx,333,{size:25,color:p.mark});
   };
 }

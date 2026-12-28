@@ -37,12 +37,15 @@ export function oakTank(radius,height,seed=218){
       box(ctx,left-3,-h-3,w+6,h+6,"#18302f",5,"#f0c07f");
       if(level>0)box(ctx,left,-level,w,level,gradient(ctx.createLinearGradient(0,-level,0,0),"#95f2d6","#3bafaf","#216385"),2);
       line(ctx,[[left+5,-h+6],[left+5,-4]],"#e6fff950",3.1);
-      staff(ctx,{x:.38*r,y:0,height:h,w:staffWidth,ticks:ticks??Array.from({length:11},(_,i)=>[i*h/10,null])});
+      const gauge=()=>staff(ctx,{x:.38*r,y:0,height:h,w:staffWidth,ticks:ticks??Array.from({length:11},(_,i)=>[i*h/10,null])});
+      const numbered=ticks?.some(([,value])=>value!=null);
+      if(!numbered)gauge();
       group(ctx,{opacity:band},()=>{
         for(const [size,color] of [[17,"#f8ff932c"],[8,"#ffed9777"],[3,"#fff9b8"]]){
           line(ctx,[[-r,-level],[r,-level]],color,size);
         }
       });
+      if(numbered)gauge();
       line(ctx,[[left,-level],[left+w,-level]],"#efffdf",3.4);
       group(ctx,{opacity:stream},()=>{
         const x=-r*.23;

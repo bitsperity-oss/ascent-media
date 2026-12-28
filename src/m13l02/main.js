@@ -1,11 +1,13 @@
+import { haloLabel } from "../../shared/math/view/halo.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { track,linear } from "../../shared/math/core/motion.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
 import { spillBench } from "../../shared/math/scenes/spill-bench.js";
 import { overflowRun } from "../../shared/math/models/overflow-run.js";
 import { overflowTrace } from "../../shared/math/view/overflow-trace.js";
 import { overflowHistory } from "../../shared/math/view/overflow-history.js";
 import { mathLines } from "../../shared/math/view/math-lines.js";
-import { group,label,line,dot } from "../../shared/math/view/draw.js";
+import { group,line,dot } from "../../shared/math/view/draw.js";
 import { integralLine,integral,evaluateAt } from "../../shared/math/view/integral.js";
 import { pow,frac,notation } from "../../shared/math/view/notation.js";
 import { plane } from "../../shared/math/models/plane.js";
@@ -13,11 +15,11 @@ import { curve } from "../../shared/math/view/plot.js";
 import { chart } from "../../shared/math/view/chart.js";
 import { signedRegion } from "../../shared/math/view/accumulation.js";
 
-const run=overflowRun({initial:6}),bench=spillBench();
+const run=overflowRun({initial:6}),bench=spillBench(run);
 const path=overflowTrace(run),compare=overflowHistory(run);
-const value=track([0,0],[11,1],[19,2],[24,2]);
-const wait=track([0,2],[6,2.5,linear],[14,3,linear],[21,3],[27,4,linear]);
-const empty=track([0,4],[12,6,linear]);
+const value=decimalTrack(2,[0,0],[11,1],[19,2],[24,2]);
+const wait=decimalTrack(2,[0,2],[6,2.5,linear],[14,3,linear],[21,3],[27,4,linear]);
+const empty=decimalTrack(2,[0,4],[12,6,linear]);
 function observe(time){
   return ({ctx,p,m})=>bench.draw(ctx,p,run.at(m.at(time)),m.reduced?0:m.t,{golden:true});
 }
@@ -29,8 +31,8 @@ function rate({ctx,p,m,index}){
   line(ctx,[g.point(0,0),g.point(6,0)],p.ink,2.6);
   curve(ctx,g,x=>4-x,p.ink,{width:4.3});
   dot(ctx,...g.point(t,4-t),8,p.glow,p.ink,2.3);
-  if(index)label(ctx,"+8 l",g.x(1.1),g.y(1.15),{size:29,color:p.other});
-  if(index===2)label(ctx,"−2 l",g.x(5.5),g.y(-.6),{size:25,color:p.mark});
+  if(index)haloLabel(ctx,p,"+8 l",g.x(1.1),g.y(1.15),{size:29,color:p.other});
+  if(index===2)haloLabel(ctx,p,"−2 l",g.x(5.5),g.y(-.6),{size:25,color:p.mark});
 }
 const primitive=x=>["4",x,"−",frac(pow(x,2),2)];
 function virtual({ctx,p,m}){
@@ -39,11 +41,11 @@ function virtual({ctx,p,m}){
   group(ctx,{opacity:m.range(14,16)},()=>notation(ctx,p,["= 6 +",...primitive("t")],380,333,{size:43,ink:p.mark}));
 }
 function free({ctx,p,m}){
-  const t=m.at(track([0,0],[8,2],[13,2],[19,4]));
+  const t=m.at(decimalTrack(2,[0,0],[8,2],[13,2],[19,4]));
   compare.paint(ctx,p,t,{real:false});
 }
 function spill({ctx,p,m}){
-  const t=m.at(track([0,2],[10,3],[19,4]));
+  const t=m.at(decimalTrack(2,[0,2],[10,3],[19,4]));
   path.paint(ctx,p,t,{compare:true,spill:true});
 }
 function amounts({ctx,p,m}){
@@ -53,7 +55,7 @@ function amounts({ctx,p,m}){
     [20,"B′(3) = 1 − 1 = 0","l/min"]],{size:36});
 }
 function memory({ctx,p,m}){
-  compare.paint(ctx,p,m.at(track([0,2],[7,4],[11,4],[19,6])));
+  compare.paint(ctx,p,m.at(decimalTrack(2,[0,2],[7,4],[11,4],[19,6])));
 }
 function book({ctx,p,m}){
   mathLines(ctx,p,m,[[0,"W(6) = 6 + 8 − 2 = 12","ohne Rand"],

@@ -1,6 +1,8 @@
 import { plane } from "../models/plane.js";
 import { chart } from "./chart.js";
-import { curve,decimal,shade } from "./plot.js";
+import { readout } from "./readout.js";
+import { overflowValues } from "./overflow-values.js";
+import { curve,shade } from "./plot.js";
 import { line,label,dot,group } from "./draw.js";
 
 // Two synchronised axes. The upper one is registered to spillBench's
@@ -14,8 +16,11 @@ export function overflowTrace(run,{x=86,right=663,rateRange=[-2,4]}={}){
   function paint(ctx,p,t,{compare=false,actual=true,showRate=1,spill=false,head=true,level=true,focus=true}={}){
     const r=run.at(t);
     chart(ctx,p,g,{dx:1,dy:3,yTitle:"Bestand in l",xLabel:()=>"",size:22});
-    if(head)label(ctx,decimal(t,2)+" min   ·   "+decimal(actual?r.volume:r.free,2)+" l",right,44,
-      {size:25,color:p.ink,align:"right",max:right-x-165});
+    if(head){
+      const values=overflowValues(run,t);
+      label(ctx,readout(t,3,{unit:"min"})+"   ·   "+(actual?values.volume:values.free),right,44,
+        {size:25,color:p.ink,align:"right",max:right-x-165});
+    }
     if(level)line(ctx,[g.point(0,limit),g.point(end,limit)],p.ink,2.4,[11,6]);
     if(compare&&run.first!=null&&actual&&t>run.first){
       shade(ctx,g,free,run.first,t,p.glow+"87",stock);

@@ -1,5 +1,6 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { track,linear } from "../../shared/math/core/motion.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
+import { linear } from "../../shared/math/core/motion.js";
 import { exponential } from "../../shared/math/models/exp.js";
 import { dyeBowl } from "../../shared/math/material/dye.js";
 import { forestTable } from "../../shared/math/material/bark.js";
@@ -16,17 +17,19 @@ function clock(ctx,x,y,r,t){
     line(ctx,[at(i/5,.82),at(i/5,i%5?.87:.91)],"#624832",i%5?1.7:3);
     if(!(i%5))label(ctx,i?i/5:12,...at(i/5,.67),{color:"#4c3019",size:21});
   }
-  line(ctx,[at(t,0),at(t,.5)],"#1f4137",7);
-  line(ctx,[at(12*t,0),at(12*t,.76)],"#1f4137",3.9);
+  line(ctx,[at(t,0),at(t,.405)],"#1f4137",7);
+  line(ctx,[at(12*t,0),at(12*t,.536)],"#1f4137",3.9);
+  dot(ctx,...at(12*t,.86),4.3,"#a65723","#fff2c6",1.3);
   dot(ctx,x,y,6,"#a65723","#331d15",2);
 }
+const elapsed=decimalTrack(2,[0,0],[7,0],[13,2,linear],[18,2],[24,4,linear],[32,4]);
 function face({ctx,p,m}){
-  const t=m.at(track([0,0],[7,0],[13,2,linear],[18,2],[24,4,linear],[32,4]));
+  const t=m.at(elapsed);
   table(ctx);
   box(ctx,0,0,760,400,"#111c1a8c");
   bowl(ctx,226,194,163,f.value(t)/100,{time:m.reduced?0:m.t});
   clock(ctx,562,147,108,t);
-  label(ctx,decimal(t,1)+" h",562,304,{color:p.ink,face:"Fraunces",size:43});
+  label(ctx,decimal(t,2)+" h",562,304,{color:p.ink,face:"Fraunces",size:43});
   label(ctx,([0,2,4].includes(t)?"":"≈ ")+decimal(f.value(t),1)+" %",562,364,{color:p.mark,size:39});
 }
 function photos({ctx,p,m}){

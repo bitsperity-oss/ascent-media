@@ -55,8 +55,7 @@ export function gaugeCrossing({clearance=3,seed=521}={}){
       if(x<11)tern(g,c,[x,0,.24*Math.sin(time*1.6)],[1,0,0],{phase:time*11,span:1.55});
     }),{time,tint:"#165653",wave:.84,opacity:.64}));
     if(scale){
-      staff(ctx,{x:117,y:y(0),height:280,w:77,ticks,size:24});
-      box(ctx,78,level,78,400-level,"#084a585f");
+      staff(ctx,{x:117,y:y(0),height:280,w:77,ticks,size:24,water:level});
       for(const [a,b] of [[45,104],[155,202]]){
         line(ctx,[[a,level],[b,level]],"#113333",5.5);
         line(ctx,[[a,level],[b,level]],"#fff2c2",2.6);

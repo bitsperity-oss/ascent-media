@@ -1,5 +1,6 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { track,linear } from "../../shared/math/core/motion.js";
+import { decimalTrack } from "../../shared/math/core/decimal-track.js";
+import { linear } from "../../shared/math/core/motion.js";
 import { growth } from "../../shared/math/models/evolution.js";
 import { plane } from "../../shared/math/models/plane.js";
 import { balancedTank } from "../../shared/math/scenes/balanced-tank.js";
@@ -11,7 +12,8 @@ import { label,dot,line,group } from "../../shared/math/view/draw.js";
 import { decimal,curve } from "../../shared/math/view/plot.js";
 
 const law=growth("limited",.1,80),tank=balancedTank(law,120);
-const t=track([0,0],[11,0],[28,10,linear],[35,10]);
+const t=decimalTrack(2,[0,0],[11,0],[28,10,linear],[35,10]);
+const steady=decimalTrack(2,[0,0],[12,12,linear]);
 function barrel({ctx,p,m},start=20,clock=m.at(t)){
   tank(ctx,p,law.at(start,clock),m.reduced?0:m.t,{clock});
 }
@@ -62,7 +64,7 @@ sequence([
     [53,"Wir nennen den Zielwert S und den positiven Faktor k. S wird in Bestandseinheiten gemessen, k in eins pro Zeiteinheit."],
     [61,"Bei B gleich S verschwindet die Differenz. Der Bestand hat jetzt die Änderungsrate null."]
   ]},
-  {paint:f=>barrel(f,80,12*f.m.range(0,12,linear)),paper:"night",lines:[
+  {paint:f=>barrel(f,80,f.m.at(steady)),paper:"night",lines:[
     [69,"Beobachte das Fass am Ziel. Beide Ströme laufen weiter. Sie sind jetzt gleich groß. Der Wasserstand bleibt konstant."]
   ]},
   {paint:field,paper:"meadow",lines:[

@@ -248,6 +248,23 @@ Bei den [Glocken](../../src/m07a08/main.js) wechselt `brook` den Himmel über
 einer einzigen Messspur. Eine Sandtextur gehört hinter die Marken. So bleibt
 die Zeitachse auch mitten in der Dämmerung lesbar.
 
+### Ablesbare Bewegung
+
+Wenn eine Zahl im Bild als Eingabe nachgerechnet werden kann, dieselbe Größe an Rechnung, Beschriftung und Zeichnung übergeben. Beispielsweise liest die [Uferlinie](../../src/m10a05/main.js) die Zeit auf Hundertsteltage ab.
+
+```js
+const day = decimalTrack(2, [0, 0], [9, 1], [17, 2])
+const level = exponential(6, .5, 2)
+const t = m.at(day)
+const h = level.value(t)
+const timeText = "Tag " + decimal(t, 2)
+const levelText = readout(h, 4, { unit: "dm" })
+```
+
+`decimalTrack` gilt für eine skalare Spur. Zeitmarken bleiben in Filmsekunden. Der erste Parameter bestimmt die Auflösung der bewegten Zahl. Liegt ein entscheidendes Ereignis zwischen zwei Schritten, als eigenes Schlüsselbild festlegen. Bei der [ersten Berührung des Randes](../../src/m13l01/main.js) bleibt so die berechnete Kontaktzeit 4 − √2 als eigene Marke erhalten. Vorher und nachher bleibt der angezeigte Zeitschritt auf der richtigen Seite. Zwei verschiedene Ereignisse im selben Intervall verlangen eine feinere Teilung. `readout` kennzeichnet gerundete Werte mit ≈. Für eine bekannte rationale Zahl einen `Fraction` übergeben. So rundet etwa `readout(new Fraction(1079, 200), 2)` direkt aus dem Bruch auf ≈ 5,4. Der Umweg über eine binäre Näherung kann genau an der Rundungsgrenze ein falsches Ergebnis liefern. In der [Wasserbilanz](view/overflow-values.js) bekommen die vielen Kurvenpunkte eine schnelle Näherung, die gerade abgelesene Stelle bei Dezimalzeiten die exakte Rechnung. Für Messwerte und Schätzungen `approximate: true` setzen, auch wenn sie zufällig auf einer Marke liegen.
+
+Bei der [Eichenlatte](material/staff.js) bezeichnet `y` die Bezugshöhe. Jeder Eintrag `[Abstand, Beschriftung]` in `ticks` liegt vom Bezugspunkt aus nach oben. Ein Eintrag mit `null` ergibt nur einen Teilstrich. Der Holzrand reicht unter die Null, ohne die Skala zu verschieben. Wellen und Hilfslinien zuerst zeichnen. Mit `water` die y-Koordinate der Wasserlinie an die Latte übergeben. Die nasse Maserung endet unter der hellen Einlage.
+
 ### Beschriftungen und Lesedauer messen
 
 ```sh
