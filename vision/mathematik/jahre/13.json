@@ -57,6 +57,14 @@
           "brief": "Berechne den absoluten Fehler von 1+x für eˣ bei x=−0,1 und 0,1. Prüfe eine Toleranz von 0,005. Links reichen etwa 0,00484, rechts sind 0,00517 zu viel."
         },
         {
+          "id": "m13a08",
+          "title": "Die unsichtbare Wand",
+          "format": "F",
+          "seconds": 96,
+          "field": "approx",
+          "brief": "f(x) = 1/(1+x²) und seine Teilsummen 1 − x² + x⁴ − …; Konvergenz genau für |x| < 1. Über der Ebene |1/(1+z²)| mit Polen bei i und −i, beide im Abstand 1 vom Entwicklungspunkt. Vorgriff auf 13H, ohne Rechnung."
+        },
+        {
           "id": "m13a06",
           "title": "Die Tangente im Vergleich",
           "format": "P",
@@ -250,6 +258,14 @@
           "seconds": 122,
           "field": "markov",
           "brief": "Lenke leuchtende Punkte zwischen zwei Wiesen durch den Waldsaum. Verändere die beiden Wechselanteile und halte die Verteilung einzelner Abende fest."
+        },
+        {
+          "id": "m13d08",
+          "title": "Vier Zahlen bewegen den Himmel",
+          "format": "F",
+          "seconds": 120,
+          "field": "linear",
+          "brief": "Ein Wal aus Sternen, ein Gitter und zwei Pfeile. Die Ziele der beiden Pfeile legen das Ziel jedes Sterns fest und heißen als vier Zahlen Matrix. Am Ende werden die Pfeile zu zwei Wiesen."
         },
         {
           "id": "m13d02",
@@ -533,6 +549,14 @@
           "brief": "Unter H₀ ist eine Ablehnung ein Fehler erster Art, unter H₁ das Beibehalten ein Fehler zweiter Art. Die Gütekurve zeigt für jedes p die Verwerfungswahrscheinlichkeit."
         },
         {
+          "id": "m13g10",
+          "title": "Was fühlt der tote Lachs?",
+          "format": "F",
+          "seconds": 97,
+          "field": "test",
+          "brief": "Bennett u. a.: 8064 geprüfte Voxel, p < 0,001 ohne Korrektur, 16 auffällige, nach FDR- und FWER-Korrektur keine. Erwartete Fehlalarme 8064 · 0,001 ≈ 8. Zwanzig Tests auf 5 %: 1 − 0,95²⁰ ≈ 0,64. Ausweg nach Bonferroni: 0,05/20."
+        },
+        {
           "id": "m13g07",
           "title": "Neun von zehn",
           "format": "D",
@@ -615,6 +639,14 @@
           "seconds": 231,
           "field": "complex",
           "brief": "Markiere alle Lösungen von z⁴=1 und prüfe sie durch Potenzieren. Auf dem Einheitskreis liegen 1, i, −1 und −i in gleichen Winkelabständen."
+        },
+        {
+          "id": "m13h08",
+          "title": "Drei Runden um den Baum",
+          "format": "F",
+          "seconds": 96,
+          "field": "complex",
+          "brief": "Fundamentalsatz der Algebra über Umlaufzahlen: p(z) = z³ − 1,2z + 1,1 + 0,9i. Auf großem Kreis ist der Rest kürzer als |z³|, also drei Umläufe um null. Beim Schrumpfen auf einen Punkt springt die Umlaufzahl bei |z| ≈ 1,45, 1,16 und 0,84, genau an den drei Lösungen."
         },
         {
           "id": "m13h06",
@@ -759,6 +791,14 @@
           "seconds": 244,
           "field": "bisect",
           "brief": "Halbiere bei stetigem f mit Vorzeichenwechsel ab Breite L. Belege die Fehlerschranke L/2^(n+1) für die Mitte nach n Schritten. Begründe Konvergenz über die Schachtelung."
+        },
+        {
+          "id": "m13j08",
+          "title": "Die Karte im Gras",
+          "format": "F",
+          "seconds": 95,
+          "field": "approx",
+          "brief": "Fixpunktsatz von Banach am Bild: gedrehte Karte im Maßstab 0,3 über dem Gelände. Iteration ab zwei Starts, Abstand mal 0,3 je Schritt, 0,3¹⁰ km ≈ 6 mm. Eindeutigkeit durch Widerspruch. Zweites Beispiel: wiederholtes Kosinus im Bogenmaß gegen 0,739085."
         },
         {
           "id": "m13j05",
