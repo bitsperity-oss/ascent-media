@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { readWorkJson } from '@bitsperity/ascent-work'
-import { load, validate, catalog, queue } from './plan.mjs'
+import { load, validate, catalog, queue, overview } from './plan.mjs'
 
 const source = load()
 
@@ -16,6 +16,23 @@ test('Jahreslisten und Themen verweisen in beiden Ansichten auf dieselben Werke'
     assert.deepEqual(year.works, year.topics.flatMap(id => topics.find(t => t.id === id).works))
   }
   assert.deepEqual(queue(source).filter(j => j.format).map(j => j.id).sort(), flat.sort())
+})
+
+test('Bestand trennt Planung, Belege und Zeitarten auch nach einer Ergänzung', () => {
+  const plan = structuredClone(source)
+  const before = overview(plan)
+  assert.equal(before.total.planned, validate(plan).works)
+  const rows = [...before.years, before.bridges]
+  for (const key of ['planned', 'playable', 'films', 'interactive', 'filmSeconds', 'estimatedActiveSeconds', 'prerequisites']) {
+    assert.equal(before.total[key], rows.reduce((sum, r) => sum + r[key], 0))
+  }
+  assert.equal(Object.values(before.formats).reduce((a,b) => a+b, 0), before.total.planned)
+  plan.years[0].topics[0].works.push({ format: 'F', id: 'm06a99', seconds: 123 })
+  const { total } = overview(plan)
+  assert.equal(total.playable, before.total.playable)
+  assert.equal(total.films, before.total.films + 1)
+  assert.equal(total.filmSeconds, before.total.filmSeconds + 123)
+  assert.equal(total.estimatedActiveSeconds, before.total.estimatedActiveSeconds)
 })
 
 test('alle Katalogfragmente passen ergänzt um Testdaten ins Ascent-Schema', () => {

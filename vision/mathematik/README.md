@@ -14,18 +14,18 @@ Der Atlas ist eine lokale HTML-Datei für Redaktion und Produktion. Im Browser d
 
 Jede Zeile hat zwölf geordnete Unterplaylists A bis L. Unterricht kann an einem passenden Thema einsteigen. Die Buchstaben bezeichnen die Reihenfolge innerhalb dieses Plans. V1 bis V9 sind jederzeit auffindbare Brücken aus Klasse 5 und 6 mit Diagnose, gezielter Hilfe und zweitem Versuch.
 
-| Klasse | Jahresfrage | Rückgriff und neuer Blick in L | Filme | Interaktiv |
-|---|---|---|---:|---:|
-| [6](jahre/06.json) | Wie groß ist ein Teil? | Hundert dünne Wasserplättchen über einem Quadratmeter werden zu einem Liter. | 52 | 82 |
-| [7](jahre/07.json) | Was bleibt beim Teilen gleich? | Von der Einteilung eines Liters zum fehlenden Regenanteil. 6 l Verlust sind ein Viertel von 24 l, aber ein Drittel des angekommenen Wassers. | 33 | 57 |
-| [8](jahre/08.json) | Welche Regel verbindet zwei Größen? | Aus Schritten pro Minute wird eine Gerade mit Anfangswert. Die Füllhöhe hängt zusätzlich vom Querschnitt ab. | 30 | 61 |
-| [9](jahre/09.json) | Warum taucht das Quadrat wieder auf? | Ein Längenfaktor verändert den Querschnitt quadratisch und das Volumen ähnlicher Körper kubisch. Die Kerbe täuscht. | 32 | 61 |
-| [10](jahre/10.json) | Wie erkennt man ein passendes Modell? | Zwei Messungen erlauben mehrere Regeln. Eine verdeckte dritte Beobachtung stellt ihre Prognosen auf die Probe. | 31 | 56 |
-| [11](jahre/11.json) | Wie sieht eine Kurve aus der Nähe aus? | Die Gerade aus 8 wird zur lokalen Näherung. Der kräftigste Zufluss und der höchste Pegel fallen auseinander. | 28 | 55 |
-| [12](jahre/12.json) | Wie setzt sich das Ganze zusammen? | Aus der Rate wird eine Bilanz. Die Anfangsmenge kommt aus einer Messung. Denselben Fehler eine Stunde lang mitzuzählen verändert den Bestand. | 36 | 57 |
-| [13](jahre/13.json) | Was folgt wirklich aus den Daten? | Ein voller Speicher verwirft Zufluss. Eine Rechnung nur für die Endzeit übersieht den Überlauf. Gefäßhöhe, Messung und Risiko führen zur Entscheidung. | 32 | 56 |
+| Klasse | Jahresfrage | Rückgriff und neuer Blick in L
+|---|---|---|
+| [6](jahre/06.json) | Wie groß ist ein Teil? | Hundert dünne Wasserplättchen über einem Quadratmeter werden zu einem Liter. |
+| [7](jahre/07.json) | Was bleibt beim Teilen gleich? | Von der Einteilung eines Liters zum fehlenden Regenanteil. 6 l Verlust sind ein Viertel von 24 l, aber ein Drittel des angekommenen Wassers. |
+| [8](jahre/08.json) | Welche Regel verbindet zwei Größen? | Aus Schritten pro Minute wird eine Gerade mit Anfangswert. Die Füllhöhe hängt zusätzlich vom Querschnitt ab. |
+| [9](jahre/09.json) | Warum taucht das Quadrat wieder auf? | Ein Längenfaktor verändert den Querschnitt quadratisch und das Volumen ähnlicher Körper kubisch. Die Kerbe täuscht. |
+| [10](jahre/10.json) | Wie erkennt man ein passendes Modell? | Zwei Messungen erlauben mehrere Regeln. Eine verdeckte dritte Beobachtung stellt ihre Prognosen auf die Probe. |
+| [11](jahre/11.json) | Wie sieht eine Kurve aus der Nähe aus? | Die Gerade aus 8 wird zur lokalen Näherung. Der kräftigste Zufluss und der höchste Pegel fallen auseinander. |
+| [12](jahre/12.json) | Wie setzt sich das Ganze zusammen? | Aus der Rate wird eine Bilanz. Die Anfangsmenge kommt aus einer Messung. Denselben Fehler eine Stunde lang mitzuzählen verändert den Bestand. |
+| [13](jahre/13.json) | Was folgt wirklich aus den Daten? | Ein voller Speicher verwirft Zufluss. Eine Rechnung nur für die Endzeit übersieht den Überlauf. Gefäßhöhe, Messung und Risiko führen zur Entscheidung. |
 
-Geplant sind **759 Werke** in 96 Themen. Die 274 Filme laufen zusammen 13 h 26 min 44 s. Für 485 interaktive Werke sind rund 29 h 17 min veranschlagt. Dazu kommen neun interaktive Brücken. Die Jahrgänge 7 bis 13 sind spielbar. Für Klasse 6 zeigt der Atlas den aktuellen Stand. Die knapp 43 Stunden der Hauptfolge messen einen Durchgang. Wiederholungen, Papieraufgaben, größere Projekte, Diskussion und Rückfragen kommen hinzu. Acht Schuljahre Unterricht lassen sich aus dieser Laufzeit allein nicht bestreiten.
+Mit `node vision/mathematik/plan.mjs overview` erhältst du den aktuellen Bestand nach Jahr und Format, die geprüften Themen und die Zahl der spielbaren Werke. Die Filmzeit ist fest. Die aktive Zeit schätzt jeweils einen Durchgang. Wiederholungen, Papieraufgaben, größere Projekte, Diskussion und Rückfragen kommen hinzu. Acht Schuljahre Unterricht lassen sich aus dieser Laufzeit allein nicht bestreiten.
 
 ### Die Tiefe eines Themas
 
@@ -39,15 +39,15 @@ Jede Unterplaylist führt ein Vorwissensprofil (`requires`), den fachlichen Umfa
 
 Die [Studie zu Lernwegen und Evaluation](../Mathematik.md) begründet die Auswahl und enthält die historischen und internationalen Vergleiche. Der zeitliche Abstand ist ein Entwurfswert für die Erprobung. Die spezifische Wirkung dieser Reihe ist offen. Die wichtigste Beobachtung ist selbstständige Übertragung nach einer Pause. Freiwilliges Weitermachen und berichtete Freude werden getrennt betrachtet. Keine Punkte für Anwesenheit, keine Serienverluste, kein Zeitdruck und keine zufälligen Belohnungen.
 
-**220 direkte Verbindungen.** Die [Einstiege](../../tools/math/primer) gehören zur Navigation und zählen zusätzlich zu den 768 geplanten Werken. Eine Frage pro Pfeil reicht vom Teilen zweier Bohnensorten bis zu den Annahmen für ein Intervall. Jede ordnet sich unter Science → Mathematics in das Fachgebiet des aufgegriffenen Inhalts ein und erklärt den nächsten Schritt zum Zielthema. Die Felder lassen sich prüfen, die Grafiken vergrößern und die Erklärungen Schritt für Schritt durchgehen. Eingaben und Hilfezustände werden beim Neuladen verworfen.
+**220 direkte Verbindungen.** Die [Einstiege](../../tools/math/primer) gehören zur Navigation und zählen zusätzlich zu den eigenständigen Werken. Eine Frage pro Pfeil reicht vom Teilen zweier Bohnensorten bis zu den Annahmen für ein Intervall. Jede ordnet sich unter Science → Mathematics in das Fachgebiet des aufgegriffenen Inhalts ein und erklärt den nächsten Schritt zum Zielthema. Die Felder lassen sich prüfen, die Grafiken vergrößern und die Erklärungen Schritt für Schritt durchgehen. Eingaben und Hilfezustände werden beim Neuladen verworfen.
 
 ## Drei Lernabsichten, zehn Formate
 
-| Absicht | Formate und Anzahl über alle Jahre | Was gilt als Beitrag? |
+| Absicht | Formate | Was gilt als Beitrag? |
 |---|---|---|
-| Faszination | 40 Spielräume S, 55 Staunfilme F | Freie Exploration nur als erster Titel eines Themas. Bei F genügt Zuschauen. |
-| Verstehen | 219 Erklärfilme E, 92 Konstruktionen K, 64 Denkproben D, 9 Brücken V | E läuft fest. K verlangt ein überprüfbares Objekt, D eine begründete Festlegung. V prüft denselben Gedanken an einem zweiten Fall. |
-| Leistung | 70 Übungsblätter U, 37 Beweise B, 96 Kurztests P, 86 Transfers T | Rechenweg, Konstruktion, Beleg oder begründete Wahl. Im letzten Drittel jedes Themas steht genau eine Kurzprobe mit Hilfe und Referenzlösung. |
+| Faszination | Spielräume S, Staunfilme F | Freie Exploration nur als erster Titel eines Themas. Bei F genügt Zuschauen. |
+| Verstehen | Erklärfilme E, Konstruktionen K, Denkproben D, Brücken V | E läuft fest. K verlangt ein überprüfbares Objekt, D eine begründete Festlegung. V prüft denselben Gedanken an einem zweiten Fall. |
+| Leistung | Übungsblätter U, Beweise B, Kurztests P, Transfers T | Rechenweg, Konstruktion, Beleg oder begründete Wahl. Im letzten Drittel jedes Themas steht genau eine Kurzprobe mit Hilfe und Referenzlösung. |
 
 Bei einem Film steht `seconds` für den geplanten festen Schnitt. Sonst ist es eine Schätzung aktiver Zeit. Bedienhandlungen wie Pause, Vergrößern und Untertitel bleiben immer möglich. Nach dem freien Einstieg hat jede fachliche Interaktion ein Kriterium. Ein Schieberegler kann zum Beispiel die Vermutung „bei halber Höhe ist das Fass halb voll“ prüfen, wenn vorher eine Marke gesetzt und danach die Abweichung erklärt wird. Bloßes Bewegen liefert keine Bewertung.
 
@@ -83,7 +83,7 @@ Der Lernweg beginnt mit 7A oder einer Brücke. Die Produktion beginnt mit **7F**
 
 > Arbeite im Repository ascent-media. Lies AGENTS.md und vision/mathematik/README.md. Prüfe den Plan, lies den nächsten Auftrag mit `node vision/mathematik/plan.mjs next` und öffne seine Referenz. Bearbeite genau diesen Auftrag bis zum überprüfbaren Ergebnis, erhalte fremde Änderungen und nutze bestehende Mathematikbausteine. Prüfe den jeweiligen Umfang nach den Abnahmekriterien. Halte den Beleg in fortschritt.json fest, baue den Atlas neu und setze beim nächsten offenen Auftrag fort. Bei einem echten Hindernis dokumentiere den genauen Wiedereinstieg. Keine Veröffentlichung.
 
-Die Liste enthält 882 Arbeitsschritte aus einem Bibliotheksstart, 768 Werken, 105 Themen- und Brückenprüfungen sowie acht Jahresprüfungen. Weitere Bausteine der Bibliothek entstehen jeweils mit ihrem ersten Anwender. Der Ablauf plant und prüft lokal. Er richtet keinen Hintergrunddienst ein.
+Die Liste enthält den Bibliotheksstart, die Aufträge für alle Einzelwerke, die Themen- und Brückenprüfungen sowie die Jahresprüfungen. Weitere Bausteine der Bibliothek entstehen jeweils mit ihrem ersten Anwender. Der Ablauf plant und prüft lokal. Er richtet keinen Hintergrunddienst ein.
 
 Von der Wurzel des Medien-Repositories mit Node ab 22.16 ausführen. Für die Tests muss `npm ci` erfolgt sein.
 

@@ -127,6 +127,29 @@ export function validate(plan) {
   return { works: ids.size, topics: topics.length - plan.bridges.length, requirements: covered.size, jobs: jobs.length, next: next?.id ?? null }
 }
 
+// Count accepted works separately from plans. Fixed screen time and
+// estimated active time have different meanings and stay in separate sums.
+export function overview(plan) {
+  function count(topics) {
+    const works = topics.flatMap(t => t.works)
+    const films = works.filter(w => plan.formats[w.format].kind === 'film')
+    const seconds = list => list.reduce((sum, w) => sum + w.seconds, 0)
+    const fixed = seconds(films)
+    return {
+      planned: works.length, playable: works.filter(w => Object.hasOwn(plan.status.completed, w.id)).length,
+      films: films.length, interactive: works.length - films.length,
+      filmSeconds: fixed, estimatedActiveSeconds: seconds(works) - fixed,
+      prerequisites: topics.reduce((sum, t) => sum + t.requires.length, 0),
+      reviewed: topics.filter(t => Object.hasOwn(plan.status.completed, 'review-' + t.id)).map(t => t.id)
+    }
+  }
+  const years = plan.years.map(y => ({ grade: y.grade, ...count(y.topics) }))
+  const all = [...plan.bridges, ...plan.years.flatMap(y => y.topics)]
+  const formats = Object.fromEntries(Object.keys(plan.formats).map(key =>
+    [key, all.flatMap(t => t.works).filter(w => w.format === key).length]))
+  return { years, bridges: count(plan.bridges), total: count(all), formats }
+}
+
 function atlas(plan) {
   const data = JSON.stringify(plan).replaceAll('<', '\\u003c')
   return read('atlas.template.html').replace('<!--PLAN-->', () => data)
@@ -140,10 +163,11 @@ function main(action) {
     assert.ok(read('Atlas.html') === atlas(plan), 'Atlas veraltet. Bitte plan.mjs render ausführen.')
     return summary
   }
+  if (action === 'overview') return overview(plan)
   if (action === 'export') return catalog(plan)
   if (action === 'next') return { job: queue(plan).find(j => j.id === summary.next) ?? null, resume: plan.status.resume }
   if (action === 'queue') return queue(plan).filter(j => !Object.hasOwn(plan.status.completed, j.id))
-  throw Error('Erwartet check, render, export, queue oder next')
+  throw Error('Erwartet check, render, overview, export, queue oder next')
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
