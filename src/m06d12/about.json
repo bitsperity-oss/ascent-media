@@ -1,0 +1,32 @@
+{
+  "name": "m06d12",
+  "title": {
+    "de": "Fünf Zettel am Bootshaus"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 8.166666666666666,
+  "summary": {
+    "de": "Fünf Aufträge mit denselben Zahlen. Finde heraus, wann ein Bruch Meter zählt und wann er ein Stück der Leine beschreibt."
+  },
+  "description": {
+    "de": "Am Bootshaus müssen Leinen markiert, verglichen und abgemessen werden. Auf jedem Zettel tauchen 3/4 und 1/2 auf. Wähle die passende Rechnung und bestimme Zahl und Einheit. Bewegte Maßbänder zeigen deinen Weg. Im Wald und auf dem Markt warten zwei weitere Blätter."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

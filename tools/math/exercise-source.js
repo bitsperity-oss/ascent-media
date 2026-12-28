@@ -41,6 +41,10 @@ export async function exerciseSource(ids,{drawings=false}={}){
     stdin:{contents,resolveDir:fileURLToPath(new URL("../../",import.meta.url))},
     bundle:true,format:"iife",write:false,target:"es2022",loader:{".css":"empty"},
     plugins:[{name:"cases",setup({onLoad}){
+      // Include every optional sheet, even if a tour stops after the first.
+      onLoad({filter:/[/\\]tasks[/\\]variations\.js$/},()=>({
+        contents:"export function variations({sheets}){globalThis.examples.set(globalThis.authorId,sheets.flatMap(s=>s.steps));}",loader:"js"
+      }));
       onLoad({filter:/[/\\]tasks[/\\]exercise\.js$/},()=>({
         contents:"export function exercise({steps}){globalThis.examples.set(globalThis.authorId,steps);}",loader:"js"
       }));

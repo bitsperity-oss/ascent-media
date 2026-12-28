@@ -102,6 +102,14 @@ Stellt sechs gleich große Gläser, einen Messbecher und 750 ml Wasser bereit. �
 **Dasselbe Wasser, eine andere Frage**
 Gießt alles zurück. Markiert 400 ml am Messbecher. „Wenn wir immer bis dorthin füllen, wie oft reicht es für einen vollen Becher?“ Nach einer vollen Portion bleiben 350 ml. In **6D05** wandern die Mengen als Streifen. Was gilt hier als Ganzes, wenn wir den Rest einmal als 7/20 und einmal als 7/8 beschreiben? Jeder Streifen misst 50 ml. Zwanzig davon sind ein Liter, acht sind ein voller Becher. Wenn das Kind von selbst zwischen beiden Einheiten wechselt, ist **6D09** eine kurze unabhängige Probe.
 
+**Fünf Zettel am Bootshaus · 6D12**
+
+Legt einen 75 cm langen Faden und ein 50 cm langes Musterband bereit. Erst mit den Händen zeigen lassen, was die Hälfte des Fadens ist. Wie lang wäre der Rest, wenn ihr stattdessen einen halben Meter abschneidet? Bei welcher der beiden Fragen passt die Antwort 25 cm?
+
+Auf dem ersten Blatt ergeben Aufgabe 3 und Aufgabe 5 dieselbe Zahl. Lasst die Schülerin zuerst die Rechnung abdecken. Wofür steht die Eins in „eineinhalb“? Einmal sind es eineinhalb Musterlängen, zusammen 75 cm. Einmal sind es eineinhalb Meter, zusammen 150 cm.
+
+Nach einem Hinweis kann sie zu einer ähnlichen Aufgabe wechseln und ihren ersten Entwurf wieder aufrufen. Beim nächsten Treffen über das Menü „Auf dem Markt“ wählen. Dort wechseln auch die Zahlen. Eine falsche Rechnung mit einem dazu passenden Ergebnis ist eine gute Gelegenheit, die andere Geschichte zu erzählen.
+
 **Später, ohne Becher**
 „Nach drei Vierteln des Weges sind 40 Minuten vergangen. Das Tempo bleibt gleich. Wie lange dauert der ganze Weg?“ Lasst auch eine Rechnung nur in Minuten gelten und vergleicht sie dann mit dem Weg über Stunden. 40 Minuten sind 2/3 Stunde, ein Viertel dauert 2/9 Stunde, der ganze Weg 8/9 Stunde, also 53 Minuten und 20 Sekunden. Frag nach der Probe. Bei gleichem Tempo entfallen drei Viertel der Gesamtzeit auf den ersten Abschnitt.
 

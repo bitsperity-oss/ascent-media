@@ -1,0 +1,41 @@
+.variations .series,.variations .series nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.variations .series{justify-content:space-between;margin-top:18px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.variations .series select{min-height:44px;background:var(--milk);color:var(--pine);font-size:16px;font-weight:550;border-radius:22px;border:1px solid var(--line);padding:4px 11px;max-width:100%}
+.variations .series button{padding:0;min-width:44px;min-height:44px;background:transparent;border-color:transparent;font-variant-numeric:tabular-nums;position:relative}
+.variations .series [data-done]::after{content:"✓";position:absolute;right:1px;bottom:1px;font-size:13px;font-weight:650}
+.variations .series [data-done=assisted]::after{content:"✓";border-bottom:1px dotted currentColor}
+.variations .series [aria-current=true]{color:var(--milk);background:var(--pine)}
+.variations .series [aria-current=true]::after{right:4px;bottom:5px}
+.variations .series [aria-current=false]:hover{border-color:var(--line)}
+.variations .content{display:block;margin-top:18px}
+.variations .workpad{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);align-items:start;
+  grid-template-areas:"drawing prompt" "drawing entries" "drawing feedback";column-gap:clamp(22px,3.8vw,52px)}
+.variations .case{grid-area:prompt}
+.variations .entries{grid-area:entries;min-width:0}
+.variations .illustration{grid-area:drawing;scroll-margin-block:14px}
+.variations .result{grid-area:feedback;min-width:0;scroll-margin-block:16px}
+.variations .result.comparison{background:#f9ecd4;border-color:#a34a10}
+.variations .result .bridge{padding-top:10px;border-top:1px solid var(--line)}
+.variations .bridge,.variations .notice{font-size:16px}
+.variations .field:first-child{margin-top:0}
+.variations .field.paired{display:grid;gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.variations .paired .option{margin:0;align-items:center;overflow-wrap:anywhere;line-height:1.26;padding:9px 10px}
+.variations .paired .option input{align-self:center;margin:0}
+.variations .paired .field-note{grid-column:1/-1}
+.variations .hint button{margin-top:12px}
+@media(max-width:760px){
+  .variations .workpad{grid-template-columns:minmax(0,1fr);grid-template-areas:"prompt" "drawing" "entries" "feedback"}
+  .variations .workpad.explained{grid-template-areas:"prompt" "entries" "drawing" "feedback"}
+  .variations .illustration{margin-bottom:20px}
+  .variations .workpad.explained .illustration{margin:12px auto 0}
+  .variations .series{gap:4px;margin-top:8px;padding-bottom:6px}
+  .variations .series select{font-size:15px}
+  .variations .series nav{gap:2px}
+  .variations .workpad .option{font-size:16px}
+  .variations .field{margin-bottom:16px}
+  .variations .workpad .option input{margin-top:1px}
+  .variations .result{padding:13px 15px}
+}
+@media(max-width:370px){
+  .variations .paired .option{font-size:15px;padding-inline:6px;gap:6px}
+}

@@ -36,6 +36,14 @@ Im lokalen Player öffnet `#wochen/6` das Jahr. Die 36 Wochen sind ein Vorschlag
 
 Die [36 Versuche und Schlussfragen](wochen/06.js) sind zusätzliche Aufgaben. Die erste Runde `#wochen/6/1` endet nach drei Werken. In jeder Woche stehen die passenden Aufgaben mit den Seitenzahlen aus dem Werkheft. Rund drei Wochen nach einem Thema führt eine Karte zu einem anderen Beispiel. Die letzte Karte zum Regen kann bis zum nächsten Schuljahr warten. Die drei Wochen sind ein gewählter Abstand für die Erprobung. Wie viel Zeit eine Gruppe tatsächlich braucht, zeigt sich an ihren Erklärungen.
 
+### Wenn die Überschrift die Rechnung nicht verrät
+
+Bei der Einführung bleibt Zeit für mehrere Aufgaben mit demselben Verfahren. Später geht es um die Entscheidung zwischen bekannten Wegen. Eine [randomisierte Unterrichtsstudie von Rohrer, Dedrick, Hartwig und Cheung](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=2) untersuchte gemischte Übungsfolgen in 54 siebten Klassen. Die Gruppe mit mehr Wechseln schnitt in einem späteren Test besser ab. Die [Einschränkungen der Autoren](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=22) betreffen unter anderem die erste Übung eines neuen Verfahrens und die Rückmeldung. Für unsere sechste Klasse ist das ein Anlass zur Erprobung. Wie gut diese konkreten Aufgaben wirken, ist noch offen.
+
+Im Bootshaus **6D12** kann die Zahl 3/2 für eine Länge in Metern oder für die Anzahl der Musterlängen stehen. Dieselbe Rechnung beantwortet dabei zwei verschiedene Fragen. Das Kind wählt Rechnung und Einheit und nennt den Wert. Die bewegten Bänder zeigen, wie die Größen zusammenhängen. Diese Verknüpfung von Skizze und Rechnung folgt dem [IES-Leitfaden zum Problemlösen für die Klassen 4–8, Empfehlung 3](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/MPS_PG_043012.pdf#page=32).
+
+Für die Zeitangabe zählt der erste Durchgang. Die anderen Blätter lassen sich später verwenden. Eine ähnliche Aufgabe direkt nach einer Hilfe kann noch durch die Erinnerung an den Hinweis gelingen. Für eine stärkere Probe nach einer Pause ein ganzes neues Blatt wählen und die Rechnung vor dem Prüfen begründen lassen.
+
 Die [Zuordnung](../../tools/math/wochen/plan.js) folgt der Reihenfolge in den Playlists, auch bei später eingefügten Filmen. `node tools/math/wochen/tour.js --all 390-de-calm 1280-de` prüft alle Wochen im Browser einschließlich der Karten, der Seitenverweise und ausgewählter Wiedergabewege.
 
 ## Das letzte Bild

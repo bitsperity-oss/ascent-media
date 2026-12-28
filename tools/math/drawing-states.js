@@ -4,6 +4,7 @@ import { stillDrawing } from "../../shared/math/models/solution-clip.js";
 // into the work. Authored tours still need to cover custom answers and
 // controls whose states cannot be inferred from fixed model solutions.
 export function drawingClip(step){
+  if(step.clip)return step.clip;
   if(step.widget)return step.widget.clip;
   if(step.paint)return stillDrawing(step);
 }

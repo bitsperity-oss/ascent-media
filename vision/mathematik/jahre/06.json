@@ -439,6 +439,14 @@
           "brief": "Ein Drittel der gesamten Ernte mit einem Drittel der verbliebenen Ernte vergleichen. Beide Geschichten einem passenden Term zuordnen."
         },
         {
+          "id": "m06d12",
+          "title": "Fünf Zettel am Bootshaus",
+          "format": "U",
+          "seconds": 490,
+          "field": "fraction",
+          "brief": "Mit denselben beiden Zahlen je nach Auftrag ein Stück abmessen, zwei Stücke vergleichen, eine Länge aus Teilen zurückholen, aneinanderlegen oder einen Anteil bestimmen. Rechenweg, Zahl und Einheit getrennt prüfen."
+        },
+        {
           "id": "m06d09",
           "title": "Der letzte Schluck",
           "format": "P",
