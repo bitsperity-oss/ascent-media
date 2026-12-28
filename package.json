@@ -23,6 +23,7 @@
     "test:matrix": "node tools/matrix.js",
     "test:math": "node vision/mathematik/plan.mjs check && node vision/mathematik/plan.test.mjs && node --test shared/math/tests/*.test.js",
     "math:heft": "node tools/math/heft/render.js",
+    "math:karten": "node tools/math/lernprobe/export.js",
     "math:answers": "node tools/math/check-answers.js",
     "math:drawings": "node tools/math/inspect-drawings.js",
     "math:primer": "node tools/math/primer-fields.js",

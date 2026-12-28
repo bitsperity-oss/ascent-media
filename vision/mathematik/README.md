@@ -1,10 +1,12 @@
 # Mathematik im Tal · Produktionsplan 6–13
 
-**[Atlas öffnen](Atlas.html)** · [Klasse 6](Klasse-6.md) · [Erste Lernprobe](Erprobung-6.md) · [Pilot mit acht Werken](Pilot-7F.md) · [Bibliothek und Bildsprache](Bibliothek.md) · [Lehrplanstudie](../Mathematik.md) · [Abgleich als Arbeitsmappe](../Mathematik.xlsx)
+**[Atlas öffnen](Atlas.html)** · [Klasse 6](Klasse-6.md) · [Lernproben](Erprobung-6.md) · [Pilot 7F](Pilot-7F.md) · [Bibliothek und Bildsprache](Bibliothek.md) · [Lehrplanstudie](../Mathematik.md) · [Abgleich als Arbeitsmappe](../Mathematik.xlsx)
 
 Wie groß ist die Hälfte? In Klasse 6 kann eine Hälfte sogar größer als ein anderes ganzes Brot sein. Was bedeutet die Kerbe auf halber Höhe? In Klasse 7 markiert sie drei Liter in einem geraden Sechs-Liter-Gefäß. In Klasse 9 steht dieselbe Marke am Kegel mit der Spitze nach unten für nur 0,75 l. In Klasse 12 kann man das Volumen eines anders geformten Gefäßes aus seinen Querschnitten aufbauen. In Klasse 13 muss jemand entscheiden, wie viel zusätzlicher Platz für ein Regenereignis nötig ist. Die Frage bleibt erkennbar. Jedes Jahr erweitert die Reichweite der Antwort.
 
 **Fertige Werke ansehen** mit `npm run mathematics` im Medien-Repository nach `npm ci`. Den angezeigten lokalen Link öffnen. Mit `#7F` gelangt man zum Piloten. Die [gemeinsame Bühne](../../shared/math/README.md) erzeugt einzeln spielbare Ascent-Werke. Der lokale Player spielt sie in der Reihenfolge des Plans und bietet für vollständige Themen Aufgaben zum Ausdrucken an. Beim Drucken bleiben aufgeklappte Hilfen und Lösungen verborgen. Beim Schließen werden die Antworten verworfen.
+
+**[Zwölf Lernproben für Klasse 6](Erprobung-6.md)** öffnen sich unter `#lernprobe`. Vom Bohnentisch bis zum Regenmesser beginnt jede Station mit einer Aufgabe zum Ausprobieren. Die eigentlichen Werke laufen im Ascent-Fenster. Unter `#lernprobe/karten` steht zu jedem Thema eine neue Frage für später. `npm run math:karten` erzeugt eine einzelne interaktive HTML-Datei mit den zwölf Karten für unterwegs.
 
 **Papiermaterial für Klasse 6** steht im Player ab `#6A` unter „Im eigenen Heft“. Die erste Lernprobe, die zwölf Themen, ein Faltbogen und die Karten lassen sich getrennt öffnen. `npm run math:heft` stellt die [Druckausgabe mit getrennten Lösungen](Erprobung-6.md#vier-druckausgaben) lokal als HTML und PDF bereit.
 

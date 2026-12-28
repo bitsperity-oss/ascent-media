@@ -5,6 +5,7 @@ import { paper } from "../../../tools/math/paper.js";
 import { briefCheck } from "../tasks/brief-check.js";
 import { checkAnswer } from "../tasks/answer.js";
 import { trialIds } from "../../../tools/math/lernprobe/source.js";
+import { cardTopics } from "../../../tools/math/lernprobe/export.js";
 import { walks,prepareTrials } from "../../../tools/math/lernprobe/walks.js";
 import { localRoute,home,station,launch } from "../../../tools/math/lernprobe/route.js";
 import { scenes,later,challenge } from "../../../tools/math/lernprobe/catalogue.js";
@@ -50,6 +51,22 @@ test("Short visits link only to their own works in the order of the year",()=>{
   }
   assert.equal(localRoute("lernprobe/7A",topics),undefined);
   assert.equal(localRoute("lernprobe/6A/2/../1",topics),undefined);
+});
+
+test("The player directory and portable set share just the needed topic data",()=>{
+  const data=cardTopics(plan);
+  assert.deepEqual(localRoute("lernprobe",data),{directory:true,cards:false});
+  assert.deepEqual(localRoute("lernprobe/karten",data),{directory:true,cards:true});
+  assert.equal(localRoute("lernprobe/karten/6A",data),undefined);
+  assert.equal(localRoute("lernprobe",[]),undefined);
+  assert.deepEqual(data.map(t=>t.id),topics.map(t=>t.id));
+  for(const [i,t] of data.entries()){
+    assert.deepEqual(t.trial,topics[i].trial);
+    assert.deepEqual(t.paper,{recall:topics[i].paper.recall});
+    assert.equal(t.works,undefined);
+    assert.equal(t.status,undefined);
+    assert.equal(localRoute(home(t.id)+"/karte",data).topic,t);
+  }
 });
 
 test("The later precision question uses the printed task, conceals the solution and accepts each intended response",()=>{

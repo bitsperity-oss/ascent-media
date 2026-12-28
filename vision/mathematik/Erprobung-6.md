@@ -5,9 +5,13 @@ Versteht ein Kind vor dem ersten Klick das Problem? Kann es hinterher mit andere
 
 Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, messen**. Die Werke lassen sich einzeln anwählen. Nimm Papier, Stift und ein paar trockene Bohnen oder kleine Steine dazu. Beim ersten Mal genügt eine kurze Strecke. Das Kind darf überspringen, pausieren oder aufhören.
 
+**Alle zwölf kurzen Wege** stehen unter `#lernprobe`. Für die erste Sitzung reicht eine Runde. Die Minutenangaben sind Schätzungen für die zwei oder drei eingebundenen Werke. Legen, Messen und Erzählen brauchen zusätzlich Zeit. Wer weiterforschen möchte, kommt über „Themen“ zur vollständigen Liste. Das Begleitmaterial weiter unten enthält außerdem Varianten für weitere Gespräche.
+
 **Kurzer Weg durch die erste Sitzung** im lokalen Player unter `#lernprobe/6A`. Lies jeweils die Frage über dem Startknopf und lass die erste Vermutung stehen. Die Lernprobe öffnet drei reguläre Ascent-Werke. Der Pfeil links oben führt zur Frage zurück. Nach dem Werk öffnet sich die nächste Etappe mit einem aufklappbaren Rückblick. „Ausklang“ eignet sich zum gemeinsamen Erzählen und als Ende für heute.
 
 **Mit Abstand** führt `#lernprobe/6A/karte` zur Honigaufgabe aus den gedruckten Karten. Die animierte Erklärung erscheint erst nach der richtigen Eingabe oder der bewussten Entscheidung zum Vergleichen. Ein Hinweis oder eine Korrektur wird vom selbstständigen Lösen unterschieden. Beim Verlassen der Karte verschwinden die Eingaben. Kinder brauchen weder Namen noch Konto.
+
+**Zwölf Karten für unterwegs** findest du unter `#lernprobe/karten`. „Interaktive Karten für unterwegs herunterladen“ speichert sie als eine Datei, die ohne Netz funktioniert. Öffne `Lernkarten-6.html` in einem Browser mit JavaScript. Dieselbe Datei erzeugt `npm run math:karten` in `.look/math/Klasse6/`. Die Karten enthalten die Aufgaben, Prüfungen, Geräusche und Erklärbilder. Die Filme und die vollständigen Lernproben bleiben im Player. Beim Weitergeben der Datei werden keine Antworten mitgeschickt.
 
 **Ein Werk wiederfinden.** Die Kürzel in dieser Anleitung sind feste Werkcodes. `6A13` steht auf der Karte „Wie viel passt in den Rucksack?“. Ein zusätzlicher Film kann seine Position in der Liste verschieben. Gib das Kürzel in die Suche ein oder hänge `#6A13` an die lokale Playeradresse. Über diesen Direktlink endet die Wiedergabe nach dem gewählten Werk.
 

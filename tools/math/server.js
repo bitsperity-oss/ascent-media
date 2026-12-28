@@ -94,7 +94,7 @@ export async function player({preview=[],port=0}={}) {
   prepareProbes(topics,plan);
   prepareTrials(topics,plan);
   const recent=new Map(),bundles=new Map();
-  let descriptions;
+  let descriptions,cards;
   function open(id) {
     if(!recent.has(id)){
       if (recent.size>=4) recent.delete(recent.keys().next().value);
@@ -111,6 +111,11 @@ export async function player({preview=[],port=0}={}) {
     res.setHeader("cross-origin-resource-policy","same-origin");
     const send=(kind,body)=>res.setHeader("content-type",kind).end(body);
     try {
+      if(path==="/heft/6/Lernkarten-6.html"){
+        const {filename,cardBook}=await import("./lernprobe/export.js");
+        res.setHeader("content-disposition",'attachment; filename="'+filename+'"');
+        return send("text/html; charset=utf-8",await (cards??=cardBook(plan)));
+      }
       if(path.startsWith("/heft/")){
         const doc=sheet(path);
         if(doc){

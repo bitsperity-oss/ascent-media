@@ -3,24 +3,12 @@ import assert from "node:assert/strict";
 import { mkdir,readFile,writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
+import { embedFonts } from "../embedded-fonts.js";
 import { books } from "./books.js";
 import { documentOf } from "./layout.js";
 import { load } from "../../../vision/mathematik/plan.mjs";
 
 const folder=new URL("../../../.look/math/Klasse6/",import.meta.url);
-const file=name=>readFile(new URL(name,import.meta.url));
-async function embedded(){
-  let css=(await file("book.css")).toString();
-  for(const name of ["fraunces","plex-sans"]){
-    const font=await file("../../../shared/math/type/"+name+".woff2");
-    css=css.replace("/"+name+".woff2","data:font/woff2;base64,"+font.toString("base64"));
-  }
-  for(const name of ["Fraunces","IBM-Plex"]){
-    const license=await file("../../../shared/together/public/fonts/OFL-"+name+".txt");
-    css+="\n/* "+license.toString().replaceAll("*/","* /")+" */";
-  }
-  return `<style>${css}</style>`;
-}
 
 // Check the actual printable box after loading the font. A long prompt should
 // fail the export instead of pushing its last lines over another exercise.
@@ -52,7 +40,8 @@ const problems=[];
 try {
   const page=await browser.newPage({locale:"de-DE",offline:true});
   page.on("pageerror",error=>{throw error;});
-  const style=await embedded();
+  const css=await readFile(new URL("book.css",import.meta.url),"utf8");
+  const style="<style>"+await embedFonts(css)+"</style>";
   for(const [name,book] of books(load())){
     const html=documentOf(book,style),source=new URL(name+".html",folder);
     await writeFile(source,html);

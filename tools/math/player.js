@@ -1,7 +1,7 @@
 import { decodeParcel,openWork } from "./window.js";
 import { approach } from "./approach.js";
 import { workCode,workId } from "./work-code.js";
-import { home as walkHome,localRoute } from "./walk-route.js";
+import { directory,home as walkHome,localRoute } from "./walk-route.js";
 
 const get=id=>document.getElementById(id);
 const topics=await fetch("/catalogue").then(response=>response.json());
@@ -129,13 +129,19 @@ function sheet(topic) {
   }
   return section;
 }
-function intro(year){
+function intro(year,trials){
   const section=label("section","");
   section.className="intro";
   const nav=label("nav","");
   for(const id of year.paths){
     const ref=topics.find(t=>t.id===id);
     if(ref)nav.append(button(id+" · "+ref.title,()=>route(id)));
+  }
+  if(trials){
+    const link=label("a","Alle Lernproben am Tisch →");
+    link.href="#"+directory;
+    link.className="to-map";
+    nav.append(link);
   }
   section.append(label("small","Zum Jahresanfang"),label("h2",year.title),label("p",year.intro),
     label("p",year.entry),fold("Nach dem eigenen Versuch",year.solution),nav);
@@ -215,7 +221,7 @@ function shelf(topic,returning=false) {
     if(t) requires.append(button("Rückgriff auf "+id+" · "+t.title,()=>route(id)));
   }
   get("shelf").replaceChildren(label("h2",topic.title),label("p",topic.scope),links,cards,requires);
-  if(topic.year?.start)get("shelf").prepend(intro(topic.year.start));
+  if(topic.year?.start)get("shelf").prepend(intro(topic.year.start,topic.trial));
   if(topic.paper&&(topic.paper.recall||topic.paper.tasks.length)) get("shelf").append(sheet(topic));
   if(topic.year?.end&&complete){
     const closing=ending(topic);
@@ -246,9 +252,15 @@ async function render() {
   if(hash==="suche")return overview(null,ticket);
   const walk=localRoute(hash,topics);
   if(walk&&!walk.work){
-    const {showWalk}=await import("./walk.js");
+    const {showWalk,showVisits}=await import("./walk.js");
     if(ticket!==sequence)return;
     page("primer");
+    if(walk.directory){
+      get("browse").href="#6A";
+      get("valley").href="#tal/6";
+      primer=showVisits(get("guide"),topics,walk);
+      return;
+    }
     get("browse").href="#"+walk.topic.id;
     get("valley").href="#tal/"+walk.topic.grade;
     primer=showWalk(get("guide"),walk,listening);

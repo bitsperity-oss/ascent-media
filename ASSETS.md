@@ -30,11 +30,16 @@ Every file that was not made for this repository stands here, each copy in a row
 
 ## Mathematics
 
-Each mathematics work carries the unmodified Fraunces and IBM Plex Sans files from
-[`shared/together/public/fonts`](shared/together/public/fonts), with both OFL notices.
-They are copied to `works/m<grade><topic><number>/fonts/` or `works/mv<number>/fonts/`.
-The original sources and licences are listed above. The drawings, textures and material
-sounds in `shared/math/` are generated locally.
+Mathematics uses [Tal Text and Tal Sans](shared/math/type), the German edition's subsets
+of Fraunces and IBM Plex Sans. [The subsetting script](tools/math/typefaces.py) starts
+from [the original files](shared/together/public/fonts). Both OFL notices travel with
+each work. The standalone activity sheets and interactive cards embed the same faces
+and their notices. The original sources and licences are listed above.
+
+The drawings and textures are generated locally. [The sound library](shared/math/audio)
+combines four short effects made with Sound with synthesized resonances and reflections.
+[The preparation script](tools/math/take-sound.js) encodes the sounds once for reuse.
+Playback needs no network access.
 
 ## The eleven other works
 

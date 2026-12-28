@@ -5,10 +5,10 @@
 [Jahrgänge 6–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [Bibliothek](shared/math/README.md)
 
 **Acht Jahresplaylists** unter Science → Mathematics, je zwölf Themen und neun
-zusätzliche Brücken ins Vorwissen. Die Jahrgänge 7 bis 13 sind spielbar.
-[Klasse 6](vision/mathematik/Klasse-6.md) entsteht Schritt für Schritt.
-Der [Atlas](vision/mathematik/Atlas.html) enthält den ganzen Plan. Der lokale
-Player zeigt die bereits gebauten und geprüften Werke.
+zusätzliche Brücken ins Vorwissen. Die Jahrgänge 6 bis 13 sind im lokalen
+Player spielbar. In [Klasse 6](vision/mathematik/Klasse-6.md) führen 142 Werke
+vom Bohnentisch bis zum Regenmesser. Der [Atlas](vision/mathematik/Atlas.html)
+enthält den ganzen Plan.
 
 <p>
   <a href="src/m07f01"><img src="works/m07f01/preview.jpg" width="32%" alt="15 Kiesel verteilen sich auf drei Mulden im Holz."></a>
@@ -23,11 +23,19 @@ Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft. Die Jahreskarte unter
 `#tal/6` führt von einem Quadratmeter über dem Glasdach ins ganze Tal. Unter `#suche` lassen sich alle
 Werke nach Jahr, Lernziel, Format, Fachgebiet und MSC-Code finden.
 
+**Zum Ausprobieren mit Klasse 6** öffnet `#lernprobe` zwölf kurze Wege durch die Themen.
+`#lernprobe/6A` beginnt mit Bohnen und einem ersten eigenen Versuch.
+`#lernprobe/karten` enthält je eine neue Aufgabe für einen anderen Tag.
+Mit `npm run math:karten` lassen sich alle zwölf Aufgaben mit Bild, Eingabefeldern
+und Ton in einer einzigen HTML-Datei mitnehmen. `npm run math:heft` erzeugt die
+[Blätter zum Ausdrucken](vision/mathematik/Erprobung-6.md) mit getrennten Lösungen.
+Alle Ausgaben liegen lokal in `.look/math/Klasse6/`.
+
 Vor dem Film bleibt Zeit für die Leitfrage. **Film starten** beginnt die
 Wiedergabe. **Worum geht’s?** holt die Frage später zurück. Auf Wunsch
 gibt es einen dunklen Kinomodus und abschaltbare [Geräusche und Rückmeldungen](shared/math/README.md#den-ersten-blick-und-den-ton-planen).
 
-**220 geplante Vorwissensfragen** verbinden die Themen im lokalen Player. `#vorwissen/7F`
+**220 Vorwissensfragen** verbinden die Themen im lokalen Player. `#vorwissen/7F`
 öffnet zwei Fragen zu Gegenzahlen und zur Gleichheit. Nach dem eigenen Versuch
 erklärt eine kurze Animation den Zusammenhang. Wer an einer Stelle hängen bleibt,
 kann einen früheren Inhalt öffnen und zur eigenen Eingabe zurückkehren.

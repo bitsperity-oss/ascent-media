@@ -1,13 +1,17 @@
 // An optional route can only play its assigned work and always returns to
 // this topic. The address contains a position, never a learner's answer.
-export const home=id=>"lernprobe/"+id;
+export const directory="lernprobe";
+export const home=id=>directory+"/"+id;
 export function station(id,index){
   return home(id)+(index?"/"+(index+1):"");
 }
 export const launch=(id,i,work)=>home(id)+"/"+(i+1)+"/"+work;
 export function localRoute(hash,topics){
   const [mode,id,step,work,extra]=hash.split("/");
-  if(mode!=="lernprobe"||extra!==undefined||work==="")return;
+  if(mode!==directory||extra!==undefined||work==="")return;
+  if((hash===directory||hash===directory+"/karten")&&topics.some(t=>t.trial)){
+    return {directory:true,cards:id==="karten"};
+  }
   const topic=topics.find(t=>t.id===id);
   if(!topic?.trial)return;
   const path=home(id);

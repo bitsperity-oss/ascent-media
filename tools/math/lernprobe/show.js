@@ -5,7 +5,8 @@ import { responseForm } from "../response-form.js";
 import { workCode } from "../work-code.js";
 import { walks } from "./walks.js";
 import { scenes,challenge } from "./catalogue.js";
-import { launch,station } from "./route.js";
+import { directory,launch,station } from "./route.js";
+export { showVisits } from "./shelf.js";
 
 const link=(text,hash,cls="")=>el("a",{href:"#"+hash,class:cls},text);
 const fold=(title,text)=>el("details",{},el("summary",{},title),el("p",{},text));
@@ -18,6 +19,7 @@ function drawing({width=760,height=400,alt,paint}){
   document.fonts.ready.then(()=>{
     if(!canvas.isConnected)return;
     ctx.scale(2,2);
+    ctx.lineJoin="round";ctx.lineCap="round";
     paint(ctx);
   });
   return canvas;
@@ -72,28 +74,31 @@ function rest(section,route,walk){
     printLink("Auf Papier · alle zwölf Karten","Karten-6")));
   return heading;
 }
-function laterCard(section,route,desk){
+function laterCard(section,route,desk,standalone){
   const {topic}=route,spec=challenge(topic),state=briefCheck(spec.fields);
   const heading=el("h2",{tabindex:"-1"},spec.goal);
   const task=el("div",{class:"warm-task"},el("small",{},topic.id+" · Ohne Vorlage"),heading,el("p",{},spec.task));
-  const proceed=link("Zurück zu "+topic.id+" →",topic.id,"warm-next");
+  const proceed=standalone?link("Zu den Karten →",directory+"/karten","warm-next"):
+    link("Zurück zu "+topic.id+" →",topic.id,"warm-next");
   const response=responseForm({spec,state,desk,proceed,follow:"Noch eine Frage"});
   const side=el("div",{class:"warm-side"},response.figure,
     el("div",{class:"warm-reference"},el("p",{},"Du kannst erst auf Papier rechnen. Deine Eingaben verschwinden beim Verlassen dieser Karte.")));
   section.append(el("div",{class:"warm-layout"},task,side,response.form));
   return {heading,response};
 }
-export function showWalk(root,route,preference){
+export function showWalk(root,route,preference,{standalone=false}={}){
   const {topic}=route,walk=walks[topic.id];
   const section=el("section",{class:"primer try","data-topic":topic.id});
   const field=topic.trial.field;
-  const top=el("div",{class:"warm-home"},link("← Thema "+topic.id,topic.id),routeMenu(route,walk));
+  const back=route.card?link("← Alle Karten",directory+"/karten"):link("← Alle Lernproben",directory);
+  const top=el("div",{class:"warm-home"},back);
+  if(!standalone)top.append(routeMenu(route,walk));
   section.append(top);
   let heading,desk,response;
   if(route.card){
     desk=listening(preference);
     top.append(desk.ear);
-    ({heading,response}=laterCard(section,route,desk));
+    ({heading,response}=laterCard(section,route,desk,standalone));
   }else heading=route.rest?rest(section,route,walk):question(section,route,walk);
   section.append(el("p",{class:"warm-source"},["Science","Mathematics",...field.path].join(" → ")+" · MSC "+field.msc));
   root.replaceChildren(section);
