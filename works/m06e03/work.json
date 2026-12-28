@@ -1,0 +1,32 @@
+{
+  "name": "m06e03",
+  "title": {
+    "de": "Die Restspur von zwei Dritteln"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.25,
+  "summary": {
+    "de": "Rechne 3 : 8 und 2 : 3 schriftlich weiter. An den Resten erkennst du, wann die Dezimaldarstellung endet und wann sie sich wiederholt."
+  },
+  "description": {
+    "de": "Schritt für Schritt werden aus Einern Zehntel, Hundertstel und Tausendstel. Am Rand des Blattes prüft eine kleine Gleichung jede Division. Der wiederkehrende Rest erklärt den Strich über der Sechs."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
