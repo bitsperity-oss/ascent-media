@@ -34,6 +34,15 @@ Die Berichte unter `.look/m07b07/*-ink.json` zeigen mögliche Überdeckungen, Ü
 und Bedienelemente ohne erkennbare Beschriftung. Die Hinweise am Bild nachprüfen.
 Für Filme misst `npm run math:inspect -- m08d04` die Beschriftung je Einstellung.
 
+Mit `--contrast` prüfen beide Werkzeuge zusätzlich die Farbe hinter den Buchstaben,
+etwa `npm run math:inspect -- --device phone --contrast 7F`. Der [Messhelfer](tools/math/contrast.js)
+nutzt die [W3C-Formel für den Kontrast](https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio).
+`checked` zählt auswertbare Schriftzüge. `faint` markiert für die Sichtprüfung,
+wo das untere Zehntel der Messwerte den [Richtwert](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+unterschreitet. Die Maske erfasst Pixel direkt vor dem Zeichnen. Spätere Ebenen,
+Einblendungen und Schrift in Texturen gesondert ansehen. Eine Stichprobe kann
+keine Barrierefreiheit belegen. `node tools/math/contrast-tour.js` prüft die Messung im Browser.
+
 Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
 Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year map or `#suche` to search by subject.
 

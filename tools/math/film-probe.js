@@ -1,12 +1,15 @@
 import { installInk } from "./ink.js";
+import { contrastMeter } from "./contrast.js";
+const {target}=contrastMeter();
 
 // Playwright probe for a built, paused film. Capture the text actually drawn
 // on the main canvas. No hooks, metrics or debugging UI ship in a work.
 // Each sample is at an absolute time, including in reduced-motion mode.
-export async function inspectFilm(frame,{at=[],fractions=[.24,.82]}={}){
+export async function inspectFilm(frame,{at=[],fractions=[.24,.82],contrast=false}={}){
   if(![...at,...fractions].every(Number.isFinite)||at.some(v=>v<0)||
     fractions.some(v=>v<0||v>=1)||!at.length&&!fractions.length)throw Error("Prüfzeit prüfen");
-  const recorder=await frame.evaluateHandle(installInk,{film:true});
+  const meter=contrast?await frame.evaluateHandle(contrastMeter):null;
+  const recorder=await frame.evaluateHandle(installInk,{film:true,meter});
   try{
     return await frame.evaluate(async({at,fractions,recorder})=>{
       const next=()=>new Promise(resolve=>requestAnimationFrame(resolve));
@@ -47,6 +50,7 @@ export async function inspectFilm(frame,{at=[],fractions=[.24,.82]}={}){
   }finally{
     await recorder.evaluate(r=>r.close());
     await recorder.dispose();
+    await meter?.dispose();
   }
 }
 
@@ -71,7 +75,15 @@ export function inkHints({ink,w,h,ratio,t}){
       if(q>.16)overlaps.push([a.text,b.text,Math.round(q*100)]);
     }
   }
-  return {t,overlaps,clips,bugs,small,labels:items.length};
+  const checked=items.filter(a=>a.contrast);
+  if(!checked.length)return {t,overlaps,clips,bugs,small,labels:items.length};
+  // Keep the unrounded lower decile. A single grid line behind a glyph
+  // and a whole word lost in a texture call for different remedies.
+  const faint=checked.flatMap(({text,px,contrast:c})=>{
+    const goal=target(px*ratio,c.bold);
+    return c.low<goal?[{text,px:px*ratio,goal,...c}]:[];
+  });
+  return {t,overlaps,clips,bugs,small,labels:items.length,checked:checked.length,faint};
 }
 export function cutHints({samples,...row}){
   const textRate=Array.from(row.caption).length/row.len;
@@ -87,5 +99,5 @@ export function stepHints({canvases,...data}){
   const views=canvases.map(sample=>({label:sample.label,...inkHints(sample)}));
   const bugs=views.flatMap(view=>view.bugs);
   return {...data,views,bugs,review:!!(data.missing.length||data.overflow.length||
-    views.some(view=>view.overlaps.length||view.clips.length))};
+    views.some(view=>view.overlaps.length||view.clips.length||view.faint?.length))};
 }

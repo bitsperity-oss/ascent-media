@@ -1,6 +1,6 @@
 // Playwright installs this function in the test document. Only connected
 // canvases take part. Text baked into a texture still needs visual review.
-export function installInk({film=false}={}){
+export function installInk({film=false,meter}={}){
   const canvases=new WeakMap(),main=film?document.querySelector(".film-panel canvas"):null;
   const proto=CanvasRenderingContext2D.prototype;
   const original=proto.fillText,clear=proto.clearRect;
@@ -24,8 +24,11 @@ export function installInk({film=false}={}){
           matrix.transformPoint(new DOMPoint(a,b))));
       const xs=corners.map(v=>v.x),ys=corners.map(v=>v.y);
       const px=Number(this.font.match(/([\d.]+)px/)?.[1]??10)*Math.hypot(matrix.c,matrix.d);
-      canvases.get(this.canvas).push({text:String(text),l:Math.min(...xs),t:Math.min(...ys),r:Math.max(...xs),b:Math.max(...ys),
-        px,rotated:Math.abs(matrix.b)+Math.abs(matrix.c)>.04,alpha:this.globalAlpha});
+      const label={text:String(text),l:Math.min(...xs),t:Math.min(...ys),r:Math.max(...xs),b:Math.max(...ys),
+        px,rotated:Math.abs(matrix.b)+Math.abs(matrix.c)>.04,alpha:this.globalAlpha};
+      const active=meter??globalThis[Symbol.for("ascent.look.contrast")];
+      if(active)label.contrast=active.read(this,label,[text,x,y,...limit]);
+      canvases.get(this.canvas).push(label);
     }
     return original.call(this,text,x,y,...limit);
   };

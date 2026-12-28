@@ -7,10 +7,10 @@ import { load } from "../../vision/mathematik/plan.mjs";
 import { inspectFilm,cutHints } from "./film-probe.js";
 
 const {values,positionals}=parseArgs({allowPositionals:true,options:{
-  device:{type:"string",multiple:true},calm:{type:"boolean"},at:{type:"string"},help:{type:"boolean",short:"h"}
+  device:{type:"string",multiple:true},calm:{type:"boolean"},contrast:{type:"boolean"},at:{type:"string"},help:{type:"boolean",short:"h"}
 }});
 if(values.help||!positionals.length){
-  console.log("npm run math:inspect -- [--device phone] [--calm] [--at 17.9,25] m08d01 [Film, Thema oder Klasse …]");
+  console.log("npm run math:inspect -- [--device phone] [--calm] [--contrast] [--at 17.9,25] m08d01 [Film, Thema oder Klasse …]");
   process.exit();
 }
 const devices={desktop:[1280,800],phone:[390,844],narrow:[320,640],wide:[844,390],mini:[667,375],pad:[820,713]};
@@ -40,7 +40,7 @@ try{
       await page.goto(address+"?single#"+id);
       const frame=await (await page.waitForSelector("iframe")).contentFrame();
       await frame.locator(".script time").first().waitFor({state:"attached"});
-      const shots=await inspectFilm(frame,{at,fractions:values.calm?[.85]:[.24,.82]});
+      const shots=await inspectFilm(frame,{at,contrast:values.contrast,fractions:values.calm?[.85]:[.24,.82]});
       if(!shots.length)throw Error(id+" ohne Schnitte");
       const report=shots.map(cutHints);
       const path=base+"/"+id+"-"+d+"-"+mode+(at.length?"-sample":"")+".json";
@@ -51,7 +51,8 @@ try{
         if(r.bottom>r.viewport+1)console.log(r.at+" s · Leiste unterhalb des sichtbaren Bereichs");
         if(r.dense)console.log(r.at+" s · Text und Formel · "+r.fullRate+" Zeichen/s");
         for(const sample of r.probes){
-          const {t,bugs,clips,overlaps}=sample;
+          const {t,bugs,clips,overlaps,faint=[]}=sample;
+          for(const hint of faint)console.log(t+" s · Kontrast prüfen · "+hint.text+" · "+hint.low.toFixed(2)+" / "+hint.goal);
           if(bugs.length)errors.push(t+" s · "+bugs.join(", "));
           if(clips.length)console.log(t+" s · möglicherweise abgeschnitten",clips);
           if(overlaps.length)console.log(t+" s · mögliche Überlagerung",overlaps);
