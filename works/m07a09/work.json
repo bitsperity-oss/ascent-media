@@ -1,0 +1,32 @@
+{
+  "name": "m07a09",
+  "title": {
+    "de": "Siebzehn Jahre im Dunkeln"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Prime Factorization"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.2333333333333334,
+  "summary": {
+    "de": "Zikaden warten siebzehn Jahre unter der Erde. Warum gerade siebzehn?"
+  },
+  "description": {
+    "de": "Tief unter einem Baum wächst ein kleines Tier. Im siebzehnten Jahr kommt es mit Millionen anderen ans Licht und singt. Der Film zeigt, was an der Zahl 17 besonders ist, was eine Primzahl ist und warum niemand sicher weiß, weshalb die Zikaden so zählen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

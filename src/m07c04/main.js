@@ -106,22 +106,22 @@ sequence([
     [28,"Die Rate ist negativ. Auch der Zeitpunkt vor dem Start hat ein Minuszeichen. Warum ergibt das Produkt etwas Positives?"]
   ]},
   {paint:table,paper:"linen",lines:[
-    [36,"Halte den ersten Faktor bei minus drei. Der zweite Faktor fällt Zeile für Zeile um eins."],
-    [43,"Von drei auf zwei und dann auf eins. Beim Produkt kommen jeweils drei dazu.","−9 → −6 → −3"],
+    [36,"Links bleibt immer die minus drei. Die Zahl daneben wird in jeder Zeile um eins kleiner."],
+    [43,"Von drei auf zwei und dann auf eins. Das Ergebnis wird jedes Mal um drei größer.","−9 → −6 → −3"],
     [51,"Bei null zeigt die Tafel null. Welche Zahl kommt als Nächstes?"],
     [56,"Die Fortsetzung ergibt plus drei, dann plus sechs. Das Muster gibt uns eine Vermutung.","(−3) · (−2) = +6 ?"],
-    [63,"Aber warum sollte das Muster über die Null hinaus weitergehen? Wir verlangen, dass ein bekanntes Rechengesetz gültig bleibt."]
+    [63,"Aber warum soll das Muster hinter der Null weitergehen? Ein Muster kann täuschen. Wir brauchen einen sicheren Grund."]
   ]},
   {paint:({ctx,p,m})=>proofLines(ctx,p,m,zero),paper:"dusk",lines:[
-    [71,"Das Verteilungsgesetz erlaubt zwei Wege. Addiere zuerst oder multipliziere beide Summanden.","a · (b + c) = a · b + a · c"],
-    [78,"Nenne das Produkt mit null zunächst x. Schreibe für die Null 0 + 0."],
-    [84,"Verteile den Faktor minus drei auf beide Nullen. Jetzt steht rechts zweimal dasselbe Produkt."],
+    [71,"Den Grund liefert eine Regel, die du kennst. Zähle erst zusammen und nimm dann mal, oder nimm jeden Teil einzeln mal.","a · (b + c) = a · b + a · c"],
+    [78,"Tun wir kurz so, als wüssten wir das Ergebnis nicht. Es heißt x. Schreibe für die Null 0 + 0."],
+    [84,"Nimm beide Nullen einzeln mal minus drei. Jetzt steht rechts zweimal dasselbe Produkt."],
     [91,"Also muss x gleich x plus x sein. Ziehe auf beiden Seiten x ab. Übrig bleibt null gleich x.","(−3) · 0 = 0"]
   ]},
   {paint:({ctx,p,m})=>derivation(ctx,p,m,sum),paper:"meadow",lines:[
-    [101,"Unser Ausgangspunkt ist gesichert. Minus drei mal null ist null."],
-    [107,"Schreibe null anders. Zwei plus ihre Gegenzahl ergibt null. Das ist dasselbe wie zwei minus zwei."],
-    [115,"Multipliziere beide Summanden mit minus drei. Jetzt taucht genau das Produkt auf, das wir verstehen wollen."],
+    [101,"Das ist unser fester Boden. Minus drei mal null ist null."],
+    [107,"Jetzt kommt der Trick. Schreibe die Null als zwei plus minus zwei."],
+    [115,"Nimm beide Teile einzeln mal minus drei. Da taucht genau das Produkt auf, das wir verstehen wollen."],
     [124,"Der erste Teil ist bekannt. Minus drei mal zwei ergibt minus sechs. Zusammen müssen beide Produkte null ergeben."],
     [131,"Welche Zahl kannst du zu minus sechs addieren, sodass die Summe null ist?"]
   ]},
@@ -132,7 +132,7 @@ sequence([
     [163,"Deshalb muss das Produkt der beiden negativen Zahlen plus sechs sein.","(−3) · (−2) = 6"]
   ]},
   {paint:general,paper:"linen",lines:[
-    [170,"Gilt der Gedanke auch für andere Zahlen? Nimm positive Zahlen a und b. Die Gegenzahl zu a ist minus a."],
+    [170,"Klappt das nur mit drei und zwei? Nimm irgendeine positive Zahl und nenne sie a. Eine zweite nennen wir b."],
     [177,"Multipliziere die Summe aus a und seiner Gegenzahl mit b. Der Wert bleibt null."],
     [184,"Nach dem Verteilen müssen sich die beiden Produkte gegenseitig aufheben."],
     [192,"Die Gegenzahl zu ab ist minus ab. Damit kennen wir den Fall mit genau einem negativen Faktor."]
@@ -141,7 +141,7 @@ sequence([
     [199,"Multipliziere −a mit null. Schreibe die Null als Summe aus b und seiner Gegenzahl."],
     [205,"Verteile wieder. Das erste Produkt kennen wir. Das zweite hat zwei negative Faktoren."],
     [213,"Setze für das erste Produkt minus ab ein. Seine Gegenzahl muss also ab sein."],
-    [222,"Das gilt auch für positive Brüche a und b. Der Beweis brauchte keine Anzahlen von Schritten.","(−a) · (−b) = ab"]
+    [222,"Es klappt auch mit Brüchen, denn wir haben nirgends Schritte gezählt.","(−a) · (−b) = ab"]
   ]},
   {paint:finish,paper:"meadow",lines:[
     [229,"Achte auf das Rechenzeichen. Für die ersten beiden Fragen brauchst du die Vorzeichenregel des Produkts."],

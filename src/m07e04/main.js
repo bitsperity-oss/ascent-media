@@ -96,21 +96,21 @@ sequence([
   [51,"Lege das vierte Stück dazu. Viermal acht Liter ergeben die volle Menge.","G = 32 l"]
  ]},
  {paint:rule,paper:"night",lines:[
-  [60,"Gehen wir den Weg rückwärts. G steht für den Grundwert. Drei Viertel davon sind 24 Liter. Der Faktor für 75 % ist 0,75."],
+  [60,"Gehen wir den Weg rückwärts. G steht für das Ganze, den Grundwert. Drei Viertel davon sind 24 Liter. Der Faktor für 75 % ist 0,75."],
   [70,"Mit 0,75 multiplizieren führt zum Teil. Um zum Ganzen zurückzukommen, teilen wir beide Seiten durch 0,75."],
   [79,"Durch drei Viertel teilen heißt mit vier Dritteln multiplizieren. Darin stecken genau die zwei Schritte aus dem Bild."],
   [88,"Zuerst durch drei teilen, dann mit vier multiplizieren. Wir erhalten wieder 32 Liter.","24 l · 4/3 = 32 l"]
  ]},
  {paint:letters,paper:"linen",lines:[
-  [98,"Jetzt ersetzen wir die Zahlen durch ihre Rollen. W steht für die bekannte Teilmenge, p für die Zahl vor dem Prozentzeichen.","W = G · (p/100)"],
-  [107,"Der ganze Bruch p durch hundert ist unser Faktor. Durch genau diesen Faktor teilen wir.","G = W : (p/100)"],
-  [116,"Bei einer positiven Prozentangabe ist das eindeutig. Die Klammer hält den Divisor zusammen.","G = W : (p/100)   für p > 0"],
+  [98,"Das klappt immer. Darum bekommen die Zahlen Namen. W ist der Teil, den du kennst, p die Zahl vor dem Prozentzeichen.","W = G · (p/100)"],
+  [107,"Der ganze Bruch p durch hundert ist unser Faktor. Durch genau diesen Bruch teilen wir.","G = W : (p/100)"],
+  [116,"Achte auf die Klammer. Du teilst durch den ganzen Bruch, und p darf nicht null sein.","G = W : (p/100)   für p > 0"],
   [127,"Und bei null Prozent? Ein leerer Speicher enthält null Liter. Das passt zu 32 Litern Fassungsvermögen genauso wie zu 48."],
-  [137,"Null Prozent und null Liter geben den Grundwert nicht preis. Durch null teilen wäre hier keine Rechnung."]
+  [137,"Null Prozent und null Liter verraten nichts über das Ganze. Hier hilft auch keine Rechnung."]
  ]},
  {paint:test,paper:"tide",lines:[
   [147,"Zum Schluss die Gegenprobe. Stell dir vor, der Speicher wäre mit allen 32 Litern gefüllt. Wir lassen ein Viertel ab.",null,"test"],
   [157,"Drei Viertel bleiben. Das sind 0,75 mal 32 Liter, genau die 24 Liter an der alten Marke.","32 l · 0,75 = 24 l","test"],
-  [167,"Der Grundwert ist das Ganze. Wer den Teil und seinen Anteil kennt, kann das fehlende Ganze rekonstruieren.",null,"test"]
+  [167,"Kennst du den Teil und seinen Anteil, findest du das Ganze. Dafür reicht ein einziger alter Strich.",null,"test"]
  ]}
 ],{cover:20});

@@ -104,19 +104,19 @@ sequence([
   [72,"Oben verschwindet das zusätzliche Paar. Auf der rechten Seite werden aus vierzehn zwölf."],
   [80,"Teile die drei Päckchen und die zwölf Einheiten durch drei. Übrig bleibt eine Aussage über ein einziges x."],
   [88,"Geht es zurück? Multipliziere beide Seiten mit drei. Addiere dann wieder zwei auf beiden Seiten."],
-  [98,"Jeder Schritt lässt sich umkehren. Genau deshalb sind die Lösungsmengen gleich. Solche Schritte heißen Äquivalenzumformungen.","⇔   gilt in beiden Richtungen"]
+  [98,"Jeder Schritt geht auch zurück. Deshalb verlieren wir keine Lösung, und keine kommt dazu. Solche Schritte heißen Äquivalenzumformungen.","⇔   gilt in beiden Richtungen"]
  ]},
  {paint:substitute,paper:"meadow",lines:[
   [109,"Zur Probe setzen wir vier in die erste Gleichung ein. Rechne links zuerst das Produkt aus."],
   [117,"Dreimal vier plus zwei ergibt vierzehn. Das stimmt mit rechts überein. Vier ist also wirklich eine Lösung."],
   [127,"Und fünf? Dreimal fünf plus zwei ergibt siebzehn. Der Wert fünf erfüllt die Gleichung nicht."],
-  [136,"Die Probe bestätigt die vier. Dass keine weitere Zahl passt, wissen wir aus der umkehrbaren Rechnung bis x gleich vier."]
+  [136,"Die Probe bestätigt die vier. Und weil jeder Schritt auch zurückging, kann es keine zweite Zahl geben."]
  ]},
  {paint:collapsed,paper:"night",lines:[
   [147,"Ein scheinbar erlaubter Schritt. Multiplizieren wir auf beiden Seiten mit null. Was geschieht mit der richtigen und der falschen Probe?"],
   [157,"Links wird aus vierzehn null. Daneben wird auch aus siebzehn null. Beide Male steht am Ende eine wahre Aussage.","0 · (3x + 2) = 0 · 14"],
   [167,"Jede Zahl erfüllt die neue Gleichung. Von ihr kommen wir nicht mehr zurück. Teilen durch null ist nicht definiert."],
-  [176,"Gleiches tun genügt also nicht. Bei einer Multiplikation müssen wir wissen, dass der Faktor nicht null sein kann.","Gleiche Lösungsmenge ⇔ beide Richtungen gelten"]
+  [176,"Auf beiden Seiten dasselbe tun reicht also nicht. Beim Malnehmen darf der Faktor nicht null sein.","Gleiche Lösungsmenge ⇔ beide Richtungen gelten"]
  ]},
  {paper:"tide",paint:({ctx,p,m})=>proofLines(ctx,p,m,[
    [0,"5x + 1 = 2x + 13","Start"],
@@ -134,7 +134,7 @@ sequence([
    [0,[["a","3x + 2"],["b","=","mark"],["c","14"]],"Eine Frage an die unbekannte Zahl"],
    [8,[["a","x = 4"],["b","⇔","mark"],["c","3x + 2 = 14"]],"Dieselben Lösungen in beiden Richtungen"]
  ]),paper:"linen",lines:[
-  [220,"Bei einer Waage sind Massen positiv. Eine Gleichung kann auch für negative Zahlen gelten. Was bleibt, ist die Idee der Umkehrbarkeit."],
-  [229,"Das Gleichheitszeichen vergleicht Werte. Der Doppelpfeil verbindet zwei Aussagen, die für genau dieselben x gelten.","=   zwischen Werten     ·     ⇔   zwischen Aussagen"]
+  [220,"Eine echte Waage kennt keine negativen Gewichte, eine Gleichung schon. Was bleibt, ist die Idee: Jeder Schritt muss auch zurückgehen."],
+  [229,"Das Gleichheitszeichen steht zwischen zwei Werten. Der Doppelpfeil steht zwischen zwei Gleichungen mit denselben Lösungen.","=   zwischen Werten     ·     ⇔   zwischen Aussagen"]
  ]}
 ],{cover:20});

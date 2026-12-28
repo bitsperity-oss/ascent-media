@@ -33,6 +33,14 @@
           "brief": "24 Kiesel bilden immer schmalere Reihen. 3·8 und 4·6 zerfallen in dieselben Primfaktoren. Die 1 beendet das Teilen und ist keine Primzahl."
         },
         {
+          "id": "m07a09",
+          "title": "Siebzehn Jahre im Dunkeln",
+          "format": "F",
+          "seconds": 134,
+          "field": "prime",
+          "brief": "Zikaden kommen alle 17 Jahre gemeinsam aus der Erde. Gedachte Jäger im Takt von 2, 3, 6 und 9 Jahren träfen sie bei 18 jedes Mal, bei der Primzahl 17 nicht. Der wahre Grund bleibt offen."
+        },
+        {
           "id": "m07a03",
           "title": "Alle gleich lang",
           "format": "K",
