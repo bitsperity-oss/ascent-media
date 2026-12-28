@@ -18,7 +18,14 @@ import { blocks } from "../../../shared/math/view/layers.js";
 import { polar,rad } from "../../../shared/math/models/geometry.js";
 import { wedge } from "../../../shared/math/view/angles.js";
 import { segmentMarks } from "../../../shared/math/view/geometry.js";
-import { line,dot } from "../../../shared/math/view/draw.js";
+import { line,dot,box,label,group,polygon } from "../../../shared/math/view/draw.js";
+import { strip } from "../../../shared/math/view/amount.js";
+import { apple } from "../../../shared/math/material/orchard.js";
+import { bean } from "../../../shared/math/material/bean.js";
+import { rainStack } from "../../../shared/math/models/rain-stack.js";
+import { orbit,brick } from "../../../shared/math/view/solid.js";
+import { baseline,walk } from "../../../shared/math/view/walk.js";
+import { clamp,mix } from "../../../shared/math/core/numbers.js";
 
 export const seven={
   "7F/7C":{
@@ -297,6 +304,292 @@ export const seven={
       explain:"Die zwei Schichten rücken auseinander. Jede enthält achtzehn Würfel.",start:"6 dm · 3 dm · 2 dm",finish:"2 · 18 dm³ = 36 dm³",
       draw({ctx,p,progress}){
         blocks(ctx,p,{x:163,y:257,cell:58,a:6,b:3,c:2,gap:progress*1.1,highlight:progress?0:-1,labels:true});
+      }})
+  },
+  "7A/6A":{
+    source:"m06a11",goal:"Entscheiden, welche Ziffern zählen",
+    task:"Am Samentisch liegen 324 Sonnenblumenkerne und 325 Kürbiskerne. Eine Sorte soll in Vierertüten, die andere in Tüten zu 25 Stück. Alle Tüten sollen voll werden. Welche Aufteilung klappt ohne Rest?",
+    fields:[choice("bags","Vier Stück je Tüte",{four:"Sonnenblumenkerne",other:"Kürbiskerne",none:"Keine Aufteilung geht auf."},"four",
+      {wrong:"Bilde zuerst aus jedem Hunderter volle Tüten. Probiere dann die übrigen 24 und 25 Kerne."}),
+      choice("test","Weshalb genügen für beide Tütengrößen die letzten zwei Ziffern?",{last:"Nur gerade Zahlen sind teilbar.",hundred:"Jeder Hunderter geht bei beiden Größen auf.",all:"Das klappt bei allen Tütengrößen unter hundert."},"hundred",
+        {wrong:"Probiere den Gedanken mit Dreiertüten. Was bleibt bei hundert Kernen übrig?"})],
+    hint:"100 = 4 · 25. Deshalb kannst du alle vollen Hunderter zuerst beiseitelegen.",
+    solution:"Jeder Hunderter füllt 25 Vierertüten oder vier Tüten zu 25 Stück. 24 Sonnenblumenkerne füllen noch sechs Vierertüten. Die 25 Kürbiskerne füllen genau eine große Tüte. Insgesamt sind es 81 kleine und 13 große Tüten.",
+    transfer:"In 7A begründest du solche Regeln für beliebig große Zahlen. Auch ein Tausender besteht nur aus vollen Hundertern. Bei Dreiertüten geht der Trick schief, weil schon der erste Hunderter einen Rest lässt.",
+    picture:unfold({paper:"meadow",body:343,develop:3.9,start:"Je 4 oder je 25?",finish:"324 = 81 · 4       325 = 13 · 25",size:35,
+      alt:"Oben liegen drei Hunderterfelder und 24 Kerne, unten drei Hunderterfelder und 25 Kerne.",
+      explain:"Die Hunderter zerfallen oben in Quadrate mit je vier und unten mit je 25 Kernen. Auch die beiden Reste passen genau.",
+      draw({ctx,p,progress}){
+        for(let i=0;i<2;i++){
+          const y=92+161*i,d=i?5:2,ink=i?p.other:p.mark;
+          for(let j=0;j<4;j++){
+            const x=89+142*j,w=j<3?10:i?5:6,h=j<3?10:i?5:4;
+            const reveal=clamp(5*progress-j*.82-i*.79);
+            for(let a=0;a<w;a+=d)for(let b=0;b<h;b+=d){
+              const pitch=11+reveal*3/d;
+              const u=x+(a-w/2)*pitch,v=y+(b-h/2)*pitch;
+              group(ctx,{opacity:reveal},()=>box(ctx,u+1,v+1,d*pitch-2,d*pitch-2,p.soft,4,ink));
+              for(let k=0;k<d;k++)for(let l=0;l<d;l++)dot(ctx,u+(k+.5)*pitch,v+(l+.5)*pitch,3.55,p.ink);
+            }
+          }
+          label(ctx,i?"325":"324",652,y,{size:41,color:ink,weight:570});
+        }
+      }})
+  },
+  "7B/6B":{
+    source:"m06b02",goal:"Zwei Stücke mit verschiedenen Ganzen vergleichen",
+    task:"Ein 16 cm langer Papierstreifen ist zu drei Vierteln gefärbt. Auf einem zweiten Streifen sind es zwei Drittel von 18 cm. Wie viele Zentimeter sind jeweils gefärbt?",
+    fields:[number("first","Erster Farbstreifen",12,{unit:"cm",wrong:"Teile 16 cm in vier gleiche Längen. Drei davon sind gefärbt."}),
+      number("second","Zweiter Farbstreifen",12,{unit:"cm",wrong:"Ein Drittel von 18 cm misst mehr als ein Viertel von 16 cm. Nimm zwei der größeren Stücke."})],
+    hint:"Markiere auf demselben Lineal die Enden beider Streifen. Wo liegt eine Teilstrecke auf jedem Streifen?",
+    solution:"16 : 4 = 4 und 18 : 3 = 6. Dreimal 4 cm und zweimal 6 cm ergeben beide 12 cm. Ein kleinerer Anteil eines längeren Streifens kann also genauso lang sein.",
+    transfer:"Beim Messbecher musst du entscheiden, ob ein Bruchteil zur ganzen Kanne oder zu einem Liter gehört. Das ist derselbe Unterschied wie zwischen dem ganzen Streifen und einem Zentimeter.",
+    picture:unfold({paper:"linen",body:306,develop:3.1,start:"Drei Viertel und zwei Drittel",finish:"3 · 4 cm = 2 · 6 cm = 12 cm",size:36,
+      alt:"Zwei Streifen beginnen an derselben Kante. Der 16 cm lange hat vier Teile, der 18 cm lange drei.",
+      explain:"Die drei gefärbten Viertel des oberen und die zwei gefärbten Drittel des unteren Streifens enden auf derselben Linie bei 12 cm.",
+      draw({ctx,p,progress}){
+        for(let j=0;j<2;j++){
+          const y=j?219:71,n=j?18:16;
+          label(ctx,n+" cm",74+n*17,y-30,{color:p.ink,size:31});
+          strip(ctx,p,{x:74,y,unit:n*34,parts:j?3:4,amount:clamp(2*progress-j*.75)*12/n,paint:j?p.other:p.mark});
+        }
+        group(ctx,{opacity:8*progress-7},()=>line(ctx,[[482,61],[482,292]],p.ink,3,[6,7]));
+      }})
+  },
+  "7C/6F":{
+    source:"m06f04",goal:"Den Startwert aus einer Änderung finden",
+    task:"An einem Morgen steigt die Temperatur am See um 4 Grad. Mittags zeigt das Thermometer 2,5 °C. Welche Temperatur hatte es morgens?",
+    fields:[number("start","Morgentemperatur","-1.5",{unit:"°C",wrong:"Prüfe deine Zahl vorwärts. Wenn du vier Grad dazugibst, musst du bei 2,5 °C landen."})],
+    hint:"Gehe vom Mittag zurück. Mit den ersten 2,5 Grad erreichst du die Null. Wie weit musst du noch gehen?",
+    solution:"Vom Mittag aus geht es 4 Grad zurück. Zuerst 2,5 Grad bis null, dann noch 1,5 Grad nach links. Morgens waren es −1,5 °C. Die Probe stimmt, denn −1,5 + 4 = 2,5.",
+    transfer:"Auf dem Rückweg ist die Änderung negativ. Die Zahl am Ende kann dabei positiv oder negativ sein. In 7C unterscheidest du den Ort auf der Zahlengeraden von der Richtung eines Schrittes.",
+    picture:unfold({paper:"tide",body:299,develop:3.6,start:"? + 4 = 2,5",finish:"2,5 − 4 = −1,5",
+      alt:"Die Mittagsmarke steht auf der Temperaturskala genau zwischen zwei und drei Grad.",
+      explain:"Vom Mittag bei 2,5 geht es um 4 nach links bis −1,5. Der Vorwärtspfeil geht von dort zum Mittag zurück.",
+      draw({ctx,p,progress}){
+        const y=149,at=baseline(ctx,p,{from:-3,to:4,y,size:29});
+        if(progress>0)walk(ctx,p,at,{a:2.5,b:-1.5,y,lane:71,color:p.mark,progress:clamp(1.7*progress)});
+        if(progress>.6)walk(ctx,p,at,{a:-1.5,b:2.5,y,lane:229,color:p.other,progress:clamp((progress-.6)*2.5)});
+        dot(ctx,at(2.5),y,10,p.other,p.paper,2);
+        if(!progress)label(ctx,"2,5 °C",at(2.5),78,{color:p.ink,size:38});
+      }})
+  },
+  "7D/6G":{
+    source:"m06g05",goal:"Den gleichen Vorrat anders verteilen",
+    task:"Für sechs Futterstellen reichen die Körner genau zwölf Tage. Jetzt kommen drei Stellen dazu. Jede erhält weiterhin dieselbe Tagesportion. Wie lange reicht derselbe volle Vorrat für alle neun?",
+    fields:[number("days","Tage mit neun Futterstellen",8,{unit:"Tage",wrong:raw=>raw==="18"?
+      "Für mehr Stellen verbrauchst du jeden Tag mehr. Kann dann derselbe Vorrat länger reichen?":"Zähle alle Tagesportionen im Vorrat. Wie viele davon werden jetzt an einem Tag verbraucht?"}),
+      choice("fixed","Was bleibt gleich?",{each:"Der Verbrauch aller Stellen pro Tag.",sum:"Die Summe aus Tagen und Stellen.",product:"Tage mal Anzahl der Stellen."},"product",
+        {wrong:"Eine Portion versorgt genau eine Stelle an einem Tag. Welche Rechnung zählt die Portionen im ganzen Vorrat?"})],
+    hint:"Male für jeden der zwölf Tage sechs Punkte. Kreise danach immer neun Punkte für einen neuen Tag ein.",
+    solution:"Der Vorrat umfasst 6 · 12 = 72 Portionen. Neun Stellen verbrauchen neun am Tag. Damit reicht er 72 : 9 = 8 Tage. Kontrolliere mit 9 · 8 = 72.",
+    transfer:"In 7D unterscheidest du zwei Geschichten. Bleibt die Dauer fest, brauchst du für mehr Stellen mehr Futter. Bleibt dagegen der Vorrat fest, verkürzt sich die Dauer.",
+    picture:pairTable([["Stellen",6,9],["Tage",12,8]],{arrows:["· 1,5",": 1,5"],paper:"meadow",
+      start:"6 · 12 = 9 · ?",finish:"6 · 12 = 9 · 8 = 72",
+      alt:"Zu sechs Stellen gehören zwölf Tage. Nebenan ist die Dauer für neun Stellen offen.",
+      explain:"Die Stellenzahl wird mit 1,5 multipliziert und die Dauer durch 1,5 geteilt. Die 72 Portionen bleiben erhalten."})
+  },
+  "7E/6E":{
+    source:"m06e02",goal:"Den Platz der Null lesen",
+    task:"Auf zwei Saatpäckchen steht der Anteil roter Blüten als Dezimalzahl. Auf A steht 0,07 und auf B steht 0,70. Wie viele von jeweils hundert Blüten sind damit gemeint?",
+    fields:[number("small","Bei A",7,{unit:"von 100",wrong:"Bei 0,07 stehen an der ersten Stelle hinter dem Komma keine Zehntel. Wie viele Hundertstel sind es?"}),
+      number("large","Bei B",70,{unit:"von 100",wrong:"Wie viele Hundertstel stecken in einem Zehntel? Zähle sie für alle sieben Zehntel."})],
+    hint:"Zeichne zwei Quadrate mit jeweils zehn mal zehn Kästchen. Ein Kästchen ist ein Hundertstel, eine ganze Zeile ein Zehntel.",
+    solution:"0,07 bedeutet sieben Hundertstel. 0,70 bedeutet sieben Zehntel, also siebzig Hundertstel. Auf der zweiten Fläche sind zehnmal so viele Felder gefärbt.",
+    transfer:"Die Prozentangabe benennt den Anteil in Hundertsteln. Das sind hier 7 % und 70 %. Eine Null rechts an 0,7 anzuhängen verändert die Zahl nicht. Die Null zwischen Komma und 7 verändert sie sehr wohl.",
+    picture:unfold({paper:"linen",body:343,develop:3.4,start:"Wie viele von hundert?",finish:"0,07 = 7 %       0,70 = 70 %",
+      alt:"Zwei gleich große Quadrate aus hundert Kästchen. Beim einen steht 0,07 und beim anderen 0,70.",
+      explain:"Bei 0,07 sind sieben einzelne Kästchen gefärbt. Bei 0,70 sind sieben ganze Reihen zu je zehn Kästchen gefärbt.",
+      draw({ctx,p,progress}){
+        for(let i=0;i<2;i++){
+          const x=i?535:225;
+          label(ctx,i?"B · 0,70":"A · 0,07",x,41,{size:35,color:p.ink});
+          for(let n=0;n<100;n++){
+            const row=Math.floor(n/10),col=n%10,u=x+25*(col-5),v=83+25*row;
+            box(ctx,u,v,22,22,p.soft,3,p.ink);
+            const k=i?row:n;
+            if(k<7)group(ctx,{opacity:clamp(7.5*progress-k)},()=>box(ctx,u,v,22,22,p.mark,3,p.ink));
+          }
+        }
+      }})
+  },
+  "7F/6C":{
+    source:"m06c02",goal:"Gleiche Einheiten zusammenfassen",
+    task:"Für einen kleinen Rahmen brauchst du eine Leiste von 3/8 m und eine von 2/8 m. Die Stücke liegen zuerst an den beiden Enden des Meterbands. Lege sie in Gedanken links aneinander. Wie viel Holz ist das ohne Verschnitt? Was darfst du in der Summe zusammenzählen?",
+    fields:[number("length","Gesamtlänge","5/8",{unit:"m",wrong:"Lege beide Längen auf dieselbe Meterskala. Wie viele Achtel lang sind sie zusammen?"}),
+      choice("piece","Welche Größe hat vor und nach dem Zusammenlegen denselben Wert?",{count:"Der Abstand zwischen den äußeren Enden.",unit:"Die Länge eines Achtelmeters.",part:"Der freie Platz zwischen den Leisten."},"unit",
+        {wrong:"Stelle dir eine Handvoll gleich langer Bausteine vor. Werden sie kürzer, wenn du mehr davon nimmst?"})],
+    hint:"Sprich die Rechnung aus. Drei Achtelmeter und zwei Achtelmeter. Welches Wort nennst du zweimal?",
+    solution:"Du zählst drei und zwei Stücke derselben Länge. Zusammen sind das fünf Achtelmeter. Der Nenner 8 nennt die Einteilung des Meters. Er bleibt gleich.",
+    transfer:"Setze jetzt für die Länge eines Stücks den Buchstaben x ein. Aus 3x + 2x wird 5x, auch wenn jedes Stück diesmal 7 cm misst. Bei 3x + 2y fehlt die Gewissheit, dass alle Stücke gleich lang sind.",
+    picture:unfold({paper:"dusk",body:253,foot:118,develop:3.6,
+      start:[frac(3,8),"+",frac(2,8)],finish:["(3 + 2) · ",frac(1,8)," = ",frac(5,8)],
+      alt:"Auf einem Meterband liegen drei Achtelmeter links und zwei rechts. Drei Abschnitte dazwischen sind frei.",
+      explain:"Die beiden rechten Stücke rücken an die drei linken heran. Die fünf Stücke bedecken zusammen fünf der acht Abschnitte.",
+      draw({ctx,p,progress}){
+        label(ctx,"1 m",380,39,{color:p.ink,size:34});
+        strip(ctx,p,{x:60,y:154,unit:640,parts:8,height:63});
+        for(let j=0;j<5;j++){
+          const x=60+(j<3?j:j+3*(1-progress))*80;
+          box(ctx,x+2,83,76,59,j<3?p.other:p.mark,6,p.ink);
+        }
+      }})
+  },
+  "7G/6D":{
+    source:"m06d08",goal:"Zwei Entnahmen rückgängig machen",
+    task:"Am Morgen nimmst du ein Viertel der Äpfel aus einer Kiste. Am Mittag nimmst du ein Drittel der übrigen Äpfel heraus. Jetzt sind noch 18 da. Wie viele waren vor jeder Entnahme in der Kiste?",
+    fields:[number("noon","Kurz vor der zweiten Entnahme",27,{unit:"Äpfel",wrong:"Wenn ein Drittel herauskommt, bleiben zwei Drittel. Wie viele Äpfel bilden also ein Drittel?"}),
+      number("first","Ganz am Anfang",36,{unit:"Äpfel",wrong:"Vor der zweiten Entnahme sind noch drei Viertel der ersten Menge da. Ergänze das vierte Viertel."})],
+    hint:"Gehe vom letzten Stand aus zurück. Die 18 Äpfel sind zwei Drittel der Mittagsmenge. Wie groß ist eines dieser Drittel?",
+    solution:"Zwei Drittel sind 18 Äpfel. Ein Drittel sind neun, also waren es mittags 27. Diese 27 waren drei Viertel der ersten Menge. Ein Viertel waren neun, also waren anfangs 36 Äpfel da.",
+    transfer:"Mit x für die erste Menge kannst du die beiden Schritte in einer Gleichung festhalten. Es bleiben 2/3 · 3/4 · x = 18. Beim Rückwärtsrechnen beginnst du mit der letzten Änderung.",
+    picture:unfold({paper:"meadow",body:319,develop:4.7,rest:2,start:"Was kam mittags aus der Kiste?",finish:["36 · ",frac(3,4)," · ",frac(2,3)," = 18"],size:40,foot:113,
+      alt:"Zwei Kästchen enthalten zusammen die 18 Äpfel, die jetzt noch in der Kiste liegen.",
+      explain:"Zu den beiden Kästchen mit 18 Äpfeln kommt eines mit neun für die Mittagsentnahme. Mit den neun vom Morgen waren es anfangs 36.",
+      draw({ctx,p,progress,done}){
+        const noon=clamp(2.5*progress),first=clamp(2.5*progress-1.42);
+        for(let i=0;i<4;i++){
+          const x=66+159*i,t=i<2?1:i===2?noon:first;
+          group(ctx,{opacity:t,y:30*(1-t)},()=>{
+            box(ctx,x,88,149,150,i<2?"#f3d9a1":"#ffefcc",15,p.ink);
+            for(let k=0;k<9;k++){
+              const u=x+34+40*(k%3),v=125+40*Math.floor(k/3);
+              apple(ctx,u,v,15,37+9*i+k);
+            }
+          });
+        }
+        label(ctx,"Rest · 18",220,44,{size:31,color:p.ink});
+        if(noon===1)label(ctx,"+ 9",459,44,{size:33,color:p.mark});
+        if(first===1)label(ctx,"+ 9",618,44,{size:33,color:p.mark});
+        label(ctx,done?"Anfang · 36":noon===1?"Vor Mittag · 27":"Vor Mittag · ?",380,282,{color:p.ink,size:36});
+      }})
+  },
+  "7H/6H":{
+    source:"m06h09",goal:"Eine Faltkante im Winkel finden",
+    task:"Zwei Adern eines Blattes beginnen am selben Punkt und bilden einen Winkel von 76°. Du faltest das Blatt durch diesen Punkt, sodass die Adern genau aufeinanderliegen. Wie groß ist der Winkel zwischen der Falte im Inneren und der rechten Ader?",
+    fields:[number("angle","Winkel an der Faltkante",38,{unit:"°",wrong:"Stelle dir die beiden Teile nach dem Falten vor. Wie groß sind zwei gleiche Winkel zusammen?"}),
+      choice("why","Was begründet deine Rechnung?",{shape:"Alle Blätter sind symmetrisch.",fold:"Die Falte bleibt fest und die beiden Winkel decken sich.",vertical:"Die Falte steht senkrecht auf der rechten Ader."},"fold",
+        {wrong:"Das Blatt darf einen ganz unregelmäßigen Rand haben. Verfolge nur die beiden Adern und die Falte."})],
+    hint:"Ein Teilwinkel klappt genau auf den anderen. Wie viel Grad muss jeder haben, damit sie zusammen 76° bilden?",
+    solution:"Beim Falten kommt die linke Ader auf der rechten zu liegen. Die Faltkante selbst bleibt fest. Deshalb sind beide Teilwinkel gleich groß. 76° : 2 = 38°. Die Falte im Winkel heißt Winkelhalbierende.",
+    transfer:"Dass sich zwei Winkel decken, begründet ihre Gleichheit ohne Ablesen am Geodreieck. Mit derselben Idee kannst du in 7H prüfen, wann sich sogar zwei ganze Dreiecke zur Deckung bringen lassen.",
+    picture:unfold({paper:"meadow",body:333,start:"76°",finish:"38° + 38° = 76°",develop:4.2,
+      alt:"Zwei Adern bilden ein V mit einem Winkel von 76 Grad. Die Faltkante ist gesucht.",
+      explain:"Die Faltkante in der Mitte teilt den Winkel in zweimal 38 Grad. Beim Falten fällt die linke Ader auf die rechte.",
+      draw({ctx,p,progress,done}){
+        const o=[380,293],a=polar(o,304,rad(-128)),b=polar(o,304,rad(-52)),m=[380,26];
+        const angle=Math.PI*clamp((progress-.14)*1.75);
+        line(ctx,[a,o,b],p.ink,5);
+        if(!progress)wedge(ctx,p,a,o,b,{r:116,ink:p.other,text:"76°",size:40,offset:50});
+        else{
+          line(ctx,[m,o],p.ink,3,[10,7]);
+          wedge(ctx,p,m,o,b,{r:116,ink:p.other,text:done?"38°":"",size:35,offset:70});
+          wedge(ctx,p,a,o,m,{r:116,ink:p.mark,text:done?"38°":"",size:35,offset:70});
+          group(ctx,{x:380,sx:Math.cos(angle),opacity:1-clamp(6*progress-5)},()=>{
+            polygon(ctx,[[a[0]-380,a[1]],[0,o[1]],[0,a[1]]],"#a94b2430");
+            line(ctx,[[a[0]-380,a[1]],[0,o[1]]],p.mark,7);
+          });
+        }
+        dot(ctx,...o,7,p.ink);
+      }})
+  },
+  "7I/6I":{
+    source:"m06i05",goal:"Bestimmen, was die Fläche offenlässt",
+    task:"Die Grundseite eines dreieckigen Segels ist 8 m lang. Es hat 12 m² Fläche. Die Spitze liegt in der Zeichnung oberhalb der Grundseite. Wie hoch ist das Segel? Ist damit seine Form festgelegt?",
+    fields:[number("height","Senkrechte Höhe",3,{unit:"m",wrong:"Zwei gleiche Dreiecke bilden ein Parallelogramm. Wie groß ist dessen Fläche und welche Höhe gehört dazu?"}),
+      choice("tip","Mögliche Spitzen",{only:"Nur eine, genau über der Mitte.",ends:"Nur zwei, über den Endpunkten.",line:"Alle Punkte auf einer passenden Parallelen."},"line",
+        {wrong:"Schiebe die Spitze ein kleines Stück seitwärts, ohne sie höher oder tiefer zu setzen. Welche Zahl in der Flächenrechnung ändert sich?"})],
+    hint:"Verdopple zuerst den Flächeninhalt. Berechne die Höhe. Zeichne dann eine Linie in dieser Höhe und probiere verschiedene Spitzen.",
+    solution:"Zwei Segel zusammen haben 24 m² Fläche. Aus 8 m · Höhe = 24 m² folgt die Höhe 3 m. Über der Mitte entsteht ein gleichschenkliges Dreieck, über einem Ende ein rechtwinkliges. Beide passen.",
+    transfer:"Mit einer Seitenlänge und der Fläche kannst du die Form eines Dreiecks noch nicht eindeutig festlegen. In 7I prüfst du, welche Angaben die Spitze bis auf eine Spiegelung festlegen.",
+    picture:unfold({paper:"tide",body:338,develop:4.5,start:"Grundseite 8 m       Fläche 12 m²",finish:"8 m · 3 m : 2 = 12 m²",size:37,
+      alt:"Ein dreieckiges Segel über einer acht Meter langen Grundseite. Der Flächeninhalt ist zwölf Quadratmeter.",
+      explain:"Die Spitze gleitet drei Meter über der Grundseite seitwärts. Aus dem symmetrischen Dreieck wird ein rechtwinkliges mit unveränderter Fläche.",
+      draw({ctx,p,progress}){
+        const a=[108,253],b=[652,253],v=[mix(380,108,clamp((progress-.18)*1.3)),49];
+        if(progress)line(ctx,[[48,49],[712,49]],p.other,3,[6,7]);
+        if(progress>.2)line(ctx,[a,[380,49],b],p.other,2,[7,6]);
+        group(ctx,{opacity:.19},()=>polygon(ctx,[a,b,v],p.other));
+        line(ctx,[a,b,v,a],p.ink,4);
+        if(progress){
+          line(ctx,[v,[v[0],253]],p.mark,4,[9,5]);
+          line(ctx,[[v[0]+25,253],[v[0]+25,228],[v[0],228]],p.mark,2.4);
+          label(ctx,"3 m",v[0]+58,166,{color:p.ink,size:34});
+        }
+        dot(ctx,...v,8,p.mark);
+        label(ctx,"8 m",380,299,{color:p.ink,size:35});
+      }})
+  },
+  "7J/6J":{
+    source:"m06j09",goal:"Zwei Regenmesser vergleichbar machen",
+    task:"Zwei offene Kästen mit senkrechten Wänden stehen im Regen. A misst innen 10 cm mal 10 cm und sammelt 40 ml. B misst 20 cm mal 10 cm und sammelt 80 ml. Wie hoch steht das Wasser in jedem Kasten?",
+    fields:[number("small","In A",4,{unit:"mm",wrong:v=>String(v).replace(",",".")==="0.4"?
+      "Die 0,4 sind Zentimeter. Wie viele Millimeter sind das?":"40 ml sind 40 cm³. Teile das Volumen durch die Bodenfläche und achte dann auf die Einheit."}),
+      number("wide","In B",4,{unit:"mm",wrong:"Kasten B enthält doppelt so viel Wasser, aber auch der Boden ist doppelt so groß. Prüfe mit der Höhe aus A."})],
+    hint:"1 ml ist 1 cm³. Eine 1 cm hohe Schicht in Kasten A hätte 100 cm³. Wie viel davon ist tatsächlich da?",
+    solution:"A hat 100 cm² Bodenfläche. 40 cm³ : 100 cm² = 0,4 cm = 4 mm. In B verteilen sich 80 cm³ auf 200 cm². Auch dort sind es 4 mm.",
+    transfer:"In der Regenstatistik vergleichst du Millimeter. Die Angabe in Millilitern allein führt hier in die Irre. Bei einem schrägwandigen Auffanggefäß müsstest du die Skala an seine Form anpassen.",
+    picture:unfold({paper:"tide",body:327,start:"Blick von oben",finish:"0,4 cm = 4 mm",develop:3.5,
+      alt:"Von oben sieht man links ein Quadrat mit 40 ml und rechts ein doppelt so breites Rechteck mit 80 ml.",
+      explain:"Eine Trennlinie teilt B in zwei gleich große Hälften mit je 40 ml. Jede der drei gleich großen Bodenflächen trägt eine vier Millimeter hohe Wasserschicht.",
+      draw({ctx,p,progress,done}){
+        for(let i=0;i<2;i++){
+          const x=i?312:61,w=192*(i+1);
+          box(ctx,x,81,w,192,"#8accc7",6,p.ink);
+          label(ctx,i?"B · 200 cm²":"A · 100 cm²",x+w/2,40,{color:p.ink,size:33});
+          if(!i||progress<.34)label(ctx,i?"80 ml":"40 ml",x+w/2,177,{color:p.ink,size:37,weight:570});
+        }
+        if(progress)line(ctx,[[504,81],[504,81+192*progress]],p.ink,3,[8,6]);
+        if(done){
+          for(let i=0;i<2;i++)label(ctx,"40 ml",408+192*i,177,{color:p.ink,size:37,weight:570});
+          label(ctx,"Wasserhöhe jeweils 4 mm",380,309,{color:p.ink,size:33});
+        }
+      }})
+  },
+  "7K/6K":{
+    source:"m06k09",goal:"Die Regel für den nächsten Zug beachten",
+    task:"Zwei rote und drei helle Bohnen liegen im Beutel. Jede hat die gleiche Chance. Du ziehst eine rote. Wie groß ist die Chance auf Rot beim nächsten Zug, wenn du die Bohne zurücklegst? Und wenn du sie behältst?",
+    fields:[number("replace","Mit Zurücklegen","2/5",{placeholder:"Anteil als Bruch",wrong:"Vor dem nächsten Zug liegen wieder beide roten Bohnen im Beutel. Wie viele Bohnen sind es insgesamt?"}),
+      number("keep","Ohne Zurücklegen","1/4",{placeholder:"Anteil als Bruch",wrong:"Streiche die erste rote Bohne sowohl bei den roten als auch bei allen Bohnen."})],
+    hint:"Zeichne den Inhalt des Beutels vor dem zweiten Zug zweimal. Markiere in jeder Zeichnung alle Bohnen, die zum Ergebnis Rot führen.",
+    solution:"Mit Zurücklegen sind wieder zwei von fünf Bohnen rot. Ohne Zurücklegen bleibt eine rote neben drei hellen, also eine von vier. In beiden Fällen zählen nur die Bohnen, die gerade gezogen werden können.",
+    transfer:"Ein Modell für den Zufall braucht die Spielregel. Die Angabe „zuerst Rot“ verrät ohne diese Regel noch nicht, wie viele Möglichkeiten beim zweiten Zug zur Verfügung stehen.",
+    picture:unfold({paper:"dusk",body:345,foot:118,develop:4,start:"Eine rote Bohne ist gezogen",finish:["Mit ",frac(2,5),"      Ohne ",frac(1,4)],
+      alt:"In zwei Varianten liegt links eine herausgenommene rote Bohne. Im Beutel sind jeweils eine rote und drei helle Bohnen.",
+      explain:"Oben wandert die rote Bohne zurück. Nun sind zwei von fünf rot. Unten bleibt sie draußen und eine von vier ist rot.",
+      draw({ctx,p,progress}){
+        for(let i=0;i<2;i++){
+          const y=i?264:96;
+          label(ctx,i?"Ohne Zurücklegen":"Mit Zurücklegen",380,y-62,{color:p.ink,size:32});
+          box(ctx,175,y-41,541,94,"#eabd76",32,"#fff3c9");
+          box(ctx,182,y-34,527,80,"#573021",29);
+          for(let j=1;j<=4;j++)bean(ctx,241+102*j,y+6,32,{light:j!==1,id:j});
+          const u=i?0:progress;
+          bean(ctx,mix(86,241,u),y+6-42*Math.sin(Math.PI*u),32,{light:false,id:0});
+        }
+      }})
+  },
+  "7L/6L":{
+    source:"m06l03",goal:"Gleiche Mengen bei anderer Regenhöhe erkennen",
+    task:"Auf ein Viertel Quadratmeter fallen 12 mm Regen. Es geht kein Wasser verloren. Wie viele Liter sind das? Wie hoch wäre dieselbe Wassermenge auf genau einem Quadratmeter?",
+    fields:[number("litres","Gesammeltes Wasser",3,{unit:"l",wrong:"Auf einem ganzen Quadratmeter wären es zwölf Liter. Die Öffnung ist nur ein Viertel so groß."}),
+      number("height","Höhe auf 1 m²",3,{unit:"mm",wrong:"Verteile dieselbe Menge auf die vierfache Fläche. Ein Millimeter auf einem Quadratmeter entspricht einem Liter."})],
+    hint:"Zerlege die 12 mm in vier gleich hohe Schichten. Lege die vier quadratischen Schichten in Gedanken nebeneinander.",
+    solution:"Auf einem Quadratmeter ergeben 12 mm Regen zwölf Liter. Auf einem Viertel der Fläche sind es drei Liter. Wenn sich diese drei Liter auf dem ganzen Quadratmeter verteilen, stehen sie 3 mm hoch.",
+    transfer:"Beim Glasdach in 7L kehrt dieser Gedanke wieder. Zuerst berechnest du aus Regenhöhe und waagerechter Fläche die mögliche Wassermenge. Erst danach vergleichst du sie mit der wirklichen Lieferung ins Fass.",
+    picture:unfold({paper:"dusk",body:364,develop:5.25,start:"12 mm auf ¼ m²",finish:"3 mm auf 1 m² ergeben 3 l",
+      alt:"Vier gleich dicke quadratische Wasserschichten liegen übereinander. Ihre Dicke ist 30-fach vergrößert. Die obere ist golden markiert.",
+      explain:"Die vier gleich großen Wasserschichten liegen als Quadrat nebeneinander. Die goldene liegt in der hinteren Ecke. Die Fläche vervierfacht sich und die Höhe sinkt auf ein Viertel.",
+      draw({ctx,p,progress,done}){
+        const c=orbit({center:[309,339],yaw:-.67,pitch:.48,scale:248});
+        const tiles=rainStack(progress,30);
+        tiles.sort((a,b)=>a.at[2]-b.at[2]||c.depth(a.at)-c.depth(b.at));
+        for(const {at,size,row,col} of tiles){
+          const colors=row&&col?["#c7791c","#c77b23","#ffd07b"]:["#296780","#478797","#87d0cf"];
+          brick(ctx,c,at,size,{colors,edge:"#dcfcf8",width:2.1});
+        }
+        label(ctx,"Höhe 30-fach vergrößert",380,31,{color:p.ink,size:29});
+        if(!progress||done)label(ctx,done?"3 mm":"12 mm",625,207,{color:p.ink,size:35});
       }})
   }
 };

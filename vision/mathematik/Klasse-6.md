@@ -23,6 +23,25 @@ Zwei Kinder bekommen jeweils die Hälfte. Eines hält viel mehr in der Hand. Wer
 
 Ein Millimeter Wasser auf einem Quadratmeter sieht fast nach nichts aus. Die Schicht lässt sich in zehn mal zehn gleich große Platten schneiden. Jede Platte ist einen Dezimeter lang, einen Dezimeter breit und einen Millimeter dick. Alle hundert übereinander ergeben einen Würfel von einem Dezimeter Kantenlänge. Der enthält genau einen Liter. Die Platte im Bild bleibt während der gesamten Umordnung erkennbar. Im nächsten Schuljahr wird das einzelne Quadrat Teil des drei Quadratmeter großen Dachs.
 
+## Was bleibt in Klasse 7 davon übrig?
+
+Für jeden der zwölf Gedanken gibt es im lokalen Player einen neuen Fall. Die Adresse rechts führt zur Vorwissensfrage im nächsten Jahr. Wer einen anderen Weg zu einer Antwort braucht, kann dort das frühere Werk öffnen. Bei der Rückkehr liegt die angefangene Rechnung noch vor. Die neun kurzen Brücken bleiben für den Quereinstieg verfügbar.
+
+| Früheres Werk | Wozu der Gedanke jetzt dient | Adresse im Player |
+|---|---|---|
+| 6A11 · Was die letzte Ziffer verrät | Jeder Hunderter lässt sich in Vierer und in Gruppen zu 25 zerlegen. Für welche Größen funktioniert diese Abkürzung? | `#vorwissen/7A/6A` |
+| 6B02 · Wie groß war das Brot? | Drei Viertel und zwei Drittel können gleich lange Papierstücke ergeben. Die Wahl des Ganzen kehrt am Messbecher wieder. | `#vorwissen/7B/6B` |
+| 6C02 · Stücke mit demselben Namen | Die Länge eines Achtelmeters bleibt beim Zusammenschieben erhalten. Ein Buchstabe übernimmt später die Rolle der gemeinsamen Einheit. | `#vorwissen/7F/6C` |
+| 6D08 · Wovon ein Drittel? | Nach zwei Entnahmen sind noch 18 Äpfel übrig. Wer die Reihenfolge umkehrt, findet den Anfang einer Gleichung. | `#vorwissen/7G/6D` |
+| 6E02 · Eine Null an zwei Orten | Sieben einzelne Felder und sieben ganze Reihen zeigen den Unterschied zwischen 7 % und 70 %. | `#vorwissen/7E/6E` |
+| 6F04 · Die Temperatur von gestern | Vom Mittagswert geht es über die Null zurück zum Morgen. Die Richtung der Änderung und das Vorzeichen des Standes können verschieden sein. | `#vorwissen/7C/6F` |
+| 6G05 · Die Ernte bleibt dieselbe | Mehr Futterstellen kommen mit demselben Vorrat weniger Tage aus. Jetzt wird das gleichbleibende Produkt zur Rechenregel. | `#vorwissen/7D/6G` |
+| 6H09 · Wenn aus rechts links wird | Zwei Adern eines Blattes fallen beim Falten aufeinander. Damit ist begründet, weshalb die Faltkante den Winkel halbiert. | `#vorwissen/7H/6H` |
+| 6I05 · Ein zweites Dreieck passt dazu | Die Spitze eines Segels kann wandern. Welche Angaben lassen seine Form offen? | `#vorwissen/7I/6I` |
+| 6J09 · Ein Würfel voll Wasser | Zwei verschieden große Kästen enthalten 40 und 80 ml. Warum können beide Messungen 4 mm Regen bedeuten? | `#vorwissen/7J/6J` |
+| 6K09 · Welcher Samen wird es? | Eine einzige Bohne bleibt draußen. Welche Möglichkeiten gibt es beim nächsten Zug noch? | `#vorwissen/7K/6K` |
+| 6L03 · Hundert Plättchen werden ein Liter | Die Bewegung läuft umgekehrt. Vier dünne Platten liegen zuletzt nebeneinander. Was wird aus der Höhe, wenn die Menge gleich bleibt? | `#vorwissen/7L/6L` |
+
 ## Auswahl und Reihenfolge
 
 - Der [Bildungsplan Baden-Württemberg, Abschnitt 3.1](https://www.bildungsplaene-bw.de/,Lde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_M%28V3.0%29) setzt Ziele für das Ende der gemeinsamen Stufe 5/6. Für den Einstieg in 6 prüfen wir daher Grundlagen noch einmal am Gegenstand. Die älteren [Bildungsstandards von 2004, S. 95–96](https://home.mathematik.uni-freiburg.de/didaktik/lehre/ss16/ddaa/Bildungsplan%202004.pdf#page=5) liefern eine Gegenprobe für den Wechsel der Darstellungen und das Messen.

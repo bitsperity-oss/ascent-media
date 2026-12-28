@@ -48,7 +48,7 @@ try{
     await get(".warm").waitFor();
     assert.equal(requests.some(url=>url.includes("/primer.js")),false);
     await get(".warm").click();await left.waitFor();
-    assert.equal(await get(".primer nav a").count(),2);
+    assert.equal(await get(".primer nav a").count(),3);
     assert.equal(await get(".warm-direct").getAttribute("href"),"#m07f01");
     assert.equal(await get(".warm-book").getAttribute("href"),"#vorwissen/7F/7C/m07c02");
     await status("open");await check();
@@ -107,6 +107,18 @@ try{
     assert.match(await get(".warm-source").innerText(),/Science → Mathematics → Algebra/);
     if(!calm){await seek.press("End");await paint();}
     await shot("waage");
+    await get(".warm-next").click();
+    const length=get("[name=warm-length]");
+    await length.waitFor();await status("open");
+    assert.equal(await get(".warm-book").getAttribute("href"),"#vorwissen/7F/6C/m06c02");
+    await length.fill("3/8 + 2/8");
+    await get(".warm-book").click();await get("#mount iframe").waitFor();
+    await get("#leave").click();await length.waitFor();
+    assert.equal(await length.inputValue(),"3/8 + 2/8");
+    await get("[name=warm-piece][value=unit]").check();
+    await get(".warm-submit").click();await status("assisted");await check();
+    if(!calm){await seek.press("End");await paint();}
+    await shot("achtel");
     await get(".warm-next").click();await get("#mount iframe").waitFor();
     assert.match(p.url(),/#m07f01$/);
     await get("#leave").click();await get(".warm").waitFor();

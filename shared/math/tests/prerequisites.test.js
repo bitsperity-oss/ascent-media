@@ -21,7 +21,7 @@ test("Each prerequisite has one route to a specific earlier work, with its preci
   assert.deepEqual(topics.filter(t=>t.requires.length&&!t.prepare).map(t=>t.id),[]);
   assert.equal(new Set(keys.map(k=>probes[k].task)).size,keys.length);
   assert.deepEqual(new Set(links([])),new Set(keys));
-  assert.deepEqual(drawingIds(["7F/7C","7F"]),["vor-7F-7C","vor-7F-V8"]);
+  assert.deepEqual(drawingIds(["7F/7C","7F"]),["vor-7F-7C","vor-7F-V8","vor-7F-6C"]);
   assert.throws(()=>links(["../../../"]));
   for(const key of keys){
     assert.ok(keyList.includes(key),key);
@@ -49,6 +49,18 @@ test("Each prerequisite has one route to a specific earlier work, with its preci
     if(quiz)assert.equal(approach(home+"/"+quiz.id,topics).work,quiz.id);
     assert.equal(approach("vorwissen/"+topic.id,topics).path.from,topic.requires[0]);
   }
+});
+
+test("Every sixth-grade idea has an explicit route back from the following year",()=>{
+  const sixth=topics.filter(t=>/^6[A-L]$/.test(t.id));
+  const seventh=topics.filter(t=>/^7[A-L]$/.test(t.id));
+  const links=seventh.map(t=>{
+    const route=t.prepare.find(p=>p.from.startsWith("6"));
+    assert.ok(route?.work.startsWith("m06"),t.id);
+    assert.ok(route.quiz?.startsWith("m06"),t.id);
+    return route.from;
+  });
+  assert.deepEqual(links.toSorted(),sixth.map(t=>t.id));
 });
 
 test("Closed questions distinguish incomplete, wrong, equivalent and correct answers",()=>{

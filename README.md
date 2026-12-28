@@ -35,8 +35,8 @@ Vor dem Film bleibt Zeit für die Leitfrage. **Film starten** beginnt die
 Wiedergabe. **Worum geht’s?** holt die Frage später zurück. Auf Wunsch
 gibt es einen dunklen Kinomodus und abschaltbare [Geräusche und Rückmeldungen](shared/math/README.md#den-ersten-blick-und-den-ton-planen).
 
-**220 Vorwissensfragen** verbinden die Themen im lokalen Player. `#vorwissen/7F`
-öffnet zwei Fragen zu Gegenzahlen und zur Gleichheit. Nach dem eigenen Versuch
+**232 Vorwissensfragen** verbinden die Themen im lokalen Player. `#vorwissen/7F`
+greift Gegenzahlen, Gleichheit und das Zusammenfassen von Achtelmetern auf. Nach dem eigenen Versuch
 erklärt eine kurze Animation den Zusammenhang. Wer an einer Stelle hängen bleibt,
 kann einen früheren Inhalt öffnen und zur eigenen Eingabe zurückkehren.
 Die Einstiege sind freiwillig. Der Entwurf bleibt nur während der geöffneten Sitzung im Tab.

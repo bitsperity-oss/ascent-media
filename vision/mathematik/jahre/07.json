@@ -11,7 +11,8 @@
       "title": "Zerlegen und begründen",
       "requires": [
         "V2",
-        "V8"
+        "V8",
+        "6A"
       ],
       "scope": "Primfaktoren, ggT, kgV, Euklid, Teilbarkeit, Aussage und Gegenbeispiel",
       "track": "Aufbau",
@@ -102,7 +103,8 @@
       "title": "Der ganze Messbecher",
       "requires": [
         "V4",
-        "V5"
+        "V5",
+        "6B"
       ],
       "scope": "Bruchgrößen vergleichen, rechnen, Division als Messen, Bezugsgröße wechseln",
       "track": "Aufbau",
@@ -176,7 +178,8 @@
       "id": "7C",
       "title": "Unter dem Nullpunkt",
       "requires": [
-        "7B"
+        "7B",
+        "6F"
       ],
       "scope": "Ganze und rationale Zahlen, Betrag, Ordnung, vier Operationen, Vorzeichenregeln begründen",
       "track": "Aufbau",
@@ -259,7 +262,8 @@
       "title": "Pro Liter, pro Stunde",
       "requires": [
         "7B",
-        "V8"
+        "V8",
+        "6G"
       ],
       "scope": "Verhältnis, Rate, Dreisatz, direkte und inverse Proportionalität, Maßstab",
       "track": "Aufbau",
@@ -341,7 +345,8 @@
       "id": "7E",
       "title": "Was sind hundert Prozent?",
       "requires": [
-        "7D"
+        "7D",
+        "6E"
       ],
       "scope": "Grundwert, Anteil, Prozentsatz, Faktoren, Prozentpunkte und einfache Zinsen",
       "track": "Aufbau",
@@ -424,7 +429,8 @@
       "title": "Buchstaben als Zahlen",
       "requires": [
         "7C",
-        "V8"
+        "V8",
+        "6C"
       ],
       "scope": "Terme bilden, einsetzen, gliedern, verteilen und zusammenfassen, Variablenrollen",
       "track": "Aufbau",
@@ -515,7 +521,8 @@
       "title": "Gleichgewicht",
       "requires": [
         "7F",
-        "7D"
+        "7D",
+        "6D"
       ],
       "scope": "Lineare Gleichungen, Probe, Identität, Widerspruch, Formeln umstellen, Ungleichungen",
       "track": "Aufbau",
@@ -597,7 +604,8 @@
       "id": "7H",
       "title": "Winkel im Geäst",
       "requires": [
-        "V6"
+        "V6",
+        "6H"
       ],
       "scope": "Kongruenzabbildungen, Parallelen, Drei- und Vierecke, Basiswinkel, Winkelsumme beweisen, Kehrsatz",
       "track": "Aufbau",
@@ -688,7 +696,8 @@
       "title": "Der Ort des Brunnens",
       "requires": [
         "7H",
-        "7D"
+        "7D",
+        "6I"
       ],
       "scope": "Kongruenzsätze, Dreiecksungleichung, Konstruktion, Ortslinien, In- und Umkreis",
       "track": "Aufbau",
@@ -763,7 +772,8 @@
       "title": "Regen messen",
       "requires": [
         "V9",
-        "7E"
+        "7E",
+        "6J"
       ],
       "scope": "Erhebungsplan, Stichprobe, relative Häufigkeit, Median, Mittelwert, Skalen und Quellenkritik",
       "track": "Aufbau",
@@ -846,7 +856,8 @@
       "title": "Was heißt zufällig?",
       "requires": [
         "7J",
-        "7A"
+        "7A",
+        "6K"
       ],
       "scope": "Ergebnis, Ereignis, Mengen, Abzählen, Laplace-Modell, Gegenereignis, Simulation",
       "track": "Aufbau",
@@ -923,7 +934,8 @@
         "7E",
         "7G",
         "7J",
-        "V7"
+        "V7",
+        "6L"
       ],
       "scope": "Anteil, Fläche, Volumen und Messfehler in einer Wasserbilanz verknüpfen",
       "track": "Jahresblick",
