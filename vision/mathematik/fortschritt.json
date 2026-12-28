@@ -835,7 +835,8 @@
     "m06h08": "Drei Grenzsteine und eine fehlende Ecke in vier Quadranten, dazu beide Achsen. Ausrichtung und Zweierschritte geprüft. Punkte per Touch, Klick, Lupe und Eingabe in acht Ansichten gesetzt.",
     "m06h09": "Die echte Kerbe aus 6H01 ist K. Achsenspiegelung per Lot und räumlicher Faltprobe, Punktspiegelung als halbe Drehung und Verschiebung am selben Blatt. 14 Schnitte, Zwischenbilder, acht Ansichten.",
     "m06h10": "Diagonalprobe mit physischer Faltung am Quadrat und am Rechteck. Symmetriezentrum und Ausschluss einer Spiegelachse über beide Diagonalen am schiefen Parallelogramm. Beweiskarten einschließlich Rückmeldung zur falschen Reihenfolge und freie Selbstprüfung in acht Ansichten.",
-    "m06h11": "Doppelte Spiegelung mit Falt- und Drehbild am Koordinatengitter. Zwischenbild und Endpunkt getrennt nachgewiesen. Achsenwechsel und unabhängige zweite Probe in acht Ansichten."
+    "m06h11": "Doppelte Spiegelung mit Falt- und Drehbild am Koordinatengitter. Zwischenbild und Endpunkt getrennt nachgewiesen. Achsenwechsel und unabhängige zweite Probe in acht Ansichten.",
+    "m06h12": "Kreis mit festem Abstand, zwei verschiebbare Bankpositionen, Berührung und Nichttreffer. Analytisch bestimmte Schnittpunkte einschließlich nicht ganzzahliger Werte. Umgekehrte Reihenfolge, doppelte Marke und Begründung zur endlichen Wegstrecke in acht Ansichten geprüft."
   },
   "resume": null
 }

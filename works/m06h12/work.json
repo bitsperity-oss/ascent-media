@@ -1,0 +1,33 @@
+{
+  "name": "m06h12",
+  "title": {
+    "de": "Zwei Plätze für die Bank"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Plane eine Bank am Weg und begründe, wann ein fester Abstand zum Baum zwei, einen oder keinen Platz zulässt."
+  },
+  "description": {
+    "de": "Die Bank durch ihren Mittelpunkt und den Stamm durch einen Punkt darstellen. Den Kreis als Menge aller Punkte in festem Abstand nutzen, seine Schnittpunkte mit der Weggeraden konstruieren und die Zahl der Lösungen mit dem Lot vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
