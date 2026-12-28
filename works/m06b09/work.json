@@ -1,0 +1,32 @@
+{
+  "name": "m06b09",
+  "title": {
+    "de": "Ein Stück vom Seil"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Ein 18 cm langes Stück ist noch da. Rekonstruiere das ganze Seil und den abgeschnittenen Rest."
+  },
+  "description": {
+    "de": "Im Kurztest bestimmst du aus einer Länge und einem Bruch zwei unbekannte Längen. Die Einteilung wird erst nach der Lösung sichtbar. Mit einer neuen Länge und einem anderen Anteil kannst du es noch einmal selbst versuchen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

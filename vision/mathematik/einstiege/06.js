@@ -22,4 +22,5 @@ export default {
   m06b06:"Ein grünes Band trägt zwei verschiedene Bruchangaben. Ob beide passen, kannst du am Ende der Farbe prüfen. Dann wechselst du vom Band zu einzelnen Bohnen und rekonstruierst einen fehlenden Vorrat.",
   m06b07:"Beim Nähen soll an jedem Band genug Stoff übrig bleiben. Welcher Anteil reicht über die Mitte hinaus? Bevor du die Bänder aneinanderlegst, entscheidest du, worauf es beim Vergleichen ankommt.",
   m06b08:"Zwischen den ganzen Zahlen drei und vier liegt keine weitere ganze Zahl. Gilt das auch zwischen drei Fünfteln und vier Fünfteln, wenn du alle Brüche verwenden darfst? Finde einen Platz, den man beim Zählen leicht übersieht.",
+  m06b09:"Vom Seil für ein Windspiel ist nur ein Stück übrig. Auf dem Zettel steht, welcher Bruchteil es ist. Reicht das, um im Laden genau die ursprüngliche Länge nachzukaufen?",
 };
