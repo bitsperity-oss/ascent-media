@@ -1,0 +1,32 @@
+{
+  "name": "m06e09",
+  "title": {
+    "de": "Wie genau sind zwei Meter?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Estimation and Error"
+  ],
+  "tags": [
+    "msc2020-97n20"
+  ],
+  "minutes": 1.9666666666666666,
+  "summary": {
+    "de": "Finde alle Längen, die auf zwei Meter gerundet werden. Prüfe, was beim Addieren zu früh gerundeter Brettlängen verloren geht."
+  },
+  "description": {
+    "de": "Der Zeiger hält knapp vor einer Grenze und direkt darauf an. Die Markierungen zeigen, welcher Rand dazugehört. Zwei Bretter zu je 1,56 Metern liefern anschließend eine überraschende Abweichung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
