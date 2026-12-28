@@ -69,7 +69,7 @@ function limits({ctx,p,m}){
 }
 sequence([
   {paint:crossing,paper:"linen",lines:[
-    [0,"Zwei Wege kreuzen sich. Zeige mit je einem Pfeil entlang der Wege. Je nachdem, wie du die Pfeile auswählst, erhältst du hier hundertzwanzig oder sechzig Grad."],
+    [0,"Zwei Wege kreuzen sich. Richte auf jedem Weg einen Pfeil aus. Je nach Pfeilrichtung erhältst du hier 120° oder 60°."],
     [8,"Drehe nur den zweiten Pfeil um. Die Geraden bleiben dieselben. Als Winkel der Geraden verwenden wir den kleineren Winkel, hier sechzig Grad."],
     [16,"Für den Winkel zweier gerichteter Vektoren wäre diese Umkehr eine echte Änderung. Bei Geraden wollen wir beide Orientierungen gleich behandeln."]
   ]},
@@ -84,19 +84,19 @@ sequence([
   {paint:panels,paper:"night",lines:[
     [58,"Zweiter Fall. Zwei Ebenen treffen sich wie die Seiten eines aufgeschlagenen Buchs. Die gemeinsame Kante ist die Schnittgerade."],
     [66,"Blicke entlang dieser Kante. Im Querschnitt siehst du zwei Geraden. Ihr kleinerer Winkel ist der Schnittwinkel der Ebenen."],
-    [74,"Zu jeder Spur zeichnen wir eine Senkrechte. Sie liegt im Querschnitt und steht damit auch auf der Buchkante senkrecht. So erhalten wir zwei Normalen."],
+    [74,"Errichte im Querschnitt auf jeder Spur eine Senkrechte. Sie steht auch senkrecht zur Buchkante. So entstehen zwei Normalen."],
     [82,"Beide Spurrichtungen drehen sich um neunzig Grad im selben Sinn. Das erhält den Winkel. Daher reichen die Normalen zum Messen."]
   ]},
   {paint:rows([[0,["cos α =",frac("|n · m|","|n| |m|")],"Ebenen"],
     [8,"n · m = 0   ⇒   α = 90°"],[15,"m = k n,   k ≠ 0   ⇒   α = 0°"]]),paper:"linen",lines:[
-    [91,"Setze die beiden Normalen in die Formel für den kleineren Winkel ein. Der Betrag macht das Ergebnis wieder unabhängig von der Wahl der Pfeilrichtungen."],
+    [91,"Setze die Normalen in die Formel für den kleineren Winkel ein. Durch den Betrag spielt die Pfeilrichtung keine Rolle."],
     [99,"Stehen die Normalen senkrecht aufeinander, schneiden sich auch die Ebenen rechtwinklig."],
     [107,"Bei parallelen Normalen ist der Richtungswinkel null. Ob die Ebenen zusammenfallen oder voneinander getrennt sind, entscheidet eine zusätzliche Punktprobe."]
   ]},
   {paint:incline,paper:"dusk",lines:[
     [116,"Dritter Fall. Eine Gerade trifft eine Ebene. Wir schauen seitlich auf den Schnitt durch die Gerade und die Normale."],
     [124,"Fälle von der Pfeilspitze das Lot auf die Ebene. Der Pfeil zum Lotfuß ist die Projektion der Richtung auf die Ebene."],
-    [132,"Der Winkel zwischen der Geraden und ihrer Projektion ist der gesuchte Schnittwinkel α. Das Skalarprodukt mit der Normalen liefert aber den Winkel β."],
+    [132,"Wir suchen den Winkel α zwischen Gerade und Projektion. Das Skalarprodukt mit der Normalen führt aber zum Winkel β."],
     [140,"Beide Winkel teilen sich einen rechten Winkel. Ziehe β von neunzig Grad ab, um α zu erhalten."]
   ]},
   {paint:rows([[0,["cos β =",frac("|u · n|","|u| |n|")]], [7,"α = 90° − β"],
@@ -112,7 +112,7 @@ sequence([
   ]},
   {paint:limits,paper:"night",lines:[
     [199,"Prüfe die Grenzfälle. Bei einer zur Ebene parallelen Richtung ist das Skalarprodukt mit n null. Der Winkel zur Ebene beträgt null Grad."],
-    [207,"Steht der Pfeil dagegen entlang der Normalen, beträgt der Winkel zur Ebene neunzig Grad. Die Projektion schrumpft zum Nullvektor. Die Sinusformel gilt weiter."],
+    [207,"Zeigt der Pfeil entlang der Normalen, beträgt der Winkel zur Ebene 90°. Die Projektion ist null. Die Sinusformel gilt."],
     [215,"Frage vor jeder Rechnung, welche zwei Objekte den gesuchten Winkel bilden. Erst dann entscheidest du, ob du den Winkel zur Normalen noch ergänzen musst."]
   ]}
 ],{cover:79});
