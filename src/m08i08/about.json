@@ -1,0 +1,32 @@
+{
+  "name": "m08i08",
+  "title": {
+    "de": "Bleiben oder wechseln?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Multistage Experiments"
+  ],
+  "tags": [
+    "msc2020-97k50"
+  ],
+  "minutes": 2.033333333333333,
+  "summary": {
+    "de": "Drei Becher, ein goldener Kiesel. Dein Bauchgefühl rät dir falsch."
+  },
+  "description": {
+    "de": "Der Film zeigt ein Spiel, bei dem das Bauchgefühl die meisten täuscht. Er geht jeden Fall einzeln durch, spielt dreihundert Runden und macht aus drei Bechern hundert. Danach weißt du, warum sich das Wechseln lohnt und was das Wissen des Spielleiters damit zu tun hat."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

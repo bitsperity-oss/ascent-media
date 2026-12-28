@@ -1,0 +1,32 @@
+{
+  "name": "m08e08",
+  "title": {
+    "de": "Wie oft passt nichts hinein?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Reciprocal Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.1166666666666667,
+  "summary": {
+    "de": "Zwölf geteilt durch null: Warum meldet der Taschenrechner einen Fehler?"
+  },
+  "description": {
+    "de": "Der Film schöpft ein Fass mit immer kleineren Kellen leer und zählt mit. Dann macht er die Probe und schaut sich die Kurve auf beiden Seiten der Null an. Danach kannst du erklären, warum man nicht durch null teilen darf, statt es nur zu glauben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

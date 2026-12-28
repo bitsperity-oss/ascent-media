@@ -41,6 +41,14 @@
           "brief": "Setze 2, 4, 6 fort und liefere zwei Bauanleitungen. Akzeptiert sind etwa Start 2 mit Schritt +2 und 2n für die n-te Reihe ab n=1."
         },
         {
+          "id": "m08a09",
+          "title": "Zweiundvierzigmal falten",
+          "format": "F",
+          "seconds": 160,
+          "field": "sequence",
+          "brief": "Verdoppeln gegen Dazulegen. Aus 0,1 mm werden nach 41 Faltungen rund 220 000 km, nach 42 rund 440 000 km. Der Mond ist im Mittel 384 400 km entfernt. Die Regel neu = 2·alt steht neben 0,1 mm·2⁴²."
+        },
+        {
           "id": "m08a04",
           "title": "Münzen im Licht",
           "format": "E",
@@ -182,6 +190,14 @@
           "seconds": 120,
           "field": "function",
           "brief": "Zeichne die Spur einer Laterne über den Hügel. Auf zweitem Papier wächst gleichzeitig eine Linie aus zurückgelegtem Weg und Höhe."
+        },
+        {
+          "id": "m08c09",
+          "title": "Wann kommt das Boot frei?",
+          "format": "F",
+          "seconds": 112,
+          "field": "function",
+          "brief": "Modellpegel h(t)=2−1,5·cos(π(t−2)/6). Um 8 Uhr 3,5 m. Bei 2 m vier Uhrzeiten 5, 11, 17 und 23. Über 2 m von 5 bis 11 und 17 bis 23. Eine zurücklaufende Linie hätte um 12 Uhr drei Höhen."
         },
         {
           "id": "m08c02",
@@ -349,6 +365,14 @@
           "brief": "Über der Tabelle für 24/x biegt sich die Hyperbel. Die mathematische Fortsetzung hat zwei Äste. Der Versuch mit Hähnen liefert nur positive ganze x."
         },
         {
+          "id": "m08e08",
+          "title": "Wie oft passt nichts hinein?",
+          "format": "F",
+          "seconds": 127,
+          "field": "hyper",
+          "brief": "12 l mit Kellen zu 3, 1, 0,1 und 0,01 l ergeben 4, 12, 120 und 1200 Züge. Die Probe 0·?=12 hat keine Lösung. Die Äste von 12/x laufen rechts der Null nach oben und links nach unten. Bei 0 bleibt eine Lücke."
+        },
+        {
           "id": "m08e03",
           "title": "Eine Lücke wandert",
           "format": "K",
@@ -512,6 +536,14 @@
           "seconds": 135,
           "field": "circle",
           "brief": "Lass ein Boot um zwei feste Lichter kreisen. Die Verbindungen zu den Ufern ziehen einen Fächer aus Gold und Schilfgrün über das Wasser."
+        },
+        {
+          "id": "m08g08",
+          "title": "Ein Kreis aus lauter Ecken",
+          "format": "F",
+          "seconds": 120,
+          "field": "circle",
+          "brief": "Die rechte Ecke eines Blatts an zwei festen Nägeln beschreibt den Kreis über ihrem Abstand als Durchmesser. Rückwärts liefert eine Ecke auf dem Tellerrand einen Durchmesser, zwei davon die Mitte. Die Strecke zur Mitte teilt das Dreieck in zwei gleichschenklige."
         },
         {
           "id": "m08g02",
@@ -696,6 +728,14 @@
           "brief": "Bei zwei unabhängigen Griffen mit Ersatz aus drei hellen und einem dunklen Stein führen zwei Pfade zur Farbgleichheit. 9/16 und 1/16 füllen zusammen 10/16."
         },
         {
+          "id": "m08i08",
+          "title": "Bleiben oder wechseln?",
+          "format": "F",
+          "seconds": 122,
+          "field": "tree",
+          "brief": "Ziegenproblem mit Bechern. Der Spielleiter kennt den Ort und deckt immer einen leeren auf. Bleiben gewinnt in 1 von 3 gleich wahrscheinlichen Fällen, Wechseln in 2 von 3. Dreihundert simulierte Runden und hundert Becher. Bei blindem Aufdecken entfällt der Vorteil."
+        },
+        {
           "id": "m08i05",
           "title": "Einmal jede Farbe",
           "format": "U",
@@ -869,6 +909,14 @@
           "brief": "Ein Modell wird in jeder Richtung doppelt so groß. Wie ändern sich Fläche und Volumen?",
           "solution": "Vierfache Fläche, achtfaches Volumen. Pro unabhängiger Richtung ein Faktor 2.",
           "hint": "Baue den großen Würfel aus kleinen."
+        },
+        {
+          "id": "m08k09",
+          "title": "Der Riese im Nebel",
+          "format": "F",
+          "seconds": 96,
+          "field": "similar",
+          "brief": "Ähnlichkeit mit Faktor 10: Längen mal 10, Schnittflächen mal 100, Volumen und Gewicht mal 1000. Aus 60 kg werden 60 t. Jede Knochenfläche trägt das Zehnfache. Vergleich Reh, Elefant und Wal."
         },
         {
           "id": "m08k08",

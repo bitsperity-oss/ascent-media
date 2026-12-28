@@ -1,0 +1,33 @@
+{
+  "name": "m08g08",
+  "title": {
+    "de": "Ein Kreis aus lauter Ecken"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Circle Theorems"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.0,
+  "summary": {
+    "de": "Mit zwei Nägeln und der Ecke eines Blatts zeichnest du einen Kreis."
+  },
+  "description": {
+    "de": "Der Film dreht ein Blatt Papier zwischen zwei Nägeln und markiert jedes Mal die Ecke. Danach findet dieselbe Ecke die Mitte eines Tellers, ganz ohne Zirkel. Du kannst beides sofort nachmachen und bekommst am Ende einen Hinweis, warum es immer klappt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

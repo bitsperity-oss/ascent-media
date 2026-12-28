@@ -1,0 +1,32 @@
+{
+  "name": "m08k09",
+  "title": {
+    "de": "Der Riese im Nebel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Similarity"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 1.6,
+  "summary": {
+    "de": "Ein Mensch, nur zehnmal so groß: Warum könnte er kaum stehen?"
+  },
+  "description": {
+    "de": "Auf einem Berg erscheint im Nebel ein Riese. Der Film rechnet nach, was mit Gewicht und Knochen geschieht, wenn alles zehnmal so groß wird. Danach verstehst du, warum Elefanten so dicke Beine haben und die größten Tiere im Wasser leben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
