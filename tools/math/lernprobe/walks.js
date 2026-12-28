@@ -168,6 +168,27 @@ export const walks={
     last:"Dein Punkt liegt auf einer schrägen Faltkante. Ein zweiter Punkt liegt nur ein Kästchen daneben. Welcher Punkt bleibt beim Falten an seinem Platz? Warum?",
     explain:"Jeder Punkt auf der Falte ist sein eigenes Spiegelbild. Ein Punkt daneben wechselt die Seite und behält seinen senkrechten Abstand zur Falte.",
     next:"Zeichne auf der Karte zuerst das Bild der Kerbe. Wie weit sind Punkt und Bildpunkt voneinander entfernt?"
+  },
+  "6I":{
+    name:"Blumen aus Papier",field:"length",
+    kit:"Kariertes Papier, Lineal, Stift und Schere. Ein Zentimeter auf dem Papier steht für einen Meter im Garten. Du kannst die Schnitte auch einzeichnen.",
+    steps:[
+      {id:"m06i04",name:"Mach das Beet gerade",
+        task:"Zeichne zwei waagerechte Strecken von 6 cm Länge mit 3 cm Abstand. Verschiebe die obere um 2 cm nach rechts. Verbinde die Enden zu einem schrägen Beet.",
+        cue:"Schaffst du es mit einem geraden Schnitt, daraus ein Rechteck zu legen? Kein Stück darf fehlen.",
+        check:"Schneide von der oberen linken Ecke senkrecht zur Grundseite. Das abgetrennte Dreieck passt rechts genau an die Schräge. Das Rechteck misst 6 cm mal 3 cm. Das Beet im Garten hat also 18 m²."},
+      {id:"m06i05",name:"Die zweite Hälfte fehlt",
+        task:"Zeichne ein Dreieck mit einer 4 cm langen Grundseite. Die Spitze liegt 3 cm höher und 1 cm rechts vom linken Ende. Schneide es zweimal aus.",
+        cue:"Drehe eine Kopie um eine halbe Runde. Wie kannst du die Dreiecke zu einem Parallelogramm zusammensetzen?",
+        check:"Lege die Kopie auf das erste Dreieck und drehe sie um die Mitte der rechten schrägen Seite. Diese wird zur gemeinsamen Kante. So entsteht ein Parallelogramm mit 4 cm Grundseite und 3 cm Höhe. Von den 12 cm² gehört genau die Hälfte zu jedem Dreieck."},
+      {id:"m06i06",name:"Und wenn die Spitze fehlt?",
+        task:"Zeichne ein Trapez. Die untere Kante ist 6 cm lang. Die obere liegt 3 cm darüber, ist 4 cm lang und sitzt genau in der Mitte. Schneide wieder zwei gleiche Teile aus.",
+        cue:"Welche Kante der Kopie verlängert die untere Seite, wenn du wieder eine halbe Runde drehst?",
+        check:"Die 4 cm der oberen Kante bilden die Verlängerung der 6 cm unten. Das Doppel hat 10 cm Grundseite und 3 cm Höhe. Ein Trapez bedeckt also 15 cm²."}
+    ],
+    last:"Schiebe beim Trapez die ganze obere Kante auf deiner Zeichnung etwas nach rechts. Die Höhe und beide parallelen Seitenlängen bleiben gleich. Woher weißt du, ob du jetzt mehr Saat brauchst?",
+    explain:"Für dieselbe Saatmenge pro Quadratmeter zählt die Fläche. Nach dem Verdoppeln bleibt es bei 10 cm Grundseite und 3 cm Höhe. Du brauchst also gleich viel Saat.",
+    next:"Zwei Beete stehen zwischen denselben parallelen Linien. Kannst du die Fläche des einen aus der Fläche des anderen finden, ganz ohne Seitenlängen?"
   }
 };
 export function prepareTrials(topics,plan){
