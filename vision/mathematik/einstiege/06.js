@@ -100,4 +100,5 @@ export default {
   m06i09:"Im Beet bleibt ein Platz für die Bank frei. Später kommt eine Rundung dazu. Du prüfst, wo der Zaun wirklich entlangläuft und wie viel Fläche für Blumen bleibt.",
   m06i10:"Ein Beet bekommt an einem Ende einen Halbkreis. Die Linie, die beide Teile verbindet, ist auf dem Plan gut sichtbar. Geh in Gedanken am Zaun entlang und prüfe, ob du auf ihr läufst.",
   m06i11:"Zwei Gruppen teilen sich den Schulgarten. Beide sollen gleich viel Platz bekommen. Ob das auch gleich viel Saat und gleich teure Zäune bedeutet, entscheidest du mit den Plänen und einem Messprotokoll.",
+  m06j01:"Im Abendlicht verschwindet manches Dach hinter einem anderen. Drehe das Dorf und löse ein Bauteil heraus. Kannst du seine Form noch erkennen, wenn nur der Umriss bleibt?",
 };
