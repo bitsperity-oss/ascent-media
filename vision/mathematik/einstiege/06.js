@@ -13,4 +13,5 @@ export default {
   m06a12:"Zwölf Bohnen passen in mehrere volle Rechtecke. Bei dreizehn scheint nur eine einzige lange Reihe zu gehen. Wie kannst du sicher sein, dass du keine Form übersehen hast?",
   m06a13:"Passt die zusammengerollte Karte noch in den Rucksack? Reichen Zeit und Geld für die Fähre? Für jede Entscheidung brauchst du eine Zahl, eine passende Einheit und eine Vorstellung davon, wie groß sie ist.",
   m06a14:"Du sollst das richtige Material zum Verpacken bestellen. Auf jeder Tüte steht, wie viele Bohnen hineinpassen. Wähle nur Größen, mit denen am Ende keine einzige Bohne übrig bleibt.",
+  m06a15:"Aus den 126 Bohnen sind 21 Pflanzpakete für den Schulgarten geworden. Die kleine Seilfähre bringt nur Gepäck ans andere Ufer. Bis 15:35 Uhr soll alles drüben sein. Geht das noch?",
 };

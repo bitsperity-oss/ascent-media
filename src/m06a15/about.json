@@ -1,0 +1,32 @@
+{
+  "name": "m06a15",
+  "title": {
+    "de": "Die letzte Fähre zum Garten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Units and Conversions"
+  ],
+  "tags": [
+    "msc2020-97f70"
+  ],
+  "minutes": 4,
+  "summary": {
+    "de": "Passt die ganze Lieferung auf die Seilfähre und reicht die Zeit?"
+  },
+  "description": {
+    "de": "21 Pflanzpakete warten am Steg. Der Überschlag führt dicht an die Frachtgrenze. Du planst die Ladung, rechnest die letzte Ankunft aus und begründest deine Entscheidung. Danach fährt die kleine Fähre den Weg tatsächlich ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
