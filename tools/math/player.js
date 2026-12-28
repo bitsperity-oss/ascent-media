@@ -1,4 +1,5 @@
 import { decodeParcel,openWork } from "./window.js";
+import { approach } from "./approach.js";
 
 const get=id=>document.getElementById(id);
 const topics=await fetch("/catalogue").then(response=>response.json());
@@ -12,7 +13,7 @@ function button(text,handler,active) {
   element.onclick=handler;
   return element;
 }
-let handle,sequence=0,map,finder;
+let handle,sequence=0,map,finder,primer,returnTo;
 function page(active){
   get("show").hidden=true;
   get("library").hidden=false;
@@ -25,6 +26,7 @@ function page(active){
 }
 function leaveGuide(){
   map?.destroy();map=undefined;
+  primer?.destroy();primer=undefined;
   get("guide").replaceChildren();
 }
 async function overview(grade,ticket){
@@ -150,6 +152,12 @@ function shelf(topic,returning=false) {
   all.className="annual";
   const links=label("nav","");
   links.append(play);
+  if(topic.prepare){
+    const n=topic.prepare.length;
+    const warm=button("Vorwissen prüfen · "+n+(n===1?" Frage":" Fragen"),()=>route("vorwissen/"+topic.id));
+    warm.className="warm";
+    links.append(warm);
+  }
   if(year.length>1&&topic.grade!=="Brücken") links.append(all);
   const cards=document.createElement("article");
   for(const [i,w] of topic.works.entries()){
@@ -182,26 +190,42 @@ function shelf(topic,returning=false) {
 
 async function render() {
   const ticket=++sequence;
+  const origin=returnTo;returnTo=undefined;
   handle?.close();handle=undefined;
   get("error").textContent="";
   if(!topics.length) { get("error").textContent="Noch keine fertigen Werke vorhanden.";return; }
   const hash=location.hash.slice(1);
   const valley=/^tal\/(7|8|9|10|11|12|13)$/.exec(hash);
-  if(valley)return overview(Number(valley[1]),ticket);
+  if(valley){
+    if(primer)leaveGuide();
+    return overview(Number(valley[1]),ticket);
+  }
   leaveGuide();
   if(hash==="suche")return overview(null,ticket);
+  const gate=approach(hash,topics);
+  const kit=gate?await import("./primer.js"):null;
+  if(gate){
+    if(ticket!==sequence)return;
+    if(!gate.work){
+      page("primer");
+      get("browse").href="#"+gate.topic.id;
+      get("valley").href="#tal/"+(gate.topic.year?gate.topic.grade:7);
+      primer=kit.showPrimer(get("guide"),topics,gate,origin===gate.home);
+      return;
+    }
+  }
   const found=hash.startsWith("fund/");
   const annual=hash.startsWith("jahr/");
   const [,yearEnd,detour]=hash.split("/");
   const closing=hash.startsWith("beweis/")&&topics.find(t=>t.id===yearEnd&&t.year?.end);
   if(closing&&!closing.year.end.paths.includes(detour))return shelf(closing,true);
-  const id=closing?detour:annual||found?hash.slice(5):hash;
+  const id=gate?gate.work:closing?detour:annual||found?hash.slice(5):hash;
   const topic=topics.find(t=>t.works.some(w=>w.id===id));
   if(!topic) return shelf(topics.find(t=>t.id===id)??topics[0]);
   const list=annual?topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works)
-    :closing||found?topic.works.filter(w=>w.id===id):topic.works;
+    :closing||found||gate?topic.works.filter(w=>w.id===id):topic.works;
   const pos=list.findIndex(w=>w.id===id), work=list[pos], next=list[pos+1];
-  const exit=()=>route(found?"suche":closing?"beweis/"+closing.id:topic.id);
+  const exit=()=>route(gate?gate.home:found?"suche":closing?"beweis/"+closing.id:topic.id);
   function advance(){
     if(next)return route((annual?"jahr/":"")+next.id);
     if(annual&&topic.year?.end&&list.length===topic.year.count)return route("beweis/"+topic.id);
@@ -211,10 +235,10 @@ async function render() {
   get("show").hidden=false;
   get("bar").hidden=single;
   get("current").textContent=topic.id+" · "+work.title+" · "+(pos+1)+"/"+list.length;
-  get("leave").textContent=found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
+  get("leave").textContent=gate?"← Zur Frage":found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
   get("leave").onclick=exit;
-  get("skip").onclick=found?()=>route(topic.id):advance;
-  get("skip").textContent=found?"Zum Thema →":next?"Weiter →":"Ende";
+  get("skip").onclick=gate?()=>route(gate.topic.id):found?()=>route(topic.id):advance;
+  get("skip").textContent=gate||found?"Zum Thema →":next?"Weiter →":"Ende";
   const response=await fetch("/play/"+id);
   if(!response.ok) throw new Error("Werk nicht verfügbar");
   const parcel=decodeParcel(new Uint8Array(await response.arrayBuffer()));
@@ -229,6 +253,10 @@ async function render() {
     onclose(){ if(!single&&ticket===sequence) exit(); },
     onerror(message){ get("error").textContent=message;console.error(message); },
   });
+  if(gate){
+    kit.consult(gate);
+    returnTo=gate.home;
+  }
 }
 function start(){render().catch(e=>{get("error").textContent=e.message;console.error(e);});}
 window.addEventListener("hashchange",start);

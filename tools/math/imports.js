@@ -3,9 +3,10 @@
 export const entry=id=>"src/"+id+"/main.js";
 export const folder="shared/math/";
 
-export function indexImports({files,works}) {
+export function indexImports({files,works},source=work=>entry(work.id)) {
   const users=new Map(Object.keys(files).map(path=>[path,[]]));
-  const titles=new Map(works.map(w=>[entry(w.id),w]));
+  const keys=new Map(works.map(w=>[w.id,source(w)]));
+  const titles=new Map(works.map(w=>[keys.get(w.id),w]));
   for(const [path,file] of Object.entries(files)) {
     for(const dependency of file.imports) users.get(dependency).push(path);
   }
@@ -31,7 +32,7 @@ export function indexImports({files,works}) {
   }
 
   function parts(id) {
-    const paths=new Set([entry(id)]);
+    const paths=new Set([keys.get(id)??entry(id)]);
     for(const path of paths)for(const child of files[path].imports)paths.add(child);
     return [...paths].filter(path=>!titles.has(path));
   }

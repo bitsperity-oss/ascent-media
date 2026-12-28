@@ -17,8 +17,8 @@ const eyebrow=text=>el("p",{class:"eyebrow"},text);
 const row=(...content)=>el("div",{class:"row"},...content);
 const option=(value,text)=>el("option",{value},text);
 const clear=()=>{query.value=group.value=year.value="";direct.checked=false;};
-const amount=n=>n===1?"1 Werk":n+" Werke";
-get("info").textContent=graph.modules.length+" Dateien aus "+graph.works.length+" Werken, der Jahreskarte und der Galerie. Wähle eine Datei, um ihre Verwendung zu sehen.";
+const amount=n=>n===1?"1 Verwendung":n+" Verwendungen";
+get("info").textContent=graph.modules.length+" Dateien aus "+graph.works.length+" Werken, "+graph.primers.length+" Einstiegen, der Jahreskarte und der Galerie. Wähle eine Datei, um ihre Verwendung zu sehen.";
 for(const [id,title] of Object.entries(groups))group.append(option(id,title));
 for(const id of new Set(graph.works.map(grade)))year.append(option(id,id==="V"?"Brücken":"Klasse "+id));
 
@@ -33,16 +33,22 @@ function pathList(paths,separator=" · "){
 }
 
 function example({work,route}) {
-  const img=el("img",{src:"../../works/"+work.id+"/preview.jpg",width:1280,height:800,loading:"lazy",alt:"Vorschau zu "+work.title});
-  const cover=link("","../../works/"+work.id+"/preview.jpg");
-  cover.append(img);
-  const related=button("Bausteine des Werks",()=>{
+  const q=work.primer;
+  const related=button(q?"Bausteine des Einstiegs":"Bausteine des Werks",()=>{
     clear();
     query.value=work.id;
     search();
     query.focus();
     query.select();
   },null,"plain");
+  if(q)return el("section",{class:"entry-card","data-primer":work.id},
+    eyebrow("Vorwissen · "+q.from+" → "+work.topic),el("h3",{},work.title),
+    route.length===2?el("p",{},"Direkt verwendet"):pathList(route.slice(1)," → "),
+    el("div",{class:"cross"},source(q.file,q.key+" · Zeile "+q.line),
+      scenes.has(work.id)?link("Zum Szenenbuch ↗","scenes.html#"+work.id):"",related));
+  const img=el("img",{src:"../../works/"+work.id+"/preview.jpg",width:1280,height:800,loading:"lazy",alt:"Vorschau zu "+work.title});
+  const cover=link("","../../works/"+work.id+"/preview.jpg");
+  cover.append(img);
   return el("article",{"data-work":work.id},cover,eyebrow(work.topic+" · "+work.format),
     el("h3",{},work.title),route.length===2?el("p",{},"Direkt verwendet"):pathList(route.slice(1)," → "),
     el("div",{class:"cross"},source(route[0],work.id),
@@ -74,8 +80,11 @@ function show({item,usage}){
     if(paths.length)relations.append(el("details",{},el("summary",{},label+" ("+paths.length+")"),pathList(paths)));
   }
   const total=item.usage.length;
-  const summary=usage.length===total?amount(total):usage.length+" von "+total+" Werken";
-  const head=row(el("h3",{id:"total"},summary),el("small",{},usage.filter(u=>u.route.length===2).length+" direkt"));
+  const summary=usage.length===total?amount(total):usage.length+" von "+total+" Verwendungen";
+  const n=usage.filter(v=>v.work.primer).length;
+  const labels=[n===usage.length?"":(usage.length-n)+(usage.length-n===1?" Werk":" Werke"),
+    n?n+(n===1?" Einstieg":" Einstiege"):"",usage.filter(u=>u.route.length===2).length+" direkt"].filter(Boolean);
+  const head=row(el("h3",{id:"total"},summary),el("small",{},labels.join(" · ")));
   const grid=el("div",{id:"results"});
   // Show different applications first, then the remaining chronological list.
   const scenes=new Set(),first=[],more=[];
@@ -85,7 +94,7 @@ function show({item,usage}){
     scenes.add(key);
   }
   const queue=first.concat(more);
-  const samples=queue.slice(0,2).map(({work})=>{
+  const samples=queue.filter(u=>!u.work.primer).slice(0,2).map(({work})=>{
     const url="../../works/"+work.id+"/preview.jpg", open=link("",url);
     open.append(el("img",{src:url,alt:"Titelbild öffnen · "+work.title}));
     return open;
@@ -97,7 +106,10 @@ function show({item,usage}){
     extra.hidden=!queue.length;
   }
   append();
-  const helper=el("p",{class:"helper"},"Die Werkvorschau zeigt das Titelbild. Der Pfad nennt die beteiligten Dateien vor dem Entfernen ungenutzten Codes. Zum Abspielen im lokalen Player die Werk-ID mit # an die Adresse anhängen.");
+  const helper=el("p",{class:"helper"},[
+    n?"Für einen Einstieg im lokalen Player #vorwissen/ und das angegebene Themenpaar an die Adresse anhängen.":"",usage.length>n?
+    "Die Werkvorschau zeigt das Titelbild. Der Pfad nennt die beteiligten Dateien vor dem Entfernen ungenutzten Codes. Zum Abspielen im lokalen Player die Werk-ID mit # an die Adresse anhängen.":""
+  ].filter(Boolean).join(" "));
   if(name==="scenes/tasting.js")grid.append(el("a",{href:"gallery.html"},"In der Galerie ansehen →"));
   if(map&&!total)detail.replaceChildren(box,relations,el("p",{class:"helper"},
     "Im lokalen Player mit npm run mathematics öffnen. Hänge #tal/7 an die Adresse an. Die Jahreskarte verbindet die Playlists und ist kein eigenes Werk."));

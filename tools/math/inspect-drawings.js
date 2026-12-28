@@ -91,7 +91,8 @@ export async function inspectDrawings(browser,ids,settings){
   page.on("pageerror",err=>errors.push(err.message));
   try{
     const handles=await install(page,settings);
-    await page.addScriptTag({content:await exerciseSource(ids,{drawings:true})});
+    const content=settings.primer?await (await import("./primer/source.js")).primerSource():await exerciseSource(ids,{drawings:true});
+    await page.addScriptTag({content});
     const rows=[];
     for(const id of ids){
       const list=await page.evaluate(listing,id);
@@ -113,19 +114,20 @@ export async function inspectDrawings(browser,ids,settings){
   }finally{await page.close();}
 }
 
-function options(){
+async function options(){
   const {values,positionals}=parseArgs({allowPositionals:true,options:{
     width:{type:"string",default:"356"},ratio:{type:"string",default:"2"},
     frames:{type:"string",default:"8"},at:{type:"string"},step:{type:"string"},
-    png:{type:"boolean"},calm:{type:"boolean"},layers:{type:"boolean"},help:{type:"boolean",short:"h"}
+    primer:{type:"boolean"},png:{type:"boolean"},calm:{type:"boolean"},layers:{type:"boolean"},help:{type:"boolean",short:"h"}
   }});
   if(values.help||!positionals.length){
     console.log("npm run math:drawings -- [--layers] [--frames 8] [--width 356] [--calm] 7F 8 m13k06");
     console.log("npm run math:drawings -- --step 1 --at 0.3,1.6 --png m07k05");
+    console.log("npm run math:drawings -- --primer --layers 7F/7C");
     process.exit();
   }
-  const ids=exercises(positionals);
-  const {png,calm,layers}=values;
+  const {png,calm,layers,primer}=values;
+  const ids=primer?(await import("./primer/source.js")).drawingIds(positionals):exercises(positionals);
   const width=+values.width,ratio=+values.ratio,frames=+values.frames,step=values.step===undefined?0:+values.step;
   const at=values.at===undefined?[]:values.at.split(",").map(v=>v.trim()?Number(v):NaN);
   if(!(width>=100&&width<=1500&&ratio>0&&ratio<=2.5))throw Error("Bildbreite und Pixeldichte prüfen");
@@ -133,11 +135,11 @@ function options(){
     throw Error("Anzahl der Zeitabschnitte oder einzelne Sekunden prüfen");
   if(!Number.isSafeInteger(step)||step<0||values.step!==undefined&&!step)throw Error("Schritte zählen ab eins");
   if(png&&ids.length!==1)throw Error("Für den Bildexport eine einzelne Werk-ID wählen");
-  return {ids,settings:{width,ratio,frames,at,step,png,calm,layers}};
+  return {ids,settings:{width,ratio,frames,at,step,png,calm,layers,primer}};
 }
 
 async function main(){
-  const {ids,settings}=options();
+  const {ids,settings}=await options();
   const output=".look/math/drawings";
   await mkdir(output,{recursive:true});
   const suffix=[settings.width,settings.ratio,settings.calm?"calm":"run",settings.step||"all",
@@ -176,7 +178,7 @@ async function main(){
     }
   }finally{await browser.close();}
   if(!scenes)throw Error("Keine statische Zeichnung oder kurze Erklärung in dieser Auswahl");
-  console.log([seen.size+" Werke",scenes+" Zeichnungen",clips+" Erklärungen",frames+" Bilder",checked+" Kontrastproben",
+  console.log([seen.size+(settings.primer?" Einstiege":" Werke"),scenes+" Zeichnungen",clips+" Erklärungen",frames+" Bilder",checked+" Kontrastproben",
     traced+" Überdeckungsproben",flags+" Bilder zum Gegenlesen"].join(" · "));
   if(problems.length)throw Error([...new Set(problems)].join("\n"));
 }

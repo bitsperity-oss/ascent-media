@@ -66,8 +66,19 @@ export async function tourComponents(page,path,label){
   await tourSorting(page,label);
   await get("#query").fill("core/numbers.js");
   await get("#detail button").filter({hasText:"Weitere Beispiele"}).click();
-  assert.equal(await get("article").count(),24);
+  assert.equal(await get("#results > article,#results > .entry-card").count(),24);
+  await get("#query").fill("scenes/open-rain.js");
+  await title("scenes/open-rain.js");
+  assert.equal(await get("#results > .entry-card").count(),1);
+  assert.equal(await get('#results a[href="../../tools/math/primer/07.js"]').count(),1);
+  await get('[data-primer="vor-7L-7J"] button').click();
+  assert.equal(await get("#query").inputValue(),"vor-7L-7J");
+  assert.ok(await get("#list button").filter({hasText:"material/greenhouse.js"}).count());
+  await get("#direct").check();
+  assert.equal(await get("#list button").filter({hasText:"material/greenhouse.js"}).count(),0);
+  assert.equal(await get("#list button").filter({hasText:"scenes/open-rain.js"}).count(),1);
   await fits();
+  await page.screenshot({path:".look/math/"+label+"-einstieg.png"});
   assert.deepEqual(failed,[]);
 }
 

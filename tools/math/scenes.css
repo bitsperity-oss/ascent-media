@@ -24,6 +24,10 @@ input[type=search],select,#clear{background:var(--milk);border:1px solid var(--l
 #results button:focus-visible,.cutlist button:focus-visible{outline-offset:-3px}
 #results button:hover{background:#dce7d4}
 #results button[aria-current=true],.rail button[aria-pressed=true]{color:var(--milk);background:var(--pine)}
+#results .pair{display:flex;flex:none;align-items:center;justify-content:center;flex-direction:column;
+  width:59px;height:53px;border-radius:6px;color:#693f24;background:linear-gradient(130deg,#ffedc5,#e7c892);
+  font:500 17px/1.26 Fraunces,serif}
+#results .pair b{font:600 14px/1.4 Plex,system-ui,sans-serif}
 #results img{flex:none;width:59px;height:53px;object-fit:cover;border-radius:6px;background:#dedacb}
 #results small,.small{display:block;color:var(--rust);font-size:13px;font-weight:600;letter-spacing:.06em}
 #results small{margin-bottom:4px}

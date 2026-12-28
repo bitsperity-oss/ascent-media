@@ -1,0 +1,115 @@
+/* Same paper, labels, picture controls and units as in the actual work. */
+.warm{background:#f2dfc1;color:#64351c}
+.warm:hover{background:#ebcfa7}
+#library:has(.primer){width:min(93%,1120px);padding-top:20px}
+#library:has(.primer) .topline{padding-bottom:12px;border-bottom:1px solid #26423142}
+#library:has(.primer) .brand{display:none}
+#library:has(.primer) h1{font-size:clamp(23px,3vw,35px);margin:0}
+#library:has(.primer) #guide{margin-block:0}
+.primer,.detail{
+  --milk:#fffcf2;--pine:#174d41;--line:#193e333a;--serif:Fraunces,Georgia,serif;
+  --copper:#843c20
+}
+.primer a{color:var(--pine);text-underline-offset:.2em}
+.primer :is(a,button){min-height:44px}
+.primer a:hover{text-decoration:underline}
+.primer small{margin:0;padding:0;letter-spacing:.065em;text-transform:uppercase;font-size:13px;font-weight:600;color:var(--copper)}
+.primer h2,.primer h3,.primer h4,.primer p,.detail p,.detail h2{margin:0}
+.primer h2{font-size:clamp(29px,4.8vw,52px);margin:.1em 0 .4em;outline:none}
+.primer h3,.primer h4{font:500 clamp(23px,2.4vw,32px)/1.22 var(--serif);letter-spacing:-.02em;text-wrap:pretty}
+.primer h4{font-size:22px}
+.primer :is(.warm-home,.warm-controls,.warm-book),.detail button,.primer .drawing-tools button{
+  display:flex;gap:8px;align-items:center
+}
+.primer .warm-home{justify-content:space-between;font-size:16px;margin-block:6px 12px}
+.warm-home a,.primer .warm-next,.warm-quiz{display:inline-flex;align-items:center}
+.primer nav{margin-bottom:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr));align-items:stretch}
+.primer nav a{overflow-wrap:anywhere;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;
+  padding:10px 15px;border-radius:13px;font-size:16px;font-weight:550;line-height:1.28;text-decoration:none}
+.primer nav a[aria-current]{background:var(--pine);color:white}
+.primer nav .warm-mark{display:flex;align-items:center;gap:7px;margin-top:6px;font-size:14px;font-weight:400}
+.warm-mark::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.primer [data-state=solo] .warm-mark::before{background:currentColor}
+.primer [data-state=assisted] .warm-mark::before{background:linear-gradient(to right,currentColor 50%,transparent 50%)}
+.warm-layout{display:grid;grid-template-areas:"side task" "side form";grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  column-gap:clamp(18px,4vw,58px);row-gap:12px;align-items:start}
+.warm-layout>*{min-width:0}
+.warm-side{grid-area:side;display:grid;gap:12px;min-width:0}
+.warm-task{grid-area:task;scroll-margin:20px}
+.warm-task h3:focus{outline:none}
+.warm-figure{scroll-margin:12px}
+.warm-form :is(.entry,.option) span{overflow-wrap:anywhere}
+.warm-form .entry span{flex:none;max-width:40%}
+.warm-task h3{margin:.25em 0 .42em}
+.warm-form{grid-area:form;min-width:0}
+.warm-figure{border-radius:17px;background:#fffdf6;box-shadow:0 6px 21px #3b472512,0 1px 5px #172a1718;overflow:hidden}
+.warm-figure canvas{width:100%;height:auto;display:block}
+.primer .drawing-tools button,.detail button{font:inherit;font-size:16px;justify-content:center;border:1px solid var(--line);border-radius:26px}
+.primer .drawing-tools button{border-color:transparent;padding-inline:12px}
+.primer .drawing-tools .round,.detail .round{padding:0}
+.detail button{border-color:#f8ecc845}
+.detail .detail-title h2{font-family:var(--serif)}
+.primer .icon,.detail .icon{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.warm-reference{max-width:615px;margin-top:8px}
+.warm-reference h3{font-size:21px;margin-bottom:9px}
+.warm-reference .warm-book{padding:10px;background:#fffcf3;border:1px solid var(--line);border-radius:14px;gap:16px;text-decoration:none}
+.warm-book img{width:27%;border-radius:7px;margin:0}
+.warm-book strong{font:500 20px/1.26 var(--serif);padding:3px 0}
+.warm-reference p,.primer .warm-source{font-size:15px;margin-top:9px;color:#565e51}
+.warm-reference p{max-width:48ch}
+.warm-quiz{font-size:16px}
+.primer .warm-source{border-top:1px solid var(--line);padding-block:12px;margin-top:28px}
+.primer .field{border:0;min-width:0;padding:0;margin:0 0 15px}
+.primer legend{font-weight:550;font-size:17px;padding:0;margin-bottom:6px}
+.primer .entry,.primer .option{display:flex;align-items:center;gap:10px}
+.primer .entry input{width:100%;min-width:0;max-width:28em;min-height:48px;font:inherit;color:inherit;
+ background:#fffef9;border:1.5px solid #415d5270;border-radius:11px;padding:9px 13px}
+.primer .option{padding:9px 12px;cursor:pointer;min-height:47px;font-size:17px;background:#fffdf7;
+  border:1px solid var(--line);border-radius:11px;margin-bottom:6px}
+.primer .option:has(:checked){background:#e2eddf;border-color:#1d614b}
+.primer .option input{accent-color:var(--pine);margin:0;width:20px;height:20px;flex:none}
+.primer .field-note{font-size:16px;margin-top:5px;color:var(--copper)}
+.primer .field-note:empty{display:none}
+.primer [data-check=ok] .field-note{color:var(--pine)}
+.primer .entry [aria-invalid=true]{border-color:#9c4524}
+.primer .warm-controls{flex-wrap:wrap}
+.warm-controls button{border:1px solid var(--line);border-radius:24px;padding:8px 18px;font-size:16px}
+.primer .warm-submit,.primer a.ready{background:var(--pine);color:white}
+.primer .warm-submit:hover,.primer a.ready:hover{background:#0e3c33}
+.primer .warm-live{width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.primer .warm-result,.primer .warm-hint{margin-top:12px;padding:17px 20px;border-radius:15px;background:#e2ecdf;font-size:17px}
+.primer .warm-result h4+p{margin-top:5px}
+.primer .warm-result p+h4{margin-top:16px}
+.primer .warm-hint{background:#f4e3c9}
+.primer .warm-next{border-radius:26px;padding:8px 16px;margin-top:10px;font-size:16px}
+.primer .warm-next.ready{text-decoration:none}
+@media(max-width:800px){
+ .warm-side{display:contents}
+ .warm-figure{grid-area:picture}
+ .warm-reference{grid-area:reference}
+ .warm-layout,.warm-layout:has(.warm-figure[hidden]){grid-template-columns:100%;grid-template-rows:auto;grid-template-areas:"task" "picture" "form" "reference";row-gap:16px}
+ .warm-layout:has(.warm-figure[hidden]){grid-template-areas:"task" "form" "reference"}
+ .warm-reference{border-top:1px solid var(--line);padding-top:18px}
+ .primer nav{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:16px}
+ .primer nav a{padding:9px 10px;font-size:15px}
+ .primer nav a:only-child{grid-column:1/-1}
+ .primer nav .warm-mark{font-size:13px;font-weight:450}
+ .primer nav .warm-mark::before{flex:none}
+ .primer nav a:focus-visible{outline-offset:-3px}
+ .primer .warm-home{font-size:15px}
+ .warm-figure{width:min(100%,550px);justify-self:center}
+}
+@media(max-width:500px){
+ #library:has(.primer){padding-top:10px}
+ #library:has(.primer) .topline{gap:7px;padding-bottom:7px}
+ #library:has(.primer) h1{display:none}
+ .primer .warm-home{margin:3px 0 6px;font-size:14px}
+ .primer .warm-task p{font-size:17px}
+ .primer .drawing-tools button{font-size:14px}
+}
+@media print{
+ #library:has(.primer) .topline,.primer .warm-home,.primer .warm-reference,.primer .drawing-tools,.primer .warm-controls,
+ .primer .warm-next,.primer .warm-hint,.primer .warm-result,.primer .field-note{display:none!important}
+ .warm-layout,.warm-side{display:block}
+ .warm-figure{max-width:12cm;margin-block:10mm}
+}

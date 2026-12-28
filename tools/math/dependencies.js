@@ -42,10 +42,10 @@ export async function dependencies() {
 
 async function main(){
   const {values,positionals}=parseArgs({allowPositionals:true,options:{
-    json:{type:"boolean"},build:{type:"boolean"},help:{type:"boolean",short:"h"}
+    json:{type:"boolean"},build:{type:"boolean"},primer:{type:"boolean"},help:{type:"boolean",short:"h"}
   }});
   if(!positionals.length||values.help) {
-    console.log("npm run math:uses -- [--build] [--json] scenes/roof-journey.js [weitere Dateien …]");
+    console.log("npm run math:uses -- [--build | --primer] [--json] scenes/roof-journey.js [weitere Dateien …]");
     return;
   }
   const graph=await dependencies();
@@ -53,14 +53,23 @@ async function main(){
     p=p.replaceAll("\\","/").replace(/^\.\//,"");
     return Object.hasOwn(graph.files,p)?p:folder+p;
   });
-  const results=indexImports(graph).trace(paths);
+  let results=indexImports(graph).trace(paths);
+  if(values.primer){
+    if(values.build)throw Error("Einstiege im lokalen Player öffnen oder mit npm run math:scenes ansehen.");
+    const {primerLibrary}=await import("./primer/library.js");
+    const {exampleImports}=await import("./example-imports.js");
+    const {items}=await primerLibrary();
+    results=exampleImports({...graph,works:[],primers:items}).trace(paths);
+  }
   if(values.build)for(const {work} of results)await bundle(work.id);
-  if(values.json)console.log(JSON.stringify(results.map(({work,route})=>({id:work.id,route}))));
+  if(values.json)console.log(JSON.stringify(results.map(({work,route})=>({id:work.id,route,question:work.primer?.key,line:work.primer?.line}))));
   else{
     for(const {work,route} of results){
-      console.log(work.id+" · "+work.title+"  →  "+route.slice(1).map(p=>p.replace(folder,"")).join("  →  "));
+      const label=work.primer?work.primer.key+" · "+work.primer.file+" Zeile "+work.primer.line:work.id;
+      console.log(label+" · "+work.title+"  →  "+route.slice(1).map(p=>p.replace(folder,"")).join("  →  "));
     }
-    console.log(results.length+(results.length===1?" Werk":" Werke")+(values.build?" neu gebaut":" im Importweg"));
+    const names=values.primer?[" Einstieg"," Einstiege"]:[" Werk"," Werke"];
+    console.log(results.length+names[Number(results.length!==1)]+(values.build?" neu gebaut":" im Importweg"));
   }
 }
 

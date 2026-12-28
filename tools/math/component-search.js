@@ -1,4 +1,5 @@
-import { folder,indexImports } from "./imports.js";
+import { folder } from "./imports.js";
+import { exampleImports } from "./example-imports.js";
 const key=s=>s.toLowerCase().replaceAll("ß","ss").normalize("NFD").replace(/\p{M}/gu,"");
 export const short=path=>path.replace(folder,"");
 export const grade=work=>work.topic.startsWith("V")?"V":work.topic.slice(0,-1);
@@ -9,11 +10,11 @@ const highlights=["material/crystal.js","core/motion.js","tasks/handles.js","sta
   "models/overflow-run.js","view/overflow-trace.js","scenes/roof-journey.js","material/wood.js","scenes/catchment-map.js","core/grid-route.js"];
 
 export function componentSearch(graph) {
-  const {trace,users}=indexImports(graph);
+  const {trace,users}=exampleImports(graph);
   const items=graph.modules.map(path=>{
     const file=graph.files[path],name=short(path),group=name.split("/")[0];
     const usage=trace([path]).map(({work,route})=>({work,route,
-      terms:key([work.title,work.topic,work.subject,work.format,work.id,work.field.msc,...work.field.path].join(" "))}));
+      terms:key([work.title,work.topic,work.subject,work.format,work.id,work.primer?.key,work.field.msc,...work.field.path].join(" "))}));
     const examples=graph.examples.filter(row=>row.names.some(s=>file.exports.includes(s))
       &&(row.demo||usage.some(u=>row.ids.includes(u.work.id))));
     const terms=key([name,...file.exports,groups[group]].join(" "));

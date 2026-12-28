@@ -20,6 +20,14 @@ Die lokale Adresse im Terminal öffnen. Angehängtes `#7F` führt zum Piloten,
 Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft. Die Jahreskarte unter
 `#tal/7` führt vom Gewächshaus ins ganze Tal. Unter `#suche` lassen sich alle
 Werke nach Jahr, Lernziel, Format, Fachgebiet und MSC-Code finden.
+
+**201 kurze Einstiege** verbinden die Themen im lokalen Player. `#vorwissen/7F`
+öffnet zwei Fragen zu Gegenzahlen und zur Gleichheit. Nach dem eigenen Versuch
+erklärt eine kurze Animation den Zusammenhang. Wer an einer Stelle hängen bleibt,
+kann einen früheren Inhalt öffnen und zur eigenen Eingabe zurückkehren.
+Die Einstiege sind freiwillig. Der Entwurf bleibt nur während der geöffneten Sitzung im Tab.
+Zu den [Beispielen und Prüfungen](shared/math/README.md#vorwissen-anschaulich-machen).
+
 `npm run math:studio` erzeugt die [Animationsgalerie, Kieselbank und Bausteinsuche](shared/math/README.md).
 Mit Playwright und Chromium erzeugt `npm run math:scenes` zusätzlich das
 [Szenenbuch](shared/math/README.md#im-szenenbuch-gestalten-und-vergleichen).

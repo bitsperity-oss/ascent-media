@@ -3,9 +3,9 @@ import { arrow,box,label,line,group } from "./draw.js";
 import { clipped,curve,decimal,shade } from "./plot.js";
 import { ticks } from "../models/plane.js";
 
-export function densityFrame(ctx,p,g,{dx=1,dy=.1,unit="",size=22,marks,title}={}){
+export function densityFrame(ctx,p,g,{dx=1,dy=.1,unit="",size=22,marks,title,symbol="x"}={}){
   const yTitle=title??(unit?"Dichte in 1/"+unit:"Dichte");
-  const xTitle=unit?"x in "+unit:"x";
+  const xTitle=unit?symbol+" in "+unit:symbol;
   if(!marks)return chart(ctx,p,g,{dx,dy,xTitle,yTitle,size});
   const l=g.x(g.x0),r=g.x(g.x1),t=g.y(g.y1),b=g.y(0);
   arrow(ctx,[l,b],[r+18,b],p.ink,2.1,10);

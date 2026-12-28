@@ -9,6 +9,7 @@ import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window
 import { load } from "../../vision/mathematik/plan.mjs";
 import { paper } from "./paper.js";
 import { yearInfo } from "./years.js";
+import { prepare as prepareProbes } from "./primer/index.js";
 
 const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
 const root=fileURLToPath(new URL("../../works/",import.meta.url));
@@ -16,6 +17,10 @@ const staticFiles=new Map([
   ["/",["text/html","./player.html"]],
   ["/player.js",["text/javascript","./player.js"]],
   ["/player.css",["text/css","./player.css"]],
+  ["/approach.js",["text/javascript","./primer/approach.js"]],
+  ["/primer.css",["text/css","./primer.css"]],
+  ["/detail.css",["text/css","../../shared/math/stage/detail.css"]],
+  ["/illustration.css",["text/css","../../shared/math/stage/illustration.css"]],
   ["/guide.css",["text/css","./guide.css"]],
   ["/window.js",["text/javascript",sdk]],
   ["/parcel.js",["text/javascript",new URL("parcel.js",sdk)]],
@@ -23,9 +28,9 @@ const staticFiles=new Map([
   ["/plex-sans.woff2",["font/woff2","../../shared/together/public/fonts/plex-sans.woff2"]]
 ]);
 
-// The overview is optional. Only build its two fixed entry points on first
+// The overview is optional. Only build fixed entry points on first
 // use. No source path, arbitrary import or user search term comes from a URL.
-const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"]]);
+const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer.js"]]);
 async function compile(entry){
   const source=fileURLToPath(new URL(entry,import.meta.url));
   const result=await build({entryPoints:[source],bundle:true,format:"esm",target:"es2022",
@@ -76,6 +81,7 @@ export async function player({preview=[],port=0}={}) {
       year:yearInfo(plan.years.find(g=>g.topics.includes(topic)),topic),
       paper:works.length===topic.works.length?paper(plan,topic):undefined});
   }
+  prepareProbes(topics,plan);
   const recent=new Map(),bundles=new Map();
   let descriptions;
   function open(id) {

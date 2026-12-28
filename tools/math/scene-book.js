@@ -9,7 +9,7 @@ const escape=js=>js.replace(/<\/script/gi,"<\\/script");
 
 // Self-contained code and index. Images, fonts and source links stay
 // relative to the checkout. No browser process remains after creation.
-export async function sceneBook(graph,catalog,{fresh=false}={}){
+export async function sceneBook(graph,catalog,{fresh=false,primer}={}){
   const destination=new URL("../../.look/math/",import.meta.url);
   await mkdir(destination,{recursive:true});
   const index=catalog??await sceneCatalog(graph,{
@@ -24,6 +24,7 @@ export async function sceneBook(graph,catalog,{fresh=false}={}){
       .map(path=>path.slice(folder.length));
     return {...work,modules};
   });
+  if(primer)items.push(...primer.items);
   const result=await build({entryPoints:["tools/math/scenes.js"],bundle:true,format:"iife",write:false,
     target:"es2022",loader:{".css":"empty"}});
   let html=await read("tools/math/scenes.html");
@@ -35,6 +36,7 @@ export async function sceneBook(graph,catalog,{fresh=false}={}){
   html=html.replace('<script type="module" src="./scenes.js"></script>',()=>[
     '<script type="application/json" id="data">'+JSON.stringify(items).replaceAll("<","\\u003c")+"</script>",
     "<script>"+escape(index.source)+"</script>",
+    primer?"<script>"+escape(primer.source)+"</script>":"",
     "<script>"+escape(result.outputFiles[0].text)+"</script>"
   ].join("\n"));
   const file=new URL("scenes.html",destination);

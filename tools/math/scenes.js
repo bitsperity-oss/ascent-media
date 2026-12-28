@@ -21,13 +21,18 @@ function stamp(t){
   const n=Math.round(100*t);
   return n>=6000?clock(n/100)+(n%100?","+String(n%100).padStart(2,"0"):""):seconds(t);
 }
-const materials=w=>[w.topic,w.format].join(" · ");
+const materials=w=>w.primer?w.format+" · "+w.primer.from+" → "+w.topic:[w.topic,w.format].join(" · ");
+const sceneOf=w=>w.primer?globalThis.ascentPrimer(w.id):globalThis.ascentScenes(w.id,w.seconds);
 const display=(work,entry)=>[materials(work),swatches[entry.paper]].join(" · ");
 const message=text=>announce(get("live"),text);
 const blank=()=>{for(const id of ["find","grade","format","color"])get(id).value="";};
 const filters=()=>({query:get("find").value,grade:get("grade").value,kind:get("format").value,paper:get("color").value});
 const area=items.reduce((s,w)=>s+w.entries.length,0);
-const info=plural(items.length,"Werk","Werke")+" · "+plural(area,"Stelle","Stellen");
+function inventory(total,n,count){
+  return [total>n||!n?plural(total-n,"Werk","Werke"):"",n?plural(n,"Einstieg","Einstiege"):"",
+    plural(count,"Stelle","Stellen")].filter(Boolean).join(" · ");
+}
+const info=inventory(items.length,items.filter(w=>w.primer).length,area);
 paper();
 get("inventory").textContent=info;
 for(const grade of new Set(items.map(year)))get("grade").append(option(grade,grade==="V"?"Brücken":"Klasse "+grade));
@@ -105,7 +110,7 @@ function update(){
   canvas.dataset.time=String(shot.t);
   if(shown===entry.step)return;
   get("which").textContent=display(work,entry);
-  get("subtitle").textContent=drawing()?entry.title:"";
+  get("subtitle").textContent=work.primer?work.subject:drawing()?entry.title:"";
   get("math").textContent=math??"";
   get("caption").textContent=caption;
   get("count").textContent=(drawing()?"Schritt ":"Abschnitt ")+entry.step;
@@ -116,7 +121,9 @@ function update(){
   if(drawing())clockBar.hidden=!enabled;
   if(drawing()){
     for(const node of get("phase").children)node.setAttribute("aria-pressed",String(node.dataset.phase===current.phase));
-    get("note").textContent=[entry.question,
+    const q=work.primer;
+    get("note").textContent=q?[entry.question,
+      current.phase==="hilfe"?q.hint:current.phase==="erfolg"?q.solution+" "+q.transfer:""].join(" ").trim():[entry.question,
       current.phase==="hilfe"&&entry.duration&&!enabled?"Die Bewegung beginnt erst nach einer gelösten Aufgabe.":"",
       "Die drei Ansichten verwenden Musterwerte. Eigene Eingaben und die Bewertung im Werk prüfen."].filter(Boolean).join(" ");
   }
@@ -145,12 +152,17 @@ function playState(){
 }
 function sources(){
   get("subject").textContent="Science → Mathematics → "+work.field.path.join(" → ")+" · MSC "+work.field.msc;
-  get("direct").replaceChildren(link("Werk "+work.id+" ↗",local("src/"+work.id+"/main.js")),
+  const q=work.primer;
+  const refs=q?[link("Einstieg "+q.key+" · Zeile "+q.line+" ↗",local(q.file)),
+    link("Ausgangswerk "+q.source+" ↗",local("src/"+q.source+"/main.js"))]:
+    [link("Werk "+work.id+" ↗",local("src/"+work.id+"/main.js"))];
+  if(q&&byId.has(q.source))refs.push(link("Zum Ausgangswerk im Szenenbuch ↗","scenes.html#"+q.source));
+  get("direct").replaceChildren(...refs,
     ...work.modules.map(path=>link(path,"components.html#"+path)));
 }
 function cutList(){
   controls.clear();
-  get("cutHeading").textContent=drawing()?"Zeichnungen im Werk":"Alle Filmabschnitte";
+  get("cutHeading").textContent=work.primer?"Voraussetzung":drawing()?"Zeichnungen im Werk":"Alle Filmabschnitte";
   for(const entry of work.entries){
     const step=entry.step;
     const b=button("",()=>{
@@ -176,7 +188,7 @@ function open(next){
   current=next;
   if(changed){
     work=byId.get(next.id);
-    definition=pin?.id===work.id?pinned.source:globalThis.ascentScenes(work.id,work.seconds);
+    definition=pin?.id===work.id?pinned.source:sceneOf(work);
     get("title").textContent=work.title;
     cutList();sources();showMatches();
     for(const [id,b] of navigation)if(id===work.id)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");
@@ -198,7 +210,7 @@ function compare(state){
   get("compare").textContent=state?"Vergleich ersetzen":"Bild festhalten";
   if(!state)return;
   const item=byId.get(state.id);
-  const source=item.id===work?.id?definition:globalThis.ascentScenes(item.id,item.seconds);
+  const source=item.id===work?.id?definition:sceneOf(item);
   pin={...state,calm:state.calm??calm.checked};
   const still=source.view(pin);
   const {shot,caption,math,alt}=still;
@@ -219,7 +231,7 @@ function compare(state){
     el("div",{class:"head"},
       el("div",{class:"small"},"Festgehalten · "+item.topic+" · "+
         (item.kind==="drawing"?phases[state.phase]+" · ":"")+stamp(shot.t)),
-      el("h2",{},item.title),item.kind==="drawing"?el("p",{},still.entry.title):""),
+      el("h2",{},item.title),item.kind==="drawing"&&!item.primer?el("p",{},still.entry.title):""),
     el("div",{class:"art"},frozen),
     el("div",{class:"copy"},el("strong",{},math??""),el("p",{},caption)),
     el("div",{class:"bar"},detailButton(()=>detail(),"Vergleich vergrößern"),swap,clear));
@@ -315,7 +327,7 @@ function showMatches(){
 }
 function searchFor(){
   const found=search(filters()),count=found.reduce((s,q)=>s+q.entries.length,0);
-  get("amount").textContent=plural(found.length,"Werk","Werke")+" · "+plural(count,"Stelle","Stellen");
+  get("amount").textContent=inventory(found.length,found.filter(r=>r.work.primer).length,count);
   navigation.clear();matches.clear();
   for(const {work:item,entries} of found){
     const chosen=entries[0],id=item.id;
@@ -329,7 +341,10 @@ function searchFor(){
       }
     });
     b.dataset.id=id;
-    b.append(el("img",{loading:"lazy",width:59,height:53,src:local("works/"+id+"/preview.jpg"),alt:""}),
+    const image=item.primer?el("span",{class:"pair","aria-hidden":"true"},
+      item.primer.from,el("b",{},"→ "+item.topic)):
+      el("img",{loading:"lazy",width:59,height:53,src:local("works/"+id+"/preview.jpg"),alt:""});
+    b.append(image,
       el("span",{},el("small",{},materials(item)),item.title));
     if(item.id===current.id)b.setAttribute("aria-current","true");
     navigation.set(id,b);

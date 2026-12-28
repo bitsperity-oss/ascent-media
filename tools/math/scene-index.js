@@ -25,7 +25,8 @@ export function sceneIndex(items){
   const first=byId.get("m07f08")??items[0];
   const index=items.map(work=>({
     work,main:key([work.title,work.id,work.topic,work.subject,work.format,work.field.msc,
-      ...work.field.path,...work.modules].join(" ")),
+      ...work.field.path,...work.modules,work.primer?.key,work.primer?.source,
+      work.primer?.hint,work.primer?.solution,work.primer?.transfer].join(" ")),
     parts:work.entries.map(e=>key([e.title,e.math,e.alt,e.question,e.tag,swatches[e.paper]].join(" ")))
   }));
   function search({query="",grade="",paper="",kind=""}={}){
@@ -33,11 +34,12 @@ export function sceneIndex(items){
     return index.flatMap(({work,main,parts})=>{
       if(grade&&year(work)!==grade)return [];
       // An explicit topic like 7F must not match the MSC family 97F.
-      if(words.some(w=>/^(?:[7-9]|1[0-3])[a-l]$|^v[1-9]$/.test(w)&&w!==key(work.topic)))return [];
+      if(words.some(w=>/^(?:[7-9]|1[0-3])[a-l]$|^v[1-9]$/.test(w)&&w!==key(work.topic)&&w!==key(work.primer?.from??"")))return [];
+      if(kind&&!!work.primer!==(kind==="primer"))return [];
       if(kind==="film"&&work.kind!=="film"||kind&&kind!=="film"&&work.kind==="film")return [];
       const need=words.filter(w=>!main.includes(w));
       const entries=work.entries.filter((e,i)=>(!paper||e.paper===paper)&&
-        (!kind||kind==="film"||kind==="clip"&&e.duration||kind==="still"&&!e.duration)&&
+        (!kind||kind==="film"||kind==="primer"||kind==="clip"&&e.duration||kind==="still"&&!e.duration)&&
         need.every(w=>parts[i].includes(w)));
       return entries.length?[{work,entries}]:[];
     });
