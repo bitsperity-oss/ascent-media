@@ -1,0 +1,33 @@
+{
+  "name": "m06h08",
+  "title": {
+    "de": "Die verdrehte Schatzkarte"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Coordinate Geometry",
+    "Cartesian Coordinates"
+  ],
+  "tags": [
+    "msc2020-97g70"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Drehe die Schatzkarte, setze die Grenzsteine im Koordinatensystem und finde die fehlende Ecke eines Rechtecks."
+  },
+  "description": {
+    "de": "Achsen, Ursprung und Schrittweite festlegen. Wege und Koordinatenpaare in allen vier Quadranten und auf beiden Achsen ineinander übersetzen. Die fehlende Ecke durch zwei unabhängige Bedingungen bestimmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
