@@ -62,15 +62,15 @@ sequence([
     [14,"Aus dem Durcheinander wird eine Reihe. Links der kürzeste Halm. Rechts der längste."]
   ]},
   {paint:gather,paper:"meadow",lines:[
-    [21,"Jede Spitze wandert zu ihrer Länge auf der waagerechten Skala. Jeder Halm hinterlässt ein kleines Stück Fläche."],
+    [21,"Die Spitzen wandern zu ihrem Längenwert auf der Skala. Jeder Halm steuert ein Stück Fläche bei."],
     [27,"160 Stücke. Jedes trägt ein Hundertsechzigstel bei. Zusammen füllen sie eine Fläche von eins."]
   ]},
   {paint:finer,paper:"meadow",lines:[
-    [33,"Acht Zentimeter passen in eine Klasse. Diese breiten Stufen verbergen noch viele Unterschiede."],
+    [33,"Eine Klasse ist acht Zentimeter breit. Vieles bleibt darin verborgen."],
     [38,"Jetzt vier Zentimeter. Die Höhen ändern sich. Beide Hälften zusammen behalten die vorige Fläche."],
     [44,"Noch einmal teilen. Die Stufen werden schmaler, manche wachsen, andere sinken."],
     [50,"Bei einem Zentimeter Breite zeichnen sich die Zufallsschwankungen dieser einen Wiese ab."],
-    [56,"Über die Stufen legt sich die glatte Kurve des Modells, aus dem unsere 160 Längen stammen."],
+    [56,"Die glatte Kurve zeigt das Modell, aus dem unsere 160 Längen stammen."],
     [61,"Die Wiese hat einzelne Halme. Was zählt die Fläche unter dieser Kurve?"]
   ]}
 ],{cover:3.3});
