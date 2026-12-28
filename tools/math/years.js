@@ -14,7 +14,7 @@ const keys={
 // or asks for a second argument. Both return to the same year-end question.
 const proofPaths={
   6:{paths:["m06l03","m06l05"],
-    hint:"Wie viele Quadrate mit 1 dm Seitenlänge passen auf die Scheibe? Stelle dir vor, du könntest das dünne Wasser einfrieren, ohne dass es mehr Platz braucht.",
+    hint:"Wie viele Quadrate mit 1 dm Seitenlänge passen auf die Scheibe? Stelle dir die Wasserschicht in jedem Feld als dünnes Plättchen vor. Wie hoch ist ein Stapel aus zehn davon?",
     solution:"Zehn Reihen mit je zehn Plättchen decken den Quadratmeter ab. Jedes Plättchen ist 1 dm lang, 1 dm breit und 1 mm hoch. Gestapelt sind das 100 mm, also 1 dm Höhe. Der Würfel fasst 1 l. Zweiter Weg in Zentimetern. 100 · 100 · 0,1 = 1 000. Also hat das Wasser ein Volumen von 1 000 cm³. Das ist genau ein Liter."},
   7:{paths:["m07f02","m07f08"],
     hint:"Nimm 6, 7 und 8 Steine. Wie viele müssen den Stapel wechseln, damit alle gleich groß sind?",

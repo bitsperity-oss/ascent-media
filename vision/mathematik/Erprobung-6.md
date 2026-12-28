@@ -166,6 +166,25 @@ Nehmt sieben Tageshöchsttemperaturen aus einem lokalen Wetterbericht. Alle soll
 
 Am Schluss von **6K11** hilft ein Blatt mit vier Feldern für zwei Sorten und zwei Orte. In der Sonne keimen bei A 18 von 20, bei B 5 von 5. Im Schatten sind es bei A 1 von 5, bei B 8 von 20. Addiert erst beide Orte und vergleicht dann jeden für sich. „Wo lagen die meisten Samen von A? Welche Erklärung wäre voreilig?“ Die sonnige Lage hat bei A mehr Gewicht. Im nächsten Versuch bekommen beide Sorten an jedem Ort gleich viele ausgeloste Plätze und dieselbe Pflege. Eine Beobachtung allein sichert keine Aussage über die Ursache.
 
+## Vom Quadrat zur Tonne · 6L
+
+**Eine Schale und ein Messbecher, etwa zwölf Minuten**
+Nehmt ein durchsichtiges, geradwandiges Gefäß mit flachem Boden. Stellt es auf eine waagerechte Unterlage. Messt den Boden innen. Bei 10 cm mal 10 cm bedecken 100 ml den Boden 1 cm hoch. Gießt mit dem Messbecher erst 50 ml ein. Lasst das Kind die Höhe vorhersagen und die Marke mit einem ablösbaren Klebestreifen setzen. „Wo fängt die Skala bei einem dicken Boden an?“ Gebt dann wie in **6L04** weitere 30 ml dazu. Die Sollwerte sind 5 und 8 mm. Lest auf Augenhöhe ab und prüft bei Abweichungen die Innenmaße, die Form der Ecken und die Skala des Messbechers.
+
+Bei anderen Maßen geht es genauso. Für 1 mm Höhe braucht ihr je Quadratzentimeter Bodenfläche 0,1 ml. In einem geradwandigen Gefäß von 8 cm mal 15 cm sind das 12 ml pro Millimeter. Was wäre anders, wenn ein Trichter oben auf doppelter Fläche Regen sammelt? Nehmt zum Vergleich **6L02** oder die letzte Aufgabe von **6L04**.
+
+**Für das Messprotokoll**
+Wiegt auch die leere Schale und notiert die Masse in Gramm. Stoppt, wie viele Sekunden das Füllen bis zu einem vereinbarten Strich dauert. Wiederholt die Messung mit möglichst gleichem Zufluss. Tragt Innenlänge, Innenbreite, Grundfläche, eingefüllte Menge, Masse der Schale und Zeit jeweils mit der passenden Einheit ein. „Welcher Teil deiner Messung kann sich bei einer Wiederholung am ehesten ändern?“
+
+**Ein Hundertstel im Blick behalten**
+Spielt **6L03** bis zum goldenen Stück. „Wie viel Wasser liegt allein auf diesem Feld?“ Es sind 10 cm · 10 cm · 0,1 cm = 10 cm³ = 10 ml. Verfolgt das Feld bis zum oberen Ende des Würfels. Pausiert vor der zweiten Stapelrunde. „Wie viele Stapel siehst du? Wie hoch ist jeder? Wie könntest du die Litermarke ohne Messbecher beweisen?“ Lasst erst die eigene Idee zeigen. Gelingt nur das Nachrechnen, helfen bei **6L05** die zwei Stapel mit und ohne Lücke. Die Plättchen sind ein Gedankenmodell. Echtes Wasser müsste beim Umfüllen vollständig aufgefangen werden.
+
+**Die Reihenfolge entscheidet**
+Geht **6L09** mit sechs leeren Kreisen auf einem Blatt und zehn Bohnen durch. Ein Kreis ist Platz für einen Liter, eine Bohne ist ein Liter Wasser. Legt zuerst vier Bohnen hin. Bei der frühen Entnahme gehen zwei weg, dann kommen sechs dazu. Bei der späten kommen zuerst sechs dazu. Legt alles außerhalb der sechs Plätze sofort beiseite. „Wann läuft etwas über? Welche Menge steht am Freitag wirklich noch bereit?“ Morgens gießen lässt 6 l übrig, abends gießen 4 l. Nach dem Wechsel zur Messung von 1 mm kommen nur 2 l an. Wer erklärt, warum jetzt trotz der frühen Runde noch 1 l fehlt?
+
+**An einem anderen Tag, ohne Gerät**
+„Eine waagerechte Öffnung von 1,5 m² sammelt bei 4 mm Regen Wasser. Im zunächst leeren Fass sind hinterher 4,5 l. Es ist nichts übergelaufen. Welche Menge fehlt? Welcher Teil des erwarteten Wassers ist das?“ Erwartet sind 6 l. Es fehlen 1,5 l, also ein Viertel der erwarteten Menge. Fragt, worauf sich das Wort „Viertel“ bezieht. Bei **6L10** lohnt sich zum Schluss ein Blick auf die längeren Dachschrägen. Welcher Streifen zwischen den Tropfen bleibt auch bei steilerem Dach gleich breit?
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
