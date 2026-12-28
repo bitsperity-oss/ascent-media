@@ -1,0 +1,32 @@
+{
+  "name": "m06c01",
+  "title": {
+    "de": "Zwei Kerben im Holz"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.15,
+  "summary": {
+    "de": "Am Teich bleiben zwei Käfer an verschiedenen Kerben stehen. Welcher Bruch steckt zwischen einem Viertel und einem Drittel?"
+  },
+  "description": {
+    "de": "Ein Film über die kleine Lücke zwischen zwei Spuren auf demselben Holz. Die Kamera geht ganz dicht heran. Anschließend wird die Lücke selbst zum Maß für das ganze Brett."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
