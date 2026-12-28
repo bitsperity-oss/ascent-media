@@ -29,6 +29,28 @@ function grid({ctx,p,m,model}){
     binomialIdentity(ctx,p,570,273,6,2,frac("6 · 5",2),{width:274,size:36});
   });
 }
+const roles=reveal({paper:"tide",duration:3,alt:"Fünf mal fünf Felder. Oben steht, wer die Karte trägt, links, wer den Kompass trägt.",
+  explain:({done})=>done?"Zwanzig Felder mit Rollen. Je zwei gehören zum selben Paar.":"AB und BA sind dieselben zwei Personen. Tragen sie auch dasselbe?",
+  paint({ctx,p,m,model}){
+    const team="ABCDE",at=i=>144+56*i;
+    label(ctx,"Karte",at(2),26,{size:26,color:p.other});
+    group(ctx,{x:44,y:at(2)-28,angle:-Math.PI/2},()=>label(ctx,"Kompass",0,0,{size:26,color:p.mark}));
+    for(let i=0;i<5;i++){
+      label(ctx,team[i],at(i),62,{size:26,color:p.other});
+      label(ctx,team[i],86,at(i)-34,{size:26,color:p.mark});
+      for(let j=0;j<5;j++){
+        const x=at(i),y=at(j)-34;
+        if(i===j){line(ctx,[[x-10,y+10],[x+10,y-10]],p.ink,2.4);continue;}
+        const pair=model.show&&i+j===1,twin=model.done&&j>i;
+        group(ctx,{opacity:twin?1-.7*m.range(.4,1.8):1},()=>{
+          box(ctx,x-25,y-24,50,48,pair?p.glow:p.soft,7,pair?p.mark:p.grid);
+          label(ctx,team[i]+team[j],x,y,{size:22,color:p.ink});
+        });
+      }
+    }
+    label(ctx,model.done?"20 Besetzungen":"mit Rollen: ?",585,140,{size:32,color:p.ink});
+    label(ctx,model.done?"10 Paare":"ohne Rollen: ?",585,224,{size:32,color:p.mark});
+  }});
 shortTest({decoration:false,lead:"Sechs Personen A bis F gehen auf Tour. Genau zwei bilden ein Team. Beide haben dieselbe Aufgabe.",
  steps:[{title:"Zwei Namen, ein Team?",question:"Zähle zuerst alle Listen aus zwei verschiedenen Personen, bei denen die Reihenfolge zählt. Ermittle dann die Zahl der Zweierteams und begründe den Unterschied.",
   widget:reveal({paint:grid,paper:"meadow",duration:4,alt:"Sechs mal sechs Felder. Gleiches mit Gleichem ist gesperrt. AB und BA sind hervorgehoben.",
@@ -38,7 +60,7 @@ shortTest({decoration:false,lead:"Sechs Personen A bis F gehen auf Tour. Genau z
     choice("why","Begründung",{twice:"Jedes Team steht in genau zwei Reihenfolgen in der Liste.",three:"Für jedes Team gibt es drei gleichwertige Listen.",always:"Bei der Auswahl zweier Personen wird immer halbiert, unabhängig von den Rollen."},"twice",{wrong:"Prüfe, wie oft das Team aus A und B vorkommt. Spiele auch die Möglichkeit verschiedener Aufgaben durch."})],
   hint:"Die Liste AB tauscht nur ihre Reihenfolge, wenn du BA schreibst. Teams haben hier keine Rollen.",
   solution:"Es gibt 6 · 5 = 30 Listen. Jede besteht aus zwei verschiedenen Namen und hat genau eine umgekehrte Liste. Damit stehen 30/2 = 15 Teams fest."}]},
- {title:"Zwei verschiedene Aufgaben",question:"Aus fünf Personen wählen wir eine für die Karte und eine andere für den Kompass. Wie viele Besetzungen sind möglich? Wie viele Zweierteams wären es ohne Rollen?",
+ {title:"Zwei verschiedene Aufgaben",widget:roles,question:"Aus fünf Personen wählen wir eine für die Karte und eine andere für den Kompass. Wie viele Besetzungen sind möglich? Wie viele Zweierteams wären es ohne Rollen?",
   fields:[number("roles","Karte und Kompass",20,{wrong:"Nach der Wahl für die Karte bleiben vier Personen für den Kompass."}),
     number("plain","Ohne Rollen",10,{wrong:"Wie viele Besetzungen passen zu demselben Paar?"}),
     choice("change","Wenn die beiden ihre Aufgaben tauschen …",{new:"bleibt das Paar gleich, die Besetzung ändert sich.",same:"bleiben Paar und Besetzung gleich."},"new",{wrong:"Wer hält nach dem Tausch die Karte?"})],

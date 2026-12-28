@@ -45,6 +45,17 @@ function figure(i){
 }
 const surface=(id,name,n,wrong)=>piTerm(id,name,n+"π",{unit:"cm²",wrong});
 const capacity=(id,name,n,wrong)=>piTerm(id,name,n+"π",{unit:"cm³",wrong});
+// The finished cone stands inside the outline of the wood it was cut from.
+function shavings({ctx,p,model}){
+  const c=orbit({yaw:0,pitch:.42,center:[227,209],scale:48,target:[0,0,2]});
+  render(ctx,c,mesh=>turned(mesh,bodies[1],{material:maple(2.1)}));
+  const ring=z=>Array.from({length:73},(_,i)=>c.project([3*Math.cos(i*Math.PI/36),3*Math.sin(i*Math.PI/36),z]));
+  line(ctx,ring(4),p.mark,3,[9,7]);line(ctx,ring(0),p.mark,3,[9,7]);
+  for(const x of [-3,3])line(ctx,[c.project([x,0,0]),c.project([x,0,4])],p.mark,3,[9,7]);
+  label(ctx,"Zylinder − Kegel",580,130,{size:32,color:p.ink,face:"Fraunces"});
+  label(ctx,model.done?"36π − 12π":"= ?",580,204,{size:35,color:p.ink});
+  if(model.done)label(ctx,"24π cm³ Späne",580,274,{size:33,color:p.mark});
+}
 exercise({decoration:false,lead:"Wir drechseln aus einem zylindrischen Holzstück einen geraden Kegel. Grundradius 3 cm und senkrechte Höhe 4 cm bleiben gleich. Rechne exakt mit π oder pi.",
  steps:[{tag:"Zylinder",title:"Vor dem Drechseln",question:"Das ganze Holzstück wird außen versiegelt. Bestimme seine Mantelfläche, die Oberfläche einschließlich beider Stirnflächen und sein Volumen.",
    widget:figure(0),
@@ -60,7 +71,7 @@ exercise({decoration:false,lead:"Wir drechseln aus einem zylindrischen Holzstüc
      capacity("V","Volumen",12,"Das Kegelvolumen verwendet h = 4 cm. Teile das Zylindervolumen durch drei.")],
    hint:"s² = r² + h². M ist die Hälfte von 2πr mal s. Für V zählt die Höhe senkrecht zum Boden.",
    solution:"s = 5 cm, M = 15π cm², O = (15π + 9π) cm² = 24π cm². Für V gilt 9π · 4/3 cm³ = 12π cm³."},
- {tag:"Bilanz",title:"Wie viel wird abgetragen?",question:"Wie viel kompaktes Holz wird entfernt? Vergleiche die neue Oberfläche mit der ursprünglichen. Wird auch die Oberfläche gedrittelt?",
+ {tag:"Bilanz",title:"Wie viel wird abgetragen?",paper:"linen",alt:"Der Kegel steht im gestrichelten Umriss des Zylinders, aus dem er gedreht wurde.",paint:shavings,question:"Wie viel kompaktes Holz wird entfernt? Vergleiche die neue Oberfläche mit der ursprünglichen. Wird auch die Oberfläche gedrittelt?",
    fields:[capacity("cut","Abgetragenes Volumen",24,"Ziehe das Kegelvolumen vom Zylindervolumen ab."),
      number("share","Verhältnis O Kegel zu O Zylinder","4/7",{wrong:"Teile 24π durch 42π. Der gemeinsame Faktor π fällt weg."}),
      choice("compare","Welche Aussage ist richtig?",{third:"Oberfläche und Volumen schrumpfen im selben Verhältnis.",different:"Das Volumen wird gedrittelt. Das Flächenverhältnis hängt zusätzlich von der Mantellinie ab."},"different",{wrong:"Vergleiche das Verhältnis der ganzen Oberflächen mit 1/3."})],

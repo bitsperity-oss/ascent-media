@@ -51,7 +51,8 @@ function ratio({ctx,p,m}){
     const x=[251,251,506,506][i],y=i%2?174:67;
     const dest=[[193,248],[560,248],[464,248],[289,248]][i];
     const [u,v]=interpolate([x,y],dest,t);
-    text(ctx,p,s,u,v,49,[p.other,p.ink,p.ink,p.mark][i]);
+    // The left h passes below q, so the two letters never cover each other.
+    text(ctx,p,s,u,v+(i===1?110*Math.sin(Math.PI*t):0),49,[p.other,p.ink,p.ink,p.mark][i]);
   }
   group(ctx,{opacity:1-m.range(8,10)},()=>{
     for(const x of [251,506])line(ctx,[[x-54,118],[x+54,118]],p.ink,3.8);
