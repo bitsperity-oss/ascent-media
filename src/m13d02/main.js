@@ -89,7 +89,7 @@ sequence([
   ]},
   {paint:read,paper:"meadow",lines:[
     [121,"Lies senkrecht. Alles in Spalte eins bezieht sich auf den alten Bestand A. Die beiden Einträge sagen, wohin er sich aufteilt."],
-    [129,"Spalte zwei benutzt entsprechend nur den alten Bestand B. Eine Übergangsmatrix in dieser Schreibweise hat nichtnegative Einträge und Spaltensummen eins."],
+    [129,"Spalte zwei verteilt den alten Bestand B. In dieser Schreibweise sind alle Einträge nichtnegativ. Jede Spalte summiert sich zu 1."],
     [137,"Lies nun waagerecht. Die erste Zeile sammelt für das Ziel A. Hier ist 0,8 plus 0,1 gleich 0,9. Die Anteile beziehen sich auf verschiedene Mengen."],
     [146,"Die zweite Zeile sammelt für B. Ihre Summe wäre 1,1. Es fehlt kein Licht und es entsteht auch keines. Die Erhaltung prüfst du hier an den Spalten."]
   ]},
