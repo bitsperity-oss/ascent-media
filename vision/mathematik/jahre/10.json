@@ -207,6 +207,14 @@
           "brief": "Baue −2sin(3(x−π/6))+1 aus dem Sinus. Markiere Mittellinie y=1, Amplitude 2, Periode 2π/3 und die erste fallende Querung der Mittellinie ab x=0 bei π/6."
         },
         {
+          "id": "m10c10",
+          "title": "Der Vogel aus Kreisen",
+          "format": "F",
+          "seconds": 98,
+          "field": "wave",
+          "brief": "Überlagerung y = sin t + 1/3 · sin 3t + 1/5 · sin 5t … nähert eine Rechteckwelle an. Eine geschlossene Linie wird in komplexe Drehungen mit ganzzahligem Tempo zerlegt, sortiert nach Größe, und mit 3, 12 und 100 Kreisen verglichen. Ausblick auf Musik- und Bildformate."
+        },
+        {
           "id": "m10c04",
           "title": "Auch vor Sonnenaufgang",
           "format": "U",
@@ -396,6 +404,14 @@
           "seconds": 275,
           "field": "rationalfn",
           "brief": "Trage für 2+1/(x−3) beide Asymptoten ein und ergänze den Symmetriepunkt. Prüfe durch Einsetzen zweier Gegenpunkte. Erwartet sind x=3, y=2 und (3,2)."
+        },
+        {
+          "id": "m10e09",
+          "title": "Unendlich viel in einer Münze",
+          "format": "F",
+          "seconds": 96,
+          "field": "inverse",
+          "brief": "Kehrwert auf dem Zahlenstrahl und als Abbildung r → 1 : r auf jedem Strahl. Geraden, die am Mittelpunkt vorbeigehen, werden zu Kreisen durch ihn. Die Mitte bleibt frei, weil 1 : 0 nicht erklärt ist. Zweimal angewendet ergibt sich r: Die Funktion ist ihre eigene Umkehrung."
         },
         {
           "id": "m10e07",
@@ -614,6 +630,14 @@
           "seconds": 237,
           "field": "moments",
           "brief": "An der Erntewaage entsteht μ=Σx·P(X=x). Die gewichteten quadratischen Abstände ergeben die Varianz. Die Wurzel führt zur ursprünglichen Einheit zurück."
+        },
+        {
+          "id": "m10h08",
+          "title": "Warum der Bus nie kommt",
+          "format": "F",
+          "seconds": 96,
+          "field": "moments",
+          "brief": "Abstände 2 und 18 Minuten, Mittel 10. Eine zufällige Ankunft trifft mit 18 : 20 = 0,9 die große Lücke. Mittlere Wartezeit 0,9 · 9 + 0,1 · 1 = 8,2 min statt 5 min. Dasselbe bei Fahrgästen: 2 und 18 in zwei Bussen, 10 je Bus, 18 von 20 Leuten im vollen."
         },
         {
           "id": "m10h05",
@@ -840,6 +864,14 @@
           "seconds": 201,
           "field": "rate",
           "brief": "Auf s(t)=2t² bleibt t=1 fest. Ein zweiter Messpunkt wandert von t=1+h heran. Für h≠0 ist die Sekantensteigung 4+2h. Die Gerade mit Steigung 4 nähert die Kurve lokal an."
+        },
+        {
+          "id": "m10k08",
+          "title": "Der Berg ohne Steigung",
+          "format": "F",
+          "seconds": 98,
+          "field": "rate",
+          "brief": "Erdkrümmung: 8 cm auf 1 km. f(x) = x² wird bei x = 0,4 unter hundertfacher Lupe zur Geraden mit Steigung 0,8. Gegenbeispiel ist die Takagi-Kurve aus halbierten Zickzacklinien: stetig, zwei Drittel so hoch wie breit, nirgends mit einer Steigung. Bei x = 1/3 sieht sie vierfach vergrößert gleich aus."
         },
         {
           "id": "m10k06",

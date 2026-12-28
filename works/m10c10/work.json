@@ -1,0 +1,32 @@
+{
+  "name": "m10c10",
+  "title": {
+    "de": "Der Vogel aus Kreisen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Trigonometric Functions"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 1.6333333333333333,
+  "summary": {
+    "de": "Kreise, die auf Kreisen fahren. Folge dem letzten Punkt: Können runde Bewegungen einen Vogel zeichnen?"
+  },
+  "description": {
+    "de": "Ein laufender Punkt zeichnet eine Sinuswelle. Setzt du weitere Kreise darauf, werden aus runden Wellen beinahe Ecken. Mit hundert Kreisen entsteht ein Vogel in einem einzigen Zug."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
