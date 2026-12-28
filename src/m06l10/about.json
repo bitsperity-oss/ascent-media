@@ -1,0 +1,32 @@
+{
+  "name": "m06l10",
+  "title": {
+    "de": "Ein Schritt über das Glas hinaus"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 1.3333333333333333,
+  "summary": {
+    "de": "Unter dem Quadratmeter liegt ein ganzes Dach. Wie viel Wasser erreicht die Tonne?"
+  },
+  "description": {
+    "de": "Vom Quadratdezimeter über die waagerechte Projektion des Gewächshauses bis zur Tonne. Im Giebelbild steilere Dachflächen bei gleicher Auffangbreite prüfen. Die erwarteten 24 Liter mit den gemessenen 18 Litern vergleichen und die Frage nach dem Bezugswert öffnen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
