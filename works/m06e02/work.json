@@ -1,0 +1,32 @@
+{
+  "name": "m06e02",
+  "title": {
+    "de": "Eine Null an zwei Orten"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.95,
+  "summary": {
+    "de": "Finde den Unterschied zwischen 0,4 cm, 0,40 cm und 0,04 cm am selben Messband."
+  },
+  "description": {
+    "de": "Ein Zentimeter wird erst in zehn, dann in hundert gleiche Abschnitte geteilt. Auf kleinen Karten stehen die Stellenwerte. Nur wenn die Vier ihren Platz wechselt, rückt auch die Markierung auf dem Band."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
