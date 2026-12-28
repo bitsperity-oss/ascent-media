@@ -44,6 +44,8 @@ Im Bootshaus **6D12** kann die Zahl 3/2 für eine Länge in Metern oder für die
 
 Die Lampe im Schacht **6F12** verbindet in Woche 17 Bruchteile, Einheitenwechsel und vorzeichenbehaftete Größen. Die fünfte Fahrt kommt nach vier Metern an der Starthöhe an. Beim letzten Foto am See bleibt die Lampe stehen. Nun bekommt ein und derselbe Ort zwei unterschiedliche Höhenangaben.
 
+Beim Sonnensegel **6I13** in Woche 27 stehen 15 m Band für den Außenrand zur Verfügung. Beim Zusammenfügen verschwinden zwei Kanten im Inneren. Dieselben Dreiecke liefern drei mögliche Außenlängen. Die gemessene schräge Kante ist gegeben. Der Satz des Pythagoras wird erst später gebraucht. Eine der anderen Aufgaben verlangt eine Ersparnis von null. Das Kind muss entscheiden, ob die kürzeste Lösung schon vorliegt.
+
 Für die Zeitangabe zählt der erste Durchgang. Die anderen Blätter lassen sich später verwenden. Eine ähnliche Aufgabe direkt nach einer Hilfe kann noch durch die Erinnerung an den Hinweis gelingen. Für eine stärkere Probe nach einer Pause ein ganzes neues Blatt wählen und die Rechnung vor dem Prüfen begründen lassen.
 
 Die [Zuordnung](../../tools/math/wochen/plan.js) folgt der Reihenfolge in den Playlists, auch bei später eingefügten Filmen. `node tools/math/wochen/tour.js --all 390-de-calm 1280-de` prüft alle Wochen im Browser einschließlich der Karten, der Seitenverweise und ausgewählter Wiedergabewege.

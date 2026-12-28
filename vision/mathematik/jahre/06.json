@@ -1036,6 +1036,14 @@
           "brief": "Bei zusammengesetzten Figuren verdeckte Seiten weglassen, Lücken abziehen und halbe Kreise richtig zählen. Ergebnis mit Kästchen begrenzen und erst zum Schluss runden."
         },
         {
+          "id": "m06i13",
+          "title": "Die Naht im Sonnensegel",
+          "format": "U",
+          "seconds": 510,
+          "field": "length",
+          "brief": "Zwei gleiche Dreiecke zu einem Sonnensegel verbinden. Stoffbedarf, Außenband und Naht unterscheiden. Aus verbrauchtem Band die verborgene Naht rekonstruieren und einen sparsameren Schnitt prüfen."
+        },
+        {
           "id": "m06i10",
           "title": "Der Zaun am runden Ende",
           "format": "P",

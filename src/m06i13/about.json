@@ -1,0 +1,32 @@
+{
+  "name": "m06i13",
+  "title": {
+    "de": "Die Naht im Sonnensegel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 8.5,
+  "summary": {
+    "de": "Zwei Stoffdreiecke, eine Naht. Wie viel Band kannst du am Außenrand sparen?"
+  },
+  "description": {
+    "de": "Am Bootshaus brauchen wir Schatten. Für das Sonnensegel sind nur noch 15 m Band da. Finde die passende Naht. Berechne auch, wie viele kleine Wimpel in einen großen passen, und verfolge, wie sich die Höhe beim Verschieben der Spitze verhält."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
