@@ -210,6 +210,23 @@ export const walks={
     last:"Zwei Würfel mit je 1 cm Kantenlänge kleben an einer ganzen Seite zusammen. Ein Kind zählt elf Quadratzentimeter für den Anstrich. Was hat es vermutlich gezählt?",
     explain:"Es hat vielleicht nur eine Kontaktfläche abgezogen. An der Naht verschwinden aber zwei Quadrate. Von zwölf bleiben zehn Quadratzentimeter außen. Im Inneren bleiben es zwei Kubikzentimeter.",
     next:"Was geschieht mit der Oberfläche, wenn du einen großen Würfel in acht kleine Würfel teilst und sie auseinanderziehst?"
+  },
+  "6K":{
+    name:"Welcher Tag ist typisch?",field:"median",
+    kit:"Fünf kleine Zettel, ein Stift und 25 Bohnen oder Striche auf Papier. Eine Bohne steht für einen Millimeter Regen.",
+    steps:[
+      {id:"m06k07",name:"Das leere Glas zählt mit",
+        task:"Beschrifte die Zettel mit den fünf Tagen. Lege für die Regenmengen 2, 0, 4, 2 und 17 entsprechend viele Bohnen darauf. Sortiere die Zettel von trocken bis nass.",
+        cue:"Wer liegt in der Mitte? Verteile danach alle Bohnen gleichmäßig auf dieselben fünf Tage. Welchen Wert bekommst du jetzt?",
+        check:"Beim Sortieren kommt der zweite der beiden Tage mit 2 mm in die Mitte. Das ist der Median. Beim Umverteilen gehen 25 Bohnen auf fünf Zettel. Das ergibt den Mittelwert 5 mm. Der trockene Dienstag gehört beide Male dazu."},
+      {id:"m06k08",name:"Eine Schlagzeile für den Schulweg",
+        task:"Die Schulzeitung will wissen, wie lange Sam zur Schule läuft. Schreib für jede Woche die vier Zeiten des Bildes in aufsteigender Reihenfolge auf.",
+        cue:"Finde jeweils die beiden mittleren Plätze. Schau bei der Zeitungsgrafik danach zuerst auf die Zahl am Anfang der Balken.",
+        check:"Die mittleren Paare sind 11 und 12 sowie 13 und 16. Die Mediane liegen bei 11,5 und 14,5 Minuten. Die Mittelwerte aller Zeiten sind 12 und 14 Minuten. Erst ab 10 gezeichnet sehen ihre Balken wie 2 und 4 aus."}
+    ],
+    last:"Stell dir vor, am Freitag wäre das Gerät ausgefallen. Dürftest du dann anstelle der 17 mm einfach 0 mm aufschreiben? Was kannst du für die übrigen vier Tage noch ausrechnen?",
+    explain:"Ein trockener Tag wurde gemessen. Für einen fehlenden Tag kennen wir die Regenmenge gar nicht. Für die anderen vier Tage beträgt der Mittelwert (2 + 0 + 4 + 2) : 4 = 2 mm. Über alle fünf Tage ist er jetzt unbekannt.",
+    next:"Ein Wert auf der Stoppuhr wurde falsch abgeschrieben. Prüfe, welche Mitte auf die Korrektur reagiert."
   }
 };
 export function prepareTrials(topics,plan){

@@ -8,6 +8,7 @@ import { sowing,faucets } from "./sowing.js";
 import { leaf,imagePoint } from "./reflection.js";
 import { cut,doubleArea } from "./cut.js";
 import { timber,takeApart } from "./timber.js";
+import { rain,running } from "./rain.js";
 
 // Plain data and imported pictures stay out of the media packages. The
 // transfer prompt, hint and answer come from exactly the same printed card.
@@ -20,7 +21,8 @@ export const scenes={"6A":beans,
   "6G":sowing,
   "6H":leaf,
   "6I":cut,
-  "6J":timber};
+  "6J":timber,
+  "6K":rain};
 export const later={"6A":jars,
   "6B":walkAround,
   "6C":snail,
@@ -30,7 +32,8 @@ export const later={"6A":jars,
   "6G":faucets,
   "6H":imagePoint,
   "6I":doubleArea,
-  "6J":takeApart};
+  "6J":takeApart,
+  "6K":running};
 export function challenge(topic){
   return {...later[topic.id](),...topic.paper.recall};
 }
