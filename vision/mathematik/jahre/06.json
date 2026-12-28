@@ -529,6 +529,14 @@
           "brief": "3/12 m und 5/12 m auf immer feinere Zehnerskalen übertragen. Aus dem Kürzen und Ergänzen von Primfaktoren beide Richtungen des Kriteriums für endliche Dezimaldarstellungen begründen. Den kleinsten Abstand zur Millimetermarke exakt bestimmen."
         },
         {
+          "id": "m06e14",
+          "title": "Drei Kerben für die Schleuse",
+          "format": "B",
+          "seconds": 480,
+          "field": "decimal",
+          "brief": "Gleiche Primfaktoren kürzen, die Zahl der nötigen Dezimalstellen begründen und alle passenden Kerben einer Skala vorhersagen. Eine falsche Regel an 18 Abschnitten widerlegen. Eine eigene Teilung mit genau drei endlichen inneren Marken entwerfen."
+        },
+        {
           "id": "m06e12",
           "title": "Unendlich viele Neunen",
           "format": "F",

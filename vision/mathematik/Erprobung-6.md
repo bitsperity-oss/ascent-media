@@ -130,6 +130,8 @@ Bei **6E01 · Die Lupe auf dem Lineal** kann das Kind selbst einstellen, welcher
 
 Haltet **6E13 · Zwei Kerben am alten Pegel** nach 57 Sekunden an. „Wenn die nächste Vergrößerung wieder nicht trifft, weißt du dann schon, dass es nie klappt?“ Nach dem Film könnt ihr die 3/12 und 5/12 auf einem 12 cm langen Papierstreifen markieren. „Wieso liegen beide Kerben auf einem Zentimeterstrich, obwohl eine beim Meterstab nie genau einen Dezimalstrich trifft?“ Auf dem kurzen Streifen liegt die obere Kerbe bei 5 cm. Am Pegel sind es 5/12 **eines Meters**. Fragt zuerst, welche Strecke jeweils das Ganze ist.
 
+**Für eine weitere Runde** wählt **6E14 · Drei Kerben für die Schleuse**. Das letzte Bild eignet sich für einen Papiervergleich. Zeichnet zwei gleich lange Strecken mit 12 und 28 gleich großen Abschnitten. „Die erste passende Stelle hat hier die Nummer 3 und dort die Nummer 7. Liegt sie an derselben Stelle?“ Legt die Strecken übereinander. Die Marken liegen jeweils ein Viertel der Strecke vom Start entfernt. Verlängert eine der Strecken und prüft noch einmal, ob derselbe Anteil auch dieselbe Länge bedeutet.
+
 **Auf einem Kassenzettel**
 Schreibt 1,76 € und 48 ct nebeneinander. Wie viel kosten beide Dinge zusammen? Nehmt zum Prüfen **6E05**. Haltet vor dem Tauschen der Zehncentstücke an und fragt, was die kleine Eins in der Rechnung mit den Münzen zu tun hat. Eine Rechnung ganz in Cent ist ein gleichwertiger Weg.
 

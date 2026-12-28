@@ -1,0 +1,63 @@
+import {workedTour} from "../../tools/math/worked-tour.js";
+import {proceed} from "../../tools/math/worksheet.js";
+
+export default async function(ctx){
+  const {frame,assert,snap}=ctx;
+  const {panel,result,tiles,pick,answer,see}=workedTour(ctx);
+  await answer({value:"5/8"},/Markiere/);
+  await pick("N1","N2");
+  await answer({value:"1/8"},/derselben Seite/);
+  await pick("Z1");
+  await answer({value:"5/8"},/dieselbe Primzahl/);
+  await pick("N4");
+  await snap("kuerzen");
+  await answer({value:"15/24"},1);
+  assert.match(await panel.innerText(),/gemeinsamen Teiler/);
+  await answer({value:"5/8"});
+  await see("achtel");
+  await answer({places:2,value:"0,6250",why:"large"},3);
+  assert.match(await panel.innerText(),/genau 3/);
+  await answer({places:3,value:"0,625",why:"three"});
+  await see("mm");
+  await answer({factor:2,value:"0,24"},2);
+  assert.match(await panel.innerText(),/24 Hundertstel/);
+  await answer({factor:"2^3",value:"0.024"});
+  await see("zwei");
+  assert.equal(await tiles.count(),8);
+  await pick("7","3");
+  await answer({count:4},/7\/30/);
+  await pick("7","9","24");
+  await answer({count:4},/übrigen/);
+  await pick("15");
+  await snap("wahl");
+  await answer({count:4},1);
+  await answer({count:9});
+  await see("passen");
+  await answer({n:9,reduced:"1/2",works:5},3);
+  assert.match(await panel.innerText(),/verschwinden beide/);
+  await answer({n:6,reduced:"3/9",works:1},1);
+  assert.match(await panel.innerText(),/noch einmal/);
+  await answer({n:6,reduced:"1/3",works:1});
+  await see("eins",false,/6\/18 wird zu 1\/3/);
+  await panel.locator('[name$="-n"]').fill("15");
+  assert.equal(await panel.locator("[data-check=ok]").count(),1);
+  assert.equal(await result.locator("canvas").count(),0);
+  await answer({n:15,reduced:"1/3",works:1},1);
+  await answer({n:15,reduced:"5/6",works:1});
+  await see("fuenf",true,/15\/18 wird zu 5\/6/);
+  await answer({d:4,first:1,where:"move"},3);
+  await answer({d:20,first:5,where:"even"},2);
+  assert.match(await panel.innerText(),/jeder innere/);
+  await answer({d:12,first:6,where:"even"},1);
+  assert.match(await panel.innerText(),/weiter links/);
+  for(const d of [12,28,44,36]){
+    await panel.locator('[name$="-d"]').fill(String(d));
+    assert.equal(await result.locator("canvas").count(),0);
+    await answer({d,first:d/4,where:"even"});
+    await see("teilung"+d,false,new RegExp(d+" gleich langen.*"+[1,2,3].map(i=>d*i/4).join(", ")));
+  }
+  await frame.getByRole("button",{name:"Zurück",exact:true}).click();
+  assert.equal(await panel.locator('[name$="-n"]').inputValue(),"15");
+  await proceed(frame);
+  assert.equal(await panel.locator('[name$="-d"]').inputValue(),"36");
+}

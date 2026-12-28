@@ -1,0 +1,32 @@
+{
+  "name": "m06e14",
+  "title": {
+    "de": "Drei Kerben für die Schleuse"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 8,
+  "summary": {
+    "de": "Eine alte Messlatte, eine neue Teilung. Prüfe, welche Kerben eine endliche Dezimalzahl treffen, und rette einen Auftrag mit deinem Entwurf."
+  },
+  "description": {
+    "de": "Nimm passende Faktoren aus Zähler und Nenner heraus. Reichen Hundertstel aus? Prüfe, wann jede dritte Kerbe passt, und widerlege eine Vermutung am eigenen Beispiel. Zum Schluss erfindest du eine Messlatte, auf der genau drei innere Kerben eine endliche Dezimaldarstellung in Metern haben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
