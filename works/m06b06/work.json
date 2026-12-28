@@ -1,0 +1,32 @@
+{
+  "name": "m06b06",
+  "title": {
+    "de": "Welche Stücke gehören zusammen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "An Bändern und Bohnen übst du, Anteile anders zu schreiben und zwischen Teil und Ganzem zu wechseln."
+  },
+  "description": {
+    "de": "Sechs kurze Aufgaben führen von einer vorgegebenen Einteilung zum vollständig gekürzten Bruch, zur gemischten Zahl und zurück. Teile 30 Bohnen in gleich große Gruppen. Finde zuletzt einen unbekannten Vorrat allein aus einem Teil."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

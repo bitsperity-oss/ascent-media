@@ -1,0 +1,53 @@
+import { exercise } from "../../shared/math/tasks/exercise.js";
+import { number } from "../../shared/math/tasks/answer.js";
+import { writtenFraction } from "../../shared/math/tasks/written-fraction.js";
+import { reveal } from "../../shared/math/tasks/reveal.js";
+import { repartition,mixedLengths,beanGroups } from "../../shared/math/scenes/equal-lengths.js";
+
+exercise({decoration:false,steps:[
+  {title:"Ein feineres Raster",tag:"Erweitern",
+    question:"Ein Band ist zu 2/3 grün. Du zeichnest 15 gleich lange Abschnitte ein. Welcher Bruch mit dem Nenner 15 beschreibt den grünen Anteil?",
+    widget:reveal(repartition(2,3,15,{alt:"Zwei von drei Feldern des Bands sind grün. Eine senkrechte Marke zeigt das Ende der Farbe.",
+      explain:"Die Enden der gefärbten Abschnitte liegen bei zwei Dritteln und zehn Fünfzehnteln genau übereinander."})),
+    fields:[writtenFraction("fine","Anteil in Fünfzehnteln",2,3,{denominator:15,
+      wrong:"Pro Drittel entstehen fünf kleinere Teile. Im grünen Stück liegen zwei solche Gruppen."})],
+    hint:"Wie oft passt 3 in 15? Mit diesem Faktor wird auch die 2 multipliziert.",
+    solution:"Jedes Drittel zerfällt in fünf gleich lange Abschnitte. Aus 2 von 3 werden deshalb 2 · 5 von 3 · 5. Der neue Bruch ist 10/15."},
+  {title:"Bis es nicht mehr geht",tag:"Kürzen",
+    question:"Auf der nächsten Rolle steht 18/24. Kürze so weit wie möglich. Gib den Bruch mit dem kleinsten möglichen positiven Nenner ein.",
+    widget:reveal(repartition(18,24,4,{alt:"Ein Band ist in 24 gleich lange Felder eingeteilt, 18 davon sind grün.",
+      explain:"Sechs kleine Felder passen in ein großes. Aus 18 Feldern werden drei, aus 24 werden vier."})),
+    fields:[writtenFraction("short","Vollständig gekürzt",18,24,{simplest:true,
+      wrong:"Teile beide Zahlen ohne Rest durch dieselbe Zahl. Passt der neue Anteil noch zur Markierung?"})],
+    hint:"Versuche es erst mit 2. Haben die neuen Zahlen noch einen gemeinsamen Teiler größer als eins?",
+    solution:"18/24 = 9/12 = 3/4. Erst teilen wir beide Zahlen durch 2, dann durch 3. Direkt geht es mit dem größten gemeinsamen Teiler 6. Die Zahlen 3 und 4 haben nur noch die 1 als gemeinsamen Teiler."},
+  {title:"Rollen und Rest",tag:"Mischen",
+    question:"Elf Viertel eines Bands sind gefärbt. Auf eine Rolle passt ein ganzes Band. Schreibe 11/4 als gemischte Zahl, also als Ganze und einen Rest kleiner als eins.",
+    widget:reveal(mixedLengths(11,4,{alt:"Drei gleich lange Bandstücke mit je vier Feldern. Insgesamt sind elf Felder gefärbt.",
+      explain:"Zwei volle Rollen und drei Viertel einer dritten ergeben zusammen elf Viertel."})),
+    fields:[number("full","Ganze Rollen",2,{wrong:"Eine volle Rolle braucht vier Viertel. Wie viele Vierergruppen kannst du aus elf bilden?"}),
+      writtenFraction("rest","Rest in Vierteln",3,4,{denominator:4,wrong:"Ziehe die Viertel der vollen Rollen ab. Der Nenner bleibt vier."})],
+    hint:"Teile 11 durch 4 mit Rest. Der Rest ist der Zähler des Bruchteils.",
+    solution:"11 = 2 · 4 + 3. Darum sind 11/4 genau 2 + 3/4. Geschrieben als gemischte Zahl ergibt das 2 ¾."},
+  {title:"Zurück zu einem Bruch",tag:"Bündeln",
+    question:"Auf der anderen Seite der Werkbank liegen drei ganze Bänder und zwei Fünftel eines weiteren. Schreibe die gesamte gefärbte Länge als einen Bruch in Fünfteln.",
+    widget:reveal(mixedLengths(17,5,{reverse:true,alt:"Drei volle Bänder und zwei Fünftel. Jedes ganze Band ist gleich lang.",
+      explain:"Dreimal fünf Fünftel und noch zwei Fünftel sind zusammen siebzehn Fünftel."})),
+    fields:[writtenFraction("all","Länge in Fünfteln",17,5,{denominator:5,wrong:"Verwandle zuerst jedes ganze Band in fünf Fünftel. Zähle dann alle Fünftel zusammen."})],
+    hint:"Wie viele Fünftel stecken in drei Ganzen?",
+    solution:"Ein Ganzes sind 5/5. Drei Ganze sind 15/5. Mit weiteren 2/5 ergibt das 17/5."},
+  {title:"Zum Aussäen",tag:"Teil",
+    question:"In einer Schale liegen 30 Bohnen. Für das erste Beet brauchst du 3/5 davon. Wie viele Bohnen kommen ins Beet?",
+    widget:reveal(beanGroups(3,5,6,{alt:"Drei Reihen mit je zehn Bohnen.",
+      explain:"Fünf gleich große Gruppen mit je sechs Bohnen. Drei dieser Gruppen gehören ins Beet."})),
+    fields:[number("seeds","Bohnen im Beet",18,{wrong:v=>v==="6"?"Sechs Bohnen sind ein Fünftel. Du brauchst drei Fünftel.":"Teile erst die Bohnen gleichmäßig auf fünf Gruppen auf."})],
+    hint:"Der Nenner verrät die Anzahl gleich großer Gruppen. Der Zähler sagt, wie viele du davon nimmst.",
+    solution:"30 : 5 = 6 Bohnen pro Gruppe. Drei der fünf Gruppen ergeben 3 · 6 = 18 Bohnen."},
+  {title:"Ein Vorrat ohne Etikett",tag:"Ganzes",
+    question:"In einer zweiten Schale sind noch 12 Bohnen. Das sind 2/3 der ursprünglichen Menge. Wie viele Bohnen waren vor dem Aussäen in dieser Schale?",
+    widget:reveal(beanGroups(2,3,6,{reverse:true,alt:"Zwölf Bohnen liegen in zwei gleich großen Gruppen.",
+      explain:"Die zwölf Bohnen bilden zwei Gruppen zu je sechs. Eine dritte gleich große Gruppe vervollständigt den Vorrat."})),
+    fields:[number("total","Ursprünglicher Vorrat",18,{wrong:v=>v==="8"?"Die zwölf sind selbst schon ein Anteil. Der gesuchte Vorrat ist größer.":"Wie viele Bohnen gehören zu einem einzigen Drittel?"})],
+    hint:"Die bekannten 12 Bohnen füllen schon zwei Gruppen. Finde zuerst die Größe einer Gruppe.",
+    solution:"12 : 2 = 6 Bohnen sind ein Drittel. Für drei Drittel brauchen wir 3 · 6 = 18 Bohnen. Zwei der drei Sechsergruppen ergeben wieder 12."}
+],ending:"Zum Anteil gehst du vom Ganzen aus. Auf dem Rückweg ist ein einzelner Teil der Schlüssel zum ganzen Vorrat."});
