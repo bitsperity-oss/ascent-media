@@ -21,6 +21,27 @@ export const walks={
     last:"Auf zwei Zetteln steht 101. Auf einem steht es für fünf Bohnen, auf dem anderen für einhunderteins. Welche Frage musst du stellen, bevor du die Lieferung fertig machst?",
     explain:"Wie viele Bohnen kommen in jede Tüte und wie viele Tüten in jeden Karton? Bei der Zweierregel steht die linke 1 für 2 · 2, bei der Zehnerregel für 10 · 10. Die rechte 1 bleibt eine einzelne Bohne.",
     next:"Wechsle beim nächsten Mal vom Packen zum Honigstand. Die Gläser sollen heil nach Hause kommen."
+  },
+  "6B":{
+    name:"Zwei Streifen",field:"fraction",
+    kit:"Zwei gleich breite Papierstreifen, 24 cm und 10 cm lang. Ein Lineal und ein Stift.",
+    steps:[
+      {id:"m06b01",name:"Wenn eine Hälfte länger ist",
+        task:"Jemand nimmt die Hälfte des langen Streifens. Du bekommst den ganzen kurzen. Wer hat das längere Stück? Tippe zuerst, dann falte und vergleiche.",
+        cue:"Im nächsten Bild haben die Brote andere Längen. Stell sie so ein, dass ein halbes Brot genau so lang ist wie das andere ganze.",
+        check:"Die Hälfte von 24 cm misst 12 cm. Sie ist 2 cm länger als der ganze kurze Streifen. Eine Hälfte von 20 cm würde genau passen. Bei den Broten gelingt der Gleichstand mit 24 cm und 12 cm."},
+      {id:"m06b02",name:"Ein Stück blieb übrig",
+        task:"Lege den kurzen Streifen weg. Falte den langen zweimal zur Hälfte. Verstecke alles außer einem Viertel. Jemand sieht nur dieses Stück und erfährt, dass es ein Viertel ist.",
+        cue:"Wie kann man die ganze Länge finden, ohne den Streifen zu öffnen?",
+        check:"Die zwei Faltungen machen vier gleich lange Stücke. Eines ist 6 cm lang. Ein solches Stück viermal hintereinander ergibt die ursprünglichen 24 cm."},
+      {id:"m06b04",name:"Hinter dem zweiten Pfahl",
+        task:"Auf dem Seil am Teich gilt der Abstand vom ersten zum zweiten Pfahl als eine Einheit. Du gehst sieben Viertelschritte vom Start aus.",
+        cue:"Zeig vor dem Start auf die Stelle, an der du den Ring erwartest.",
+        check:"Nach vier Vierteln bist du am zweiten Pfahl, drei Viertel später bei 7/4. Bis zum dritten Pfahl bleibt ein Viertelschritt."}
+    ],
+    last:"Deine Freundin sagt, sie sei schon drei Viertel gelaufen. Kannst du wissen, ob das mehr als 100 m sind? Erfinde zwei passende Strecken.",
+    explain:"Dazu brauchst du die Länge der ganzen Strecke. Von 80 m sind drei Viertel nur 60 m. Bei 200 m sind es 150 m. Beides passt zu ihrer Aussage.",
+    next:"Auf dem Rundweg kennst du beim nächsten Mal nur ein Wegstück. Reicht das, um die ganze Runde zu finden?"
   }
 };
 export function prepareTrials(topics,plan){
