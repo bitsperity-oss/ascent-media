@@ -35,26 +35,26 @@ function measure({ctx,p,m}){
   const pos=strip(ctx,p,{x,y:74,unit:w*5,wholes:1,amount:1,parts:5,height:74});
   box(ctx,pos(1),74,w,74,p.other,1,p.ink);
   for(let i=0;i<6;i++)label(ctx,"⅕",x+(i+.5)*w,111,{size:31,color:p.paper});
+  // Keep the six equal pieces and their pairing in place. The number above
+  // a piece is its place in the count. Its share of a litre never changes.
+  const vanish=1-m.range(17,18.3);
   for(let i=0;i<3;i++){
-    const t=m.range(2+4*i,4+4*i);
-    group(ctx,{opacity:t},()=>{
-      const u=x+i*2*w;
-      brace(ctx,u,u+2*w,159,29,p.mark,3);
+    const t=m.range(2+4*i,4+4*i),u=x+i*2*w;
+    group(ctx,{opacity:t},()=>brace(ctx,u,u+2*w,159,29,p.mark,3));
+    group(ctx,{opacity:t*vanish},()=>{
       box(ctx,u+1,207,2*w-2,72,p.glow,7,p.ink);
       label(ctx,"⅖",u+w,243,{size:35,color:p.ink});
       label(ctx,i+1,u+w,321,{size:30,color:p.mark});
     });
   }
-  group(ctx,{opacity:m.range(17,21)},()=>{
-    box(ctx,0,0,760,400,p.paper);
-    for(let i=0;i<6;i++){
-      const u=x+(i+.5)*w;
-      box(ctx,u-45,73,90,90,p.soft,9,p.ink);
-      label(ctx,i+1,u,118,{...face,color:p.ink});
-    }
-    for(let i=0;i<3;i++)brace(ctx,x+2*i*w,x+2*(i+1)*w,181,22,p.mark,3);
-    label(ctx,"6 ÷ 2 = 3",380,273,{...face,size:51,color:p.ink});
-    label(ctx,"drei Gruppen zu je zwei Fünfteln",380,346,{...face,size:29,color:p.mark});
+  for(let i=0;i<6;i++)group(ctx,{opacity:m.stagger(i,.36,17.1,.64)},()=>{
+    const u=x+(i+.5)*w;
+    label(ctx,i+1,u,34,{...face,color:p.ink});
+    line(ctx,[[u,55],[u,66]],p.mark,2.4);
+  });
+  group(ctx,{opacity:m.range(19.2,20.8)},()=>{
+    label(ctx,"6 ÷ 2 = 3",380,263,{...face,size:51,color:p.ink});
+    label(ctx,"drei Gruppen zu je zwei Fünfteln",380,337,{...face,size:29,color:p.mark});
   });
 }
 function divide({ctx,p,m}){
