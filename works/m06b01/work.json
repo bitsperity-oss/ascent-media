@@ -1,0 +1,32 @@
+{
+  "name": "m06b01",
+  "title": {
+    "de": "Zwei ganz verschiedene Hälften"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.8333333333333333,
+  "summary": {
+    "de": "Wie kann eine Hälfte größer sein als ein ganzes Brot?"
+  },
+  "description": {
+    "de": "Zwei gleich breite und gleich dicke Kastenbrote können unabhängig voneinander wachsen. Schneide beide in Hälften oder Viertel, lege sie an derselben Kante an und vergleiche die Stücke."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

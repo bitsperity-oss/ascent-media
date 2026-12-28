@@ -1,0 +1,17 @@
+.bench .compare-reading{grid-row:1/3;min-width:0}
+.bench-scales{display:grid;gap:14px;margin-bottom:24px}
+.bench-meter{display:grid;gap:3px;min-width:0}
+.bench-meter>div{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:17px}
+.bench-meter output{font-variant-numeric:tabular-nums;font-weight:600;color:var(--pine)}
+.bench-meter>div>span{display:inline;font-size:17px;font-weight:500;line-height:1.2;margin:0}
+.bench-meter input{min-width:0;width:100%;margin:0;accent-color:var(--pine);cursor:pointer;height:44px}
+.bench-meter button{flex:none}
+@media(max-width:760px){
+ .bench-scales{gap:7px;margin-bottom:14px}
+ .bench .compare-reading strong{font-size:20px}
+ .bench-meter>div>span,.bench-meter output{font-size:16px}
+}
+@media(max-height:500px) and (orientation:landscape) and (min-width:560px){
+ .bench .compare-modes button{min-height:42px}
+ .bench-scales{gap:5px;margin-bottom:10px}
+}
