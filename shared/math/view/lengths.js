@@ -1,14 +1,15 @@
-import { line,box,label,group } from "./draw.js";
+import { line,label,group } from "./draw.js";
+import { rod } from "../material/rod.js";
 import { clamp } from "../core/numbers.js";
 
 // A length stays in model units until it reaches its ruler. Split marks can be
 // added without changing the amount or moving the endpoint.
 export function ruler(ctx,p,{x=80,y,value,unit,fill=p.soft,h=55,text=value,part=0,
-  ink=p.ink,opacity=1,edge=p.ink,size=30,inside=true}){
+  ink=p.ink,opacity=1,edge=p.ink,size=30,inside=true,offset=0}){
   const w=value*unit;
   if(w<=0)return x;
   group(ctx,{opacity},()=>{
-    box(ctx,x,y-h/2,w,h,fill,Math.min(w/2,7),edge);
+    rod(ctx,x,y-h/2,w,h,{fill,edge,unit,offset});
     if(part>0){
       for(let j=part;j<value;j+=part) {
         const u=x+j*unit;

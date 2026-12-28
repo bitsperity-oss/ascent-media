@@ -1,6 +1,16 @@
+import { inspectFilm,inkHints } from "../../tools/math/film-probe.js";
+
 // An invisible separator can turn the remainder r and the next line's
 // lower bound 0 into an apparent product. Measure the rendered ink gap.
 export default async function({assert,frame,jump,snap}) {
+  const frames=await inspectFilm(frame,{at:[36.7,39.4,42.9,141.7,153.4],layers:true});
+  for(const sample of frames.flatMap(row=>row.samples)){
+    const hints=inkHints(sample);
+    assert.ok(hints.traced>=3);
+    assert.deepEqual(hints.covered,[],"Die Leisten dürfen weder Länge noch Rest verdecken");
+    const number=sample.t<100?"30":sample.t<143?"84":"60";
+    assert.ok(sample.ink.some(a=>a.text===number),"Die ursprüngliche Länge bleibt lesbar");
+  }
   await jump(111);
   const formula=frame.locator(".symbol");
   await snap("rest");

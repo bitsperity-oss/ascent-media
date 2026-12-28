@@ -3,7 +3,7 @@ import { group,label,line,box,arrow } from "../../shared/math/view/draw.js";
 import { ruler,measures } from "../../shared/math/view/lengths.js";
 import { paving } from "../../shared/math/view/tiling.js";
 import { remainders } from "../../shared/math/models/groups.js";
-import { mix } from "../../shared/math/core/numbers.js";
+import { measureRods } from "../../shared/math/models/measure-rods.js";
 
 const head={face:"Fraunces",size:34};
 function court({ctx,p,m,index}){
@@ -21,29 +21,28 @@ function court({ctx,p,m,index}){
   }
 }
 function chain(first,second,start,end){
-  const steps=remainders(first,second);
+  const steps=remainders(first,second),unit=600/first;
+  const paths=steps.map(row=>measureRods(row,{unit}));
   return ({ctx,p,m,index})=>{
     const row=steps[Math.min(steps.length-1,Math.floor(index/2))];
     const {a,b,q,r}=row;
-    const u=600/first;
     const k=steps.indexOf(row),base=start+(end-start)*k/steps.length;
     const off=80;
     label(ctx,"Schritt "+(k+1),off,43,{...head,size:28,color:p.ink,align:"left"});
-    ruler(ctx,p,{value:a,y:111,unit:u});
-    ruler(ctx,p,{value:b,y:200,unit:u,fill:p.glow});
-    const reveal=m.range(base+.8,base+4.7);
-    measures(ctx,p,{value:a,unit:u,step:b,y:111,progress:reveal,h:55});
+    const fit=m.range(base+.8,base+4.7);
     const split=m.range(base+4.8,base+6.6);
-    if(r>0){
-      const x=off+q*b*u;
-      group(ctx,{opacity:split},()=>{
-        ruler(ctx,p,{x,value:r,unit:u,y:111,fill:p.mark,ink:p.paper});
-        const drop=m.range(base+7,base+10);
-        ruler(ctx,p,{x:mix(x,off,drop),value:r,unit:u,y:mix(111,289,drop),fill:p.mark,ink:p.paper,opacity:drop});
-      });
-    }
+    const {whole,placed,rest}=paths[k](fit,m.range(base+7,base+10));
+    ruler(ctx,p,{...whole,unit,text:null});
+    label(ctx,a,off/2,whole.y,{...head,size:32,color:p.ink,max:64});
+    for(const rod of placed)ruler(ctx,p,{...rod,unit,fill:p.glow});
     group(ctx,{opacity:split},()=>{
-      label(ctx,a+" = "+q+" · "+b+" + "+r,380,360,{...head,color:p.ink});
+      for(const rod of rest)ruler(ctx,p,{...rod,unit,offset:q*b*unit,fill:p.mark,ink:p.paper});
+    });
+    // The caption records the division. Once the offcut reaches the
+    // lower row, connect the two pairs whose common divisors agree.
+    group(ctx,{opacity:r?m.range(base+9.6,base+11):split},()=>{
+      const relation="ggT("+a+", "+b+") = ggT("+b+", "+r+")";
+      label(ctx,r?relation:a+" = "+q+" · "+b,380,360,{...head,color:p.ink});
       if(!r)label(ctx,"Rest 0",493,200,{...head,color:p.mark});
     });
     for(const [i,s] of steps.entries()){
@@ -59,11 +58,11 @@ function reversible({ctx,p,m}){
   const unit=19,part=m.t>=12&&m.t<32?3:0;
   ruler(ctx,p,{value:30,x:92,y:78,unit,text:part?null:m.t<5?"a = 30":"a",part});
   if(part)label(ctx,"a",57,78,{...head,color:p.ink});
-  const y=156;
+  const y=156,moving=y+cut*94;
   for(let i=0;i<2;i++) {
     const x=92+12*i*unit;
-    ruler(ctx,p,{x,value:12,unit,y:y+cut*118,fill:p.glow,part,text:null});
-    group(ctx,{opacity:m.range(1,4)},()=>label(ctx,"b",x+114,y+cut*118+(part?49:0),{...head,color:p.ink}));
+    ruler(ctx,p,{x,value:12,unit,y:moving,fill:p.glow,part,text:null});
+    group(ctx,{opacity:m.range(1,4)},()=>label(ctx,"b",x+114,moving+(part?49:0),{...head,color:p.ink}));
     if(cut>.05) {
       line(ctx,[[x,y],[x+12*unit-4,y]],p.grid,2,[7,4]);
     }
@@ -79,18 +78,17 @@ function reversible({ctx,p,m}){
   label(ctx,formula,380,355,{...head,size:44,color:p.ink});
 }
 function finish({ctx,p,m}){
-  for(const [i,n] of [30,18,12,6].entries()) {
-    const y=59+82*i;
-    ruler(ctx,p,{value:n,y,unit:18,h:48,inside:false});
-    measures(ctx,p,{value:n,unit:18,step:6,y,h:48,progress:m.range(i*1.7+.3,i*1.7+2.7)});
-  }
-  if(m.t>9){
-    const shift=m.range(9,12);
-    group(ctx,{opacity:shift},()=>{
-      box(ctx,0,0,760,400,p.paper);
-      paving(ctx,p,{x:139,y:66,cols:30,rows:18,side:6,unit:16,progress:m.range(10.3,15)});
-    });
-  }
+  const shift=m.range(9,12);
+  group(ctx,{opacity:1-shift},()=>{
+    for(const [i,n] of [30,18,12,6].entries()){
+      const y=59+82*i;
+      ruler(ctx,p,{value:n,y,unit:18,h:48,inside:false});
+      measures(ctx,p,{value:n,unit:18,step:6,y,h:48,progress:m.range(i*1.7+.3,i*1.7+2.7)});
+    }
+  });
+  group(ctx,{opacity:shift},()=>{
+    paving(ctx,p,{x:139,y:66,cols:30,rows:18,side:6,unit:16,progress:m.range(10.3,15)});
+  });
 }
 
 sequence([
