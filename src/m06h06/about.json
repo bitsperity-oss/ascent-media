@@ -1,0 +1,33 @@
+{
+  "name": "m06h06",
+  "title": {
+    "de": "Ein Dreieck, zwei Namen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Polygons"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.95,
+  "summary": {
+    "de": "Gib Dreiecken alle passenden Namen und zeichne die Höhe auch dort ein, wo sie außerhalb der Figur verläuft."
+  },
+  "description": {
+    "de": "Seitenlängen und Winkel getrennt einordnen. Das gleichseitige Dreieck als Sonderfall erkennen. Höhen bei schräger Grundseite und am stumpfwinkligen Dreieck als Lote auf die Geraden durch die Gegenseiten konstruieren."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
