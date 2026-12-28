@@ -1,0 +1,33 @@
+{
+  "name": "m06h05",
+  "title": {
+    "de": "Die Linie am Brunnen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Zeichne am Gartenweg eine Parallele, fälle das Lot und ziehe mit dem Zirkel einen Kreis für den Brunnen."
+  },
+  "description": {
+    "de": "Hilfslinien und Mittellinie des Geodreiecks gezielt nutzen. Aus dem Durchmesser die Zirkelöffnung bestimmen. Abstände vom Mittelpunkt mit dem Radius vergleichen, um Kreislinie, Kreisfläche und Zwischenraum zu unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
