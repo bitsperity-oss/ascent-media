@@ -1,0 +1,32 @@
+{
+  "name": "m09b08",
+  "title": {
+    "de": "Das längste Dreieck"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Trigonometry"
+  ],
+  "tags": [
+    "msc2020-97g60"
+  ],
+  "minutes": 1.5666666666666667,
+  "summary": {
+    "de": "Wie misst man die Entfernung zu einem Stern, zu dem niemand reisen kann?"
+  },
+  "description": {
+    "de": "Ein Stift springt vor dem Hintergrund, wenn du abwechselnd ein Auge schließt. Mit demselben Trick und zwei Blicken von der Erdbahn wird aus einem winzigen Winkel die Entfernung eines Sterns. Der Tangens macht daraus eine einzige Rechnung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -139,6 +139,14 @@
           "brief": "Eine Rampe steigt 2 m bei 5 m horizontalem Lauf. Die Skala im Gradmodus zeigt, wie die Umkehrfunktion des Tangens aus 0,4 etwa 21,8° macht."
         },
         {
+          "id": "m09b08",
+          "title": "Das längste Dreieck",
+          "format": "F",
+          "seconds": 94,
+          "field": "trig",
+          "brief": "Parallaxe von 61 Cygni, Bessel 1838: p ≈ 0,31″, r = Abstand Erde Sonne, d = r : tan p ≈ 660 000 r ≈ 10,4 Lichtjahre. Heute rund 0,286″ und 11,4 Lichtjahre. Rechter Winkel bei der Sonne. Ein Euro (23,25 mm) erscheint aus 15 km unter 0,31″."
+        },
+        {
           "id": "m09b06",
           "title": "Die Rampe am Steg",
           "format": "P",
@@ -289,6 +297,14 @@
           "brief": "Forme x² in −2(x−3)²+1 um. Protokolliere Verschiebung, Spiegelung und Streckung. Der Scheitel landet bei (3,1), der Punkt (1,1) bei (4,−1)."
         },
         {
+          "id": "m09d08",
+          "title": "Es gibt nur eine Parabel",
+          "format": "F",
+          "seconds": 86,
+          "field": "transform",
+          "brief": "Ähnlichkeit aller Parabeln: Streckung von y = 4x² mit dem Faktor k ergibt y = (4/k)x², bei k = 4 also y = x² und bei k = 16 y = 0,25x². Allgemein a·y = (a·x)². Gegenbeispiel Ellipse."
+        },
+        {
           "id": "m09d04",
           "title": "Eine Ecke ergänzen",
           "format": "E",
@@ -362,6 +378,14 @@
           "seconds": 280,
           "field": "quadratic",
           "brief": "Forme ax²+bx+c=0 für a≠0 zu (2ax+b)²=b²−4ac um. Zeige beide Wurzelzweige und begründe, wann die Formel reelle Lösungen liefert."
+        },
+        {
+          "id": "m09e09",
+          "title": "Das Rechteck, das sich selbst enthält",
+          "format": "F",
+          "seconds": 90,
+          "field": "quadratic",
+          "brief": "x : 1 = 1 : (x − 1), also x² − x − 1 = 0 mit x = (1 ± √5) : 2. Nur 1,618… ist eine Länge. Quadrate mit Seiten im Verhältnis 1 : x, Viertelkreise als Spirale, selbstähnlicher Zoom. Keine Behauptungen über Schönheit oder Natur."
         },
         {
           "id": "m09e04",
@@ -547,6 +571,14 @@
           "brief": "Ein Zylinder mit Radius und Höhe r umfasst einen Kegel vom Bodenmittelpunkt zum Deckel. Auf Höhe z bleibt π(r²−z²), wie in der Halbkugel. Die ganze Kugel fasst 4πr³/3."
         },
         {
+          "id": "m09g12",
+          "title": "Der Ring aus der Erdkugel",
+          "format": "F",
+          "seconds": 94,
+          "field": "space",
+          "brief": "Ringe der Höhe 6 cm: Schnittfläche π(R² − y²) − π(R² − 9) = π(9 − y²), unabhängig von R. Nach Cavalieri Volumen 36π ≈ 113 cm³ wie eine Kugel mit Radius 3 cm. Erde: Dicke am Äquator 9 cm² : 2R ≈ 7 · 10⁻¹¹ m, dünner als ein Atom."
+        },
+        {
           "id": "m09g07",
           "title": "Die Haut der Kugel",
           "format": "E",
@@ -644,6 +676,14 @@
           "seconds": 180,
           "field": "radical",
           "brief": "Die Kurven y=√(x+6) und y=x treffen sich bei 3. Nach dem Quadrieren taucht −2 auf. Der Blick auf den Wertebereich der Wurzel entlarvt die Scheinlösung."
+        },
+        {
+          "id": "m09h08",
+          "title": "Wurzeln ohne Ende",
+          "format": "F",
+          "seconds": 104,
+          "field": "radical",
+          "brief": "x = √(2 + x), x² = x + 2, Kandidaten 2 und −1. Die Folge wächst und bleibt unter 2, weil unter der Wurzel weniger als 4 steht. Gegenfall S = 1 + 2 + 4 + 8 + … mit S = 1 + 2S und S = −1: Die Summe wächst über jede Grenze."
         },
         {
           "id": "m09h06",
@@ -786,6 +826,14 @@
           "seconds": 145,
           "field": "combi",
           "brief": "Ordne vier unterscheidbare Holzvögel in einer Reihe. Begründe die Zahl aller Anordnungen mit einem verzweigten Bild. 4! = 4 · 3 · 2 · 1 = 24."
+        },
+        {
+          "id": "m09j08",
+          "title": "Diese Reihenfolge gab es noch nie",
+          "format": "F",
+          "seconds": 94,
+          "field": "combi",
+          "brief": "3! = 6, 4! = 24, 10! = 3 628 800, 52! ≈ 8 · 10⁶⁷ mit 68 Stellen. 10 Milliarden Menschen mischen seit dem Urknall jede Sekunde: rund 4 · 10²⁷ Stapel, Anteil 5 · 10⁻⁴¹, von der Erdmasse weniger als ein Bakterium. Fast sicher, nicht sicher."
         },
         {
           "id": "m09j04",

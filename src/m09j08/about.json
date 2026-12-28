@@ -1,0 +1,32 @@
+{
+  "name": "m09j08",
+  "title": {
+    "de": "Diese Reihenfolge gab es noch nie"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Combinatorics",
+    "Counting"
+  ],
+  "tags": [
+    "msc2020-97k20"
+  ],
+  "minutes": 1.5666666666666667,
+  "summary": {
+    "de": "Misch einen Kartenstapel. Warum hältst du dann fast sicher etwas Einmaliges in der Hand?"
+  },
+  "description": {
+    "de": "Aus drei Karten werden sechs Reihenfolgen, aus zehn schon über drei Millionen. Bei 52 Karten hat die Anzahl 68 Stellen. Der Film zeigt, wie wenig davon je jemand gesehen haben kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
