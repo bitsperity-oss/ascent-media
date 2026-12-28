@@ -122,7 +122,7 @@ sequence([
     [86,"Zu jedem p erhalten wir einen Prognosebereich für den Anteil. Bei wenigen erwarteten Treffern oder Fehlschlägen kann die Näherung ungenau sein."]
   ]},
   {paint:f=>slice(f),paper:"tide",lines:[
-    [96,"Das Band entsteht wie beim Wärmesensor. Noch kennen wir im Modell die Chance p. Wir lesen von der waagerechten Achse aus senkrecht ab."],
+    [96,"Wie beim Sensor entsteht ein Band. Im Modell ist p bekannt. Lies von der waagerechten Achse senkrecht ab."],
     [103,"Bei p gleich 0,5 ist die Streuung am größten. Die mittlere Zahl der Keimlinge beträgt fünfzig."],
     [109,"Für p gleich 0,8 ist der Standardfehler nur 0,04. Das Band reicht hier von 0,7216 bis 0,8784."],
     [118,"Der beobachtete Anteil 0,8 liegt darin. Das Diagramm zeigt die zusammenhängende Hülle. Bei hundert Samen sind nur Hundertstelschritte möglich."]
@@ -134,7 +134,7 @@ sequence([
   ]},
   {paint:quadratic,paper:"linen",lines:[
     [155,"Wie erhalten wir die Grenzen ohne Ablesen? Halte h fest. Die rechte Seite hängt weiter vom unbekannten p ab."],
-    [162,"Quadriere beide Seiten. Sie sind für alle p zwischen null und eins einschließlich der Ränder nichtnegativ. Die Bedingungen sind also gleichwertig."],
+    [162,"Für 0 ≤ p ≤ 1 sind beide Seiten nichtnegativ. Quadrieren ist hier also eine Äquivalenzumformung."],
     [169,"Setze 0,8 und hundert ein. Bringe alles auf eine Seite. Die quadratische Ungleichung beschreibt den waagerechten Schnitt."],
     [178,"Zwischen den beiden Nullstellen liegen die passenden Parameter, die Grenzen eingeschlossen. Die Zahlen hier sind auf vier Nachkommastellen gerundet."]
   ]},
@@ -143,8 +143,8 @@ sequence([
     [194,"Wer schon in der Wurzel p durch 0,8 ersetzt, erhält ein anderes Intervall. Das wäre keine Umkehrung desselben Bandes."]
   ]},
   {paint:f=>coverage(f,0),paper:"linen",lines:[
-    [203,"Wie oft enthält das Wilson-Intervall den wahren Wert? Setze p gleich 0,8 und untersuche alle möglichen Anzahlen. Gezeigt ist der Ausschnitt ab 55 Keimlingen."],
-    [210,"Genau bei 73 bis 87 Keimlingen liegt 0,8 im jeweiligen Intervall. Addiere im Binomialmodell die Wahrscheinlichkeiten dieser ganzen Zahlen."],
+    [203,"Wie oft deckt das Wilson-Intervall p = 0,8 ab? Prüfe alle Keimzahlen. Im Bild siehst du den Ausschnitt ab 55."],
+    [210,"Bei 73 bis 87 Keimlingen ist 0,8 enthalten. Addiere im Binomialmodell die Chancen dieser Werte."],
     [216,"Die Summe beträgt rund 94,05 Prozent. Wir haben die Überdeckung exakt berechnet und erst für die Anzeige gerundet."]
   ]},
   {paint:f=>coverage(f,1),paper:"tide",lines:[
