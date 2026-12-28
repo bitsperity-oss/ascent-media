@@ -691,6 +691,14 @@
           "brief": "−2² und (−2)² mit ausgeschriebenen Faktoren vergleichen. Das Muster für gerade und ungerade Hochzahlen begründen und den Nullfall prüfen."
         },
         {
+          "id": "m06f13",
+          "title": "Wie dick ist ein Blatt?",
+          "format": "E",
+          "seconds": 192,
+          "field": "power",
+          "brief": "Mit hundert Blättern negative Hochzahlen verstehen. Beim Teilen durch zehn die Reihe über den Exponenten null fortsetzen. Vom Meter bis zu 10⁻⁴ m vergrößern. Modellannahme und Genauigkeit der Messung am Stapel trennen."
+        },
+        {
           "id": "m06f09",
           "title": "Der Rückweg durch die Maschine",
           "format": "K",

@@ -150,6 +150,12 @@ Haltet **6F01 · Der See bei null Grad** nach zwölf Sekunden an. Beide Anzeigen
 **Mit einem Lineal oder einem Papierstreifen**
 Zeichnet eine Skala von −6 bis +6, die nach oben größer wird. Legt einen Stift quer neben die −1 und haltet ihn fest. Schiebt das Papier zwei Striche nach oben. „Wo liest du den Stift jetzt ab? Was hat sich bewegt?“ Die Anzeige fällt auf −3. In **6F11** rückt genau so eine Pegellatte nach oben. Beobachtet, ob das Kind die Wasseroberfläche von der Nullmarke trennt.
 
+**Papier am Lineal · 6F13**
+
+Probiert es mit 50 oder 100 Blättern aus demselben Paket. Legt das Lineal mit der Null an die Unterkante. „Welche Länge würdest du eintragen, wenn die kleinen Striche fehlen würden?“ Lasst das Kind eine eigene Maßeinheit wählen und vergleichen. Ein einzelnes Blatt mit dem Lineal zu messen ist schwierig. Ein Stapel verstärkt die gesuchte Länge. Bei einer Messung mit einem Buch zählt nur der Papierblock ohne die Deckel. Achtet auch auf leere Seiten.
+
+Haltet bei 108 Sekunden an. Jetzt füllen im Film hundert Blätter den ganzen Zentimeter. „Wie viele Blätter passen in den nächsten Ausschnitt, wie viele in den übernächsten?“ Am Ende des Films könnt ihr den Weg zurück gehen. „Wie viele Stapel zu 100 Blättern passen im Modell bis zur Höhe von einem Meter?“
+
 **Die Lampe im Schacht · 6F12**
 
 Zieht eine waagerechte Linie auf einem hochkant liegenden A4-Blatt. Spannt eine Schnur mit einer aufgefädelten Perle senkrecht zur Linie über das Papier. Markiert 5 cm oberhalb der Linie den Start und 15 cm darunter die Wende. Im Modell stehen 10 cm für einen Meter. Schiebt die Perle vom Start zur Wende und wieder zurück. „Kann eine Hälfte der Fahrt abwärts gehen, obwohl die Höhe sich insgesamt gar nicht ändert?“ Die fünfte Fahrt in der Kristallhöhle zeigt genau diesen Fall.

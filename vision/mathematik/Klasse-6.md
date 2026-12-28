@@ -54,6 +54,12 @@ Jeder Strich der Zehnerskala hat zunächst einen Nenner 10, 100, 1000 oder eine 
 
 Die Zusatzfrage zu 0,1666… geht einen Schritt weiter. Ein Wechsel von Metern zu Dezimetern rückt die Vorperiode vor das Komma. Jetzt greift der bekannte Weg. In der eigenen Bestellung entscheidet am Ende die Teilbarkeit durch drei aus **6A** darüber, ob sich die Neuntel zu Dritteln kürzen lassen.
 
+### Wo das Minus steht
+
+[Bayerns LehrplanPLUS für das Gymnasium, M6 1.4](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) verbindet die Bedeutung negativer Hochzahlen mit dem Lesen von Größen im Alltag. Nach **6F08** kennen die Kinder den Unterschied zwischen Minus vor einer Potenz und Minus in der Basis. **6F13** ergänzt das Minus im Exponenten. Vom Meter bis zur Dicke eines Blatts Papier geht es immer wieder durch zehn. Der Weg über den Exponenten null erklärt zuerst den Wert eins, dann die Kehrwerte. Im Bild füllt der unterste Zehntelabschnitt nach der Vergrößerung das ganze Messfenster. Der Gegenstand bleibt gleich.
+
+Die Gesamtmessung verknüpft diesen Weg mit dem Runden aus **6E09**. Bei gleicher Dicke im Modell ergibt sich aus der Stapelhöhe die Dicke jedes einzelnen Blatts. Beim wirklichen Buch erhalten wir eine mittlere Dicke unter dem jeweiligen Druck. Die Rechnung kann fehlende Messgenauigkeit nicht ersetzen. **9C02** und **9C04** greifen Einheit und Exponent später in der Normdarstellung und für eine beliebige positive Basis auf.
+
 ### Wenn die Überschrift die Rechnung nicht verrät
 
 Bei der Einführung bleibt Zeit für mehrere Aufgaben mit demselben Verfahren. Später geht es um die Entscheidung zwischen bekannten Wegen. Eine [randomisierte Unterrichtsstudie von Rohrer, Dedrick, Hartwig und Cheung](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=2) untersuchte gemischte Übungsfolgen in 54 siebten Klassen. Die Gruppe mit mehr Wechseln schnitt in einem späteren Test besser ab. Die [Einschränkungen der Autoren](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=22) betreffen unter anderem die erste Übung eines neuen Verfahrens und die Rückmeldung. Für unsere sechste Klasse ist das ein Anlass zur Erprobung. Wie gut diese konkreten Aufgaben wirken, ist noch offen.

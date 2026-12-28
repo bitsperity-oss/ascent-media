@@ -1,0 +1,32 @@
+{
+  "name": "m06f13",
+  "title": {
+    "de": "Wie dick ist ein Blatt?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.2,
+  "summary": {
+    "de": "Ein Blatt passt zwischen zwei Striche auf dem Lineal. Mit einem Buch, einer Lupe und vier Schritten wird aus der kleinen −4 eine messbare Länge."
+  },
+  "description": {
+    "de": "Wie dick ist das Papier in einem Buch mit 200 Seiten und beidseitigem Druck? Vom Meter geht es viermal ins unterste Zehntel. Die Hochzahl wandert dabei über null ins Negative. Was sie verrät und wie viel wir der Messung am Stapel zutrauen können."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
