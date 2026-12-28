@@ -147,6 +147,25 @@ Legt wie in **6J12** einen Würfel mit 2 cm Kante auf einen Quader von 4 cm mal 
 **Später, ohne Gerät**
 „Ein Würfel mit 4 cm Kantenlänge wird in acht gleiche kleine Würfel zerlegt. Wie verändern sich Holzmenge und Fläche für den Anstrich, wenn wir alle acht auseinanderziehen?“ Ein kleiner Würfel hat eine Kantenlänge von 2 cm. Insgesamt bleiben 64 cm³. Statt 96 cm² liegen jetzt 8 · 24 cm² = 192 cm² frei. Zieht das Kind die Flächen im Inneren ab, könnt ihr den Vorgang rückwärts spielen und die Würfel wieder zusammenschieben.
 
+## Welcher Ausschnitt zählt? · 6K
+
+**Auf der Wiese oder am Tisch, etwa zehn Minuten**
+„Wie viele Gänseblümchen wachsen hier pro Quadratmeter?“ Vereinbart zuerst, auf welche Fläche und welchen Tag sich die Frage bezieht. Entscheidet, ob Pflanzen oder offene Blütenköpfe gezählt werden. Im Film geht es um offene Köpfe. Ein Gänseblümchen kann mehrere tragen. Besprecht bei Pflanzen, woran ihr sie einzeln erkennt. Legt aus vier Meterstücken ein Quadrat, prüft die rechten Winkel und legt vorab mehrere Stellen und eine Randregel fest. Bei **6K01** könnt ihr dafür auch die gezeichnete Wiese nehmen. Vergleicht mit der schönsten Stelle.
+
+Schreibt zu jeder Stelle die Zahl auf, auch die Null. Aus einem fehlenden Zettel folgt keine Null. Nehmt eine zweite Liste für die Frage „Wie viele Felder hatten zwei Köpfe?“ Ein Strich steht dort für ein ganzes Feld. Als Gegenprobe taugt **6K03**, weil sich zwei Fehler in der Summe verstecken. Fragt zuerst nach dem Unterschied zwischen den zwei Listen.
+
+**Mit einem Tabellenprogramm**
+- Für **6K05** und **6K06** kommen unter die Spaltenüberschriften Farbe, Anzahl und Anteil in die Zeilen 2 bis 4 die grünen, gelben und roten Blätter. Von 20 Blättern sind 12 grün, 5 gelb und 3 rot. Probiert in B5 `=B2+B3+B4`, in C2 `=B2/B$5`. Kopiert die zweite Formel zwei Zeilen nach unten und formatiert C als Prozent. Vergleicht 60 %, 25 % und 15 %. Wählt die drei Farben mit den zugehörigen Anzahlen für Säulen und die Farben mit den Anteilen für Balken und Kreis. Die Summenzeile bleibt draußen. Für den Streifen braucht ihr **einen** Balken mit drei gestapelten Abschnitten. Eine Zeile mit drei Werten und ein auf 100 % gestapeltes Balkendiagramm sind ein möglicher Weg.
+- Übernehmt die Schulwegzeiten aus **6K08**. Woche 1 hat 12, 11, 14 und 11 Minuten, Woche 2 hat 16, 11, 13 und 16. Erstellt ein Balkendiagramm für die Mittelwerte von 12 und 14 Minuten. Zeichnet es einmal ab 0 und einmal ab 10. „Warum ist der Weg in der zweiten Zeichnung scheinbar doppelt so lang?“ Die sichtbaren Stücke sind 2 und 4. Die ganze Zeit hat nur um zwei Minuten zugenommen.
+
+**Später, ohne Gerät**
+„Vier Laufzeiten sind 8, 8, 10 und 30 Minuten. Wir berichtigen die 30 auf 14. Welche Mitte ändert sich?“ Die mittleren Plätze bleiben bei 8 und 10, der Median also bei 9. Die Summe sinkt um 16 Minuten. Auf vier Läufe verteilt fällt der Mittelwert um 4 von 14 auf 10 Minuten. Wer für beide Mitten dasselbe erwartet, kann nochmals die fünf Gläser in **6K07** betrachten.
+
+**Eine zweite Sitzung mit Wetter und Saat**
+Nehmt sieben Tageshöchsttemperaturen aus einem lokalen Wetterbericht. Alle sollten denselben Ort und denselben Messzeitraum betreffen. Haltet fest, ob es Messungen oder Vorhersagen sind. Vergleicht etwa den mittleren der sieben sortierten Werte mit dem Abstand vom kleinsten zum größten. Welcher Wert beantwortet die Frage nach den Schwankungen? Bei den fünf Regenhöhen in **6K07** sind Minimum und Maximum 0 und 17 mm, die Spannweite 17 mm, der Median und der häufigste Wert je 2 mm. Gleich verteilt ergeben sich 5 mm pro Tag.
+
+Am Schluss von **6K11** hilft ein Blatt mit vier Feldern für zwei Sorten und zwei Orte. In der Sonne keimen bei A 18 von 20, bei B 5 von 5. Im Schatten sind es bei A 1 von 5, bei B 8 von 20. Addiert erst beide Orte und vergleicht dann jeden für sich. „Wo lagen die meisten Samen von A? Welche Erklärung wäre voreilig?“ Die sonnige Lage hat bei A mehr Gewicht. Im nächsten Versuch bekommen beide Sorten an jedem Ort gleich viele ausgeloste Plätze und dieselbe Pflege. Eine Beobachtung allein sichert keine Aussage über die Ursache.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
