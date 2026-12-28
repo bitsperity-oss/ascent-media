@@ -52,7 +52,7 @@ function example({ctx,p,m}){
     [14,["P = (4 | 2 | 1)    →   ",sq("3"),"+",sq("4"),"+",sq("0"),"= 25"]],
     [21,["M    →    0 < 25"]]],{size:35});
 }
-const tilt=track([0,.52],[11,.27],[19,.27],[27,0],[39,0]);
+const tilt=track([0,.52],[11,.27],[15,.27],[22,0],[39,0]);
 function section({ctx,p,m}){
   sphereSection(ctx,p,{R:5,h:3,x:231,y:207,unit:27,pitch:m.at(tilt),yaw:.13,drop:m.range(5,8),triangle:m.range(12,15)});
   mathLines(ctx,p,m,[[0,["|MP| = R"]],[7,["|MF| = d"]],[14,["|FP| = r"]],
@@ -117,14 +117,14 @@ sequence([
     [111,"Zurück zur Platte. Wir betrachten eine Ebene und einen gemeinsamen Punkt P mit der Kugelfläche. Die Strecke MP hat Länge R."],
     [118,"Das Lot von M auf die Ebene endet in F. Seine Länge d ist der Abstand der Ebene vom Kugelmittelpunkt."],
     [125,"FP liegt ganz in der Ebene. MF steht darauf senkrecht. Nenne die Länge von FP klein r."],
-    [133,"Von der Seite siehst du das rechtwinklige Dreieck in wahrer Größe. Die Hypotenuse ist der Kugelradius. Es gilt R Quadrat gleich d Quadrat plus r Quadrat."],
+    [133,"Von der Seite siehst du das rechtwinklige Dreieck in wahrer Größe. Die Hypotenuse ist der Kugelradius. Es gilt R² = d² + r²."],
     [141,"Jeder Schnittpunkt hat damit denselben Abstand von F. Auch umgekehrt trifft jeder Punkt der Ebene mit diesem Abstand die Kugelfläche. F ist die Kreismitte."]
   ]},
   {paint:number,paper:"meadow",lines:[
     [150,"Schneide unsere Kugel mit der Ebene z gleich vier. Der Mittelpunkt war eins, minus zwei, eins."],
     [156,"Beim Lot auf eine waagerechte Ebene bleiben x und y gleich. Nur die Höhe wird vier."],
     [161,"Der Abstand ist der Betrag von vier minus eins, also drei."],
-    [166,"Das Quadrat des Schnittkreisradius ist 25 minus neun. Der Radius ist vier. Einfach fünf minus drei zu rechnen würde die rechtwinklige Lage übergehen."],
+    [166,"Das Quadrat des Schnittkreisradius ist 25 − 9 = 16. Der Radius ist also 4. Die Rechnung 5 − 3 ließe den rechten Winkel außer Acht."],
     [174,"Auch für eine geneigte Ebene gilt dieselbe Rechnung mit dem Lotfuß."]
   ]},
   {paint:cases,paper:"tide",lines:[
