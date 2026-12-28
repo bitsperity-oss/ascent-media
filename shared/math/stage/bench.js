@@ -8,7 +8,9 @@ import "./bench.css";
 
 // A playground with independently adjustable quantities and a small set
 // of reversible views. Sliders and finger gestures use the same integer
-// input path. No clock runs at rest, and no response is ever graded.
+// input path. A parameter can belong to selected views. Its value
+// survives a switch, while its hidden controls leave the tab order.
+// No clock runs at rest, and no response is ever graded.
 export function bench({parameters,views,read,paint,select,aria,effect,
   width=900,height=500,travel=900,touch="pan-y"}){
   const {content,tools,sound,calm}=mount({layout:"comparison bench",decoration:false});
@@ -27,10 +29,11 @@ export function bench({parameters,views,read,paint,select,aria,effect,
     const field=el("input",{type:"range","aria-label":label,min,max,step:1,value});
     const number=el("output",{"aria-label":"Wert für "+label});
     const change=by=>setTick(field,model[id]+by);
-    controls.append(el("div",{class:"bench-meter"},
+    const meter=el("div",{class:"bench-meter"},
       el("div",{},el("span",{},label),number),
       el("div",{},button(label+" verringern",()=>change(-1),"minus","round"),field,
-        button(label+" erhöhen",()=>change(1),"plus","round"))));
+        button(label+" erhöhen",()=>change(1),"plus","round")));
+    controls.append(meter);
     ranges[id]=field;
     model[id]=value;
     field.oninput=()=>{
@@ -45,6 +48,7 @@ export function bench({parameters,views,read,paint,select,aria,effect,
       sync();
     };
     updates.push(()=>{
+      if(spec.views)meter.hidden=!spec.views.includes(mode);
       const reading=format(model[id],model);
       field.value=String(model[id]);
       field.setAttribute("aria-valuetext",reading);
@@ -84,7 +88,8 @@ export function bench({parameters,views,read,paint,select,aria,effect,
     if(target===mode)return;
     const start=performance.now();
     update(start);
-    const duration=Math.abs(position-target)*travel;
+    // Non-adjacent views may call for a direct cut instead of a pass through every stop.
+    const duration=typeof travel==="function"?travel(position,target):Math.abs(position-target)*travel;
     sound.stop();sound.enable();
     if(effect)effect(sound,mode,target,calm.matches?0:duration/1000);
     else sound.cue("paper",{level:.57});

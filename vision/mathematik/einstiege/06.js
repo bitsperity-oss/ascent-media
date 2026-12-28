@@ -65,4 +65,5 @@ export default {
   m06f09:"Die Maschine hat eine Zahl verschluckt und −8 ausgegeben. Ihr Weg besteht aus zwei Schritten. Beschreibe ihn mit einem Buchstaben und baue den Rückweg so, dass du die verschwundene Zahl wiederfindest.",
   m06f10:"Im Wetterbuch fehlt die erste Messung der Nacht. Rekonstruiere sie aus dem Eintrag um sechs und der Änderung. Achte beim Eintragen darauf, ob der Stand oder sein Abstand zur Null gefragt ist.",
   m06f11:"Am Steg ist die Beschriftung einer Pegellatte verblichen. Das Wetterbuch enthält noch eine einzige gemeinsame Messung. Reicht das, um die anderen Einträge zu retten? Und was passiert, wenn sich die Latte verschiebt?",
+  m06g01:"Ein roter Samen, zwei goldene. Die Gärtnerei braucht mehr von derselben Mischung. Ziehe über die beiden Reihen, fülle nach und vergleiche mit ganzen Portionen. Woran erkennst du, ob der Anteil der roten Samen gleich bleibt?",
 };
