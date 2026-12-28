@@ -31,11 +31,12 @@ export function forestRoute(){
     });
   },1.8);
   const ink="#0e3735",cream="#fff1c7";
-  function background(ctx){
+  function background(ctx,stop=110){
     ctx.drawImage(plate,0,0,760,400);
-    line(ctx,[[left,y],[x(110),y]],"#522e19",6);
-    line(ctx,[[left,y],[x(110),y]],cream,3,[9,8]);
+    line(ctx,[[left,y],[x(stop),y]],"#522e19",6);
+    line(ctx,[[left,y],[x(stop),y]],cream,3,[9,8]);
     for(const [m,title,w] of [[0,"Hof",117],[60,"Steg",118],[110,"Waldtor",162]]){
+      if(m>stop)continue;
       const u=x(m);
       box(ctx,u-w/2,58,w,52,ink,9,cream);
       label(ctx,title,u,85,{color:cream,size:32});

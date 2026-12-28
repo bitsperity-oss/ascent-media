@@ -1,0 +1,32 @@
+{
+  "name": "m06g08",
+  "title": {
+    "de": "Wer kommt zuerst am Steg an?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.5833333333333335,
+  "summary": {
+    "de": "Zwei Wege zum Steg auf einer Uhr. Vergleiche Lauftempo, Pausendauer und Durchschnittsgeschwindigkeit."
+  },
+  "description": {
+    "de": "Weg, Zeit und Geschwindigkeit mit Einheiten verknüpfen. Ein schnellerer Läufer kann später ankommen. Den gesamten Weg einschließlich der Pause auswerten und die Umrechnung von m/s in km/h begründen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
