@@ -6,6 +6,11 @@ export async function attempt(frame,answers) {
     if(await field.first().getAttribute("type")==="radio"){
       await panel.locator('[name$="-'+id+'"][value="'+value+'"]').check();
     } else if(Array.isArray(value)){
+      // An answer is the complete selection. A correction can retract a
+      // distractor from the preceding attempt as well as add a missing item.
+      for(const option of await field.all()){
+        if(await option.isChecked()&&!value.includes(await option.getAttribute("value")))await option.uncheck();
+      }
       for(const v of value) await panel.locator('[name$="-'+id+'"][value="'+v+'"]').check();
     } else await field.fill(String(value));
   }

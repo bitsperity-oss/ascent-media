@@ -1,0 +1,32 @@
+{
+  "name": "m06a08",
+  "title": {
+    "de": "Ein Zaun, zwei Rechenwege"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Wie können drei verschiedene Terme denselben Zaun zählen?"
+  },
+  "description": {
+    "de": "Sechs kleine Beete teilen sich die seitlichen Stäbe. Erst fällt die Entscheidung über den Holzbedarf. Dann lassen sich Klammern, die Reihenfolge der Rechenarten und das Verteilungsgesetz an denselben Stäben prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
