@@ -1,0 +1,32 @@
+{
+  "name": "m06a14",
+  "title": {
+    "de": "Keine Tüte bleibt offen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Divisibility"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Welche Tütengrößen passen zu 126 Bohnen und welche zu 150?"
+  },
+  "description": {
+    "de": "Prüfe jede Packgröße für sich. Die Endziffer und die Summe der Ziffern helfen dir, ganze Lieferungen ohne Rest zu planen. In der zweiten Probe wechselt der Vorrat."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
