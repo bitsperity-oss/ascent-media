@@ -166,6 +166,9 @@ Zeichnet zwei Reihen mit je drei Feldern. Hinten liegt A, vorne B. Stellt sechs 
 
 „Gibt es einen Platz für einen siebten Würfel, ohne dass sich in beiden Ansichten der Umriss ändert?“ Probiert es aus. Hinten in der Mitte verdeckt der Dreierstapel den neuen Würfel von vorn. Von rechts bleibt er hinter dem Zweierstapel verborgen. Dort passt sogar noch ein achter Würfel hin. Was verrät der Blick von oben?
 
+**Ein Stein im Messbecher**
+Nehmt einen glatten Kiesel, einen durchsichtigen Kunststoffmessbecher und Wasser. Lasst oben genug Platz. Notiert den ersten Stand auf Augenhöhe und die Menge zwischen zwei Strichen. Lasst den Stein an einem dünnen Faden langsam ins Wasser. Er soll ganz bedeckt sein. Prüft, ob Wasser übergelaufen ist oder eine Luftblase am Stein hängt. Wartet, bis die Oberfläche ruht. „Wie viele Milliliter ist der Stand gestiegen? Wie viele Kubikzentimeter sind das ungefähr?“ Probiert es wie in **6J14** mit einem weiteren Gefäß. Vergleicht auch den Anstieg in Zentimetern. Sind die Teilstriche zu grob, könnt ihr mehrere Steine zusammen untersuchen. Der Unterschied liefert dann das gemeinsame Volumen.
+
 **Wenn Papier zur Schachtel wird**
 Zeichnet für einen Würfel von 3 cm Kantenlänge und eine Schachtel von 5 cm mal 3 cm mal 2 cm jeweils Grundriss, Aufriss, Schrägbild und Netz. Markiert vor dem Falten zwei Kanten, die sich treffen sollen. Vergleicht mit **6J04** und **6J05**. Zur Kontrolle bei der Schachtel gehören je zwei Rechtecke von 5 mal 3, 5 mal 2 und 3 mal 2 Zentimetern zum Netz. Sie bedecken zusammen 62 cm². Der Würfel braucht 54 cm². Wo liegt bei einem aufgeschnittenen Zylinder der frühere Kreisumfang? Und beim Kegel?
 

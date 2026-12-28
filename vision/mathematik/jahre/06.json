@@ -1135,6 +1135,14 @@
           "brief": "1 000 cm³ sind 1 dm³, 1 000 000 cm³ sind 1 m³, eine Milliarde cm³ sind 1 000 m³. Eine Million Sekunden sind etwa 11,6 Tage, eine Milliarde fast 32 Jahre."
         },
         {
+          "id": "m06j14",
+          "title": "Wie viel Platz nimmt der Kiesel ein?",
+          "format": "E",
+          "seconds": 174,
+          "field": "space",
+          "brief": "Mit der Wasserverdrängung das Volumen eines Bachkiesels bestimmen. Skalen ablesen und in zwei Gefäßen nachvollziehen, warum derselbe Stein den Spiegel verschieden hoch hebt."
+        },
+        {
           "id": "m06j10",
           "title": "Doppelt so lang, achtmal so viel",
           "format": "B",

@@ -1,0 +1,33 @@
+{
+  "name": "m06j14",
+  "title": {
+    "de": "Wie viel Platz nimmt der Kiesel ein?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.9,
+  "summary": {
+    "de": "Am Wasserstand lesen wir ab, wie viel Platz ein Bachkiesel einnimmt. In zwei verschieden breiten Gefäßen steigt das Wasser dabei unterschiedlich hoch."
+  },
+  "description": {
+    "de": "Ein glatter Stein hängt am Faden. Während er langsam eintaucht, folgen wir dem Wasserspiegel bis zum letzten Teilstrich. Mit der Schicht zwischen zwei Wasserständen lässt sich die Rechnung am Quader überprüfen. Eine zweite Messung mit einer anderen Grundfläche und eine eigene Vorhersage schließen den Versuch ab."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
