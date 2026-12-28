@@ -1,0 +1,32 @@
+{
+  "name": "m06g11",
+  "title": {
+    "de": "Die Saat für zwölf Reihen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2.65,
+  "summary": {
+    "de": "Reicht der Saatvorrat? Bestimme die Menge je Reihe und die Anzahl vollständig bepflanzter Reihen."
+  },
+  "description": {
+    "de": "Zwei Vorräte bei festen Reihenlängen prüfen, die Masse über eine Reihe umrechnen und einen Rest von einer weiteren ganzen Reihe unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
