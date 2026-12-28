@@ -227,6 +227,27 @@ export const walks={
     last:"Stell dir vor, am Freitag wäre das Gerät ausgefallen. Dürftest du dann anstelle der 17 mm einfach 0 mm aufschreiben? Was kannst du für die übrigen vier Tage noch ausrechnen?",
     explain:"Ein trockener Tag wurde gemessen. Für einen fehlenden Tag kennen wir die Regenmenge gar nicht. Für die anderen vier Tage beträgt der Mittelwert (2 + 0 + 4 + 2) : 4 = 2 mm. Über alle fünf Tage ist er jetzt unbekannt.",
     next:"Ein Wert auf der Stoppuhr wurde falsch abgeschrieben. Prüfe, welche Mitte auf die Korrektur reagiert."
+  },
+  "6L":{
+    name:"Der letzte Millimeter",field:"space",
+    kit:"Ein Quadrat aus Papier mit 10 cm Seitenlänge, ein Lineal und ein Stift. Wenn du eine gerade, innen 10 cm mal 10 cm große Schale hast, kannst du auch mit Wasser messen.",
+    steps:[
+      {id:"m06l03",name:"Wie hoch wäre der Stapel?",
+        task:"Stell dir einen Quadratmeter vor, auf dem das Wasser einen Millimeter hoch steht. Lege dein Papierquadrat in Gedanken an eine Ecke.",
+        cue:"Wie oft passt dein Quadrat in eine Reihe? Wie viele Reihen verlaufen daneben? Staple die dünnen Wasserschichten in Gedanken.",
+        check:"Zehn mal zehn kleine Quadrate decken die Fläche ab. Hundert Schichten von je 1 mm ergeben 10 cm Höhe. Die Wassermenge füllt genau einen Würfel mit 10 cm Kantenlänge."},
+      {id:"m06l04",name:"Wo sitzt die erste Marke?",
+        task:"Dein Quadrat ist jetzt der Innenboden eines Messgefäßes mit senkrechten Wänden. Du gießt erst 50 ml hinein und dann noch einmal 30 ml.",
+        cue:"Zeichne am Rand beide Wasserstände ein. Markiere vorher die Stelle, an der die Skala beginnt.",
+        check:"Die Skala beginnt am Innenboden. Ein Millimeter Wasser darin sind 100 cm² mal 0,1 cm, also 10 cm³ oder 10 ml. Die beiden Marken gehören deshalb zu 5 mm und 8 mm."},
+      {id:"m06l05",name:"Mach die Probe ohne Stapel",
+        task:"Jemand glaubt nicht, dass die dünne Wasserschicht eines Quadratmeters einen ganzen Liter füllt. Zeichne einen flachen Quader und schreibe alle drei Kantenlängen in Zentimetern an.",
+        cue:"Welche Rechnung bestätigt die Idee mit dem Stapel? Wo dürfte beim Stapeln keine Lücke bleiben?",
+        check:"100 cm mal 100 cm mal 0,1 cm ergeben 1000 cm³. Das ist ein Liter. Wenn beim Stapeln Luft zwischen den Plättchen bleibt, enthält der hohe Quader auch diese Luft."}
+    ],
+    last:"Auf dein Papierquadrat fallen in Gedanken 8 mm Regen. Nebenan steht ein Gefäß mit doppelt so großer waagerechter Öffnung. Beide fangen alles auf. Hat es dort doppelt so viel geregnet?",
+    explain:"Es sind an beiden Orten 8 mm Regen. Auf 100 cm² fallen 80 ml, auf 200 cm² fallen 160 ml. Die größere Öffnung erklärt den Unterschied. Die Wasserhöhe im Gefäß hängt außerdem von seiner Form ab.",
+    next:"Bei der nächsten Messung kommt weniger Wasser an als erwartet. Reicht eine einzige Messung, um zu wissen, warum es fehlt?"
   }
 };
 export function prepareTrials(topics,plan){
