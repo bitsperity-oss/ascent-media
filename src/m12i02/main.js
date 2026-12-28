@@ -84,13 +84,13 @@ function mirror({ctx,p,m}){
 const nLen=root([pow("a",2),"+",pow("b",2),"+",pow("c",2)]);
 sequence([
   {paint:string,paper:"meadow",lines:[
-    [0,"Über einem gleichmäßig geneigten Hang hängt ein Punkt P. Ein Faden führt von dort senkrecht zum waagerechten Boden nach unten, bis er den Hang trifft."],
+    [0,"Über einem ebenen Hang hängt P. Von hier fällt ein Faden lotrecht nach unten, bis er den Hang trifft."],
     [8,"Schiebe das untere Ende Q am Hang entlang. Der gespannte Faden wird kürzer und dann wieder länger. Welcher Weg braucht am wenigsten Faden?"],
     [16,"Wir vermuten den kürzesten Weg dort, wo der Faden im rechten Winkel auf den Hang trifft. Diesen Fußpunkt nennen wir F."]
   ]},
   {paint:triangle,paper:"linen",lines:[
     [25,"Drehe die Ansicht, bis du genau auf das Dreieck schaust. Ist PF ein Lot auf die Ebene, dann steht es auch senkrecht auf FQ."],
-    [33,"Q ist ein beliebiger anderer Punkt der Ebene. Nach Pythagoras ist das Quadrat der schrägen Strecke c gleich der Summe der beiden Kathetenquadrate."],
+    [33,"Wähle einen anderen Punkt Q der Ebene. Nach Pythagoras ist c² die Summe der beiden Kathetenquadrate."],
     [41,"Für Q ungleich F ist b positiv. Also ist c größer als a. Das gilt auch für Punkte neben der eingezeichneten Hanglinie."],
     [49,"Damit ist jeder andere Weg länger. Liegt P selbst in der Ebene, ist der Abstand null und P sein eigener Lotfuß. Wie finden wir F rechnerisch?"]
   ]},
@@ -113,7 +113,7 @@ sequence([
   ]},
   {paint:rows([[0,"h = ê · (P − A)"],[7,["h =",frac("n · P − n · A","|n|")]],
     [14,["h =",frac("n · P − d","|n|")],"n · A = d"],[21,"Abstand = |h|"]],36),paper:"tide",lines:[
-    [144,"Um die Höhe h zu messen, verwenden wir unsere Projektion. Das Vorzeichen hält fest, auf welcher Seite von A der Punkt in Normalenrichtung liegt."],
+    [144,"Die Projektion liefert die gerichtete Höhe h. Das Vorzeichen zeigt, auf welcher Seite der Ebene der Punkt liegt."],
     [152,"Verteile das Skalarprodukt und schreibe ê als n durch seine Länge."],
     [160,"Weil A auf der Ebene liegt, ist n mal A gleich d. Der gewählte Hilfspunkt fällt aus der Formel heraus."],
     [168,"Setze also P links in die normierte Gleichung ein. Du erhältst die gerichtete Höhe. Der gewöhnliche Abstand ist ihr Betrag."]
@@ -121,13 +121,13 @@ sequence([
   {paint:sides,paper:"night",lines:[
     [177,"Wandert X von F aus fünf Einheiten in die gewählte Richtung, erscheint die Höhe plus fünf."],
     [185,"Auf dem Weg zurück schrumpft die Höhe. Direkt in der Ebene sind die Höhe und der Abstand null."],
-    [193,"Jenseits der Ebene wird die Höhe negativ. Der Abstand wächst wieder. Drehen wir die Normale um und wechseln auch das Vorzeichen von d, tauschen die Seiten ihre Vorzeichen."]
+    [193,"Jenseits der Ebene wird h negativ. Der Abstand wächst wieder. Ersetze n und d durch −n und −d. Das kehrt nur das Vorzeichen von h um."]
   ]},
   {paint:rows([[0,"E   3x + 4z = 10"],[6,"P(5 | 2 | 5)"],[13,["h =",frac("3 · 5 + 4 · 5 − 10",5),"= 5"]],[21,"F = (5 | 2 | 5) − (3 | 0 | 4) = (2 | 2 | 1)"]],35),paper:"meadow",lines:[
     [202,"Rechnen wir den Faden vom Anfang nach. Unsere Ebene ist unabhängig von y. Sie steigt oder fällt ausschließlich mit x."],
     [210,"P hat die Koordinaten fünf, zwei, fünf. Der Wert drei mal fünf plus vier mal fünf ist fünfunddreißig."],
-    [218,"Ziehe zehn ab und teile durch die Normalenlänge fünf. Der kürzeste Faden misst fünf Meter. Der anfangs vertikale Faden war sechs Komma zwei fünf Meter lang."],
-    [226,"Gehe von P fünf Einheiten entgegen ê. Hier entspricht das genau dem Abziehen von n. F hat die Koordinaten zwei, zwei, eins. Die Probe ergibt sechs plus vier gleich zehn."]
+    [218,"Ziehe zehn ab und teile durch die Normalenlänge fünf. Der kürzeste Faden misst 5 m. Der vertikale Faden war 6,25 m lang."],
+    [226,"Gehe von P fünf Schritte entgegen ê. Hier ziehst du dafür genau n ab. Der Lotfuß ist F(2 | 2 | 1). Die Probe ergibt 6 + 4 = 10."]
   ]},
   {paint:mirror,paper:"linen",lines:[
     [235,"Allgemein bringt uns P minus h mal ê genau auf die Ebene. Bei negativer Höhe kehrt der Schritt automatisch seine Richtung um."],
