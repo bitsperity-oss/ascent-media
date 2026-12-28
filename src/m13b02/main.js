@@ -117,13 +117,13 @@ sequence([
     [48,"Dreht sich die ganze Dreiecksfläche einmal um die Achse, dann füllt sie den Kegel. Eine einzelne schräge Linie würde nur die Mantelfläche zeichnen."]
   ]},
   {paint:section,paper:"linen",lines:[
-    [59,"Sieh nur auf die Strecke bei x = 2. Links betrachtest du sie schräg, rechts blickst du längs der Achse auf denselben Schnitt. Die Strecke überstreicht eine Kreisscheibe."],
+    [59,"Bei x = 2 überstreicht die Strecke eine Kreisscheibe. Links siehst du den Schnitt schräg, rechts blickst du entlang der Achse darauf."],
     [68,"An dieser Stelle ist der Radius eins. Die Kreisfläche beträgt π Quadratzentimeter. Die Dicke der idealen Schnittfläche ist null."],
     [77,"Wandern wir zur Öffnung. Ein doppelter Radius vervierfacht die Fläche. Volumen aus Radien allein zu summieren würde genau diesen Effekt verlieren."],
     [87,"Jeder Schnitt steht senkrecht zur x-Achse. Vom kreisförmigen Querschnitt merken wir uns seine Fläche als Funktion von x.","A(x) = π · r(x)²"]
   ]},
   {paint:slice,paper:"meadow",lines:[
-    [96,"Gib der Scheibe bei zwei die Dicke eins. Halte den Radius auf dieser Strecke fest. Der Zylinder passt hinein, aber zwischen seinem Rand und der Kegelwand fehlt etwas."],
+    [96,"Gib der Scheibe bei x = 2 die Dicke eins. Bei festem Radius entsteht ein Zylinder. Zwischen ihm und der Kegelwand bleibt eine Lücke."],
     [105,"Wir machen den Streifen schmaler. Mit einem Viertel der Dicke bleibt ein Viertel des Zylindervolumens."],
     [114,"Die Einheiten helfen. Aus Fläche mal Dicke wird ein Volumen. Die kleine Änderung des echten Radius im Streifen vernachlässigen wir zunächst.","cm² · cm = cm³"],
     [123,"Wenn wir noch andere Streifen betrachten, brauchen wir jedes Mal ihren eigenen Radius. Nur die Dicke soll für alle gleich sein."]
