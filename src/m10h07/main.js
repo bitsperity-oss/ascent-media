@@ -3,7 +3,8 @@ import { number,choice } from "../../shared/math/tasks/answer.js";
 import { measured } from "../../shared/math/tasks/measurement.js";
 import { handles } from "../../shared/math/tasks/handles.js";
 import { turnedFruit } from "../../shared/math/material/turned-fruit.js";
-import { line,label,dot,box } from "../../shared/math/view/draw.js";
+import { box,dot,label,line,polygon } from "../../shared/math/view/draw.js";
+import { reveal } from "../../shared/math/tasks/reveal.js";
 
 const fruit=turnedFruit(),X=x=>114+133*x;
 const distances=handles({
@@ -33,6 +34,28 @@ const distances=handles({
     if(model.done)label(ctx,"μ = 2",380,108,{size:33,color:p.ink});
   }
 });
+const beam=reveal({paper:"tide",duration:3,alt:"Zahlenstrahl von 0 bis 4. Bei 1 steht der Anteil 2/3, bei 4 der Anteil 1/3.",
+  explain:({done})=>done?"Zwei Gewichte im Abstand 1 halten ein Gewicht im Abstand 2 im Gleichgewicht.":"Drei gleich schwere Gewichte. Zwei liegen bei 1, eines bei 4. Wo muss die Stütze hin?",
+  paint({ctx,p,m,model}){
+    const y=254;
+    line(ctx,[[X(0)-30,y],[X(4)+30,y]],p.ink,7);
+    for(let i=0;i<=4;i++){
+      line(ctx,[[X(i),y],[X(i),y+16]],p.ink,3);
+      if(!(model.done&&i===2))label(ctx,i,X(i),y+42,{size:29,color:p.ink});
+    }
+    if(model.show)for(const [i,[x,k]] of [[1,0],[1,1],[4,0]].entries()){
+      const t=m.stagger(i,.5,.1,.9),top=y-54-54*k-90*(1-t);
+      ctx.save();ctx.globalAlpha*=t;
+      box(ctx,X(x)-37,top,74,50,x===1?p.mark:p.other,9);
+      ctx.restore();
+    }
+    label(ctx,"2/3",X(1),model.show?108:206,{size:32,color:p.mark});
+    label(ctx,"1/3",X(4),model.show?162:206,{size:32,color:p.other});
+    if(model.done){
+      polygon(ctx,[[X(2),y+5],[X(2)-32,y+66],[X(2)+32,y+66]],p.mark);
+      label(ctx,"μ = 2",X(2),y+101,{size:33,color:p.ink});
+    }
+  }});
 shortTest({decoration:false,lead:"Eine Pflanze trägt mit gleicher Wahrscheinlichkeit 0 oder 4 Früchte.",
   steps:[{title:"Zwei Wege zur Mitte",question:"Markiere auf beiden Strecken den Abstand vom jeweiligen Ertrag zur Mitte. Gib die Kennzahlen ein und deute die Mitte.",
     widget:distances,
@@ -43,7 +66,7 @@ shortTest({decoration:false,lead:"Eine Pflanze trägt mit gleicher Wahrscheinlic
       choice("seen","Wie oft tritt μ bei einer einzelnen Pflanze ein?",{half:"Mit Wahrscheinlichkeit 1/2.",never:"Nie. Nur die beiden Randwerte haben positives Gewicht.",always:"Sicher, da beide Gewichte gleich sind."},"never",{wrong:"Welche möglichen Erträge sind angegeben?"})],
     hint:"Halbiere die Strecke von 0 bis 4. Überlege, ob die Mitte auch in der Liste der Erträge steht.",
     solution:"Der Erwartungswert ist 2. Die Abstände betragen beide 2. Varianz = ½ · 4 + ½ · 4 = 4 und σ = 2. P(X = 2) = 0. Bei sehr vielen unabhängigen Pflanzen kann die durchschnittliche Ernte trotzdem nahe 2 liegen."}]},
-  {title:"Eine andere Sorte",question:"Eine Pflanze trägt mit Wahrscheinlichkeit 2/3 genau eine Frucht, sonst vier. Bestimme μ, Varianz und σ. Runde nur σ auf drei Nachkommastellen.",
+  {title:"Eine andere Sorte",widget:beam,question:"Eine Pflanze trägt mit Wahrscheinlichkeit 2/3 genau eine Frucht, sonst vier. Bestimme μ, Varianz und σ. Runde nur σ auf drei Nachkommastellen.",
     fields:[number("m","Erwartungswert",2,{wrong:"Eine Frucht ist jetzt doppelt so wahrscheinlich wie vier."}),
       number("v","Varianz",2,{wrong:"Gewichte die beiden quadrierten Abstände diesmal verschieden."}),
       measured("s","Standardabweichung",Math.sqrt(2),{tolerance:.0005,wrong:"Ziehe die Wurzel, etwa mit sqrt(...)."})],

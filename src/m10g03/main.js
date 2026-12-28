@@ -39,11 +39,11 @@ const sheet=countTable({table:data,...names,caption:"Anzahl der Bäume",
 exercise({decoration:false,
  lead:"Von 60 Bäumen stehen 20 am Bach. 15 tragen Moos, davon 10 am Bach. Jeder Baum wird mit derselben Wahrscheinlichkeit ausgewählt. B steht für Bachnähe, M für Moos.",
  steps:[
- {title:"Stimme die Ränder ab",question:"Ergänze die vier inneren Felder und beide fehlenden Randsummen. Zähle jeden Baum genau einmal. Wie viele Bäume haben mindestens eines der beiden Merkmale?",
+ {tag:"Vier Felder",title:"Stimme die Ränder ab",question:"Ergänze die vier inneren Felder und beide fehlenden Randsummen. Zähle jeden Baum genau einmal. Wie viele Bäume haben mindestens eines der beiden Merkmale?",
   ...sheet,fields:[number("union","Bachnähe oder Moos oder beides",25,{wrong:"Addiere 20 und 15. Dabei zählst du die zehn gemeinsamen Bäume doppelt. Alternativ nimm alle außer den 35 ohne beide Merkmale."})],
   hint:"Beginne mit der Schnittmenge. Ziehe sie einmal von der ersten Zeilensumme und einmal von der ersten Spaltensumme ab.",
   solution:"Am Bach sind es 10 mit und 10 ohne Moos. Abseits sind es 5 mit und 35 ohne Moos. Insgesamt stehen 40 abseits und 45 tragen kein Moos. 20 + 15 − 10 = 25 Bäume erfüllen mindestens eine Bedingung."},
- {title:"Wechsle die Auswahl",question:"Berechne die Anteile als Brüche. Beginne mit allen Bäumen. Beschränke die Auswahl dann auf die Bäume am Bach. Kehre zum Schluss die Bedingung um.",
+ {tag:"Auswahl",title:"Wechsle die Auswahl",question:"Berechne die Anteile als Brüche. Beginne mit allen Bäumen. Beschränke die Auswahl dann auf die Bäume am Bach. Kehre zum Schluss die Bedingung um.",
   paper:"linen",alt:"Am Bach zehn mit und zehn ohne Moos. Abseits fünf mit und 35 ohne Moos.",
   paint({ctx,p,model}){
     fourFields(ctx,p,data,{...names,unit:"Bäume",y:20,h:65,row:0,numerator:[0,0]});
@@ -55,7 +55,7 @@ exercise({decoration:false,
     choice("dep","Sind B und M unabhängig?",{yes:"Ja, weil es gleich viele Bäume am Bach mit und ohne Moos gibt.",no:"Nein. Der Anteil mit Moos am Bach weicht vom Anteil mit Moos insgesamt ab."},"no",{wrong:"Vergleiche P(M | B) mit P(M), nicht die beiden Felder in einer Zeile."})],
   hint:"Unabhängigkeit bei P(B) > 0 bedeutet, dass die Information B die Wahrscheinlichkeit von M nicht ändert.",
   solution:"P(M) = 15/60 = 1/4. Aber P(M | B) = 10/20 = 1/2. Das ist doppelt so viel. B und M sind in der Auswahl abhängig. Die umgekehrte Bedingung ergibt 10/15 = 2/3."},
- {title:"Wie sähe Unabhängigkeit aus?",question:"Lass beide Randsummen gleich. Wie viele der 60 Bäume müssten für Unabhängigkeit zugleich am Bach stehen und Moos tragen? Welche Aussage ist durch die tatsächlichen Zahlen gedeckt?",
+ {tag:"Vergleich",title:"Wie sähe Unabhängigkeit aus?",question:"Lass beide Randsummen gleich. Wie viele der 60 Bäume müssten für Unabhängigkeit zugleich am Bach stehen und Moos tragen? Welche Aussage ist durch die tatsächlichen Zahlen gedeckt?",
   paper:"dusk",alt:"Für Unabhängigkeit muss die Wahrscheinlichkeit beider Merkmale das Produkt der Einzelwahrscheinlichkeiten sein.",
   paint({ctx,p,model}){
     notation(ctx,p,"P(B ∩ M) = P(B) · P(M)",380,72,{size:40});

@@ -13,7 +13,7 @@ const center=track([0,[339,237]],[9,[365,209]],[19,[380,200]],[25,[380,200]],[33
 const zoom=track([0,1.24],[11,1.05],[19,1],[25,1],[34,1.59],[42,1.59],[52,1.01]);
 function lay({ctx,m}){
   const z=m.at(zoom),[u,v]=m.at(center);
-  group(ctx,{x:380-z*u,y:200-z*v,sx:z},()=>{
+  group(ctx,{x:380-z*u,y:Math.min(0,200-z*v),sx:z},()=>{
     water(ctx,m.reduced?1:m.t);
     group(ctx,{x:216,y:36},()=>{
       box(ctx,-230,177,280,b,"#102d3080");

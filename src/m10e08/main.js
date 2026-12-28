@@ -22,7 +22,7 @@ const expr=[pow(parens("x − 2"),2),"+ 1"];
 exercise({decoration:false,
  lead:"Ein Schieber läuft bis zum Anschlag bei x = 2. Seine Anzeige folgt y = (x − 2)² + 1. Du siehst nur die Anzeige. Aus ihr sollst du die Position x ≤ 2 bestimmen.",
  steps:[
- {title:"Ein Anschlag, zwei rechnerische Lösungen",question:"Wie klein kann die Anzeige werden? Bestimme bei der Anzeige 5 die zulässige Position und die zweite, mechanisch ausgeschlossene Position.",
+ {tag:"Anschlag",title:"Ein Anschlag, zwei rechnerische Lösungen",question:"Wie klein kann die Anzeige werden? Bestimme bei der Anzeige 5 die zulässige Position und die zweite, mechanisch ausgeschlossene Position.",
   paper:"linen",alt:"Die Parabel hat den Scheitel (2 | 1). Der Bereich rechts von x = 2 ist gestrichelt.",
   paint({ctx,p,model}){
     coordinateWindow(ctx,p,g,{size:21});
@@ -39,7 +39,7 @@ exercise({decoration:false,
     number("other","Ausgeschlossenes x für y = 5",4,{wrong:"Die zweite Lösung liegt ebenso weit rechts von zwei."})],
   hint:"Ziehe eins ab. Ein Quadrat ist vier, wenn seine Basis zwei oder minus zwei ist.",
   solution:"Das Minimum 1 entsteht bei x = 2. Bei der Anzeige 5 ist (x − 2)² = 4. Also x = 0 oder x = 4. Nur null ist höchstens zwei. Bei noch weiter links liegenden Positionen wächst die Anzeige ohne Grenze."},
- {title:"Schreibe die Umkehrfunktion",question:"Für welche Anzeigen y funktioniert der Rückweg? Gib x als Term in y ein. Verwende √(…) oder sqrt(…). Begründe das Vorzeichen.",
+ {tag:"Umkehrung",title:"Schreibe die Umkehrfunktion",question:"Für welche Anzeigen y funktioniert der Rückweg? Gib x als Term in y ein. Verwende √(…) oder sqrt(…). Begründe das Vorzeichen.",
   widget:reveal({paper:"tide",duration:4,alt:"Der linke Ast mit der Marke (0 | 5) wartet an der Diagonalen y = x.",
     explain:"Durch die Spiegelung kommt (0 | 5) nach (5 | 0). Der Wurzelgraph beginnt bei (1 | 2) und fällt nach rechts.",
     paint({ctx,p,m,model}){
@@ -57,7 +57,7 @@ exercise({decoration:false,
     choice("why","Begründung",{a:"x − 2 ist nie positiv. Daher ist es das Negative der nichtnegativen Wurzel.",b:"Die Quadratwurzel liefert immer die kleinere der beiden Lösungen.",c:"Zu y > 1 sind beide Vorzeichen erlaubt."},"a",{wrong:"Die Wurzel selbst ist nichtnegativ. Entscheidend ist das Vorzeichen von x − 2."})],
   hint:"Aus (x − 2)² = y − 1 folgt |x − 2| = √(y − 1). Wie löst du den Betrag für x ≤ 2 auf?",
   solution:"Auf der linken Seite gilt x − 2 ≤ 0. Darum ist 2 − x = √(y − 1). Also x = 2 − √(y − 1) für y ≥ 1. Die Umkehrung hat die Wertemenge (−∞, 2]. Bei y = 5 erhältst du wieder x = 0."},
- {title:"Prüfe beide Richtungen",question:"Bezeichne die Rückrechnung mit r. Welche Vereinfachung gilt für alle x ≤ 2? Warum kommt auch jede Anzeige y ≥ 1 zurück? Gib zum Schluss den Punkt des Graphen von r für die Anzeige 10 an.",
+ {tag:"Probe",title:"Prüfe beide Richtungen",question:"Bezeichne die Rückrechnung mit r. Welche Vereinfachung gilt für alle x ≤ 2? Warum kommt auch jede Anzeige y ≥ 1 zurück? Gib zum Schluss den Punkt des Graphen von r für die Anzeige 10 an.",
   paper:"dusk",alt:"Die Rückrechnung nach dem Messen ergibt 2 minus Wurzel aus (x − 2)². Die Messung nach der Rückrechnung ergibt (−√(y − 1))² + 1.",
   paint({ctx,p,model}){
     const rows=[["r(f(x))","=","2 −",root(pow(parens("x − 2"),2))],["f(r(y))","=",pow(parens(["−",root("y − 1")]),2),"+ 1"]];

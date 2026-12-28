@@ -3,7 +3,7 @@ import { number,choice } from "../../shared/math/tasks/answer.js";
 import { polynomial } from "../../shared/math/core/expression.js";
 import { notation,pow } from "../../shared/math/view/notation.js";
 import { book } from "../../shared/math/view/book.js";
-import { label } from "../../shared/math/view/draw.js";
+import { box,label } from "../../shared/math/view/draw.js";
 
 const whole=(text,min)=>{
   const x=polynomial(text)[0];
@@ -13,6 +13,16 @@ const f=n=>n.mul(n).add(n).add(11);
 const factor=(id,name)=>number(id,name,null,{check:text=>!!whole(text,2)||"Ein echter Faktor muss hier eine ganze Zahl größer als 1 sein."});
 function given(v,key,min=0){
   try{return whole(v[key]??"",min);}catch{return null;}
+}
+function verdict({ctx,p,model}){
+  for(let i=0;i<14;i++){
+    const j=i%7,k=Math.floor(i/7),x=70+j*91,y=92+k*116,prime=i<10,bad=i===12;
+    box(ctx,x,y-38,76,76,prime?p.other:bad?p.mark:p.soft,12);
+    label(ctx,prime?i:bad?"n":"…",x+38,y,{size:32,color:prime||bad?p.paper:p.ink});
+  }
+  label(ctx,"0 bis 9 prim",220,305,{size:28,color:p.other});
+  label(ctx,"dein n nicht prim",520,305,{size:28,color:p.mark});
+  label(ctx,model.done?"Mindestens ein Gegenfall. Mehr wissen wir noch nicht.":"Was folgt für alle n zusammen?",380,356,{size:26,max:700,color:p.ink});
 }
 exercise({decoration:false,
   lead:"Vermutung für n = 0, 1, 2, … Die Zahl f(n) = n² + n + 11 ist immer eine Primzahl. Die ersten zehn Werte sind tatsächlich prim.",
@@ -40,7 +50,7 @@ exercise({decoration:false,
     },
     hint:"Schreibe f(n) als n(n + 1) + 11. Wann ist einer der beiden aufeinanderfolgenden Faktoren gleich 11?",
     solution:"Für n = 10 erhalten wir 100 + 10 + 11 = 121 = 11 · 11. Auch n = 11 mit 143 = 11 · 13 funktioniert. Jeder passende Gegenfall widerlegt die Vermutung."},
-    {title:"Was folgt daraus?",tag:"Logik",question:"Kreuze die genaue Verneinung der ursprünglichen Vermutung an.",
+    {title:"Was folgt daraus?",paper:"tide",paint:verdict,alt:"Vierzehn Felder für mögliche n. Die ersten zehn sind prim, eines ist dein Gegenfall, die übrigen sind offen.",tag:"Logik",question:"Kreuze die genaue Verneinung der ursprünglichen Vermutung an.",
       fields:[choice("scope","Es gilt nun sicher",{none:"Für kein natürliches n ist f(n) prim.",some:"Für mindestens ein natürliches n ist f(n) nicht prim.",late:"Ab n = 10 sind sämtliche Werte zusammengesetzt."},"some",{wrong:"Eine Zerlegung entscheidet über den einen gewählten Wert. Über alle späteren Werte sagt sie allein nichts."})],
       hint:"Die Verneinung wechselt vom Allquantor zum Existenzquantor und kehrt die Bedingung um.",
       solution:"Ein n mit zusammengesetztem f(n) genügt. Die ersten Werte bleiben prim. Um alle Werte ab einer Grenze zu beurteilen, bräuchte man ein zusätzliches Argument."}

@@ -31,14 +31,14 @@ function tableGraph({ctx,p,model}){
 exercise({decoration:false,
  lead:"„Wenn x = 10 ein Fixpunkt ist, müssen nahe Starts doch irgendwann bei zehn landen.“ Untersuche die Regel xₙ₊₁ = 2xₙ − 10 auf den reellen Zahlen.",
  steps:[
- {title:"Drei Starts im Abstand eins",question:"Berechne für jede Zeile drei weitere Werte. Welche Folge bleibt fest? Welche Beobachtung widerspricht der Behauptung?",
+ {tag:"Drei Starts",title:"Drei Starts im Abstand eins",question:"Berechne für jede Zeile drei weitere Werte. Welche Folge bleibt fest? Welche Beobachtung widerspricht der Behauptung?",
   ...ledger({caption:"Immer verdoppeln und zehn abziehen",columns:["Start","1","2","3"],rows,
     visual:{paper:"linen",paint:tableGraph,alt:"Gleiches Startintervall von neun bis elf. Das Diagramm zeigt nach der Lösung die drei Folgen."}}),
   fields:[number("fixed","Fester Startwert",10,{wrong:"Löse 2x − 10 = x."}),
     choice("data","Vergleich der Nachbarn",{same:"Alle drei Folgen bleiben im Abstand eins.",up:"Beide Nachbarn entfernen sich.",down:"Nur die Folge unter zehn kehrt zurück."},"up",{wrong:"Vergleiche bei beiden Nachbarn den Abstand zu zehn am Anfang und nach dem dritten Schritt."})],
   hint:"Bei Start neun ergibt sich zuerst 18 − 10 = 8. Verdopple für den nächsten Schritt die neue Acht. Verwende in allen Zeilen genau dieselbe Regel.",
   solution:"Von 9 geht es über 8 und 6 nach 2. Zehn bleibt zehn. Von 11 geht es über 12 und 14 nach 18. Die Abstände beginnen bei eins und wachsen auf zwei, vier und acht."},
- {title:"Auch einen Hauch daneben?",question:"Schreibe x = 10 + d. Dabei kann d negativ sein. Gib den neuen Wert und seine vorzeichenbehaftete Abweichung von zehn als Terme in d an. Was passiert nach zehn Schritten bei Start 10,001?",
+ {tag:"Abweichung",title:"Auch einen Hauch daneben?",question:"Schreibe x = 10 + d. Dabei kann d negativ sein. Gib den neuen Wert und seine vorzeichenbehaftete Abweichung von zehn als Terme in d an. Was passiert nach zehn Schritten bei Start 10,001?",
   widget:reveal({paper:"dusk",duration:4,alt:"Drei Marken liegen um zehn. Gesucht ist die neue Abweichung.",
    explain:"Von der festen Mitte aus betrachtet verdoppeln sich beide Abstände bei jedem Schritt.",
    paint({ctx,p,m,model}){

@@ -40,18 +40,18 @@ const fill=countTable({table:nights,caption:"1 000 Modellnächte",...names,
 exercise({decoration:false,
  lead:"Eine Eule ruft in 10 % der Nächte. In 90 % der Nächte mit Ruf schlägt ein Sensor an. In 5 % der stillen Nächte gibt es ebenfalls Alarm. Das sind Annahmen unseres Modells.",
  steps:[
- {title:"Das Licht geht an",question:"R steht für eine Nacht mit Ruf, A für eine Nacht mit Alarm. Was genau sagt die Zahl 90 % aus? Welche Größe brauchst du nach einem Alarm?",
+ {tag:"Alarm",title:"Das Licht geht an",question:"R steht für eine Nacht mit Ruf, A für eine Nacht mit Alarm. Was genau sagt die Zahl 90 % aus? Welche Größe brauchst du nach einem Alarm?",
   widget:reveal({paint:watch,paper:"night",duration:2.6,alt:"Eine Eule vor dem Nachthimmel. Das Licht des Sensors ist an. Gesucht ist der Anteil der echten Rufe unter allen Alarmnächten."}),
   fields:[
     choice("known","Die Angabe 90 % bedeutet",{a:"P(A | R)",r:"P(R | A)",both:"P(R ∩ A)"},"a",{wrong:"In welchem Teil aller Nächte wird die Erkennung gemessen? Die Eule hat in dieser Gruppe tatsächlich gerufen."}),
     choice("ask","Nach der Meldung ist gesucht",{a:"P(A | R)",r:"P(R | A)",total:"P(A)"},"r",{wrong:"Wir wissen bereits, dass der Sensor angeschlagen hat. Das steht rechts vom Strich."})],
   hint:"Die Geräteangabe beginnt mit einem echten Ruf. Unsere Frage beginnt mit einem Alarm.",
   solution:"Gegeben ist die Erkennungswahrscheinlichkeit P(A | R) = 90 %. Gesucht ist die umgekehrte bedingte Wahrscheinlichkeit P(R | A). Ein Alarm kann auch ohne Eulenruf entstehen."},
- {title:"Tausend Nächte in vier Feldern",question:"Rechne mit 1 000 Modellnächten und den genannten Anteilen. Ergänze die Tafel einschließlich der Summen. In wie vielen Nächten hätte der Sensor einen vorhandenen Ruf verpasst?",
+ {tag:"Tausend Nächte",title:"Tausend Nächte in vier Feldern",question:"Rechne mit 1 000 Modellnächten und den genannten Anteilen. Ergänze die Tafel einschließlich der Summen. In wie vielen Nächten hätte der Sensor einen vorhandenen Ruf verpasst?",
   ...fill,fields:[number("miss","Nächte mit überhörtem Ruf",10,{wrong:"Sieh in die Zeile Ruf und die Spalte kein Alarm."})],
   hint:"Von 100 Nächten mit Ruf werden 90 erkannt. Von den 900 stillen Nächten führen 5 % zu einer falschen Meldung.",
   solution:"Bei 100 Rufnächten entstehen 90 echte Alarme und zehn verpasste Rufe. 900 stille Nächte führen zu 45 Fehlalarmen und 855 korrekten Ruheanzeigen. Insgesamt gibt es 135 Alarme und 865 Nächte ohne Alarm."},
- {title:"Folge beiden Wegen zum Licht",question:"Welcher Anteil der Alarme ist echt? Welcher ist falsch? Schreibe exakte Brüche. Erkläre, weshalb die Zahl 5 % den zweiten Anteil nicht direkt angibt.",
+ {tag:"Zwei Wege",title:"Folge beiden Wegen zum Licht",question:"Welcher Anteil der Alarme ist echt? Welcher ist falsch? Schreibe exakte Brüche. Erkläre, weshalb die Zahl 5 % den zweiten Anteil nicht direkt angibt.",
   paper:"linen",alt:"90 Alarmnächte mit Ruf und 45 ohne Ruf ergeben zusammen 135. Insgesamt gibt es 900 stille Nächte.",
   paint({ctx,p,model}){
     flow(ctx,p,nights,{...names,top:48,height:245,space:62,counts:false,focus:link=>link.j===0});
@@ -63,7 +63,7 @@ exercise({decoration:false,
     choice("why","Bezugsgröße der 5 %",{alarm:"Alle Alarmnächte",quiet:"Alle stillen Nächte",all:"Alle untersuchten Nächte"},"quiet",{wrong:"Lies die Angabe „in 5 % der stillen Nächte“. Welche Gruppe ist damit festgelegt?"})],
   hint:"Der Alarm legt die neue Auswahl fest. Die zwei Wege dorthin tragen 90 und 45 Fälle bei. Die beiden gesuchten Anteile ergänzen sich zu eins.",
   solution:"90/135 = 2/3 der Alarme sind echt, 45/135 = 1/3 falsch. Die 5 % bezogen sich auf die 900 stillen Nächte. Diese große Gruppe liefert trotz kleiner Fehlerrate viele Meldungen."},
- {title:"Ein anderes Waldstück",question:"Hier ruft die Eule nur in 1 % der Nächte. Erkennung und Fehlalarmrate bleiben bei 90 % und 5 %. Rechne mit 2 000 Modellnächten. Wie ändert sich der Anteil echter Alarme?",
+ {tag:"Seltener Ruf",title:"Ein anderes Waldstück",question:"Hier ruft die Eule nur in 1 % der Nächte. Erkennung und Fehlalarmrate bleiben bei 90 % und 5 %. Rechne mit 2 000 Modellnächten. Wie ändert sich der Anteil echter Alarme?",
   paper:"tide",alt:"Von 2 000 Nächten sind 20 Rufnächte und 1 980 stille Nächte.",
   paint({ctx,p,model}){
     fourFields(ctx,p,rare,{...names,unit:"Nächte",amount:(i,j)=>j===2||model.done?rare.cells[i][j]:null});

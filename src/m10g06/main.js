@@ -22,7 +22,7 @@ shortTest({decoration:false,
     percent("overall","Nass unter allen Tagen",20,"Hier gibt es keine Bedingung. Nimm das ganze Wetterbuch als Grundlage.")],
   hint:"Bei „nass unter den Windtagen“ gilt Wind als bekannt. Die ersten beiden Brüche verwenden dieselben fünfzehn Tage, aber unterschiedliche Nenner.",
   solution:"Unter 15 + 10 = 25 Windtagen gibt es 15 nasse. Das sind 60 %. Unter 20 nassen Tagen gibt es 15 mit Wind, also 75 %. Insgesamt waren 20 von 100 Tagen nass, also 20 %."}]},
- {title:"Am Gipfelkreuz",question:"Von 80 Wandernden kommen 40 über den Grat und die übrigen durchs Tal. Insgesamt tragen 30 eine rote Jacke, davon 24 auf dem Gratweg. Bestimme beide bedingten Anteile und den Gesamtanteil roter Jacken in Prozent.",
+ {title:"Zwei Wege zum Gipfel",question:"Von 80 Wandernden kommen 40 über den Grat und die übrigen durchs Tal. Insgesamt tragen 30 eine rote Jacke, davon 24 auf dem Gratweg. Bestimme beide bedingten Anteile und den Gesamtanteil roter Jacken in Prozent.",
   paper:"linen",alt:"Vierzig auf dem Grat, vierzig im Tal. Von dreißig roten Jacken sind 24 auf dem Grat und sechs im Tal.",
   paint({ctx,p,model}){
     fourFields(ctx,p,walkers,{rows:["Grat","Tal"],columns:["rot","andere"],unit:"Personen",

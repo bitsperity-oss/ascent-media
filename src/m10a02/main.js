@@ -12,7 +12,7 @@ const progress=track([0,0],[12,0],[14,1],[19,1],[21,2],[26,2],[28,3],[32,3],[34,
 function film({ctx,m}){
   const n=m.at(progress),i=Math.floor(n),f=days[i]*2**(n-i);
   const [u,v,z]=m.at(view),guide=m.range(52,56)-m.range(62,64);
-  group(ctx,{x:380-z*u,y:200-z*v,sx:z},()=>{
+  group(ctx,{x:Math.min(0,380-z*u),y:200-z*v,sx:z},()=>{
     pond(ctx,f,m.reduced?0:m.t,{guide});
     const dusk=m.reduced?0:Math.sin(n*Math.PI)**2;
     box(ctx,0,0,760,400,"rgba(13,31,56,"+.36*dusk+")");

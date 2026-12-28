@@ -37,6 +37,29 @@ function trajectory({ctx,p,model}){
     label(ctx,"Prognose "+decimal(y),g.x(3),g.y(y)+45,{size:25,color:p.mark});
   }
 }
+function verdict({ctx,p,model}){
+  const X=v=>70+(v-16.8)*608;
+  line(ctx,[[X(16.8),318],[X(17.8),318]],p.ink,3);
+  for(let i=0;i<=5;i++){
+    const v=16.8+i*.2;
+    line(ctx,[[X(v),309],[X(v),328]],p.ink,3);
+    label(ctx,decimal(v),X(v),354,{size:25,color:p.ink});
+  }
+  line(ctx,[[X(17.25),64],[X(17.25),318]],p.ink,3,[6,6]);
+  label(ctx,"Prognose 17,25",X(17.25),35,{size:28,color:p.ink});
+  if(!model.done){
+    box(ctx,X(17)-122,148,244,44,p.soft,8,p.grid);
+    line(ctx,[[X(17),139],[X(17),201]],p.mark,4);
+    label(ctx,"Anzeige ± 0,2",X(17),236,{size:26,color:p.mark,halo:p.paper});
+    return;
+  }
+  for(const [i,v] of [17.1,17.3,17.6].entries()){
+    const y=88+i*76,out=v>17.45,ink=out?p.mark:p.other;
+    box(ctx,X(v)-121.6,y,243.2,42,ink,8);
+    label(ctx,decimal(v),X(v),y+21,{size:26,color:p.paper});
+    label(ctx,out?"schließt aus":"passt",out?X(16.95):X(17.67),y+21,{size:25,color:ink});
+  }
+}
 exercise({decoration:false,
   lead:"Neue Modellannahme für den Farn. Wir rechnen jetzt mit 8, 12 und 15 cm² als exakten Werten an Tag 0, 1 und 2. Jeden Tag bedeckt der Farn einen festen Anteil k der noch freien Fläche bis zu einer Grenze G.",
   steps:[
@@ -69,7 +92,7 @@ exercise({decoration:false,
         growthTerm("gapTerm","Freie Fläche R(t)","t",{a:16,q:.75},{name:"R",wrong:"Bei t = 0 ist die Lücke 16. Sie wird jeden Tag mit 3/4 multipliziert."})],
       hint:"Die Lücke folgt einer geometrischen Folge. Überprüfe, ob 24 − R(3) mit der Prognose aus der Schrittregel übereinstimmt.",
       solution:"Die Lücke von 9 cm² liefert 2,25 cm² Zuwachs. Also 15 + 2,25 = 17,25 cm². Mit R(t) = 16 · (3/4)ᵗ ergibt sich auch 24 − 16 · (3/4)³ = 17,25. Die offene Marke ist noch keine Messung."},
-    {title:"Den Test vorab festlegen",tag:"Prüfplan",
+    {title:"Den Test vorab festlegen",tag:"Prüfplan",paper:"tide",paint:verdict,alt:"Zahlenstrahl von 16,8 bis 17,8. Die Prognose 17,25 ist markiert. Ein Messbereich reicht um 0,2 nach beiden Seiten.",
       question:"Die nächste Aufnahme soll einen Messbereich mit ±0,2 cm² liefern. Welche mögliche Anzeige würde deine exakte Prognose ausschließen? Schreibe ein kurzes Protokoll, das die Vorhersage, die Aufnahmebedingungen und den Umgang mit einem Fehlschlag festlegt.",
       fields:[choice("reject","Mögliche Anzeige an Tag 3",{m:"17,3 cm²",l:"17,1 cm²",h:"17,6 cm²"},"h",{wrong:"Bilde für jede mögliche Anzeige den geschlossenen Bereich und prüfe, ob 17,25 darin liegt."}),
         writing("plan","Mein Protokoll")],
