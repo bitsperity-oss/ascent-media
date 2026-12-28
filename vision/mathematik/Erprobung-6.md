@@ -123,6 +123,30 @@ Schneidet an einem Rechteck aus Karopapier mittig eine 2 mal 2 Kästchen große 
 - Entwerft auf Karopapier sechs getrennte Beete. Jede Seitenlänge eines Kästchens steht für 1 m. Ein möglicher Kontrollplan enthält ein Quadrat mit Seite 2, ein Rechteck 3 mal 2, ein Parallelogramm mit Grundseite 3 und Höhe 2, ein Trapez mit parallelen Seiten 4 und 2 und Höhe 2, ein Dreieck mit Grundseite 3 und Höhe 2 und einen Kreis mit Radius 1. Zusammen sind das 4 + 6 + 6 + 6 + 3 + π = 25 + π Quadratmeter. Lasst zu jeder Regel das passende Umlegen erzählen.
 - Zeichnet A(0 | 0), B(4 | 0) und C(−2 | 3) auf ein Kästchenraster. Zeichnet die drei Höhen ein. Wer nur das Innere betrachtet, kann die Seiten über die Ecken hinaus verlängern. Das Lot von C landet bei (−2 | 0). Die Höhe ist drei Kästchen lang, genau wie der Abstand der Parallelen durch C und durch A und B. Auch das Lot von B fällt außerhalb der Strecke AC. Vergleicht mit **6I05**.
 
+## Welche Würfel bleiben verborgen? · 6J
+
+**Am Tisch, etwa acht Minuten**
+Zeichnet zwei Reihen mit je drei Feldern. Hinten liegt A, vorne B. Stellt sechs gleiche Spielwürfel auf. Die Höhen von links nach rechts sind hinten 0, 0, 2 und vorne 1, 3, 0. „Wenn du genau von vorn schaust, wie viele Würfel ist das Haus links, in der Mitte und rechts hoch?“ Schaut anschließend genau von rechts hin. Haltet die Augen auf gleicher Höhe und achtet darauf, dass Nähe die Größen verändern kann. In **6J02** und **6J03** könnt ihr die idealisierten Ansichten vergleichen. Von vorn sind die Höhen 1, 3, 2 und von rechts 3, 2.
+
+„Gibt es einen Platz für einen siebten Würfel, ohne dass sich in beiden Ansichten der Umriss ändert?“ Probiert es aus. Hinten in der Mitte verdeckt der Dreierstapel den neuen Würfel von vorn. Von rechts bleibt er hinter dem Zweierstapel verborgen. Dort passt sogar noch ein achter Würfel hin. Was verrät der Blick von oben?
+
+**Wenn Papier zur Schachtel wird**
+Zeichnet für einen Würfel von 3 cm Kantenlänge und eine Schachtel von 5 cm mal 3 cm mal 2 cm jeweils Grundriss, Aufriss, Schrägbild und Netz. Markiert vor dem Falten zwei Kanten, die sich treffen sollen. Vergleicht mit **6J04** und **6J05**. Zur Kontrolle bei der Schachtel gehören je zwei Rechtecke von 5 mal 3, 5 mal 2 und 3 mal 2 Zentimetern zum Netz. Sie bedecken zusammen 62 cm². Der Würfel braucht 54 cm². Wo liegt bei einem aufgeschnittenen Zylinder der frühere Kreisumfang? Und beim Kegel?
+
+**Mit einer rechteckigen Vorratsdose**
+Messt an der leeren Dose Länge, Breite und Höhe innen, ihre Masse im leeren Zustand und die Füllzeit mit Wasser. Wie groß ist die innere Bodenfläche? Vergleicht die Volumenrechnung mit dem Messbecher. Rundungen und schräge Wände können den Unterschied erklären. Bei einem Innenmaß von 12 cm mal 8 cm mal 5 cm ergäben sich 96 cm² und 480 cm³, also 480 ml. Eine gemessene Füllzeit von 15 s gilt für genau diesen Versuch. Wird der Strahl schwächer, dauert es länger.
+
+„Wie würdest du alles in einer kleineren Einheit aufschreiben?“ Ein zweiter Messzettel nennt 1,2 kg, ¼ h, 0,85 €, 3,4 m, 0,2 m² und 0,03 m³. Mögliche Umrechnungen sind 1200 g, 15 min, 85 ct, 34 dm, 20 dm² und 30 dm³. Lasst die Faktoren 10, 100 und 1000 am Modell zeigen. Vergleicht dazu **6J09** und **6J10**. Bei doppelter Würfelkante verdoppelt sich der Umfang der Grundfläche, die Grundfläche vervierfacht sich und der Rauminhalt wird achtmal so groß.
+
+**Ein zweites Dorf**
+Ordnet Gegenstände wie in **6J01** zu einem Dorf aus Würfel, Quader, Dreiecksprisma, Pyramide, Zylinder, Kegel und Kugel. Wer erkennt die Körper, wenn die Häuser anders zusammengestellt sind? Legt zu jedem Haus ein passendes Netz und eine Zeichnung. Beim Zylinder entspricht eine Seite des Mantelrechtecks dem Kreisumfang, beim Kegel übernimmt der Bogen des Kreisausschnitts diese Rolle. Die Kugel lässt sich nicht ohne Dehnen oder Stauchen als ebenes Netz ausbreiten.
+
+**Zwei Klötze und ein Stück Papier**
+Legt wie in **6J12** einen Würfel mit 2 cm Kante auf einen Quader von 4 cm mal 3 cm mal 2 cm. Markiert die Berührstelle mit einem kleinen Papierquadrat. „Auf wie vielen Flächen hat es aufgelegen? Welche Flächen könnten wir jetzt noch bemalen, wenn wir das Haus hochheben?“ Zwei Schichten mit je zwölf und zwei mit je vier ergeben zusammen 32 cm³. Von den ursprünglich 76 cm² Oberfläche liegen jetzt zweimal 4 cm² innen. Übrig bleiben 68 cm² einschließlich Boden.
+
+**Später, ohne Gerät**
+„Ein Würfel mit 4 cm Kantenlänge wird in acht gleiche kleine Würfel zerlegt. Wie verändern sich Holzmenge und Fläche für den Anstrich, wenn wir alle acht auseinanderziehen?“ Ein kleiner Würfel hat eine Kantenlänge von 2 cm. Insgesamt bleiben 64 cm³. Statt 96 cm² liegen jetzt 8 · 24 cm² = 192 cm² frei. Zieht das Kind die Flächen im Inneren ab, könnt ihr den Vorgang rückwärts spielen und die Würfel wieder zusammenschieben.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
