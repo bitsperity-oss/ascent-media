@@ -1,0 +1,32 @@
+{
+  "name": "m06a11",
+  "title": {
+    "de": "Was die letzte Ziffer verrät"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Divisibility"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.2,
+  "summary": {
+    "de": "Welche Tüten werden voll? Das Ende der Zahl und ihre Quersumme verraten es."
+  },
+  "description": {
+    "de": "Aus 234 Körnern werden zuerst Zehner, dann Neuner gepackt. Eine Spur führt zur letzten Ziffer, die andere zur Summe aller Ziffern. Aus den beiden Beobachtungen folgt auch die Regel für sechs."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
