@@ -41,4 +41,5 @@ export default {
   m06d06:"In einer Rechnung wird aus „geteilt durch zwei Fünftel“ plötzlich „mal fünf Halbe“. Warum darf der zweite Bruch sich umdrehen? Hol den Saftbecher zurück und beweise den Tausch.",
   m06d07:"Eine lange Rechnung lässt sich oft schon vor dem Multiplizieren verkleinern. Doch ein einziger falsch gestrichener Faktor ändert das Ergebnis. Lerne zu entscheiden, was du kürzen darfst, und prüfe deinen Weg rückwärts.",
   m06d08:"Auf dem Erntezettel steht nur „Morgen ein Drittel einpacken“. Zwei Kinder packen verschieden viel ein und beide haben richtig gerechnet. Welches Wort fehlt, damit sie dieselbe Menge meinen?",
+  m06d09:"Für den nächsten Gast reicht der letzte Schluck vielleicht nur noch für einen Teil des Bechers. Wie erklärst du, was übrig ist? Gib die Menge in Litern und als Anteil eines Bechers an.",
 };

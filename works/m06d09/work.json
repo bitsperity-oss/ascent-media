@@ -1,0 +1,32 @@
+{
+  "name": "m06d09",
+  "title": {
+    "de": "Der letzte Schluck"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Bestimme die Anzahl der vollen Becher und die beiden Maße für den letzten Schluck. Probiere es anschließend mit einer neuen Bechergröße."
+  },
+  "description": {
+    "de": "Im ersten Versuch verteilst du fünf Sechstel Liter in Viertelliterbecher. Die Auflösung zeigt die übrige Saftmenge als Teil eines Bechers. Ein zweiter Fall prüft den Wechsel des Bezugs mit anderen Zahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
