@@ -1,0 +1,33 @@
+{
+  "name": "m06h03",
+  "title": {
+    "de": "Welcher Zahlenkranz stimmt?"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.2333333333333334,
+  "summary": {
+    "de": "Richte ein Geodreieck aus und konstruiere vom selben Scheitel aus zwei verschiedene Dachwinkel."
+  },
+  "description": {
+    "de": "Die Mitte der Grundkante auf den Scheitel setzen, die Kante auf dem ersten Schenkel ausrichten und die passende Null suchen. Die beiden Skalen am selben Teilstrich lesen und die Öffnung mit einem rechten Winkel vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
