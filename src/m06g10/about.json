@@ -1,0 +1,32 @@
+{
+  "name": "m06g10",
+  "title": {
+    "de": "Wo sind die hundert Prozent?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Percentages"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.7,
+  "summary": {
+    "de": "Finde den Wert, der zu 100 Prozent gehört. Vergleiche Rabatt und Rückweg zum alten Preis."
+  },
+  "description": {
+    "de": "Prozentwert, Prozentsatz und Grundwert an derselben Leiste bestimmen. Den Bezug bei einer Preissenkung wechseln, eine falsche Umkehrung prüfen und die passende Erhöhung berechnen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
