@@ -331,8 +331,7 @@ def compose(data, path):
 
     def practice(w):
         lines = [f"Nr. {q['no']} · S. {q['folio']}" for q in w["sheets"]]
-        if "field" in w:
-            start, end = w["field"]
+        for start, end in w["fields"]:
             lines.append(f"Feldheft S. {start}–{end}")
         return "\n".join(lines) or "–"
 

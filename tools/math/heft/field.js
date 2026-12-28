@@ -1,9 +1,13 @@
+import {tripPages,tripKeys} from "./trips.js";
 import {clearing,fork,twoProofs,jars,strips,ranks} from "./field-art.js";
 import {page,lead,fig,aside,question,lines,answer,table,scale} from "./layout.js";
 
 export const fieldTrips=[
-  {work:"m06h13",topic:"6H",label:"Zirkel und Falte",edition:"Lichtung",start:"linden",guide:"feld-6H"},
-  {work:"m06k13",topic:"6K",label:"Regenbuch und Karten",edition:"Regenbuch",start:"protokoll",guide:"feld-6K"}
+  {works:["m06h13"],topic:"6H",label:"Zirkel und Falte",edition:"Lichtung",start:"linden",guide:"feld-6H"},
+  {works:["m06k13"],topic:"6K",label:"Regenbuch und Karten",edition:"Regenbuch",start:"protokoll",guide:"feld-6K"},
+  {works:["m06c10"],topic:"6C",label:"Streifen und Lichter",edition:"Steg",start:"steg",guide:"feld-6C"},
+  {works:["m06j14","m06j15"],topic:"6J",label:"Wasser und Kiesel",edition:"Kiesel",start:"kiesel",guide:"feld-6J"},
+  {works:["m06k14","m06k15"],topic:"6K",label:"Acht Herbstblätter",edition:"Blaetter",start:"blaetter",guide:"feld-blaetter"}
 ];
 function fold(){
   return page("linden","6H13 · Ein Platz unter den Linden","Gleich weit von A und B",
@@ -48,7 +52,7 @@ function noteCards(){
 }
 
 export function fieldBook(){
-  return {title:"Unterwegs mit Zirkel und Regenmesser",label:"Feldheft 6",pages:[fold(),angle(),readings(),noteCards()]};
+  return {title:"Unterwegs mit Lineal, Zirkel und Messbecher",label:"Feldheft 6",pages:[fold(),angle(),readings(),noteCards(),...tripPages()]};
 }
 export function fieldKeys(){
   return [
@@ -66,8 +70,9 @@ export function fieldKeys(){
       answer("3–4","Geordnet stehen dort 1, 2, 5 und 8 mm. Der Median ist (2 + 5) : 2 = 3,5 mm. Im Mittel sind es 16 mm : 4 = 4 mm. Durch fünf zu teilen würde ohne Beleg einen trockenen Tag ergänzen.")+
       fig(ranks())+
       answer(1,"Die hervorgehobene dritte Zahl ist der Median. Rechts steht der Mittelwert. Ein zusätzlicher Millimeter am fünften Tag erhöht den Mittelwert immer um 0,2 mm. Der Median kann dabei gleich bleiben.","Karten · Oben A, in der Mitte B, unten C")+
-      answer(2,"Drei Karten sind schon kleiner oder gleich 7. Auch mit der größten denkbaren fünften Zahl steht an dritter Stelle höchstens eine 7.")+
+      answer(2,"Drei Karten sind schon kleiner oder gleich 7. Wie groß die fünfte Zahl auch ist, an dritter Stelle steht höchstens eine 7.")+
       answer(3,"Die Mitte ist mindestens 3, denn nur die 1 und die neue Karte können kleiner sein. Mit 0 und mit 2 als neuer Karte wird sie genau 3. Die Mittelwerte sind 20 : 5 = 4 und 22 : 5 = 4,4 mm.")+
-      aside("Ein neuer Fall","Vier gleiche Messwerte von 2 mm. Was muss der Median nach der fünften Messung sein? Eine einzige andere Zahl kann die 2 auf dem mittleren Platz nicht verdrängen."))
+      aside("Ein neuer Fall","Vier gleiche Messwerte von 2 mm. Was muss der Median nach der fünften Messung sein? Eine einzige andere Zahl kann die 2 auf dem mittleren Platz nicht verdrängen.")),
+    ...tripKeys()
   ];
 }

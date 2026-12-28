@@ -74,16 +74,17 @@ async function tour(width,locale,calm,key){
       c.getContext("2d").getImageData(c.width/2,c.height/2,1,1).data[3]>0));
     await check("jahr",true);
     await el(".wk-head .wk-go").click();
-    const ids=all?weeks.map(w=>w.number):[1,2,6,18,24,29,32,36];
+    const ids=all?weeks.map(w=>w.number):[1,2,6,7,18,24,29,30,31,32,33,36];
     for(const n of ids){
       if(n!==1)await p.evaluate(path=>{location.hash=path;},home(n));
       const w=await show(n);
-      const field=topics.find(t=>t.id===w.topic)?.paper?.field;
-      const experiment=field?w.works.indexOf(field.work):-1;
-      if(field){
+      const fields=topics.find(t=>t.id===w.topic)?.paper?.fields??[];
+      const experiment=w.works.findIndex(id=>fields.some(f=>f.works.includes(id)));
+      for(const field of fields){
+        const included=field.works.some(id=>w.works.includes(id));
         const copy=el('.wk-pages a[href="/heft/6/'+field.edition+'"]');
-        assert.equal(await copy.count(),experiment<0?0:1);
-        if(experiment>=0){
+        assert.equal(await copy.count(),included?1:0);
+        if(included){
           const [view]=await Promise.all([p.waitForEvent("popup"),copy.click()]);
           await view.locator("#"+field.start).waitFor();
           assert.equal(await view.locator(".page").count(),2);

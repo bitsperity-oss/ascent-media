@@ -73,17 +73,17 @@ function printLink(text,id){
   link.rel="noopener noreferrer";
   return link;
 }
-function printBooks(id,field){
+function printBooks(id,fields=[]){
   const nav=label("nav","");
   nav.className="workbooks";
   nav.setAttribute("aria-label","Druckvorlagen für Klasse 6");
   if(id==="6A")nav.append(printLink("Erste Runde · zwei Blätter","Erste-Runde"));
   nav.append(printLink("Zeichenblätter "+id,id));
-  if(field)nav.append(printLink(field.label+" · Feldheft",field.edition));
+  for(const field of fields)nav.append(printLink(field.label+" · Feldheft",field.edition));
   if(id==="6J")nav.append(printLink("Faltbogen","Faltbogen"));
   nav.append(printLink("Ganzes Werkheft","Werkheft-6"),printLink("Karten für später","Karten-6"),
     printLink("Lösungswege für die Begleitung",id==="6A"?"Loesungswege-6#beobachten":"Loesungswege-6#wege-"+id+"-1"));
-  if(field)nav.append(printLink("Begleitung zum Feldheft","Loesungswege-6#"+field.guide));
+  for(const field of fields)nav.append(printLink(field.label+" · Begleitung","Loesungswege-6#"+field.guide));
   return nav;
 }
 function sheet(topic) {
@@ -94,7 +94,7 @@ function sheet(topic) {
     label("p","Bearbeite eine Aufgabe auf Papier und erkläre deinen Weg. Die Kürzel zeigen Verbindungen zu anderen Themen."+
       (tasks.some(task=>task.preview)?" Den Ausblick kannst du aufheben, bis du das angegebene Thema kennst.":"")),
     button("Aufgaben drucken",()=>window.print()));
-  if(topic.grade==="6")section.append(printBooks(topic.id,topic.paper.field));
+  if(topic.grade==="6")section.append(printBooks(topic.id,topic.paper.fields));
   const list=label("ol","");
   for(const {text,url,label:title} of sources){
     const source=label("figure","");

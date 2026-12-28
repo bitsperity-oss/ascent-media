@@ -60,14 +60,12 @@ export function project(plan,markdown){
   const weeks=timetable(plan).map(w=>{
     const items=w.works.map(id=>works.get(id));
     const duration=isFilm=>items.reduce((sum,item)=>sum+(item.film===isFilm?item.seconds:0),0);
-    const trip=fieldTrips.find(s=>w.works.includes(s.work));
-    let field;
-    if(trip){
+    const fields=fieldTrips.filter(s=>s.works.some(id=>w.works.includes(id))).map(trip=>{
       const offset=book.pages.findIndex(p=>p.id===trip.start);
       assert.ok(offset>=0&&offset+1<book.pages.length);
-      field=[offset+1,offset+2];
-    }
-    return {...w,works:items.map(item=>item.code),fixed:duration(true),estimate:duration(false),field};
+      return [offset+1,offset+2];
+    });
+    return {...w,works:items.map(item=>item.code),fixed:duration(true),estimate:duration(false),fields};
   });
   return {years:years.map(({topics,...intro})=>intro),works:[...works.values()],weeks,topics,edges,standards,
     beans:[5,10].map(seedbed),markdown};

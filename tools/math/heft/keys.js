@@ -54,7 +54,7 @@ function opening(start,topics,index){
     lead("„Zeig mir, was du herausfinden willst.“ Dann warten. Wo stimmen Bild und Rechnung überein?")+
     aside("Startfrage im Werkheft",start.solution)+
     table("Alle Wege verwenden dieselben Aufgabennummern wie das Werkheft.",["Thema","Titel","Ab Seite","Aufgaben"],rows)+
-    aside("Eine zweite Gelegenheit","Zieh nach einigen Tagen eine Karte. Lass zuerst ohne Vorlage arbeiten. Hinweise und Lösungen stehen vor den beiden Seiten zum Feldheft.")+
+    aside("Eine zweite Gelegenheit","Zieh nach einigen Tagen eine Karte. Lass zuerst ohne Vorlage arbeiten. Hinweise und Lösungen stehen vor den Lösungen zum Feldheft.")+
     aside("Woher die Aufgaben kommen","Die Nummern hinter BW verbinden unsere Aufgaben mit dem Bildungsplan Baden-Württemberg für die Klassen 5 und 6. Die Formulierungen und Lösungsbeispiele stammen von Ascent. Andere richtige Wege sind willkommen."));
 }
 function ending(end){

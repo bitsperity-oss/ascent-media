@@ -31,7 +31,7 @@ export function materials(id,tasks){
     const detail=extra(key);
     if(detail)task.check+=" "+detail;
   });
-  return fieldTrips.find(s=>s.topic===id);
+  return fieldTrips.filter(s=>s.topic===id);
 }
 
 export function printCatalogue(plan){

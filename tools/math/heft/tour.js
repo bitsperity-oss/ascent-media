@@ -4,6 +4,7 @@ import { mkdir } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { player } from "../server.js";
 import { load } from "../../../vision/mathematik/plan.mjs";
+import { fieldTrips } from "./field.js";
 import { printCatalogue } from "./serve.js";
 
 const {server,address}=await player();
@@ -24,7 +25,7 @@ try{
     const p=await context.newPage();
     const fits=async page=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+" · "+page.url());
     const deep=locale==="de"&&calm===(width===390);
-    const topics=deep?"ABCDEFGHIJKL":"AHJK";
+    const topics=deep?"ABCDEFGHIJKL":"ACHJK";
     for(const letter of topics){
       const topic="6"+letter;
       await p.goto(address+"#"+topic);
@@ -33,13 +34,12 @@ try{
       await chapter.waitFor();
       await links.scrollIntoViewIfNeeded();
       await fits(p);
-      if(letter==="H"||letter==="K"){
-        const edition=letter==="H"?"Lichtung":"Regenbuch";
+      for(const {edition,start,guide} of fieldTrips.filter(t=>t.topic===topic)){
         const field=links.locator('a[href="/heft/6/'+edition+'"]');
-        const key=links.locator('a[href="/heft/6/Loesungswege-6#feld-'+topic+'"]');
+        const key=links.locator('a[href="/heft/6/Loesungswege-6#'+guide+'"]');
         for(const [a,proof] of [[field,false],[key,true]]){
           const [view]=await Promise.all([p.waitForEvent("popup"),a.click()]);
-          const first=view.locator(proof?"#feld-"+topic:letter==="H"?"#linden":"#protokoll");
+          const first=view.locator("#"+(proof?guide:start));
           await first.waitFor();
           await view.evaluate(()=>document.fonts.ready);
           await fits(view);

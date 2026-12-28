@@ -8,6 +8,11 @@ import {timetable} from "../../../tools/math/wochen/plan.js";
 import {localSheets,printCatalogue} from "../../../tools/math/heft/serve.js";
 import {documentOf} from "../../../tools/math/heft/layout.js";
 import {fieldTrips} from "../../../tools/math/heft/field.js";
+import {boxSources} from "../models/box-sources.js";
+import {halfOpenTable} from "../models/half-open-table.js";
+import {sharedUnit} from "../models/shared-unit.js";
+import {measurements,classes} from "../scenes/herbarium.js";
+import {blade,cutRails,rail,place,plans,other,plot,volumes} from "../../../tools/math/heft/trip-art.js";
 import {trees,seat,origin,ray,clearing,fork,jars,strips} from "../../../tools/math/heft/field-art.js";
 
 const near=(x,y)=>assert.ok(Math.abs(x-y)<1e-8,x+" ≠ "+y);
@@ -43,17 +48,55 @@ test("Original-size field sheets reproduce the string and compass constructions 
   assert.equal(strips().match(/width="24" height="17"/g).length,14);
 });
 
-test("The two field copies use the same student pages, keep their folios and never include the key",()=>{
+test("The printed pier, ferries and water scales match their answer keys",()=>{
+  assert.equal(rail,144);
+  assert.equal(cutRails().match(/M0 15L144 15/g).length,3);
+  assert.equal(cutRails().match(/cy="6"/g).length,12);
+  for(const [input,n,stops,lengths] of [[plans,36,[15,14],[60,56]],[other,24,[15,14],[90,84]]]){
+    assert.equal(sharedUnit(input).least,n);
+    assert.deepEqual(sharedUnit(input).counts,stops);
+    assert.deepEqual(input.map(q=>place(...q)),lengths);
+    assert.equal(lengths[0]-lengths[1],place(1,n));
+  }
+  const water=volumes();
+  assert.equal(water.match(/L-6 /g).length,3*41);
+  const levels=Array.from(water.matchAll(/M-6 ([0-9.]+)L20 \1"/g),m=>Math.round((48-Number(m[1]))/.24));
+  assert.deepEqual(levels,[110,145,110]);
+});
+
+test("The eight cutouts match the lesson down to the millimetre, and keep both counterexamples",()=>{
+  const sizes=[52,44,60,32,68,46,50,56];
+  for(const [i,n] of sizes.entries()){
+    const points=Array.from(blade(n,i).matchAll(/cx="(\d+)" cy="0"/g),m=>Number(m[1]));
+    assert.deepEqual(points,[0,n]);
+  }
+  assert.deepEqual(sizes,measurements);
+  const table=halfOpenTable(sizes,classes);
+  assert.deepEqual(table.counts,[1,2,3,2]);
+  assert.deepEqual(table.atLeast(55),{certain:2,possible:5});
+  const visible=[32,45,51,58,68];
+  assert.deepEqual(boxSources(sizes).summary.marks,visible);
+  for(const n of visible)assert.ok(plot(true).includes(">"+n+"</text>"));
+  for(const [x,y] of [[57,59],[58,58]]){
+    const changed=[32,44,46,50,52,x,y,68];
+    assert.deepEqual(boxSources(changed).summary.marks,visible);
+    assert.deepEqual(halfOpenTable(changed,classes).counts,[1,2,4,1]);
+  }
+});
+
+test("The five field copies use the same student pages, keep their folios and never include the key",()=>{
   const plan=load(),editions=printCatalogue(plan),get=localSheets(plan);
   const volume=editions.get("Feldheft-6"),key=editions.get("Loesungswege-6");
-  assert.equal(volume.pages.length,4);
+  assert.equal(volume.pages.length,10);
   const weeks=timetable(plan),ids=[];
-  for(const {start,edition,guide,work,topic} of fieldTrips){
+  for(const {start,edition,guide,works,topic} of fieldTrips){
     const part=editions.get(edition);
     assert.equal(part.pages.length,2);
     assert.equal(part.pages[0].id,start);
     assert.ok(part.pages.every(page=>!page.body.includes('class="answer"')));
-    assert.equal(weeks.filter(w=>w.works.includes(work)&&w.topic===topic).length,1);
+    for(const work of works)assert.equal(weeks.filter(w=>w.works.includes(work)&&w.topic===topic).length,1);
+    assert.ok(works.length>=1);
+    assert.equal(works.length,new Set(works).size);
     const printed=get("/heft/6/"+edition)[1];
     assert.match(printed,/Originalgröße/);
     const answer=key.pages.find(p=>p.id===guide);
@@ -61,7 +104,7 @@ test("The two field copies use the same student pages, keep their folios and nev
     for(const page of part.pages){
       const i=volume.pages.findIndex(p=>p.id===page.id);
       assert.equal(page.body,volume.pages[i].body);
-      assert.equal(page.folio,"Feldheft 6 · "+(i+1)+" / 4");
+      assert.equal(page.folio,"Feldheft 6 · "+(i+1)+" / 10");
       ids.push(page.id);
     }
     assert.ok(!documentOf(part).includes(answer.body));

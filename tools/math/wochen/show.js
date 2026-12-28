@@ -89,8 +89,9 @@ function notebook(week,topic){
   const area=el("section",{class:"wk-pages"},el("h3",{},"Auf Papier"),list);
   if(week.number===1)area.append(sheet("Zuerst nur die zwei Blätter mit den Bohnen","Erste-Runde"));
   if(topic.id==="6J"&&week.sheets.some(s=>s.no===8))area.append(sheet("Zum Falten · zwei Netze","Faltbogen"));
-  const {field}=topic.paper;
-  if(field&&week.works.includes(field.work))area.append(sheet(field.label+" · Feldheft",field.edition));
+  for(const field of topic.paper.fields??[]){
+    if(field.works.some(id=>week.works.includes(id)))area.append(sheet(field.label+" · Feldheft",field.edition));
+  }
   return area;
 }
 function weekView(section,{week:w,weeks,now},topics,returning){
