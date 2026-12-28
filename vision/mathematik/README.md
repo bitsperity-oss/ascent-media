@@ -8,6 +8,8 @@ Wie groß ist die Hälfte? In Klasse 6 kann eine Hälfte sogar größer als ein 
 
 **[Zwölf Lernproben für Klasse 6](Erprobung-6.md)** öffnen sich unter `#lernprobe`. Vom Bohnentisch bis zum Regenmesser beginnt jede Station mit einer Aufgabe zum Ausprobieren. Die eigentlichen Werke laufen im Ascent-Fenster. Unter `#lernprobe/karten` steht zu jedem Thema eine neue Frage für später. `npm run math:karten` erzeugt eine einzelne interaktive HTML-Datei mit den zwölf Karten für unterwegs.
 
+**[Ein Jahr im Tal](Klasse-6.md#ein-möglicher-wochenplan)** unter `#wochen/6` ordnet alle 142 Werke und die 77 Aufgaben aus dem Werkheft 36 Schulwochen zu. Zu jedem Versuch gibt es eine neue Frage für den Abschluss und einen aufklappbaren Lösungsweg. Die Reihenfolge folgt den Playlists. Die Abstände lassen sich im Unterricht frei anpassen.
+
 **Papiermaterial für Klasse 6** steht im Player ab `#6A` unter „Im eigenen Heft“. Die erste Lernprobe, die zwölf Themen, ein Faltbogen und die Karten lassen sich getrennt öffnen. `npm run math:heft` stellt die [Druckausgabe mit getrennten Lösungen](Erprobung-6.md#vier-druckausgaben) lokal als HTML und PDF bereit.
 
 **Die Jahreskarte für Lernende** öffnet sich im selben Player unter `#tal/6`. Von Jahr zu Jahr verdoppeln sich beide Seiten des Bildausschnitts. Die hellen Ecken zeigen, wie viel Platz die vorherige Ansicht einnimmt. Unter der Karte führen vier Fragenreihen von Klasse 6 bis 13. Eine Station wird zum Link, sobald es darin ein spielbares Werk gibt. `#suche` findet auch Formate wie „Konstruktion“, Lernziele wie „Verstehen“ und Einträge der Fachsystematik wie `97H20`. Beim Zurückkehren aus dem Werk bleibt der Treffer ausgewählt. Die Filter gelten nur auf dieser Seite.

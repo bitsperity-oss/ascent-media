@@ -19,6 +19,25 @@ Zwei Kinder bekommen jeweils die Hälfte. Eines hält viel mehr in der Hand. Wer
 | 6K · Wer wurde mitgezählt? | Zwei Gruppen melden verschieden viele gekeimte Samen. | Eine Erhebung planen, Daten darstellen, typische Werte berechnen und irreführende Vergleiche erkennen. |
 | 6L · Ein Quadrat im Regen | Eine waagerechte Scheibe von einem Quadratmeter. | Erklären, wie aus einer Regenhöhe eine Wassermenge wird, und einen Gießplan gegen Messwerte prüfen. |
 
+## Ein möglicher Wochenplan
+
+Im lokalen Player öffnet `#wochen/6` das Jahr. Die 36 Wochen sind ein Vorschlag für vier Unterrichtsstunden pro Woche. Die Zeitangaben im Player betreffen allein die Medien. Die Filme haben eine feste Länge, die Minuten für interaktive Werke sind Schätzungen. Ein eigener Versuch, das Gespräch darüber und das Üben auf Papier dürfen länger dauern.
+
+| Wochen | Was die Etappe verbindet | Woran sich ein eigener Weg zeigt |
+|---|---|---|
+| 1–3 · 6A | Wie viel bedeutet eine Ziffer in ihrer Spalte? | Einen Packzettel mit einer anderen Bündelgröße lesen. |
+| 4–11 · 6B–D | Welches Ganze und welches Teilstück sind gemeint? | Zwei Teilungsfragen an derselben Kanne unterscheiden. |
+| 12–17 · 6E–F | Was bleibt beim Wechsel der Skala gleich? | Einen Messbereich angeben und eine Änderung rückwärts verfolgen. |
+| 18 · Zeit zum Nachholen | Ein Saftstand verbindet Bruch, Komma und Maß. | Die Bezugsgrößen an einer selbst markierten Flasche zeigen. |
+| 19–24 · 6G–H | Welche Regel beschreibt die Veränderung? | Einen Gegenfall finden oder eine Bewegung durch eine andere ersetzen. |
+| 25–30 · 6I–J | Was wird bei Länge, Fläche und Volumen jeweils gezählt? | Die Höhe eines halben Liters im eigenen Gefäß vorhersagen. |
+| 31–35 · 6K–L | Welche Aussage erlauben die Beobachtungen? | Ein Messprotokoll prüfen und die Reihenfolge im Wassertank erklären. |
+| 36 · Zeit zum Nachholen | Vom Quadratmeter zum ganzen Dach. | Den Unterschied zwischen einer Messabweichung und ihrer möglichen Ursache erklären. |
+
+Die [36 Versuche und Schlussfragen](wochen/06.js) sind zusätzliche Aufgaben. Die erste Runde `#wochen/6/1` endet nach drei Werken. In jeder Woche stehen die passenden Aufgaben mit den Seitenzahlen aus dem Werkheft. Rund drei Wochen nach einem Thema führt eine Karte zu einem anderen Beispiel. Die letzte Karte zum Regen kann bis zum nächsten Schuljahr warten. Die drei Wochen sind ein gewählter Abstand für die Erprobung. Wie viel Zeit eine Gruppe tatsächlich braucht, zeigt sich an ihren Erklärungen.
+
+Die [Zuordnung](../../tools/math/wochen/plan.js) folgt der Reihenfolge in den Playlists, auch bei später eingefügten Filmen. `node tools/math/wochen/tour.js --all 390-de-calm 1280-de` prüft alle Wochen im Browser einschließlich der Karten, der Seitenverweise und ausgewählter Wiedergabewege.
+
 ## Das letzte Bild
 
 Ein Millimeter Wasser auf einem Quadratmeter sieht fast nach nichts aus. Die Schicht lässt sich in zehn mal zehn gleich große Platten schneiden. Jede Platte ist einen Dezimeter lang, einen Dezimeter breit und einen Millimeter dick. Alle hundert übereinander ergeben einen Würfel von einem Dezimeter Kantenlänge. Der enthält genau einen Liter. Die Platte im Bild bleibt während der gesamten Umordnung erkennbar. Im nächsten Schuljahr wird das einzelne Quadrat Teil des drei Quadratmeter großen Dachs.
@@ -44,6 +63,7 @@ Für jeden der zwölf Gedanken gibt es im lokalen Player einen neuen Fall. Die A
 
 ## Auswahl und Reihenfolge
 
+- Im [Gymnasialplan Baden-Württemberg von 1994, S. 137–138](https://www.bildungsplaene-bw.de/site/bildungsplan-rebrush2024/get/documents_E236755753/lsbw/Bildungsplaene/Bildungsplaene-Archiv-Gymnasium/BP_1994_GYM_g9.pdf#page=137) waren für Klasse 6 insgesamt 130 Stunden als Richtwerte angegeben. Davon entfielen 50 auf Brüche einschließlich Dezimalbrüchen. Wir trennen die Frage nach dem Ganzen, der gemeinsamen Einheit und den zwei Deutungen des Teilens. Die älteren Teilbarkeitsregeln für 4 und 25 kehren bei uns mit einer Begründung aus dem Stellenwertsystem wieder.
 - Der [Bildungsplan Baden-Württemberg, Abschnitt 3.1](https://www.bildungsplaene-bw.de/,Lde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_M%28V3.0%29) setzt Ziele für das Ende der gemeinsamen Stufe 5/6. Für den Einstieg in 6 prüfen wir daher Grundlagen noch einmal am Gegenstand. Die älteren [Bildungsstandards von 2004, S. 95–96](https://home.mathematik.uni-freiburg.de/didaktik/lehre/ss16/ddaa/Bildungsplan%202004.pdf#page=5) liefern eine Gegenprobe für den Wechsel der Darstellungen und das Messen.
 - [Bayerns Fachlehrplan Mathematik 6](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) gibt einen einzelnen Jahrgang an. Die getrennten Rechengänge, Flächen, Volumen und Datenauswertung bekommen jeweils eigenen Raum. Dezimalzahlen nutzen wir als zweite Darstellung des vorher erarbeiteten Bruchs.
 - Im [englischen Programm für Year 6](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) stehen Verhältnis und erste Algebra neben Arithmetik. Die Altersgrenzen unterscheiden sich. Hier führt die Verhältnisfrage über eine konkrete Tabelle zur allgemeinen Regel und später zur Gleichung.

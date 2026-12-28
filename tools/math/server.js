@@ -19,6 +19,7 @@ const staticFiles=new Map([
   ["/",["text/html","./player.html"]],
   ["/walk-route.js",["text/javascript","./lernprobe/route.js"]],
   ["/walk.css",["text/css","./lernprobe/walk.css"]],
+  ["/wochen.css",["text/css","./wochen/weeks.css"]],
   ["/work-code.js",["text/javascript","./work-code.js"]],
   ["/player.js",["text/javascript","./player.js"]],
   ["/heft.css",["text/css","./heft/book.css"]],
@@ -38,7 +39,8 @@ const staticFiles=new Map([
 
 // The overview is optional. Only build fixed entry points on first
 // use. No source path, arbitrary import or user search term comes from a URL.
-const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer.js"],["/walk.js","./lernprobe/show.js"]]);
+const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer.js"],["/walk.js","./lernprobe/show.js"],
+  ["/wochen.js","./wochen/show.js"]]);
 async function compile(entry){
   const source=fileURLToPath(new URL(entry,import.meta.url));
   const result=await build({entryPoints:[source],bundle:true,format:"esm",target:"es2022",
@@ -94,7 +96,7 @@ export async function player({preview=[],port=0}={}) {
   prepareProbes(topics,plan);
   prepareTrials(topics,plan);
   const recent=new Map(),bundles=new Map();
-  let descriptions,cards;
+  let descriptions,cards,weeks;
   function open(id) {
     if(!recent.has(id)){
       if (recent.size>=4) recent.delete(recent.keys().next().value);
@@ -111,6 +113,15 @@ export async function player({preview=[],port=0}={}) {
     res.setHeader("cross-origin-resource-policy","same-origin");
     const send=(kind,body)=>res.setHeader("content-type",kind).end(body);
     try {
+      if(path==="/wochen/6"){
+        if(!weeks){
+          const {timetable}=await import("./wochen/plan.js");
+          const list=timetable(plan);
+          if(list.some(w=>w.works.some(id=>!ids.has(id))))return res.writeHead(404).end();
+          weeks=JSON.stringify(list);
+        }
+        return send("application/json",weeks);
+      }
       if(path==="/heft/6/Lernkarten-6.html"){
         const {filename,cardBook}=await import("./lernprobe/export.js");
         res.setHeader("content-disposition",'attachment; filename="'+filename+'"');

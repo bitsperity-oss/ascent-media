@@ -6,7 +6,7 @@ import { workCode } from "../work-code.js";
 import { walks } from "./walks.js";
 import { scenes,challenge } from "./catalogue.js";
 import { directory,launch,station } from "./route.js";
-export { showVisits } from "./shelf.js";
+export { showVisits,thumbnail } from "./shelf.js";
 
 const link=(text,hash,cls="")=>el("a",{href:"#"+hash,class:cls},text);
 const fold=(title,text)=>el("details",{},el("summary",{},title),el("p",{},text));
@@ -78,7 +78,8 @@ function laterCard(section,route,desk,standalone){
   const {topic}=route,spec=challenge(topic),state=briefCheck(spec.fields);
   const heading=el("h2",{tabindex:"-1"},spec.goal);
   const task=el("div",{class:"warm-task"},el("small",{},topic.id+" · Ohne Vorlage"),heading,el("p",{},spec.task));
-  const proceed=standalone?link("Zu den Karten →",directory+"/karten","warm-next"):
+  const proceed=route.week?link("Zurück zu Woche "+route.week.number+" →",route.now,"warm-next"):
+    standalone?link("Zu den Karten →",directory+"/karten","warm-next"):
     link("Zurück zu "+topic.id+" →",topic.id,"warm-next");
   const response=responseForm({spec,state,desk,proceed,follow:"Noch eine Frage"});
   const side=el("div",{class:"warm-side"},response.figure,
@@ -90,9 +91,10 @@ export function showWalk(root,route,preference,{standalone=false}={}){
   const {topic}=route,walk=walks[topic.id];
   const section=el("section",{class:"primer try","data-topic":topic.id});
   const field=topic.trial.field;
-  const back=route.card?link("← Alle Karten",directory+"/karten"):link("← Alle Lernproben",directory);
+  const back=route.week?link("← Woche "+route.week.number,route.now):
+    route.card?link("← Alle Karten",directory+"/karten"):link("← Alle Lernproben",directory);
   const top=el("div",{class:"warm-home"},back);
-  if(!standalone)top.append(routeMenu(route,walk));
+  if(!standalone&&!route.week)top.append(routeMenu(route,walk));
   section.append(top);
   let heading,desk,response;
   if(route.card){

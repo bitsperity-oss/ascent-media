@@ -31,6 +31,10 @@ und Ton in einer einzigen HTML-Datei mitnehmen. `npm run math:heft` erzeugt die
 [Blätter zum Ausdrucken](vision/mathematik/Erprobung-6.md) mit getrennten Lösungen.
 Alle Ausgaben liegen lokal in `.look/math/Klasse6/`.
 
+**Für ein ganzes Schuljahr** führt `#wochen/6` zum [Beispielplan über 36 Wochen](vision/mathematik/Klasse-6.md#ein-möglicher-wochenplan).
+Jede Woche beginnt mit einem eigenen Versuch. Die Wiedergabe endet bei der
+Schlussfrage dieser Woche. Wer will, kann die passenden Heftseiten öffnen.
+
 Vor dem Film bleibt Zeit für die Leitfrage. **Film starten** beginnt die
 Wiedergabe. **Worum geht’s?** holt die Frage später zurück. Auf Wunsch
 gibt es einen dunklen Kinomodus und abschaltbare [Geräusche und Rückmeldungen](shared/math/README.md#den-ersten-blick-und-den-ton-planen).

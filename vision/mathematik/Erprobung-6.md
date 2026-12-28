@@ -15,6 +15,8 @@ Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, mess
 
 **Zwölf Karten für unterwegs** findest du unter `#lernprobe/karten`. „Interaktive Karten für unterwegs herunterladen“ speichert sie als eine Datei, die ohne Netz funktioniert. Öffne `Lernkarten-6.html` in einem Browser mit JavaScript. Dieselbe Datei erzeugt `npm run math:karten` in `.look/math/Klasse6/`. Die Karten enthalten die Aufgaben, Prüfungen, Geräusche und Erklärbilder. Die Filme und die vollständigen Lernproben bleiben im Player. Beim Weitergeben der Datei werden keine Antworten mitgeschickt.
 
+**Wenn ihr regelmäßig weitermacht**, findet ihr unter `#wochen/6` einen möglichen Jahresverlauf. `#wochen/6/1` geht von der besonderen Bohne zum Packzettel in Fünferbündeln. Die Schlussfrage lässt sich auch zeichnen. Frag dabei, wie man erkennt, dass kein loses Päckchen da ist. In Woche 6 kehrt die Idee mit Honiggläsern zurück. Wenn ihr eine Woche auslasst, steigt in Ruhe dort wieder ein, wo ihr aufgehört habt.
+
 **Ein Werk wiederfinden.** Die Kürzel in dieser Anleitung sind feste Werkcodes. `6A13` steht auf der Karte „Wie viel passt in den Rucksack?“. Ein zusätzlicher Film kann seine Position in der Liste verschieben. Gib das Kürzel in die Suche ein oder hänge `#6A13` an die lokale Playeradresse. Über diesen Direktlink endet die Wiedergabe nach dem gewählten Werk.
 
 ## Vier Druckausgaben

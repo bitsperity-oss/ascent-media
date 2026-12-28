@@ -1,0 +1,79 @@
+.weeks{--indent:clamp(16px,2.4vw,27px);padding-top:6px}
+.weeks img{height:auto;object-fit:cover;aspect-ratio:1.6;border-radius:10px;margin:0}
+.weeks a{display:inline-flex;align-items:center;font-size:16px}
+.weeks p{max-width:62ch}
+.weeks details{border-block:1px solid var(--line);margin-block:15px 0}
+.weeks summary{cursor:pointer;min-height:44px;padding:12px 0;font-size:17px}
+.weeks details p{padding:0 0 16px;font-size:17px}
+.weeks details p:last-child{max-width:74ch}
+.weeks ul,.weeks ol{padding:0;list-style:none;margin:0}
+.weeks :where(.wk-head,.wk-links,.wk-bottom){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 20px}
+.wk-head{padding:24px 0 12px}
+.wk-head>div:first-child{flex:1 1 57%;max-width:704px}
+.wk-invite{display:grid;justify-items:start;gap:4px;align-self:center}
+.weeks .wk-go{background:var(--pine);color:white;padding:11px 22px;border-radius:28px;text-decoration:none}
+.weeks .wk-go:hover{background:#0b372d}
+.weeks .wk-season{margin:28px 0 17px}
+.wk-shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wk-shelf>li{padding:13px 15px 9px;border-radius:18px;border:1px solid var(--line);background:var(--milk)}
+.weeks .wk-topic{display:flex;width:100%;gap:16px;margin-bottom:10px;text-decoration:none}
+.wk-topic canvas{width:35%;flex:none;height:auto;border-radius:10px}
+.wk-topic h4{font-size:21px}
+.weeks .wk-line{display:flex;border-top:1px solid var(--line);gap:10px;text-decoration:none;padding:9px 0;line-height:1.35}
+.wk-line b{flex:none;color:var(--copper);font-size:15px;text-align:center;min-width:28px;font-variant-numeric:tabular-nums}
+.weeks .wk-pause{display:flex;justify-content:center;padding:11px 16px;background:#f2e4c7;font-weight:550;margin-top:16px;border-radius:14px;text-decoration:none}
+.wk-bottom{margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+.wk-main{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-areas:"intro films" "work films";column-gap:clamp(24px,5vw,62px);grid-template-rows:auto 1fr}
+.wk-main.wk-open{display:block;max-width:660px;margin:30px auto}
+.wk-try{grid-area:intro}
+.wk-try h2{font-size:clamp(32px,3.8vw,46px);text-wrap:balance}
+.wk-try p{font-size:clamp(18px,1.9vw,22px)}
+.wk-film{grid-area:films;align-self:start;padding:var(--indent);border:1px solid var(--line);border-radius:22px;background:#efecdd}
+.wk-film>p{font-size:16px;margin:6px 0 14px}
+.wk-works li+li{margin-top:12px}
+.wk-works a{display:flex;width:100%;gap:14px;text-decoration:none;background:var(--milk);line-height:1.25;padding:10px 12px;border-radius:14px;box-shadow:0 4px 8px #281c0b09}
+.wk-works a:hover{background:#fff}
+.wk-works img{width:min(32%,139px)}
+.wk-works h4{font-size:clamp(19px,2vw,23px)}
+.wk-works small{font-size:12px;margin-bottom:3px}
+.wk-body{grid-area:work}
+.wk-pages,.wk-return,.wk-last{margin-top:24px}
+.wk-pages h3,.wk-last h3{margin-bottom:10px;font-size:26px}
+.wk-last h3{scroll-margin:44px}
+.weeks .wk-paper details{margin:0;border-bottom:0}
+.wk-paper li:last-child{border-bottom:1px solid var(--line)}
+.wk-paper details a{margin-top:-10px;margin-bottom:10px}
+.wk-last{background:#e2ecdf;border-radius:18px;padding:var(--indent)}
+.wk-last details{border-bottom:none}
+.wk-last summary{padding-bottom:4px;font-weight:550}
+.wk-last details p{padding:8px 0}
+.wk-return{padding-left:17px;border-left:3px solid #995a32}
+.wk-return p{font-size:17px;margin-top:4px}
+.wk-return a{font-weight:550}
+@media(max-width:1020px){.wk-shelf{grid-template-columns:1fr 1fr}}
+@media(max-width:810px){
+ .wk-main{max-width:590px;margin-inline:auto;display:block}
+ .wk-film{margin-top:24px}
+ .wk-links{max-width:590px;margin-inline:auto}
+ .wk-links a{font-size:15px}
+ .wk-invite{margin-top:14px}
+}
+@media(max-width:660px){
+ .wk-shelf{grid-template-columns:100%;gap:12px}
+ .wk-head{display:block;padding-top:14px}
+ .wk-film{padding:15px 11px}
+ .wk-works a{gap:10px;padding:9px}
+ .wk-works img{width:29%}
+ .wk-works h4{font-size:19px}
+ .wk-links{gap:2px 8px}
+ .wk-links a{max-width:62%}
+ .weeks .wk-season{font-size:25px}
+}
+@media print{
+ .weeks :is(.wk-links,.wk-invite,.wk-pause+div,.warm-source,details:not(.wk-paper details),.wk-return a,.wk-bottom){display:none}
+ .wk-shelf{grid-template-columns:1fr 1fr}
+ .wk-shelf>li,.wk-last,.wk-return,.wk-works a{break-inside:avoid}
+ .wk-works a,.weeks .wk-line,.wk-pause{font-size:10pt}
+ .wk-film,.wk-shelf>li{background:none}
+}

@@ -6,12 +6,12 @@ import { later,scenes } from "./catalogue.js";
 import { directory,home } from "./route.js";
 
 const link=(text,hash)=>el("a",{href:"#"+hash},text);
-function thumbnail(topic,cards){
+export function thumbnail(topic,cards=false,pixels=684){
   const id=topic.id;
   const shot=cards?primerClip(later[id]().picture).frame({done:false},0,true):null;
   const figure=shot??scenes[id](0);
   const {width=760,height=400}=figure;
-  const canvas=el("canvas",{"aria-hidden":"true",width:684,height:Math.round(684*height/width)});
+  const canvas=el("canvas",{"aria-hidden":"true",width:pixels,height:Math.round(pixels*height/width)});
   return {canvas,draw(){
     const ctx=canvas.getContext("2d");
     if(shot)paintShot(ctx,shot,canvas.width,canvas.height);

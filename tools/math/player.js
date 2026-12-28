@@ -6,6 +6,7 @@ import { directory,home as walkHome,localRoute } from "./walk-route.js";
 const get=id=>document.getElementById(id);
 const topics=await fetch("/catalogue").then(response=>response.json());
 const grades=[...new Set(topics.map(t=>t.grade))];
+const weeksAvailable=topics.filter(t=>t.grade==="6"&&t.trial&&t.paper).length===12;
 const params=new URLSearchParams(location.search);
 const single=params.has("single");
 const label=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
@@ -142,6 +143,11 @@ function intro(year,trials){
     link.href="#"+directory;
     link.className="to-map";
     nav.append(link);
+    if(weeksAvailable){
+      const schedule=label("a","Der Wochenplan für Klasse 6 →");
+      schedule.href="#wochen/6";schedule.className="to-map";
+      nav.append(schedule);
+    }
   }
   section.append(label("small","Zum Jahresanfang"),label("h2",year.title),label("p",year.intro),
     label("p",year.entry),fold("Nach dem eigenen Versuch",year.solution),nav);
@@ -250,7 +256,23 @@ async function render() {
   }
   leaveGuide();
   if(hash==="suche")return overview(null,ticket);
-  const walk=localRoute(hash,topics);
+  let walk=localRoute(hash,topics);
+  if(weeksAvailable&&hash.startsWith("wochen/")){
+    const {weeksFor,showWeeks}=await import("./wochen.js");
+    const plan=await weeksFor(hash,topics);
+    if(ticket!==sequence)return;
+    if(!plan)return shelf(topics.find(t=>t.id==="6A"));
+    if(!plan.work&&!plan.card){
+      const art=plan.directory?await import("./walk.js"):null;
+      if(ticket!==sequence)return;
+      page("primer");
+      get("browse").href="#"+(plan.week?.topic??"6A");
+      get("valley").href="#tal/6";
+      showWeeks(get("guide"),plan,topics,origin==="end/"+plan.now,art?.thumbnail);
+      return;
+    }
+    walk=plan;
+  }
   if(walk&&!walk.work){
     const {showWalk,showVisits}=await import("./walk.js");
     if(ticket!==sequence)return;
@@ -292,7 +314,10 @@ async function render() {
   const pos=list.findIndex(w=>w.id===id), work=list[pos], next=list[pos+1];
   const exit=()=>route(walk?walk.now:gate?gate.home:found?"suche":closing?"beweis/"+closing.id:topic.id);
   function advance(){
-    if(walk)return route(walk.next);
+    if(walk){
+      if(walk.week&&walk.next===walk.now)returnTo="end/"+walk.now;
+      return route(walk.next);
+    }
     if(next)return route((annual?"jahr/":"")+next.id);
     if(annual&&topic.year?.end&&list.length===topic.year.count)return route("beweis/"+topic.id);
     exit();
@@ -300,11 +325,12 @@ async function render() {
   get("library").hidden=true;
   get("show").hidden=false;
   get("bar").hidden=single;
-  get("current").textContent=topic.id+" · "+work.title+" · "+(pos+1)+"/"+list.length;
-  get("leave").textContent=walk?"← Lernprobe":gate?"← Zur Frage":found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
+  const place=walk?.week?(walk.pos+1)+"/"+walk.week.works.length:(pos+1)+"/"+list.length;
+  get("current").textContent=topic.id+" · "+work.title+" · "+place;
+  get("leave").textContent=walk?.week?"← Woche "+walk.week.number:walk?"← Lernprobe":gate?"← Zur Frage":found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
   get("leave").onclick=exit;
   get("skip").onclick=gate?()=>route(gate.topic.id):found?()=>route(topic.id):advance;
-  get("skip").textContent=walk?"Zur nächsten Frage →":gate||found?"Zum Thema →":next?"Weiter →":"Ende";
+  get("skip").textContent=walk?.week?(walk.next===walk.now?"Zur Schlussfrage →":"Weiter →"):walk?"Zur nächsten Frage →":gate||found?"Zum Thema →":next?"Weiter →":"Ende";
   const response=await fetch("/play/"+id);
   if(!response.ok) throw new Error("Werk nicht verfügbar");
   const parcel=decodeParcel(new Uint8Array(await response.arrayBuffer()));
