@@ -1,0 +1,32 @@
+{
+  "name": "m06c03",
+  "title": {
+    "de": "Wo die Striche sich treffen"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Least Common Multiple"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Ein Holzlineal soll alle Viertel und alle Sechstel genau treffen. Finde mehrere passende Einteilungen und begründe, welche am gröbsten ist."
+  },
+  "description": {
+    "de": "Baue mit dem Schieber eine gemeinsame Skala. Bestimme das kleinste gemeinsame Vielfache, erkläre ein zu grobes Raster und übertrage das Verfahren auf Achtel und Sechstel. In der letzten Aufgabe sind mehrere gemeinsame Nenner zulässig."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
