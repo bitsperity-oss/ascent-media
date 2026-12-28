@@ -1,0 +1,33 @@
+{
+  "name": "m06l08",
+  "title": {
+    "de": "Die kleine Scheibe"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.716666666666667,
+  "summary": {
+    "de": "Reicht der Regen auf einer kleinen Scheibe für zwei Kannen mit je 750 ml? Rechne den Verlust mit."
+  },
+  "description": {
+    "de": "Zwei unabhängige Kurzproben zu Fläche, Regenhöhe und Volumen. Zentimetermaße in Meter umrechnen und den zufließenden Anteil vom verlorenen Anteil unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

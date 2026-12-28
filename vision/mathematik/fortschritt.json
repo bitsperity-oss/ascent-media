@@ -887,7 +887,8 @@
     "m06l04": "Aufstellung und Nullpunkt prüfen, 50 ml per Zeiger und weitere 30 ml über die Tastatur markieren. Regen und Wasserhöhe bei doppelter Öffnung in beiden Richtungen geprüft. 488 Eingabeproben und acht Durchgänge einschließlich Korrekturen.",
     "m06l05": "Stapel und Rechnung mit einheitlichen Längenmaßen verknüpft. Die Lücke im zweiten Stapel macht den Fehler sichtbar. Beide Reihenfolgen im Beweis erlaubt. Freitext, Kartenfehler, Gegenrechnung, 608 Eingabeproben und acht Ascent-Ansichten geprüft.",
     "m06l06": "Gemessene Null, fehlender Wert und Überlauf mit getrennten Zeichen. Zwei Ergänzungen mit 21,2 und 27,5 mm widerlegen eine vermeintliche Ganzzahlgrenze. 500 Eingabeproben, vier Erklärbilder und acht vollständige Durchgänge kontrolliert.",
-    "m06l07": "Wasser für fünf Reihen in Litern und Millilitern. Drei Tagesbilanzen mit der Gesamtmenge verglichen. 204 Varianten mit exakter Erhaltung und getrennten Verlusten, 1 083 Eingabeproben und alle acht Durchgänge geprüft."
+    "m06l07": "Wasser für fünf Reihen in Litern und Millilitern. Drei Tagesbilanzen mit der Gesamtmenge verglichen. 204 Varianten mit exakter Erhaltung und getrennten Verlusten, 1 083 Eingabeproben und alle acht Durchgänge geprüft.",
+    "m06l08": "Zwei eigene Kurzproben, bei denen die Kannen einmal genau voll werden und einmal 100 ml fehlen. 728 Eingaben geprüft, darunter Flächen- und Bezugsfehler. Der zweite Fall beginnt auf beiden Geräten ohne Rückmeldung aus dem ersten."
   },
   "resume": null
 }
