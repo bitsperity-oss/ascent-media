@@ -1,0 +1,32 @@
+{
+  "name": "m06d04",
+  "title": {
+    "de": "Sechs Gläser und ein Krug"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.95,
+  "summary": {
+    "de": "Verteile drei Viertel Liter Apfelsaft auf sechs Gläser. Eine neue Skala macht die einzelne Portion sichtbar."
+  },
+  "description": {
+    "de": "Im Saftkrug teilen zusätzliche Striche jedes Viertel in zwei gleiche Teile. Die sechs Hähne öffnen sich gleichzeitig. Für die Probe legen wir die sechs Portionen als Flächenstreifen zurück in den Krug."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
