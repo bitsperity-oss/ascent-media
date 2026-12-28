@@ -46,6 +46,17 @@ Markiert ein Viertel und ein Drittel des gleichen Streifens. Wie viele gleich gr
 **Später, ohne Steg**
 „Eine Schnecke ist 5/6 m vom Start entfernt und rutscht 3/8 m zurück. Ist sie noch mehr als einen halben Meter vom Start entfernt?“ Auf der Einteilung in 24 Schritte bleiben 20 − 9 = 11 Schritte. Die Hälfte wären zwölf. Wenn das Kind nur die Brüche umrechnet, frag, in welcher Richtung die Schnecke beim Rutschen den halben Meter überschritten hat.
 
+## Ein Vorrat, zwei Fragen · 6D
+
+**Am Küchentisch, etwa zehn Minuten**
+Stellt sechs gleich große Gläser, einen Messbecher und 750 ml Wasser bereit. „Wenn alle gleich viel bekommen, wie viel ist in jedem Glas?“ Lass das Kind vor dem Gießen schätzen und seine Vermutung auf einen Zettel schreiben. Schaut **6D04 · Sechs Gläser und ein Krug** bis zu den feinen Strichen an. Warum sind sechs Achtelliter hier nützlicher als drei Viertelliter? Verteilt das Wasser und prüft mit dem Messbecher. Ein Achtelliter sind 125 ml. Kleine Unterschiede beim Einschenken sind ein guter Anlass, zwischen Rechnung und Messung zu unterscheiden.
+
+**Dasselbe Wasser, eine andere Frage**
+Gießt alles zurück. Markiert 400 ml am Messbecher. „Wenn wir immer bis dorthin füllen, wie oft reicht es für einen vollen Becher?“ Nach einer vollen Portion bleiben 350 ml. In **6D05** wandern die Mengen als Streifen. Was gilt hier als Ganzes, wenn wir den Rest einmal als 7/20 und einmal als 7/8 beschreiben? Jeder Streifen misst 50 ml. Zwanzig davon sind ein Liter, acht sind ein voller Becher. Wenn das Kind von selbst zwischen beiden Einheiten wechselt, ist **6D09** eine kurze unabhängige Probe.
+
+**Später, ohne Becher**
+„Nach drei Vierteln des Weges sind 40 Minuten vergangen. Das Tempo bleibt gleich. Wie lange dauert der ganze Weg?“ Lasst auch eine Rechnung nur in Minuten gelten und vergleicht sie dann mit dem Weg über Stunden. 40 Minuten sind 2/3 Stunde, ein Viertel dauert 2/9 Stunde, der ganze Weg 8/9 Stunde, also 53 Minuten und 20 Sekunden. Frag nach der Probe. Bei gleichem Tempo entfallen drei Viertel der Gesamtzeit auf den ersten Abschnitt.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
