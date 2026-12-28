@@ -35,6 +35,17 @@ Schneide zwei gleich breite Streifen zu, einen 24 cm und einen 10 cm lang. Lass 
 **Später, ohne Papierstreifen**
 „14 Meter sind zwei Siebtel unseres Rundwegs. Wie weit sind drei Siebtel? Sind wir nach 50 Metern noch in der ersten Runde?“ Ein Siebtel sind 7 m, drei Siebtel 21 m. Die Runde misst 49 m. Nach 50 m beginnt schon der zweite Umlauf. Eine hilfreiche Rückfrage ist, woran sich in der Rechnung das ursprüngliche Ganze erkennen lässt.
 
+## Ein Maß für zwei Wege · 6C
+
+**Am Steg, etwa acht Minuten**
+Spiele **6C01 · Zwei Kerben im Holz** bis zur Nahaufnahme. Lass das Kind die Lücke mit zwei Fingern einrahmen. „Wie oft passt sie wohl auf das ganze Brett?“ Höre die Schätzung zuerst an. Lass den Film zu Ende laufen. Die spannendere zweite Frage lautet, warum die zwölf kleinen Stücke ohne Rest aufgehen.
+
+**Mit einem Streifen Papier**
+Markiert ein Viertel und ein Drittel des gleichen Streifens. Wie viele gleich große Schritte braucht ihr, damit beide Marken genau auf einem Strich liegen? Ein Lineal mit 24 Abschnitten passt ebenfalls. Bei **6C03 · Wo die Striche sich treffen** könnt ihr sehen, ob das Kind die kleinste passende Einteilung auch für andere Marken findet. Mit **6C04** geht es an die ursprünglichen Kerben zurück. Ein Viertel sind drei Zwölftel, ein Drittel vier. Der Abstand ist ein Zwölftel, zusammen ergeben die beiden Wege sieben Zwölftel. Die beiden Bilder unterscheiden sich dadurch, wo der zweite Weg startet.
+
+**Später, ohne Steg**
+„Eine Schnecke ist 5/6 m vom Start entfernt und rutscht 3/8 m zurück. Ist sie noch mehr als einen halben Meter vom Start entfernt?“ Auf der Einteilung in 24 Schritte bleiben 20 − 9 = 11 Schritte. Die Hälfte wären zwölf. Wenn das Kind nur die Brüche umrechnet, frag, in welcher Richtung die Schnecke beim Rutschen den halben Meter überschritten hat.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
