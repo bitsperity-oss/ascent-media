@@ -881,6 +881,14 @@
           "brief": "Eine Achsenspiegelung mit Mittellot und Faltung prüfen, eine Punktspiegelung als halbe Drehung lesen. Verschieben, Drehen und Spiegeln am selben Blatt vergleichen."
         },
         {
+          "id": "m06h13",
+          "title": "Die Falte zwischen den Linden",
+          "format": "K",
+          "seconds": 372,
+          "field": "loci",
+          "brief": "Gleich weit von zwei Punkten. Die Mittelsenkrechte mit zwei gleich großen Kreisen konstruieren, den Grenzfall der Berührung prüfen und an einer Weggabelung die Winkelhalbierende herstellen. Endpunkte mit Geraden vergleichen."
+        },
+        {
           "id": "m06h10",
           "title": "Was verraten die Faltkanten?",
           "format": "B",

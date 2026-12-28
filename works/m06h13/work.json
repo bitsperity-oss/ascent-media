@@ -1,0 +1,33 @@
+{
+  "name": "m06h13",
+  "title": {
+    "de": "Die Falte zwischen den Linden"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 6.2,
+  "summary": {
+    "de": "Wie findest du eine Bank, die von zwei Linden gleich weit entfernt ist? Zeichne mit dem Zirkel und falte den Plan."
+  },
+  "description": {
+    "de": "Finde alle passenden Plätze. Konstruiere eine Mittelsenkrechte, teile damit eine Weggabelung in zwei gleiche Winkel und prüfe an einer zweiten Ecke, wie sich Abstände zu Wegen und Abstände zu Schildern unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

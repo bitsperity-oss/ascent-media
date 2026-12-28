@@ -21,6 +21,8 @@ Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, mess
 
 **Ein Werk wiederfinden.** Die Kürzel in dieser Anleitung sind feste Werkcodes. `6A13` steht auf der Karte „Wie viel passt in den Rucksack?“. Ein zusätzlicher Film kann seine Position in der Liste verschieben. Gib das Kürzel in die Suche ein oder hänge `#6A13` an die lokale Playeradresse. Über diesen Direktlink endet die Wiedergabe nach dem gewählten Werk.
 
+**Für eine Runde mit Zirkel und Papier** öffnet `#6H13` die Lichtung. Lass die Schülerin zuerst zeigen, ob es außer der Mitte weitere Plätze gibt, und zwei gleich lange Fäden zwischen den Händen spannen. Dann auf Papier A und B mit genau 8 cm Abstand zeichnen. Bei 4 cm Zirkelöffnung berühren sich die Kreislinien. Bei 5 cm entstehen zwei Schnittpunkte. Falte A auf B und prüfe, ob beide Schnittpunkte auf der Falte bleiben. Zuletzt zwei Punkte wählen, die schräg zueinander liegen. Erklären lassen, weshalb der direkte Weg zum näheren Baum kürzer ist als der Weg über die Falte.
+
 ## Vier Druckausgaben
 
 Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.

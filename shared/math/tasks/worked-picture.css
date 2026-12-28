@@ -1,0 +1,4 @@
+.worked-picture{margin:12px auto 16px;max-width:620px;overflow:hidden;border-radius:12px;background:var(--milk)}
+.worked-picture canvas{display:block;width:100%;height:auto}
+.workpad .result:has(.worked-picture){scroll-margin-top:12px}
+@media(max-width:540px){.worked-picture{margin-inline:-11px}}
