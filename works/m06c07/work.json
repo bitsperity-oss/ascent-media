@@ -1,0 +1,32 @@
+{
+  "name": "m06c07",
+  "title": {
+    "de": "Vom Rest zum Anfang"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.9166666666666665,
+  "summary": {
+    "de": "Rechne in der Bandwerkstatt vorwärts und rückwärts. Addiere Brüche, kürze eine Differenz und bestimme unbekannte Längen."
+  },
+  "description": {
+    "de": "Fünf Aufgaben mit genauer Rückmeldung. Versetze Strecken in Gedanken, nutze passende Zahlenpaare und entscheide, was bei einer Rechnung mit mehreren Klammern zusammengehört."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

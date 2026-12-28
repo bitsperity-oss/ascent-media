@@ -772,7 +772,8 @@
     "m06c03": "Ein Schieber muss alle Teilstriche beider Bänder treffen. Zwölf und 24 in der Konstruktion, 24 und 48 auf neuen Bändern als Eingabe. 12 000 Rasterfälle, acht Ansichten und strenges Paket.",
     "m06c04": "Viertel und Drittel an denselben Kerben in Zwölftel umbenannt. Abstand, Summe und Umkehrung ohne Längenänderung. Gemeinsame Einheiten getestet, 14 Schnitte, acht Ansichten und strenges Paket.",
     "m06c05": "Die falsche Summe durch den ersten Füllstand ausschließen, in Sechsteln nachmessen, mit zwei Vierteln erneut prüfen. Vorhersage, Begründung und Korrektur in acht Ansichten und strenges Paket.",
-    "m06c06": "26 Topfpflanzen. Von 14 einzelnen Zwölfteln neun wegnehmen, eine Kiste ganz lassen und über alle 26 Zwölftel gegenprüfen. Jede Pflanze kehrt zur Probe zurück. 13 Schnitte, acht Ansichten und strenges Paket."
+    "m06c06": "26 Topfpflanzen. Von 14 einzelnen Zwölfteln neun wegnehmen, eine Kiste ganz lassen und über alle 26 Zwölftel gegenprüfen. Jede Pflanze kehrt zur Probe zurück. 13 Schnitte, acht Ansichten und strenges Paket.",
+    "m06c07": "Fünf Aufgaben zu Summe, Differenz, unbekanntem Summanden, Anfangswert und mehreren Klammern. Einheitliche Projektion für Bänder über den Meter hinaus. Acht Bedienwege mit Korrektur und strenges Paket."
   },
   "resume": null
 }
