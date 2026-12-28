@@ -1,0 +1,32 @@
+{
+  "name": "m06c04",
+  "title": {
+    "de": "Der Zwischenraum hat einen Namen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.1,
+  "summary": {
+    "de": "Warum passt der Abstand der beiden Kerben genau zwölfmal aufs Brett? Mit einer einzigen Einteilung kannst du den Unterschied und die Summe messen."
+  },
+  "description": {
+    "de": "Die Spuren vom Teich kehren wieder. Zuerst werden Viertel und Drittel in gleich lange Stücke zerlegt, dann wird eine Länge verschoben. Die Rückfahrt prüft, dass die beiden Rechnungen zusammenpassen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
