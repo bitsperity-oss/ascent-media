@@ -1,0 +1,32 @@
+{
+  "name": "m10h08",
+  "title": {
+    "de": "Warum der Bus nie kommt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 1.6,
+  "summary": {
+    "de": "Alle zehn Minuten ein Bus, im Schnitt. Warum wartest du trotzdem länger als fünf Minuten?"
+  },
+  "description": {
+    "de": "Kommen die Busse unregelmäßig, landest du meistens in einer großen Lücke. Bei gleich vielen Bussen steigt die mittlere Wartezeit von 5 auf 8,2 Minuten. Schuld ist allein die Streuung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

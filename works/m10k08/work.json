@@ -1,0 +1,33 @@
+{
+  "name": "m10k08",
+  "title": {
+    "de": "Der Berg ohne Steigung"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Rates of Change"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 1.6333333333333333,
+  "summary": {
+    "de": "Geh nah genug heran, und jede glatte Kurve wird gerade. Dieser Berg wird es nie."
+  },
+  "description": {
+    "de": "Die Erde wirkt am Strand flach, und auch eine Parabel wird unter der Lupe zur Geraden. Dann entsteht aus immer kleineren Zacken ein Berg, der bei jeder Vergrößerung neue Zacken zeigt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
