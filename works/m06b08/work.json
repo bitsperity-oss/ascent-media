@@ -1,0 +1,32 @@
+{
+  "name": "m06b08",
+  "title": {
+    "de": "Ein Platz zwischen Nachbarn"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.8333333333333335,
+  "summary": {
+    "de": "Zwischen zwei aufeinanderfolgenden Fünfteln scheint kein Platz. Finde einen Bruch im Zwischenraum und zeige, warum das immer wieder gelingt."
+  },
+  "description": {
+    "de": "Vergrößere in Gedanken einen Ausschnitt des Zahlenstrahls. Zwei Konstruktionen führen zu einem Beweis mit Karten oder in eigenen Worten. Auch andere richtige Brüche zwischen den Grenzen werden exakt geprüft."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
