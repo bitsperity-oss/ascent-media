@@ -1,6 +1,6 @@
 # Mathematik im Tal
 
-**Ascent · Klasse 7 bis 13 · Lehrplanstudie und Entwurf · Dezember 2026**
+**Ascent · Klasse 6 bis 13 · Lehrplanstudie und Entwurf · Dezember 2026**
 
 Ein Kind hat vor Jahren eine Kerbe in das Holz eines Regenfasses geritzt. Bis hierher war das Fass halb voll. Heute hängt dieselbe Messlatte in einem kegelförmigen Trichter mit verschlossenem Auslauf. Die Kerbe sitzt genau auf halber Höhe. Wie viel Wasser ist darunter?
 
@@ -12,7 +12,7 @@ Im geraden Zylinder war die Hälfte richtig. Im Kegel mit der Spitze nach unten 
 
 Ein gemeinsamer Weg beginnt bei Zahlen, Größen, Sprache und logischem Schließen. Von dort wachsen Algebra, Geometrie, Analysis und Stochastik gemeinsam. Sie treffen sich jährlich in einer Aufgabe, deren Lösungsweg offen ist. Wer die mathematische Tiefe sucht, findet einen durchgehenden Weg bis zu Induktion, Grenzwertbeweisen, linearen Abbildungen und der Kritik statistischer Modelle.
 
-**Zur Studie gehört der [Arbeitsplan](Mathematik.xlsx).** Er enthält neun Einstiege, 84 Bausteine mit Voraussetzungen, Aufgaben, Hinweisen und Lösungen sowie die Zuordnung zum Bildungsplan Baden-Württemberg. Ein Baustein kann mehrere Filme, Experimente und Übungsfolgen umfassen.
+**Zur Studie gehört der [Arbeitsplan](Mathematik.xlsx).** Er verbindet 96 Themen und neun Brücken mit Vorwissensfragen, Aufgaben und Lösungen. Ein Beispiel für 36 Wochen zeigt, wie die Medien in Klasse 6 mit eigenen Versuchen und dem Werkheft zusammenspielen.
 
 ---
 
@@ -25,13 +25,13 @@ Drei Ansprüche konkurrieren um dieselbe Lernzeit. Jugendliche sollen sicher rec
 1. **Vom Gegenstand aus aufbauen.** Was muss jemand unterscheiden können, bevor eine Definition Sinn ergibt? Vor der Ableitung stehen beispielsweise Bestand und Änderung, Bruch als Quotient, Steigung und Annäherung.
 2. **Vom Ziel zurückprüfen.** Für eine unbekannte Abschlussaufgabe alle benötigten Ideen rückwärts verfolgen. Fehlt ein Schritt oder erscheint er erst hinter seiner Anwendung, muss der Plan geändert werden.
 3. **Zeit zum Vergessen einplanen.** Eine Idee in einem späteren Zusammenhang ohne Ankündigung wieder brauchen. Erst dann zeigt sich, ob sie verfügbar ist.
-4. **Strenge und Reichweite trennen.** Auch eine einfache Aufgabe verlangt einen gültigen Grund. Umfangreiche Formalisierung lässt sich staffeln. Ein Gegenbeispiel ist schon in Klasse 7 ein vollwertiges mathematisches Argument.
+4. **Strenge und Reichweite trennen.** Auch eine einfache Aufgabe verlangt einen gültigen Grund. Umfangreiche Formalisierung lässt sich staffeln. Ein Gegenbeispiel ist schon in Klasse 6 ein vollwertiges mathematisches Argument.
 
 ### Was die Quellen leisten
 
-**Lehrpläne** dokumentieren beabsichtigte Inhalte und Zeitfenster. **Leistungstests** zeigen, was eine bestimmte Stichprobe mit bestimmten Aufgaben konnte. **Interventionsstudien** erlauben engere Aussagen zu einzelnen Unterrichtsentscheidungen. Die vorgeschlagene siebenjährige Reihenfolge ist eine begründete Synthese. Keine dieser Quellen hat genau diesen Weg als Gesamtsystem getestet.
+**Lehrpläne** dokumentieren beabsichtigte Inhalte und Zeitfenster. **Leistungstests** zeigen, was eine bestimmte Stichprobe mit bestimmten Aufgaben konnte. **Interventionsstudien** erlauben engere Aussagen zu einzelnen Unterrichtsentscheidungen. Die vorgeschlagene achtjährige Reihenfolge ist eine begründete Synthese. Keine dieser Quellen hat genau diesen Weg als Gesamtsystem getestet.
 
-Der Bezugsrahmen ist ein deutschsprachiger Weg von Klasse 7 bis zum Abitur nach 13 Jahren. Der detaillierte Vollständigkeitsabgleich verwendet BW Gymnasium V3.0. Weitere Länder dienen als Gegenprobe. Für die Gleichwertigkeit mit jedem Bildungsgang in allen 16 Ländern wäre eine jeweils eigene Prüfung erforderlich.
+Der Bezugsrahmen ist ein deutschsprachiger Weg von Klasse 6 bis zum Abitur nach 13 Jahren. Der detaillierte Vollständigkeitsabgleich verwendet BW Gymnasium V3.0. Weitere Länder dienen als Gegenprobe. Für die Gleichwertigkeit mit jedem Bildungsgang in allen 16 Ländern wäre eine jeweils eigene Prüfung erforderlich.
 
 ---
 
@@ -140,12 +140,33 @@ Diese Auswahl vergleicht kontrastierende Wege und Wahlmöglichkeiten. Sie erlaub
 **Eine wichtige Einschränkung.** Begriffe und Verfahren entwickeln sich [wechselseitig](https://doi.org/10.1007/s10648-015-9302-x). Wer am Bild nicht weiterkommt, darf eine Rechnung ausprobieren und danach die Bedeutung am Bild überprüfen. Die Serie braucht beide Richtungen.
 ---
 
+## Warum wir mit dem Ganzen anfangen
+
+Zwei gleich breite Brote sind 24 cm und 10 cm lang. Jemand sagt, ein Drittel sei immer weniger als eine Hälfte. Am selben Brot stimmt der Vergleich. Vom langen Brot abgeschnitten misst das Drittel 8 cm. Vom kurzen misst die Hälfte 5 cm. Welche Angabe hat der Satz verschwiegen?
+
+### Was die Zeitpläne über Klasse 6 verraten
+
+| Quelle | Wo die Grenze liegt | Was wir daraus machen |
+|---|---|---|
+| [BW 1994, S. 137–138](https://www.bildungsplaene-bw.de/site/bildungsplan-rebrush2024/get/documents_E236755753/lsbw/Bildungsplaene/Bildungsplaene-Archiv-Gymnasium/BP_1994_GYM_g9.pdf#page=137) | Richtwerte von 18 Stunden für Teilbarkeit, 50 für Brüche einschließlich Dezimalbrüchen, 32 für Geometrie und 30 für Anwendungen. Beim Dreisatz blieb die systematische Zuordnung späteren Jahren vorbehalten. | Das gemeinsame Vielfache erklärt die Striche auf dem Maßband. In 6G erproben wir bereits Tabellen mit gleichem Quotienten und gleichem Produkt. In 7D wird daraus ein begründetes Kriterium. |
+| [BW 2004, S. 95–96](https://home.mathematik.uni-freiburg.de/didaktik/lehre/ss16/ddaa/Bildungsplan%202004.pdf#page=5) und [G9 V3.0](https://www.bildungsplaene-bw.de/,Lde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_M%28V3.0%29) | Ziele am Ende der Stufe 5/6 lassen verschiedene Wege durch die beiden Jahre zu. [Bayern](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) beschreibt die sechste Klasse einzeln und rechnet bereits mit rationalen Zahlen. | Wir prüfen in 6A nur unentbehrliche Grundlagen. Vorzeichen entstehen in 6F an Orten und Änderungen. Das Produkt zweier negativer Zahlen muss am Rechengesetz bestehen. |
+| [Singapur, P5](https://www.moe.gov.sg/-/media/files/primary/2021-primary-mathematics-syllabus-p1-to-p6-updated-october-2025.pdf#page=41) und [P6](https://www.moe.gov.sg/-/media/files/primary/2021-primary-mathematics-syllabus-p1-to-p6-updated-october-2025.pdf#page=43) | Vom Bruch als Quotient und der Multiplikation in P5 zur Division durch einen echten Bruch in P6. Verhältnis und Algebra kommen hinzu. | In 6D wechseln wir die Frage an derselben Kanne. Bei ¾ l für sechs Kinder suchen wir Liter pro Kind. Bei Bechern zu ⅛ l suchen wir die Anzahl. Wer nur „sechs“ sagt, soll die Einheit zeigen. |
+
+### Wann der nächste Schritt sinnvoll ist
+
+Der [Praxisleitfaden des What Works Clearinghouse](https://ies.ed.gov/ncee/wwc/PracticeGuide/15/i) bewertet die Evidenz für Brüche als Zahlen und das Verstehen der Rechenverfahren als moderat. Er empfiehlt den Zahlenstrahl. Nach dem Brot muss 5/4 auch auf einem leeren Band mit den Marken 0 und 1 Platz finden. Wer es vor der 1 einträgt, legt die vier Viertel einer Einheit und fügt dann eines hinzu.
+
+Die Zeitansätze und Schuljahre sind unterschiedlich definiert. Aus ihnen lässt sich keine optimale Stundenzahl berechnen. Ob unsere Abfolge trägt, prüfen wir später mit veränderter Einheit und ohne das vertraute Bild.
+
+---
+
 ## Die Karte, die jedes Jahr größer wird
 
 Der Ort bleibt derselbe. Ein Bach speist einen Garten. Am Rand liegen die Messlatte, ein alter Steg und ein Beet. Die Kamera kann jedes Jahr höher steigen, weil Lernende jetzt selbst mehr Verbindungen herstellen. Die neuen Linien erscheinen erst, wenn jemand sie erklären kann.
 
 | Klasse | Was kommt hinzu? | Was wird dadurch rückblickend verständlich? |
 |---|---|---|
+| 6 | **Die Einheit festlegen.** Was zählt als ein Ganzes? | Hundert dünne Wasserplättchen über einem Quadratmeter passen in einen Literwürfel. Beim Stapeln bleibt die Menge erhalten. |
 | 7 | **Vergleichen.** Wovon ist etwas ein Teil? | 3/4, 0,75 und 75 % können dieselbe Stelle bezeichnen. Die Menge hängt vom gewählten Ganzen ab. |
 | 8 | **Zuordnen.** Was ändert sich gleichmäßig? | Der Dreisatz ist eine Gerade durch den Ursprung. Ein Anfangsvorrat erklärt, warum die Verdopplung manchmal scheitert. |
 | 9 | **Dimension sehen.** Was bleibt beim Vergrößern erhalten? | Ein Längenverhältnis kann über Ähnlichkeit eine Fläche oder ein Volumen bestimmen. Der Exponent zählt skalierte Richtungen. |
@@ -162,7 +183,7 @@ Der Ort bleibt derselbe. Ein Bach speist einen Garten. Am Rand liegen die Messla
 
 ## Was wir am Anfang wissen müssen
 
-Die neun Einstiege V1 bis V9 sind verfügbare Brücken. Für ein bestimmtes Thema kommen nur seine Voraussetzungen an die Reihe. Wer bereits sicher ist, kann auch direkt mit einem Jahresproblem beginnen.
+In Klasse 6 genügt zum Start das Rechnen mit kleinen natürlichen Zahlen. Wir prüfen das mit Bohnen. Bei Bedarf hilft V1. V2 bis V9 bleiben für spätere Quereinstiege verfügbar. Wer schon sicher ist, kann direkt mit einem Jahresproblem beginnen.
 
 | Einstieg | Kurze Probe | Reaktion, wenn es hakt |
 |---|---|---|
@@ -190,6 +211,7 @@ Eine mathematische Voraussetzung ist strenger als eine günstige Unterrichtsreih
 
 | Entscheidung | Abhängigkeit | Woran eine Abkürzung scheitert |
 |---|---|---|
+| Einheit vor Bruchsumme | 6A → 6B → 6C | Bei gleich langen Bändern ist ein Drittel plus ein Viertel mehr als die Hälfte. Die vermuteten zwei Siebtel sind weniger. Die Skala in Zwölfteln erklärt den Fehler. |
 | Proportionalität vor allgemeiner Gerade | 7B → 7D → 8C | Wer die Bezugsgröße nicht festhält, setzt „pro Minute“ mit „insgesamt“ gleich. Gegenprobe mit Startwert 5. |
 | Geometrie vor rein symbolischer Quadratik | 7F → 8B → 8F → 9D/E | Ein Quadrat aus vier Teilen zeigt den fehlenden Mischterm. Erst die Rechnung erweitert die Aussage auf negative Werte. |
 | Ähnlichkeit vor Trigonometrie | 8H → 9A → 9B | Ohne gleiche Seitenverhältnisse in ähnlichen Dreiecken bleibt fraglich, warum ein Winkel den Sinus festlegt. |
@@ -197,9 +219,36 @@ Eine mathematische Voraussetzung ist strenger als eine günstige Unterrichtsreih
 | Verteilung vor Test | 8I → 9J → 10G/H → 11H/I → 12J → 13G | Wer die Bedingung vertauscht, verwechselt die Chance auf Daten unter einer Annahme mit der Chance, dass die Annahme stimmt. |
 | Bilanz vor Stammfunktion | 11K → 12D → 12E | Bei Zu- und Abfluss kann die vorzeichenbehaftete Summe null sein, obwohl viel Wasser bewegt wurde. |
 
-### Wie die nächsten sieben Seiten zu lesen sind
+### Wie die nächsten acht Seiten zu lesen sind
 
 A bis F bilden je einen Vorschlag für die erste, G bis L für die zweite Jahreshälfte. Die Buchstaben bezeichnen unterschiedlich große Themen. Wiederholungen laufen über beide Hälften. Die Spalte „Zuvor“ nennt wichtige Einstiege. Diese Verweise helfen beim Nachholen und bilden keine Zugangssperre. Der Arbeitsplan ergänzt zu jedem Eintrag ein Beispiel, eine Hilfe, die Lösung und Folgebausteine.
+
+---
+
+## Klasse 6 · Wie groß ist ein Teil?
+
+Zwei Kinder bekommen jeweils die Hälfte ihrer Ernte. Eines hält viel mehr Bohnen in der Hand. Hat jemand falsch geteilt?
+
+**Einstieg.** Verteile 24 Bohnen gerecht auf vier Schalen. Wie kannst du ohne Abzählen zeigen, dass keine fehlt? Bei Unsicherheit hilft V1.
+
+| Weg | Thema | Was erarbeitet wird | Zuvor |
+|---|---|---|---|
+| 6A | Zählen, bündeln, messen | Stellenwert und Zahlensysteme, natürliche Zahlen, schriftliches Rechnen, Rechengesetze, Potenzen, Teilbarkeit, Größen und Überschlag | V1 |
+| 6B | Das Ganze finden | Brüche als Anteil, Maßzahl und Quotient, Zähler und Nenner, Erweitern und Kürzen, Ordnung und Dichte | 6A |
+| 6C | Eine gemeinsame Einteilung | Gemeinsame Vielfache, Hauptnenner, Addition und Subtraktion mit Brüchen, gemischte Zahlen, Schätzen, Gleichungen | 6B, 6A |
+| 6D | Davon und hinein | Bruchteile von Größen, Multiplikation, Aufteilen und Verteilen, Kehrwert, Rechenregeln und Probe | 6C |
+| 6E | Hinter dem Komma | Dezimalbrüche, endliche und periodische Darstellung, schriftliche Grundrechenarten, Größen und Rundungsfehler | 6D |
+| 6F | Auf beiden Seiten der Null | Ganze und rationale Zahlen, Lage und Änderung, Betrag, Gegenzahl, alle Rechenarten mit Vorzeichen, Zahlterme und erste Gleichungen | 6E |
+| 6G | Wenn sich zwei Größen ändern | Muster und Zuordnungen, Tabellen und Graphen, direkte und umgekehrte Proportionalität, Dreisatz, Geschwindigkeit, Maßstab, Anteile und Prozent | 6F, 6D |
+| 6H | Formen und Orte | Winkel, Lot und Abstand, parallele Geraden, Kreise mit dem Zirkel, Dreiecke und Vierecke, Koordinaten, Spiegelung und Drehung | 6F, 6G |
+| 6I | Rand und Fläche | Umfang und Flächeninhalt, Flächeneinheiten, Rechteck, Parallelogramm, Dreieck, Trapez, Kreis und zusammengesetzte Figuren | 6H, 6E |
+| 6J | Schicht für Schicht | Körper und ihre Merkmale, Baupläne, Netze, Ansichten, Schrägbilder, Oberfläche und Volumen, Liter, Größenvergleich | 6I, 6G |
+| 6K | Wer wurde mitgezählt? | Erhebung und Stichprobe, absolute und relative Häufigkeiten, Diagramme und Tabellenkalkulation, Kennwerte, Zufall und faire Vergleiche | 6G, 6I |
+| 6L | ★ Ein Quadrat im Regen | Jahresblick, Regenhöhe und Volumen, Modell und Messung, Gießplan, Begründung und Übergang zum ganzen Dach | 6J, 6K |
+
+**Begründung des Jahres.** Warum ist ein Millimeter Regen auf einem waagerechten Quadrat von einem Meter Seitenlänge genau ein Liter? Zeige es durch Stapeln und durch Rechnen.
+
+> **Blick zurück.** Ein Quadratdezimeter trägt 10 ml. Auf hundert dieser Felder liegt ein Liter. Dieselbe Menge Wasser kann flach auf einer Scheibe oder tief in einem Becher stehen. In Klasse 7 verfolgen wir den Regen vom ganzen Dach bis zur Tonne.
 
 ---
 
@@ -211,18 +260,18 @@ Ein schmaler Bach wird auf Beete verteilt. Ein Viertel wovon? Anteile, Vorzeiche
 
 | Weg | Thema | Was erarbeitet wird | Zuvor |
 |---|---|---|---|
-| 7A | Zerlegen und begründen | Primfaktoren, ggT, kgV, Euklid, Teilbarkeit, Aussage und Gegenbeispiel | V2, V8 |
-| 7B | Der ganze Messbecher | Bruchgrößen vergleichen, rechnen, Division als Messen, Bezugsgröße wechseln | V4, V5 |
-| 7C | Unter dem Nullpunkt | Ganze und rationale Zahlen, Betrag, Ordnung, vier Operationen, Vorzeichenregeln begründen | 7B |
-| 7D | Pro Liter, pro Stunde | Verhältnis, Rate, Dreisatz, direkte und inverse Proportionalität, Maßstab | 7B, V8 |
-| 7E | Was sind hundert Prozent? | Grundwert, Anteil, Prozentsatz, Faktoren, Prozentpunkte und einfache Zinsen | 7D |
-| 7F | Buchstaben als Zahlen | Terme bilden, einsetzen, gliedern, verteilen und zusammenfassen, Variablenrollen | 7C, V8 |
-| 7G | Gleichgewicht | Lineare Gleichungen, Probe, Identität, Widerspruch, Formeln umstellen, Ungleichungen | 7F, 7D |
-| 7H | Winkel im Geäst | Kongruenzabbildungen, Parallelen, Drei- und Vierecke, Basiswinkel, Winkelsumme beweisen, Kehrsatz | V6 |
-| 7I | Der Ort des Brunnens | Kongruenzsätze, Dreiecksungleichung, Konstruktion, Ortslinien, In- und Umkreis | 7H, 7D |
-| 7J | Regen messen | Erhebungsplan, Stichprobe, relative Häufigkeit, Median, Mittelwert, Skalen und Quellenkritik | V9, 7E |
-| 7K | Was heißt zufällig? | Ergebnis, Ereignis, Mengen, Abzählen, Laplace-Modell, Gegenereignis, Simulation | 7J, 7A |
-| 7L | ★ Sammeln | Anteil, Fläche, Volumen und Messfehler in einer Wasserbilanz verknüpfen | 7E, 7G, 7J, V7 |
+| 7A | Zerlegen und begründen | Primfaktoren, ggT, kgV, Euklid, Teilbarkeit, Aussage und Gegenbeispiel | V2, V8, 6A |
+| 7B | Der ganze Messbecher | Bruchgrößen vergleichen, rechnen, Division als Messen, Bezugsgröße wechseln | V4, V5, 6B |
+| 7C | Unter dem Nullpunkt | Ganze und rationale Zahlen, Betrag, Ordnung, vier Operationen, Vorzeichenregeln begründen | 7B, 6F |
+| 7D | Pro Liter, pro Stunde | Verhältnis, Rate, Dreisatz, direkte und inverse Proportionalität, Maßstab | 7B, V8, 6G |
+| 7E | Was sind hundert Prozent? | Grundwert, Anteil, Prozentsatz, Faktoren, Prozentpunkte und einfache Zinsen | 7D, 6E |
+| 7F | Buchstaben als Zahlen | Terme bilden, einsetzen, gliedern, verteilen und zusammenfassen, Variablenrollen | 7C, V8, 6C |
+| 7G | Gleichgewicht | Lineare Gleichungen, Probe, Identität, Widerspruch, Formeln umstellen, Ungleichungen | 7F, 7D, 6D |
+| 7H | Winkel im Geäst | Kongruenzabbildungen, Parallelen, Drei- und Vierecke, Basiswinkel, Winkelsumme beweisen, Kehrsatz | V6, 6H |
+| 7I | Der Ort des Brunnens | Kongruenzsätze, Dreiecksungleichung, Konstruktion, Ortslinien, In- und Umkreis | 7H, 7D, 6I |
+| 7J | Regen messen | Erhebungsplan, Stichprobe, relative Häufigkeit, Median, Mittelwert, Skalen und Quellenkritik | V9, 7E, 6J |
+| 7K | Was heißt zufällig? | Ergebnis, Ereignis, Mengen, Abzählen, Laplace-Modell, Gegenereignis, Simulation | 7J, 7A, 6K |
+| 7L | ★ Sammeln | Anteil, Fläche, Volumen und Messfehler in einer Wasserbilanz verknüpfen | 7E, 7G, 7J, V7, 6L |
 
 **Begründung des Jahres.** Warum lässt sich die Summe dreier Nachbarzahlen immer durch drei teilen? Lege um und beweise mit einer Variablen.
 
@@ -413,6 +462,27 @@ Die [KMK-Alternativen](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen
 
 ---
 
+## Vom Bohnentisch zur leeren Stelle
+
+### 6A · Was verrät der Zettel mit der Zahl 101?
+
+Auf dem Tuch liegen 37 Bohnen. Eine hat braune Tupfen. Das Kind schätzt erst und legt die Bohnen dann so, dass jemand anderes die Zahl schnell überprüfen kann.
+
+**Die erste Bewegung.** Sieben Fünfer lassen zwei einzelne Bohnen übrig. Jetzt schließen sich immer zwei Fünfer zu einem Zehner zusammen. Ein Fünfer findet keinen Partner. Wo wird er beim Zählen gebraucht? Wer aus den drei Zehnern und den zwei einzelnen Bohnen 32 macht, zeigt auf dem Tuch, welche Bohnen in der Rechnung fehlen.
+
+**Die nächste Frage.** Zehn Bohnen füllen eine Tüte. Zehn Tüten füllen einen Karton. Neben neun Tüten liegen neun einzelne Bohnen. Eine kommt hinzu. Das Kind zeichnet die drei Plätze, bevor sich der Karton im Film schließt. Nach dem Packen steht zwischen Karton und einzelnen Bohnen eine Null. Sie bewahrt den Platz für lose Tüten.
+
+**Der Wechsel der Regel.** Jetzt kommen zwei Bohnen in eine Tüte und zwei Tüten in einen Karton. Die Lieferung besteht aus einem Karton und einer einzelnen Bohne. Auf dem Zettel steht 101. Die linke Eins zählt 2 · 2 Bohnen. Die rechte zählt eine. Unter der Zehnerregel hätte derselbe Zettel 101 Bohnen bedeutet. Die Rückfrage nach der Bündelgröße ist hier ein Teil der Lösung.
+
+| Eigene Probe | Woran Verständnis erkennbar wird |
+|---|---|
+| Am selben Tag. Auf dem Zettel steht 203. Beide Bündelgrößen betragen fünf. | Das Kind rechnet 2 · 5 · 5 + 3 = 53 und erklärt, wofür die Null steht. Es kann rückwärts packen. |
+| Später. 243 Honiggläser sollen in Sechserkartons geliefert werden. | 40 volle Kartons lassen drei Gläser übrig. 41 Kartons reichen. Die drei freien Plätze sind vom Rest der Division zu unterscheiden. |
+
+> **Für die Beobachtung.** Einmal nachfragen, warum gerade ein Karton mehr nötig ist. Danach die Lieferung auf 242 Gläser ändern. Jetzt bleiben zwei Gläser übrig und vier Plätze frei. Damit lassen sich zwei verwechselte Begriffe erkennen, die bei 243 Gläsern dieselbe Zahl ergeben.
+
+---
+
 ## Wie aus einem Spiel ein Beweis wird
 
 ### 7F · Warum fehlt immer genau ein Stein?
@@ -437,7 +507,9 @@ Die [IPN-Studie zum Beweisverständnis](https://www.leibniz-ipn.de/de/fuer-die-g
 
 ## Die Kerbe im Fass
 
-### Wie ein Bild sieben Jahre trägt
+### Wie ein Bild acht Jahre trägt
+
+**Klasse 6.** Gieße einen halben Liter in zwei verschieden breite, leere Dosen, eine nach der anderen. Markiere beide Wasserstände. Die Höhe allein verrät noch keine Menge. In jeder Dose passt auf einen Quadratzentimeter Boden genau ein Milliliter je Zentimeter Höhe, wenn die Wände senkrecht sind.
 
 **Klasse 7 und 8.** Ein gerade stehendes zylindrisches Fass hat 40 l Volumen. Die Hälfte des Inhalts sind 20 l. Warum stimmt die Markierung auf halber Höhe? In jeder gleich dicken horizontalen Schicht steckt gleich viel Wasser. Diese zusätzliche Eigenschaft macht aus einem Anteil am Volumen einen Anteil an der Höhe.
 
@@ -516,14 +588,14 @@ Die Kategorien beschreiben einzelne Kompetenzen. Freies Zuschauen bleibt möglic
 
 ---
 
-## Wie die Vollständigkeit geprüft wird
+## Wie wir die Vollständigkeit prüfen
 
 **[Der Arbeitsplan](Mathematik.xlsx)** trennt den eigenen Lernweg von den Vorgaben des Landes. Im Blatt „Abgleich BW“ steht für jede nummerierte Teilkompetenz die Fundstelle, eine Zuordnung und ein Prüfimpuls. Ein gemeinsamer Impuls kann mehrere Nummern verbinden. Die Zuordnung ist eine redaktionelle Arbeitshypothese. Eine Nummer in der Tabelle garantiert noch keine ausreichende Übungszeit.
 
 | [BW V3.0](https://www.bildungsplaene-bw.de/%2CLde/DE_BW_BILDUNGSPLAENE_GEN2X_BPBW_ALLG_GYM_M%28V3.0%29) | Nummerierte Einträge | Bedeutung |
 |---|---|---|
 | 2.1–2.7 | 73 | Argumentieren, Problemlösen, Modellieren, Darstellungen, Objekte, Kommunikation, Medien |
-| 3.1 · Klassen 5/6 | 74 | Einstiegsdiagnostik und gezieltes Nachholen |
+| 3.1 · Klassen 5/6 | 74 | Alle Nummern mit einem Weg in Klasse 6, dazu kurze Brücken für den Quereinstieg |
 | 3.2 · Klassen 7/8 | 61 | Unter 3.2.2 steht kein eigener Auftrag. Messen bleibt als Anwendung präsent. |
 | 3.3 · Klassen 9/10 | 56 | Unter anderem quadratische Modelle, Körper und Verteilungen |
 | 3.4 · Klasse 11 | 33 | Ableitung, Vektoren und Binomialverteilung |
@@ -532,17 +604,19 @@ Die Kategorien beschreiben einzelne Kompetenzen. Freies Zuschauen bleibt möglic
 
 Die Summe von **401 Fundstellen** umfasst 254 Inhaltsnummern ab Klasse 7. Beide Oberstufenwege sind separat gezählt. Niemand muss 401 verschiedene Themen absolvieren. Gezählt sind die nummerierten Punkte der Abschnitte 2 und 3. Fachwörter, Formeln, Querverweise, Operatoren und einzelne Sätze innerhalb dieser Punkte sind keine eigenen Zähleinheiten.
 
-### Wann ein Baustein produktionsreif wäre
+### Was nach dem technischen Test noch zu prüfen ist
 
 Eine Fachperson prüft jede Definition samt Geltungsbereich, jede Herleitung und jeden Sonderfall. Eine zweite löst die Aufgaben unabhängig. Für jede Anforderung braucht es mindestens eine passende Lerngelegenheit und eine eigenständige Prüfung. Sammelimpulse sind dafür gegebenenfalls aufzuteilen. Die drei Anforderungsbereiche werden getrennt geprüft. Anschließend wird die reale Darstellung mit dem mathematischen Modell verglichen.
 
-Die Tabelle deckt die Planungsebene ab. Die vollständige fachliche Einzelabnahme, ein Vergleich mit allen Landesprüfungen und Tests mit Lernenden stehen aus.
+Alle acht Jahresplaylists sind als Medien umgesetzt. Die 239 Prüfimpulse bündeln verwandte Anforderungen. Eine vollständige fachliche Einzelabnahme durch unabhängige Personen, ein Vergleich mit allen Landesprüfungen und Tests mit Lernenden stehen aus.
 
 ---
 
 ## Was zuerst erprobt werden sollte
 
-### Drei Versuche vor einer großen Produktion
+### Erste Probe in Klasse 6 und drei längere Vergleiche
+
+**Am Bohnentisch.** Vor dem ersten Klick schildert das Kind die Frage in eigenen Worten. Nach dem Packen erklärt es die leere Stelle. Einige Wochen später prüfen die 242 Honiggläser, ob es Rest und freie Plätze auseinanderhält. Eine einzelne Beobachtung kann eine unklare Stelle aufdecken. Sie belegt keine allgemeine Wirkung.
 
 **1 · Die falsche Kerbe, 7L → 8L → 9L.** Dieselbe Markierung an Zylinder und Kegel. Das ist der härteste Test für das Versprechen, jedes Jahr mehr zu sehen. Zeigt die Folge wirklich, warum sich die Antwort ändert? Nach einigen Wochen folgt als neue Aufgabe eine Pyramide mit Spitze unten. Bei halber Höhe enthält auch sie ein Achtel.
 

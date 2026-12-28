@@ -2,7 +2,7 @@
 
 ## Mathematik im Tal · Mathematics
 
-[Jahrgänge 6–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [Bibliothek](shared/math/README.md)
+[Jahrgänge 6–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [PDF](vision/Mathematik.pdf) · [Arbeitsmappe](vision/Mathematik.xlsx) · [Bibliothek](shared/math/README.md)
 
 **Acht Jahresplaylists** unter Science → Mathematics, je zwölf Themen und neun
 zusätzliche Brücken ins Vorwissen. Die Jahrgänge 6 bis 13 sind im lokalen

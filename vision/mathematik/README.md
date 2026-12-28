@@ -16,6 +16,14 @@ Wie groß ist die Hälfte? In Klasse 6 kann eine Hälfte sogar größer als ein 
 
 Der Atlas ist eine lokale HTML-Datei für Redaktion und Produktion. Im Browser die Jahrgangsfrage aufklappen, ein Thema wählen und Werke aufklappen. Die Suche findet auch IDs wie `m07f03` oder Codes wie `97I50`. Die Filter zeigen die verschiedenen Lernabsichten innerhalb eines Themas. Am Ende stehen der spätere Abruf, zugehörige Aufgaben aus dem Lehrplanabgleich und Verbindungen zu folgenden Themen. Das sind Entwürfe mit Lösungshinweisen für die Redaktion. Den Produktionsstand dokumentiert [fortschritt.json](fortschritt.json).
 
+## Lehrplanstudie und Arbeitsmappe
+
+Die [Studie zum Lesen und Drucken](../Mathematik.pdf) beginnt mit der Kerbe im Fass. Auf Seite 9 steht der Lehrplanvergleich für die sechste Klasse. Die acht Jahrespläne beginnen auf Seite 13. Auf Seite 22 liegen die 37 Bohnen von 6A01 in zwei Anordnungen. Die Beispiele führen von dort über den Beweis mit den Kieselstapeln bis zum Überlauf im Speicher.
+
+In der [Arbeitsmappe](../Mathematik.xlsx) führt „Start“ zu den einzelnen Tabellen. „Klasse 6“ ordnet die Medien und Heftseiten den Wochen zu. Die beiden Zeitspalten sind getrennt summierbar. In „Lernweg“ öffnet der Themencode die Aufgabe und die letzte Spalte das erste Werk. „Verbindungen“ enthält die Vorwissensfragen mit der Adresse im Player. „Abgleich BW“ verknüpft jede der 74 Nummern für die Stufe 5/6 mit einem Thema der sechsten Klasse.
+
+**Für die Redaktion** sind PDF und Arbeitsmappe Ausgaben zu einem bestimmten Stand. Neue Werke erscheinen nach dem nächsten Export. Die aktuellen Listen stehen in den [Jahresplänen](jahre) und im [Atlas](Atlas.html). Zum erneuten Erzeugen des Dokuments `npm run math:studie` aufrufen. Dafür zusätzlich Python 3 mit `markdown` und `openpyxl`, die Schriften Lato und DejaVu Sans sowie Chromium für Playwright bereitstellen. Die [Druckwerkzeuge](../../tools/math/study) prüfen den Abgleich der 96 Tabellenzeilen im [Manuskript](../Mathematik.md), alle internen Verweise der Arbeitsmappe und den Satzspiegel. Die Ausgaben liegen in `.look/math/Studie/`. Nach der Sichtprüfung die beiden Dateien für die neue Ausgabe nach `vision/` übernehmen. Keine dieser Abhängigkeiten wird zum Abspielen der Werke benötigt.
+
 ## Acht Jahresplaylists
 
 Jede Zeile hat zwölf geordnete Unterplaylists A bis L. Unterricht kann an einem passenden Thema einsteigen. Die Buchstaben bezeichnen die Reihenfolge innerhalb dieses Plans. V1 bis V9 sind jederzeit auffindbare Brücken aus Klasse 5 und 6 mit Diagnose, gezielter Hilfe und zweitem Versuch.

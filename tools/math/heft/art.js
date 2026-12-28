@@ -1,6 +1,6 @@
 // All geometry in this booklet uses millimetres. Paths and text stay
 // sharp on paper, including with background printing switched off.
-import { seedBundles } from "../../../shared/math/models/seed-bundles.js";
+import { seedBundles,column,row } from "../../../shared/math/models/seed-bundles.js";
 import { random } from "../../../shared/math/core/numbers.js";
 
 export const ink="#183d37",leaf="#2a6451",clay="#914422",mist="#b1c6be",glow="#fcf2d4";
@@ -47,12 +47,14 @@ export function twig(seed=7){
   }
   return `<svg class="twig" viewBox="0 0 46 27" aria-hidden="true" fill="none">${drawing}</svg>`;
 }
-export function seedbed(){
+export function seedbed(unit=1){
+  if(![1,5,10].includes(unit))throw Error("Einzeln, in Fünfern oder Zehnern bündeln");
+  const step=unit===1?0:unit===5?1:2;
   const {path:movement,radius,marked}=seedBundles(37);
   const x0=78,scale=.139;
   const rand=random(842);
   const beans=many(37,i=>{
-    const [x,y]=movement.point(i,0);
+    const [x,y]=movement.point(i,step);
     const light=i===marked;
     const shell=path("M-3.1-.7C-2.6-2.25-.8-2.65 1.1-2C3.2-1.4 3.9-.04 2.8 1.36Q1.5 2.95-.4 1.4Q-1.2.93-1.94 1.43C-2.96 1.97-3.72.86-3.1-.7Z",
       light?clay:ink,.31,light?glow:i%3===0?"#9b4d2e":"#406e58");
@@ -60,8 +62,18 @@ export function seedbed(){
     const spots=light?many(6,j=>dot(-2+j*.76,-.8+.41*Math.sin(2.4*j),.18,clay,clay,.14)):"";
     return group(x0+(x-450)*scale,32+(y-250)*scale,shell+scar+spots,`rotate(${round(rand()*132-66)}) scale(${round(scale*radius/3.5)})`);
   });
-  return svg(156,64,"Lose Bohnen auf einem Tuch, eine davon hell und gesprenkelt. Zähle und umkreise eigene Gruppen.",
-    rect(2,1,152,62,"#a28964",.24,"#fffcf3",2)+path("M5 4H151V60H5Z","#a28964",.25,"none","1 .95")+beans);
+  // Use the same positions and grouping as the interactive opening scene.
+  const packets=step?many(Math.ceil(37/unit),i=>{
+    const j=Math.floor(i*unit/10),x=x0+(column(j)-450)*scale;
+    const h=(step===1?177:332)*scale;
+    const y=32+(step===1?row(i%2,0)-250:0)*scale;
+    const full=(i+1)*unit<=37;
+    return rect(x-89*scale,y-h/2,178*scale,h,full?leaf:clay,.46,full?"#e1ead7":glow,2);
+  }):"";
+  const alt=step===0?"Lose Bohnen auf einem Tuch, eine davon hell und gesprenkelt. Zähle und umkreise eigene Gruppen.":
+    step===1?"Sieben Fünfer und zwei einzelne Bohnen.":"Drei Zehner und sieben einzelne Bohnen.";
+  return svg(156,64,alt,
+    rect(2,1,152,62,"#a28964",.24,"#fffcf3",2)+path("M5 4H151V60H5Z","#a28964",.25,"none","1 .95")+packets+beans);
 }
 export function lattice(cols,rows,step=5){
   const w=cols*step,h=rows*step;

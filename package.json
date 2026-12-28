@@ -22,6 +22,7 @@
     "test:dialogue": "node tools/test-dialogue.js",
     "test:matrix": "node tools/matrix.js",
     "test:math": "node vision/mathematik/plan.mjs check && node vision/mathematik/plan.test.mjs && node --test shared/math/tests/*.test.js",
+    "math:studie": "node tools/math/study/render.js",
     "math:heft": "node tools/math/heft/render.js",
     "math:karten": "node tools/math/lernprobe/export.js",
     "math:answers": "node tools/math/check-answers.js",
