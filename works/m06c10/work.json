@@ -1,0 +1,32 @@
+{
+  "name": "m06c10",
+  "title": {
+    "de": "Ein Steg für zwei Lichter"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Number Theory",
+    "Least Common Multiple"
+  ],
+  "tags": [
+    "msc2020-97f60"
+  ],
+  "minutes": 2.433333333333333,
+  "summary": {
+    "de": "Fünf goldene Schritte gegen sieben blaue. Am kreisrunden Steg verraten Primfaktoren, wie weit die beiden Wege auseinanderliegen."
+  },
+  "description": {
+    "de": "Zwei Lichtreihen markieren dieselbe Runde in Zwölfteln und Achtzehnteln. Öffne den Ring im Kopf zum Maßband. Aus den nötigen Primfaktoren entsteht die kleinste gemeinsame Teilung, an der sich die Lücke zwischen den Wegen ablesen lässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

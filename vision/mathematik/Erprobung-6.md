@@ -75,6 +75,10 @@ Spiele **6C01 · Zwei Kerben im Holz** bis zur Nahaufnahme. Lass das Kind die L�
 **Mit einem Streifen Papier**
 Markiert ein Viertel und ein Drittel des gleichen Streifens. Wie viele gleich große Schritte braucht ihr, damit beide Marken genau auf einem Strich liegen? Ein Lineal mit 24 Abschnitten passt ebenfalls. Bei **6C03 · Wo die Striche sich treffen** könnt ihr sehen, ob das Kind die kleinste passende Einteilung auch für andere Marken findet. Mit **6C04** geht es an die ursprünglichen Kerben zurück. Ein Viertel sind drei Zwölftel, ein Drittel vier. Der Abstand ist ein Zwölftel, zusammen ergeben die beiden Wege sieben Zwölftel. Die beiden Bilder unterscheiden sich dadurch, wo der zweite Weg startet.
 
+**Am runden Steg** führt **6C10** von den Abständen zum Rechenweg. Zeichnet auf ein 36 cm langes Band oben alle 3 cm einen Kreis und unten alle 2 cm eine Raute. Startet bei null. Vergleicht den fünften Schritt oben mit dem siebten unten. Biegt das Band zu einem Ring, ohne dass sich die Enden überlappen. Ändert sich die Lücke auf dem Band? Die ersten beiden Lampen stehen am selben Start. Beim Zählen der Schritte zählen sie noch nicht mit.
+
+Für den Rückweg zur Rechnung legt für 12 die Karten 2, 2 und 3 aus. Welche fehlen, damit sich auch 18 aus den Karten legen lässt? Nur eine weitere 3. Für die 18 könnt ihr eine 2 und eine 3 aus der ersten Reihe wiederverwenden. Jetzt geht es mit 8 und 12 weiter. Hier müssen drei Zweien und eine Drei Platz finden. Die 24 reicht, obwohl das Produkt 96 beträgt.
+
 **Später, ohne Steg**
 „Eine Schnecke ist 5/6 m vom Start entfernt und rutscht 3/8 m zurück. Ist sie noch mehr als einen halben Meter vom Start entfernt?“ Auf der Einteilung in 24 Schritte bleiben 20 − 9 = 11 Schritte. Die Hälfte wären zwölf. Wenn das Kind nur die Brüche umrechnet, frag, in welcher Richtung die Schnecke beim Rutschen den halben Meter überschritten hat.
 

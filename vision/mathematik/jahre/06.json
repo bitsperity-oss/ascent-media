@@ -293,6 +293,14 @@
           "brief": "Ein Raster wählen, auf dem alle Viertel- und Sechstelstriche liegen. Vom gemeinsamen Vielfachen zur kleinsten passenden Schrittzahl."
         },
         {
+          "id": "m06c10",
+          "title": "Ein Steg für zwei Lichter",
+          "format": "E",
+          "seconds": 146,
+          "field": "lcm",
+          "brief": "Zwei Pläne teilen denselben Rundweg einmal in zwölf und einmal in achtzehn gleiche Abschnitte. Mit den Primfaktoren den kleinsten gemeinsamen Nenner aufbauen. Der Abstand von 5/12 und 7/18 ist genau 1/36 einer Runde."
+        },
+        {
           "id": "m06c04",
           "title": "Der Zwischenraum hat einen Namen",
           "format": "E",
