@@ -1,0 +1,32 @@
+{
+  "name": "m06h09",
+  "title": {
+    "de": "Wenn aus rechts links wird"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Isometries"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "Verfolge die Kerbe eines Blatts beim Falten, Drehen und Verschieben. Prüfe, welche Punkte dabei fest bleiben."
+  },
+  "description": {
+    "de": "Zur Kerbe den Achsenspiegelpunkt mit Lot und gleichem Abstand konstruieren. Die Mittelsenkrechte mit einer Faltung prüfen. Eine Punktspiegelung als halbe Drehung lesen und beide mit einer Verschiebung vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
