@@ -23,7 +23,7 @@ const dual=parallelSheet({n:5,
 exercise({decoration:false,
  lead:"Zwei Teiche mit je 100 m² starten an Tag 0 mit 20 m² Grün. Der tägliche Zuwachs ist in A ein Zehntel der freien Fläche. In B ist es die Hälfte der grünen Fläche mal freier Anteil.",
  steps:[
- {title:"Eine Messung für zwei Modelle",question:"Berechne für den ersten Tag den Zuwachs beider Teiche und den neuen Stand. Genügt eine Beobachtung von 28 m² am ersten Tag, um die Regel zu erkennen?",
+ {tag:"Erster Tag",title:"Eine Messung für zwei Modelle",question:"Berechne für den ersten Tag den Zuwachs beider Teiche und den neuen Stand. Genügt eine Beobachtung von 28 m² am ersten Tag, um die Regel zu erkennen?",
    paper:"tide",alt:"Zwei gleich große Teiche. Beide sind zu Beginn zu einem Fünftel grün.",
    paint({ctx,p,model}){ponds(ctx,p,model.done?1:0);},
    fields:[
@@ -33,13 +33,13 @@ exercise({decoration:false,
      choice("same","Ist die Regel damit bestimmt?",{yes:"Ja, die erste Messung legt die ganze Folge fest.",no:"Nein. Beide Regeln können hier zugleich passen."},"no",{wrong:"Setze bei beiden Regeln dieselbe Anfangsfläche ein."})],
    hint:"Der freie Anteil ist 1 − 20/100. Vergleiche 0,1 · 80 mit 0,5 · 20 · 0,8.",
    solution:"Beide Zuwächse sind 8 m², beide neuen Stände 28 m². Eine einzelne Übereinstimmung legt die Rechenvorschrift für die Zukunft nicht fest."},
- {title:"Führe beide Vorhersagen fort",question:"Teich A steht in Spalte B, Teich B in Spalte C. Beginne mit = und nutze jeweils den vorigen Stand B2 oder C2. Schreibe * für Mal und / für Geteilt. Fülle bis Tag 5 aus, markiere links den ersten unterschiedlichen Tag und gib beide Stände dieses Tages an. Die Tabelle zeigt m² auf zwei Stellen gerundet und rechnet ungerundet weiter.",
+ {tag:"Fortführen",title:"Führe beide Vorhersagen fort",question:"Teich A steht in Spalte B, Teich B in Spalte C. Beginne mit = und nutze jeweils den vorigen Stand B2 oder C2. Schreibe * für Mal und / für Geteilt. Fülle bis Tag 5 aus, markiere links den ersten unterschiedlichen Tag und gib beide Stände dieses Tages an. Die Tabelle zeigt m² auf zwei Stellen gerundet und rechnet ungerundet weiter.",
   ...dual,fields:[
     number("first","Lückenmodell am markierten Tag","35.2",{unit:"m²",wrong:"Gehe vom gemeinsamen Stand 28 aus. Die Lücke beträgt jetzt 72."}),
     number("second","Produktmodell am markierten Tag","38.08",{unit:"m²",wrong:"Rechne 28 + 0,5 · 28 · 0,72."})],
   hint:"In B3 addierst du zu B2 den Term 0,1*(100-B2). In C3 kommt zu C2 der Term 0,5*C2*(1-C2/100) hinzu.",
   solution:"=B2+0,1*(100-B2) und =C2+0,5*C2*(1-C2/100) liefern am zweiten Tag 35,20 und 38,08 m². Die Messung an diesem Tag könnte die Vorhersagen unterscheiden. Ihre Differenz ist 2,88 m²."},
- {title:"Was könnte eine Messung entscheiden?",question:"Am zweiten Tag werden 38,0 m² gemeldet. Die festgelegte Messtoleranz ist ±0,2 m². Welches Modell passt zu dieser Messung? Welche Aussage bleibt offen?",
+ {tag:"Messung",title:"Was könnte eine Messung entscheiden?",question:"Am zweiten Tag werden 38,0 m² gemeldet. Die festgelegte Messtoleranz ist ±0,2 m². Welches Modell passt zu dieser Messung? Welche Aussage bleibt offen?",
    paper:"linen",alt:"Die Kurven verbinden nur die Tagesstände. Beide starten bei 20 und treffen sich bei 28. Am zweiten Tag liegen sie bei 35,2 und 38,08.",
    paint({ctx,p}){
      const g=plane([0,5],[0,80],[62,56,507,275]);
@@ -57,7 +57,7 @@ exercise({decoration:false,
      choice("test","Prüfung",{a:"Nur die Lückenregel liegt im Messintervall.",b:"Nur das Produktmodell liegt darin. Weitere Messungen könnten es ebenfalls widerlegen.",c:"Das Produktmodell ist für immer bewiesen."},"b",{wrong:"Das Messintervall reicht von 37,8 bis 38,2. Prüfe jede Vorhersage einzeln."})],
    hint:"Vergleiche bei beiden Modellen den Betrag der Differenz zu 38,0 mit 0,2.",
    solution:"38,08 − 35,20 = 2,88. Die Abweichungen zur Messung sind 0,08 und 2,80 m². Nur das Produktmodell passt zur Toleranz. Andere Daten oder andere Regeln können das Urteil ändern."},
- {title:"Ein Teich ohne jedes Grün",question:"Stelle dir einen neuen Start mit null grünen Quadratmetern vor. Berechne beide nächsten Stände. Bei welchen Beständen zwischen 0 und 100 einschließlich der Ränder bleibt der Stand im Produktmodell unverändert? Trenne mehrere Werte durch ein Semikolon.",
+ {tag:"Leerer Start",title:"Ein Teich ohne jedes Grün",question:"Stelle dir einen neuen Start mit null grünen Quadratmetern vor. Berechne beide nächsten Stände. Bei welchen Beständen zwischen 0 und 100 einschließlich der Ränder bleibt der Stand im Produktmodell unverändert? Trenne mehrere Werte durch ein Semikolon.",
    paper:"meadow",alt:"Die Zuwächse lauten 0,1 mal (100 minus x) und 0,5 mal x mal (1 minus x durch 100).",
    paint({ctx,p}){
      notation(ctx,p,["0,1",parens("100 − x")],380,103,{size:45,ink:p.mark});

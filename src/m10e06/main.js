@@ -22,7 +22,7 @@ const lines=crossLines({
 const full=plane([-1,7],[-2,6],[51,48,420,301]);
 exercise({lead:"f(x) = 2 + 1/(x − 3). Welche zwei Geraden geben den Ästen dieser verschobenen Hyperbel ihre Richtung?",
   decoration:false,steps:[
-    {title:"Setze beide Asymptoten",question:"Ziehe die Griffe oder nutze die Regler. Trage zusätzlich das Zentrum der Punktsymmetrie ein. Gehört es zum Graphen?",
+    {tag:"Asymptoten",title:"Setze beide Asymptoten",question:"Ziehe die Griffe oder nutze die Regler. Trage zusätzlich das Zentrum der Punktsymmetrie ein. Gehört es zum Graphen?",
      widget:lines,
      fields:[
        point("center","Zentrum M",[3,2],{wrong:(_,i)=>i?"Wohin nähert sich f für sehr große Eingaben?":"Welche Eingabe macht den Nenner null?"}),
@@ -35,7 +35,7 @@ exercise({lead:"f(x) = 2 + 1/(x − 3). Welche zwei Geraden geben den Ästen die
      },
      hint:"Beide Asymptoten gehen durch das gesuchte Zentrum. Betrachte den Nenner für die senkrechte und den Summanden vor dem Bruch für die waagerechte Gerade.",
      solution:"x = 3 ist der Pol. Je näher x an 3 liegt, desto größer wird |1/(x − 3)|. Für |x| gegen unendlich verschwindet dieser Abstand zur Geraden y = 2. Die Geraden schneiden sich in M(3 | 2). Bei x = 3 gibt es keinen Funktionswert."},
-    {title:"Zwei Schritte nach beiden Seiten",question:"Setze x = 1 und x = 5 ein. Berechne beide Höhen und die Höhe des Mittelpunkts ihrer Verbindung. Was ändert sich bei einem beliebigen Abstand d > 0?",
+    {tag:"Mitte",title:"Zwei Schritte nach beiden Seiten",question:"Setze x = 1 und x = 5 ein. Berechne beide Höhen und die Höhe des Mittelpunkts ihrer Verbindung. Was ändert sich bei einem beliebigen Abstand d > 0?",
      paper:"tide",alt:"M ist der Schnittpunkt der Asymptoten. Zwei Eingabemarken liegen je zwei Einheiten links und rechts von x = 3.",
      paint({ctx,p,model}){
        coordinateWindow(ctx,p,full);

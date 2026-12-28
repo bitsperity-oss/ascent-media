@@ -35,7 +35,7 @@ const markers=["A","B","C"];
 exercise({decoration:false,
  lead:"Das Glas enthält zu Beginn 4 l. Pro Schritt kommt ein Viertel der Lücke bis 20 l hinzu. Aus x + 0,25(20 − x) wird 0,75x + 5. Alle Zahlen im Diagramm stehen für Liter.",
  steps:[
- {title:"Lege beide Geraden fest",question:"Die Schrittgerade y = 0,75x + 5 geht durch (0 | 5). Die Diagonale y = x geht durch (0 | 0). Setze auf jede Gerade einen weiteren Punkt im Fenster. Tippe auf das Raster oder gib die Punkte ein.",
+ {tag:"Geraden",title:"Lege beide Geraden fest",question:"Die Schrittgerade y = 0,75x + 5 geht durch (0 | 5). Die Diagonale y = x geht durch (0 | 0). Setze auf jede Gerade einen weiteren Punkt im Fenster. Tippe auf das Raster oder gib die Punkte ein.",
   widget:coordinates({grid:g,axes,paper:"linen",alt:"Beide Achsen gehen von 0 bis 24. Fest sind (0 | 5) für die Schrittgerade und (0 | 0) für die Diagonale.",
     targets:[{id:"s",name:"S",offset:[-17,-21]},{id:"d",name:"D",offset:[19,16]}],
     underlay({ctx,p,model}){
@@ -47,7 +47,7 @@ exercise({decoration:false,
     onLine("d","D auf der Diagonalen",rules[1],{grid:g,apart:[0,0],wrong:"Jeder Punkt auf y = x hat zwei gleiche Koordinaten."})],
   hint:"Versuche x = 4 für die Schrittgerade. Für die Diagonale darfst du eine positive Zahl bis 24 für beide Koordinaten einsetzen.",
   solution:"Möglich sind S(4 | 8) und D(12 | 12). Jede Gerade ist durch zwei verschiedene Punkte eindeutig festgelegt."},
- {title:"Baue die ersten drei Stufen",question:"Beginne bei (4 | 0). Gehe senkrecht zur Schrittgeraden und markiere den Treffer A. Der waagerechte Weg bis zur Diagonalen übernimmt die Höhe als neues x. Setze die nächsten beiden Treffer B und C auf der Schrittgeraden. Das vergrößerte Raster rastet in Viertellitern ein.",
+ {tag:"Treppe",title:"Baue die ersten drei Stufen",question:"Beginne bei (4 | 0). Gehe senkrecht zur Schrittgeraden und markiere den Treffer A. Der waagerechte Weg bis zur Diagonalen übernimmt die Höhe als neues x. Setze die nächsten beiden Treffer B und C auf der Schrittgeraden. Das vergrößerte Raster rastet in Viertellitern ein.",
   widget:coordinates({grid:zoom,axes:{dx:2,dy:2,size:21},step:.25,paper:"tide",
     alt:"Vergrößerter Ausschnitt bis 16. Drei aufeinanderfolgende Treffer auf der Schrittgeraden, beginnend bei x = 4.",
     targets:markers.map(id=>({id,name:id,offset:[-16,-20]})),
@@ -64,7 +64,7 @@ exercise({decoration:false,
   fields:markers.map((id,i)=>point(id,"Treffer "+id,[values[i],values[i+1]],{wrong:(_,j)=>j?"Setze die erste Koordinate dieses Punkts in 0,75x + 5 ein.":i?"Die vorangegangene Höhe ist deine neue Eingabe.":"Steige genau über der 4 auf."})),
   hint:"Von (4 | 0) geht es zu (4 | 8). Auf der Diagonalen erreichst du dann (8 | 8). Berechne dort die nächste Ausgabe.",
   solution:"Die Treffer sind A(4 | 8), B(8 | 11) und C(11 | 13,25). Die waagerechten Wege enden bei (8 | 8), (11 | 11) und (13,25 | 13,25). Damit kann jede Ausgabe zur nächsten Eingabe werden."},
- {title:"Wo verschwindet die Stufe?",question:"Setze den Fixpunkt F. Erkläre, warum es an genau dieser Stelle keinen nächsten Sprung mehr gibt.",
+ {tag:"Fixpunkt",title:"Wo verschwindet die Stufe?",question:"Setze den Fixpunkt F. Erkläre, warum es an genau dieser Stelle keinen nächsten Sprung mehr gibt.",
   widget:coordinates({grid:g,axes,paper:"dusk",alt:"Die Treppe ausgehend von vier Litern nähert sich dem Schnitt der beiden Geraden.",targets:[{id:"f",name:"F",offset:[-21,-18]}],
     underlay({ctx,p,model}){
       draw(ctx,p,g);staircase(ctx,p,g,stairs(law.next,4,model.done?10:3).values,{r:3.7});

@@ -23,7 +23,7 @@ function pair(ctx,t,amount,stream,band=0){
 function outside({ctx,m}){
   const r=m.range(1,9),time=m.reduced?0:m.t;
   const [x,y,z]=m.at(track([0,[380,200,1]],[9,[345,167,1.3]],[19,[506,242,1.45]]));
-  group(ctx,{sx:z,x:380-x*z,y:200-y*z},()=>{
+  group(ctx,{sx:z,x:Math.max(760-760*z,380-x*z),y:200-y*z},()=>{
     garden(ctx);
     box(ctx,0,0,760,400,"rgba(25,57,59,"+(.29*r)+")");
     rainfallOverRoof(ctx,time,r);

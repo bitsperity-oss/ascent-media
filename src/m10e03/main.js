@@ -54,21 +54,21 @@ function approach(n){
 exercise({
  lead:"Ein Pol lässt die Beträge an der Lücke über jede Grenze hinaus wachsen. Eine behebbare Lücke schließt du mit genau einer passenden Höhe. Untersuche beide Seiten.",
  steps:[
-   {title:"Der Kehrwert",question:"Was passiert bei x = 0 mit f(x) = 1/x? Belege deine Entscheidung mit zwei Werten.",
+   {tag:"Kehrwert",title:"Der Kehrwert",question:"Was passiert bei x = 0 mit f(x) = 1/x? Belege deine Entscheidung mit zwei Werten.",
     widget:approach(-1),fields:[
       number("left","f(−0,01)",-100,{wrong:"Wie oft passt ein Hundertstel in eins? Beachte das Vorzeichen."}),
       number("right","f(0,01)",100,{wrong:"Teilen durch 1/100 ist Malnehmen mit 100."}),
       classify("a","Der Zähler bleibt positiv. Der Nenner wechselt sein Vorzeichen und wird dem Betrag nach beliebig klein.")],
     hint:"Schreibe die beiden Eingaben als −1/100 und 1/100. Ersetze anschließend die Hundert durch eine beliebig große positive Zahl.",
     solution:"Für jedes positive N gilt f(−1/N) = −N und f(1/N) = N. Von links fällt f ohne Schranke, von rechts steigt f ohne Schranke. Das ist ein Pol mit Vorzeichenwechsel."},
-   {title:"Das Quadrat im Nenner",question:"Vergleiche bei x = 0 die beiden Äste von f(x) = 1/x². Wie ändert der gerade Exponent deine Diagnose?",
+   {tag:"Quadrat",title:"Das Quadrat im Nenner",question:"Vergleiche bei x = 0 die beiden Äste von f(x) = 1/x². Wie ändert der gerade Exponent deine Diagnose?",
     widget:approach(-2),fields:[
       number("left","f(−0,1)",100,{wrong:"Quadriere die gesamte Eingabe einschließlich ihres Vorzeichens."}),
       number("right","f(0,1)",100,{wrong:"(1/10)² ist 1/100."}),
       classify("b","Auf beiden Seiten wird durch positive, beliebig kleine Zahlen geteilt.")],
     hint:"Setze ±1/N ein. Welcher Faktor steht nach dem Quadrieren im Nenner des Nenners?",
     solution:"Für jedes positive N gilt f(±1/N) = N². Für x nahe null ist x² auf beiden Seiten positiv und beliebig klein. Die Höhen wachsen beidseitig gegen plus unendlich. Es gibt keinen Vorzeichenwechsel."},
-   {title:"Der versteckte Faktor",question:"f(x) = (x² − 1)/(x − 1) ist bei x = 1 gesperrt. Was lässt sich trotzdem über die Höhe in der Nähe sagen?",
+   {tag:"Faktor",title:"Der versteckte Faktor",question:"f(x) = (x² − 1)/(x − 1) ist bei x = 1 gesperrt. Was lässt sich trotzdem über die Höhe in der Nähe sagen?",
     widget:approach(0),fields:[
       choice("rule","Für x ≠ 1 bleibt nach dem Kürzen",{a:"x − 1",b:"x + 1",c:"x²"},"b",{wrong:"Nutze x² − 1 = (x − 1)(x + 1)."}),
       classify("c","Der Faktor x − 1 kommt oben und unten vor. Für alle erlaubten Eingaben bleibt eine Gerade."),
