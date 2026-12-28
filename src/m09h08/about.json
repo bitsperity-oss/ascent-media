@@ -1,0 +1,32 @@
+{
+  "name": "m09h08",
+  "title": {
+    "de": "Wurzeln ohne Ende"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Radical Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.7333333333333334,
+  "summary": {
+    "de": "Eine Wurzel in einer Wurzel in einer Wurzel. Wie rechnet man etwas aus, das nie aufhört?"
+  },
+  "description": {
+    "de": "Der unendliche Turm bekommt einen Namen und wird zu einer einzigen Wurzelgleichung. Beim Quadrieren schleicht sich eine falsche Lösung ein. Am Ende zeigt eine zweite Rechnung, wann derselbe Trick lügt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

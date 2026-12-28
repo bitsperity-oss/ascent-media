@@ -1,0 +1,32 @@
+{
+  "name": "m09e09",
+  "title": {
+    "de": "Das Rechteck, das sich selbst enthält"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Quadratic Equations"
+  ],
+  "tags": [
+    "msc2020-97h30"
+  ],
+  "minutes": 1.5,
+  "summary": {
+    "de": "Schneide ein Quadrat ab, und der Rest sieht aus wie vorher. Gibt es so ein Rechteck?"
+  },
+  "description": {
+    "de": "Von einem Rechteck wird immer wieder das größte Quadrat abgeschnitten. Eine quadratische Gleichung verrät, bei welcher Form der Rest dem Ganzen gleicht. Dann führt die Kamera hinein, und es hört nicht mehr auf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
