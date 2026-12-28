@@ -63,6 +63,27 @@ export const walks={
     last:"Auf deinem 24-cm-Streifen liegt eine Marke bei 1/4, eine bei 1/6. Ist die Lücke genauso lang wie zwischen 1/4 und 1/3?",
     explain:"Ja. Die Marken bei 4 cm, 6 cm und 8 cm liegen jeweils 2 cm auseinander. Die beiden Lücken sind gleich lang, obwohl die Brüche verschieden aussehen.",
     next:"Eine Schnecke rutscht auf einem feuchten Brett zurück. Findest du ihre neue Stelle ohne das Lineal?"
+  },
+  "6D":{
+    name:"Am Saftstand",field:"fraction",
+    kit:"Ein Messbecher mit 750 ml Wasser und sechs gleiche Trinkgläser, zum Beispiel für je 200 ml. Alternativ reicht ein Streifen mit 15 Kästchen zu je 50 ml.",
+    steps:[
+      {id:"m06d04",name:"Alle sollen gleich viel bekommen",
+        task:"Im Krug sind drei Viertel Liter. Verteile alles auf sechs Gläser. Auf Papier kannst du die 15 Kästchen auf sechs Kinder aufteilen. Du darfst Kästchen zerschneiden.",
+        cue:"Zeig, wie viel jedes Kind bekommt. Woran würdest du merken, dass du fair geteilt hast?",
+        check:"Jedes Glas enthält zweieinhalb Kästchen zu je 50 ml, also 125 ml. Sechs solche Portionen ergeben wieder 750 ml. Acht davon würden einen ganzen Liter füllen."},
+      {id:"m06d05",name:"Nur volle Becher zählen",
+        task:"Gieß alles in den Krug zurück. Jetzt soll jeder Becher genau 400 ml fassen. Für einen vollen Becher darfst du einen Bon nehmen.",
+        cue:"Zeichne vor dem Film, was du verkaufen darfst und was im Krug bleibt.",
+        check:"Ein Becher fasst acht Kästchen. Von den 15 bleiben sieben übrig. Das sind 350 ml, also 7/20 Liter oder 7/8 des nächsten Bechers. Für zwei Bons reicht es noch nicht."},
+      {id:"m06d09",name:"Was ist hier ein Ganzes?",
+        task:"Auf einem Schild steht „7/20 Liter übrig“. Ein anderes verspricht „7/8 Becher übrig“. Musst du eines davon abnehmen? Begründe deine Entscheidung.",
+        cue:"Jetzt wechseln die Becher. Zeichne dir für jede neue Größe ein eigenes Ganzes.",
+        check:"Beide Schilder dürfen bleiben. In einen Liter passen zwanzig Kästchen, in einen Becher acht. Die sieben übrig gebliebenen Kästchen sind in beiden Fällen dieselben."}
+    ],
+    last:"Ein Gast meint, es bleibe mehr Saft, wenn du den Rest als 7/8 Becher anschreibst. Wie könntest du mit nur einem Strich auf dem Messbecher zeigen, was wirklich übrig ist?",
+    explain:"Setze den Strich bei 350 ml. Bis zu 400 ml fehlt ein Kästchen, dann wäre der Becher voll. Zum ganzen Liter fehlen dreizehn. Der Strich für den Rest bleibt an derselben Stelle.",
+    next:"Wie lange brauchst du vom Beginn bis zum Ende eines Weges, wenn du nur die Zeit bis zu einem Zwischenziel kennst?"
   }
 };
 export function prepareTrials(topics,plan){
