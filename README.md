@@ -27,6 +27,13 @@ des Piloten. Ohne Themenkürzel läuft die [Prüfung](tools/math/check-answers.j
 Offene Begründungen brauchen ein Vergleichsraster. Richtige Konstruktionen und
 voneinander abhängige Felder werden zusätzlich im Durchlauf des jeweiligen Werks geprüft.
 
+`node tools/math/look.js --deep --ink m07b07` spielt die Bedienprobe in allen acht
+Geräte-, Sprach- und Bewegungsvarianten durch. `--ink` erfasst im lokalen Testfenster
+die gezeichnete Schrift nach jeder Abgabe und an den Bildmarken einer Aufgabe.
+Die Berichte unter `.look/m07b07/*-ink.json` zeigen mögliche Überdeckungen, Überbreiten
+und Bedienelemente ohne erkennbare Beschriftung. Die Hinweise am Bild nachprüfen.
+Für Filme misst `npm run math:inspect -- m08d04` die Beschriftung je Einstellung.
+
 Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
 Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year map or `#suche` to search by subject.
 

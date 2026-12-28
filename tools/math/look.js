@@ -1,7 +1,9 @@
 // Tour in the real, locked Ascent window. Also renders a cover directly from the tested title.
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
-import { mkdir,readFile } from "node:fs/promises";
+import { mkdir,readFile,writeFile } from "node:fs/promises";
+import { installInk,inspectStep } from "./ink.js";
+import { stepHints } from "./film-probe.js";
 import { existsSync } from "node:fs";
 import { player } from "./server.js";
 import { bundle } from "../../shared/math/build.js";
@@ -10,6 +12,8 @@ import { load } from "../../vision/mathematik/plan.mjs";
 const plan=load();
 const ids=process.argv.slice(2).filter(s=>!s.startsWith("--"));
 const cover=process.argv.includes("--cover");
+const inspectTasks=process.argv.includes("--ink");
+const deep=process.argv.includes("--deep");
 const inspect=process.argv.filter(s=>s.startsWith("--at=")).flatMap(s=>s.slice(5).split(",").map(Number));
 if(inspect.some(t=>!Number.isFinite(t)||t<0))throw Error("Prüfzeit in Sekunden angeben");
 const all=[...plan.bridges,...plan.years.flatMap(y=>y.topics)].flatMap(t=>t.works);
@@ -28,22 +32,38 @@ async function tour(id,{size,lang,calm}){
   page.setDefaultTimeout(7500);
   page.on("pageerror",error=>errors.push(id+" "+key+" "+error.message));
   page.on("console",msg=>{if(msg.type()==="error") errors.push(id+" "+key+" "+msg.text());});
-  const snap=async label=>page.screenshot({path:".look/"+id+"/"+key+"-"+label+".png"});
   const work=all.find(w=>w.id===id);
+  const movie=["F","E"].includes(work.format);
+  const trace=inspectTasks&&!movie;
+  if(trace)await page.addInitScript(installInk);
+  const phases=[];
+  let frame;
+  async function measure(phase){
+    if(!trace||!frame)return;
+    for(const sample of await frame.evaluate(inspectStep,phase)){
+      const hints=stepHints(sample);
+      if(hints.bugs.length)errors.push([id,key,sample.phase,...hints.bugs].join(" · "));
+      phases.push(hints);
+    }
+  }
+  async function snap(label){
+    await measure(label);
+    await page.screenshot({path:".look/"+id+"/"+key+"-"+label+".png"});
+  }
   try{
     await page.goto(address+"?single&language="+lang+"#"+id);
-    const frame=await (await page.waitForSelector("iframe")).contentFrame();
+    frame=await (await page.waitForSelector("iframe")).contentFrame();
     await frame.locator("main h1").waitFor();
     await frame.evaluate(async()=>{ await document.fonts.ready; await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))); });
     assert.equal(await frame.locator("main h1").innerText(),work.title);
     const sizeSeen=await frame.evaluate(()=>[innerWidth,innerHeight]);
     assert.deepEqual(sizeSeen,[width,height]);
     const bounds=async()=> {
+      await measure("bounds");
       const bad=await frame.evaluate(()=>[document.documentElement.scrollWidth,innerWidth]);
       assert.ok(bad[0]<=bad[1]+1,"Überbreite "+id+" "+bad);
     };
     await bounds();
-    const movie=["F","E"].includes(work.format);
     const jump=async t=>{
       await frame.locator('[aria-label="Filmzeit"]').evaluate((range,value)=>{
         range.value=value;
@@ -64,7 +84,7 @@ async function tour(id,{size,lang,calm}){
       await page.screenshot({path:"src/"+id+"/preview.jpg",type:"jpeg",quality:88});
     }
     const test="src/"+id+"/tour.js";
-    if(primary&&existsSync(test)) {
+    if((primary||deep)&&existsSync(test)) {
       const {default:probe}=await import("../../"+test);
       await probe({page,frame,size,snap,assert,jump,bounds});
     }
@@ -87,6 +107,7 @@ async function tour(id,{size,lang,calm}){
       }
       await jump(work.seconds);
     } else {
+      await measure("before-exit");
       for (let tries=0; tries<24 && await frame.locator("footer .skip:visible").count(); tries++){
         await frame.locator("footer .skip:visible").click();
       }
@@ -96,7 +117,15 @@ async function tour(id,{size,lang,calm}){
   } catch(e) {
     await snap("error").catch(()=>{});
     errors.push(id+" "+key+" "+e.message.slice(0,600));
-  } finally {await context.close();}
+  } finally {
+    await context.close();
+    if(trace){
+      const path=".look/"+id+"/"+key+"-ink.json";
+      await writeFile(path,JSON.stringify(phases));
+      const steps=phases.filter(s=>s.review).map(s=>s.step??s.phase);
+      if(steps.length)console.log(path+" · Gegenlesen · "+[...new Set(steps)].join(", "));
+    }
+  }
 }
 try {
   for(const id of ids){

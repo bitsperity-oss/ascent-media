@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { inkHints,cutHints,inspectFilm } from "../../../tools/math/film-probe.js";
+import { inkHints,cutHints,stepHints,inspectFilm } from "../../../tools/math/film-probe.js";
 
 const ink=(text,l,t,options={})=>({text,l,t,r:l+40,b:t+20,px:24,alpha:1,...options});
 test("film labels are compared in transformed pixels and reported in CSS pixels",()=>{
@@ -25,4 +25,22 @@ test("caption pacing is a review flag, counting symbols as code points",async()=
   assert.equal(cutHints({...short,math:"x² ∈ ℝ"}).dense,true);
   await assert.rejects(inspectFilm(null,{at:[-1]}));
   await assert.rejects(inspectFilm(null,{fractions:[1]}));
+});
+
+test("each input surface has its own layout, evidence step and review hints",()=>{
+  const canvas=(label,...values)=>({label,w:340,h:200,ratio:1,ink:values});
+  const first=canvas("Marke",ink("P",40,50));
+  const other=canvas("Balken",ink("Q",40,50));
+  const sample={phase:"submit",step:"2",missing:[],overflow:[],canvases:[first,other]};
+  const clear=stepHints(sample);
+  assert.equal(clear.step,"2");
+  assert.equal(clear.review,false);
+  assert.deepEqual(clear.views.map(v=>v.labels),[1,1]);
+  assert.ok(stepHints({...sample,missing:[["button","",""]]}).review);
+  assert.ok(stepHints({...sample,overflow:[["legend","","Einheit",7]]}).review);
+  const warning=stepHints({...sample,canvases:[first,canvas("Folge",ink("Q",40,50),ink("R",39,50),ink("NaN",120,50))]});
+  assert.equal(warning.review,true);
+  assert.deepEqual(warning.bugs,["NaN"]);
+  assert.equal(warning.views[0].overlaps.length,0);
+  assert.equal(warning.views[1].overlaps.length,1);
 });
