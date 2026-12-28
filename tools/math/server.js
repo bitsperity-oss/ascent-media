@@ -20,6 +20,7 @@ const staticFiles=new Map([
   ["/approach.js",["text/javascript","./primer/approach.js"]],
   ["/primer.css",["text/css","./primer.css"]],
   ["/detail.css",["text/css","../../shared/math/stage/detail.css"]],
+  ["/formula-reader.css",["text/css","../../shared/math/stage/formula-reader.css"]],
   ["/illustration.css",["text/css","../../shared/math/stage/illustration.css"]],
   ["/guide.css",["text/css","./guide.css"]],
   ["/window.js",["text/javascript",sdk]],

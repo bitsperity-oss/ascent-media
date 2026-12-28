@@ -37,6 +37,9 @@ Für vier und fünf aufeinanderfolgende Zahlen die Stelle
 `#m07f08/1/erfolg/3.6~m07f08/2/erfolg/6.8` öffnen.
 Die Bildlupe im Player hält eine Szene an und zeichnet sie neu. Ein Klick
 in eine angehaltene Zeichnung öffnet die Lupe direkt an der gewählten Stelle.
+Bei gesetzten Ausdrücken öffnet **Formeln** die [Lesefassung mit MathML](shared/math/README.md#formeln-im-bild-lesen).
+In 9H bei `m09h02` und 2:53,1 führt sie vom ganzen Bruch über den Zähler
+bis in die erste Klammer. Der markierte Teil bleibt im Bild hervorgehoben.
 
 Mit `npm run math:drawings -- --layers --width 348 7F` lassen sich die
 statischen Zeichnungen und kurzen Lösungsfilme im Piloten prüfen.

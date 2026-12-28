@@ -1,3 +1,4 @@
+import { formulaAreas } from "../../shared/math/view/formula-scan.js";
 import { filmClip } from "../../shared/math/models/film-clip.js";
 import { openDetail } from "../../shared/math/stage/detail.js";
 import { drawingClip,sampleRecord } from "./drawing-states.js";
@@ -15,7 +16,7 @@ export function sceneDefinition(spec,duration){
       const shot=clip.frame(t,calm),{cue,index}=shot.model;
       return {shot,entry:entries[index],caption:cue.say,alt:cue.alt??cue.say,math:cue.math};
     }
-    return {kind:"film",entries,view,openDetail};
+    return {kind:"film",entries,view,openDetail,formulaAreas};
   }
   const clips=[],entries=[];
   for(const [i,step] of spec.steps.entries()){
@@ -33,5 +34,5 @@ export function sceneDefinition(spec,duration){
     const shot=clip.frame(record,t,calm),entry=entries.find(e=>e.step===step);
     return {shot,entry,caption:shot.alt,alt:shot.alt};
   }
-  return {kind:"drawing",entries,view,openDetail};
+  return {kind:"drawing",entries,view,openDetail,formulaAreas};
 }

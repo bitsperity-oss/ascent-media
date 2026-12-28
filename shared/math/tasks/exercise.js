@@ -1,6 +1,7 @@
 import "./exercise.css";
 import "../stage/illustration.css";
 import "../stage/detail.css";
+import "../stage/formula-reader.css";
 import { el,button,announce } from "../stage/dom.js";
 import { mount } from "../stage/mount.js";
 import { fieldView } from "./fields.js";

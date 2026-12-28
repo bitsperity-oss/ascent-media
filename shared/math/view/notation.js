@@ -1,3 +1,4 @@
+import { measuredBox } from "./formula-areas.js";
 import { group,label,line } from "./draw.js";
 
 // Authored expressions, independent of the answer grammar. Coordinates use
@@ -11,6 +12,9 @@ export const parens=a=>({kind:"parentheses",a});
 export const tint=(a,ink)=>({kind:"color",a,ink});
 
 export function typeset(ctx,node,s,ink){
+  return measuredBox(ctx,node,layout(ctx,node,s,ink));
+}
+function layout(ctx,node,s,ink){
   const child=(t,f=1,color=ink)=>typeset(ctx,t,s*f,color);
   if(!Number.isFinite(s)||s<=0)throw RangeError("Schriftgröße prüfen");
   if(typeof node==="number"||typeof node==="string"){

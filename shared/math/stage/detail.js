@@ -1,3 +1,4 @@
+import { installFormulaReader } from "./formula-reader.js";
 import { captureDrag } from "./stroke.js";
 import { el,button } from "./dom.js";
 import { detailLevels,detailFit,detailWindow } from "../models/detail-window.js";
@@ -137,11 +138,17 @@ export function openDetail(shot,{stamp="",caption="",math="",alt=caption,point,i
   document.body.append(dialog);
   dialog.showModal();
   resize();
-  let first=!point;
+  let first=true,closeReader;
   function paint(view){
     if(!first)return shot.paint(view);
     first=false;
-    reading=readingFor(view.ctx,()=>shot.paint(view));
+    const draw=()=>shot.paint(view);
+    const inspect=()=>{
+      if(point)draw();
+      else reading=readingFor(view.ctx,draw);
+    };
+    if(instrument||!installFormulaReader)inspect();
+    else closeReader=installFormulaReader(view.ctx,inspect,shot,{controls,whole,point,alt});
     if(reading&&dialog.open){
       const initial=fit.forRegion(reading);
       if(initial!==level){aligned=true;setLevel(initial);}
@@ -172,6 +179,7 @@ export function openDetail(shot,{stamp="",caption="",math="",alt=caption,point,i
   const unplug=instrument?.connect({dialog,port,canvas,redraw});
   port.focus({preventScroll:true});
   dialog.addEventListener("close",()=>{
+    closeReader?.();
     unplug?.();
     stopChoosing();stopPanning();
     observer.disconnect();sceneView.destroy();

@@ -1,5 +1,6 @@
 import { group,dot,line } from "./draw.js";
 import { typeset } from "./notation.js";
+import { measuredBox,formulaBlock } from "./formula-areas.js";
 import { readRegion } from "./reading.js";
 
 export const integral=(a,b,body,variable="x",ink)=>({op:"integral",a,b,body,variable,ink});
@@ -9,6 +10,9 @@ export const evaluateAt=(a,b,body,ink)=>({op:"brackets",a,b,body,ink});
 // drawn as ink, so it remains available with a small embedded font subset.
 function component(ctx,node,size,ink){
   if(!node.op)return typeset(ctx,node,size,ink);
+  return measuredBox(ctx,node,bounded(ctx,node,size,ink));
+}
+function bounded(ctx,node,size,ink){
   const c=node.ink??ink;
   const lo=typeset(ctx,node.a,size*.59,c),hi=typeset(ctx,node.b,size*.59,c);
   const body=typeset(ctx,node.body,size,c);
@@ -52,8 +56,10 @@ export function integralLine(ctx,p,parts,x=380,y=200,{size=47,width=687,height=3
   const up=Math.max(...boxes.map(v=>v.up)),down=Math.max(...boxes.map(v=>v.down));
   const k=Math.min(1,width/w,height/(up+down));
   group(ctx,{x,y,sx:k},()=>{
-    let u=-w/2;
-    for(const box of boxes){box.draw(u,(up-down)/2);u+=box.w+gap;}
+    formulaBlock(ctx,parts,-w/2,-(up+down)/2,w,up+down,()=>{
+      let u=-w/2;
+      for(const box of boxes){box.draw(u,(up-down)/2);u+=box.w+gap;}
+    });
   });
   readRegion(ctx,x-k*w/2,y-k*(up+down)/2,k*w,k*(up+down));
   return {width:k*w,height:k*(up+down)};

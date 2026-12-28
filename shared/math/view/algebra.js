@@ -1,3 +1,4 @@
+import { fractionArea,settledRow } from "./formula-areas.js";
 import { clamp, mix } from "../core/numbers.js";
 import { group, label, box, line } from "./draw.js";
 
@@ -21,6 +22,7 @@ export function arrange(ctx,terms,x,y,{gap=9,size=35,maxWidth=Infinity}={}) {
 }
 export function morph(ctx,from,to,t,p,{height=26}={}) {
   t=clamp(t);
+  if(!t||t===1)settledRow(ctx,t?to:from);
   const ids=new Set([...from.keys(),...to.keys()]);
   for(const id of ids){
     const a=from.get(id)??to.get(id), b=to.get(id)??a;
@@ -55,6 +57,7 @@ export function fraction(ctx,num,den,x,y,p,size=24){
   ctx.font="500 "+size+"px Fraunces,Georgia,serif";
   const w=Math.max(ctx.measureText(num).width,ctx.measureText(den).width)+12;
   ctx.restore();
+  fractionArea(ctx,num,den,x,y-size*.68,y+size*.68,w,size);
   label(ctx,num,x,y-size*0.68,{color:p.ink,size,face:"Fraunces"});
   label(ctx,den,x,y+size*0.68,{color:p.ink,size,face:"Fraunces"});
   line(ctx,[[x-w/2,y],[x+w/2,y]],p.ink,1.8);

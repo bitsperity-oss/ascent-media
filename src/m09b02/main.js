@@ -1,3 +1,4 @@
+import { fractionArea } from "../../shared/math/view/formula-areas.js";
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { track } from "../../shared/math/core/motion.js";
 import { landscape } from "../../shared/math/material/valley.js";
@@ -49,6 +50,7 @@ function scales({ctx,p,m}){
   group(ctx,{opacity:m.range(15,19)},()=>text(ctx,p,"3/5 = 0,6",588,344,33));
 }
 function fraction(ctx,p,x,y,a,b,s=25){
+  fractionArea(ctx,a,b,x,y-24,y+26,224,s);
   text(ctx,p,a,x,y-24,s);line(ctx,[[x-112,y],[x+112,y]],p.ink,2.4);text(ctx,p,b,x,y+26,s);
 }
 function ratios({ctx,p,m,index}){

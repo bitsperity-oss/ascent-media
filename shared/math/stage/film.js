@@ -1,5 +1,6 @@
 import "./film.css";
 import "./detail.css";
+import "./formula-reader.css";
 import { openDetail,pointInShot,detailButton } from "./detail.js";
 import { el, button, icon } from "./dom.js";
 import { mount } from "./mount.js";

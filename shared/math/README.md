@@ -19,6 +19,8 @@ Der [Index](../../tools/math/dependencies.js) verwendet die aufgelösten Importe
 
 ## Im Szenenbuch gestalten und vergleichen
 
+Mit [math:frames](../../tools/math/inspect-frames.js) prüfst du am aktuellen Szenenbuch jede über den Filmregler erreichbare Zehntelsekunde, exakte Schnittzeiten und das letzte Bild. Die Auswahl erfolgt nach Werk, Thema, Jahr oder mit `film`, `drawing` und `primer`. Für kurze Übergänge lassen sich mit `--rate 60` mehr Zwischenbilder zeichnen. Nach jedem Abschnitt wird sein Anfang erneut gezeichnet und pixelweise mit dem ersten Durchlauf verglichen. Zeichenfehler und Abweichungen beim Zurückspringen lassen die Prüfung scheitern. Überschneidungen, abgeschnittene Schrift und schnelle Folgen verschiedener Standbilder bei reduzierter Bewegung sind Hinweise zum Nachsehen in `.look/math/frames/`. Die Prüfung erfasst keine Sprechpausen oder inhaltlichen Missverständnisse.
+
 Für das [Szenenbuch](../../tools/math/scene-book.js) einmal `npm run math:scenes` mit Playwright und Chromium ausführen. Das erzeugt die drei Seiten der Werkstatt und `.look/math/scenes.html`. Anschließend laufen alle vier Seiten im vorhandenen Checkout offline. Nach dem Ändern der Quellen erneut bauen. `npm run math:studio` alleine aktualisiert nur die drei kleineren Seiten.
 
 Beim erneuten Aufbau übernimmt das [Szenenverzeichnis](../../tools/math/scene-cache.js) die Einträge unveränderter Werke aus `.look/math/scene-index.json`. Eine Änderung in einem indirekten Import genügt, damit der Eintrag neu entsteht. Die Zeichenfunktionen werden bei jedem Aufruf aus den aktuellen Quellen gebaut. Ein unterbrochener Aufruf lässt sich mit demselben Befehl fortsetzen. `npm run math:scenes -- --fresh` liest alle Szenen neu ein.
@@ -89,6 +91,9 @@ Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrol
 
 | Lernhandlung | Einstieg in den Quellcode | Entscheidende Eigenschaft |
 |---|---|---|
+| Kamera und Schnittfläche gekoppelt halten | [13B](../../src/m13b04/main.js) | `stills` zeigt bei reduzierter Bewegung eine gemeinsame Momentaufnahme aller beteiligten Größen. |
+| Verschachtelte Schreibweisen lesen | [9H](../../src/m09h02/main.js), [9J](../../src/m09j04/main.js), [12F](../../src/m12f04/main.js) | `parens`, `frac`, `binomialIdentity` und `integralLine` liefern die Form und die Position der einzelnen Teile für die Lesefassung. |
+| Eine Summe auswerten | [10H](../../src/m10h04/main.js), [12D](../../src/m12d04/main.js) | `sumSign` trennt den Summanden von einer folgenden Gleichheit und deren Ergebnis. |
 | Jahreskarte und Maßstäbe | [Vorschau](../../tools/math/map-preview.js) | `mapWindow`, `mapTiles` und `mapFlight` halten Ortsangaben während der Fahrt in Metern fest. `mapTile`, `showMap` und `mapLayers` verwenden dieselbe Projektion für benachbarte Auflösungen. |
 | Jahreskarte zeichnen | [Vorschau](../../tools/math/map-preview.js) | `catchmentMap` verbindet `gardenPlan`, `rosette`, `rainBarrel` und `glassRoof` mit `meadowFloor`, `grove` und `watercourse`. `raster` funktioniert auch im Worker. |
 | Jahreskarte bebauen | [Vorschau](../../tools/math/map-preview.js) | `pitchedRoof`, `rail`, `footbridge`, `gravel` und `lilyPool` verwenden Meter für Länge und Breite. |
@@ -332,6 +337,23 @@ const levelText = readout(h, 4, { unit: "dm" })
 
 Bei der [Eichenlatte](material/staff.js) bezeichnet `y` die Bezugshöhe. Jeder Eintrag `[Abstand, Beschriftung]` in `ticks` liegt vom Bezugspunkt aus nach oben. Ein Eintrag mit `null` ergibt nur einen Teilstrich. Der Holzrand reicht unter die Null, ohne die Skala zu verschieben. Wellen und Hilfslinien zuerst zeichnen. Mit `water` die y-Koordinate der Wasserlinie an die Latte übergeben. Die nasse Maserung endet unter der hellen Einlage.
 
+### Zusammenhängende Bewegung in Standbildern
+
+Wenn Kamera und Messstelle voneinander abhängen, beide aus **derselben Zeit** berechnen. Im [langen Trichter](../../src/m13b04/main.js) dauert der Weg des Querschnitts 14 Sekunden, der Zoom 16 Sekunden. Beim getrennten Umschalten wäre die Scheibe eine Sekunde außerhalb des gezeigten Profils.
+
+```js
+import { stills } from "../../shared/math/core/stills.js"
+import { linear } from "../../shared/math/core/motion.js"
+const camera = stills(0, 8, 16)
+
+function geometry(m) {
+  const frame = camera(m)
+  return { zoom: frame.range(0, 16), x: 1 + 10 * frame.range(0, 14, linear) }
+}
+```
+
+Bei durchgehender Bewegung bleibt die Zeit unverändert. Mit reduzierter Bewegung wählt `stills` das zeitlich nächste Standbild. Genau in der Mitte wechselt es zum späteren Bild. Die Werte dazwischen, etwa im Standbild bei Sekunde 8, sind die tatsächlichen Positionen der Fahrt. Für Sprechtext, Lichtwechsel und Bewegungswünsche bleibt das ursprüngliche `m` zuständig.
+
 ### Lernbelege prüfen
 
 Eine noch leere Zeile oder ein unlesbarer Ausdruck fordert zur Eingabe auf. Wenn in derselben Abgabe eine andere Zeile bereits einen fachlichen Hinweis erhält, ist der neue Versuch unterstützt. Das gilt auch nach dem Lesen der Lösung oder beim Wechsel von einer aufgedeckten Begründung zu Beweiskarten. Eine revidierte Selbstprüfung muss neu erfolgen. Jeder Aufgabenschritt führt seine eigene Vorgeschichte. `node tools/math/evidence-tour.js` prüft diese Fälle und die angezeigte Rückmeldung direkt im Player.
@@ -343,6 +365,43 @@ Der Film hat eine Lupe. Öffnen hält die Zeit an. Beim Schließen bleibt der Fi
 Die [Bildlupe](stage/detail.js) zeichnet aus demselben Modell mit höherer Auflösung. Beim Verschieben ist keine neue Zeichnung nötig. `openDetail(shot,{stamp,caption,math,alt,point})` erwartet einen bereits ausgewerteten Bildzustand und optional einen Bildpunkt zwischen 0 und 1 je Achse. Damit das erste vergrößerte Bild gleich die relevante Formel zeigt, darf die Szene mit `readRegion(ctx,x,y,width,height)` einen Lesebereich in lokalen Zeichenkoordinaten angeben. Verschachtelte Verschiebungen, Drehungen und Spiegelungen werden berücksichtigt. Bei mehreren Meldungen hat die letzte deutlich sichtbare Vorrang. Ein ausdrücklich angetippter Punkt geht vor. Ein zu langer Ausdruck beginnt an seinem linken Rand. Bei einem einzelnen Text genügt `label(ctx,text,x,y,{size:29,read:true})`. Wenn Ergebnis und Markierung zusammengehören, beide in `readTogether(ctx,paint)` zeichnen. Die Lupe berücksichtigt Ausrichtung und Schriftgröße nach der Anpassung an `max`. Wenn die Zeile in der Ausgangsvergrößerung knapp abgeschnitten ist, bevorzugt sie eine vollständige Ansicht mit mindestens 16 CSS-Pixeln Schriftgröße. Dies ist eine Gestaltungshilfe für die erste Ansicht. Der Maßstab lässt sich weiterhin frei wählen.
 
 `mathLines`, `arrayMath`, `integralLine` und weitere Bausteine melden ihre Bereiche selbst. Das [Beispiel mit sechzehn Produkten](../../src/m11i03/main.js) setzt einen eigenen Bereich. Mit `node tools/math/detail-tour.js` auf kleinen und großen Geräten das Öffnen, Schriftgrößen, Zoomen, Bewegungen, Drehen und Weitersehen prüfen.
+
+### Formeln im Bild lesen
+
+Öffne im angehaltenen Bild die **Lupe** und dann **Formeln**. Ein Tipp auf einen Teil des Bilds markiert ihn und zeigt ihn separat. Beim Bruch in [9H](../../src/m09h02/main.js) bei 2:53,1 kannst du vom ganzen Ausdruck in den Zähler, von dort in die erste Klammer und wieder zurück wechseln. In [12F](../../src/m12f04/main.js) bei 3:22 haben die beiden Integrale unterschiedliche Grenzen. Die Fassung nennt sie in der Reihenfolge unten, oben, Integrand und Differenzial. Beide Integrale lassen sich einzeln anwählen.
+
+- **Lesen ohne Zeigen**. Die Tasten unter der Formel bieten dieselben Teile an. Bei mehreren Formeln mit den Pfeiltasten wechseln. In einer langen fokussierten Zeile verschieben Links und Rechts den Ausschnitt, Pos1 und Ende springen an den Rand. Zweimal Escape führt über den ursprünglichen Bildausschnitt zurück. Antwort und Filmzeit bleiben erhalten.
+- **Eine Quelle**. Die [Geometrie](view/formula-areas.js) stammt vom gesetzten Ausdruck im gerade sichtbaren Bild. Die [Reihenfolge](models/formula-tree.js) folgt der mathematischen Bedeutung. Der [Lesesatz](view/mathml.js) verwendet die nativen Elemente aus [MathML Core](https://www.w3.org/TR/mathml-core/). Beim Binomialkoeffizienten entfällt die Linie zwischen den beiden Zahlen. Er trägt zusätzlich einen deutschen Namen. Schrift und Ausgabe durch Hilfstechnik hängen von der jeweiligen Plattform ab.
+- **Teile mit Bedeutung**. Für ein auswählbares Quadrat `pow("x",2)` schreiben. `"x²"` bleibt eine einzige Zeichenfolge für die Auswahl. Die Lesefassung gruppiert einen Schrägstrich in abgetippten Formeln nicht selbst. Einen echten Bruch mit `frac` angeben. Anführungszeichen, ein einzelnes Fragezeichen und deutscher Text bleiben Text. Ein Zahlenpaar bei der Auswahl ohne Reihenfolge mit `binomial` oder `binomialIdentity` setzen.
+- **Zeit und Sichtbarkeit**. `morph` meldet die ruhenden Zeilen an beiden Enden eines Übergangs. Eine im Bild abgeschnittene Gruppe und eine Gruppe unter halber Deckkraft fallen aus der Auswahl. Reine Ziffernetiketten, frei gemalte Zeichen, gewöhnliche Achsenbeschriftungen und Schaltflächen bleiben außerhalb des Formelsatzes. Beim Verdecken mit einer anderen Zeichnung schon den Formelsatz an die Sichtbarkeit binden. Eine Antwort erst im freigegebenen Zweig aufbauen.
+
+```js
+import { notation, frac, pow, root, parens } from "../../shared/math/view/notation.js"
+import { sumSign } from "../../shared/math/view/sum.js"
+
+function paint({ctx, p, model}) {
+  const radicand = pow(parens("x + 1"), 4)
+  notation(ctx, p, frac(root(radicand, 4), "x − 2"), 380, 105, {height: 165})
+  sumSign(ctx, p, "k = 1", "n", pow("k", 2), 380, 280, {
+    size: 42, result: model.done ? frac("n(n + 1)(2n + 1)", 6) : "?"
+  })
+}
+```
+
+Der [Summand in 12D](../../src/m12d04/main.js) endet vor dem Gleichheitszeichen. Das Argument `result` gehört zur ganzen Summe. Auch ein Summand wie `"x · P(X = x)"` mit einem eigenen Gleichheitszeichen bleibt so eindeutig. Vorhandene Formen, Grenzen und deren Rückwege nach einer Änderung prüfen.
+
+```sh
+npm run math:scenes
+npm run math:formulas -- m09h02 12D
+npm run math:formulas -- --calm --last
+node tools/math/formula-tour.js
+node tools/math/formula-tour.js firefox
+node tools/math/formula-tour.js webkit
+```
+
+Die [Formelprobe](../../tools/math/inspect-formulas.js) verwendet die realen Zeichenfunktionen des Szenenbuchs. Ohne Auswahl prüft sie alle Einträge. `--first`, `--middle` und `--last` setzen die Stichproben an unterschiedliche Stellen im Schnitt. Bei Aufgaben wählt die erste Probe die Frage, die letzte die geöffnete Erklärung. Für jede erreichbare Ansicht vergleicht der Prüfer Ort und Inhalt mit dem Zeichenbaum und erzeugt das zugehörige MathML. Bei Werken muss die Lesefassung auch im gebauten Paket liegen. Die Berichte unter `.look/math/formulas/` sind Produktionsdaten. Der [Rundgang](../../tools/math/formula-tour.js) prüft Filme und Eingaben im Ascent-Fenster, den Vorwissenseinstieg und das Szenenbuch. Die jeweilige Playwright-Engine muss lokal vorhanden sein.
+
+Der [Paketbau](build.js) behält die Lesefassung nur dort bei, wo der Zeichencode tatsächlich Formen für sie melden kann. Dabei zählen auch indirekt verwendete Module. Der gemeinsame Player und das Szenenbuch enthalten alle Formen.
 
 ### Schrift auf unterschiedlichen Untergründen
 
@@ -422,6 +481,8 @@ Für ein Rechenfeld neben einer Erklärung `calculation(reveal({...}))` verwende
 ### Beschriftungen und Lesedauer messen
 
 ```sh
+npm run math:frames -- --calm --from 62 --to 78 m13b04
+npm run math:frames -- --rate 20 drawing primer
 npm run math:inspect -- m08d01 m12e04
 npm run math:inspect -- --device wide --calm 7F
 npm run math:inspect -- --device phone --at 14.1,17.9 m08d01

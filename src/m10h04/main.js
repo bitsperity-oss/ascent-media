@@ -23,7 +23,7 @@ function calc({ctx,p,m,index}){
     });
   }
   if(index<2)notation(ctx,p,["E(X) = μ =", "1,2"],380,290,{size:53});
-  else sumSign(ctx,p,"x = 0",2,"x · P(X = x) = 1,2",380,295,{size:41});
+  else sumSign(ctx,p,"x = 0",2,"x · P(X = x)",380,295,{size:41,result:"1,2"});
 }
 function distances({ctx,p,m,index}){
   deviations(ctx,p,law,{spread:m.range(0,4),active:index<2?index:-1,products:index>=3});

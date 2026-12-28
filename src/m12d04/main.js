@@ -60,7 +60,7 @@ exercise({decoration:false,lead:"Wir suchen die Fläche unter y = x² von 0 bis 
     hint:"(k + 1)(2k + 1) = 2k² + 3k + 1. Im zweiten Produkt wechselt das Vorzeichen des linearen Terms.",
     solution:"Die Klammer ist 6k. Somit F(k) − F(k−1) = k². Die Summe von k = 1 bis n ist F(n) − F(0) = F(n). Das beweist die verwendete Summenformel für jedes positive ganze n."},
   illustrated(chain,{paper:"tide",height:235,alt:"Verwende die Summe der Quadrate von k gleich eins bis n und ersetze sie durch n(n+1)(2n+1)/6.",
-    paint({ctx,p}){sumSign(ctx,p,"k = 1","n",[pow("k",2),"=",frac("n(n + 1)(2n + 1)",6)],380,117,{size:48});}}),
+    paint({ctx,p}){sumSign(ctx,p,"k = 1","n",pow("k",2),380,117,{size:48,result:frac("n(n + 1)(2n + 1)",6)});}}),
   {tag:"Reichweite",title:"Ein Intervall wächst",question:"Kehre erst zu [0, 1] zurück. Verdreifache danach die Intervalllänge auf [0, 3]. Welche beiden Integrale folgen aus der Rechnung? Gib für eine beliebige rechte Grenze b > 0 den Term in b an.",
     paper:"meadow",alt:"Integral von x² zwischen null und b, wobei b positiv ist.",
     paint({ctx,p,model}){

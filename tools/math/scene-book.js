@@ -28,7 +28,7 @@ export async function sceneBook(graph,catalog,{fresh=false,primer}={}){
   const result=await build({entryPoints:["tools/math/scenes.js"],bundle:true,format:"iife",write:false,
     target:"es2022",loader:{".css":"empty"}});
   let html=await read("tools/math/scenes.html");
-  for(const name of [commonStyle,"shared/math/stage/detail.css","tools/math/scenes.css"]){
+  for(const name of [commonStyle,"shared/math/stage/detail.css","shared/math/stage/formula-reader.css","tools/math/scenes.css"]){
     const href=name.startsWith("tools/")?"./scenes.css":"../../"+name;
     const css=(await read(name)).replaceAll("url(fonts/","url(../../shared/together/public/fonts/");
     html=html.replace('<link rel="stylesheet" href="'+href+'">',()=>"<style>"+css+"</style>");

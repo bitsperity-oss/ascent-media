@@ -33,6 +33,24 @@ export function descriptor(id,summary,description) {
   return about;
 }
 
+// A work without typeset mathematics has no possible use for the reader.
+// Ask esbuild which modules survived tree shaking, including indirect
+// drawing helpers. Keep both the reader and its stylesheet out of the
+// output in that case. The scene book retains the complete library.
+async function standalone(options){
+  const first=await build({...options,metafile:true});
+  const uses=path=>Object.values(first.metafile.outputs).some(output=>
+    output.inputs["shared/math/"+path]?.bytesInOutput>0);
+  if(!uses("stage/formula-reader.js")||uses("view/formula-areas.js"))return first;
+  return build({...options,plugins:[{
+    name:"no-typeset-math",setup({onLoad}){
+      onLoad({filter:/[/\\]shared[/\\]math[/\\]stage[/\\]formula-reader\.(?:js|css)$/},({path})=>
+        path.endsWith(".css")?{contents:"",loader:"css"}:
+          {contents:"export const installFormulaReader = null",loader:"js"});
+    }
+  }]});
+}
+
 export async function bundle(id,{draft=false}={}) {
   const info=items.get(id);
   if(!info) throw new RangeError("Unbekanntes Werk "+id);
@@ -52,8 +70,9 @@ export async function bundle(id,{draft=false}={}) {
     '<link rel="stylesheet" href="style.css">',
     "<main "+attrs+"></main>",'<script src="main.js" type="module"></script>','</html>',''
   ].join("\n");
-  const result=await build({entryPoints:[join(from,"main.js")],bundle:true,format:"esm",target:"es2022",
-    minify:true,write:false,outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"});
+  const options={absWorkingDir:root,entryPoints:[join(from,"main.js")],bundle:true,format:"esm",target:"es2022",
+    minify:true,write:false,outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"};
+  const result=await standalone(options);
   const script=result.outputFiles.find(f=>f.path.endsWith("main.js"));
   const css=result.outputFiles.find(f=>f.path.endsWith("main.css"));
   const style=await readFile(join(root,commonStyle),"utf8");

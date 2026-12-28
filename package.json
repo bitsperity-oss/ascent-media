@@ -25,6 +25,8 @@
     "math:answers": "node tools/math/check-answers.js",
     "math:drawings": "node tools/math/inspect-drawings.js",
     "math:primer": "node tools/math/primer-fields.js",
+    "math:formulas": "node tools/math/inspect-formulas.js",
+    "math:frames": "node tools/math/inspect-frames.js",
     "math:inspect": "node tools/math/inspect-film.js",
     "math:studio": "node tools/math/atelier.js",
     "math:scenes": "node tools/math/atelier.js --scenes",

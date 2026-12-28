@@ -1,3 +1,4 @@
+import { measuredBox,formulaBlock } from "./formula-areas.js";
 import { readRegion } from "./reading.js";
 import { typeset } from "./notation.js";
 import { group,line } from "./draw.js";
@@ -34,16 +35,18 @@ function grid(ctx,cells,s,ink,bar){
   }};
 }
 export function arrayMath(ctx,p,items,x,y,{size=41,width=700,height=380,ink=p.ink}={}){
-  const boxes=items.map(v=>v.rows?grid(ctx,v.rows,size*.89,v.ink??ink,v.bar):typeset(ctx,v,size,ink));
+  const boxes=items.map(v=>v.rows?measuredBox(ctx,v,grid(ctx,v.rows,size*.89,v.ink??ink,v.bar)):typeset(ctx,v,size,ink));
   const pad=.22*size,w=boxes.reduce((n,a)=>n+a.w,0)+(boxes.length-1)*pad;
   const up=Math.max(...boxes.map(v=>v.up)),down=Math.max(...boxes.map(v=>v.down));
   const k=Math.min(1,width/w,height/(up+down));
   group(ctx,{x,y,sx:k},()=>{
-    let u=-w/2;
-    for(const part of boxes){
-      part.draw(u,(up-down)/2);
-      u+=part.w+pad;
-    }
+    formulaBlock(ctx,items,-w/2,-(up+down)/2,w,up+down,()=>{
+      let u=-w/2;
+      for(const part of boxes){
+        part.draw(u,(up-down)/2);
+        u+=part.w+pad;
+      }
+    });
   });
   readRegion(ctx,x-k*w/2,y-k*(up+down)/2,k*w,k*(up+down));
   return {width:w*k,height:(up+down)*k};
