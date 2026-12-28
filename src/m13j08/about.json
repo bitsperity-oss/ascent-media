@@ -1,0 +1,32 @@
+{
+  "name": "m13j08",
+  "title": {
+    "de": "Die Karte im Gras"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximation"
+  ],
+  "tags": [
+    "msc2020-97n50"
+  ],
+  "minutes": 1.5833333333333333,
+  "summary": {
+    "de": "Eine Karte vom Tal fällt ins Tal. Ein einziger Punkt auf ihr liegt genau richtig."
+  },
+  "description": {
+    "de": "Auf der Karte liegt noch einmal die Karte und auf ihr wieder eine. Alle ziehen sich auf denselben Punkt zusammen. Der Film zeigt, wie man ihn findet, warum es nur einen gibt und was die Kosinustaste am Taschenrechner damit zu tun hat."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "m13a08",
+  "title": {
+    "de": "Die unsichtbare Wand"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Numerical Analysis",
+    "Approximation"
+  ],
+  "tags": [
+    "msc2020-97n50"
+  ],
+  "minutes": 1.6,
+  "summary": {
+    "de": "Ein harmloser Hügel, eine einfache Formel. Warum endet sie nach genau einem Schritt?"
+  },
+  "description": {
+    "de": "Die Kette 1 − x² + x⁴ − … trifft den Hügel 1/(1 + x²) immer genauer und scheitert doch bei eins. Der Grund steht neben dem Zahlenstrahl: zwei Türme, die man von der Linie aus nicht sieht. Ein Film über die Reichweite einer Formel."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

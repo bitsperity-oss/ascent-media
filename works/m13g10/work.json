@@ -1,0 +1,32 @@
+{
+  "name": "m13g10",
+  "title": {
+    "de": "Was fühlt der tote Lachs?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Hypothesis Testing"
+  ],
+  "tags": [
+    "msc2020-97k70"
+  ],
+  "minutes": 1.6166666666666667,
+  "summary": {
+    "de": "Ein toter Fisch im Hirnscanner, und sein Gehirn scheint zu antworten. Wie kann das sein?"
+  },
+  "description": {
+    "de": "Der Versuch mit dem Lachs hat wirklich stattgefunden. Er zeigt, was geschieht, wenn man tausendfach testet und jedes Mal ein kleines Fehlerrisiko erlaubt. Zwanzig wirkungslose Tees führen zur selben Falle und zu einem Ausweg."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

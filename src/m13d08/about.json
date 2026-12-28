@@ -1,0 +1,32 @@
+{
+  "name": "m13d08",
+  "title": {
+    "de": "Vier Zahlen bewegen den Himmel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Linear Algebra",
+    "Linear Maps"
+  ],
+  "tags": [
+    "msc2020-97h60"
+  ],
+  "minutes": 2.0,
+  "summary": {
+    "de": "Was ist eine Matrix? Zwei Pfeile bekommen ein neues Ziel, und ein ganzer Wal aus Sternen folgt ihnen."
+  },
+  "description": {
+    "de": "Ein Film über den Grundgedanken der linearen Algebra. Wer weiß, wohin zwei Pfeile gehen, weiß es für jeden Punkt der Ebene. Der Wal streckt sich, dreht sich, spiegelt sich und fällt auf eine Linie. Vier Zahlen schreiben jede dieser Bewegungen auf."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

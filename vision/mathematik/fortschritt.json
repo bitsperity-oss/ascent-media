@@ -920,7 +920,12 @@
     "m12c09": "src/m12c09/main.js · 92 s, vier Szenen. Drei nahe Starts mit drei Zielen an x³ − x, Karte für z³ = 1 selbst gerechnet. Zoom auf einen Grenzpunkt, um den sich das Bild bei sechsfacher Vergrößerung wiederholt. Computer und Handy angesehen.",
     "m12f09": "src/m12f09/main.js · 94 s, fünf Szenen. Zykloide, Begleitkurve und 16 waagerechte Streifen aus denselben Formeln, die Streifen füllen das Rad ohne Rest. Waage nach dem Bericht über Galilei. Computer und Handy angesehen.",
     "m12h10": "src/m12h10/main.js · 90 s, vier Szenen. Boden als stetige Funktion, Fußhöhen und Lücke daraus berechnet, Nullstelle durch Halbieren gefunden. Voraussetzungen werden im Film genannt. Computer und Handy angesehen.",
-    "m12j08": "src/m12j08/main.js · 88 s, fünf Szenen. Echte Liste mit längster Serie 8, ausgedachte mit 4, dazu 1000 simulierte Listen. Chance auf eine Serie ab sechs: 0,965, genau berechnet. Computer und Handy angesehen."
+    "m12j08": "src/m12j08/main.js · 88 s, fünf Szenen. Echte Liste mit längster Serie 8, ausgedachte mit 4, dazu 1000 simulierte Listen. Chance auf eine Serie ab sechs: 0,965, genau berechnet. Computer und Handy angesehen.",
+    "m13a08": "src/m13a08/main.js · 96 s, zwei Szenen. Teilsummen und |1/(1+z²)| aus denselben Formeln gezeichnet, Türme bei i und −i, Kreis mit Radius 1. Computer und Handy angesehen.",
+    "m13d08": "src/m13d08/main.js · 120 s, zwei Szenen. Sternenwal, Gitter und Zahlen folgen derselben Matrix; die Einträge werden an den Pfeilen abgelesen. Computer und Handy angesehen.",
+    "m13g10": "src/m13g10/main.js · 97 s, fünf Szenen. Zahlen nach Bennett u. a.: 8064 Voxel, 16 auffällig bei p < 0,001, nach Korrektur keine. Anordnung der 16 Punkte im Feld ist nachempfunden. Computer und Handy angesehen.",
+    "m13h08": "src/m13h08/main.js · 96 s, vier Szenen. Umlaufzahl von z³ − 1,2z + 1,1 + 0,9i, Sprünge bei den drei Lösungen berechnet. Hundert Lösungen eines Polynoms vom Grad 100 beim Laden bestimmt. Computer und Handy angesehen.",
+    "m13j08": "src/m13j08/main.js · 95 s, sechs Szenen. Karte im Maßstab 0,3 und ihr Fixpunkt aus einer Abbildung, Zoom wiederholt sich exakt. Kosinusfolge ab 1 und ab 0,1. Computer und Handy angesehen."
   },
   "resume": null
 }
