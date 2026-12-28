@@ -1,6 +1,7 @@
 import { plane,ticks } from "../models/plane.js";
 import { clipped,decimal } from "./plot.js";
-import { line,label,box,dot } from "./draw.js";
+import { line,label,dot } from "./draw.js";
+import { fixedBar } from "./fixed-bar.js";
 
 // Center integers in [k−½,k+½]. The optional boundary ticks also work for
 // unequal class widths. Inverse mapping is shared with the drag targets.
@@ -24,15 +25,11 @@ export function histogram(ctx,p,g,bins,{step=.1,dx=1,xTitle="k",yTitle="P(X = k)
   }
   if(xTitle)label(ctx,xTitle,x(x1)+21,y(0)+size+6,{size,color:p.ink});
   for(const bin of bins){
-    const {a,b,center,height}=bin,X=x(center),Y=y(height*phase(bin));
+    const {a,b,center,height}=bin,X=x(center),Y=y(height);
     const on=focus?.(bin),color=on?accent:ink;
-    clipped(ctx,g,()=>{
-      if(Y<y(0)){
-        box(ctx,x(a),Y,x(b)-x(a),y(0)-Y,color+(focus&&!on?"42":"d6"));
-        line(ctx,[[x(a),y(0)],[x(a),Y],[x(b),Y],[x(b),y(0)]],color,1.9);
-        line(ctx,[[x(a),Y],[x(b),Y]],color,on?5:3);
-      }
-    });
+    clipped(ctx,g,()=>fixedBar(ctx,x(a),x(b),y(0),Y,color,{
+      phase:phase(bin),fill:color+(focus&&!on?"42":"d6"),cap:on?5:3
+    }));
     if(handle||active?.(bin))dot(ctx,X,Y,9.3,p.glow,p.ink,2.6);
     if(heights&&Y>=y(y1)&&Y<=y(0))label(ctx,yLabel(height),X,Y-(handle?27:18),{size,color,max:x(b)-x(a)-3});
   }

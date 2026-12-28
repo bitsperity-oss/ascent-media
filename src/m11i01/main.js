@@ -23,8 +23,8 @@ function opening({ctx,m}){
   label(ctx,"X = "+x,380,312,{size:35,color:"#ffefca",face:"Fraunces"});
   for(let i=0;i<10;i++)dot(ctx,94+63.5*i,76,15,bits[i]===1?"#fae09b":"#154e49","#ffe5b1",2.3);
 }
-function exact({ctx,p,m}){
-  const k=m.t<15?4:5;
+function exact({ctx,p,m,index}){
+  const k=index<3?4:5;
   view.paint(ctx,p,{pick:i=>i===k,title:"Genau "+k,active:b=>b.i===k,strip:m.range(4,9),total:m.t>=9,
     phase:b=>m.range(b.i*.29,2.4+b.i*.29)});
 }

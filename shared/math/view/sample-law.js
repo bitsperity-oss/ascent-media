@@ -6,12 +6,10 @@ import { decimal } from "./plot.js";
 
 // Each slot is the discrete event X=k. An outline is a theoretical
 // probability, a bar the relative frequency in the repetitions.
-export function sampleLaw(ctx,p,data,{max=.32,step=.1,focus=null,reference=1,from,t=1,
+export function sampleLaw(ctx,p,data,{max=.32,step=.1,focus=null,reference=1,
   view=[88,61,614,239],dx=1,labelSize=22}={}){
   const {n,count,bins}=data;
-  if(from&&(from.n!==n||from.p!==data.p))throw RangeError("Zwei Stichproben desselben Modells wählen");
-  const expected=binomial(n,data.p),hist=unitBins(bins.map((b,k)=>
-    b/count*t+(1-t)*(from?from.bins[k]/from.count:0)));
+  const expected=binomial(n,data.p),hist=unitBins(bins.map(b=>b/count));
   const g=histScale(n,{max,view});
   histogram(ctx,p,g,hist,{step,dx,size:labelSize,yTitle:"Anteil der Schalen",xTitle:"k",
     focus:focus===null?null:b=>b.i===focus,ink:p.other});
@@ -25,6 +23,6 @@ export function sampleLaw(ctx,p,data,{max=.32,step=.1,focus=null,reference=1,fro
   });
   const title=focus===null?"N = "+count:"k = "+focus+"      "+bins[focus]+" von "+count+
     "      "+decimal(bins[focus]/count*100,2)+" %";
-  group(ctx,{opacity:t},()=>label(ctx,title,380,371,{color:p.ink,size:29}));
+  label(ctx,title,380,371,{color:p.ink,size:29});
   return {g,hist,expected};
 }

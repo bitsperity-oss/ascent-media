@@ -1,5 +1,6 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
-import { sampleShares } from "../../shared/math/models/sample-shares.js";
+import { track } from "../../shared/math/core/motion.js";
+import { sampleShares,sharePrefixes } from "../../shared/math/models/sample-shares.js";
 import { sowingBowl } from "../../shared/math/material/sowing-bowl.js";
 import { boards } from "../../shared/math/material/jetty.js";
 import { bowlArray } from "../../shared/math/scenes/bowl-array.js";
@@ -13,7 +14,8 @@ import { decimal } from "../../shared/math/view/plot.js";
 
 const small=sampleShares(10,.6,100,{keep:true}),garden=bowlArray(small);
 const pot=sowingBowl(10,572),bench=boards(760,400,{seed:572,planks:5});
-const runs=[small,sampleShares(10,.6,1000),sampleShares(10,.6,10000)];
+const observed=sharePrefixes(sampleShares(10,.6,10000));
+const bowls=track([0,100],[6,100],[8,1000],[14,1000],[16,10000]);
 const compare=[25,100].map((n,i)=>sampleShares(n,.5,500,{seed:521+313*i}));
 function example({ctx,p,m,index}){
   bench(ctx);
@@ -40,9 +42,9 @@ function formula({ctx,p,m}){
   binomialMass(ctx,p,{n:10,k:6,missing:4,hit:"0,6",miss:"0,4",y:166,size:42,show:[m.range(3,5),m.range(6,8),m.range(9,11)]});
   group(ctx,{opacity:m.range(14,17)},()=>notation(ctx,p,"= 0,250822656",380,345,{size:37,ink:p.mark}));
 }
-function distribution({ctx,p,m,index,beat}){
-  const j=Math.min(index,2);
-  sampleLaw(ctx,p,runs[j],{focus:6,reference:m.range(1,4),from:runs[j-1],t:j?beat.range(0,2):1});
+function distribution({ctx,p,m}){
+  const count=Math.round(m.at(bowls));
+  sampleLaw(ctx,p,observed(count),{focus:6,reference:m.range(1,4)});
 }
 const rows=items=>({ctx,p,m})=>mathLines(ctx,p,m,items,{size:39});
 function spread({ctx,p,m}){
@@ -90,7 +92,7 @@ sequence([
   ]},
   {paint:distribution,paper:"meadow",lines:[
     [96,"Unten steht die Keimzahl k. Der Balken zeigt den gemessenen Anteil der Schalen mit k Keimlingen. Der Kreis zeigt den Modellwert."],
-    [104,"Jetzt keimen in 227 von 1 000 Schalen genau sechs Samen. Das sind 22,7 %. Die Abweichung ist zunächst sogar größer."],
+    [104,"Nach 1 000 Schalen sind es 227, also 22,7 %. Die Abweichung wächst zunächst. Weiter bis 10 000."],
     [112,"Bei zehntausend Schalen stehen wir bei 24,87 Prozent. Der Nenner des Anteils H in jeder einzelnen Schale ist immer noch zehn.","2 487 / 10 000 = 0,2487"],
     [120,"Für festes k nähert sich die Häufigkeit bei unabhängigen Wiederholungen mit hoher Wahrscheinlichkeit dem Modellwert. Der Weg darf schwanken."]
   ]},

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { sampleShares } from "../models/sample-shares.js";
+import { sampleShares,sharePrefixes } from "../models/sample-shares.js";
 import { statistics } from "../models/chance.js";
 
 test("one point per group, stable ranks and independent of optional texture data",()=>{
@@ -27,6 +27,23 @@ test("empirical spread of shares is descriptive with denominator 500",()=>{
   assert.equal(exact.sd,0);
   assert.equal(exact.modelSD,.5);
 });
+test("seeking through the repeated seed experiment counts real observations at every cut",()=>{
+  const data=sampleShares(10,.6,10000),at=sharePrefixes(data);
+  const counts=Array(11).fill(0);
+  for(const [i,row] of data.rows.entries()){
+    counts[row.k]++;
+    const {bins}=at(i+1);
+    assert.deepEqual(bins,counts);
+    if(i>=99)assert.ok(Math.max(...bins)/(i+1)<.32);
+  }
+  for(const [m,k] of [[10000,2487],[550,125],[100,25],[5500,1391],[1000,227],[10000,2487]]){
+    assert.equal(at(m).bins[6],k);
+    assert.deepEqual(at(m).bins,sampleShares(10,.6,m).bins);
+  }
+  assert.throws(()=>sharePrefixes({n:1,p:.5,rows:[{k:2}]}),RangeError);
+  for(const m of [0,1.2,10001,-1,NaN])assert.throws(()=>at(m),RangeError);
+});
+
 test("certain success and failure are deterministic and the domain is enforced",()=>{
   for(const p of [0,1]){
     const a=sampleShares(10,p,31);

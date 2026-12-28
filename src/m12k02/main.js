@@ -100,20 +100,20 @@ sequence([
     [8,"Genau zweimal Kopf. Die Zufallsgröße X kann nur die Werte null, eins, zwei, drei oder vier annehmen. Man nennt sie diskret."]
   ]},
   {paint:discrete,paper:"linen",lines:[
-    [16,"Für jeden möglichen Wert gibt es eine Wahrscheinlichkeit. Die gleich breiten Balken haben Breite eins. Die Höhe über zwei ist zugleich die Fläche dieses Balkens."],
+    [16,"Jede Kopfzahl hat ihre Wahrscheinlichkeit. Alle Balken sind eine Einheit breit. Darum sind Höhe und Fläche als Zahlen gleich."],
     [24,"Sechs der sechzehn gleich wahrscheinlichen Folgen enthalten genau zweimal Kopf. Der einzelne Wert zwei trägt also die Wahrscheinlichkeit 0,375.","P(X = 2) = 6/16"],
     [32,"Zwei oder drei Köpfe schließen einander aus. Wir dürfen die beiden Chancen addieren. Die Stücke im unteren Streifen zeigen die Summe.","P(2 ≤ X ≤ 3) = 10/16"]
   ]},
   {paint:unequal,paper:"meadow",lines:[
     [40,"Bei gemessenen Längen können wir Klassen verschiedener Breite wählen. Hier liegen zwanzig Prozent der Messwerte zwischen 30 und 31 Zentimetern."],
     [48,"Die nächste Klasse ist zwei Zentimeter breit. Sie hat dieselbe Höhe und enthält doppelt so viele Messwerte. Die Anteile sind die Flächen."],
-    [56,"Die rechte Klasse enthält ebenfalls vierzig Prozent, verteilt über vier Zentimeter. Ihre Höhe ist nur halb so groß wie die der mittleren Klasse."],
+    [56,"Rechts verteilen sich ebenfalls 40 % auf diesmal vier Zentimeter. Darum ist dieser Balken nur halb so hoch wie der mittlere."],
     [64,"Für die Höhe teilen wir den Anteil durch die Breite. Ihre Einheit ist eins pro Zentimeter. Beim Multiplizieren mit der Breite kürzen sich die Einheiten weg."]
   ]},
   {paint:ruler,paper:"dusk",lines:[
-    [73,"Jetzt lösen wir uns von schon gemessenen Daten. Ein idealer Zeiger hält zufällig auf einem halben Zentimeter an. Jede Position im Abschnitt kommt als Endpunkt infrage."],
-    [81,"Die Anzeige hat nur wenige Stellen. Im Modell hat die Position selbst keine kleinste Schrittweite. Zwischen zwei verschiedenen Stellen liegen immer weitere."],
-    [89,"Wir wählen eine besondere Regel. Gleich lange Teilstücke des Abschnitts sollen die gleiche Wahrscheinlichkeit erhalten. Das nennt man Gleichverteilung."]
+    [73,"Nun ein Modell. Ein Zeiger hält zufällig irgendwo zwischen 0 und 0,5 cm an. Jede Position im Abschnitt kommt infrage."],
+    [81,"Die Anzeige rundet. Im Modell gibt es keine kleinste Schrittweite. Zwischen zwei verschiedenen Stellen liegen immer weitere."],
+    [89,"Für gleich lange Teile des Abschnitts verlangen wir die gleiche Wahrscheinlichkeit. Das heißt Gleichverteilung."]
   ]},
   {paint:panel,paper:"tide",lines:[
     [97,"Dann ist die Dichte konstant. Allein der Abschnitt von null bis 0,5 Zentimetern trägt Wahrscheinlichkeit. Die gesamte Fläche muss eins sein."],
@@ -124,30 +124,30 @@ sequence([
   {paint:narrow,paper:"night",lines:[
     [129,"Wir legen ein Band um die Marke 0,3. Es wird immer schmaler. Die Höhe des Rechtecks bleibt dabei genau zwei."],
     [137,"Halbieren wir die Breite, halbiert sich die Wahrscheinlichkeit. Die genaue Marke liegt in jedem dieser Bänder."],
-    [145,"Die Wahrscheinlichkeit der einzelnen Marke kann nicht größer sein als die eines beliebig schmalen Bandes um sie herum. Diese Schranke geht gegen null."],
+    [145,"Jedes noch so schmale Band um die Marke ist mindestens so wahrscheinlich wie die Marke selbst. Diese Schranke geht gegen null."],
     [153,"Am Schluss bleibt nur ein Strich. Seine Breite und seine Fläche sind null. Die Dicke der gezeichneten Linie hilft uns nur, ihn zu sehen."]
   ]},
   {paint:statements,paper:"clay",lines:[
     [161,"Der Zeiger hält irgendwo. Wie können alle einzelnen Positionen Wahrscheinlichkeit null haben? Der Abschnitt enthält überabzählbar viele Punkte."],
-    [169,"Die Regel zum Addieren der Wahrscheinlichkeiten disjunkter Ereignisse gilt für endliche oder abzählbar viele Teile. Eine Liste aller Punkte des Abschnitts gibt es nicht."],
-    [177,"Bei einer Verteilung mit Dichte hat jeder einzelne Wert Wahrscheinlichkeit null. Deshalb ändert es bei Intervallen nichts, wenn wir die Endpunkte einbeziehen oder weglassen."]
+    [169,"Addieren dürfen wir für höchstens abzählbar viele disjunkte Ereignisse. Eine Liste aller Punkte des Abschnitts gibt es nicht."],
+    [177,"Bei einer Verteilung mit Dichte hat jeder Punkt Wahrscheinlichkeit null. Daher ändern die Randpunkte die Intervallchance nicht."]
   ]},
   {paint:general,paper:"linen",lines:[
     [185,"Eine Wahrscheinlichkeitsdichte f ist nichtnegativ. Über die ganze Zahlengerade muss die Fläche unter ihr genau eins betragen."],
     [193,"Bei einer unbegrenzten Kurve denken wir uns die Grenzen immer weiter nach außen geschoben. Die aufgesammelte Fläche nähert sich eins."],
-    [201,"Für die Wahrscheinlichkeit eines Bereichs integrieren wir die Dichte zwischen seinen Grenzen. Hier bekommt das bestimmte Integral eine neue Bedeutung."]
+    [201,"Die Wahrscheinlichkeit für ein Intervall ist das Integral der Dichte über dieses Intervall."]
   ]},
   {paint:curved,paper:"meadow",lines:[
-    [209,"Ein zweites Modell. Die Dichte ist drei mal x zum Quadrat von null bis eins und sonst null. Größere Werte liegen unter einem höheren Teil der Kurve."],
+    [209,"Im zweiten Modell gilt f(x) = 3x² von null bis eins. Sonst ist f null. Im Intervall wächst die Dichte mit x."],
     [217,"Die Stammfunktion in diesem Intervall ist x hoch drei. Von null bis eins ergibt das eine Gesamtfläche von eins. Die Dichte ist zulässig."],
-    [225,"Wie wahrscheinlich ist nun ein Wert in der rechten Hälfte? Obere Grenze eins, untere Grenze ein halb. Wir ziehen die Werte der Stammfunktion voneinander ab."],
-    [233,"Eins minus ein Achtel ist sieben Achtel. Die rechte Hälfte trägt siebenmal so viel Wahrscheinlichkeit wie die linke, obwohl beide Intervalle gleich breit sind."],
-    [241,"Selbst bei x gleich eins, wo die Dichte drei beträgt, hat der einzelne Wert Wahrscheinlichkeit null. Die Fläche zwischen gleichen Grenzen ist null."]
+    [225,"Wie wahrscheinlich ist die rechte Hälfte? Ziehe vom Wert der Stammfunktion bei eins ihren Wert bei ein halb ab."],
+    [233,"1 − 1/8 = 7/8. Beide Hälften sind gleich breit. Doch die rechte ist siebenmal so wahrscheinlich wie die linke."],
+    [241,"Bei x = 1 ist die Dichte 3. Trotzdem hat der Punkt Wahrscheinlichkeit null. Zwischen gleichen Grenzen liegt keine Fläche."]
   ]},
   {paint:rounded,paper:"night",lines:[
     [249,"Zurück zum gleichverteilten Zeiger. Diesmal rundet das Messgerät auf Zehntelzentimeter. Verschiedene Positionen führen zur selben Anzeige."],
     [257,"Bei Rundung zur nächsten Marke und Aufrunden am halben Schritt zeigt das Gerät 0,3 ab 0,25 bis knapp unter 0,35 Zentimetern."],
-    [265,"Die Anzeige wechselt erst an einer Grenze. Für die Wahrscheinlichkeit spielt es hier keine Rolle, welcher Anzeige wir den exakten Grenzfall zuordnen."]
+    [265,"Die Anzeige wechselt an der Grenze. Welcher Seite wir den Grenzwert zuordnen, ändert die Wahrscheinlichkeit hier nicht."]
   ]},
   {paint:end,paper:"tide",lines:[
     [273,"Das Messgerät zeigt genau 0,3 mit Wahrscheinlichkeit 0,2. Dahinter steckt das ganze schraffierte Intervall."],
