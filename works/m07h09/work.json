@@ -1,0 +1,33 @@
+{
+  "name": "m07h09",
+  "title": {
+    "de": "Warum sechs Ecken?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.2666666666666666,
+  "summary": {
+    "de": "Bienen bauen im Dunkeln Zellen mit sechs Ecken. Warum nicht mit fünf oder acht?"
+  },
+  "description": {
+    "de": "Der Film legt Dreiecke, Quadrate, Fünfecke, Sechsecke und Achtecke um einen Punkt und schaut, welche ohne Lücke passen. Dann rollt er ihre Ränder aus und findet die Form, die am wenigsten Wachs braucht. Danach weißt du, was 360 Grad mit einer Honigwabe zu tun haben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

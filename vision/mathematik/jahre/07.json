@@ -198,6 +198,14 @@
           "brief": "Zwei Koordinaten beschreiben denselben Stein bei verschiedenen Nullpunkten. Die Kamera fixiert den Ursprung. Abstand, Vorzeichen und gerichtete Differenz werden getrennt."
         },
         {
+          "id": "m07c08",
+          "title": "Der Berg unter dem Meer",
+          "format": "F",
+          "seconds": 134,
+          "field": "signed",
+          "brief": "Mauna Kea, Gipfel rund 4200 m über, Fuß rund 6000 m unter dem Meeresspiegel. 4200−(−6000)=10 200 als gemessener Weg durch die Null, danach Null am Grund. Vergleich mit rund 8800 m."
+        },
+        {
           "id": "m07c03",
           "title": "Eine Spur im Schnee",
           "format": "K",
@@ -635,6 +643,14 @@
           "brief": "Eine durchsichtige Schiene gleitet parallel zur Grundseite bis zur Spitze. Wechselwinkel übertragen beide Basiswinkel. Die drei farbig und durch Bögen markierten Winkel füllen eine Gerade. Das Argument bleibt beim stumpfen Dreieck sichtbar."
         },
         {
+          "id": "m07h09",
+          "title": "Warum sechs Ecken?",
+          "format": "F",
+          "seconds": 136,
+          "field": "angles",
+          "brief": "Innenwinkel 60°, 90°, 108°, 120° und 135° um einen Punkt. Nur Dreieck, Quadrat und Sechseck füllen 360°. Bei 1 cm² Fläche hat das Sechseck mit 37,2 mm den kürzesten Rand. Bewiesen 1999."
+        },
+        {
           "id": "m07h06",
           "title": "Zwei Winkel bleiben offen",
           "format": "U",
@@ -783,6 +799,14 @@
           "seconds": 146,
           "field": "median",
           "brief": "Ein einzelner hoher Messstab zieht den Mittelwert nach oben. Der mittlere Rang der geordneten Reihe bleibt unverändert. Die Spannweite wächst mit dem Ausreißer."
+        },
+        {
+          "id": "m07j08",
+          "title": "Im Mittel einen Meter tief",
+          "format": "F",
+          "seconds": 115,
+          "field": "median",
+          "brief": "Zehn Lotungen mit Summe 10 m, Mittel 1 m, Median 0,5 m, größte Tiefe 4 m. Der Grund wird eingeebnet und kehrt zurück. Eine Kennzahl allein lässt etwas weg."
         },
         {
           "id": "m07j05",
