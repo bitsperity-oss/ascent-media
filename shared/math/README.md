@@ -132,6 +132,8 @@ Ein [Kurztest](../../src/m09l06/main.js) führt nach der ersten Lösung mit `sho
 
 Die [Zeitkurve](models/level-curve.js) zeigt den Übergang von der Rechnung zur Darstellung. Einen `Fraction`-Wert erst an der Grenze zur Zeichnung mit `.number()` umwandeln. Ein Bruch wie `27/2` ist als Zeichenkette ein mathematischer Ausdruck. Die reine JavaScript-Zahlenumwandlung kann ihn nicht lesen.
 
+Auch wenn Zähler und Nenner einzeln den Zahlenbereich der Darstellung übersteigen, rundet `Fraction.number()` den Quotienten als Ganzes auf die nächstgelegene darstellbare Zahl. Bei halbem Abstand entscheidet die gerade letzte Binärstelle. Damit bleibt etwa die Wahrscheinlichkeit für null Treffer bei 256 unabhängigen Versuchen mit je 1 % Trefferchance als Balkenhöhe nutzbar. Sehr kleine positive Werte können bei der Umwandlung zu null werden. Für Grenzentscheidungen, Vergleiche und Lösungen bis zuletzt die exakten Brüche verwenden.
+
 ### Werkzeuge ab Klasse 10
 
 | Was sollen Lernende tun? | Einstieg | Gemeinsam verwendete Teile |

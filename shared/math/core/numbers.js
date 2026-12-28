@@ -49,7 +49,29 @@ export class Fraction {
     const { n, d } = Fraction.from(x);
     return this.n === n && this.d === d;
   }
-  number() { return Number(this.n) / Number(this.d); }
+  // Projection to binary64 is the last step. Large exact probabilities
+  // can have a perfectly ordinary ratio even if both integers overflow.
+  number() {
+    const n = Number(this.n), d = Number(this.d);
+    if (Number.isSafeInteger(n) && Number.isSafeInteger(d)) return n / d;
+    const sign = this.n < 0n ? -1 : 1;
+    const a = this.n < 0n ? -this.n : this.n, b = this.d;
+    let e = a.toString(2).length - b.toString(2).length;
+    if (e > 1024) return sign * Infinity;
+    if (e < -1075) return sign * 0;
+    // The bit lengths determine floor(log2(a/b)) to within one.
+    if (e < 0 ? (a << BigInt(-e)) < b : a < (b << BigInt(e))) e--;
+    if (e > 1023) return sign * Infinity;
+    // Work in multiples of the last representable bit. The quantum stays
+    // fixed below the smallest normal number. Round once, ties to even.
+    const step = Math.max(-1074, e - 52);
+    const top = step < 0 ? a << BigInt(-step) : a;
+    const bottom = step > 0 ? b << BigInt(step) : b;
+    let units = top / bottom;
+    const twice = 2n * (top % bottom);
+    if (twice > bottom || (twice === bottom && units % 2n)) units++;
+    return sign * Number(units) * 2 ** step;
+  }
   toString() { return String(this.n) + (this.d === 1n ? "" : "/" + this.d); }
 }
 export const clamp = (x, min = 0, max = 1) => Math.min(max, Math.max(min, x));
