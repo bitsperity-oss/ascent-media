@@ -126,6 +126,15 @@ Die Zeichenfunktion erhält `{ctx, w, h, p, m, model}`. `p` enthält die Farbrol
 
 | Lernhandlung | Einstieg in den Quellcode | Entscheidende Eigenschaft |
 |---|---|---|
+| Dieselbe Bohne neu bündeln | [6A01](../../src/m06a01/main.js), [6A02](../../src/m06a02/main.js) | `seedBundles` und `packingTable` bewahren einzelne Wege. `transferTen` und `transferCase` setzen den Tausch sichtbar fort. |
+| Zahlenschrift selbst bilden | [6A03](../../src/m06a03/main.js) | `baseCards` zeichnet den eingegebenen Code und `triads` gliedert lange Ziffernfolgen. `numeral` prüft die Schreibweise in der gewählten Basis. |
+| Übertrag und Entbündeln | [6A04](../../src/m06a04/main.js), [6A07](../../src/m06a07/main.js) | `columnWork` und `columnTrades` koppeln Bestand und Rechenpapier. `throughZero` zeigt denselben Umtausch als kurze Auflösung. |
+| Ein Produkt im Feld verfolgen | [6A05](../../src/m06a05/main.js) | `fieldProduct` zerlegt das Rechteck. `cutBed` öffnet Wege, ohne eine Pflanze zu verändern. |
+| Rest an der nächsten Stelle verwenden | [6A06](../../src/m06a06/main.js), [6A07](../../src/m06a07/main.js) | `longDivision`, `writtenDivision` und `sharingTiles` führen dieselben Restmengen. `shareAgain` lässt sie nach der Antwort erneut ablaufen. |
+| Gemeinsame Grenzen zählen | [6A08](../../src/m06a08/main.js), [6A10](../../src/m06a10/main.js) | `stickFence` ordnet Stäbe mehrfachen Nachbarschaften zu. `squareBorder` besucht die gemeinsame Ecke genau einmal. |
+| Vom Quadrat in die dritte Richtung | [6A09](../../src/m06a09/main.js) | `stackSquare` erhält die Würfel bei der Kameradrehung. `factors` zeigt die Faktoren neben dem räumlichen Modell. |
+| Teiler mit und ohne Rest | [6A11](../../src/m06a11/main.js), [6A12](../../src/m06a12/main.js), [6A14](../../src/m06a14/main.js) | `nines` erklärt die Quersumme am Hunderter. `shortSides` sucht die Teiler bis zur Quadratgrenze. `packingTest` prüft ganze Lieferungen. |
+| Uhrzeit und Transport verbinden | [6A13](../../src/m06a13/main.js), [6A15](../../src/m06a15/main.js) | `timeJump` zerlegt den Weg an vollen Stunden. `cargoCrossings` und `cableFerry` führen Last, Richtung und Übergabe zusammen. |
 | Kamera und Schnittfläche gekoppelt halten | [13B](../../src/m13b04/main.js) | `stills` zeigt bei reduzierter Bewegung eine gemeinsame Momentaufnahme aller beteiligten Größen. |
 | Verschachtelte Schreibweisen lesen | [9H](../../src/m09h02/main.js), [9J](../../src/m09j04/main.js), [12F](../../src/m12f04/main.js) | `parens`, `frac`, `binomialIdentity` und `integralLine` liefern die Form und die Position der einzelnen Teile für die Lesefassung. |
 | Eine Summe auswerten | [10H](../../src/m10h04/main.js), [12D](../../src/m12d04/main.js) | `sumSign` trennt den Summanden von einer folgenden Gleichheit und deren Ergebnis. |

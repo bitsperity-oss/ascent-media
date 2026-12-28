@@ -1,6 +1,6 @@
 # Mathematik im Tal · Produktionsplan 6–13
 
-**[Atlas öffnen](Atlas.html)** · [Klasse 6](Klasse-6.md) · [Pilot mit acht Werken](Pilot-7F.md) · [Bibliothek und Bildsprache](Bibliothek.md) · [Lehrplanstudie](../Mathematik.md) · [Abgleich als Arbeitsmappe](../Mathematik.xlsx)
+**[Atlas öffnen](Atlas.html)** · [Klasse 6](Klasse-6.md) · [Erste Lernprobe](Erprobung-6.md) · [Pilot mit acht Werken](Pilot-7F.md) · [Bibliothek und Bildsprache](Bibliothek.md) · [Lehrplanstudie](../Mathematik.md) · [Abgleich als Arbeitsmappe](../Mathematik.xlsx)
 
 Wie groß ist die Hälfte? In Klasse 6 kann eine Hälfte sogar größer als ein anderes ganzes Brot sein. Was bedeutet die Kerbe auf halber Höhe? In Klasse 7 markiert sie drei Liter in einem geraden Sechs-Liter-Gefäß. In Klasse 9 steht dieselbe Marke am Kegel mit der Spitze nach unten für nur 0,75 l. In Klasse 12 kann man das Volumen eines anders geformten Gefäßes aus seinen Querschnitten aufbauen. In Klasse 13 muss jemand entscheiden, wie viel zusätzlicher Platz für ein Regenereignis nötig ist. Die Frage bleibt erkennbar. Jedes Jahr erweitert die Reichweite der Antwort.
 

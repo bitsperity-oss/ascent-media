@@ -34,7 +34,7 @@ exercise({decoration:false,steps:[
     fields:[multi("ways","Welche Wege passen?",{left:"1 + 6 · 3",top:"6 + 6 + 7",apart:"3 · (6 + 1)",ends:"2 + 6 · 3"},["left","top"],
       {wrong:"Gehe mit dem Finger eine Reihe entlang. Schau dann von ganz links nach rechts. Zu welchem Beet gehört der allerletzte Stab?"})],
     hint:"Ein Weg zählt zuerst alle waagrechten Stäbe. Der andere beginnt mit dem linken Rand und ergänzt für jedes Beet drei Stäbe.",
-    solution:"6 + 6 + 7 = 6 + 6 + 6 + 1. Wir fassen drei gleiche Summanden zu 3 · 6 zusammen und vertauschen die Faktoren. So entsteht 1 + 6 · 3. Plus und Mal erlauben dieses Umordnen jeweils unter sich."},
+    solution:"6 + 6 + (6 + 1) = (6 + 6 + 6) + 1. Wir dürfen die Klammer in der Summe verschieben. Das ist das Verbindungsgesetz. Aus 3 · 6 + 1 wird dann 1 + 6 · 3. Das Vertauschungsgesetz erlaubt, Summanden oder Faktoren zu tauschen. Bei Minus und Geteilt gilt das im Allgemeinen nicht."},
   {title:"Die Reihe wächst bis zum Teich",tag:"Übertragen",
     question:"In der langen Reihe stehen 30 Beete. Die Zeichnung zeigt nur sechs als Muster. Wie viele Stäbe brauchst du für alle 30? Erkläre in eigenen Worten, warum Bens Zählweise weiter gilt.",
     widget:scene("single","1 + 3 · (5 + 1)","1 + 3 · 5 + 3 · 1","Ein Randstab und sechs Dreiergruppen. Das Verteilungsgesetz erlaubt, die Gruppen in fünf und eine zu zerlegen."),
