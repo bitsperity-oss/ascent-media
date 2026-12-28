@@ -97,7 +97,7 @@ sequence([
     [8,"Hinter dem Faden steckt ein fester Mittelwert. Hinter jedem Bogen stecken neue Messungen. Wir betrachten eine Reihe genauer."]
   ]},
   {paint:measurements,paper:"meadow",lines:[
-    [17,"Wir simulieren einen Temperatursensor. Die Messwerte seien unabhängig und normalverteilt mit demselben Mittelwert μ und bekannter Standardabweichung zwei Grad Celsius."],
+    [17,"Wir simulieren unabhängige normalverteilte Temperaturmessungen mit gleichem Mittelwert μ und bekannter Standardabweichung 2 °C."],
     [26,"Hier stehen die ersten sechzehn Einzelmessungen. Die angezeigten Zahlen sind gerundet. Für die Rechnung verwenden wir die ungerundeten Werte."],
     [34,"Die Summe geteilt durch sechzehn ergibt etwa 12,23 Grad. Wir schreiben dafür x quer. Der Mittelwert einer anderen Reihe kann anders ausfallen."]
   ]},
