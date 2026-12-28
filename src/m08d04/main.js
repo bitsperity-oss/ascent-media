@@ -27,7 +27,7 @@ function copy({ctx,m}){
     ribbon(ctx,380,197,"",{w:566,h:103,...second});
     label(ctx,"x  +  (",224,196,{size:43,color:second.ink});
     label(ctx,")  =  7",550,196,{size:43,color:second.ink});
-    label(ctx,"y",385,196,{size:43,color:first.ink});
+    group(ctx,{opacity:1-m.range(21.3,22.6)},()=>label(ctx,"y",385,196,{size:43,color:first.ink}));
   });
   const t=m.range(18,25);
   borrow(ctx,[443,66],[385,196],"2x + 1",t,item);
