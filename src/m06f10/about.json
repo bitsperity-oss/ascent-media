@@ -1,0 +1,32 @@
+{
+  "name": "m06f10",
+  "title": {
+    "de": "Über Nacht ist es kälter geworden"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Bestimme die nächtliche Temperatur und ihren Abstand zur Null aus der Messung am Morgen."
+  },
+  "description": {
+    "de": "Zwei Wetterprotokolle mit gegenläufigen Änderungen ergänzen. Stand, gerichtete Änderung und Betrag auseinanderhalten und den errechneten Anfangswert vorwärts prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

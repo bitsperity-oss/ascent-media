@@ -808,7 +808,8 @@
     "m06f06": "Sinkenden Wasserstand mit der Zeit zurückfahren, Produkte an der Null fortsetzen und für beliebige positive Zahlen mit dem Verteilungsgesetz begründen. Alle 15 Schnitte und acht Ansichten.",
     "m06f07": "Vier Rechenarten mit Brüchen und Dezimalzahlen, Rückmeldungen zur Vorhersage, Probe der Division, keine oder beliebig viele Lösungen bei Teiler null. Fünf Fehlversuche und Korrekturen pro Tour.",
     "m06f08": "Vorzeichen, Basis und Potenz getrennt betrachten. Null, ungerade und gerade positive Hochzahlen. Am Telefon ein eigener Beweis mit Kriterien, am Rechner Kartenfolge mit verirrter Aussage und Korrektur.",
-    "m06f09": "Maschinengleichung in beiden Leserichtungen mit rationalen Koeffizienten prüfen. Vertauschen der Rückwegtafeln per Tastatur und Touch, Probe mit zwei Kandidaten und passende Maschine für den vermeintlichen Fehler. Zwei Modultests und acht Ansichten."
+    "m06f09": "Maschinengleichung in beiden Leserichtungen mit rationalen Koeffizienten prüfen. Vertauschen der Rückwegtafeln per Tastatur und Touch, Probe mit zwei Kandidaten und passende Maschine für den vermeintlichen Fehler. Zwei Modultests und acht Ansichten.",
+    "m06f10": "Anfang, Änderung und Betrag getrennt prüfen. Zum Rückweg gehört die Probe vorwärts. In der zweiten Nacht wechselt die Richtung und der Anfang ist negativ. Acht Ansichten mit eigener zweiter Probe."
   },
   "resume": null
 }
