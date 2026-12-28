@@ -10,12 +10,15 @@ import { load } from "../../vision/mathematik/plan.mjs";
 import { paper } from "./paper.js";
 import { localSheets,materials } from "./heft/serve.js";
 import { yearInfo } from "./years.js";
+import { prepareTrials } from "./lernprobe/walks.js";
 import { prepare as prepareProbes } from "./primer/index.js";
 
 const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
 const root=fileURLToPath(new URL("../../works/",import.meta.url));
 const staticFiles=new Map([
   ["/",["text/html","./player.html"]],
+  ["/walk-route.js",["text/javascript","./lernprobe/route.js"]],
+  ["/walk.css",["text/css","./lernprobe/walk.css"]],
   ["/work-code.js",["text/javascript","./work-code.js"]],
   ["/player.js",["text/javascript","./player.js"]],
   ["/heft.css",["text/css","./heft/book.css"]],
@@ -35,7 +38,7 @@ const staticFiles=new Map([
 
 // The overview is optional. Only build fixed entry points on first
 // use. No source path, arbitrary import or user search term comes from a URL.
-const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer.js"]]);
+const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer.js"],["/walk.js","./lernprobe/show.js"]]);
 async function compile(entry){
   const source=fileURLToPath(new URL(entry,import.meta.url));
   const result=await build({entryPoints:[source],bundle:true,format:"esm",target:"es2022",
@@ -89,6 +92,7 @@ export async function player({preview=[],port=0}={}) {
   const sheet=localSheets(plan);
   for(const t of topics)if(t.paper)materials(t.id,t.paper.tasks);
   prepareProbes(topics,plan);
+  prepareTrials(topics,plan);
   const recent=new Map(),bundles=new Map();
   let descriptions;
   function open(id) {

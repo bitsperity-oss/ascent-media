@@ -1,6 +1,7 @@
 import { decodeParcel,openWork } from "./window.js";
 import { approach } from "./approach.js";
 import { workCode,workId } from "./work-code.js";
+import { home as walkHome,localRoute } from "./walk-route.js";
 
 const get=id=>document.getElementById(id);
 const topics=await fetch("/catalogue").then(response=>response.json());
@@ -181,6 +182,11 @@ function shelf(topic,returning=false) {
   all.className="annual";
   const links=label("nav","");
   links.append(play);
+  if(topic.trial){
+    const tryNow=button("Lernprobe mit Alltagsdingen",()=>route(walkHome(topic.id)));
+    tryNow.className="try-link";
+    links.append(tryNow);
+  }
   if(topic.prepare){
     const n=topic.prepare.length;
     const warm=button("Vorwissen prüfen · "+n+(n===1?" Frage":" Fragen"),()=>route("vorwissen/"+topic.id));
@@ -238,6 +244,16 @@ async function render() {
   }
   leaveGuide();
   if(hash==="suche")return overview(null,ticket);
+  const walk=localRoute(hash,topics);
+  if(walk&&!walk.work){
+    const {showWalk}=await import("./walk.js");
+    if(ticket!==sequence)return;
+    page("primer");
+    get("browse").href="#"+walk.topic.id;
+    get("valley").href="#tal/"+walk.topic.grade;
+    primer=showWalk(get("guide"),walk,listening);
+    return;
+  }
   const gate=approach(hash,topics);
   const kit=gate?await import("./primer.js"):null;
   if(gate){
@@ -256,14 +272,15 @@ async function render() {
   const closing=hash.startsWith("beweis/")&&topics.find(t=>t.id===yearEnd&&t.year?.end);
   if(closing&&!closing.year.end.paths.includes(detour))return shelf(closing,true);
   const direct=workId(hash);
-  const id=gate?gate.work:closing?detour:annual||found?hash.slice(5):direct??hash;
+  const id=walk?walk.work:gate?gate.work:closing?detour:annual||found?hash.slice(5):direct??hash;
   const topic=topics.find(t=>t.works.some(w=>w.id===id));
   if(!topic) return shelf(topics.find(t=>t.id===id)??topics[0]);
   const list=annual?topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works)
-    :closing||found||gate||direct?topic.works.filter(w=>w.id===id):topic.works;
+    :closing||found||gate||walk||direct?topic.works.filter(w=>w.id===id):topic.works;
   const pos=list.findIndex(w=>w.id===id), work=list[pos], next=list[pos+1];
-  const exit=()=>route(gate?gate.home:found?"suche":closing?"beweis/"+closing.id:topic.id);
+  const exit=()=>route(walk?walk.now:gate?gate.home:found?"suche":closing?"beweis/"+closing.id:topic.id);
   function advance(){
+    if(walk)return route(walk.next);
     if(next)return route((annual?"jahr/":"")+next.id);
     if(annual&&topic.year?.end&&list.length===topic.year.count)return route("beweis/"+topic.id);
     exit();
@@ -272,10 +289,10 @@ async function render() {
   get("show").hidden=false;
   get("bar").hidden=single;
   get("current").textContent=topic.id+" · "+work.title+" · "+(pos+1)+"/"+list.length;
-  get("leave").textContent=gate?"← Zur Frage":found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
+  get("leave").textContent=walk?"← Lernprobe":gate?"← Zur Frage":found?"← Suche":closing?"← Jahresbeweis":"← Übersicht";
   get("leave").onclick=exit;
   get("skip").onclick=gate?()=>route(gate.topic.id):found?()=>route(topic.id):advance;
-  get("skip").textContent=gate||found?"Zum Thema →":next?"Weiter →":"Ende";
+  get("skip").textContent=walk?"Zur nächsten Frage →":gate||found?"Zum Thema →":next?"Weiter →":"Ende";
   const response=await fetch("/play/"+id);
   if(!response.ok) throw new Error("Werk nicht verfügbar");
   const parcel=decodeParcel(new Uint8Array(await response.arrayBuffer()));
