@@ -1,0 +1,32 @@
+{
+  "name": "m06a07",
+  "title": {
+    "de": "Ein Zahlendreher im Lagerbuch"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 4.5,
+  "summary": {
+    "de": "Was lässt sich im Kopf prüfen und wann lohnt das schriftliche Rechnen?"
+  },
+  "description": {
+    "de": "Im Lagerbuch wurden zwei Ziffern vertauscht. Ein Vorrat wird zusammengelegt, einer verkleinert, das Beet nachgezählt und eine Lieferung aufgeteilt. Die letzte Frage trennt die Null im Ergebnis vom Teilen durch null."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
