@@ -84,6 +84,27 @@ export const walks={
     last:"Ein Gast meint, es bleibe mehr Saft, wenn du den Rest als 7/8 Becher anschreibst. Wie könntest du mit nur einem Strich auf dem Messbecher zeigen, was wirklich übrig ist?",
     explain:"Setze den Strich bei 350 ml. Bis zu 400 ml fehlt ein Kästchen, dann wäre der Becher voll. Zum ganzen Liter fehlen dreizehn. Der Strich für den Rest bleibt an derselben Stelle.",
     next:"Wie lange brauchst du vom Beginn bis zum Ende eines Weges, wenn du nur die Zeit bis zu einem Zwischenziel kennst?"
+  },
+  "6E":{
+    name:"Unter der Lupe",field:"estimate",
+    kit:"Ein gewöhnliches Lineal mit Millimeterstrichen, ein Blatt und ein spitzer Stift.",
+    steps:[
+      {id:"m06e01",name:"Zwischen zwei Strichen",
+        task:"Ein einzelner Millimeter ist auf deinem Lineal schon ziemlich klein. Zeichne einen Zentimeter zehnmal so groß auf Papier. Markiere jeden Millimeter der Vorlage.",
+        cue:"Zeig, wie viel Platz jetzt zwischen zwei Strichen ist. Könntest du noch feiner unterteilen?",
+        check:"Aus dem einen Zentimeter wird eine 10 cm lange Zeichnung. Jeder Millimeter der Vorlage hat auf dem Papier 1 cm Platz. Du kannst ihn jetzt noch einmal in zehn gleiche Schritte teilen."},
+      {id:"m06e02",name:"Eine Null zieht um",
+        task:"Auf drei Kärtchen steht 0,4 cm, 0,40 cm und 0,04 cm. Setze für jedes Kärtchen einen Punkt auf deiner vergrößerten Skala.",
+        cue:"Für wie viele verschiedene Orte hast du tatsächlich Platz gebraucht?",
+        check:"0,4 cm und 0,40 cm landen auf dem Papier beide 4 cm vom Start entfernt. 0,04 cm findest du schon nach 4 mm. Die Stelle der Vier entscheidet über die Länge."},
+      {id:"m06e09",name:"Passt das Brett?",
+        task:"Für ein Regal brauchst du mindestens 2 m Holz. Das Schild am Brett zeigt 2 m. Darunter steht ganz klein „auf ganze Meter gerundet“. Bei gleichem Abstand wird aufgerundet.",
+        cue:"Würdest du das Brett ohne Nachmessen mitnehmen? Finde eine Länge, die dich zweifeln lässt.",
+        check:"Für ein Brett von 1,70 m würde auf dem Schild ebenfalls 2 m stehen. Dir würden trotzdem 30 cm fehlen. Das Schild allein reicht für diese Entscheidung nicht."}
+    ],
+    last:"Zwei Bretter tragen beide das Schild „2 m“. Kann eines davon fast einen Meter länger sein als das andere? Gib zwei mögliche Längen an.",
+    explain:"1,50 m und 2,49 m ergeben beide die Anzeige 2 m. Sie sind 99 cm auseinander. Bei 2,50 m würde die Anzeige schon auf 3 m springen.",
+    next:"Ein Wegweiser verspricht noch 0,8 km. An welcher Stelle würde sich die letzte Ziffer ändern?"
   }
 };
 export function prepareTrials(topics,plan){
