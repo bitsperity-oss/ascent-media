@@ -1,0 +1,32 @@
+{
+  "name": "m06j04",
+  "title": {
+    "de": "Was nach hinten läuft"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.1,
+  "summary": {
+    "de": "Zeichne eine Kiste vom vorderen Rechteck bis zur letzten verdeckten Kante und hole dir die wirkliche Tiefe aus dem Grundriss zurück."
+  },
+  "description": {
+    "de": "Ein Schrägbild mit Tiefenkanten unter 45 Grad und halber Länge entwickeln. Verdeckte Kanten gestrichelt ergänzen, Parallelität prüfen und die zeichnerische Verkürzung mit einem maßstäblichen Grundriss vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
