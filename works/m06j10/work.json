@@ -1,0 +1,33 @@
+{
+  "name": "m06j10",
+  "title": {
+    "de": "Doppelt so lang, achtmal so viel"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.45,
+  "summary": {
+    "de": "Verdopple zuerst alle Kanten, dann nur die Höhe. Begründe, wann du die doppelte, vierfache oder achtfache Menge brauchst."
+  },
+  "description": {
+    "de": "Den Umfang der Grundfläche, ihren Flächeninhalt, die gesamte Oberfläche und das Volumen eines Quaders unterscheiden. Die Faktoren mit acht Teilkörpern erklären. Den Sonderfall einer einzelnen verdoppelten Länge separat begründen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
