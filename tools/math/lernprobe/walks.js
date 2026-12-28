@@ -105,6 +105,27 @@ export const walks={
     last:"Zwei Bretter tragen beide das Schild „2 m“. Kann eines davon fast einen Meter länger sein als das andere? Gib zwei mögliche Längen an.",
     explain:"1,50 m und 2,49 m ergeben beide die Anzeige 2 m. Sie sind 99 cm auseinander. Bei 2,50 m würde die Anzeige schon auf 3 m springen.",
     next:"Ein Wegweiser verspricht noch 0,8 km. An welcher Stelle würde sich die letzte Ziffer ändern?"
+  },
+  "6F":{
+    name:"Am Bergsee",field:"signed",
+    kit:"Ein Blatt, ein Stift und zwei Papierstreifen. Zeichne auf beiden die Zahlen von −6 bis +6 im Abstand von 1 cm ein. Die Zahlen steigen von unten nach oben.",
+    steps:[
+      {id:"m06f01",name:"Zweimal minus drei",
+        task:"Am Morgen zeigen beide Geräte −3 °C an. Links steht „Luft heute“, rechts „seit gestern“. Eine Freundin meint, das rechte Gerät könne man sich sparen.",
+        cue:"Zeichne für jede Anzeige ein Zeichen. Was würdest du mit einem Punkt darstellen, was mit einem Pfeil?",
+        check:"Der Punkt liegt heute bei −3 °C. Der Pfeil zeigt, dass die Temperatur um drei Grad gefallen ist. Wäre sie bei +5 °C gestartet, läge der Punkt jetzt bei +2 °C. Der Pfeil wäre derselbe."},
+      {id:"m06f04",name:"Der fehlende Eintrag",
+        task:"Heute sind es −3 °C. Die Temperatur ist seit gestern um vier Grad gefallen. Lege eine Fingerspitze auf den heutigen Stand. Gesucht ist der Stand von gestern.",
+        cue:"In welche Richtung musst du gehen, um den früheren Stand zu finden? Prüfe deinen Vorschlag vorwärts.",
+        check:"Vom heutigen Stand vier Schritte hinauf führen zu +1 °C. Zur Probe gehst du von dort vier Schritte hinunter. Du kommst wieder bei −3 °C an."},
+      {id:"m06f11",name:"Das Wasser steht still",
+        task:"Zeichne eine waagerechte Wasserlinie. Lege den ersten Streifen so hin, dass die Linie −2 trifft, den zweiten so, dass sie +2 trifft.",
+        cue:"Schiebe nur den rechten Streifen um zwei Zentimeter nach oben. Sagt die neue Zahl, dass das Wasser gefallen ist?",
+        check:"Die Wasserlinie hat sich nicht bewegt. Rechts ist jetzt die Null an der Linie. Durch das Verschieben der Messlatte liest du zwei Zentimeter weniger ab, obwohl gleich viel Wasser im See ist."}
+    ],
+    last:"Lege die Streifen noch einmal auf −2 und +2. Lass sie jetzt liegen. Bei Hochwasser schreibst du links +1 auf. Was steht rechts, und worin stimmen beide Messungen überein?",
+    explain:"Links steigt der Wert um drei Zentimeter. Rechts geht es von +2 auf +5, ebenfalls drei Zentimeter nach oben. Beim Vergleich zweier Zeitpunkte fällt der feste Unterschied der Nullmarken weg.",
+    next:"Bei der nächsten Fahrt hält der Aufzug auf mehreren Etagen. Welcher Pfeil zeigt, wo du am Ende gelandet bist?"
   }
 };
 export function prepareTrials(topics,plan){
