@@ -1,0 +1,32 @@
+{
+  "name": "m06f03",
+  "title": {
+    "de": "Zwei Orte, derselbe Abstand"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.6666666666666665,
+  "summary": {
+    "de": "Spiegle Punkte an der Null, markiere einen Betrag und ordne negative Brüche nach Lage und Entfernung."
+  },
+  "description": {
+    "de": "Auf einer verschiebbaren Skala zählt jedes kleine Stück ein Viertel. Nach der Prüfung zeigen zwei Strecken den Abstand zur Null. Zum Schluss vergleichst du zwei eng benachbarte negative Zahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
