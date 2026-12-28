@@ -1,0 +1,33 @@
+{
+  "name": "m06i07",
+  "title": {
+    "de": "Ein Rad rollt genau einmal"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area",
+    "Circumference"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.066666666666667,
+  "summary": {
+    "de": "Rolle eine Runde mit einem Holzrad und entdecke, weshalb der Durchmesser etwas mehr als dreimal in den Umfang passt."
+  },
+  "description": {
+    "de": "Ein markierter Rand wird ohne Rutschen abgerollt. Durchmesser auf die Spur übertragen und an drei Deckeln auf Millimeter gerundete Modellmessungen vergleichen. Die Kreiszahl π als exaktes Verhältnis vom Näherungswert trennen und über den Radius zurück zum Umfang gelangen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
