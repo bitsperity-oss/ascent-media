@@ -1,0 +1,32 @@
+{
+  "name": "m06f07",
+  "title": {
+    "de": "Das Vorzeichen vor dem Rechnen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.8333333333333335,
+  "summary": {
+    "de": "Erst das Vorzeichen, dann die Zahl. Rechne mit Brüchen und Dezimalzahlen auf beiden Seiten der Null."
+  },
+  "description": {
+    "de": "Rationale Zahlen addieren, subtrahieren, multiplizieren und dividieren. Bei einer Summe die Beträge vergleichen, eine Division rückwärts prüfen und drei verschiedene Nullfälle auseinanderhalten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
