@@ -1,0 +1,32 @@
+{
+  "name": "m06a10",
+  "title": {
+    "de": "Die Lücke zwischen zwei Quadraten"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Vom wachsenden Mosaik zu den Quadratzahlen von 1 bis 20."
+  },
+  "description": {
+    "de": "Wenn ein Quadrat um eine Reihe und eine Spalte wächst, zählt die gemeinsame Ecke nur einmal. Nutze den Rand, um Lücken in der Quadrattafel zu schließen. Am Ende entscheidest du, ob 350 Plättchen ohne Rest ein Quadrat ergeben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
