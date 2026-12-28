@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { load } from "../../../vision/mathematik/plan.mjs";
 import { paper } from "../../../tools/math/paper.js";
 import { briefCheck } from "../tasks/brief-check.js";
+import { checkAnswer } from "../tasks/answer.js";
+import { trialIds } from "../../../tools/math/lernprobe/source.js";
 import { walks,prepareTrials } from "../../../tools/math/lernprobe/walks.js";
 import { localRoute,home,station,launch } from "../../../tools/math/lernprobe/route.js";
 import { scenes,later,challenge } from "../../../tools/math/lernprobe/catalogue.js";
@@ -13,6 +15,10 @@ const topics=six.topics.map(t=>({...t,paper:paper(plan,t)}));
 prepareTrials(topics,plan);
 
 test("Short visits link only to their own works in the order of the year",()=>{
+  assert.deepEqual(Object.keys(walks),topics.map(t=>t.id));
+  assert.deepEqual(trialIds(["6"]),topics.map(t=>"probe-"+t.id));
+  assert.deepEqual(trialIds(["6B","6B","6D"]),["probe-6B","probe-6D"]);
+  assert.throws(()=>trialIds(["7F"]),/Keine Lernprobe/);
   assert.deepEqual(Object.keys(walks),Object.keys(scenes));
   assert.deepEqual(Object.keys(walks),Object.keys(later));
   for(const [id,walk] of Object.entries(walks)){
@@ -53,6 +59,15 @@ test("The later precision question uses the printed task, conceals the solution 
     const state=briefCheck(spec.fields);
     const clip=primerClip(spec.picture);
     assert.ok(clip.duration>0,t.id);
+    for(const reduced of [false,true]){
+      const withheld=clip.frame({assisted:true,done:false},clip.duration,reduced);
+      assert.equal(withheld.t,0);
+      assert.equal(withheld.model.show,false);
+      assert.equal(withheld.alt,spec.picture.alt);
+      const visible=clip.frame({done:true},clip.duration,reduced);
+      assert.equal(visible.alt,spec.picture.explain);
+      assert.equal(visible.model.show,true);
+    }
     assert.equal(state.shown,false);
     assert.equal(state.compare(),false);
     assert.equal(state.check().accepted,false);
@@ -67,6 +82,30 @@ test("The later precision question uses the printed task, conceals the solution 
       assert.equal(state.status(),"practice");
       state.edit(f.id,f.options?f.answer:String(f.answer));
       assert.equal(state.check().accepted,true,t.id);
+      assert.equal(state.status(),"assisted");
     }
   }
+});
+
+test("Later cards distinguish a mistaken comparison from a notation issue",()=>{
+  function expect(id,key,values,state="ok"){
+    const input=later[id]().fields.find(f=>f.id===key);
+    for(const v of values)assert.equal(checkAnswer(input,v).state,state,id+" "+v);
+  }
+  expect("6C","place",["11/24","22/48","5/6 − 3/8"]);
+  expect("6C","place",["0,46","1/2","2/24"],"retry");
+  expect("6D","time",["16/18","(2/3) : (3/4)"]);
+  expect("6D","time",["0,89","1/2"],"retry");
+  expect("6E","length",[["750"]]);
+  expect("6E","length",[["749"],["850"],["750","850"]],"retry");
+  expect("6F","distance",["−2","10"],"retry");
+  expect("6G","minutes",["25","90"],"retry");
+  expect("6H","image",["(3 | 2)","3;2","6/2 | 2,0"]);
+  expect("6H","image",["−3 | −2","3 | −2"],"retry");
+  expect("6H","image",["3","3,2"],"syntax");
+  expect("6J","after",["96","24","64"],"retry");
+  expect("6K","first",["9","10"],"retry");
+  expect("6L","share",["1/4","0,25","25%","25 %","1,5 : 6"]);
+  expect("6L","share",["25","0,25%","1/3","1,5 / 4,5"],"retry");
+  expect("6L","share",["%","25%%"],"syntax");
 });

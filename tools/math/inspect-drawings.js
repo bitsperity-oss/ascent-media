@@ -91,7 +91,8 @@ export async function inspectDrawings(browser,ids,settings){
   page.on("pageerror",err=>errors.push(err.message));
   try{
     const handles=await install(page,settings);
-    const content=settings.primer?await (await import("./primer/source.js")).primerSource():await exerciseSource(ids,{drawings:true});
+    const content=settings.trial?await (await import("./lernprobe/source.js")).trialSource():
+      settings.primer?await (await import("./primer/source.js")).primerSource():await exerciseSource(ids,{drawings:true});
     await page.addScriptTag({content});
     const rows=[];
     for(const id of ids){
@@ -118,17 +119,19 @@ async function options(){
   const {values,positionals}=parseArgs({allowPositionals:true,options:{
     width:{type:"string",default:"356"},ratio:{type:"string",default:"2"},
     frames:{type:"string",default:"8"},at:{type:"string"},step:{type:"string"},
-    draft:{type:"boolean"},primer:{type:"boolean"},png:{type:"boolean"},calm:{type:"boolean"},layers:{type:"boolean"},help:{type:"boolean",short:"h"}
+    draft:{type:"boolean"},trial:{type:"boolean"},primer:{type:"boolean"},png:{type:"boolean"},calm:{type:"boolean"},layers:{type:"boolean"},help:{type:"boolean",short:"h"}
   }});
   if(values.help||!positionals.length){
     console.log("npm run math:drawings -- [--layers] [--frames 8] [--width 356] [--calm] 7F 8 m13k06");
     console.log("npm run math:drawings -- --draft --step 1 --at 0.3,1.6 --png m07k05");
     console.log("npm run math:drawings -- --primer --layers 7F/7C");
+    console.log("npm run math:drawings -- --trial --layers 6");
     process.exit();
   }
-  const {png,calm,layers,primer}=values;
-  if(primer&&values.draft)throw Error("--draft ist nur für Aufgaben verfügbar");
-  const ids=primer?(await import("./primer/source.js")).drawingIds(positionals):exercises(positionals,{draft:values.draft});
+  const {png,calm,layers,primer,trial}=values;
+  if([primer,trial,values.draft].filter(Boolean).length>1)throw Error("Nur eine Quelle aus --draft, --primer oder --trial wählen");
+  const ids=trial?(await import("./lernprobe/source.js")).trialIds(positionals):
+    primer?(await import("./primer/source.js")).drawingIds(positionals):exercises(positionals,{draft:values.draft});
   const width=+values.width,ratio=+values.ratio,frames=+values.frames,step=values.step===undefined?0:+values.step;
   const at=values.at===undefined?[]:values.at.split(",").map(v=>v.trim()?Number(v):NaN);
   if(!(width>=100&&width<=1500&&ratio>0&&ratio<=2.5))throw Error("Bildbreite und Pixeldichte prüfen");
@@ -136,7 +139,7 @@ async function options(){
     throw Error("Anzahl der Zeitabschnitte oder einzelne Sekunden prüfen");
   if(!Number.isSafeInteger(step)||step<0||values.step!==undefined&&!step)throw Error("Schritte zählen ab eins");
   if(png&&ids.length!==1)throw Error("Für den Bildexport eine einzelne Werk-ID wählen");
-  return {ids,settings:{width,ratio,frames,at,step,png,calm,layers,primer}};
+  return {ids,settings:{width,ratio,frames,at,step,png,calm,layers,primer,trial}};
 }
 
 async function main(){
