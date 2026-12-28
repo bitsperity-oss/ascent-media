@@ -1,13 +1,13 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { orderedBars } from "../../shared/math/view/ranks.js";
 import { group,line,label,brace } from "../../shared/math/view/draw.js";
-import { track } from "../../shared/math/core/motion.js";
+import { track,linear } from "../../shared/math/core/motion.js";
 import { decimal } from "../../shared/math/view/plot.js";
 
 const values=[4,1,6,2,2];
 const text=(ctx,p,t,x=380,y=376)=>label(ctx,t,x,y,{size:29,color:p.ink,max:665,face:"Fraunces"});
 function sort({ctx,p,m}){
-  const q=m.range(7,14);
+  const q=m.range(7,14,linear);
   const a=m.range(16,21);
   const stats=orderedBars(ctx,p,values,{max:7,step:1,sort:q,highlight:a});
   if(q!==1)text(ctx,p,"Fünf Tage");
