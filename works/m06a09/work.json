@@ -1,0 +1,32 @@
+{
+  "name": "m06a09",
+  "title": {
+    "de": "Was bedeutet die kleine Zwei?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.05,
+  "summary": {
+    "de": "Zweimal die Drei. Sind es sechs Steine oder neun?"
+  },
+  "description": {
+    "de": "Eine Reihe wird zum Quadrat und das Quadrat zum Würfel. Aus der Draufsicht öffnet sich die dritte Richtung. Die hochgestellte Zahl verrät, wie viele gleiche Faktoren in der Rechnung stehen. Am Ende kehren die Zehnerbündel zurück."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
