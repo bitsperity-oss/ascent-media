@@ -6,12 +6,15 @@ import { glass } from "../../shared/math/view/vessel.js";
 import { landscape } from "../../shared/math/material/valley.js";
 import { drop,rings } from "../../shared/math/material/ripple.js";
 import { mix } from "../../shared/math/core/numbers.js";
+import { stills } from "../../shared/math/core/stills.js";
 
 const far=landscape(),inside=landscape();
-function morning({ctx,p,m}){
+const pond=stills(0,7,8.75,11.8);
+function morning({ctx,p,m:clock}){
+  const m=pond(clock);
   far(ctx,760,400,"dawn");
   const t=m.range(0,7);
-  const x=356+(m.reduced?0:4*Math.sin(m.t*1.3));
+  const x=356+4*Math.sin(m.t*1.3);
   const fall=m.range(7,8,u=>u*u);
   const y=95+34*t+158*fall;
   box(ctx,0,323,760,77,"#163933");
@@ -32,7 +35,7 @@ function morning({ctx,p,m}){
   ctx.restore();
   ellipse(ctx,380,284,316,68);ctx.strokeStyle="#ffe7bc";ctx.lineWidth=7;ctx.stroke();
   if(fall<1)drop(ctx,x,y,46-21*fall,{sky:inside,stretch:1+.45*fall});
-  group(ctx,{opacity:m.range(12,15)},()=>{
+  group(ctx,{opacity:clock.range(12,15)},()=>{
     box(ctx,0,0,760,400,p.paper);
     glass(ctx,{model:vessel("cylinder",127,98),x:204,y:319,height:98,volume:water});
   });
