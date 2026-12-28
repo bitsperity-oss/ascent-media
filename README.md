@@ -21,6 +21,11 @@ Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft. Die Jahreskarte unter
 `#tal/7` führt vom Gewächshaus ins ganze Tal. Unter `#suche` lassen sich alle
 Werke nach Jahr, Lernziel, Format, Fachgebiet und MSC-Code finden.
 `npm run math:studio` erzeugt die [Animationsgalerie, Kieselbank und Bausteinsuche](shared/math/README.md).
+Mit Playwright und Chromium prüft `npm run math:answers -- 7F` die Eingaben
+des Piloten. Ohne Themenkürzel läuft die [Prüfung](tools/math/check-answers.js)
+über alle Aufgabenwerke. `--extended` ergänzt Grenzfälle und unvollständige Antworten.
+Offene Begründungen brauchen ein Vergleichsraster. Richtige Konstruktionen und
+voneinander abhängige Felder werden zusätzlich im Durchlauf des jeweiligen Werks geprüft.
 
 Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
 Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year map or `#suche` to search by subject.
