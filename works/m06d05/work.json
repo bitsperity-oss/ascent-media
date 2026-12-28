@@ -1,0 +1,32 @@
+{
+  "name": "m06d05",
+  "title": {
+    "de": "Wie viele Becher passen hinein?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.2,
+  "summary": {
+    "de": "Für wie viele volle Becher reicht der Apfelsaft? Unterscheide den Rest in Litern von seinem Anteil an einem Becher."
+  },
+  "description": {
+    "de": "Aus Vierteln und Fünfteln werden gleich große Zwanzigstelschichten. Sie wandern einzeln in zwei Becher. Oben bleibt ein heller Streifen frei. An ihm lässt sich die fehlende Saftmenge auf zwei Arten ablesen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
