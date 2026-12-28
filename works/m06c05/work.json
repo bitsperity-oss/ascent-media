@@ -1,0 +1,32 @@
+{
+  "name": "m06c05",
+  "title": {
+    "de": "Zwei Fünftel oder fast ein Ganzes?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.4166666666666665,
+  "summary": {
+    "de": "Kann nach dem Eingießen weniger im Messbecher sein als vorher? Prüfe eine verführerische Rechenregel zuerst ohne Rechnung."
+  },
+  "description": {
+    "de": "Zwei gleich große Literbecher zeigen die Ausgangsmengen. Widerlege die falsche Summe mit einem Überschlag, entwickle eine passende Skala und prüfe den Fehler an einer zweiten Menge."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
