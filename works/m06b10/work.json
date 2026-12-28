@@ -1,0 +1,32 @@
+{
+  "name": "m06b10",
+  "title": {
+    "de": "Wessen Beet ist größer?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Im kleineren Beet blühen zwei Drittel, im größeren drei Fünftel. Entwirf zwei Gärten, in denen jeweils eine andere Blütenfläche größer ist."
+  },
+  "description": {
+    "de": "Wähle die Größen zweier Beete und rechne die bepflanzten Quadratmeter aus. Finde zwei Gegenbeispiele und einen Gleichstand. Die Eingaben werden an deinem eigenen Garten geprüft. Zum Abschluss schreibst du der Gärtnerei eine kurze Erklärung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
