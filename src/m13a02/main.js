@@ -106,13 +106,13 @@ sequence([
     [0,"Zwei Lichter markieren die Höhe neun. Die Höhenlinie überquert die Schlucht waagerecht. Links liegt die Stelle −1, rechts die Stelle 5."],
     [8,"Die Lichter sinken auf Höhe vier. Jetzt stehen sie bei null und vier. Ihr Abstand zur Mitte ist jeweils zwei.","y = (x − 2)²"],
     [16,"Am Talboden werden zwei Treffer zu einem. Eine negative Höhe kommt in diesem Modell gar nicht vor."],
-    [23,"Zu jeder positiven Höhe gehören wieder zwei mögliche Orte. Unsere Frage lautet jetzt, wie man aus der Höhe einen Ort zurückgewinnt."],
+    [23,"Zu jeder positiven Höhe passen wieder zwei Orte. Wie gewinnt man aus der Höhe einen Ort zurück?"],
     [30,"Wir behalten den Stein bei x = 2 und den rechten Hang. Links ist der Weg gesperrt. Eine Waagerechte trifft den erlaubten Hang nur noch einmal."],
     [40,"Einen einzelnen Treffer sehen wir im Bild. Wie beweisen wir das für alle Höhen, auch jenseits des Bildrands?"]
   ]},
   {paint:grow,paper:"linen",lines:[
     [50,"Wir wählen zwei beliebige erlaubte Orte. Der erste heißt a. Der zweite, b, liegt weiter rechts."],
-    [57,"Wie groß ist die Höhendifferenz? Setze die beiden Stellen in die Funktionsgleichung ein und ziehe die erste Höhe von der zweiten ab."],
+    [57,"Wie groß ist die Höhendifferenz? Setze beide Stellen ein und ziehe die Höhe bei a von der Höhe bei b ab."],
     [64,"Eine Differenz von Quadraten ist ein Produkt. Der erste Faktor misst den Abstand, beim zweiten addieren wir die verschobenen Stellen."],
     [72,"b ist größer als a. Außerdem ist b größer als zwei und a mindestens zwei. Also ist selbst am Rand b plus a größer als vier."],
     [81,"Beide Faktoren sind positiv. Weiter rechts heißt also immer höher. Strenge Monotonie schließt jeden doppelten Treffer aus."]
@@ -125,7 +125,7 @@ sequence([
     [121,"Einsetzen bestätigt die gewählte Höhe. Damit hat jede nichtnegative Höhe genau ein Urbild. Diese Zuordnung heißt bijektiv."]
   ]},
   {paint:fold,paper:"tide",lines:[
-    [130,"Im Talbild war die Höhe gestaucht. Für eine Spiegelung brauchen wir jetzt gleich lange Einheiten. Die gestrichelte Diagonale hat die Gleichung y = x."],
+    [130,"Im Tal war die Höhe gestaucht. Zum Spiegeln sind beide Achsen nun gleich skaliert. Gestrichelt ist y = x."],
     [137,"Wir klappen die Kurve um diese Diagonale. Der Treffpunkt und seine waagerechte Testlinie bewegen sich mit."],
     [146,"Aus (5 | 9) wird (9 | 5). Jede alte Höhe ist jetzt eine Eingabe. Die gedrehte Testlinie steht senkrecht und trifft die neue Kurve genau einmal."],
     [155,"Aus dem Talboden (2 | 0) wird (0 | 2). Der Rückweg beginnt bei der Eingabe null. Sein kleinster Ausgabewert ist zwei."],
