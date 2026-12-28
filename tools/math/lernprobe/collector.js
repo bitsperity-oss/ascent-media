@@ -49,6 +49,7 @@ export function missingRain(){
           return "Teile das fehlende Wasser durch die Menge, die du ursprünglich erwartet hast.";
         }})
     ],
+    sample:"Vielleicht spritzt Wasser über den Rand. Fülle das Gefäß vorsichtig bis zur selben Höhe, trockne es außen ab und stelle es abgedeckt auf trockenes Papier. Nasse Stellen sprechen für ein Leck. Bleibt es trocken, lass noch einmal Wasser von oben hineinregnen. Fange die Spritzer ringsum auf und miss, ob sie den Verlust erklären.",
     transfer:"Ein Kind vermutet ein Loch im Behälter. Nenne eine andere mögliche Erklärung und überlege, wie du die beiden Vermutungen prüfen würdest.",
     picture:unfold({paper:"tide",body:400,develop:4.7,rest:2.4,
       alt:"Das gesammelte Wasser wurde in ein Messgefäß umgefüllt. Darin stehen 4,5 Liter.",

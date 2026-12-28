@@ -48,6 +48,7 @@ export function faucets(){
         speed:"Die Wassermenge aus allen Hähnen pro Minute.",all:"Die Wassermenge bis zur Füllmarke.",each:"Die gesamte Wassermenge, die jeder einzelne Hahn bis zum Schluss liefert."
       },"all",{wrong:"In beiden Fällen fängst du mit einem leeren Becken an und hörst an derselben Marke auf."})
     ],
+    sample:"Mit zehn Hähnen füllt sich die erste Hälfte in 4,5 Minuten. Danach fließt pro Minute nur halb so viel Wasser. Für die gleich große zweite Hälfte brauchst du doppelt so lange, also neun Minuten. Insgesamt sind es 13 Minuten und 30 Sekunden.",
     transfer:"Ab der Hälfte der Füllung fallen fünf der zehn Hähne aus. Wie lange brauchst du jetzt insgesamt?",
     picture:unfold({paper:"tide",body:396,develop:4.2,rest:2.4,
       alt:"Jede der sechs Reihen gehört zu einem Hahn. Ein Tropfen steht für die Wassermenge, die ein Hahn in einer Minute liefert.",

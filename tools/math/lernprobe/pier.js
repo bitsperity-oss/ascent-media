@@ -64,7 +64,8 @@ export function snail(){
       choice("half","Vergleich mit einem halben Meter",{less:"Kürzer",equal:"Genau gleich lang",more:"Länger"},"less",
         {wrong:"Schreibe auch den halben Meter mit demselben Nenner wie deinen Abstand."})
     ],
-    transfer:"Zeige den Augenblick, in dem der Kopf der Schnecke die Mitte passiert. Wie viel Weg bleibt ihr dann beim Zurückrutschen noch?",
+    transfer:"Die Schnecke rutscht noch einmal 3/8 m zurück. Von welcher Stelle aus müsste sie diesmal losrutschen, um genau in der Mitte der Meterleiste zu landen?",
+    sample:"Gehe vom Ziel aus rückwärts durch die Geschichte. Die Mitte liegt bei 4/8 m. Bevor die Schnecke zurückrutscht, muss sie 3/8 m weiter vorn sein, also bei 7/8 m. Zur Probe rechne 7/8 − 3/8 = 4/8.",
     picture:unfold({paper:"tide",body:400,develop:3.8,rest:2.1,
       alt:"Der Punkt am Kopf der Schnecke markiert fünf Sechstel des ganzen Meterbretts.",
       explain:"Die Schnecke gleitet vom zwanzigsten Strich neun kleine Schritte zurück. Der Punkt landet einen Schritt vor der Mitte beim elften von 24.",

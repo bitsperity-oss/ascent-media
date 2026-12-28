@@ -67,6 +67,10 @@ export function responseForm({spec,state,desk,proceed,follow,step=false,report=(
     if(state.shown){
       result.replaceChildren(el("h4",{},states[state.status()]),el("p",{},spec.solution),
         el("h4",{},follow),el("p",{},spec.transfer));
+      if(spec.sample){
+        // A spoken or sketched answer is for comparison, never a scored field.
+        result.append(el("details",{},el("summary",{},"Mit einem Beispiel vergleichen"),el("p",{},spec.sample)));
+      }
     }else result.replaceChildren();
     if(step)proceed.textContent=state.shown?"Nächste Frage →":"Frage überspringen →";
     proceed.classList.toggle("ready",state.shown);

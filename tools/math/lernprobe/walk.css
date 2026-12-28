@@ -23,6 +23,9 @@
 .try summary{padding:10px 0;cursor:pointer;min-height:44px}
 .try details{border-block:1px solid var(--line);margin-block:5px}
 .try details p{padding:0 0 18px;font-size:17px}
+.try .warm-result details{margin:16px 0 0}
+.try .warm-result summary{font-weight:550}
+.try .warm-result details[open] p{padding:6px 0 16px}
 .try-rest{max-width:680px;margin:32px auto;padding:clamp(18px,4vw,38px);border:1px solid var(--line);border-radius:18px;background:var(--milk)}
 .try-rest h3{margin:25px 0 7px}
 .try-rest h2+p{font-size:20px;margin-block:16px 21px}

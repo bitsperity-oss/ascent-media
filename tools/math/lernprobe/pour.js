@@ -41,7 +41,8 @@ export function journey(){
         left:"Die Gesamtzeit mal 1/4 ergibt die gemessene Zeit.",trip:"Die Gesamtzeit mal 3/4 ergibt die gemessene Zeit.",right:"Die gemessene Zeit mal 3/4 ergibt die Gesamtzeit."
       },"trip",{wrong:"Du kennst die Zeit bis zum dritten von vier gleich langen Abschnitten. Wie kommst du vom ganzen Weg zu diesem Stück?"})
     ],
-    transfer:"Angenommen, die letzte Strecke geht steil bergauf und dauert doppelt so lange wie das erste Viertel. Reicht dann noch eine Stunde?",
+    transfer:"Die ersten drei Viertel gehst du wie bisher. Das letzte Viertel geht steil bergauf und dauert doppelt so lange wie das erste Viertel. Reicht dann noch eine Stunde?",
+    sample:"Die ersten drei Viertel dauern zusammen 2/3 Stunde, also 6/9 Stunde. Für das letzte Viertel brauchst du jetzt 2 · 2/9 = 4/9 Stunde. Zusammen sind das 10/9 Stunden. Du überschreitest die Stunde um 1/9 Stunde. Das sind sechs Minuten und 40 Sekunden.",
     picture:unfold({paper:"linen",body:330,develop:4.6,rest:2.5,
       alt:"Vier gleich lange Wegstücke. Eine Uhr misst bis zur dritten Marke zwei Drittel einer Stunde.",
       explain:"Die ersten drei Wegviertel brauchen zusammen sechs Neuntel einer Stunde. Jedes Wegviertel braucht zwei Neuntel. Für den ganzen Weg sind es acht Neuntel.",

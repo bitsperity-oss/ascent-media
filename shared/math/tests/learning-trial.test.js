@@ -73,6 +73,9 @@ test("The later precision question uses the printed task, conceals the solution 
   for(const t of topics.filter(t=>t.trial)){
     const spec=challenge(t),q=t.paper.recall;
     for(const k of ["task","solution","hint"])assert.equal(spec[k],q[k]);
+    assert.ok(spec.transfer.length>60&&spec.sample.length>120,t.id);
+    assert.notEqual(spec.sample,spec.solution);
+    assert.notEqual(spec.sample,spec.transfer);
     const state=briefCheck(spec.fields);
     const clip=primerClip(spec.picture);
     assert.ok(clip.duration>0,t.id);

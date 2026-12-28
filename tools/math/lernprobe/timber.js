@@ -75,6 +75,7 @@ export function takeApart(){
       number("after","Summe der Oberflächen nachher",192,{unit:"cm²",
         wrong:v=>+v===96?"Jetzt kannst du auch an den Schnittflächen streichen. Wie viele davon hat ein kleiner Würfel?":"Berechne die Oberfläche eines kleinen Würfels. Wie viele gleiche Würfel liegen vor dir?"})
     ],
+    sample:"Nimm den Würfel vorne links oben. Vorne, links und oben konnte man seine Flächen schon sehen. Hinten, rechts und unten berührte er andere Würfel. Jede neue Fläche ist 2 cm mal 2 cm groß. Bei acht Würfeln kommen 8 · 3 · 4 cm² = 96 cm² hinzu.",
     transfer:"Denke dir einen der kleinen Würfel herausgegriffen. Zeige an ihm drei Flächen, die vorher außen lagen, und drei, die erst jetzt frei geworden sind.",
     picture:unfold({paper:"linen",body:400,develop:5.7,rest:2.6,
       alt:"Ein Holzwürfel. Vier kleine Kanten von je einem Zentimeter bilden eine große Kante.",

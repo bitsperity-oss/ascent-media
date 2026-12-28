@@ -62,6 +62,7 @@ export function imagePoint(){
       choice("still","Ein beliebiger Punkt auf der y-Achse …",{zero:"… wandert in den Ursprung.",flip:"… wechselt das Vorzeichen seiner Höhe.",stay:"… bleibt an seinem Ort."},"stay",
         {wrong:"Lege den Finger genau auf die Faltkante. Wie weit ist dieser Punkt von der Achse entfernt?"})
     ],
+    sample:"Auch (3|4) ist drei Kästchen von der y-Achse entfernt. Faltest du das Blatt an der Achse, dann treffen sich die Kerben aber nur auf derselben Höhe. Die Verbindung von P zu seinem Spiegelbild muss die y-Achse im rechten Winkel schneiden.",
     transfer:"Reicht derselbe Abstand zur Achse allein, um das Spiegelbild zu treffen? Markiere einen Gegenfall zwei Kästchen höher.",
     picture:unfold({paper:"linen",body:468,develop:4.7,rest:2.4,
       alt:"Die Kerbe des Blattes liegt bei P(−3 | 2). Die Spiegelachse verläuft senkrecht durch den Ursprung.",

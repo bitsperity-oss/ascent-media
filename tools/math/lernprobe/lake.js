@@ -44,6 +44,7 @@ export function lift(){
       number("distance","Abstand zur Startetage",2,{unit:"Etagen",wrong:v=>String(v)==="-2"?"Das Vorzeichen zeigt, wo das Ziel liegt. Ein Abstand gibt nur an, wie viele Etagen du direkt zurücklegen würdest.":"Verbinde Start und Ziel direkt. Wie viele Schritte liegen dazwischen?"}),
       number("path","Gesamte Fahrt",10,{unit:"Etagen",wrong:"Auch die Etagen, an denen du zweimal vorbeikommst, zählen für beide Fahrten."})
     ],
+    sample:"Eine mögliche Fahrt geht fünf Etagen hinauf und sieben hinab. Von −2 kommst du über +3 nach −4. Fünf der sieben Etagen abwärts führen nur zum Start zurück. So bleiben von zwölf gefahrenen Etagen zwei nach unten übrig.",
     transfer:"Erfinde eine andere Fahrt mit demselben Start und Ziel, die insgesamt zwölf Etagen lang ist.",
     picture:unfold({paper:"linen",body:400,develop:5.4,rest:2.2,
       alt:"Ein Aufzug wartet in Etage minus zwei. Dies ist der Start der Fahrt.",

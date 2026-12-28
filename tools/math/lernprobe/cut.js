@@ -46,7 +46,8 @@ export function doubleArea(){
         same:"Er ist immer doppelt so groß wie der des Dreiecks.",count:"Er beträgt 34 cm.",open:"Er lässt sich mit diesen Angaben nicht eindeutig bestimmen."
       },"open",{wrong:"Verschiebe die obere Seite nach rechts. Bleiben die beiden schrägen Seiten gleich lang?"})
     ],
-    transfer:"Zeichne zwei Beispiele mit derselben Grundseite und Höhe. Für welches brauchst du mehr Zaun? Prüfe deinen Vorschlag mit einer Schnur.",
+    transfer:"Zeichne zwei Parallelogramme mit derselben Grundseite und Höhe, die unterschiedlich viel Zaun brauchen. Prüfe deinen Vorschlag mit einer Schnur.",
+    sample:"Zeichne ein Rechteck mit 8,5 cm Grundseite und 4 cm Höhe. Schiebe nur die obere Seite um 3 cm nach rechts. Beide Flächen messen 34 cm². Die schrägen Seiten sind länger als der senkrechte Weg. Miss nach. Die Schnur muss von 25 cm auf 27 cm wachsen.",
     picture:unfold({paper:"linen",body:400,develop:5.7,rest:2.4,
       alt:"Ein Dreieck mit 17 Quadratzentimetern Fläche liegt zwischen zwei parallelen Linien. Ein möglicher Umriss des Parallelogramms ist gestrichelt.",
       explain:"Eine gedrehte Kopie ergänzt die 17 zu 34 Quadratzentimetern. Verschiebt man die obere Seite, bleiben Grundseite und Höhe gleich. Die beiden schrägen Seiten werden länger.",

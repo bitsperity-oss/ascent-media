@@ -48,6 +48,7 @@ export function hike(){
       Object.fromEntries(values.map(v=>[v,v+" m"])),values.filter(v=>band.has(v)).map(String),
       {wrong:chosen=>chosen.includes("749")?"Vergleiche, wie weit es von 749 m bis zu 700 m und bis zu 800 m ist.":
         chosen.includes("850")?"Bei 850 m bist du genau zwischen zwei Anzeigen. In welche Richtung runden wir hier?":"Überprüfe auch den Fall genau in der Mitte."})],
+    sample:"1 249 m sind 1,249 km. Bis 1,2 km sind es 49 m zurück und bis 1,3 km noch 51 m vorwärts. 1 250 m liegen genau in der Mitte. An dieser Grenze runden wir auf 1,3 km auf.",
     transfer:"Finde zwei Strecken, die nur einen Meter auseinanderliegen. Eine wird als 1,2 km angezeigt, die andere als 1,3 km.",
     picture:unfold({paper:"linen",body:400,develop:3.9,rest:2.1,
       alt:"Ein Wegweiser mit der Angabe 0,8 km und eine Messleiste von 700 bis 900 Metern.",

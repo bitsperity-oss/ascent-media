@@ -40,7 +40,8 @@ export function walkAround(){
       choice("loop","Bei der Marke 50 m",{one:"Ich bin noch auf der ersten Runde.",exact:"Hier endet die erste Runde.",two:"Die zweite Runde hat schon begonnen."},"two",
         {wrong:"Wie weit kommst du in sieben Schritten von je einem Siebtel?"})
     ],
-    transfer:"Zeichne den Weg als gerade Strecke. Wie weit liegt die 50-m-Marke hinter dem Ende der ersten Runde?",
+    transfer:"Zeichne den Weg als gerade Strecke und markiere 50 m und 100 m. Landest du nach 100 m auf dem Rundweg wieder am selben Ort wie nach 50 m?",
+    sample:"Nach 49 m kommst du zum ersten Mal wieder am Start an, nach 98 m zum zweiten Mal. Bei 100 m bist du schon zwei Meter in Runde drei. Der Punkt liegt auf dem Rundweg einen Meter weiter als die 50-m-Marke.",
     picture:unfold({paper:"meadow",body:342,develop:3.7,rest:2,
       alt:"Eine Runde mit sieben gleich langen Abschnitten. Zwei davon bilden das gemessene Stück von 14 m.",
       explain:"Drei Abschnitte reichen bis 21 m. Die Runde endet bei 49 m. Nach einem weiteren Meter ist die Markierung schon wieder am Anfang des ersten Abschnitts.",

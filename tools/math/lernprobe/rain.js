@@ -43,6 +43,7 @@ export function running(){
         follow:"Er sinkt wie der Mittelwert um vier Minuten.",same:"Er bleibt bei neun Minuten.",one:"Er bleibt bei zehn Minuten."
       },"same",{wrong:"Nimm in der sortierten Reihe nur den zweiten und den dritten Platz. Welchen Wert haben sie im Mittel?"})
     ],
+    sample:"Ordne die Zeiten neu. In der Reihe 6, 8, 8, 10 stehen jetzt zwei Achten in der Mitte. Der Median fällt von neun auf acht Minuten. Vorher wechselte nur die größte Zahl ihren Wert. Jetzt ist aus der größten Zahl die kleinste geworden.",
     transfer:"Ändere die letzte Zeit noch einmal, diesmal auf sechs Minuten. Bleiben die beiden mittleren Plätze immer noch gleich besetzt?",
     picture:unfold({paper:"linen",body:400,develop:4.7,rest:2.4,
       alt:"Vier Balken reichen von null bis 8, 8, 10 und 30 Minuten. Die letzte Zeit wird überprüft.",

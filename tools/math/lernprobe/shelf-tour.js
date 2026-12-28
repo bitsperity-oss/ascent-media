@@ -79,7 +79,7 @@ async function tour(width,locale,calm,key){
     for(const id of visits){
       await el('.try-list a[href="#'+home(id)+'/karte"]').click();
       await el(".warm-form").waitFor();
-      const {fields,picture}=later[id]();
+      const {fields,picture,sample}=later[id]();
       // The canvas is labelled by its first painted frame, after form layout.
       const figure=el(".drawing-ink[aria-label]");
       assert.equal(await figure.getAttribute("aria-label"),picture.alt);
@@ -111,6 +111,12 @@ async function tour(width,locale,calm,key){
         assert.equal(await el(".drawing-playback").isVisible(),!calm);
         assert.equal(await p.evaluate(()=>window.heard),previous+Number(audible));
         if(!audible)assert.equal(previous,0);
+        const follow=el(".warm-result details");
+        assert.ok(!await follow.locator("p").isVisible());
+        await follow.locator("summary").click();
+        await follow.locator("p").waitFor();
+        assert.equal(await follow.locator("p").textContent(),sample,id);
+        assert.equal(await el(".warm-result h4").first().innerText(),"Selbstständig gelöst",id);
         if(id==="6L"){await sound.click();await check("erklaert");}
         await el(".warm-next").click();
       }else await el(".warm-home>a").click();

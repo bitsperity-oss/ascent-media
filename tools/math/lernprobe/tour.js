@@ -96,7 +96,7 @@ try{
     await check(id,"pause");
     await el(".try-rest .try-go").click();
     await p.waitForURL("**#"+path+"/karte");
-    const {fields,picture}=later[id]();
+    const {fields,picture,transfer,sample}=later[id]();
     await imageIsPainted(".drawing-ink");
     assert.equal(await el(".drawing-ink").getAttribute("aria-label"),picture.alt);
     assert.equal(await el(".warm-result").isVisible(),false);
@@ -115,6 +115,14 @@ try{
     await settle();
     assert.equal(await el(".drawing-ink").getAttribute("aria-label"),picture.explain);
     await check(id,"nachher");
+    const more=el(".warm-result details");
+    assert.equal(await el(".warm-result>p").last().innerText(),transfer);
+    assert.ok(!await more.locator("p").isVisible());
+    await more.locator("summary").focus();
+    await p.keyboard.press("Enter");
+    await more.locator("p").waitFor();
+    assert.equal(await more.locator("p").textContent(),sample);
+    await check(id,"weiterdenken");
     if(fields[0].type==="pair"){
       await el('input[name="warm-'+fields[0].id+'"]').fill("999999991");
       await el(".warm-submit").click();
@@ -125,11 +133,13 @@ try{
     await el(".warm-submit").click();
     assert.equal(await el(".field").first().getAttribute("data-check"),"retry");
     assert.equal(await el(".warm-result").isVisible(),false);
+    assert.equal(await more.count(),0);
     await el(".warm-controls button").filter({hasText:"Hinweis"}).click();
     assert.equal(await el(".warm-hint").innerText(),topic.paper.recall.hint);
     await check(id,"hilfe");
     await el(".warm-controls button").filter({hasText:"Lösung ansehen"}).click();
     assert.equal(await el(".warm-result h4").first().textContent(),"Lösung angesehen");
+    assert.equal(await more.evaluate(node=>node.open),false);
     await el(".warm-next").click();await p.waitForURL("**#"+id);
     await p.goto(address+"#"+path+"/karte");
     await el(".warm-submit").waitFor();

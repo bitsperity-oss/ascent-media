@@ -41,7 +41,8 @@ function honey(ctx,x,y,r){
 }
 export function jars(){
   return {
-    goal:"Der letzte Karton",transfer:"Erkläre, warum beim Bestellen der Kartons der Rest über einen ganzen weiteren Karton entscheidet.",
+    goal:"Der letzte Karton",transfer:"Bei 240 Gläsern reichen 40 Kartons. Finde die kleinste und die größte Anzahl von Gläsern, für die der Imker genau 41 Kartons braucht.",
+    sample:"Mit Glas 241 ist der erste Platz im neuen Karton belegt. Darin ist noch Platz für fünf weitere Gläser. Bei 246 ist der Karton voll. Erst Glas 247 braucht einen neuen. Jede Zahl von 241 bis 246 führt also zur gleichen Bestellung.",
     fields:[
       number("crates","Benötigte Kartons",41,{keypad:"numeric",wrong:raw=>raw==="40"?
         "Das reicht für die vollen Kartons. Bleiben noch Gläser am Stand zurück?":"Rechne zurück. Wie viele Plätze stellen deine Kartons bereit? Prüfe auch einen Karton weniger."}),
