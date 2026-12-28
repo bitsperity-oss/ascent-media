@@ -1,0 +1,32 @@
+{
+  "name": "m06h01",
+  "title": {
+    "de": "Das Blatt am Bach"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Isometries"
+  ],
+  "tags": [
+    "msc2020-97g50"
+  ],
+  "minutes": 1.1833333333333333,
+  "summary": {
+    "de": "Finde die kleine Kerbe in einem Blatt und in seinem Spiegelbild. Warum passt eine halbe Drehung nicht?"
+  },
+  "description": {
+    "de": "Spiegelung und Drehung an einem einzelnen markierten Punkt unterscheiden. Aus der ruhenden Wasserlinie wird die Spiegelachse, vom Bild im Bach führt der Weg zum gleichen senkrechten Abstand."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
