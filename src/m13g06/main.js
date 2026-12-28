@@ -88,7 +88,7 @@ sequence([
     [94,"Die Summe bis einschließlich vierzehn ist jetzt etwa 38,28 Prozent. Das ist β bei genau dieser Alternative. Warum brauchen wir die Angabe von p?"]
   ]},
   {paint:transform,paper:"tide",lines:[
-    [104,"Wir lassen die Entscheidungsgrenze stehen. Markiert ist ab jetzt immer der rechte Bereich für das Verwerfen. Seine Wahrscheinlichkeit nennen wir G von p."],
+    [104,"Die Entscheidungsgrenze bleibt fest. Rechts markieren wir den Bereich für das Verwerfen. Seine Wahrscheinlichkeit heißt G(p)."],
     [112,"Vergrößere p. Die hohen Säulen liegen nun weiter rechts. Mehr Wahrscheinlichkeit gelangt in den Bereich ab fünfzehn."],
     [121,"Bei 0,75 verwerfen wir mit etwa 61,72 Prozent Wahrscheinlichkeit. Die restlichen 38,28 Prozent entsprechen dem eben gefundenen β."],
     [130,"Kehren wir nahe an ein Halb zurück. Bei p gleich 0,55 erkennt die Regel nur einen kleinen Teil der Abweichungen."]
@@ -108,7 +108,7 @@ sequence([
   ]},
   {paint:prices,paper:"meadow",lines:[
     [221,"Für die Grenze fünfzehn sehen wir beide Risiken und die Teststärke bei 0,75. Nur die beiden unteren Werte ergänzen sich zu hundert Prozent."],
-    [230,"In der letzten Spalte sinkt α unter ein Prozent. Zugleich bleibt bei p gleich 0,75 in mehr als der Hälfte der Versuche die Abweichung unentdeckt."]
+    [230,"In der letzten Spalte sinkt α unter 1 %. Bei p = 0,75 bleibt die Abweichung in mehr als der Hälfte der Versuche unentdeckt."]
   ]},
   {paint:f=>board(f,true),paper:"linen",lines:[
     [238,"α und β gehören zu verschiedenen Zeilen. Innerhalb der zweiten Zeile gilt G(p) = 1 − β(p)."]
