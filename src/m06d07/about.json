@@ -1,0 +1,32 @@
+{
+  "name": "m06d07",
+  "title": {
+    "de": "Vor dem Multiplizieren kürzen"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.9166666666666665,
+  "summary": {
+    "de": "Rechne mit ganzen und gemischten Zahlen, kürze gemeinsame Faktoren und entdecke die Falle im Zähler einer Summe."
+  },
+  "description": {
+    "de": "Fünf Rechenwege werden Zeile für Zeile sichtbar. Du findest passende Faktoren, kehrst den Divisor um, entlarvst einen falschen Streichstrich und prüfst das Ergebnis von hinten."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
