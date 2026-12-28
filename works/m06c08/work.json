@@ -1,0 +1,32 @@
+{
+  "name": "m06c08",
+  "title": {
+    "de": "Die doppelt gemessene Strecke"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.4166666666666665,
+  "summary": {
+    "de": "Von einem Meter Band gehen links und rechts Stücke ab. Wie viel bleibt in der Mitte?"
+  },
+  "description": {
+    "de": "Kombiniere zwei Maße im Kopf oder auf Papier. Gib die Restlänge an und prüfe sie an einem halben Meter. Die zweite Probe ändert die Nenner und behält denselben Zähler im Ergebnis."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
