@@ -6,6 +6,7 @@ import { plane } from "../../shared/math/models/plane.js";
 import { band } from "../../shared/math/models/limits.js";
 import { Fraction as Q } from "../../shared/math/core/numbers.js";
 import { notation,pow,sub,frac,parens } from "../../shared/math/view/notation.js";
+import { box,dot,label,line } from "../../shared/math/view/draw.js";
 
 const plot=first=>reveal({
   alt:first?"a mit Index n ist minus eins in Klammern hoch n.":"b mit Index n ist eins minus eins durch n.",
@@ -23,6 +24,22 @@ const plot=first=>reveal({
       title:first?"−1,  1,  −1,  1,  …":"Abstand zur 1 kleiner als 0,2 ab n = 6"});
   }
 });
+const pair=reveal({paper:"tide",duration:3.6,alt:"Links springt a zwischen −1 und 1. Rechts steigt b von 0 an und bleibt unter 1.",
+  explain:({done})=>done?"Beide sind beschränkt. Nur rechts bleiben ab einer Stelle alle weiteren Punkte im Band.":"Ein schmales Band um die 1. Welche Folge verlässt es immer wieder?",
+  paint({ctx,p,m,model}){
+    const Y=v=>190-92*v,u=model.show?m.range(.2,1.2):0;
+    for(const j of [0,1]){
+      const x=48+j*362,f=j?n=>1-1/n:n=>(-1)**n;
+      if(u)box(ctx,x,Y(1.2),302*u,Y(.8)-Y(1.2),p.glow,3);
+      for(const v of [j?0:-1,1])line(ctx,[[x,Y(v)],[x+302,Y(v)]],p.ink,2,[6,6]);
+      for(let n=1;n<=12;n++){
+        const inside=Math.abs(f(n)-1)<.2;
+        dot(ctx,x+n*23.5,Y(f(n)),7.5,u<1||inside?p.other:p.mark,p.paper,2);
+      }
+      label(ctx,j?"bₙ = 1 − 1/n":"aₙ = (−1)ⁿ",x+151,35,{size:31,face:"Fraunces",color:p.ink});
+      if(model.done)label(ctx,j?"ab n = 6 immer im Band":"springt immer wieder heraus",x+151,345,{size:25,max:330,color:j?p.other:p.mark});
+    }
+  }});
 exercise({decoration:false,
   lead:"Jemand behauptet, zwischen einem unteren und einem oberen Ufer müsse sich jede Folge einpendeln. Starte beide Folgen bei n = 1. Eine Schranke darf erreicht werden.",
   steps:[{tag:"Pendel",title:"Wie oft wechselt die Richtung?",question:"Für aₙ = (−1)ⁿ gelten welche engsten Schranken? Prüfe, wie die Folge dazwischen verläuft.",
@@ -39,7 +56,7 @@ exercise({decoration:false,
       choice("step","Differenz",{down:"−1 / [n(n + 1)] < 0",up:"1 / [n(n + 1)] > 0",same:"0, weil sich beide Einsen aufheben."},"up",{wrong:"Bei der Subtraktion wechselt auch −1/n sein Vorzeichen. Erweitere auf den gemeinsamen Nenner."})],
     hint:"Rechne 1/n − 1/(n + 1). Für die Schranken genügt zunächst 0 < 1/n ≤ 1.",
     solution:"b₁ = 0. Die Differenz ist für jedes n positiv, also steigt die Folge streng. Der Abstand zur 1 beträgt 1/n. Jede kleinere obere Schranke u scheitert, sobald n > 1/(1 − u) gilt. Eine kleinste obere Schranke muss kein Folgenglied sein."},
-  {tag:"Folgerung",title:"Was tragen die Ufer?",question:"Welche Aussage folgt aus dem Vergleich? Eine beschränkte Folge liegt vollständig zwischen zwei festen endlichen Zahlen.",
+  {tag:"Folgerung",title:"Was tragen die Ufer?",widget:pair,question:"Welche Aussage folgt aus dem Vergleich? Eine beschränkte Folge liegt vollständig zwischen zwei festen endlichen Zahlen.",
     fields:[choice("logic","Wähle die begründete Aussage",{
       both:"Jede beschränkte Folge konvergiert, da sie nicht beliebig groß wird.",
       reached:"Ein Grenzwert muss wenigstens einmal erreicht sein.",

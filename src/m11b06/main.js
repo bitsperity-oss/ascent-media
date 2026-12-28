@@ -17,6 +17,23 @@ const g=plane([-1,1],[-3.5,3.5],[84,46,592,258]),f=schoolPolynomial("x³+x−1")
 const lens=plane([0,1],[-1.2,1.2],[88,43,580,256]);
 const segment=signBracket({f,g:lens,axes:{dx:.1,dy:.5}});
 const step=bisection(f.exact,.6,.7).halve();
+const once=reveal({paper:"meadow",duration:3.4,alt:"Koordinatensystem von 0 bis 1. Zwei verschiedene Stellen u und v liegen beide auf der Höhe 0.",
+  explain:({done})=>done?"Rechts von der Nullstelle ist jeder Wert größer als 0, links jeder kleiner. Ein zweiter Treffer ist ausgeschlossen.":"Nimm an, u und v wären beide Nullstellen. Verträgt sich das mit u < v?",
+  paint({ctx,p,m,model}){
+    coordinateWindow(ctx,p,lens,{dx:.2,dy:.5});
+    if(model.done){
+      curve(ctx,lens,f.value,p.other,{end:m.range(.2,2.6),width:5});
+      dot(ctx,...lens.point(.6823,0),10,p.mark,p.paper,3);
+      label(ctx,"steigt überall, trifft die 0 genau einmal",380,367,{size:26,color:p.ink});
+      return;
+    }
+    for(const [x,n] of [[.45,"u"],[.83,"v"]]){
+      dot(ctx,...lens.point(x,0),10,p.mark,p.paper,3);
+      const [a,b]=lens.point(x,0);
+      label(ctx,n,a,b-30,{size:33,face:"Fraunces",color:p.mark,halo:p.paper});
+    }
+    label(ctx,"Können beide auf Höhe 0 liegen?",380,367,{size:26,color:p.ink});
+  }});
 exercise({decoration:false,
   lead:"Im Intervall [−1, 1] liefern r(x) = 1/x und f(x) = x³ + x − 1 jeweils links einen negativen und rechts einen positiven Wert. Eine Messsoftware meldet zwei Nullstellen, je eine pro Regel.",
   steps:[{tag:"Voraussetzung",title:"Welche Meldung ist haltbar?",question:"Berechne die linken Randwerte. Beide rechten Werte sind 1. Für welche Funktion sichert der Zwischenwertsatz eine Nullstelle?",
@@ -54,7 +71,7 @@ exercise({decoration:false,
         choice("half","Neuer Bereich",{left:"Von 0,6 bis m.",right:"Von m bis 0,7.",hit:"Nur der Mittelpunkt, denn eine Nullstelle liegt stets genau in der Mitte."},"right",{wrong:"Welcher der beiden Ränder hat ein anderes Vorzeichen als die Mitte?"})],
       hint:"Eine negative Mitte ersetzt hier den negativen Rand. Bei einem exakten Treffer wäre das Verfahren fertig.",
       solution:"m = 0,65 ergibt f(m) = −0,075375. Rechts bei 0,7 bleibt der Wert positiv. Die neue Breite ist 0,05. Jede weitere Halbierung mit Vorzeichenkontrolle engt die Lage weiter ein oder trifft die Nullstelle."},
-    {tag:"Rückmeldung",title:"Mindestens eine oder genau eine?",question:"Die Software soll zusätzlich die Eindeutigkeit für f prüfen. Für u < v gilt u³ < v³. Welche Begründung darf in den Bericht?",
+    {tag:"Rückmeldung",title:"Mindestens eine oder genau eine?",widget:once,question:"Die Software soll zusätzlich die Eindeutigkeit für f prüfen. Für u < v gilt u³ < v³. Welche Begründung darf in den Bericht?",
       fields:[choice("unique","Begründung",{
         change:"Entgegengesetzte Vorzeichen beweisen grundsätzlich genau eine Nullstelle.",
         close:"Das letzte Intervall ist so klein, dass zwei Nullstellen keinen Platz hätten.",

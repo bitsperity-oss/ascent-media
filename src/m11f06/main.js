@@ -12,6 +12,17 @@ import { col,arrayMath } from "../../shared/math/view/array-math.js";
 const A=[1,2,3],B=[3,5,9],shift=[2,-2,0],v=difference(B,A);
 const c=spaceFrame({box:[[0,6],[0,6],[0,10]],pitch:.37,yaw:2.95,view:[21,48,337,298]});
 const C=[-1,4,0],D=[1,2,-1],w=difference(C,D);
+const back=spaceFrame({box:[[-2,2],[0,5],[-2,1]],pitch:.42,yaw:2.75,view:[24,44,360,310]});
+const returning=reveal({paper:"tide",duration:3,alt:"Zwei Orte C und D. Ein gestrichelter Pfeil zeigt den Hinflug von C nach D.",
+  explain:({done})=>done?"Derselbe Weg, umgekehrte Richtung. Jede Komponente hat das andere Vorzeichen.":"Gestrichelt ist der Hinflug. Gesucht ist der Pfeil von D nach C.",
+  paint({ctx,p,m,model}){
+    planeGrid(ctx,p,back,2);
+    axes3(ctx,p,back,{originName:"",labels:false});
+    vector3(ctx,p,back,C,D,{ink:p.other,dash:[8,7]});
+    if(model.done)vector3(ctx,p,back,D,C,{t:m.range(.2,2)});
+    for(const [q,n,o] of [[C,"C",[0,-27]],[D,"D",[4,30]]])spot3(ctx,p,back,q,{name:n,ink:p.ink,offset:o});
+    arrayMath(ctx,p,[col(C),"−",col(D),"=",model.done?col(float3(w)):"?"],570,190,{size:35,width:327});
+  }});
 shortTest({decoration:false,
   lead:"Im rechtwinkligen Raum mit Metern als Einheit geht ein Flug von A(1 | 2 | 3) nach B(3 | 5 | 9).",
   steps:[{title:"Ziel minus Start",question:"Gib die Verschiebung von A nach B und ihre Länge an. Welche Wirkung hat es, wenn beide Punkte um (2 | −2 | 0) verschoben werden?",
@@ -35,7 +46,7 @@ shortTest({decoration:false,
       choice("move","Gemeinsame Verschiebung",{long:"Der Flug wird um die Länge des Zusatzschrittes länger.",same:"Die Änderungen und damit die Länge bleiben gleich.",turn:"Die Länge bleibt gleich, aber der Flug dreht sich um."},"same",{wrong:"Setze bei Ziel minus Start an beiden Stellen dasselbe zusätzliche s ein."})],
     hint:"Die Änderungen sind 3 − 1, 5 − 2 und 9 − 3. In der Differenz (B + s) − (A + s) kommt s mit beiden Vorzeichen vor.",
     solution:"Der Flugvektor ist (2 | 3 | 6). Sein Betrag ist √(4 + 9 + 36) = 7 m. Die neuen Punkte sind (3 | 0 | 3) und (5 | 3 | 9). Ihre Differenz ist dieselbe. Allgemein gilt (B + s) − (A + s) = B − A."}]},
-  {title:"Der Rückflug",question:"Ein anderer Flug ging von C(−1 | 4 | 0) nach D(1 | 2 | −1) in Metern. Gesucht sind jetzt Verschiebung und Länge des Rückflugs von D nach C. Wie hängt sein Vektor mit dem Hinflug zusammen?",
+  {title:"Der Rückflug",widget:returning,question:"Ein anderer Flug ging von C(−1 | 4 | 0) nach D(1 | 2 | −1) in Metern. Gesucht sind jetzt Verschiebung und Länge des Rückflugs von D nach C. Wie hängt sein Vektor mit dem Hinflug zusammen?",
     fields:[tripleField("back","Von D nach C",w,{wrong:"Beim Rückflug ist C das Ziel. Ziehe also D von C ab."}),
       radical("length","Länge des Rückflugs",1,squared(w),{simplify:false,unit:"m",wrong:"Auch eine negative Komponente trägt ihr positives Quadrat zur Summe bei."}),
       choice("action","Umkehr",{same:"Alle Komponenten bleiben gleich.",one:"Nur die letzte Komponente wechselt das Vorzeichen.",all:"Der gesamte Vektor wird mit −1 multipliziert."},"all",{wrong:"Bei vertauschter Reihenfolge wird jede Differenz zu ihrer Gegenzahl."})],

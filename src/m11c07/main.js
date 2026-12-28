@@ -9,6 +9,7 @@ import { localFrame } from "../../shared/math/models/close-up.js";
 import { slopeLine } from "../../shared/math/view/rates.js";
 import { notation,pow,parens,frac } from "../../shared/math/view/notation.js";
 import { label,dot,line } from "../../shared/math/view/draw.js";
+import { arrow,box } from "../../shared/math/view/draw.js";
 
 const {tangent:T}=localFrame([4,2],.25);
 const error=x=>Math.abs(T(x)-Math.sqrt(x));
@@ -31,6 +32,28 @@ function diagram({ctx,p}){
   }
   label(ctx,"Wurzel",162,364,{size:26,color:p.other});
   label(ctx,"Tangente",376,364,{size:26,color:p.mark});
+}
+function gauge({ctx,p,model}){
+  const X=mm=>188+mm*410;
+  box(ctx,X(0),76,410,212,p.soft,8);
+  label(ctx,"erlaubt",X(.5),44,{size:28,color:p.ink});
+  for(const [i,name] of ["4,1 m²","9 m²"].entries()){
+    const y=132+i*102;
+    label(ctx,name,X(0)-18,y,{size:28,align:"right",color:p.ink});
+    if(!model.done)label(ctx,"?",X(.5),y,{size:40,color:p.mark});
+    else if(i){
+      box(ctx,X(0),y-20,470,40,p.mark,4);arrow(ctx,[X(1)+58,y],[733,y],p.mark,6,20);
+      label(ctx,"250 mm",X(.5),y,{size:27,color:p.paper});
+    }else{
+      box(ctx,X(0),y-20,1000*error(4.1)*410,40,p.other,4);
+      label(ctx,"0,15 mm",X(.31),y,{size:27,color:p.other});
+    }
+  }
+  line(ctx,[[X(0),288],[X(1),288]],p.ink,3);
+  for(const v of [0,1]){
+    line(ctx,[[X(v),76],[X(v),300]],p.ink,v?3:2,v?[8,6]:[]);
+    label(ctx,v+" mm",X(v),328,{size:26,color:p.ink});
+  }
 }
 exercise({decoration:false,
   lead:"Um ein quadratisches Mosaik kommt eine Leiste. Die Fläche x ist in m² angegeben, √x ist die Seitenlänge in m. Für jede Seite darf der rechnerische Längenfehler höchstens 1 mm betragen.",
@@ -58,7 +81,7 @@ exercise({decoration:false,
         choice("sign","Die Abweichung …",{positive:"ist strikt positiv, da u nie negativ ist.",square:"ist nichtnegativ, weil die vierfache Abweichung ein Quadrat ist.",cross:"wechselt das Vorzeichen an der Berührstelle."},"square",{wrong:"Vergleiche mit der zweiten binomischen Formel. An der Stelle 4 stimmen beide Werte genau überein."})],
       hint:"Ordne nach fallenden Potenzen von u. Welches Quadrat hat den gemischten Term −4u?",
       solution:"4(T(x) − √x) = u² − 4u + 4 = (u − 2)². Die Tangente liegt außer bei x = 4 stets höher. Der Fehler ist ein Viertel des Quadrats der Abweichung von der Ausgangslänge 2."},
-    {tag:"Zuschnitt",title:"Welche Leiste darf in die Werkstatt?",question:"Maximal 1 mm Abweichung pro Seite. Gib die Fehler in Millimetern an, den kleinen auf zwei Nachkommastellen. Entscheide, bei welcher Fläche die lineare Rechnung allein die geforderte Genauigkeit erreicht.",
+    {tag:"Zuschnitt",title:"Welche Leiste darf in die Werkstatt?",paper:"linen",paint:gauge,alt:"Messbereich von 0 bis 1 Millimeter. In zwei Zeilen fehlen die Fehler für 4,1 und 9 Quadratmeter.",question:"Maximal 1 mm Abweichung pro Seite. Gib die Fehler in Millimetern an, den kleinen auf zwei Nachkommastellen. Entscheide, bei welcher Fläche die lineare Rechnung allein die geforderte Genauigkeit erreicht.",
       fields:[measured("mm","Fehler bei 4,1 m²",1000*error(4.1),{unit:"mm",tolerance:.005,wrong:"Multipliziere den Fehler in Metern mit 1 000."}),
         number("cm","Fehler bei 9 m²",250,{unit:"mm",wrong:"Ein Viertelmeter enthält mehr als einhundert Millimeter."}),
         choice("permit","Freigabe",{both:"Beide, weil die Tangente die richtige Steigung hat.",only:"Nur die Leiste für 4,1 m².",none:"Keine, weil beide Schätzungen zu groß sind."},"only",{wrong:"Vergleiche beide Fehler einzeln mit genau einem Millimeter."})],
