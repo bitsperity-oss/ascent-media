@@ -1,0 +1,32 @@
+{
+  "name": "m06f02",
+  "title": {
+    "de": "Der Nullpunkt am Steg"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Vom Pegel am Steg zur Zahlengeraden. Drehe eine Messskala und finde auch einen Wasserstand zwischen zwei negativen ganzen Zahlen."
+  },
+  "description": {
+    "de": "Die Null auf dem Messstab ist vereinbart. Über und unter dieser Marke liegen positive und negative Werte. Halbe Schritte zeigen, warum auch negative Brüche und alle ganzen Zahlen zu den rationalen Zahlen gehören."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

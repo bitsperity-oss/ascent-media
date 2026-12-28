@@ -800,7 +800,8 @@
     "m06e10": "Zwei Bestellungen mit Verschnitt für den ganzen Auftrag und Einheitentausch. Vier Zentimeter Überschuss oder ein Zentimeter zu wenig. Neuer Versuch unabhängig, acht Ansichten und strenges Paket.",
     "m06e11": "Anzeigen 750 und 800 bei verschiedenen Schritten, jede Masse im gemeinsamen Bereich zugelassen. 750 als Randfall und 752,5 als Innenwert, Gegenfall 740 mit eigener Begründung. Acht Ansichten und strenges Paket.",
     "review-6E": "6E01–11 von den Stellen zur tatsächlichen Messung. Restfolge und Periodenstrich, vier schriftliche Rechenarten, Geld und Zuschnitt, Einzelrundung gegen Gesamtrundung und Überschneidung zweier Anzeigebereiche. Spätere Probe am Wegweiser 749, 750 und 850 m, nur der linke Rand 750 m gehört zu 0,8 km. Beide Playlistwege, 4 208 Eingabeprüfungen, 1 194 Bildproben und 13 784 Zeitpunkte in beiden Modi mit Einstieg ohne offene Befunde. Bewusste Streichungen der alten Ziffern in 6E05 gegengelesen. Kinderprobe steht aus.",
-    "m06f01": "Stand und Änderung bei zwei Wetterlagen. Ein Punkt auf der Skala und derselbe Pfeil ab null oder plus fünf. Licht, Wasser und Ton in acht Ansichten geprüft, strenges Paket."
+    "m06f01": "Stand und Änderung bei zwei Wetterlagen. Ein Punkt auf der Skala und derselbe Pfeil ab null oder plus fünf. Licht, Wasser und Ton in acht Ansichten geprüft, strenges Paket.",
+    "m06f02": "Drehung der Pegelskala mit festem Nullpunkt. Lage von −2 und −1,5, negative Brüche und Einbettung der ganzen Zahlen. Alle 13 Schnitte, acht Ansichten und strenges Paket."
   },
   "resume": null
 }
