@@ -42,6 +42,27 @@ export const walks={
     last:"Deine Freundin sagt, sie sei schon drei Viertel gelaufen. Kannst du wissen, ob das mehr als 100 m sind? Erfinde zwei passende Strecken.",
     explain:"Dazu brauchst du die Länge der ganzen Strecke. Von 80 m sind drei Viertel nur 60 m. Bei 200 m sind es 150 m. Beides passt zu ihrer Aussage.",
     next:"Auf dem Rundweg kennst du beim nächsten Mal nur ein Wegstück. Reicht das, um die ganze Runde zu finden?"
+  },
+  "6C":{
+    name:"Am Steg",field:"fraction",
+    kit:"Zwei gleich lange Papierstreifen, am besten je 24 cm lang, ein Stift und ein Lineal.",
+    steps:[
+      {id:"m06c01",name:"Wie breit ist die Lücke?",
+        task:"Ein Käfer kommt bis zum ersten Viertel des Bretts, der andere bis zum ersten Drittel. Halte die Lücke zwischen ihren Zielen mit zwei Fingern fest.",
+        cue:"Schätze, wie oft die Lücke auf das ganze Brett passt.",
+        check:"Auf einem 24 cm langen Streifen liegen die Kerben bei 6 cm und 8 cm. Ihre 2 cm breite Lücke passt genau zwölfmal auf den Streifen."},
+      {id:"m06c03",name:"Ein Lineal für zwei Bänder",
+        task:"Teile einen Streifen in Viertel und den anderen in Sechstel. Lege sie genau übereinander. Du willst eine einzige Skala, die jede Markierung trifft.",
+        cue:"Welches ist die gröbste passende Einteilung mit gleich langen Schritten?",
+        check:"Die Viertel reichen je 6 cm, die Sechstel je 4 cm weit. Ein 2-cm-Schritt trifft alle Marken. Mit zwölf gleichen Schritten ist das ganze Band abgedeckt."},
+      {id:"m06c04",name:"Eine Lücke oder zwei Wege?",
+        task:"Markiere auf demselben Band ein Drittel und ein Viertel. Zeige den Abstand der Marken. Lege die beiden Wege danach hintereinander.",
+        cue:"Welchen Anfang muss der zweite Weg haben, damit du addierst?",
+        check:"Beim Vergleichen beginnen beide Wege an derselben Stelle. Zum Addieren beginnt der zweite am Ende des ersten. Aus vier und drei Zwölfteln werden sieben Zwölftel."}
+    ],
+    last:"Auf deinem 24-cm-Streifen liegt eine Marke bei 1/4, eine bei 1/6. Ist die Lücke genauso lang wie zwischen 1/4 und 1/3?",
+    explain:"Ja. Die Marken bei 4 cm, 6 cm und 8 cm liegen jeweils 2 cm auseinander. Die beiden Lücken sind gleich lang, obwohl die Brüche verschieden aussehen.",
+    next:"Eine Schnecke rutscht auf einem feuchten Brett zurück. Findest du ihre neue Stelle ohne das Lineal?"
   }
 };
 export function prepareTrials(topics,plan){
