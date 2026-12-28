@@ -1,0 +1,32 @@
+{
+  "name": "m06b05",
+  "title": {
+    "de": "Ein Schnitt, der nichts wegnimmt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.05,
+  "summary": {
+    "de": "Drei Stücke für den Ausflug werden sechs. Warum bleibt der Anteil am Brot trotzdem genau gleich?"
+  },
+  "description": {
+    "de": "Verfolge die Schnitte im ganzen Laib. Auch das Stück für morgen bekommt eine neue Einteilung. Gruppiere die Achtel wieder zu Vierteln, lies die Rechnung in beide Richtungen und prüfe eine falsche Abkürzung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
