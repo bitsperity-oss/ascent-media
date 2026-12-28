@@ -1,0 +1,32 @@
+{
+  "name": "m06f04",
+  "title": {
+    "de": "Die Temperatur von gestern"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.2333333333333334,
+  "summary": {
+    "de": "Auf der Temperaturspur rückwärts zum verlorenen Eintrag von gestern."
+  },
+  "description": {
+    "de": "Wetteranzeigen und gerichtete Pfeile verbinden einen Stand mit seiner Änderung. Eine Abkühlung zurücknehmen, den rekonstruierten Wert vorwärts prüfen und den Rückweg bei Erwärmung vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
