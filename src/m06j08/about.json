@@ -1,0 +1,33 @@
+{
+  "name": "m06j08",
+  "title": {
+    "de": "In jeder Lage zwölf Würfel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry",
+    "Surface Area and Volume"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 2.1166666666666667,
+  "summary": {
+    "de": "Fülle einen Quader mit Zentimeterwürfeln und zähle seinen Inhalt zweimal, erst in waagerechten und dann in senkrechten Schichten."
+  },
+  "description": {
+    "de": "Den Einheitswürfel in drei Richtungen vermessen. Vier Würfel je Reihe, drei Reihen je Lage und zwei Lagen zur Volumenformel verbinden. Die Dimension der Einheit und die Unabhängigkeit von der Zählrichtung am gleichen Quader prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
