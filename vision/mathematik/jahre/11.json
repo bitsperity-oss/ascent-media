@@ -49,6 +49,14 @@
           "brief": "Beweise für Sₙ=1+q+…+qⁿ mit q≠1 die Summenformel. Verschiebe qSₙ um einen Platz. Nach Subtraktion bleiben 1−qⁿ⁺¹ und der Faktor 1−q."
         },
         {
+          "id": "m11a08",
+          "title": "Der Turm über dem Abgrund",
+          "format": "F",
+          "seconds": 98,
+          "field": "sum",
+          "brief": "Überhang mit gleichen Steinen der Länge 1: Der gemeinsame Schwerpunkt der oberen n Steine liegt genau über der Kante, das ergibt 1/2 · (1 + 1/2 + … + 1/n). Über 1 ab 4 Steinen, über 2 ab 31, über 3 ab 227, über 4 ab 1674. Gegenbild: Bei halbierten Schritten bleibt die Summe unter 1. Für 15 Längen wären es rund 6 · 10¹² Steine, bei 5 cm Höhe zweimal die Entfernung zur Sonne."
+        },
+        {
           "id": "m11a05",
           "title": "Eine Grenze für jede Toleranz",
           "format": "E",
@@ -198,6 +206,14 @@
           "seconds": 206,
           "field": "tangent",
           "brief": "Im maßstäblichen Achsenkreuz ergibt tan α die Steigung. Die Normale entsteht durch eine Vierteldrehung. Zur horizontalen Tangente gehört eine senkrechte Normale."
+        },
+        {
+          "id": "m11c08",
+          "title": "Das Licht in der Tasse",
+          "format": "F",
+          "seconds": 94,
+          "field": "tangent",
+          "brief": "Fadenbild: Die Strecken von (t|0) nach (0|1−t) berühren ihre Hüllkurve bei (t²|(1−t)²). Am Kreis wird paralleles Licht am Lot, also am Radius, gespiegelt. Der Berührpunkt liegt im Abstand R · cos θ : 2 vom Rand, die Spitze der Brennlinie auf halbem Radius."
         },
         {
           "id": "m11c05",
@@ -433,6 +449,14 @@
           "brief": "Erreiche (5,4,1) mit u=(2,1,0) und v=(1,2,1). Gib die Koeffizienten von au+bv ein. Die dritte Koordinate erzwingt b=1, daraus folgt a=2."
         },
         {
+          "id": "m11f08",
+          "title": "Der Schwarm ohne Anführer",
+          "format": "F",
+          "seconds": 98,
+          "field": "vector",
+          "brief": "Schwarmmodell mit 400 Punkten im Raum. Jeder Schritt ist eine Linearkombination aus drei Vektoren, gebildet aus sieben nächsten Nachbarn: weg von zu nahen, mittlere Geschwindigkeit, Richtung zum Mittelpunkt. Ein Falke lenkt nur die Nächsten ab. Bei Staren wurden sechs bis sieben beachtete Nachbarn gemessen, die drei Pfeile sind ein Modell."
+        },
+        {
           "id": "m11f06",
           "title": "Eine Luftlinie",
           "format": "P",
@@ -642,6 +666,14 @@
           "brief": "Für eine Trefferanzeige ergeben sich Mittel p und Varianz p(1−p). Bei unabhängigen Versuchen addieren sich die Varianzen. Die Standardabweichung wächst wie √n."
         },
         {
+          "id": "m11i08",
+          "title": "Ein Löffel genügt",
+          "format": "F",
+          "seconds": 94,
+          "field": "moments",
+          "brief": "Binomialmodell mit p = 0,4 und n = 1000: Die Standardabweichung des Anteils ist √(0,4 · 0,6 : 1000) ≈ 0,0155, etwa 95 % der Umfragen liegen höchstens 3 Prozentpunkte daneben. Die Größe der Bevölkerung kommt nicht vor. Vierfache Stichprobe, halbe Breite. Eine schief gezogene Auswahl wird durch mehr Leute nicht besser."
+        },
+        {
           "id": "m11i04",
           "title": "Zwölf Münzen",
           "format": "U",
@@ -807,6 +839,14 @@
           "seconds": 220,
           "field": "flow",
           "brief": "Ein Becken startet mit 8 l. Zwei Minuten fließen je 3 l zu, dann drei Minuten je 2 l ab. Gib Bilanz, Endbestand und gesamten Durchsatz an. 0 l, 8 l und 12 l."
+        },
+        {
+          "id": "m11k08",
+          "title": "Die Ameise zählt mit",
+          "format": "F",
+          "seconds": 96,
+          "field": "integral",
+          "brief": "Wegintegration: Die orientierte Fläche unter der Geschwindigkeit nach Osten ergibt den Ort in dieser Richtung, dasselbe gilt für Norden. Versuch mit Wüstenameisen: Mit Stelzen, angebracht am Futterplatz, laufen sie am Nest vorbei. Ein Navigationsgerät kann im Tunnel ebenso Tempo mal Zeit aufsummieren."
         },
         {
           "id": "m11k06",

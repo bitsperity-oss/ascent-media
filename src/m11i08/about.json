@@ -1,0 +1,32 @@
+{
+  "name": "m11i08",
+  "title": {
+    "de": "Ein Löffel genügt"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Probability",
+    "Expectation and Variance"
+  ],
+  "tags": [
+    "msc2020-97k60"
+  ],
+  "minutes": 1.5666666666666667,
+  "summary": {
+    "de": "Tausend Menschen sollen für achtzig Millionen sprechen. Kann das gut gehen? Frag die Suppe."
+  },
+  "description": {
+    "de": "Ein Löffel verrät, ob der Topf gesalzen ist, egal wie groß er ist. Genauso hängt die Genauigkeit einer Umfrage daran, wie viele man fragt, und fast nicht daran, wie groß das Land ist. Nur umrühren muss man."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

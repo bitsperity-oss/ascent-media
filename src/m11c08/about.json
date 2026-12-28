@@ -1,0 +1,33 @@
+{
+  "name": "m11c08",
+  "title": {
+    "de": "Das Licht in der Tasse"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Analysis",
+    "Differential Calculus",
+    "Tangent Lines"
+  ],
+  "tags": [
+    "msc2020-97i40"
+  ],
+  "minutes": 1.5666666666666667,
+  "summary": {
+    "de": "Am Boden einer Tasse leuchtet eine Kurve mit einer Spitze. Gezeichnet hat sie niemand. Woher kommt sie?"
+  },
+  "description": {
+    "de": "Lauter gerade Linien können eine Kurve ergeben, wenn jede von ihnen ihre Tangente ist. In der Tasse sind es Lichtstrahlen, die am runden Rand abprallen und sich an einer Stelle drängen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
