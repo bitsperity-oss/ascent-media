@@ -32,7 +32,10 @@ export function tiles(){
         segmentMarks(ctx,v,b,ink,marks,small?8:13);
       });
       if(f.opposite?.[i%2])group(ctx,{opacity:parallel},()=>{
-        parallelMark(ctx,v,b,ink,{count:i%2+1,t:sides ? .3 : .5,size:small?8:12});
+        ctx.shadowColor=cream;
+        ctx.shadowBlur=3;
+        const t=sides ? .3 : .5;
+        parallelMark(ctx,...(i<2?[v,b]:[b,v]),ink,{count:i%2+1,t:i<2?t:1-t,size:small?8:13});
       });
       if(f.right[i])group(ctx,{opacity:right},()=>rightMark(ctx,p,a,v,b,{ink,size:small?13:24,weight:3.3}));
       else if(angles)wedge(ctx,p,a,v,b,{ink,r:37,opacity:angles,weight:3.6});

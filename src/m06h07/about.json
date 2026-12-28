@@ -1,0 +1,33 @@
+{
+  "name": "m06h07",
+  "title": {
+    "de": "Das Quadrat im Haus der Vierecke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Polygons"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.45,
+  "summary": {
+    "de": "Ordne Vierecke nach ihren Eigenschaften. Finde zwei Wege vom Quadrat zum Parallelogramm und einen zum Drachen."
+  },
+  "description": {
+    "de": "Winkel, gleiche Seiten und parallele Paare an gedrehten Holzformen vergleichen. Trapez und Drachen mit einschließenden Definitionen verwenden. Pfeile vom Sonderfall zur größeren Familie lesen und eine falsche Umkehrung widerlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
