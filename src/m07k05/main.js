@@ -9,7 +9,8 @@ import { faces } from "../../shared/math/models/outcomes.js";
 const history=[6,4,4,2,6,2];
 const next=reveal({paper:"linen",alt:"Sechs unabhängige Würfe eines fairen Würfels. 6, 4, 4, 2, 6, 2.",
  explain:"Für den nächsten Wurf sind 1, 2, 3, 4, 5 und 6 wieder gleich wahrscheinlich.",
- paint({ctx,p,m,model}){
+ // Only the past stands in the middle at first. It makes room for the next roll.
+ paint({ctx,p,m,model}){group(ctx,{y:84*(1-m.range(0,.7))},()=>{
    label(ctx,"Schon gefallen",328,50,{color:p.ink,size:30,face:"Fraunces"});
    history.forEach((v,i)=>die(ctx,v,84+i*97,132,34,{tone:"blue"}));
    line(ctx,[[626,77],[626,180]],p.mark,2.4,[7,5]);
@@ -29,7 +30,7 @@ const next=reveal({paper:"linen",alt:"Sechs unabhängige Würfe eines fairen Wü
    if(model.done)group(ctx,{opacity:m.range(2.4,3.1)},()=>{
      label(ctx,"3 von 6 sind ungerade",380,378,{color:p.ink,size:26});
    });
- }});
+ });}});
 exercise({decoration:false,lead:"„Eine ungerade Zahl ist überfällig“, sagt Nora. Der Würfel ist fair, und kein Wurf beeinflusst den nächsten.",
  steps:[{tag:"Würfel",widget:next,title:"Hat Nora recht?",
   question:"Die letzten sechs Würfe waren 6, 4, 4, 2, 6 und 2. Wie groß ist die Chance auf eine ungerade Zahl im nächsten Wurf?",

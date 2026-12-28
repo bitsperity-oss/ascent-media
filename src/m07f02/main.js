@@ -51,12 +51,18 @@ function rows({ctx,m,p}){
 
 function general({ctx,p,m}){
   const left=113, unit=85, middle=left+5*unit;
-  const t=m.range(106,111);
+  const t=m.range(106,111),joined=m.range(112,114);
   const positions=[80,174,268];
   positions.forEach((y,i)=>{
-    const end=middle+(i===0&&t<1?-unit:0);
+    const end=middle+(i===0&&joined<1?-unit:0);
     box(ctx,left,y-26,end-left,52,p.soft,6,p.ink);
-    label(ctx,i===0&&t<1?"n − 1":"n",left+(end-left)/2,y,{size:36,color:p.ink,face:"Fraunces"});
+    group(ctx,{opacity:i===0&&joined<1?1-Math.min(1,2.4*joined):1},()=>
+      label(ctx,i===0&&joined<1?"n − 1":"n",left+(end-left)/2,y,{size:36,color:p.ink,face:"Fraunces"}));
+    // The brick stays visible in the gap while the longer bar grows out of both.
+    if(i===0&&joined>0&&joined<1)group(ctx,{opacity:joined},()=>{
+      box(ctx,left,y-26,middle-left,52,p.soft,6,p.ink);
+      group(ctx,{opacity:Math.max(0,2*joined-1)},()=>label(ctx,"n",left+(middle-left)/2,y,{size:36,color:p.ink,face:"Fraunces"}));
+    });
     if(i===0&&t<1){
       line(ctx,[[end+2,y-26],[middle,y-26],[middle,y+26],[end+2,y+26]],p.mark,2,[6,4]);
       label(ctx,"−1",middle-unit/2,y,{size:24,color:p.mark});
@@ -65,7 +71,7 @@ function general({ctx,p,m}){
   line(ctx,[[middle,22],[middle,311]],p.ink,1.5,[4,6]);
   const x=mix(middle,middle-unit,t)+104*Math.sin(t*Math.PI);
   const y=mix(268,80,t);
-  group(ctx,{opacity:1-m.range(112,114)},()=>{
+  group(ctx,{opacity:1-joined},()=>{
     box(ctx,x,y-26,unit,52,p.mark,5);
     label(ctx,"+1",x+unit/2,y,{size:31,color:p.paper});
   });

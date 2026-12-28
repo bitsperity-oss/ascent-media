@@ -7,6 +7,20 @@ import { label,box,line } from "../../shared/math/view/draw.js";
 import { catchment } from "../../shared/math/models/catchment.js";
 
 const rain=catchment({area:3,depth:8,loss:25});
+const other=catchment({area:5,depth:6,loss:20});
+const roof=reveal({paper:"night",duration:3.7,alt:"Fünf gleich große Quadratmeter, auf jedem eine Wasserschicht von 6 mm. Daneben steht: 24 l im Tank.",
+  explain:({done})=>done?"Von 30 l Regen erreichen 24 l den Tank. Sechs Liter fehlen, das ist ein Fünftel.":"Der ganze Regen liegt als Balken oben. Darunter steht, wie viel davon im Tank ankommt.",
+  paint({ctx,p,m,model}){
+    if(model.show)return budget(ctx,p,other,{separate:m.range(.25,1.9),add:m.range(2,3.55),show:Boolean(model.done)});
+    for(let i=0;i<5;i++){
+      const x=70+126*i;
+      box(ctx,x,76,116,150,p.soft,3,p.ink);
+      for(let j=1;j<=6;j++)line(ctx,[[x+14,78+j*14],[x+102,78+j*14]],p.other,4);
+      label(ctx,"1 m²",x+58,199,{size:26,color:p.ink});
+    }
+    label(ctx,"6 mm auf jedem Quadratmeter",380,278,{size:30,color:p.ink,face:"Fraunces"});
+    label(ctx,"24 l im Tank",380,332,{size:30,color:p.mark,face:"Fraunces"});
+  }});
 shortTest({decoration:false,lead:"Über einer waagerechten Fläche von 3 m² fallen gleichmäßig 8 mm Regen. Am Ende der Rinne messen wir 18 Liter.",
  steps:[
   {tag:"Wasserbilanz",title:"Wie viel fehlt auf dem Weg?",
@@ -51,7 +65,7 @@ shortTest({decoration:false,lead:"Über einer waagerechten Fläche von 3 m² fal
        {wrong:"Kannst du mit nur zwei Mengen entscheiden, ob Wasser in der Rinne blieb oder an ihr vorbeifloss?"})],
    hint:"Vergleiche, wie oft 6 l in 24 l und in 18 l passen. Suche zwei mögliche Wege für das fehlende Wasser.",
    solution:"6/18 = 1/3. Der Zulauf müsste um ein Drittel zunehmen. Ob etwa Wasser an der Fläche haftet oder seitlich abläuft, kann erst eine weitere Beobachtung klären."}],
- ending:"Ein Viertel von 24 und ein Drittel von 18 bezeichnen dieselben sechs Liter. Die Bezugsgröße gehört zur Aussage."}, {title:"Eine andere Regenrinne",
+ ending:"Ein Viertel von 24 und ein Drittel von 18 bezeichnen dieselben sechs Liter. Die Bezugsgröße gehört zur Aussage."}, {title:"Eine andere Regenrinne",widget:roof,
   question:"Auf eine waagerechte Fläche von 5 m² fallen gleichmäßig 6 mm Regen. Ein leerer Tank fängt davon 24 l auf. Wie viel fällt insgesamt auf die Fläche und welcher Anteil davon erreicht den Tank nicht?",
   fields:[number("total","Gesamtmenge",30,{unit:"l",wrong:"Ein Millimeter auf jedem Quadratmeter entspricht einem Liter."}),
     number("loss","Fehlender Anteil in Prozent",20,{unit:"%",wrong:"Was fehlt bis zur Gesamtmenge? Beziehe den Verlust auf die gesamte Regenmenge."})],
