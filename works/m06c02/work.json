@@ -1,0 +1,32 @@
+{
+  "name": "m06c02",
+  "title": {
+    "de": "Stücke mit demselben Namen"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.95,
+  "summary": {
+    "de": "Zwei Achtel vor und drei weiter. Ein Käfer macht aus derselben Strecke eine Summe, einen Unterschied und eine Ergänzungsaufgabe."
+  },
+  "description": {
+    "de": "Ein Weg auf dem Steg verbindet Addition und Subtraktion. Prüfe an den Kerben, warum der Nenner erhalten bleibt, worin der Unterschied zwischen Weg und Ort liegt und wie die Gegenrichtung eine Rechnung überprüft."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
