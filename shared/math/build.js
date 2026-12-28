@@ -10,12 +10,12 @@ import { direction } from "../../vision/mathematik/einstiege/index.js";
 const root=fileURLToPath(new URL("../../",import.meta.url));
 const plan=load();
 const metadata=new Map(catalog(plan).works.map(w=>[w.name,w]));
-const pad=n=>String(n).padStart(2,"0");
 const items=new Map();
 for (const topic of [...plan.bridges,...plan.years.flatMap(y=>y.topics)]) {
-  topic.works.forEach((w,i)=>{
+  // No place in the playlist: a new work must not change its neighbours.
+  topic.works.forEach(w=>{
     const format=plan.formats[w.format];
-    items.set(w.id,{topic:topic.id,number:pad(i+1),total:pad(topic.works.length),kind:format.name,seconds:w.seconds,format:w.format});
+    items.set(w.id,{topic:topic.id,kind:format.name,seconds:w.seconds,format:w.format});
   });
 }
 // Copied outside esbuild. The workshop uses this list for dependency tracing.
