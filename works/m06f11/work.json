@@ -1,0 +1,32 @@
+{
+  "name": "m06f11",
+  "title": {
+    "de": "Die vergessene Pegelmarke"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Ein Wasserstand, zwei Nullpunkte. Rette fehlende Messwerte und finde heraus, welche Vergleiche verlässlich sind."
+  },
+  "description": {
+    "de": "Zwei Zentimeterskalen durch ein zeitgleiches Wertepaar verbinden. Den Höhenunterschied der Nullmarken erschließen, über null hinweg vorwärts und rückwärts umrechnen und den Einfluss einer verrutschten Latte begründen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
