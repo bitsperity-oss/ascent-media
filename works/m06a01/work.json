@@ -1,0 +1,32 @@
+{
+  "name": "m06a01",
+  "title": {
+    "de": "Die Bohnen auf dem Tisch"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "37 Bohnen liegen lose auf dem Tuch. Welche Ordnung macht das Zählen leichter?"
+  },
+  "description": {
+    "de": "Schiebe dieselben Bohnen auf dem Tisch zusammen. Lege immer fünf oder zehn in einen Rahmen. Findest du die helle Bohne wieder? Bei einem neuen Vorrat kannst du prüfen, ob immer dieselbe Ordnung am besten passt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
