@@ -1,0 +1,32 @@
+{
+  "name": "m06d10",
+  "title": {
+    "de": "Reicht die Farbe bis zum Tor?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.6666666666666665,
+  "summary": {
+    "de": "Schätze den Farbbedarf für einen Zaun aus einer bereits gestrichenen Fläche. Plane den Einkauf mit einer angebrochenen Dose."
+  },
+  "description": {
+    "de": "Aus drei von fünf gleichen Feldern erschließt du den ganzen Anstrich. Entscheide, wie viel Farbe du wirklich noch brauchst, und überprüfe deine Einkaufsentscheidung für raueres Holz."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
