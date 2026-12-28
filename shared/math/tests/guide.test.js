@@ -56,7 +56,9 @@ test("German spelling, roles, codes, bridge and format filters compose",()=>{
   assert.deepEqual(hits("Brüche").map(h=>h.work.id),hits("Brueche").map(h=>h.work.id));
   assert.ok(hits("Brüche").length>0);
   assert.ok(hits("groessen",{grade:"Brücken"}).some(h=>h.topic.id==="V5"));
-  assert.deepEqual(hits("7f",{mode:"Faszination",subject:"Algebra"}).map(h=>h.work.id),["m07f01"]);
+  const films=topics.find(t=>t.id==="7F").works.filter(w=>w.mode==="Faszination"&&plan.fields[w.field].path[0]==="Algebra");
+  assert.ok(films.some(w=>w.id==="m07f01")&&films.some(w=>w.id==="m07f09"));
+  assert.deepEqual(hits("7f",{mode:"Faszination",subject:"Algebra"}).map(h=>h.work.id),films.map(w=>w.id));
   assert.ok(hits("97H20",{format:"Erklärfilm"}).length>0);
   assert.deepEqual(hits("",{format:"Kurztest"}).map(x=>x.work.id),quizzes.map(w=>w.id));
   assert.equal(hits("7F",{grade:"8"}).length,0);

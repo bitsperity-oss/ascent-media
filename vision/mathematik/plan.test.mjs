@@ -74,7 +74,14 @@ test('Wiedereinstieg beginnt mit der Bibliothek und dann dem Piloten', () => {
   p.status.completed.m07f01 = 'Testbeleg'
   assert.throws(() => validate(p), /Wiedereinstieg/)
   p.status.resume = null
-  assert.equal(validate(p).next, 'm07f02')
+  // Folgennamen bleiben bei Einschüben stabil. Die Playlist bestimmt den Weg.
+  const pilot = p.years.find(y => y.grade === 7).topics.find(t => t.id === '7F')
+  assert.equal(pilot.works[0].id, 'm07f01')
+  for (const { id } of pilot.works.slice(1)) {
+    assert.equal(validate(p).next, id)
+    p.status.completed[id] = 'Testbeleg'
+  }
+  assert.equal(validate(p).next, 'review-7F')
 })
 
 const broken = [

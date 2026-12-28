@@ -90,7 +90,9 @@ try{
     await p.locator(".more").click();
     assert.equal(await results.count(),24);
     await search.fill("7F");
-    assert.equal(await results.count(),8);
+    const pilot=plan.years.find(y=>y.grade===7).topics.find(t=>t.id==="7F");
+    const playable=pilot.works.filter(w=>Object.hasOwn(plan.status.completed,w.id));
+    assert.deepEqual(await results.evaluateAll(links=>links.map(a=>a.getAttribute("href"))),playable.map(w=>"#fund/"+w.id));
     await p.locator('select[name="mode"]').selectOption("Leistung");
     assert.ok(await results.count()>=3);
     await p.locator('select[name="grade"]').selectOption("8");
