@@ -93,7 +93,7 @@ sequence([
     [102,"Auch hier liegt die Kurve über der Geraden. Der Abstand beträgt rund 0,00484. Die Abweichung ist kleiner als beim gleich großen Schritt nach rechts."]
   ]},
   {paint:remove,paper:"tide",lines:[
-    [113,"Wie prüfen wir diese Beobachtung? An jeder Stelle markieren wir den vertikalen Unterschied. Die Verbindungsstücke haben verschiedene Längen."],
+    [113,"Prüfe die Vermutung. Markiere für jedes x den vertikalen Unterschied. Die Strecken sind verschieden lang."],
     [120,"Jetzt ziehen wir an jeder Stelle einen Teil der Geradenhöhe ab. Für beide Graphen genau gleich viel. Jedes Verbindungsstück behält seine Länge."],
     [128,"Das ist keine Drehung. Jede Senkrechte bleibt an ihrem Ort. Nur die beiden Höhen auf dieser Senkrechten verschieben sich."],
     [136,"Zum Schluss liegt die Gerade auf null. Die Kurve zeigt jetzt den vorzeichenbehafteten Fehler R, also Funktionswert minus Näherung."],
@@ -114,7 +114,7 @@ sequence([
   ]},
   {paint:f=>sides(f),paper:"tide",lines:[
     [199,"Jetzt fahren zwei Lupen gleichzeitig vom Berührpunkt weg. Beide haben dieselbe, hier wieder gröbere Skala."],
-    [207,"Links messen wir bei −h, rechts bei +h. Achte auf die senkrechten Strecken, während die beiden Eingaben gleich weit von null entfernt bleiben."],
+    [207,"Vergleiche die senkrechten Strecken bei −h und +h. Beide Stellen sind gleich weit von null weg."],
     [213,"Bei einem halben Schritt links ist der Fehler etwa 0,107. Rechts erreicht er schon fast 0,149."],
     [221,"Beide Fehler wachsen. Der rechte wächst schneller. Liegt das am gewählten Ausschnitt oder gilt es für jede Schrittweite h größer null?"]
   ]},
@@ -128,8 +128,8 @@ sequence([
     [229,"Vergleichen wir direkt. Der Fehler rechts minus der Fehler links heißt D von h."],
     [236,"Beide Einsen verschwinden. Der lineare Beitrag von links hat das entgegengesetzte Vorzeichen. Insgesamt bleiben minus zwei h."],
     [243,"Beim Ableiten des negativen Exponenten entstehen zwei Minuszeichen. Darum werden die Exponentialterme addiert."],
-    [250,"Die Ableitung ist ein Quadrat. Multipliziere es aus. Der gemischte Term ist minus zwei, weil die Exponentialfaktoren zusammen eins ergeben."],
-    [257,"Für positives h sind die beiden Exponentialwerte in der Differenz verschieden. Das Quadrat ist positiv."],
+    [250,"Die Ableitung ist ein Quadrat. Beim Ausmultiplizieren entsteht −2, weil die Exponentialfaktoren das Produkt 1 haben."],
+    [257,"Bei h > 0 sind die Exponentialwerte verschieden. Das Quadrat ist positiv."],
     [262,"Also wächst D von null aus streng an. Für jeden positiven Abstand zur Berührstelle ist der Fehler rechts größer."]
   ]},
   {paint:f=>sides(f,true),paper:"tide",lines:[
