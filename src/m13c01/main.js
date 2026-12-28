@@ -67,9 +67,9 @@ function limit({ctx,p,m}){
 sequence([
   {paint,paper:"night",lines:[
     [0,"Blick von oben. Ein Wald wächst vom Rand in eine kreisrunde Fläche hinein. Auf zwanzig von achtzig Quadratmetern stehen bereits Bäume."],
-    [8,"Drei Karten derselben Fläche. Drei mögliche Geschichten. Gold umrandet die freie Mitte. Der dunkle Ring außen zählt als bewachsen."],
+    [8,"Drei Karten derselben Fläche. Drei Geschichten. Der goldene Rand umfasst die freie Mitte. Außen wächst der Wald."],
     [15,"Nach einem Jahr sind auf allen Karten dreißig Quadratmeter bewachsen. Die gestrichelte Linie erinnert an den vorigen Rand."],
-    [22,"Links kommen jedes Jahr zehn Quadratmeter hinzu. In der Mitte wächst der Bestand um die Hälfte. Rechts schließt sich ein Sechstel der noch offenen Fläche."],
+    [22,"Jedes Jahr kommen links 10 m² hinzu. Mittig wächst der Bestand um 50 %. Rechts schließt sich 1/6 der Lücke."],
     [29,"Im zweiten Jahr trennen sich die Wege. Von links nach rechts kommen zehn, fünfzehn und rund acht Quadratmeter hinzu."],
     [38,"Achte auf den Abstand zwischen der alten und der neuen Grenze. Wir vergleichen Flächen. Auch der Umfang des freien Kreises verändert sich."],
     [46,"Nach drei Jahren ist in der Mitte kaum noch Licht. Wo der Zuwachs vom freien Raum abhängt, wächst der Wald immer langsamer."],
@@ -77,6 +77,6 @@ sequence([
   ]},
   {paint:limit,paper:"night",lines:[
     [64,"Was verspricht der feste Faktor für das vierte Jahr? Rechne weiter, obwohl die freie Mitte fast verschwunden ist."],
-    [71,"Mehr als achtzig Quadratmeter gibt es hier nicht. An der Lichtung scheitert die Regel, obwohl der Anfang so gut passte."]
+    [71,"Auf der Lichtung gibt es nur 80 m². Hier scheitert die Regel, obwohl sie anfangs so gut passte."]
   ]}
 ],{cover:50});
