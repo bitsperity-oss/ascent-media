@@ -57,7 +57,7 @@ sequence([
     [16,["B′ = k · (S − B)"],"k > 0"],
     [24,["B = S   ⇒   B′ = 0"],"Gleichgewicht"]
   ]),paper:"linen",lines:[
-    [37,"Schreibe die Bilanz als Differentialgleichung. B ist der Bestand in Litern. Seine Ableitung nach der Zeit ist die Nettorate in Litern pro Minute."],
+    [37,"Formuliere die Bilanz als Differentialgleichung. B misst den Bestand in Litern, die Zeitableitung die Nettorate in l/min."],
     [45,"Klammere ein Zehntel aus. Die Zahl achtzig entsteht durch acht geteilt durch ein Zehntel. Multipliziere zur Probe wieder aus."],
     [53,"Wir nennen den Zielwert S und den positiven Faktor k. S wird in Bestandseinheiten gemessen, k in eins pro Zeiteinheit."],
     [61,"Bei B gleich S verschwindet die Differenz. Der Bestand hat jetzt die Änderungsrate null."]
