@@ -1,29 +1,32 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
 import { beaker,strip } from "../../shared/math/view/amount.js";
 import { fraction } from "../../shared/math/view/algebra.js";
-import { line,arrow,label,group,brace,box } from "../../shared/math/view/draw.js";
+import { line,arrow,label,group,brace,box,dot } from "../../shared/math/view/draw.js";
 import { mix } from "../../shared/math/core/numbers.js";
 
 const face={face:"Fraunces",size:35};
 function cups({ctx,p,m}){
-  const u=245,y=346,a=1/5;
+  const u=245,y=346,a=1/5,pour=2*a,step=u*pour;
+  const settled=[8,18,27],show=i=>m.range(settled[i],settled[i]+2);
   beaker(ctx,p,{x:184,y,w:118,unit:u,capacity:1.28,volume:6*a,parts:5,markers:[0,1]});
-  const rise=m.range(3,8)+m.range(14,18)+m.range(23,27);
-  const x=mix(564,372,m.range(3,8));
-  const dist=Math.max(0,rise-1);
-  const bottom=y-dist*2*u*a;
+  const x=mix(564,372,m.range(3,settled[0]));
+  const bottom=y-step*(m.range(14,settled[1])+m.range(23,settled[2]));
   for(let i=0;i<3;i++){
-    const f=m.range(8+i*9,11+i*9);
-    group(ctx,{opacity:f},()=>{
-      const v=y-98*i;
-      box(ctx,312,v-98,120,98,p.soft,5,p.other);
-      label(ctx,i+1,372,v-49,{...face,color:p.other});
-      line(ctx,[[243,v-98],[484,v-98]],p.other,2,[7,5]);
+    group(ctx,{opacity:show(i)},()=>{
+      const v=y-step*(i+1);
+      box(ctx,312,v,120,step,p.soft,5,p.other);
+      line(ctx,[[243,v],[484,v]],p.other,2,[7,5]);
     });
   }
   group(ctx,{opacity:1-m.range(28,30)},()=>{
-    beaker(ctx,p,{x,y:bottom,w:118,unit:u,capacity:.4,volume:.4,parts:5,markers:[],fill:"#c37a32"});
+    beaker(ctx,p,{x,y:bottom,w:118,unit:u,capacity:pour,volume:pour,parts:5,markers:[],fill:"#c37a32"});
     label(ctx,"⅖ l",x+123,bottom-45,{...face,color:p.mark});
+  });
+  // Number the stationary portions above the moving amber cup.
+  for(let i=0;i<3;i++)group(ctx,{opacity:show(i)},()=>{
+    const v=y-step*(i+.5);
+    dot(ctx,372,v,24,p.paper,p.other,1.8);
+    label(ctx,i+1,372,v,{...face,size:32,color:p.other});
   });
   group(ctx,{opacity:m.range(30,34)},()=>{
     label(ctx,"3 Becher",590,180,{...face,color:p.mark});
@@ -113,8 +116,10 @@ sequence([
   {paint:cups,paper:"tide",lines:[
     [0,"Im großen Gefäß stehen sechs Fünftelliter Wasser. Ein kleiner Messbecher fasst genau zwei Fünftelliter."],
     [6,"Die Gefäße haben dieselbe Grundfläche. Darum können wir mit der Höhe des kleinen Bechers direkt an der großen Skala messen."],
-    [13,"Der erste Schritt reicht bis zwei Fünftel. Setze dort wieder an, ohne Lücke und ohne Überlappung.","2/5 l + 2/5 l = 4/5 l"],
-    [22,"Für den dritten Schritt bleibt noch einmal genau dieselbe Höhe. Die obere Wasserlinie ist erreicht.","4/5 l + 2/5 l = 6/5 l"],
+    [13,"Setze beim ersten Strich wieder an. Lass weder Lücke noch Überlappung.","2/5 l + 2/5 l"],
+    [18,"Zwei Becher reichen bis vier Fünftel.","2/5 l + 2/5 l = 4/5 l"],
+    [22,"Wird der dritte Schritt genau bis zur Wasserlinie reichen?","4/5 l + 2/5 l"],
+    [27,"Die Kante trifft die Wasserlinie.","4/5 l + 2/5 l = 6/5 l"],
     [30,"Drei Becher passen hinein. Die Frage lautete, wie oft eine gegebene Menge in einer anderen steckt. Das ist eine Bedeutung der Division.","6/5 l ÷ (2/5 l) = 3"]
   ]},
   {paint:measure,paper:"linen",lines:[
