@@ -3,6 +3,11 @@ import { contrastMeter } from "./contrast.js";
 import { layerProbe } from "./layers.js";
 const {target}=contrastMeter();
 
+// Check the subtitle area and the transcript too. A diagram expression
+// passed as a plain caption used to be coerced silently to an object tag.
+export const invalidFilmText=text=>typeof text!=="string"||
+  /\b(?:NaN|Infinity|undefined)\b|\\(?:frac|sqrt)\b|\[object Object\]/.test(text);
+
 // Playwright probe for a built, paused film. Capture the text actually drawn
 // on the main canvas. No hooks, metrics or debugging UI ship in a work.
 // Each sample is at an absolute time, including in reduced-motion mode.
@@ -70,7 +75,7 @@ export function inkHints({ink,w,h,ratio,t}){
   const area=a=>(a.r-a.l)*(a.b-a.t);
   const items=ink.filter(a=>area(a)>=2&&a.alpha>=.77);
   for(const [i,a] of items.entries()){
-    if(/\b(?:NaN|Infinity|undefined)\b|\\(?:frac|sqrt)\b/.test(a.text))bugs.push(a.text);
+    if(invalidFilmText(a.text))bugs.push(a.text);
     const size=a.px*ratio;
     if(size<9)small.push([a.text,+size.toFixed(1)]);
     const crop=Math.max(-a.t,-a.l,a.r-w,a.b-h)*ratio;
@@ -98,6 +103,7 @@ export function inkHints({ink,w,h,ratio,t}){
   return {t,overlaps,clips,bugs,small,labels:items.length,checked:checked.length,faint,...review};
 }
 export function cutHints({samples,...row}){
+  if([row.caption,row.math,row.alt??""].some(invalidFilmText))throw Error("Unlesbarer Filmtext bei "+row.at+" s");
   const textRate=Array.from(row.caption).length/row.len;
   const fullRate=textRate+Array.from(row.math).length/row.len;
   return {...row,probes:samples.map(inkHints),

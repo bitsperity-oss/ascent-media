@@ -3,7 +3,7 @@ import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { mkdir,readFile,writeFile } from "node:fs/promises";
 import { installInk,inspectStep } from "./ink.js";
-import { stepHints } from "./film-probe.js";
+import { stepHints,invalidFilmText } from "./film-probe.js";
 import { contrastMeter } from "./contrast.js";
 import { existsSync } from "node:fs";
 import { player } from "./server.js";
@@ -92,6 +92,7 @@ async function tour(id,{size,lang,calm}){
       await frame.locator('.film-nav button[aria-label="Pause"]').click();
       cues=await frame.locator(".script time").allTextContents();
       assert.ok(cues.length>1);
+      assert.ok(!invalidFilmText(await frame.locator(".script").textContent()),id+" · Unlesbarer Filmtext im Transkript");
       const target=Number(await frame.locator("main").getAttribute("data-cover"))||Math.min(work.seconds/3,10);
       await jump(target);
     }

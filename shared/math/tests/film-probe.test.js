@@ -17,6 +17,15 @@ test("German words for zero are valid, leaked JS and TeX are errors",()=>{
   const hints=inkHints({w:500,h:100,t:14,ratio:1,ink:labels.map((s,i)=>ink(s,50*i,20))});
   assert.deepEqual(hints.bugs,labels.slice(3));
 });
+test("formula objects must not leak into a rendered caption or transcript",()=>{
+  const shot={caption:"Flächeninhalt",math:"A = (g · h) : 2",samples:[],at:49,len:7};
+  for(const field of ["math","caption","alt"]){
+    for(const text of ["A,=,[object Object]",["A","=",{kind:"fraction"}],"x = undefined"]){
+      assert.throws(()=>cutHints({...shot,[field]:text}),/Filmtext bei 49 s/);
+    }
+  }
+  assert.equal(cutHints(shot).dense,false);
+});
 test("caption pacing is a review flag, counting symbols as code points",async()=>{
   const short={caption:"𝑥".repeat(17),math:" ",len:1,samples:[]};
   const pass=cutHints(short);
