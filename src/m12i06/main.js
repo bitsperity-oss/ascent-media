@@ -71,8 +71,8 @@ function calculation({ctx,p,m}){
 sequence([
   {paint:pond,paper:"night",lines:[
     [0,"Wo treffen sich die beiden Stege über dem Teich? Von oben gibt es scheinbar eine eindeutige Antwort."],
-    [8,"Beim Kippen siehst du die Lücke. Die Stege liegen auf verschiedenen Höhen. Wir betrachten nur ihre Mittellinien und verlängern beide in Gedanken."],
-    [16,"Diese Geraden schneiden sich nicht und sind nicht parallel. Sie heißen windschief. Die senkrechte Verbindung hier am Teich steht auf beiden Wegen im rechten Winkel."]
+    [8,"Kippe die Ansicht. Die Stege liegen verschieden hoch. Verlängere ihre Mittellinien gedanklich zu Geraden."],
+    [16,"Geraden ohne Schnittpunkt, die nicht parallel sind, heißen windschief. Die Verbindung hier am Teich steht senkrecht auf beiden."]
   ]},
   {paint:search,paper:"linen",lines:[
     [25,"Auch zwei schräg im Raum laufende Geraden können windschief sein. Wie kurz kann eine Strecke mit einem Ende auf jeder der beiden werden?"],
@@ -91,13 +91,13 @@ sequence([
     [91,"Teile durch die Länge von n und nimm den Betrag. Diese feste Länge ist eine Untergrenze für alle Verbindungen. Wird sie erreicht?"]
   ]},
   {paint:invariant,paper:"linen",lines:[
-    [100,"Jeder Verbindungsvektor hat den festen Lotanteil und einen Rest senkrecht dazu. Nach Pythagoras erhöht jeder Rest mit positiver Länge die Gesamtstrecke."],
+    [100,"Jede Verbindung hat denselben Lotanteil. Jeder Rest senkrecht dazu mit positiver Länge verlängert sie nach Pythagoras."],
     [108,"Der Rest liegt in der von u und v aufgespannten Richtungsebene. Er ist also eine Linearkombination aus u und v."],
     [116,"Durch die Wahl von t und s können wir beide Anteile des Rests genau ausgleichen. Dann bleibt das gemeinsame Lot. Die Unabhängigkeit macht diese Wahl eindeutig."]
   ]},
   {paint:rows([[0,"g(t) = (t | t | 0)"],[7,"h(s) = (2 | 2 + s | 3 + s)"],[15,"A = (0 | 0 | 0)    B = (2 | 2 | 3)"]]),paper:"tide",lines:[
     [125,"Jetzt rechnen wir die schrägen Wege durch. Auf g wächst x mit y, die Höhe bleibt null. Auf h bleibt x gleich zwei, y und z wachsen zusammen."],
-    [133,"Für einen Schnitt müssten t gleich zwei und s gleich minus drei gelten. Dann wäre y zugleich zwei und minus eins. Die nicht parallelen Geraden sind windschief."],
+    [133,"Ein Schnitt verlangt t = 2 und s = −3. Dann wäre y zugleich 2 und −1. Die Geraden sind auch nicht parallel, also windschief."],
     [141,"Als Verbindung reicht zunächst der Weg zwischen den Startpunkten. B minus A ist zwei, zwei, drei."]
   ]},
   {paint:calculation,paper:"clay",lines:[
