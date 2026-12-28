@@ -1,0 +1,32 @@
+{
+  "name": "m06j03",
+  "title": {
+    "de": "Der Plan unter dem Dach"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Solid Geometry"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 3.466666666666667,
+  "summary": {
+    "de": "Baue nach zwei Umrissen und verstecke weitere Würfel, ohne dass sich die Ansichten verändern."
+  },
+  "description": {
+    "de": "Den Grundriss mit Stapelhöhen lesen und Vorderansicht und rechte Ansicht verknüpfen. Zwei gleich sparsame Pläne zulassen, eine einzelne Säule verändern und mit zwei konkreten Bauten erklären, warum die Umrisse allein die Anzahl der Würfel nicht festlegen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

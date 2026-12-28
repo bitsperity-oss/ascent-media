@@ -1,0 +1,3 @@
+.tower-plan button:disabled{opacity:1;background:transparent;color:var(--pine);border-style:dashed}
+.tower-plan button:enabled{border:2px solid var(--pine)}
+.tower-plan button:focus-visible{outline-offset:1px}
