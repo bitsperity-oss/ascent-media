@@ -1,0 +1,32 @@
+{
+  "name": "m07f09",
+  "title": {
+    "de": "Denk dir eine Zahl"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Expressions"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 2.8666666666666667,
+  "summary": {
+    "de": "Ein Zaubertrick kennt dein Ergebnis, aber nicht deine Zahl. Wie geht das?"
+  },
+  "description": {
+    "de": "Du denkst dir eine Zahl, rechnest vier kleine Schritte und am Ende bleibt immer drei. Der Film packt deine Zahl in einen Beutel und zeigt, warum der Trick mit jeder Zahl klappt. Danach weißt du, wofür Buchstaben beim Rechnen gut sind, und kannst dir einen eigenen Trick bauen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
