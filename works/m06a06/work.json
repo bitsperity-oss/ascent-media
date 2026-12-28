@@ -1,0 +1,32 @@
+{
+  "name": "m06a06",
+  "title": {
+    "de": "Der Rest wandert weiter"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 2.4,
+  "summary": {
+    "de": "Beim Teilen durch 24 wird jeder Rest an der nächsten Stelle gebraucht."
+  },
+  "description": {
+    "de": "Aus fünf übrigen Hundertern werden fünfzig Zehner. Auf dem Teilbrett mit je 24 Plätzen entsteht Schritt für Schritt eine schriftliche Division. In der zweiten Rechnung bekommt die Null einen festen Platz. Beide Ergebnisse werden geprüft."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
