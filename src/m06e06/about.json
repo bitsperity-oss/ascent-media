@@ -1,0 +1,32 @@
+{
+  "name": "m06e06",
+  "title": {
+    "de": "Zwei kleine Strecken, ein Rechteck"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.1666666666666665,
+  "summary": {
+    "de": "Finde das Komma im Produkt 1,25 · 0,4. Mit vier verschobenen Stoffstücken prüfst du die Fläche des Tuchs."
+  },
+  "description": {
+    "de": "Ein Quadratmeter zerfällt in Zehntelstreifen, Hundertstelquadrate und Tausendstelrechtecke. Du verfolgst die schriftliche Multiplikation und siehst, wie sich genau dieselbe Fläche zu einem halben Quadratmeter legen lässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
