@@ -126,6 +126,27 @@ export const walks={
     last:"Lege die Streifen noch einmal auf −2 und +2. Lass sie jetzt liegen. Bei Hochwasser schreibst du links +1 auf. Was steht rechts, und worin stimmen beide Messungen überein?",
     explain:"Links steigt der Wert um drei Zentimeter. Rechts geht es von +2 auf +5, ebenfalls drei Zentimeter nach oben. Beim Vergleich zweier Zeitpunkte fällt der feste Unterschied der Nullmarken weg.",
     next:"Bei der nächsten Fahrt hält der Aufzug auf mehreren Etagen. Welcher Pfeil zeigt, wo du am Ende gelandet bist?"
+  },
+  "6G":{
+    name:"Saat und Ernte",field:"ratio",
+    kit:"36 Bohnen oder kleine Steine. Wenn du noch die 37 vom Bohnentisch hast, leg die gesprenkelte zur Seite. Mit Punkten auf Papier geht es auch.",
+    steps:[
+      {id:"m06g04",name:"Vergrößere das Beet",
+        task:"Beginne mit vier Reihen zu je sechs Bohnen. Lege zwei weitere Reihen dazu. In jede neue Reihe kommen wieder sechs Bohnen.",
+        cue:"Zeig, was bei diesem Umbau gleich bleibt. Im Film wird die Saat für jede Reihe gewogen.",
+        check:"Die sechs Bohnen pro Reihe bleiben gleich. Für zwei weitere Reihen kommen zwölf Bohnen dazu. Im Film bleibt die Masse pro Reihe gleich, deshalb wächst auch die gesamte Masse mit der Zahl der Reihen."},
+      {id:"m06g05",name:"Keine Bohne kommt dazu",
+        task:"Nimm die zwei neuen Reihen wieder weg. Lege aus den 24 Bohnen zuerst drei gleich große Gruppen, dann sechs. Jetzt dürfen keine Bohnen dazukommen.",
+        cue:"Du hast doppelt so viele Gruppen. Was passiert mit der Zahl der Bohnen pro Gruppe? Erkläre es durch Teilen einer Gruppe.",
+        check:"Du teilst jede der drei Achtergruppen in zwei Vierergruppen. So bekommst du sechs gleich große Gruppen, obwohl die Gesamtzahl bei 24 bleibt. Bei der Apfelernte übernehmen die Kisten die Rolle der Gruppen."},
+      {id:"m06g06",name:"Wann soll die Pumpe aus?",
+        task:"Eine Pumpe fördert drei Liter pro Minute. Stell eine zweite gleiche daneben. Zuerst sollen beide drei Minuten laufen. Danach beginnt ein neuer Versuch mit leerem Fass und dem Ziel, genau 24 Liter zu sammeln.",
+        cue:"Wann verdoppelt sich die Wassermenge? Wann halbiert sich die Zeit? Sag jeweils dazu, was du festhältst.",
+        check:"Bei gleicher Zeit kommen 18 statt 9 Liter zusammen. Für dieselben 24 Liter brauchen zwei Pumpen vier statt acht Minuten. Das klappt nur, solange beide zusammen tatsächlich doppelt so schnell fördern."}
+    ],
+    last:"Im Fass sind noch sechs Liter. Beide Pumpen teilen sich einen Schlauch und schaffen zusammen nur vier Liter pro Minute. Rufst du nach vier Minuten schon „Stopp“, wenn du 24 Liter brauchst?",
+    explain:"Noch nicht. Nach vier Minuten hast du 6 + 4 · 4 = 22 Liter. Für die fehlenden zwei Liter musst du die Pumpen noch eine halbe Minute laufen lassen.",
+    next:"Wie lange braucht ein ganzes Becken? Denk dir für jede Minute und jeden Wasserhahn eine kleine Portion Wasser."
   }
 };
 export function prepareTrials(topics,plan){
