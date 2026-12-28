@@ -57,6 +57,17 @@ Gießt alles zurück. Markiert 400 ml am Messbecher. „Wenn wir immer bis dorth
 **Später, ohne Becher**
 „Nach drei Vierteln des Weges sind 40 Minuten vergangen. Das Tempo bleibt gleich. Wie lange dauert der ganze Weg?“ Lasst auch eine Rechnung nur in Minuten gelten und vergleicht sie dann mit dem Weg über Stunden. 40 Minuten sind 2/3 Stunde, ein Viertel dauert 2/9 Stunde, der ganze Weg 8/9 Stunde, also 53 Minuten und 20 Sekunden. Frag nach der Probe. Bei gleichem Tempo entfallen drei Viertel der Gesamtzeit auf den ersten Abschnitt.
 
+## Eine Zahl zwischen zwei Strichen · 6E
+
+**Mit der Messlupe, etwa sieben Minuten**
+Bei **6E01 · Die Lupe auf dem Lineal** kann das Kind selbst einstellen, welcher Millimeter vergrößert wird. Gib ihm zuerst Zeit zum Ausprobieren. „Kannst du die rote Marke auf 0,40 cm bringen? Findest du denselben Punkt noch einmal mit einem anderen Ausschnitt?“ Im Abschnitt von 0,3 bis 0,4 sind das zehn feine Schritte, im nächsten Abschnitt null. „Wo wäre die Vier, wenn da 0,04 cm stünde?“ Vor dem Aufklappen eine Vermutung zeigen lassen. **6E02** macht den Unterschied auf dem Stellenwertbrett sichtbar.
+
+**Auf einem Kassenzettel**
+Schreibt 1,76 € und 48 ct nebeneinander. Wie viel kosten beide Dinge zusammen? Nehmt zum Prüfen **6E05**. Haltet vor dem Tauschen der Zehncentstücke an und fragt, was die kleine Eins in der Rechnung mit den Münzen zu tun hat. Eine Rechnung ganz in Cent ist ein gleichwertiger Weg.
+
+**Später, ohne Messlupe**
+„Auf einem Wegweiser steht 0,8 km, gerundet auf Zehntelkilometer. Könnte der Weg 749 m, 750 m oder 850 m lang sein?“ Bei kaufmännischer Rundung passt nur 750 m. Der Bereich beginnt genau dort und endet vor 850 m. Wenn das Kind beide Ränder einschließt, vergleicht **6E09 · Wie genau sind zwei Meter?** und prüft dann den Wegweiser erneut. Wer selbst einen Grenzfall erfinden möchte, kann mit den beiden Waagen in **6E11** weiterarbeiten.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
