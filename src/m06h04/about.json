@@ -1,0 +1,33 @@
+{
+  "name": "m06h04",
+  "title": {
+    "de": "Die kürzeste Brücke"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Geometric Loci"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Hilf beim Bau eines Stegs und finde mit einer Spiegelung heraus, warum das Lot den kürzesten Weg liefert."
+  },
+  "description": {
+    "de": "Am geraden Uferabschnitt Strecke, Strahl und Gerade unterscheiden. Die kürzeste Entfernung von einem Punkt zu einer Geraden über einen gespiegelten Weg begründen. Gleiche Lote zwischen parallelen Geraden vergleichen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
