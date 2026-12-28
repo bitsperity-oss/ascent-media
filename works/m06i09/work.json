@@ -1,0 +1,32 @@
+{
+  "name": "m06i09",
+  "title": {
+    "de": "Der Weg außen herum"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.8666666666666667,
+  "summary": {
+    "de": "Gehe um eine Nische herum, schätze die Fläche einer Rundung und entdecke, wie ein Zentimeter beim Runden verloren geht."
+  },
+  "description": {
+    "de": "Bei einer Aussparung Fläche und Rand getrennt untersuchen. Halbe Kreisflächen mit ganzen und angeschnittenen Quadratmetern abschätzen. Die Messlinie im Inneren vom Zaun unterscheiden, zwei Halbkreise zusammenfassen und erst am Schluss auf Zentimeter runden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
