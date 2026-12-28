@@ -8,6 +8,7 @@ import { mkdir } from "node:fs/promises";
 import assert from "node:assert/strict";
 
 const plan=load(),count=[...plan.years.flatMap(y=>y.topics),...plan.bridges].flatMap(t=>t.works).filter(w=>Object.hasOwn(plan.status.completed,w.id)).length;
+const has=id=>plan.years.flatMap(y=>y.topics).find(t=>t.id===id)?.works.some(w=>Object.hasOwn(plan.status.completed,w.id));
 const chosen=process.argv.slice(2);
 const sizes=[[1280,800],[390,844]].flatMap(([w,h])=>
   ["de","en"].flatMap(lang=>[false,true].map(calm=>[w,h,lang,calm])));
@@ -39,7 +40,7 @@ try{
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),width,key);
     };
     const shot=async label=>p.screenshot({path:out+"/"+key+"-"+label+".png"});
-    const loaded=grade=>p.locator('.landscape[aria-busy=false] canvas[data-level="'+(grade-7)+'"]').waitFor();
+    const loaded=grade=>p.locator('.landscape[aria-busy=false] canvas[data-level="'+(grade-6)+'"]').waitFor();
     await p.goto(address+"?language="+lang+"#7F");
     await p.locator("article button").first().waitFor();
     assert.equal(requests.some(url=>/descriptions|guide(-map)?\.js/.test(url)),false);
@@ -50,35 +51,36 @@ try{
     assert.equal(workers,fallback?0:1);
     const canvas=p.locator(".landscape canvas");
     const scale=p.locator(".scale-nav a");
-    assert.equal(await scale.count(),7);
-    for(const grade of [7,8,9,10,11,12,13]){
-      if(grade!==7)await scale.nth(grade-7).click();
+    assert.equal(await scale.count(),plan.years.length);
+    for(const [index,{grade,question}] of plan.years.entries()){
+      await scale.nth(index).click();
       await loaded(grade);
       await check();
-      assert.equal(await p.locator(".year-info h2").textContent(),plan.years[grade-7].question);
+      assert.equal(await p.locator(".year-info h2").textContent(),has(grade+"A")?question:views[index][0]);
       assert.equal(await p.locator(".scale").textContent(),(.5*2**(grade-7)).toLocaleString("de-DE")+" m");
-      assert.ok((await canvas.getAttribute("aria-label")).includes(views[grade-7][0]));
-      assert.equal(await p.locator(".corners").isVisible(),grade>7);
-      assert.equal(await p.locator(".year-actions a").first().getAttribute("href"),"#"+grade+"A");
-      assert.equal(await p.locator(".year-actions a").last().getAttribute("href"),"#"+grade+"L");
+      assert.ok((await canvas.getAttribute("aria-label")).includes(views[index][0]));
+      assert.equal(await p.locator(".corners").isVisible(),grade>6);
+      const offered=[grade+"A",grade+"L"].filter(has).map(id=>"#"+id);
+      assert.deepEqual(await p.locator(".year-actions a").evaluateAll(els=>els.map(a=>a.hash)),offered);
+      if(grade===6)assert.equal(await p.locator(".measure span").first().textContent(),"2,25 m × 1,25 m = 2,8125 m²");
       await p.locator(".scale-fact summary").click();
-      assert.equal(await p.locator(".scale-fact p").innerText(),views[grade-7][3]);
+      assert.equal(await p.locator(".scale-fact p").innerText(),views[index][3]);
       await p.locator(".scale-fact summary").click();
-      if([7,9,11,13].includes(grade))await shot("map"+grade);
+      if([6,7,9,11,13].includes(grade))await shot("map"+grade);
     }
     await scale.first().click();
-    await loaded(7);
+    await loaded(6);
     await p.evaluate(()=>{location.hash="tal/13";});
     await p.locator(".year-info small").filter({hasText:"Klasse 13"}).waitFor();
     await p.evaluate(()=>{location.hash="tal/9";});
     await loaded(9);
     for(const [i,s] of strands.entries()){
       await p.locator(".strand-nav button").nth(i).click();
-      assert.deepEqual(await p.locator(".journey li a").evaluateAll(els=>els.map(a=>a.hash)),s.steps.map(([id])=>"#"+id));
+      assert.deepEqual(await p.locator(".journey li a").evaluateAll(els=>els.map(a=>a.hash)),s.steps.filter(([id])=>has(id)).map(([id])=>"#"+id));
     }
     await p.locator(".strand-nav button").nth(1).click();
     await shot("strand");
-    await p.locator(".journey li a").first().click();
+    await p.locator('.journey li a[href="#7F"]').click();
     await p.locator("#shelf > h2").filter({hasText:"Buchstaben als Zahlen"}).waitFor();
     await p.locator("#find").click();
     const search=p.locator(".finder input"),results=p.locator(".matches .hit");

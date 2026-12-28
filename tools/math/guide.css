@@ -9,7 +9,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{o
 #guide>*{min-width:0}
 .valley{display:grid;grid-template-columns:1.75fr 1fr;gap:4%;align-items:start}
 .atlas,.year-info{min-width:0}
-.scale-nav{margin-bottom:13px;display:grid;grid-template-columns:repeat(7,1fr)}
+.scale-nav{margin-bottom:13px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr))}
 .scale-nav a{justify-content:center;padding-inline:0;font:500 22px/1 Fraunces,Georgia,serif;font-variant-numeric:lining-nums}
 .landscape{position:relative;overflow:hidden;border-radius:18px;background:#626841;box-shadow:0 10px 24px #3a2a0c1c}
 .landscape canvas{width:100%;height:auto;aspect-ratio:9/5;display:block}

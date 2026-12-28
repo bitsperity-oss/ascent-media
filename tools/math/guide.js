@@ -1,5 +1,5 @@
 import { landscape,windowAt } from "./guide-art.js";
-import { strands,views,records,search } from "./guide-index.js";
+import { firstGrade,strands,views,records,search } from "./guide-index.js";
 
 function el(tag,text="",name=""){
   const node=document.createElement(tag);
@@ -16,7 +16,7 @@ function nav(title,name){
   node.setAttribute("aria-label",title);
   return node;
 }
-const fmt=value=>value.toLocaleString("de-DE");
+const fmt=value=>value.toLocaleString("de-DE",{maximumFractionDigits:4});
 let strand=0;
 
 export function showValley(root,topics,initial){
@@ -29,7 +29,7 @@ export function showValley(root,topics,initial){
   picture.append(canvas,inset,scale);
   const selector=nav("Klasse auf der Jahreskarte","scale-nav");
   const buttons=[];
-  for(let grade=7;grade<=13;grade++){
+  for(let grade=firstGrade;grade<firstGrade+views.length;grade++){
     const a=link("tal/"+grade,String(grade));
     a.setAttribute("aria-label","Klasse "+grade);
     selector.append(a);buttons.push(a);
@@ -54,7 +54,7 @@ export function showValley(root,topics,initial){
       const a=topic?link(id,""):el("span");
       a.append(badge,question);
       if(topic)a.append(el("small",topic.title));
-      if(current===index+7)li.className="here";
+      if(current===index+firstGrade)li.className="here";
       li.append(a);
       return li;
     });
@@ -66,11 +66,11 @@ export function showValley(root,topics,initial){
     choice.onclick=()=>{strand=i;paintSteps();};
     choices.append(choice);
   });
-  journey.append(el("h2","Eine Idee, sieben Jahre"),choices,list);
+  journey.append(el("h2","Eine Idee, acht Jahre"),choices,list);
   root.replaceChildren(layout,journey);
   let art;
   function display(grade){
-    const index=grade-7;
+    const index=grade-firstGrade;
     current=grade;
     for(const [i,button] of buttons.entries()){
       if(i===index)button.setAttribute("aria-current","page");
@@ -84,7 +84,7 @@ export function showValley(root,topics,initial){
     inset.setAttribute("aria-hidden","true");
     scale.textContent=fmt(width/9)+" m";
     measure.replaceChildren(el("span",description),
-      el("span",index?"Helle Ecken · Klasse "+(grade-1):"Dachgrundriss · 3 m²"));
+      el("span",index?"Helle Ecken · Klasse "+(grade-1):"Goldener Rahmen · 1 m²"));
     fact.open=false;
     fact.replaceChildren(el("summary",question),el("p",explanation));
     const first=topics.find(t=>t.id===grade+"A"),last=topics.find(t=>t.id===grade+"L");

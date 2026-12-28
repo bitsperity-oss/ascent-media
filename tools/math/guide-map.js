@@ -1,9 +1,9 @@
 import { mapWindow } from "../../shared/math/models/map-window.js";
-import { catchmentMap } from "../../shared/math/scenes/catchment-map.js";
+import { roofSurvey } from "../../shared/math/scenes/roof-survey.js";
 import { mapTile } from "../../shared/math/view/map-layers.js";
 
 export function renderMap({size,resolution,margin}){
-  const camera=mapWindow(size),paint=catchmentMap();
+  const camera=mapWindow(size),paint=roofSurvey();
   return key=>mapTile(camera,paint,key,{resolution,margin});
 }
 

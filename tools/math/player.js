@@ -129,7 +129,7 @@ function ending(topic) {
   section.append(label("small","Zum Abschluss der "+topic.grade+". Klasse"),label("h3","Dein Jahresbeweis"),
     label("p",proof),fold("Ein erster Gedanke",hint),fold("Den eigenen Beweis vergleichen",solution),nav,
     fold("Blick auf das ganze Jahr",zoom));
-  const mapLink=label("a","Sieben Jahre im Blick →");
+  const mapLink=label("a","Acht Jahre im Blick →");
   mapLink.href="#tal/"+topic.grade;
   mapLink.className="to-map";
   section.append(mapLink);
@@ -198,7 +198,7 @@ async function render() {
   get("error").textContent="";
   if(!topics.length) { get("error").textContent="Noch keine fertigen Werke vorhanden.";return; }
   const hash=location.hash.slice(1);
-  const valley=/^tal\/(7|8|9|10|11|12|13)$/.exec(hash);
+  const valley=/^tal\/(6|7|8|9|10|11|12|13)$/.exec(hash);
   if(valley){
     if(primer)leaveGuide();
     return overview(Number(valley[1]),ticket);

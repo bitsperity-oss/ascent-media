@@ -1,6 +1,82 @@
 // Independent practice complements the standards crosswalk. Keep the two
 // origins explicit so no author-created reference is attributed to a state.
 export const supplements={
+  "6A":[
+    ["Auf einem Beutel steht 204. In einem Karton liegen zehn Tüten mit je zehn Bohnen. Lege 204 mit möglichst wenigen Packungen. Öffne dann einen Karton, um sieben Bohnen wegzugeben. Was liegt noch da?",
+     "Anfangs zwei Kartons und vier Bohnen. Ein Karton wird zu zehn Tüten. Eine davon ergibt zehn einzelne Bohnen. Nach dem Weggeben bleiben ein Karton, neun Tüten und sieben Bohnen. 197 + 7 = 204.",["V1"]],
+    ["Denk dir eine dreistellige Zahl, die durch 3 und 5, aber weder durch 2 noch durch 9 teilbar ist. Begründe jede Bedingung an deiner Zahl.",
+     "Zum Beispiel 105. Die Endziffer 5 schließt 2 aus und sichert 5. Die Ziffernsumme 6 ist durch 3, aber nicht durch 9 teilbar. Auch 195 oder 345 gehen.",[]]
+  ],
+  "6B":[
+    ["Zeichne zwei Rechtecke. Färbe beim ersten die Hälfte und beim zweiten ein Drittel. Die beiden farbigen Flächen sollen genau gleich groß sein.",
+     "Ein Rechteck aus sechs und eines aus neun gleich großen Kästchen reichen. Färbe jeweils drei Kästchen. Ein Drittel kann genauso groß wie eine Hälfte sein, wenn sich das Ganze ändert.",[]],
+    ["Drei Kinder teilen fünf gleiche Brote. Alle sollen gleich viel bekommen. Zeichne zwei verschiedene Schnitte und schreibe die Menge für ein Kind einmal als Bruch und einmal mit einem ganzen Brot.",
+     "Jedes Brot dritteln und jedem Kind fünf Drittel geben. Oder jedem Kind zuerst einen Laib geben und die restlichen zwei dritteln. Es gibt je 5/3 Brote, also ein ganzes und zwei Drittel.",["6A"]],
+    ["Eine Strecke ist am Anfang und bei 1 markiert. Setze 5/4, 8/6 und 3/2 darauf. Finde zwischen den Punkten 5/4 und 8/6 einen weiteren Bruch.",
+     "5/4 = 30/24, 8/6 = 32/24 und 3/2 = 36/24. Dazwischen liegt zum Beispiel 31/24. Die zusätzliche Teilung verschiebt keinen Punkt.",[]]
+  ],
+  "6C":[
+    ["Ein Pfad führt 3/8 km durch Wald und 1/3 km über eine Wiese. Vor dem Haus fehlt dann noch ein Stück bis zu einem Kilometer. Wie lang ist es?",
+     "3/8 + 1/3 = 9/24 + 8/24 = 17/24. Es fehlen 7/24 km. Die drei Stücke ergeben zusammen einen Kilometer.",["6B"]],
+    ["Ein Kind behauptet, 2/7 + 3/7 sei 5/14. Zeige den Irrtum mit einer Zeichnung. Ändere nur einen Nenner rechts vom Gleichheitszeichen, damit die Aussage stimmt.",
+     "Ein einziges in Siebtel geteiltes Band reicht. Mit zwei und drei markierten Teilen sind fünf Siebtel markiert. Die Zahl der Teile wächst, die Länge eines Teils bleibt ein Siebtel.",[]],
+    ["Suche zwei verschiedene positive Brüche mit verschiedenen Nennern, deren Differenz 1/6 ist. Konstruiere danach ein zweites Paar, bei dem der größere Bruch über 1 liegt.",
+     "Zum Beispiel 1/2 − 1/3 = 1/6 und 5/4 − 13/12 = 1/6. Ein weiterer Weg ist, zu beiden Brüchen des ersten Paars 1 zu addieren.",["6B"]]
+  ],
+  "6D":[
+    ["Eine Saftflasche ist noch zu 3/5 voll. Du verbrauchst ein Drittel des verbliebenen Safts. Welcher Teil der ganzen Flasche bleibt gefüllt?",
+     "Du verbrauchst 1/3 von 3/5, also 1/5 des ganzen Flascheninhalts. Zurück bleiben 2/5. Probe mit einer Flasche von 1 l und 600 ml Inhalt.",["6C"]],
+    ["Von einer Rolle sind noch 7/8 m übrig. Für eine Schleife brauchst du 3/16 m. Wie viele Schleifen gehen und wie viel Band bleibt? Gib den Rest auch in Schleifenlängen an.",
+     "14/16 m reichen für vier Schleifen zu je 3/16 m. Es bleiben 2/16 m = 1/8 m. Das ist 2/3 einer Schleifenlänge.",["6B"]]
+  ],
+  "6E":[
+    ["Du hast 1,20 € und kaufst 0,35 kg Äpfel für 3,20 € pro kg. Schätze zuerst. Wie viel bleibt genau?",
+     "Ungefähr ein Drittel von etwas über drei Euro ist gut ein Euro. Der Einkauf kostet 0,35 · 3,20 € = 1,12 €. Es bleiben 0,08 €.",["6D"]],
+    ["Eine Anzeige hat nur Platz für vier Nachkommastellen. Bei 1/3 zeigt sie 0,3333 an. Ist dreimal die Anzeige genau eins? Erkläre den Unterschied zum dreifachen Bruch.",
+     "Dreimal 0,3333 ergibt 0,9999. Es fehlt ein Zehntausendstel. Dreimal der genaue Bruch 1/3 ist 1. Die Anzeige lässt unendlich viele weitere Dreien weg.",["6B"]]
+  ],
+  "6F":[
+    ["Ein Fisch schwimmt 2,5 m unter der Wasseroberfläche. Direkt über ihm fliegt ein Vogel 1,75 m über der Wasseroberfläche. Wie weit sind sie voneinander entfernt?",
+     "Beide Lagen auf derselben Skala markieren, bei −2,5 m und bei 1,75 m. Der Abstand ist 1,75 m − (−2,5 m) = 4,25 m.",["6E"]],
+    ["Der Wasserstand sinkt jede Stunde um 3 cm. Jetzt gilt die Marke 0. Wo stand das Wasser vor vier Stunden? Welches Produkt passt zur Rechnung?",
+     "Es stand 12 cm über der Marke. In Stunden gemessen ist der Zeitpunkt −4, die Änderung je Stunde beträgt −3 cm. Das Produkt (−4) · (−3) ist 12.",[]]
+  ],
+  "6G":[
+    ["Ein Laden senkt den Preis einer Schaufel von 20 € um 25 %. Später erhöht er den neuen Preis um 25 %. Welche Zahl steht am Ende auf dem Schild?",
+     "Zuerst gehen 5 € ab. Ein Viertel des neuen Preises von 15 € sind 3,75 €. Der Endpreis ist 18,75 €. Die beiden Viertel beziehen sich auf verschiedene Beträge.",["6D"]],
+    ["Ein Weg ist 6 km lang. Die ersten 3 km gehst du mit 3 km/h, die anderen mit 6 km/h. Wie lang bist du unterwegs und wie hoch ist das Durchschnittstempo?",
+     "Eine Stunde und eine halbe Stunde machen 1,5 Stunden. Insgesamt 6 km in 1,5 h ergeben 4 km/h. Die langsamere Hälfte dauert länger.",["6E"]]
+  ],
+  "6H":[
+    ["Zeichne zwei Geraden im Abstand von 4 cm. Markiere auf der ersten einen Baum. Wo auf der zweiten kann ein Punkt genau 5 cm vom Baum entfernt liegen?",
+     "Konstruiere die zweite Gerade mit Lot und Parallele. Ein Kreis mit 5 cm Radius um den Baum trifft sie zweimal. Mit Radius 4 cm gäbe es nur eine Lösung.",[]],
+    ["Ist ein Quadrat immer ein Drachenviereck? Verwende als Bedingung zwei Paare gleich langer benachbarter Seiten. Gilt auch die Umkehrung?",
+     "Ja, vier gleich lange Seiten lassen sich so paaren. Die Umkehrung stimmt nicht. Zum Beispiel hat eine Raute mit zwei spitzen Winkeln die geforderten Paare, aber keine rechten Winkel.",[]]
+  ],
+  "6I":[
+    ["Schneide aus einem Rechteck von 8 cm mal 6 cm an einer Ecke ein Quadrat mit 2 cm Seitenlänge heraus. Wie ändern sich Fläche und Umfang?",
+     "Die Fläche sinkt von 48 auf 44 cm². Der Umfang bleibt 28 cm. Zwei äußere Strecken zu je 2 cm entfallen und werden durch zwei ebenso lange innere Strecken ersetzt.",["6H"]],
+    ["Ein runder Teich hat 10 m Durchmesser. Ein 1 m breiter Weg führt außen herum. Wie groß ist die Fläche des Weges?",
+     "Die Radien sind 5 m und 6 m. Die Differenz der Kreisflächen ist (36 − 25) · π m² = 11π m². Das sind rund 34,56 m².",["6E"]]
+  ],
+  "6J":[
+    ["Eine verschlossene durchsichtige Kiste misst innen 40 cm mal 25 cm mal 30 cm. Ein Liter Wasser kommt hinein. Wie hoch steht das Wasser bei waagerechtem Boden? Stelle die Kiste mit einer anderen Seite nach unten und vergleiche.",
+     "Auf 1 000 cm² stehen 1 000 cm³ genau 1 cm hoch. Bei einer Bodenfläche von 25 · 30 cm² läge die gleiche Menge 4/3 cm hoch, falls die gedrehte Kiste dicht verschlossen ist.",["6I"]],
+    ["Vier Einheitswürfel liegen in einer Reihe. Dann bildest du aus ihnen ein flaches Quadrat. Wie viele Flächen kannst du jeweils von außen berühren, auch von unten?",
+     "Zusammen haben die Würfel 24 Einzelflächen. Bei drei Berührungen bleiben 24 − 6 = 18 außen. Das Quadrat hat vier Berührungen, also nur 16 Außenflächen.",["6I"]]
+  ],
+  "6K":[
+    ["An sechs Tagen wurden 4, 5, 0, 3, 5 und 13 Käfer gezählt. Bestimme Mittelwert, Median und häufigsten Wert. Begründe, warum du den Tag mit der Null nicht weglassen darfst.",
+     "Der Mittelwert ist 30/6 = 5. Sortiert stehen 4 und 5 in der Mitte. Der Median ist 4,5. Am häufigsten kommt 5 vor. Eine beobachtete Null ist ein Messwert.",[]],
+    ["Drei von zehn beschrifteten Karten zeigen eine Eiche. Du ziehst viermal mit Zurücklegen und Mischen. Jedes Mal kommt die Eiche. Ist das unmöglich? Muss jetzt eine andere Karte folgen?",
+     "Nein zu beiden Fragen. Bei jeder gut gemischten Ziehung sind wieder drei der zehn gleich wahrscheinlichen Karten Eichen. Eine kurze Serie muss nicht im gleichen Verhältnis ausfallen.",["6G"]]
+  ],
+  "6L":[
+    ["Auf einem waagerechten Quadrat von einem Meter Seitenlänge fallen 3,5 mm Regen. Im Eimer landen nur 2,8 l. Wie groß ist der Verlust in Litern und in Prozent der erwarteten Menge?",
+     "Vor Verlusten sind es 3,5 l. Es fehlen 0,7 l. Das sind 0,7 : 3,5 = 0,2 oder 20 %. Nenne eine mögliche Ursache und eine Messung, mit der du sie prüfen könntest.",["6J","6G"]],
+    ["Die Tonne fasst 10 l und enthält morgens 8 l. Mittags kommen 5 l Regen an, abends entnimmst du 4 l. Wie viel bleibt? Was ändert sich, wenn du schon vor dem Regen gießt?",
+     "Mittags laufen 3 l über. Es bleiben abends 6 l. Beim Gießen vor dem Regen sinkt die Menge zunächst auf 4 l. Am Abend sind es 9 l. Die Reihenfolge entscheidet über den Überlauf.",["6F","6K"]]
+  ],
   "13L":[
     ["Ein rechteckiger Speicher ist innen 50 cm lang, 20 cm breit und 16 cm hoch. Zeichne einen Maßstab, trage 7,5 l ein und berechne den Zusatzraum bei einer Erhöhung der Wände um 4 cm. Erläutere, was bei einer Kegelform scheitert.",
      "Die Grundfläche ist 1 000 cm². Ein Liter bildet eine 1 cm hohe Schicht. Die Marke steht bei 7,5 cm. 4 cm bringen 4 l zusätzlichen Raum. Beim Kegel wächst die Querschnittsfläche mit der Höhe über der Spitze. Die Literstriche hätten dort ungleiche Abstände.",["7L","9L"]],

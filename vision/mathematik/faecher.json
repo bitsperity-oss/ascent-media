@@ -6,6 +6,13 @@
     ],
     "msc": "97F30"
   },
+  "decimal": {
+    "path": [
+      "Arithmetic",
+      "Decimals"
+    ],
+    "msc": "97F40"
+  },
   "fraction": {
     "path": [
       "Arithmetic",
@@ -466,6 +473,30 @@
       "Approximation"
     ],
     "msc": "97N50"
+  },
+  "coordinates": {
+    "path": [
+      "Geometry",
+      "Coordinate Geometry",
+      "Cartesian Coordinates"
+    ],
+    "msc": "97G70"
+  },
+  "polygons": {
+    "path": [
+      "Geometry",
+      "Plane Geometry",
+      "Polygons"
+    ],
+    "msc": "97G40"
+  },
+  "circumference": {
+    "path": [
+      "Geometry",
+      "Length and Area",
+      "Circumference"
+    ],
+    "msc": "97G30"
   },
   "angles": {
     "path": [

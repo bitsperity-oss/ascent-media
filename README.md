@@ -2,11 +2,13 @@
 
 ## Mathematik im Tal · Mathematics
 
-[Jahrgänge 7–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [Bibliothek](shared/math/README.md)
+[Jahrgänge 6–13](vision/mathematik/README.md) · [Lehrplanstudie](vision/Mathematik.md) · [Bibliothek](shared/math/README.md)
 
-**634 deutschsprachige Werke** unter Science → Mathematics. Sieben Jahresplaylists
-mit je zwölf Themen und neun Brücken ins Vorwissen. Die 222 Filme und 412 interaktiven
-Werke reichen vom freien Spiel mit Kieseln bis zum eigenen Gutachten über einen Regenspeicher.
+**Acht Jahresplaylists** unter Science → Mathematics, je zwölf Themen und neun
+zusätzliche Brücken ins Vorwissen. Die Jahrgänge 7 bis 13 sind spielbar.
+[Klasse 6](vision/mathematik/Klasse-6.md) entsteht Schritt für Schritt.
+Der [Atlas](vision/mathematik/Atlas.html) enthält den ganzen Plan. Der lokale
+Player zeigt die bereits gebauten und geprüften Werke.
 
 <p>
   <a href="src/m07f01"><img src="works/m07f01/preview.jpg" width="32%" alt="15 Kiesel verteilen sich auf drei Mulden im Holz."></a>
@@ -18,14 +20,14 @@ Mit Node.js ab 22.16 zuerst `npm ci`, dann `npm run mathematics` ausführen.
 Die lokale Adresse im Terminal öffnen. Angehängtes `#7F` führt zum Piloten,
 `#jahr/m07a01` startet Klasse 7 im Ascent-Fenster und `#13L` öffnet das letzte Thema.
 Zu jedem Thema gibt es auch Aufgaben fürs eigene Heft. Die Jahreskarte unter
-`#tal/7` führt vom Gewächshaus ins ganze Tal. Unter `#suche` lassen sich alle
+`#tal/6` führt von einem Quadratmeter über dem Glasdach ins ganze Tal. Unter `#suche` lassen sich alle
 Werke nach Jahr, Lernziel, Format, Fachgebiet und MSC-Code finden.
 
 Vor dem Film bleibt Zeit für die Leitfrage. **Film starten** beginnt die
 Wiedergabe. **Worum geht’s?** holt die Frage später zurück. Auf Wunsch
 gibt es einen dunklen Kinomodus und abschaltbare [Geräusche und Rückmeldungen](shared/math/README.md#den-ersten-blick-und-den-ton-planen).
 
-**201 kurze Einstiege** verbinden die Themen im lokalen Player. `#vorwissen/7F`
+**220 geplante Vorwissensfragen** verbinden die Themen im lokalen Player. `#vorwissen/7F`
 öffnet zwei Fragen zu Gegenzahlen und zur Gleichheit. Nach dem eigenen Versuch
 erklärt eine kurze Animation den Zusammenhang. Wer an einer Stelle hängen bleibt,
 kann einen früheren Inhalt öffnen und zur eigenen Eingabe zurückkehren.
@@ -86,7 +88,7 @@ einfarbige Canvas-Schrift, keine Texturen oder auslaufenden Blenden.
 `node tools/math/layers-tour.js` prüft unter anderem weiße Schrift unter einer
 weißen Fläche und zwei genau aufeinander gesetzte Wörter.
 
-Run `npm ci` and `npm run mathematics` to explore all 634 German works locally.
+Run `npm ci` and `npm run mathematics` to explore the completed German works locally.
 Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year map or `#suche` to search by subject.
 
 # Die 39 Minuten · The 39 Minutes

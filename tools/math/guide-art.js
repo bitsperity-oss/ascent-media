@@ -3,14 +3,16 @@ import { mapWindow } from "../../shared/math/models/map-window.js";
 import { mapFlight } from "../../shared/math/models/map-flight.js";
 import { showMap } from "../../shared/math/view/map-layers.js";
 
-export const mapSize=[4.5,2.5];
+import { firstGrade,views } from "./guide-index.js";
+
+export const mapSize=[2.25,1.25];
 export const windowAt=mapWindow(mapSize);
 export function landscape(canvas,grade){
   const width=Math.ceil(canvas.getBoundingClientRect().width*(window.devicePixelRatio||1)/9)*9;
-  const options={last:6,margin:1.16,size:mapSize,resolution:Math.max(900,Math.min(1620,width*2))};
-  const travel=mapFlight(grade-7,options),tiles=new Map();
+  const options={last:views.length-1,margin:1.16,size:mapSize,resolution:Math.max(900,Math.min(1620,width*2))};
+  const travel=mapFlight(grade-firstGrade,options),tiles=new Map();
   const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
-  let worker,paint,disposed=false,loading=false,clock,target=grade-7;
+  let worker,paint,disposed=false,loading=false,clock,target=grade-firstGrade;
   const frame=canvas.parentElement;
   frame.setAttribute("aria-busy","true");
 
@@ -51,13 +53,13 @@ export function landscape(canvas,grade){
     else fallback(key);
   }
   function go(grade){
-    target=grade-7;
+    target=grade-firstGrade;
     frame.setAttribute("aria-busy","true");
     travel.go(target,motion.matches);
     clock=undefined;
     queue();view.request();
   }
-  function motionChanged(){go(target+7);}
+  function motionChanged(){go(target+firstGrade);}
   motion.addEventListener("change",motionChanged);
   if(typeof Worker==="function"&&typeof OffscreenCanvas==="function"){
     try{

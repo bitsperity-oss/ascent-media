@@ -34,7 +34,7 @@ export function sceneIndex(items){
     return index.flatMap(({work,main,parts})=>{
       if(grade&&year(work)!==grade)return [];
       // An explicit topic like 7F must not match the MSC family 97F.
-      if(words.some(w=>/^(?:[7-9]|1[0-3])[a-l]$|^v[1-9]$/.test(w)&&w!==key(work.topic)&&w!==key(work.primer?.from??"")))return [];
+      if(words.some(w=>/^(?:[6-9]|1[0-3])[a-l]$|^v[1-9]$/.test(w)&&w!==key(work.topic)&&w!==key(work.primer?.from??"")))return [];
       if(kind&&!!work.primer!==(kind==="primer"))return [];
       if(kind==="film"&&work.kind!=="film"||kind&&kind!=="film"&&work.kind==="film")return [];
       const need=words.filter(w=>!main.includes(w));

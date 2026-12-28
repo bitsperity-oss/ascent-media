@@ -1,0 +1,1305 @@
+{
+  "grade": 6,
+  "question": "Wie groß ist ein Teil?",
+  "intro": "Zwei Kinder bekommen die Hälfte ihrer Ernte. Eines hält viel mehr Bohnen in der Hand. Hat jemand falsch geteilt? Wir folgen den Bohnen vom Samentütchen bis zum Regen auf dem Beet.",
+  "entry": "Verteile 24 Bohnen gerecht auf vier Schalen. Wie kannst du am Ende zeigen, dass keine fehlt? Bei Unsicherheit hilft V1.",
+  "proof": "Ein Millimeter Regen fällt auf ein waagerechtes Quadrat von einem Meter Seitenlänge. Warum ist das genau ein Liter? Zeige es einmal durch Stapeln und einmal durch Rechnen.",
+  "zoom": "Ein Kästchen auf dem Dach enthält nur ein paar Tropfen. Hundert Plättchen werden zu einem Liter. Genau gleich viel Wasser kann flach auf einer Scheibe oder tief in einem Becher stehen. In Klasse 7 siehst du das ganze Dach. Wie viel Regen kommt wirklich unten an?",
+  "topics": [
+    {
+      "id": "6A",
+      "title": "Zählen, bündeln, messen",
+      "requires": [
+        "V1"
+      ],
+      "scope": "Stellenwert und Zahlensysteme, natürliche Zahlen, schriftliches Rechnen, Rechengesetze, Potenzen, Teilbarkeit, Größen und Überschlag",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06a01",
+          "title": "Die Bohnen auf dem Tisch",
+          "format": "S",
+          "seconds": 120,
+          "field": "natural",
+          "brief": "Dieselben 37 Samen frei zwischen Haufen, Fünfergruppen und Zehnergruppen umordnen. Eine gesprenkelte Bohne bleibt verfolgbar."
+        },
+        {
+          "id": "m06a02",
+          "title": "Ein leerer Platz für die Null",
+          "format": "E",
+          "seconds": 132,
+          "field": "natural",
+          "brief": "Von 98 zu 103. Mit jeder vollen Tüte tauscht sich nur die Verpackung. Aus zehn Tüten wird ein Karton. Die Null hält den Platz der Tüten frei."
+        },
+        {
+          "id": "m06a03",
+          "title": "Drei Zeichen auf einer Kiste",
+          "format": "K",
+          "seconds": 180,
+          "field": "natural",
+          "brief": "Ein Lager mit der Anschrift 101 im Zweier-, Fünfer- und Zehnersystem ausstatten. Vom Bündeln zum Lesen großer Zahlen bis zur Billion."
+        },
+        {
+          "id": "m06a04",
+          "title": "Warum der Übertrag weiterwandert",
+          "format": "E",
+          "seconds": 150,
+          "field": "natural",
+          "brief": "Für eine schriftliche Summe bündeln, für den Rückweg entbündeln. An einer leeren Zehnerstelle prüfen, was bei 403 − 178 geschieht."
+        },
+        {
+          "id": "m06a05",
+          "title": "Die lange Seite des Feldes",
+          "format": "E",
+          "seconds": 156,
+          "field": "natural",
+          "brief": "Ein Rechteck in Zehner und Einer zerlegen. Die Teilprodukte der schriftlichen Multiplikation wieder ins Feld einsetzen und die versetzte Zeile begründen."
+        },
+        {
+          "id": "m06a06",
+          "title": "Der Rest wandert weiter",
+          "format": "E",
+          "seconds": 144,
+          "field": "natural",
+          "brief": "Beim schriftlichen Teilen mit zweistelligem Teiler jeden Rest in kleinere Einheiten tauschen. Den Quotienten durch Malnehmen und den letzten Rest prüfen."
+        },
+        {
+          "id": "m06a07",
+          "title": "Ein Zahlendreher im Lagerbuch",
+          "format": "U",
+          "seconds": 270,
+          "field": "natural",
+          "brief": "Kopf, Überschlag und schriftlicher Weg für alle vier Grundrechenarten. Die Null im Quotienten, Division mit Rest und Division durch null unterscheiden."
+        },
+        {
+          "id": "m06a08",
+          "title": "Ein Zaun, zwei Rechenwege",
+          "format": "D",
+          "seconds": 210,
+          "field": "expr",
+          "brief": "Quadratreihe aus Stäben. Unterschiedliche Terme vorlesen, Klammer und Punkt vor Strich deuten, umordnen, zusammenfassen und mit dem Verteilungsgesetz vergleichen."
+        },
+        {
+          "id": "m06a09",
+          "title": "Was bedeutet die kleine Zwei?",
+          "format": "E",
+          "seconds": 123,
+          "field": "power",
+          "brief": "Vom wiederholten Faktor zum Exponenten. Quadratfelder, dritte Potenz und Zehnerpotenzen von wiederholter Addition trennen."
+        },
+        {
+          "id": "m06a10",
+          "title": "Die Lücke zwischen zwei Quadraten",
+          "format": "U",
+          "seconds": 180,
+          "field": "power",
+          "brief": "Quadratzahlen von 1 bis 20 am wachsenden Rand aufbauen. Eine behauptete Quadratzahl zwischen zwei aufeinanderfolgenden Quadraten prüfen."
+        },
+        {
+          "id": "m06a11",
+          "title": "Was die letzte Ziffer verrät",
+          "format": "E",
+          "seconds": 132,
+          "field": "div",
+          "brief": "Ganze Zehner aussortieren. Warum 2, 5 und 10 auf das Ende schauen und 3 und 9 auf die Ziffernsumme. Für 6 beide Bedingungen verbinden."
+        },
+        {
+          "id": "m06a12",
+          "title": "Nur eine Reihe möglich?",
+          "format": "B",
+          "seconds": 210,
+          "field": "prime",
+          "brief": "Mit vollständigen Rechtecken Teilerpaare finden, die 1 ausschließen, eine Zahl in Primfaktoren zerlegen und eine falsche Primregel widerlegen."
+        },
+        {
+          "id": "m06a13",
+          "title": "Wie viel passt in den Rucksack?",
+          "format": "U",
+          "seconds": 225,
+          "field": "units",
+          "brief": "Mit Handspanne schätzen, Länge, Masse, Zeit und Geld umrechnen. Die Abkürzungen mm und Mm, die Grenzen des Zehnerschritts und die Einheit einer Antwort prüfen."
+        },
+        {
+          "id": "m06a14",
+          "title": "Keine Tüte bleibt offen",
+          "format": "P",
+          "seconds": 165,
+          "field": "div",
+          "brief": "126 Bohnen sollen in volle Tüten zu 5, 6 oder 9. Welche Größen gehen? Wie viele Sechsertüten gibt es?",
+          "solution": "6 und 9 passen. 126 ist gerade und die Ziffernsumme ist 9. Die Endziffer schließt 5 aus. 21 · 6 = 126.",
+          "hint": "Welche Tüten kannst du schon an der letzten Ziffer ausschließen?"
+        },
+        {
+          "id": "m06a15",
+          "title": "Die letzte Fähre zum Garten",
+          "format": "T",
+          "seconds": 240,
+          "field": "units",
+          "brief": "Mit Fahrzeit, Traglast und Tütengewicht einen Transport planen. Vorab abschätzen, genau rechnen und entscheiden, ob eine weitere Fahrt nötig ist."
+        }
+      ],
+      "recall": {
+        "task": "Ein Imker hat 243 Gläser. Er packt sie in Sechserkartons. Wie viele Kartons braucht er mindestens und wie viele Plätze bleiben frei?",
+        "solution": "40 volle Kartons fassen 240 Gläser. Für die drei weiteren braucht er Karton 41. Drei Plätze bleiben frei. Die ungerade Anzahl schließt restloses Teilen durch 6 aus.",
+        "hint": "Was fassen 40 Kartons? Darfst du den Rest zu Hause lassen?"
+      }
+    },
+    {
+      "id": "6B",
+      "title": "Das Ganze finden",
+      "requires": [
+        "6A"
+      ],
+      "scope": "Brüche als Anteil, Maßzahl und Quotient, Zähler und Nenner, Erweitern und Kürzen, Ordnung und Dichte",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06b01",
+          "title": "Zwei ganz verschiedene Hälften",
+          "format": "S",
+          "seconds": 110,
+          "field": "fraction",
+          "brief": "Zwei Brote unabhängig verlängern und die Hälften aneinanderlegen. Eine zweite Schnittlinie macht aus den Hälften Viertel."
+        },
+        {
+          "id": "m06b02",
+          "title": "Wie groß war das Brot?",
+          "format": "E",
+          "seconds": 123,
+          "field": "fraction",
+          "brief": "Ein abgebrochenes Stück soll ein Viertel sein. Durch vier gleiche Kopien das Ganze zurückholen. Anschließend fünf Viertel über das Ganze hinauslegen."
+        },
+        {
+          "id": "m06b03",
+          "title": "Drei Laibe für vier Kinder",
+          "format": "E",
+          "seconds": 105,
+          "field": "fraction",
+          "brief": "Drei jeweils gleich große ganze Laibe gerecht teilen. Vier Kopien jedes Kinderanteils ergeben wieder die drei ganzen Laibe. Den Bruchstrich als Geteiltzeichen lesen."
+        },
+        {
+          "id": "m06b04",
+          "title": "Der Weg über die Eins",
+          "format": "K",
+          "seconds": 180,
+          "field": "fraction",
+          "brief": "Ein auf einem Seil markiertes Ganzes in gleich lange Schritte zerlegen. 7/4 und eine gemischte Zahl am selben Ort zeigen und die Richtung festlegen."
+        },
+        {
+          "id": "m06b05",
+          "title": "Ein Schnitt, der nichts wegnimmt",
+          "format": "E",
+          "seconds": 123,
+          "field": "fraction",
+          "brief": "Jede Scheibe halbieren, auch die nicht gewählten. Den Übergang 3/4 zu 6/8 und zurück als Wechsel der Zähleinheit verstehen."
+        },
+        {
+          "id": "m06b06",
+          "title": "Welche Stücke gehören zusammen?",
+          "format": "U",
+          "seconds": 210,
+          "field": "fraction",
+          "brief": "Brüche erweitern, vollständig kürzen und als gemischte Zahl oder als Bruch schreiben. Anteile einer Menge und das fehlende Ganze bestimmen."
+        },
+        {
+          "id": "m06b07",
+          "title": "Mehr als die Hälfte?",
+          "format": "D",
+          "seconds": 160,
+          "field": "fraction",
+          "brief": "Bei gleichem Ganzen mit einer Hälfte, gleichem Zähler oder gleicher Einteilung vergleichen. Die Vermutung widerlegen, der größere Nenner liefere mehr."
+        },
+        {
+          "id": "m06b08",
+          "title": "Ein Platz zwischen Nachbarn",
+          "format": "B",
+          "seconds": 170,
+          "field": "fraction",
+          "brief": "Einen Bruch zwischen 3/5 und 4/5 konstruieren. Durch gemeinsames Verfeinern auch zwischen beliebigen verschiedenen positiven Brüchen Platz schaffen."
+        },
+        {
+          "id": "m06b09",
+          "title": "Ein Stück vom Seil",
+          "format": "P",
+          "seconds": 155,
+          "field": "fraction",
+          "brief": "Ein 18 cm langes Band ist 3/5 der ursprünglichen Länge. Wie lang waren das ganze Band und der abgeschnittene Rest?",
+          "solution": "Ein Fünftel ist 18 cm : 3 = 6 cm. Fünf davon sind 30 cm. Die übrigen zwei ergeben 12 cm.",
+          "hint": "Zeichne drei gleich lange Teile für die 18 cm. Wie viele gehören zum ganzen Band?"
+        },
+        {
+          "id": "m06b10",
+          "title": "Wessen Beet ist größer?",
+          "format": "T",
+          "seconds": 210,
+          "field": "fraction",
+          "brief": "2/3 eines kleinen und 3/5 eines großen Beets vergleichen. Zwei mögliche Flächenpaare mit entgegengesetztem Ausgang angeben und die fehlende Information benennen."
+        }
+      ],
+      "recall": {
+        "task": "Ein Wegstück von 14 m ist 2/7 des Rundwegs. Wie weit sind 3/7? Passt ein Punkt bei 50 m noch auf die erste Runde?",
+        "solution": "Ein Siebtel ist 7 m, drei sind 21 m. Sieben Siebtel ergeben 49 m. Nach 50 m bist du schon einen Meter in Runde zwei.",
+        "hint": "Markiere erst ein einziges Siebtel."
+      }
+    },
+    {
+      "id": "6C",
+      "title": "Eine gemeinsame Einteilung",
+      "requires": [
+        "6B",
+        "6A"
+      ],
+      "scope": "Gemeinsame Vielfache, Hauptnenner, Addition und Subtraktion mit Brüchen, gemischte Zahlen, Schätzen, Gleichungen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06c01",
+          "title": "Zwei Kerben im Holz",
+          "format": "F",
+          "seconds": 69,
+          "field": "fraction",
+          "brief": "Zwei Wege treffen auf dasselbe Brett, ein Ende bei einem Drittel, das andere bei einem Viertel. Wie lang ist der winzige Abstand?"
+        },
+        {
+          "id": "m06c02",
+          "title": "Stücke mit demselben Namen",
+          "format": "E",
+          "seconds": 117,
+          "field": "fraction",
+          "brief": "Schritte in Achteln vor und zurück gehen. Die Zahl der Schritte ändert sich, ihre Länge bleibt. Ergänzen und Subtrahieren an derselben Lücke zeigen."
+        },
+        {
+          "id": "m06c03",
+          "title": "Wo die Striche sich treffen",
+          "format": "K",
+          "seconds": 175,
+          "field": "lcm",
+          "brief": "Ein Raster wählen, auf dem alle Viertel- und Sechstelstriche liegen. Vom gemeinsamen Vielfachen zur kleinsten passenden Schrittzahl."
+        },
+        {
+          "id": "m06c04",
+          "title": "Der Zwischenraum hat einen Namen",
+          "format": "E",
+          "seconds": 126,
+          "field": "fraction",
+          "brief": "Durch Zwölftel die Lücke zwischen 1/4 und 1/3 sichtbar machen. Mit genau derselben Einteilung beide Längen aneinanderfügen und zur Anfangskerbe zurückkehren."
+        },
+        {
+          "id": "m06c05",
+          "title": "Zwei Fünftel oder fast ein Ganzes?",
+          "format": "D",
+          "seconds": 145,
+          "field": "fraction",
+          "brief": "Das falsche Zusammenzählen von Zählern und Nennern bei 1/2 + 1/3 schätzen und mit einem Bild widerlegen. Die falsche Regel an gleich großen Stücken prüfen."
+        },
+        {
+          "id": "m06c06",
+          "title": "Ein Ganzes ausleihen",
+          "format": "E",
+          "seconds": 110,
+          "field": "fraction",
+          "brief": "Bei 2 1/6 − 3/4 ein Ganzes in zwölf Teile tauschen. Denselben Weg mit unechten Brüchen zeigen und beide Ergebnisse rückwärts prüfen."
+        },
+        {
+          "id": "m06c07",
+          "title": "Vom Rest zum Anfang",
+          "format": "U",
+          "seconds": 235,
+          "field": "fraction",
+          "brief": "Unterschiedliche Nenner addieren und abziehen, kürzen und fehlende Summanden bestimmen. Bei mehreren Klammern Reihenfolge und günstige Paare beachten."
+        },
+        {
+          "id": "m06c08",
+          "title": "Die doppelt gemessene Strecke",
+          "format": "P",
+          "seconds": 145,
+          "field": "fraction",
+          "brief": "Von einem Meter wurden 3/8 m und 1/6 m abgeschnitten. Wie viel bleibt?",
+          "solution": "Ein Meter sind 24/24 m. Die Stücke sind 9/24 m und 4/24 m. Übrig bleiben 11/24 m.",
+          "hint": "Finde eine Zahl, die sich in Achtel und in Sechstel aufteilen lässt."
+        },
+        {
+          "id": "m06c09",
+          "title": "Heute, morgen und der ganze Vorrat",
+          "format": "T",
+          "seconds": 210,
+          "field": "fraction",
+          "brief": "Zwei Tagesmengen desselben Vorrats mit einem Plan vergleichen, bei dem der zweite Bruch sich auf den Rest bezieht. Den Unterschied mit abgezählten Bohnen belegen."
+        }
+      ],
+      "recall": {
+        "task": "Eine Schnecke ist 5/6 m vom Start entfernt und rutscht 3/8 m zurück. Ist sie noch mehr als einen halben Meter vom Start entfernt?",
+        "solution": "5/6 − 3/8 = 20/24 − 9/24 = 11/24. Das ist 1/24 weniger als ein halber Meter.",
+        "hint": "Zeichne einen halben Meter auf derselben Leiste ein."
+      }
+    },
+    {
+      "id": "6D",
+      "title": "Davon und hinein",
+      "requires": [
+        "6C"
+      ],
+      "scope": "Bruchteile von Größen, Multiplikation, Aufteilen und Verteilen, Kehrwert, Rechenregeln und Probe",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06d01",
+          "title": "Das schmale Beet im Beet",
+          "format": "S",
+          "seconds": 115,
+          "field": "fraction",
+          "brief": "Frei bestimmen, wie viel vom Beet umzäunt wird und wie viel davon im Schatten liegt. Die zwei Richtungen am selben Gitter vertauschen."
+        },
+        {
+          "id": "m06d02",
+          "title": "Ein Teil von einem Teil",
+          "format": "E",
+          "seconds": 128,
+          "field": "fraction",
+          "brief": "3/4 einer Fläche, davon 2/3. Das Rechteckraster zählt alle und gemeinsam gefärbte Felder. Den Bezug vom zweiten auf das erste Ganze zurückholen."
+        },
+        {
+          "id": "m06d03",
+          "title": "Das Produkt ist kleiner",
+          "format": "D",
+          "seconds": 145,
+          "field": "fraction",
+          "brief": "Vorhersagen, ob die Länge beim Strecken wächst oder schrumpft. Die Faktoren 0, 1, 3/4 und 5/4 an einer positiven Strecke prüfen."
+        },
+        {
+          "id": "m06d04",
+          "title": "Sechs Gläser und ein Krug",
+          "format": "E",
+          "seconds": 117,
+          "field": "fraction",
+          "brief": "3/4 Liter auf sechs Gläser verteilen. Aus dem Bruch als Menge wird ein Bruch pro Glas. Durch sechsmaliges Zusammengießen prüfen."
+        },
+        {
+          "id": "m06d05",
+          "title": "Wie viele Becher passen hinein?",
+          "format": "E",
+          "seconds": 132,
+          "field": "fraction",
+          "brief": "3/4 Liter in Portionen von 2/5 Liter abmessen. In Zwanzigsteln zählen, den Rest auf die Bechergröße beziehen und volle Becher von Becherfüllungen unterscheiden."
+        },
+        {
+          "id": "m06d06",
+          "title": "Der Becher wird zur Eins",
+          "format": "B",
+          "seconds": 200,
+          "field": "fraction",
+          "brief": "Beide Mengen mit derselben Zahl vervielfachen, bis die Bechergröße 1 ist. Die Kehrwertregel begründen und den leeren Becher als Maß ausschließen."
+        },
+        {
+          "id": "m06d07",
+          "title": "Vor dem Multiplizieren kürzen",
+          "format": "U",
+          "seconds": 235,
+          "field": "fraction",
+          "brief": "Gemischte Zahlen, ganze Faktoren und Quotienten rechnen. Vorab nur gemeinsame Faktoren kürzen, über einem Pluszeichen einen Fehler finden und mit der Umkehrung prüfen."
+        },
+        {
+          "id": "m06d08",
+          "title": "Wovon ein Drittel?",
+          "format": "D",
+          "seconds": 165,
+          "field": "fraction",
+          "brief": "Ein Drittel der gesamten Ernte mit einem Drittel der verbliebenen Ernte vergleichen. Beide Geschichten einem passenden Term zuordnen."
+        },
+        {
+          "id": "m06d09",
+          "title": "Der letzte Schluck",
+          "format": "P",
+          "seconds": 155,
+          "field": "fraction",
+          "brief": "Eine Flasche enthält 5/6 l. Wie viele Becher zu je 1/4 l kannst du ganz füllen und welcher Bruch eines Bechers bleibt?",
+          "solution": "5/6 : 1/4 = 20/6 = 3 1/3. Es gibt drei volle Becher. Der Rest von 1/12 l füllt noch ein Drittel eines Bechers.",
+          "hint": "Wie viele Zwölftelliter sind in der Flasche und wie viele gehen in genau einen Becher?"
+        },
+        {
+          "id": "m06d10",
+          "title": "Reicht die Farbe bis zum Tor?",
+          "format": "T",
+          "seconds": 220,
+          "field": "fraction",
+          "brief": "Aus der Fläche für 3/5 eines Anstrichs und dem Verbrauch dafür den ganzen Bedarf ermitteln. Eine angebrochene Dose und die Zahl neu zu kaufender Dosen einplanen."
+        }
+      ],
+      "recall": {
+        "task": "Für 3/4 eines Weges brauchst du 2/3 Stunde. Wie lange dauert der ganze Weg bei gleichem Tempo?",
+        "solution": "Ein Viertel dauert 2/9 Stunde, vier Viertel dauern 8/9 Stunde. Die Probe 3/4 · 8/9 ergibt wieder 2/3.",
+        "hint": "Finde die Zeit für ein Viertel."
+      }
+    },
+    {
+      "id": "6E",
+      "title": "Hinter dem Komma",
+      "requires": [
+        "6D"
+      ],
+      "scope": "Dezimalbrüche, endliche und periodische Darstellung, schriftliche Grundrechenarten, Größen und Rundungsfehler",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06e01",
+          "title": "Die Lupe auf dem Lineal",
+          "format": "S",
+          "seconds": 105,
+          "field": "decimal",
+          "brief": "Eine Messlupe über Zentimeter führen, zwei benachbarte Striche aufklappen und die neue Zehnteilung in die alte zurückschieben."
+        },
+        {
+          "id": "m06e02",
+          "title": "Eine Null an zwei Orten",
+          "format": "E",
+          "seconds": 117,
+          "field": "decimal",
+          "brief": "Vom Bruch mit Zehnernenner zur Stellenschreibweise. Warum 0,4 und 0,40 dieselbe Länge haben und 0,04 eine ganz andere."
+        },
+        {
+          "id": "m06e03",
+          "title": "Die Restspur von zwei Dritteln",
+          "format": "E",
+          "seconds": 135,
+          "field": "decimal",
+          "brief": "3/8 und 2/3 schriftlich dividieren. Enden mit Rest null und Wiederkehr desselben Restes unterscheiden. Den Periodenstrich lesen."
+        },
+        {
+          "id": "m06e04",
+          "title": "Wo kommt das Komma hin?",
+          "format": "U",
+          "seconds": 175,
+          "field": "decimal",
+          "brief": "Zwischen Brüchen und Dezimalzahlen wechseln, Perioden erkennen, mit angehängten Nullen ordnen und ein Intervall durch eine weitere Stelle verfeinern."
+        },
+        {
+          "id": "m06e05",
+          "title": "Spalten für die Centstücke",
+          "format": "E",
+          "seconds": 113,
+          "field": "decimal",
+          "brief": "Längen oder Geld in eine gemeinsame Einheit bringen. Untereinander addieren und abziehen, über das Komma tauschen und das Ergebnis überschlagen."
+        },
+        {
+          "id": "m06e06",
+          "title": "Zwei kleine Strecken, ein Rechteck",
+          "format": "E",
+          "seconds": 130,
+          "field": "decimal",
+          "brief": "Zehntel mal Zehntel am Flächengitter sehen. Das schriftliche Produkt von 1,25 und 0,4 zunächst ganzzahlig bestimmen und die Stellen zurückholen."
+        },
+        {
+          "id": "m06e07",
+          "title": "Ein Teiler ohne Komma",
+          "format": "D",
+          "seconds": 182,
+          "field": "decimal",
+          "brief": "Für 1,25 : 0,4 gleich große Einheiten wählen. Vorhersagen, welche gleichzeitige Veränderung von Dividend und Divisor den Quotienten erhält."
+        },
+        {
+          "id": "m06e08",
+          "title": "Die Rechnung auf dem Kassenbon",
+          "format": "U",
+          "seconds": 245,
+          "field": "decimal",
+          "brief": "Vier Rechenarten schriftlich anwenden. Mit Teilrechnungen, Einheitenwechsel und einem Überschlag ein verrutschtes Komma aufspüren."
+        },
+        {
+          "id": "m06e09",
+          "title": "Wie genau sind zwei Meter?",
+          "format": "E",
+          "seconds": 118,
+          "field": "estimate",
+          "brief": "Alle positiven Längen finden, die kaufmännisch auf zwei Meter gerundet werden. Die Randwerte prüfen und zeigen, was zu frühes Runden bei Summen kosten kann."
+        },
+        {
+          "id": "m06e10",
+          "title": "Die Schnur reicht gerade eben",
+          "format": "P",
+          "seconds": 150,
+          "field": "decimal",
+          "brief": "Für fünf Anhänger brauchst du je 0,48 m Schnur. Von 2,5 m gehen beim Schneiden insgesamt 0,06 m verloren. Reicht es und was bleibt?",
+          "solution": "5 · 0,48 m = 2,40 m. Mit dem Verlust brauchst du 2,46 m. Es bleiben 0,04 m oder 4 cm.",
+          "hint": "Rechne in Zentimetern und ziehe den Verlust nur einmal ab."
+        },
+        {
+          "id": "m06e11",
+          "title": "Zwei Waagen, eine Behauptung",
+          "format": "T",
+          "seconds": 210,
+          "field": "estimate",
+          "brief": "Eine Waage rundet auf 10 g, die andere auf 100 g. Mit möglichen tatsächlichen Massen prüfen, ob zwei Angaben dieselbe Ernte beschreiben können."
+        }
+      ],
+      "recall": {
+        "task": "Eine Strecke wird als 0,8 km angegeben, auf Zehntelkilometer gerundet. Kann sie genau 749 m, 750 m oder 850 m lang sein?",
+        "solution": "Nur 750 m passen. Auf diese Weise werden alle Längen von 750 m bis unter 850 m als 0,8 km angegeben.",
+        "hint": "Wie viele Meter liegen zwischen zwei Zehntelstrichen? Suche die Mittelpunkte."
+      }
+    },
+    {
+      "id": "6F",
+      "title": "Auf beiden Seiten der Null",
+      "requires": [
+        "6E"
+      ],
+      "scope": "Ganze und rationale Zahlen, Lage und Änderung, Betrag, Gegenzahl, alle Rechenarten mit Vorzeichen, Zahlterme und erste Gleichungen",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06f01",
+          "title": "Der See bei null Grad",
+          "format": "F",
+          "seconds": 72,
+          "field": "signed",
+          "brief": "Zwei Messgeräte zeigen am selben Morgen −3 an. Eines meldet die Temperatur, das andere die Änderung seit gestern."
+        },
+        {
+          "id": "m06f02",
+          "title": "Der Nullpunkt am Steg",
+          "format": "E",
+          "seconds": 120,
+          "field": "signed",
+          "brief": "Wasserstände über und unter einer Marke auf eine waagerechte Zahlengerade legen. Eine Strecke unter null in halbe Schritte unterteilen. Ganze und rationale Zahlen einordnen."
+        },
+        {
+          "id": "m06f03",
+          "title": "Zwei Orte, derselbe Abstand",
+          "format": "K",
+          "seconds": 160,
+          "field": "signed",
+          "brief": "Gegenzahlen eintragen, Beträge markieren und negative Brüche und Dezimalzahlen nach Lage und Entfernung ordnen."
+        },
+        {
+          "id": "m06f04",
+          "title": "Die Temperatur von gestern",
+          "format": "E",
+          "seconds": 134,
+          "field": "signed",
+          "brief": "Vom Stand über eine Änderung zum neuen Stand. Eine negative Änderung rückgängig machen, indem ihr Pfeil die Richtung wechselt. Am ursprünglichen Messwert prüfen."
+        },
+        {
+          "id": "m06f05",
+          "title": "Drei Rollen für einen Strich",
+          "format": "D",
+          "seconds": 163,
+          "field": "signed",
+          "brief": "Bei 4 − (−3) und −(4 − 3) unterscheiden, was eine Zahl beschreibt, was eine Rechnung auslöst und worauf die Klammer wirkt."
+        },
+        {
+          "id": "m06f06",
+          "title": "Ein Minus mal ein Minus",
+          "format": "E",
+          "seconds": 143,
+          "field": "signed",
+          "brief": "Gleichmäßig sinkende Pegel vor und nach einer Messung. Die Reihe der Produkte über die Null fortsetzen und mit dem Verteilungsgesetz begründen."
+        },
+        {
+          "id": "m06f07",
+          "title": "Das Vorzeichen vor dem Rechnen",
+          "format": "U",
+          "seconds": 230,
+          "field": "signed",
+          "brief": "Vier Rechenarten mit positiven und negativen Brüchen und Dezimalzahlen verbinden. Division durch Multiplikation prüfen, Nullfälle trennen."
+        },
+        {
+          "id": "m06f08",
+          "title": "Die Klammer um die Zwei",
+          "format": "B",
+          "seconds": 170,
+          "field": "expr",
+          "brief": "−2² und (−2)² mit ausgeschriebenen Faktoren vergleichen. Das Muster für gerade und ungerade Hochzahlen begründen und den Nullfall prüfen."
+        },
+        {
+          "id": "m06f09",
+          "title": "Der Rückweg durch die Maschine",
+          "format": "K",
+          "seconds": 195,
+          "field": "eq",
+          "brief": "Von einer unbekannten Zahl aus verdoppeln und drei abziehen. Zum bekannten Ziel passende Umkehrschritte bauen, eine Gleichung aufschreiben und die Probe machen."
+        },
+        {
+          "id": "m06f10",
+          "title": "Über Nacht ist es kälter geworden",
+          "format": "P",
+          "seconds": 155,
+          "field": "signed",
+          "brief": "Um sechs Uhr waren es −2,5 °C. Seit Mitternacht war die Temperatur um 4 °C gefallen. Wie warm war es um Mitternacht und wie groß war der Abstand zur Null?",
+          "solution": "Um Mitternacht waren es −2,5 °C + 4 °C = 1,5 °C. Der Abstand zur Null betrug 1,5 Grad. Die Probe 1,5 − 4 = −2,5 stimmt.",
+          "hint": "Was musst du rückwärts tun, wenn du vorwärts vier Grad verlierst?"
+        },
+        {
+          "id": "m06f11",
+          "title": "Die vergessene Pegelmarke",
+          "format": "T",
+          "seconds": 220,
+          "field": "signed",
+          "brief": "Zwei Messreihen haben verschiedene Nullpunkte. Aus einem gleichzeitigen Wertepaar die fehlenden Stände ableiten und prüfen, welche Veränderungen sich vergleichen lassen."
+        }
+      ],
+      "recall": {
+        "task": "Ein Aufzug startet in Etage −2, fährt vier Etagen nach oben und danach sechs nach unten. Wie weit liegt er vom Start entfernt, wie viele Etagen ist er gefahren?",
+        "solution": "Er endet auf −4. Das sind zwei Etagen unter dem Start. Insgesamt ist er 4 + 6 = 10 Etagen gefahren.",
+        "hint": "Zeichne den Weg und daneben nur den Pfeil vom Start zum Ziel."
+      }
+    },
+    {
+      "id": "6G",
+      "title": "Wenn sich zwei Größen ändern",
+      "requires": [
+        "6F",
+        "6D"
+      ],
+      "scope": "Muster und Zuordnungen, Tabellen und Graphen, direkte und umgekehrte Proportionalität, Dreisatz, Geschwindigkeit, Maßstab, Anteile und Prozent",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06g01",
+          "title": "Ein roter Samen, zwei goldene",
+          "format": "S",
+          "seconds": 110,
+          "field": "ratio",
+          "brief": "Eine Mischung vergrößern. Zwischen freiem Nachfüllen und Wiederholen derselben Portion wechseln und die Farbanteile am Rand vergleichen."
+        },
+        {
+          "id": "m06g02",
+          "title": "Die nächste Reihe im Beet",
+          "format": "E",
+          "seconds": 122,
+          "field": "sequence",
+          "brief": "Dreiecksreihen aus 1, 3, 6 und 10 Samen aufbauen. Bilder in eine Tabelle übertragen. Die nächste Zahl durch eine ausdrücklich genannte Regel bestimmen."
+        },
+        {
+          "id": "m06g03",
+          "title": "Lässt sich der fünfte Punkt wissen?",
+          "format": "D",
+          "seconds": 155,
+          "field": "function",
+          "brief": "Zwei Regeln für dieselben Anfangswerte prüfen. Tagesbilder einer Pflanze, Tabelle und Punkte verbinden. Besprechen, wann Verbindungsstriche eine Annahme sind."
+        },
+        {
+          "id": "m06g04",
+          "title": "Vier Hände voll Saat",
+          "format": "E",
+          "seconds": 120,
+          "field": "ratio",
+          "brief": "Rezept von 4 auf 7 Portionen umrechnen. Über eine Portion gehen, dieselbe Mischung in einer Wertetabelle und als Gerade durch den Ursprung erkennen."
+        },
+        {
+          "id": "m06g05",
+          "title": "Die Ernte bleibt dieselbe",
+          "format": "E",
+          "seconds": 132,
+          "field": "ratio",
+          "brief": "Ein fester Vorrat wird auf mehr Kisten verteilt. Die Breite des Rechtecks wächst, die Höhe sinkt. Gleichen Quotienten von gleichem Produkt trennen."
+        },
+        {
+          "id": "m06g06",
+          "title": "Was machen zwei Pumpen?",
+          "format": "D",
+          "seconds": 170,
+          "field": "ratio",
+          "brief": "Bei gleichen Leistungen Fördermenge in fester Zeit und Zeit für feste Menge unterscheiden. Ein Startvorrat widerlegt eine vorschnelle Dreisatzlösung."
+        },
+        {
+          "id": "m06g07",
+          "title": "Ein Zentimeter bis zum Wald",
+          "format": "K",
+          "seconds": 196,
+          "field": "scale",
+          "brief": "Maßstabsleiste auf einem Plan anlegen, Einheiten angleichen, einen Weg in beide Richtungen umrechnen und einen passenden Maßstab auswählen."
+        },
+        {
+          "id": "m06g08",
+          "title": "Wer kommt zuerst am Steg an?",
+          "format": "U",
+          "seconds": 215,
+          "field": "ratio",
+          "brief": "Weg, Zeit und Geschwindigkeit mit Einheiten verknüpfen. Eine Pause beim Durchschnitt mitrechnen. Umrechnung zwischen Minuten, Stunden, m/s und km/h begründen."
+        },
+        {
+          "id": "m06g09",
+          "title": "Ein Beet mit hundert Feldern",
+          "format": "E",
+          "seconds": 126,
+          "field": "percent",
+          "brief": "Anteile auf hundert beziehen. Zwischen Verhältnis 2 zu 3, Bruch 2/5, Dezimalzahl 0,4 und 40 Prozent wechseln."
+        },
+        {
+          "id": "m06g10",
+          "title": "Wo sind die hundert Prozent?",
+          "format": "U",
+          "seconds": 222,
+          "field": "percent",
+          "brief": "Prozentwert, Prozentsatz und Grundwert durch eine gemeinsame Leiste ermitteln. Eine Preisänderung und ihre Umkehr bei verschiedenen Grundwerten vergleichen."
+        },
+        {
+          "id": "m06g11",
+          "title": "Die Saat für zwölf Reihen",
+          "format": "P",
+          "seconds": 159,
+          "field": "ratio",
+          "brief": "Für acht gleich lange Reihen brauchst du 120 g Saat. Du hast 165 g. Reicht das für zwölf Reihen und wie viele ganze Reihen schaffst du?",
+          "solution": "Eine Reihe braucht 15 g, zwölf brauchen 180 g. Es fehlen 15 g. Die 165 g reichen für elf ganze Reihen.",
+          "hint": "Bestimme erst die Menge für eine Reihe."
+        },
+        {
+          "id": "m06g12",
+          "title": "Eine Karte für die Pflanzaktion",
+          "format": "T",
+          "seconds": 258,
+          "field": "scale",
+          "brief": "Planlänge in Beetlänge umrechnen, Reihen mit Randabstand zählen, Saatmenge mit Reserve bestimmen und eine Behauptung über doppelt so viele Helfer prüfen."
+        }
+      ],
+      "recall": {
+        "task": "Sechs gleich schnelle Hähne füllen ein leeres Becken in 15 Minuten. Wie lange brauchen zehn, wenn die Leistung jedes Hahns gleich bleibt?",
+        "solution": "Ein Hahn bräuchte 6 · 15 = 90 Minuten. Zehn brauchen 9 Minuten. Das Produkt bleibt 90, solange alle gleichzeitig mit gleicher Leistung arbeiten.",
+        "hint": "Wird die Zeit länger oder kürzer? Was bleibt am Ende gleich?"
+      }
+    },
+    {
+      "id": "6H",
+      "title": "Formen und Orte",
+      "requires": [
+        "6F",
+        "6G"
+      ],
+      "scope": "Winkel, Lot und Abstand, parallele Geraden, Kreise mit dem Zirkel, Dreiecke und Vierecke, Koordinaten, Spiegelung und Drehung",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06h01",
+          "title": "Das Blatt am Bach",
+          "format": "F",
+          "seconds": 71,
+          "field": "isometry",
+          "brief": "Eine Blattader und ihr Spiegelbild im Wasser. Erst der Knick am Rand des Blattes lässt erkennen, weshalb ein bloßes Drehen die falsche Seite liefert."
+        },
+        {
+          "id": "m06h02",
+          "title": "Wo die Schere misst",
+          "format": "E",
+          "seconds": 132,
+          "field": "angles",
+          "brief": "Ein gemeinsamer Anfang und zwei Strahlen. Die Öffnung unabhängig von der Länge der Klingen als Drehung messen. Winkelarten bis zum Vollwinkel unterscheiden."
+        },
+        {
+          "id": "m06h03",
+          "title": "Welcher Zahlenkranz stimmt?",
+          "format": "K",
+          "seconds": 194,
+          "field": "angles",
+          "brief": "Scheitel, Nullkante und Öffnungsrichtung am Geodreieck ausrichten. Einen spitzen und einen stumpfen Winkel konstruieren und durch Schätzung prüfen."
+        },
+        {
+          "id": "m06h04",
+          "title": "Die kürzeste Brücke",
+          "format": "E",
+          "seconds": 120,
+          "field": "loci",
+          "brief": "Strecke, Strahl und Gerade am Ufer unterscheiden. Den rechten Winkel für ein Lot nutzen und gleichbleibenden Abstand bei parallelen Geraden sehen."
+        },
+        {
+          "id": "m06h05",
+          "title": "Die Linie am Brunnen",
+          "format": "K",
+          "seconds": 225,
+          "field": "loci",
+          "brief": "Mit Geodreieck und Zirkel eine Parallele, ein Lot und einen Kreis vorgegebener Größe konstruieren. Radius, Durchmesser, Kreislinie und gefüllte Fläche unterscheiden."
+        },
+        {
+          "id": "m06h06",
+          "title": "Ein Dreieck, zwei Namen",
+          "format": "D",
+          "seconds": 177,
+          "field": "polygons",
+          "brief": "Dreiecke nach Seiten und nach Winkeln ordnen. Von einem gedrehten und einem stumpfen Beispiel aus Höhen auf verlängerten Seiten einzeichnen."
+        },
+        {
+          "id": "m06h07",
+          "title": "Das Quadrat im Haus der Vierecke",
+          "format": "E",
+          "seconds": 147,
+          "field": "polygons",
+          "brief": "Seiten, Winkel und parallele Paare sortieren. Das Quadrat in Raute und Rechteck zugleich wiederfinden. Trapez und Drachen mit einschließenden Definitionen betrachten."
+        },
+        {
+          "id": "m06h08",
+          "title": "Die verdrehte Schatzkarte",
+          "format": "K",
+          "seconds": 190,
+          "field": "coordinates",
+          "brief": "Skala und Achsen im Koordinatensystem festlegen. Punkte in allen vier Feldern und auf Achsen eintragen und einen fehlenden Eckpunkt finden."
+        },
+        {
+          "id": "m06h09",
+          "title": "Wenn aus rechts links wird",
+          "format": "E",
+          "seconds": 130,
+          "field": "isometry",
+          "brief": "Eine Achsenspiegelung mit Mittellot und Faltung prüfen, eine Punktspiegelung als halbe Drehung lesen. Verschieben, Drehen und Spiegeln am selben Blatt vergleichen."
+        },
+        {
+          "id": "m06h10",
+          "title": "Was verraten die Faltkanten?",
+          "format": "B",
+          "seconds": 203,
+          "field": "isometry",
+          "brief": "Alle Spiegelachsen von Quadrat und nicht quadratischem Rechteck angeben. An einem schiefen Parallelogramm ein Symmetriezentrum ohne Spiegelachse erklären."
+        },
+        {
+          "id": "m06h11",
+          "title": "Ein Blatt auf der anderen Seite",
+          "format": "P",
+          "seconds": 155,
+          "field": "isometry",
+          "brief": "Spiegle A(−4|3) an der waagerechten x-Achse und anschließend am Ursprung. Wo landet A und welche einzelne Spiegelung leistet dasselbe?",
+          "solution": "Erst (−4|−3), dann (4|3). Insgesamt wechselt nur die erste Koordinate ihr Vorzeichen. Das ist eine Spiegelung an der y-Achse.",
+          "hint": "Was bleibt bei der ersten Spiegelung unverändert? Markiere den Zwischenpunkt."
+        },
+        {
+          "id": "m06h12",
+          "title": "Zwei Plätze für die Bank",
+          "format": "T",
+          "seconds": 220,
+          "field": "loci",
+          "brief": "Eine Bank soll auf einer Geraden und in festem Abstand zum Baum stehen. Orte konstruieren und begründen, wann es zwei, einen oder keinen passenden Platz gibt."
+        }
+      ],
+      "recall": {
+        "task": "Ein Punkt P(−3|2) wird an der y-Achse gespiegelt. Bestimme Bildpunkt und Abstand der beiden Punkte. Was passiert mit einem Punkt auf der Achse?",
+        "solution": "Das Bild ist (3|2). Die Entfernung beträgt 6 Einheiten. Ein Punkt auf der Achse bleibt an seinem Ort.",
+        "hint": "Die Achse halbiert die Verbindungsstrecke im rechten Winkel."
+      }
+    },
+    {
+      "id": "6I",
+      "title": "Rand und Fläche",
+      "requires": [
+        "6H",
+        "6E"
+      ],
+      "scope": "Umfang und Flächeninhalt, Flächeneinheiten, Rechteck, Parallelogramm, Dreieck, Trapez, Kreis und zusammengesetzte Figuren",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06i01",
+          "title": "Eine Schnur, viele Beete",
+          "format": "S",
+          "seconds": 110,
+          "field": "length",
+          "brief": "Bei fester Länge die Seiten eines rechteckigen Beets verschieben. Kästchen und Randmarken getrennt beobachten."
+        },
+        {
+          "id": "m06i02",
+          "title": "Zwölf Schritte außen herum",
+          "format": "E",
+          "seconds": 125,
+          "field": "length",
+          "brief": "Randlänge durch Abgehen, Fläche durch Auslegen mit Einheitsquadraten bestimmen. Die Rechteckformeln aus zwei verschiedenen Zählweisen entwickeln."
+        },
+        {
+          "id": "m06i03",
+          "title": "Hundert kleine Quadrate",
+          "format": "K",
+          "seconds": 178,
+          "field": "length",
+          "brief": "Ein Quadrat aus kleineren Quadraten belegen, die Anzahl pro Richtung und im Ganzen begründen. Von mm² bis km² mit Ar und Hektar wechseln."
+        },
+        {
+          "id": "m06i04",
+          "title": "Das schräge Beet wird gerade",
+          "format": "E",
+          "seconds": 129,
+          "field": "length",
+          "brief": "Ein Dreieck abschneiden und auf der Gegenseite ansetzen. Die Höhe als senkrechten Abstand verstehen, schwierige Schräglagen durch Streifen einbeziehen."
+        },
+        {
+          "id": "m06i05",
+          "title": "Ein zweites Dreieck passt dazu",
+          "format": "E",
+          "seconds": 136,
+          "field": "length",
+          "brief": "Zwei gleiche Dreiecke zum Parallelogramm legen. Drei mögliche Grundseiten und ihre zugehörigen Höhen vergleichen, auch wenn ein Lot außen landet."
+        },
+        {
+          "id": "m06i06",
+          "title": "Zwei Trapeze auf dem Arbeitstisch",
+          "format": "B",
+          "seconds": 191,
+          "field": "length",
+          "brief": "Zwei gleiche Trapeze zu einem Parallelogramm fügen. Die Summe paralleler Seiten als neue Grundseite begründen. Rechtwinkligen Sonderfall prüfen."
+        },
+        {
+          "id": "m06i07",
+          "title": "Ein Rad rollt genau einmal",
+          "format": "E",
+          "seconds": 124,
+          "field": "circumference",
+          "brief": "Eine markierte Kreislinie auf eine Strecke abrollen. Durchmesser und Umfang mehrerer Deckel vergleichen. π als Verhältnis von einem Messwert unterscheiden."
+        },
+        {
+          "id": "m06i08",
+          "title": "Die Scheibe aus lauter Keilen",
+          "format": "E",
+          "seconds": 142,
+          "field": "length",
+          "brief": "Immer feinere Kreissektoren abwechselnd anordnen. Bogenlänge und Radius an den Rändern verfolgen. Die Annäherung an ein Rechteck von einer exakten Zerlegung trennen."
+        },
+        {
+          "id": "m06i09",
+          "title": "Der Weg außen herum",
+          "format": "U",
+          "seconds": 232,
+          "field": "length",
+          "brief": "Bei zusammengesetzten Figuren verdeckte Seiten weglassen, Lücken abziehen und halbe Kreise richtig zählen. Ergebnis mit Kästchen begrenzen und erst zum Schluss runden."
+        },
+        {
+          "id": "m06i10",
+          "title": "Der Zaun am runden Ende",
+          "format": "P",
+          "seconds": 155,
+          "field": "length",
+          "brief": "Ein 5 m langes und 4 m breites Rechteck endet an einer kurzen Seite in einem angesetzten Halbkreis. Welche Zaunlänge braucht der äußere Rand?",
+          "solution": "Die geraden Seiten messen 5 + 4 + 5 = 14 m. Der Halbkreis mit Radius 2 m liefert 2π m. Zusammen sind es etwa 20,28 m.",
+          "hint": "Fahre außen entlang. Wo verläuft der Durchmesser?"
+        },
+        {
+          "id": "m06i11",
+          "title": "Ein Garten für zwei Gruppen",
+          "format": "T",
+          "seconds": 246,
+          "field": "length",
+          "brief": "Zwei Pläne mit gleichem Flächeninhalt, geraden und schrägen Rändern vergleichen. Saatbedarf, Zaunkosten und die Genauigkeit einer gemessenen Höhe getrennt begründen."
+        }
+      ],
+      "recall": {
+        "task": "Ein Dreieck und ein Parallelogramm haben dieselbe Grundseite und liegen zwischen denselben parallelen Geraden. Das Dreieck hat 17 cm² Fläche. Was weißt du über das Parallelogramm?",
+        "solution": "Beide haben dieselbe Höhe. Das Parallelogramm hat 34 cm². Sein Umfang ist dadurch nicht bestimmt.",
+        "hint": "Ergänze das Dreieck mit einer gedrehten Kopie."
+      }
+    },
+    {
+      "id": "6J",
+      "title": "Schicht für Schicht",
+      "requires": [
+        "6I",
+        "6G"
+      ],
+      "scope": "Körper und ihre Merkmale, Baupläne, Netze, Ansichten, Schrägbilder, Oberfläche und Volumen, Liter, Größenvergleich",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06j01",
+          "title": "Das Dorf im Gegenlicht",
+          "format": "S",
+          "seconds": 110,
+          "field": "solid",
+          "brief": "Ein kleines Dorf um die Hochachse drehen. Den Silhouetten von Würfel, Quader, Prisma, Pyramide, Zylinder, Kegel und Kugel folgen."
+        },
+        {
+          "id": "m06j02",
+          "title": "Ein Schatten, zwei Häuser",
+          "format": "E",
+          "seconds": 123,
+          "field": "solid",
+          "brief": "Flächen, Kanten und Ecken vergleichen. Ein Rechteck als Ansicht verschiedener Körper sehen. Eine zusätzliche Blickrichtung liefert neue Informationen."
+        },
+        {
+          "id": "m06j03",
+          "title": "Der Plan unter dem Dach",
+          "format": "K",
+          "seconds": 208,
+          "field": "solid",
+          "brief": "Würfel auf einem Grundriss stapeln, Seitenansicht und Aufriss erfüllen. Eine versteckte Säule verändern und begründen, warum zwei Ansichten sie nicht festlegen."
+        },
+        {
+          "id": "m06j04",
+          "title": "Was nach hinten läuft",
+          "format": "E",
+          "seconds": 126,
+          "field": "solid",
+          "brief": "Aus der Vorderfläche ein Schrägbild bauen. Die gewählte Richtung und Verkürzung der Tiefe erklären, verdeckte Kanten kennzeichnen und echte Maße aus dem Grundriss lesen."
+        },
+        {
+          "id": "m06j05",
+          "title": "Welche Kanten treffen sich?",
+          "format": "K",
+          "seconds": 206,
+          "field": "solid",
+          "brief": "Vor dem Falten von Würfel- und Quadernetzen Kantenpaare markieren. Überlappungen vorhersagen und die Rückseite bestimmen."
+        },
+        {
+          "id": "m06j06",
+          "title": "Der Mantel um die Dose",
+          "format": "D",
+          "seconds": 183,
+          "field": "solid",
+          "brief": "Mantel und Grundflächen von Prisma, Zylinder, Pyramide und Kegel den Netzen zuordnen. Bogenlänge am Rand prüfen und die Kugel als Grenzfall des Abwickelns besprechen."
+        },
+        {
+          "id": "m06j07",
+          "title": "Wie viel Papier für die Schachtel?",
+          "format": "E",
+          "seconds": 125,
+          "field": "space",
+          "brief": "Ein Quadernetz aus drei Flächenpaaren ausbreiten. Geschlossenes Paket und oben offene Schachtel unterscheiden, Klebelaschen benennen und Flächeneinheiten behalten."
+        },
+        {
+          "id": "m06j08",
+          "title": "In jeder Lage zwölf Würfel",
+          "format": "E",
+          "seconds": 127,
+          "field": "space",
+          "brief": "Vom einzelnen Einheitswürfel über die Bodenschicht zum ganzen Quader. Länge, Breite, Höhe und die dritte Einheit an demselben Bild deuten."
+        },
+        {
+          "id": "m06j09",
+          "title": "Ein Würfel voll Wasser",
+          "format": "E",
+          "seconds": 115,
+          "field": "space",
+          "brief": "Einen Dezimeterwürfel mit Zentimeterwürfeln füllen. Milliliter, Liter und Kubikmeter durch Schichten verknüpfen. Innen- und Außenmaße unterscheiden."
+        },
+        {
+          "id": "m06j10",
+          "title": "Doppelt so lang, achtmal so viel",
+          "format": "B",
+          "seconds": 207,
+          "field": "space",
+          "brief": "Bei verdoppelten Kanten Umfang, Fläche und Volumen am Modell prüfen. Begründen, warum bei Verdopplung nur der Höhe andere Faktoren auftreten."
+        },
+        {
+          "id": "m06j11",
+          "title": "Das Fach im Regal",
+          "format": "P",
+          "seconds": 164,
+          "field": "space",
+          "brief": "Ein oben offener Behälter misst innen 20 cm mal 15 cm mal 10 cm. Wie viele Liter passen bis zum Rand hinein? Wie hoch stehen 1,5 l?",
+          "solution": "20 · 15 · 10 = 3000 cm³ sind 3 l. Bei gleichem rechteckigem Boden erreicht die halbe Menge 5 cm.",
+          "hint": "Wie viel fasst eine Schicht von einem Zentimeter Höhe?"
+        },
+        {
+          "id": "m06j12",
+          "title": "Zwei Kisten werden ein Haus",
+          "format": "T",
+          "seconds": 243,
+          "field": "space",
+          "brief": "Aus zwei Quadern einen Stufenbau zusammensetzen. Gesamtes Volumen und sichtbare Außenfläche getrennt ermitteln. Die Kontaktfläche zweimal berücksichtigen."
+        }
+      ],
+      "recall": {
+        "task": "Ein Würfel mit 4 cm Kante wird in acht gleiche kleine Würfel zerlegt. Wie verändern sich Volumen und gesamte Oberfläche nach dem Auseinanderziehen?",
+        "solution": "Die Kanten der kleinen Würfel sind 2 cm lang. Insgesamt bleiben 64 cm³. Die Oberfläche wächst von 96 auf 192 cm², denn die inneren Schnittflächen liegen jetzt frei.",
+        "hint": "Vergleiche bei einer Außenfläche vier kleine Quadrate mit den nun sichtbaren Innenflächen."
+      }
+    },
+    {
+      "id": "6K",
+      "title": "Wer wurde mitgezählt?",
+      "requires": [
+        "6G",
+        "6I"
+      ],
+      "scope": "Erhebung und Stichprobe, absolute und relative Häufigkeiten, Diagramme und Tabellenkalkulation, Kennwerte, Zufall und faire Vergleiche",
+      "track": "Aufbau",
+      "works": [
+        {
+          "id": "m06k01",
+          "title": "Wo die meisten Blüten stehen",
+          "format": "S",
+          "seconds": 110,
+          "field": "sample",
+          "brief": "Ein Zählquadrat über eine Wiese führen. Unterschiede zwischen einer gezielt ausgesuchten Stelle und mehreren verteilten Stellen erkunden."
+        },
+        {
+          "id": "m06k02",
+          "title": "Welche Wiese meinen wir?",
+          "format": "E",
+          "seconds": 111,
+          "field": "sample",
+          "brief": "Die Frage zuerst stellen. Grundgesamtheit, Stichprobe und Merkmal trennen. Dasselbe Quadrat nach einer festen Regel versetzen und Randfälle nur einmal zählen."
+        },
+        {
+          "id": "m06k03",
+          "title": "Jeder Strich gehört zu einer Blüte",
+          "format": "K",
+          "seconds": 173,
+          "field": "data",
+          "brief": "Von einer Urliste über die Strichliste zur Häufigkeitstabelle. Doppelte Meldungen, fehlende Antworten und die Summe der Anzahlen prüfen."
+        },
+        {
+          "id": "m06k04",
+          "title": "Mehr Keime und doch seltener",
+          "format": "E",
+          "seconds": 130,
+          "field": "data",
+          "brief": "Acht von zehn und zwölf von zwanzig Samen keimen. Absolute Anzahl und relativen Anteil zuerst an Feldern und dann in Prozent vergleichen."
+        },
+        {
+          "id": "m06k05",
+          "title": "Ein Balken, ein Kreis und dieselben Daten",
+          "format": "K",
+          "seconds": 203,
+          "field": "plots",
+          "brief": "Für drei Sorten ein Säulen-, Balken-, Streifen- und Kreisdiagramm vervollständigen. Einheit, Skala, Winkel und den gemeinsamen Nenner kontrollieren."
+        },
+        {
+          "id": "m06k06",
+          "title": "Die Zelle, die beim Kopieren mitwandert",
+          "format": "U",
+          "seconds": 232,
+          "field": "data",
+          "brief": "In einer kleinen Tabelle Anzahlen summieren, Anteile berechnen und den Bezug zur Gesamtzahl beim Kopieren fixieren. Eine geänderte Beobachtung ins Diagramm verfolgen."
+        },
+        {
+          "id": "m06k07",
+          "title": "Eine Handvoll Regenwerte",
+          "format": "E",
+          "seconds": 147,
+          "field": "median",
+          "brief": "Die Zahlen 2, 0, 4, 2 und 17 mm sortieren und ausgleichen. Häufigster Wert, Median, Mittelwert, Minimum, Maximum und Spannweite beantworten verschiedene Fragen."
+        },
+        {
+          "id": "m06k08",
+          "title": "Ein riesiger Unterschied auf Papier",
+          "format": "D",
+          "seconds": 164,
+          "field": "plots",
+          "brief": "Zwei Darstellungen derselben Schulwegzeiten vergleichen. Bei Balken die abgeschnittene Grundlinie entdecken und bei einer geraden Anzahl den Median aus zwei Werten bilden."
+        },
+        {
+          "id": "m06k09",
+          "title": "Welcher Samen wird es?",
+          "format": "E",
+          "seconds": 126,
+          "field": "chance",
+          "brief": "Gleich wahrscheinliche Ziehungen aus einem gemischten Beutel modellieren. Mögliche Farben von einzelnen Samen trennen. Ein beobachteter Anteil ist keine Zusage für die nächste Ziehung."
+        },
+        {
+          "id": "m06k10",
+          "title": "Zwei Beete im Vergleich",
+          "format": "P",
+          "seconds": 160,
+          "field": "data",
+          "brief": "Von 24 Samen keimen 18, im zweiten Beet von 40 Samen 28. Wo wachsen mehr Pflanzen und wo ist der Keimanteil größer?",
+          "solution": "Im zweiten Beet wachsen mit 28 mehr Pflanzen. Im ersten beträgt der Anteil 18/24 = 75 %, im zweiten 28/40 = 70 %.",
+          "hint": "Schreibe hinter jede Anzahl auch die Anzahl aller ausgesäten Samen."
+        },
+        {
+          "id": "m06k11",
+          "title": "Was können wir der Gärtnerei sagen?",
+          "format": "T",
+          "seconds": 245,
+          "field": "sample",
+          "brief": "Zwei Versuche mit verschiedenen Standorten auswerten. Eine begrenzte Aussage belegen, eine unzulässige Ursache zurückweisen und einen faireren Versuch planen."
+        }
+      ],
+      "recall": {
+        "task": "Vier Laufzeiten sind 8, 8, 10 und 30 Minuten. Welche Mitte ändert sich, wenn aus 30 durch eine Korrektur 14 wird?",
+        "solution": "Der Mittelwert sinkt von 14 auf 10 Minuten. Der Median bleibt (8 + 10) : 2 = 9 Minuten. Die mittleren Plätze ändern sich nicht.",
+        "hint": "Sortiere vor und nach der Korrektur. Wer liegt jeweils in der Mitte?"
+      }
+    },
+    {
+      "id": "6L",
+      "title": "Ein Quadrat im Regen",
+      "requires": [
+        "6J",
+        "6K"
+      ],
+      "scope": "Jahresblick, Regenhöhe und Volumen, Modell und Messung, Gießplan, Begründung und Übergang zum ganzen Dach",
+      "track": "Jahresblick",
+      "works": [
+        {
+          "id": "m06l01",
+          "title": "Wo bleibt der Regen?",
+          "format": "F",
+          "seconds": 74,
+          "field": "space",
+          "brief": "Eine flache Scheibe und ein hohes schmales Glas. Dieselbe Wassermenge sieht verschieden aus. Kann die flache Schicht wirklich einen Liter ergeben?"
+        },
+        {
+          "id": "m06l02",
+          "title": "Höhe auf einer waagerechten Fläche",
+          "format": "E",
+          "seconds": 120,
+          "field": "space",
+          "brief": "Eine gleichmäßige Wasserschicht ohne Verluste modellieren. Auf dieselbe Höhe in verschieden großen rechteckigen Gefäßen fällt verschieden viel Wasser."
+        },
+        {
+          "id": "m06l03",
+          "title": "Hundert Plättchen werden ein Liter",
+          "format": "E",
+          "seconds": 147,
+          "field": "space",
+          "brief": "Die Schicht auf einem Quadratmeter in 100 Quadrate von einem Dezimeter Seite zerlegen. Die Plättchen übereinander stapeln. Ein bestimmtes Plättchen bleibt erkennbar."
+        },
+        {
+          "id": "m06l04",
+          "title": "Der Regenmesser am Zaun",
+          "format": "K",
+          "seconds": 212,
+          "field": "units",
+          "brief": "Ein geradwandiges Gefäß aufstellen, eine Skala mit Messbecher und Grundfläche anlegen. Den Einfluss eines breiteren Trichters auf die Ablesung vorhersagen."
+        },
+        {
+          "id": "m06l05",
+          "title": "Zwei Wege zu einem Liter",
+          "format": "B",
+          "seconds": 204,
+          "field": "space",
+          "brief": "Stapel und Rechnung mit gleichen Einheiten nebeneinander begründen. Entscheiden, welche Maße sich ändern dürfen und warum das Volumen erhalten bleibt."
+        },
+        {
+          "id": "m06l06",
+          "title": "Was eine leere Zeile bedeutet",
+          "format": "D",
+          "seconds": 165,
+          "field": "data",
+          "brief": "Die lückenhafte Liste einer Regenwoche auswerten. Fehlende Messung, Null und übergelaufenes Glas getrennt behandeln und eine sichere Untergrenze bestimmen."
+        },
+        {
+          "id": "m06l07",
+          "title": "Wasser für die jungen Pflanzen",
+          "format": "U",
+          "seconds": 210,
+          "field": "ratio",
+          "brief": "Aufgefangene Wassermenge, Verbrauch pro Reihe, Vorrat und Verluste über mehrere Tage in einer Tabelle mit Einheiten verrechnen."
+        },
+        {
+          "id": "m06l08",
+          "title": "Die kleine Scheibe",
+          "format": "P",
+          "seconds": 163,
+          "field": "space",
+          "brief": "Auf eine waagerechte Scheibe von 80 cm mal 50 cm fallen 5 mm Regen. Wie viel Wasser ist das vor Verlusten und was kommt bei 1/4 Verlust an?",
+          "solution": "Die Fläche ist 0,4 m². 5 · 0,4 l = 2 l. Davon kommen 3/4 an, also 1,5 l.",
+          "hint": "Wie viele Liter ergäbe derselbe Regen auf einem ganzen Quadratmeter?"
+        },
+        {
+          "id": "m06l09",
+          "title": "Ein Beet bis Freitag",
+          "format": "T",
+          "seconds": 268,
+          "field": "model",
+          "brief": "Speicher, Wetterliste und Bedarf zu einem belastbaren Gießplan verbinden. Überlauf und Zeitpunkt der Entnahme berücksichtigen. Neue Messung einsetzen und Entscheidung vertreten."
+        },
+        {
+          "id": "m06l10",
+          "title": "Ein Schritt über das Glas hinaus",
+          "format": "F",
+          "seconds": 80,
+          "field": "model",
+          "brief": "Vom einen Quadrat zum vollständigen 3 m² großen Dach zurückfahren. Zwei Rinnen sammeln Wasser. Wo ist der Rest zwischen Regen und Tonne geblieben?"
+        }
+      ],
+      "recall": {
+        "task": "Ein Behälter mit 1,5 m² Öffnung sammelt nach 4 mm Regen genau 4,5 l. Wie groß ist die fehlende Menge und welchen Anteil der erwarteten Menge macht sie aus?",
+        "solution": "Erwartet werden 6 l. Es fehlen 1,5 l. Das sind 1,5/6 = 1/4 oder 25 % des erwarteten Wassers.",
+        "hint": "Wie viel fällt zuerst auf einen Quadratmeter? Beziehe den Verlust auf die erwartete Menge."
+      }
+    }
+  ]
+}

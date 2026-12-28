@@ -45,7 +45,7 @@ export function queue(plan) {
       jobs.push({
         ...w, topic: t.id, requires: t.requires, scope: t.scope,
         contract: plan.formats[w.format].contract, place: [...plan.root, ...field.path], msc: field.msc,
-        reference: t.id === '7F' ? 'Pilot-7F.md' : 'Bibliothek.md'
+        reference: t.id === '7F' ? 'Pilot-7F.md' : t.id.startsWith('6') ? 'Klasse-6.md' : 'Bibliothek.md'
       })
     }
     jobs.push({
@@ -54,7 +54,7 @@ export function queue(plan) {
       standards: plan.standards.prompts.filter(p => p.topics.includes(t.id))
     })
   }
-  add(plan.years[0].topics.find(t => t.id === '7F'))
+  add(plan.years.find(y => y.grade === 7).topics.find(t => t.id === '7F'))
   plan.bridges.forEach(add)
   for (const y of plan.years) {
     y.topics.filter(t => t.id !== '7F').forEach(add)
@@ -65,7 +65,7 @@ export function queue(plan) {
 
 export function validate(plan) {
   assert.deepEqual(plan.root, ['Science', 'Mathematics'])
-  assert.deepEqual(plan.years.map(y => y.grade), [7, 8, 9, 10, 11, 12, 13])
+  assert.deepEqual(plan.years.map(y => y.grade), [6, 7, 8, 9, 10, 11, 12, 13])
   assert.deepEqual(plan.bridges.map(b => b.id), Array.from('123456789', i => 'V' + i))
   const ids = new Set(), titles = new Set(), seen = new Set()
   for (const y of plan.years) {

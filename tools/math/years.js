@@ -1,6 +1,7 @@
 // Teacher notes in the plan contain routing instructions. Only the question itself
 // and the two independent ways back belong on the learner's shelf.
 const keys={
+  6:{paths:["V1"],solution:"In jede Schale kommen sechs Bohnen. Leere die Schalen wieder aus. Viermal sechs ergibt 24. Eine zweite Probe geht mit Plus. Sechs und sechs sind zwölf. Noch einmal zwölf, und alle sind wieder da."},
   7:{paths:["V3","V8"],solution:"Eine Einheit enthält vier Viertel. Der fünfte Schritt endet bei 1,25. Beide Summen sind 12. Verschiebst du einen der acht Steine zur Vierergruppe, bekommst du sieben und fünf."},
   8:{paths:["7D","7G"],solution:"3 l sind ein Volumen. 3 l/min beschreiben eine Änderung pro Minute, also bei konstantem Zufluss etwa 6 l in zwei Minuten. Für 2x+5=17 ziehst du 5 ab und halbierst. Die Probe 2 · 6 + 5 = 17 bestätigt x=6."},
   9:{paths:["8B","8K"],solution:"Das Quadrat mit Seite a+b zerfällt in zwei Quadrate und zwei Rechtecke mit Fläche ab. Daher (a+b)² = a²+2ab+b². Verdoppelst du alle Seiten, wächst die Fläche auf das Vierfache."},
@@ -12,6 +13,9 @@ const keys={
 // One route reopens the mathematical idea. The other changes a hypothesis
 // or asks for a second argument. Both return to the same year-end question.
 const proofPaths={
+  6:{paths:["m06l03","m06l05"],
+    hint:"Wie viele Quadrate mit 1 dm Seitenlänge passen auf die Scheibe? Stelle dir vor, du könntest das dünne Wasser einfrieren, ohne dass es mehr Platz braucht.",
+    solution:"Zehn Reihen mit je zehn Plättchen decken den Quadratmeter ab. Jedes Plättchen ist 1 dm lang, 1 dm breit und 1 mm hoch. Gestapelt sind das 100 mm, also 1 dm Höhe. Der Würfel fasst 1 l. Zweiter Weg in Zentimetern. 100 · 100 · 0,1 = 1 000. Also hat das Wasser ein Volumen von 1 000 cm³. Das ist genau ein Liter."},
   7:{paths:["m07f02","m07f08"],
     hint:"Nimm 6, 7 und 8 Steine. Wie viele müssen den Stapel wechseln, damit alle gleich groß sind?",
     solution:"Ein Stein wandert von der Acht zur Sechs. Dreimal sieben bleiben. Allgemein heißt die mittlere ganze Zahl n. Dann ist (n − 1) + n + (n + 1) = 3n. Weil n ganz ist, ist 3n durch drei teilbar. Die Rechnung gilt auch bei null oder negativen Zahlen, wo das Legen mit Steinen an Grenzen stößt."},

@@ -1,4 +1,5 @@
 import { bridges } from "./bridges.js";
+import { six } from "./06.js";
 import { seven } from "./07.js";
 import { eight } from "./08.js";
 import { nine } from "./09.js";
@@ -7,7 +8,7 @@ import { eleven } from "./11.js";
 import { twelve } from "./12.js";
 import { thirteen } from "./13.js";
 
-export const probes={...bridges,...seven,...eight,...nine,...ten,...eleven,...twelve,...thirteen};
+export const probes={...bridges,...six,...seven,...eight,...nine,...ten,...eleven,...twelve,...thirteen};
 
 // A prerequisite points to a specific work in the preceding topic.
 // Enable the shortcut only when all of the topic's references exist.

@@ -338,7 +338,8 @@
       "section": "3.1.1",
       "numbers": "1-2",
       "topics": [
-        "V1"
+        "V1",
+        "6A"
       ],
       "task": "Vergleiche den Wert der linken 1 in 101 im Zweier- und Zehnersystem. Lies 1 002 000 000 040 vor und schreibe eine zweite Zahl nach Gehör."
     },
@@ -347,6 +348,7 @@
       "numbers": "3",
       "topics": [
         "V2",
+        "6A",
         "7A"
       ],
       "task": "Prüfe 29 und 270 mit den Teilbarkeitsregeln für 2, 3, 5, 6, 9 und 10. Welche Zahl ist prim? Zerlege die andere in Primfaktoren."
@@ -355,6 +357,7 @@
       "section": "3.1.1",
       "numbers": "4",
       "topics": [
+        "6F",
         "7C"
       ],
       "task": "Am Morgen sind es −4 °C. Zeige den Anstieg um 7 °C und den Rückgang um 5 °C am Thermometer. Welche Zahlen sind Stände, welche Änderungen?"
@@ -364,6 +367,8 @@
       "numbers": "5-6",
       "topics": [
         "V3",
+        "6D",
+        "6G",
         "7B"
       ],
       "task": "Vier halbe Liter Saft stehen bereit. Zeige als Bild und am Streifen, wie viel 3/4 davon sind. In welchem Verhältnis stehen Portion und Rest?"
@@ -373,6 +378,7 @@
       "numbers": "7-8",
       "topics": [
         "V3",
+        "6F",
         "7C"
       ],
       "task": "Trage −3/4, 0,5 und −1,2 auf einer Zahlengeraden ein. Lies ihre Spiegelpunkte an der Null ab. Ordne die Zahlen und danach ihre Beträge."
@@ -382,6 +388,7 @@
       "numbers": "9",
       "topics": [
         "V3",
+        "6E",
         "7B"
       ],
       "task": "Finde zwischen 0,2 und 0,21 einen Bruch. Erkläre, wie du zwischen zwei beliebigen verschiedenen Brüchen immer weitere findest."
@@ -390,7 +397,8 @@
       "section": "3.1.1",
       "numbers": "10-11",
       "topics": [
-        "V3"
+        "V3",
+        "6G"
       ],
       "task": "Schreibe 3/8 und 2/3 als Dezimalzahl und in Prozent. Zeige die Periode. Verwandle 0,45 und 12 % jeweils in die beiden anderen Formen."
     },
@@ -399,7 +407,8 @@
       "numbers": "12-13",
       "topics": [
         "V1",
-        "V4"
+        "V4",
+        "6E"
       ],
       "task": "Überschlage im Kopf und rechne schriftlich. Bilde für 1 248 und 24 sowie für 12,48 und 2,4 jeweils Summe, Differenz, Produkt und Quotient."
     },
@@ -407,7 +416,8 @@
       "section": "3.1.1",
       "numbers": "14",
       "topics": [
-        "V4"
+        "V4",
+        "6E"
       ],
       "task": "Berechne 1,25 · 0,4 und 1,25 ÷ 0,4 mit ganzen Zahlen als Zwischenschritt. Warum verschiebst du die Kommas unterschiedlich?"
     },
@@ -416,7 +426,8 @@
       "numbers": "15",
       "topics": [
         "V1",
-        "V8"
+        "V8",
+        "6A"
       ],
       "task": "Schreibe 3 · 3 · 3 · 3 kürzer und erkläre die Schreibweise. Ordne den Zahlen 1 bis 20 ihre Quadrate zu und prüfe, ob 215 dazugehört."
     },
@@ -425,7 +436,8 @@
       "numbers": "16-17",
       "topics": [
         "V3",
-        "V4"
+        "V4",
+        "6D"
       ],
       "task": "Drei Kannen enthalten je 3/4 l. Wie viel bekommt jeder von sechs Gästen bei gleicher Verteilung? Erweitere auf 24stel und kürze wieder."
     },
@@ -434,6 +446,7 @@
       "numbers": "18",
       "topics": [
         "V4",
+        "6F",
         "7C"
       ],
       "task": "Verknüpfe −3/4 und 1/2 in dieser Reihenfolge mit jeder der vier Grundrechenarten. Wiederhole mit Dezimalzahlen und vergleiche."
@@ -443,6 +456,7 @@
       "numbers": "19-20",
       "topics": [
         "V5",
+        "6E",
         "7L"
       ],
       "task": "Runde zwei Seile von 2,46 m und 1,46 m auf ganze Meter. Welche Längen passen zu den Angaben? Wie genau ist die Summe der gerundeten Längen?"
@@ -451,7 +465,8 @@
       "section": "3.1.1",
       "numbers": "21-22",
       "topics": [
-        "V1"
+        "V1",
+        "6A"
       ],
       "task": "Teile 4 200 000 durch 30. Nutze Zehnerpotenzen für die großen Zahlen und prüfe dein Ergebnis durch Rückwärtsrechnen."
     },
@@ -460,7 +475,8 @@
       "numbers": "23",
       "topics": [
         "V8",
-        "V6"
+        "V6",
+        "6A"
       ],
       "task": "Lege vier gleich große Quadrate aus Stäben in eine Reihe mit gemeinsamen Seiten. Schreibe einen Zahlterm für den Bedarf bei zehn Quadraten."
     },
@@ -469,7 +485,8 @@
       "numbers": "24",
       "topics": [
         "V1",
-        "V8"
+        "V8",
+        "6A"
       ],
       "task": "Lies (5² + 3) · (8 − 2) ÷ 4 als Rechenanweisung vor. Benenne bei jedem Schritt die Rechenart und die Rollen der beteiligten Zahlen."
     },
@@ -479,7 +496,8 @@
       "topics": [
         "V1",
         "V4",
-        "V8"
+        "V8",
+        "6A"
       ],
       "task": "Beschreibe (10² − 1) · 7 + 28 ÷ 4 von außen nach innen mit Fachbegriffen. Rechne geschickt und begründe den Vorteil deines Rechenwegs."
     },
@@ -487,7 +505,8 @@
       "section": "3.1.1",
       "numbers": "28",
       "topics": [
-        "V8"
+        "V8",
+        "6F"
       ],
       "task": "Ich verdreifache eine Zahl und lege 8 dazu. Jetzt habe ich 35. Finde die Zahl rückwärts und prüfe sie durch Einsetzen."
     },
@@ -496,7 +515,9 @@
       "numbers": "1-3",
       "topics": [
         "V5",
-        "V7"
+        "V7",
+        "6J",
+        "6L"
       ],
       "task": "Miss Länge, Bodenfläche, Volumen, Masse und Füllzeit einer Dose. Notiere Messwerte mit passenden Einheiten. Erkläre dein Vorgehen."
     },
@@ -504,7 +525,8 @@
       "section": "3.1.2",
       "numbers": "4",
       "topics": [
-        "V5"
+        "V5",
+        "6E"
       ],
       "task": "Wie viele Meter sind 1 mm, 1 cm, 1 dm, 1 km und 1 Mm? Erkläre die Vorsilben und warum hier ein Großbuchstabe so viel ausmacht."
     },
@@ -512,7 +534,8 @@
       "section": "3.1.2",
       "numbers": "5",
       "topics": [
-        "V5"
+        "V5",
+        "6J"
       ],
       "task": "Gib 1,2 kg, 1/4 h, 0,85 €, 3,4 m, 0,2 m² und 0,03 m³ in jeweils einer kleineren Einheit an. Erkläre die verschiedenen Faktoren."
     },
@@ -520,7 +543,8 @@
       "section": "3.1.2",
       "numbers": "6",
       "topics": [
-        "V5"
+        "V5",
+        "6A"
       ],
       "task": "Schätze die Höhe einer Tür mit deiner Handspanne. Kann die Angabe 20 m stimmen? Prüfe deine Schätzung mit einem Maßband."
     },
@@ -528,7 +552,8 @@
       "section": "3.1.2",
       "numbers": "7",
       "topics": [
-        "V6"
+        "V6",
+        "6H"
       ],
       "task": "Öffne eine Schere, schätze die Winkelweite zwischen den Klingen und kontrolliere mit dem Geodreieck. Wie weit lagst du daneben?"
     },
@@ -536,7 +561,9 @@
       "section": "3.1.2",
       "numbers": "8",
       "topics": [
-        "V5"
+        "V5",
+        "6E",
+        "6L"
       ],
       "task": "Ein Beet braucht täglich 750 ml Wasser. Wie viel bleibt nach fünf Tagen von 4 l übrig? Gib alle Zwischenschritte mit Einheiten an."
     },
@@ -544,7 +571,8 @@
       "section": "3.1.2",
       "numbers": "9-10",
       "topics": [
-        "V6"
+        "V6",
+        "6I"
       ],
       "task": "Miss an drei Deckeln Umfang und Durchmesser. Erkläre π. Wie lang ist der Rand eines 6 × 4 m großen Beets mit Halbkreis an einer kurzen Seite?"
     },
@@ -553,6 +581,7 @@
       "numbers": "11-12",
       "topics": [
         "V6",
+        "6I",
         "8K"
       ],
       "task": "Leite aus Kästchen die Rechteckfläche her. Führe Parallelogramm, Dreieck und einen in immer feinere Sektoren zerlegten Kreis darauf zurück."
@@ -562,6 +591,7 @@
       "numbers": "13",
       "topics": [
         "V6",
+        "6I",
         "8K"
       ],
       "task": "Zeichne einen Gartenplan aus Quadrat, Rechteck, Parallelogramm, Trapez, Dreieck und Kreis ohne Überlappungen. Berechne Teilflächen und Summe."
@@ -570,7 +600,8 @@
       "section": "3.1.2",
       "numbers": "14-15",
       "topics": [
-        "V7"
+        "V7",
+        "6J"
       ],
       "task": "Setze einen 2-cm-Würfel ganz auf die Oberseite eines 4 × 3 × 2 cm großen Quaders. Erkläre das Volumen in Schichten und ermittle die Außenfläche."
     },
@@ -578,7 +609,8 @@
       "section": "3.1.3",
       "numbers": "1-3",
       "topics": [
-        "V6"
+        "V6",
+        "6H"
       ],
       "task": "Prüfe am Wegeplan mit dem Geodreieck, welche Ränder parallel oder senkrecht sind. Markiere Scheitel und Schenkel, benenne alle Winkelarten."
     },
@@ -586,7 +618,8 @@
       "section": "3.1.3",
       "numbers": "4",
       "topics": [
-        "V6"
+        "V6",
+        "6H"
       ],
       "task": "Welche Spiegelachsen und Symmetriezentren haben ein Quadrat, ein nicht quadratisches Rechteck und ein schiefes Parallelogramm mit ungleichen Nachbarseiten?"
     },
@@ -595,6 +628,7 @@
       "numbers": "5",
       "topics": [
         "V6",
+        "6H",
         "7H"
       ],
       "task": "Sortiere Dreiecke einmal nach Winkeln und einmal nach gleich langen Seiten. Kann ein Dreieck zugleich stumpfwinklig und gleichschenklig sein?"
@@ -604,6 +638,7 @@
       "numbers": "6",
       "topics": [
         "V6",
+        "6H",
         "7H"
       ],
       "task": "Vergleiche Kreis, Quadrat, Rechteck, Raute, Drachen, Parallelogramm und Trapez. Welche Merkmale verraten die Form auch nach dem Drehen?"
@@ -613,6 +648,7 @@
       "numbers": "7",
       "topics": [
         "V7",
+        "6J",
         "8K"
       ],
       "task": "Baue ein Dorf aus Würfel, Quader, Dreiecksprisma, Pyramide, Zylinder, Kegel und Kugel. Benenne die Körper eines zweiten Dorfs ohne Vorlage."
@@ -621,7 +657,8 @@
       "section": "3.1.3",
       "numbers": "8-10",
       "topics": [
-        "V6"
+        "V6",
+        "6H"
       ],
       "task": "Zeichne mit Lineal und Geodreieck 65°, eine Parallele und ein Lot zu einem Schenkel. Ziehe mit dem Zirkel einen Kreis mit 6 cm Durchmesser."
     },
@@ -630,6 +667,7 @@
       "numbers": "11",
       "topics": [
         "V6",
+        "6I",
         "7H"
       ],
       "task": "Zeichne alle Höhen in einem stumpfwinkligen Dreieck ABC. Vergleiche die Höhe von C auf AB mit dem Abstand der Parallelen durch C zu AB."
@@ -639,6 +677,7 @@
       "numbers": "12-13",
       "topics": [
         "V6",
+        "6H",
         "7H"
       ],
       "task": "Wähle die Achseneinteilung für ein Dreieck mit A(−20, 10), B(10, 0), C(0, 30). Spiegle es einmal an der x-Achse und einmal am Ursprung."
@@ -647,7 +686,8 @@
       "section": "3.1.3",
       "numbers": "14",
       "topics": [
-        "V7"
+        "V7",
+        "6J"
       ],
       "task": "Zeichne für einen Würfel mit 3 cm Kante und eine Schachtel von 5 × 3 × 2 cm jeweils Netz, Schrägbild, Grundriss und Aufriss."
     },
@@ -656,6 +696,7 @@
       "numbers": "15",
       "topics": [
         "V7",
+        "6J",
         "8K"
       ],
       "task": "Ordne Würfel, Quader, Prisma, Zylinder, Pyramide und Kegel ihren Netzen und Schrägbildern zu. Zeige am Modell, welche Kanten sich treffen."
@@ -664,7 +705,8 @@
       "section": "3.1.4",
       "numbers": "1-2",
       "topics": [
-        "V8"
+        "V8",
+        "6G"
       ],
       "task": "Die ersten vier Steinmuster haben 1, 3, 6 und 10 Steine. Zeichne einen möglichen Aufbau, erkläre deine Regel und ergänze zwei Muster."
     },
@@ -674,6 +716,7 @@
       "topics": [
         "V8",
         "V6",
+        "6G",
         "8C"
       ],
       "task": "Ein Trieb wächst ab 0 cm täglich um 2 cm. Zeichne fünf Tagesbilder, Tabelle und Punkte im Koordinatensystem. Lies Tag 4 ab und deute ihn."
@@ -683,6 +726,7 @@
       "numbers": "5",
       "topics": [
         "V8",
+        "6G",
         "7D"
       ],
       "task": "Drei gleiche Pumpen fördern zusammen 60 l in 10 min. Wie viel fördern fünf in 10 min, wie lange brauchen sie für 60 l? Nutze den Dreisatz."
@@ -693,6 +737,7 @@
       "topics": [
         "V6",
         "V7",
+        "6J",
         "8K"
       ],
       "task": "Verdopple die Kanten eines Würfels. Zeige am Modell, wie sich der Umfang der Grundfläche, ihr Inhalt und das Volumen verändern."
@@ -702,6 +747,7 @@
       "numbers": "7-8",
       "topics": [
         "V5",
+        "6G",
         "7D"
       ],
       "task": "Zeichne einen 24 × 16 m großen Teich passend auf ein A5-Blatt. Gib den Maßstab an. Wie lang ist ein im Plan 2 cm langer Steg in Wirklichkeit?"
@@ -711,6 +757,7 @@
       "numbers": "1",
       "topics": [
         "V9",
+        "6K",
         "7J"
       ],
       "task": "Wie viele Gänseblümchen wachsen pro m²? Wähle Stichprobe und Hilfsmittel. Zähle und erstelle Urliste, Strichliste und Häufigkeitstabelle."
@@ -720,6 +767,7 @@
       "numbers": "2-3",
       "topics": [
         "V9",
+        "6K",
         "7J"
       ],
       "task": "Von 20 Blättern sind 12 grün, 5 gelb, die übrigen rot. Zeige Anzahlen und Prozente im Tabellenprogramm als Balken, Säulen, Streifen und Kreis."
@@ -728,7 +776,8 @@
       "section": "3.1.5",
       "numbers": "4",
       "topics": [
-        "V9"
+        "V9",
+        "6K"
       ],
       "task": "An fünf Tagen fielen 2, 0, 4, 2 und 17 mm Regen. Bestimme Minimum, Maximum, Spannweite, Median und Mittelwert. Welche Mitte liegt höher?"
     },
@@ -737,6 +786,7 @@
       "numbers": "5-6",
       "topics": [
         "V9",
+        "6K",
         "7J"
       ],
       "task": "Lies aus dem Wetterbericht sieben Tageshöchstwerte ab. Beschreibe die Woche mit zwei Kennzahlen und erkläre, was jede verrät."
@@ -746,6 +796,7 @@
       "numbers": "7-8",
       "topics": [
         "V9",
+        "6K",
         "7J"
       ],
       "task": "Vergleiche im Tabellenprogramm zwei Wochen Schulwegzeiten als Tabelle und Balkendiagramm. Wie wirkt ein Achsenstart bei 10 statt 0 Minuten?"

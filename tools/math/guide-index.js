@@ -1,7 +1,8 @@
-// Four connected readings of the same seven years. The destination is a
+// Four connected readings of the same eight years. The destination is a
 // full theme with prerequisites, so each stop has a route back to its roots.
 export const strands=[
   {name:"Wasser und Veränderung",steps:[
+    ["6L","Wie passt ein Millimeter Regen in eine Literflasche?"],
     ["7L","Wie viel Regen fängt ein Dach auf?"],
     ["8L","Kann die Wasserhöhe verraten, wie viel gerade zufließt?"],
     ["9L","Warum steigt der Pegel in verschiedenen Gefäßen unterschiedlich schnell?"],
@@ -11,6 +12,7 @@ export const strands=[
     ["13L","Wie groß muss das Gefäß sein, damit es auch im ungünstigsten erlaubten Fall reicht?"]
   ]},
   {name:"Zahl und Beweis",steps:[
+    ["6B","Wie können zwei Hälften verschieden groß sein?"],
     ["7F","Warum ist die Summe dreier aufeinanderfolgender ganzer Zahlen immer durch drei teilbar?"],
     ["8F","Warum kann kein Bruch genau √2 sein?"],
     ["9H","Wie kann beim Quadrieren eine falsche Lösung entstehen?"],
@@ -20,6 +22,7 @@ export const strands=[
     ["13H","Was wird aus i² = −1, wenn eine Multiplikation eine Drehung beschreibt?"]
   ]},
   {name:"Form und Raum",steps:[
+    ["6H","Wo kann eine Bank genau drei Meter vom Baum entfernt stehen?"],
     ["7I","Welche Punkte liegen von drei nicht auf einer Geraden liegenden Orten gleich weit entfernt?"],
     ["8G","Warum bleibt der Winkel am Halbkreis beim Wandern ein rechter?"],
     ["9A","Wie verraten drei Seitenlängen, ob ein Dreieck rechtwinklig ist?"],
@@ -29,6 +32,7 @@ export const strands=[
     ["13E","Warum treffen sich die drei Seitenhalbierenden in einem Punkt?"]
   ]},
   {name:"Daten und Zufall",steps:[
+    ["6K","Warum können im größeren Beet mehr und zugleich anteilig weniger Samen keimen?"],
     ["7K","Wann genügt es, günstige und mögliche Ergebnisse zu zählen?"],
     ["8I","Was ändert die erste Ziehung an der zweiten?"],
     ["9J","Wie lässt sich eine Auswahl zählen, ohne jede Reihenfolge mitzuzählen?"],
@@ -39,7 +43,11 @@ export const strands=[
   ]}
 ];
 
+export const firstGrade=6;
 export const views=[
+  ["Das Quadrat im Regen","Im goldenen Rahmen liegt ein Quadratmeter. Zehn Reihen mit je zehn Feldern überziehen das Glas.",
+    "Wie viel Wasser liegt auf jedem kleinen Feld?",
+    "Von oben siehst du zehn Felder auf einem Meter. Ein Feld ist 10 cm lang und 10 cm breit. Ein Millimeter Regen ist 0,1 cm hoch. Über jedem Feld sind das 10 cm³ Wasser. Alle hundert Felder zusammen ergeben 1 000 cm³. Das ist ein ganzer Liter."],
   ["Das Gewächshaus","Ein gläsernes Dach mit zwei kupfernen Rinnen und zwei Regentonnen.",
     "Was bringt ein Millimeter Regen?",
     "Bei senkrechtem Regen zählt der waagerechte Grundriss. Das Dach überdeckt 2 m × 1,5 m = 3 m². Ein Millimeter Regen ergibt darauf 3 m² × 0,001 m = 0,003 m³, also 3 Liter vor Verlusten."],
@@ -51,7 +59,7 @@ export const views=[
     "Zwei Schritte verdoppeln die Breite zweimal, von 4,5 m auf 18 m. Auch die Höhe vervierfacht sich. Insgesamt sieht man die 16-fache Fläche. Das Glasdach selbst ist noch immer 3 m² groß."],
   ["Der Hof","Neben dem Obstgarten stehen der Hof und ein Schuppen. Unten links beginnt der Bachlauf.",
     "Wächst die sichtbare Fläche linear?",
-    "Von 11,25 über 45 und 180 auf 720 m². Die Differenzen ändern sich, der Faktor 4 bleibt gleich. Nach n Schritten sieht man 11,25 · 4ⁿ Quadratmeter."],
+    "Von 11,25 über 45 und 180 auf 720 m². Die Differenzen ändern sich, der Faktor 4 bleibt gleich. Nach n Schritten ab Klasse 7 sieht man 11,25 · 4ⁿ Quadratmeter."],
   ["Die Brücke","Der Hof liegt am Weg zur Holzbrücke. Links windet sich der Bach durch die Wiesen.",
     "Welchen Teil des Bildes füllt das Dach noch?",
     "Die Grundfläche bleibt 3 m². Hier sieht man 72 m × 40 m = 2 880 m². Der Anteil ist 3/2 880 = 1/960. Bei jedem weiteren Schritt wird er geviertelt."],
@@ -59,8 +67,8 @@ export const views=[
     "Wie hängt die sichtbare Fläche von der Bildbreite ab?",
     "Der Ausschnitt hat stets das Seitenverhältnis 9 zu 5. Für die Breite b ist die Höhe 5b/9. Die Fläche A(b) = 5b²/9 wächst quadratisch mit der Breite und exponentiell mit der Zahl der Zoomschritte."],
   ["Das ganze Tal","Der Wald, ein Seitenbach, die Felder und die Häuser des Dorfes umgeben den kleinen Hof in der Mitte.",
-    "Wie groß ist der Sprung von Klasse 7 bis 13?",
-    "Sieben Ansichten liegen sechs Schritte auseinander. Die Breite wächst um den Faktor 2⁶ = 64. Die Fläche wächst um 4⁶ = 4 096 auf 46 080 m² oder 4,608 ha. Ein einzelner Ausschnitt von damals wäre hier kaum zu erkennen."]
+    "Wie groß ist der Sprung von Klasse 6 bis 13?",
+    "Acht Ansichten liegen sieben Schritte auseinander. Die Breite wächst um den Faktor 2⁷ = 128. Die Fläche wächst um 4⁷ = 16 384 auf 46 080 m² oder 4,608 ha. Ein einzelner Ausschnitt von damals wäre hier kaum zu erkennen."]
 ];
 
 export const disciplines={
@@ -98,7 +106,7 @@ export function search(rows,{query="",grade="",mode="",format="",subject=""}={})
       subject&&item.subject!==subject)continue;
     let score=0,ok=true;
     for(const word of words){
-      const code=/^(?:(?:[789]|1[0-3])[a-l]|v[1-9])$/.test(word);
+      const code=/^(?:(?:[6-9]|1[0-3])[a-l]|v[1-9])$/.test(word);
       if(code?topic.id.toLowerCase()!==word:!item.index.includes(word)){ok=false;break;}
       score+=work.id===word?30:item.title.includes(word)?9:item.about.includes(word)?5:item.field.includes(word)?2:1;
     }
