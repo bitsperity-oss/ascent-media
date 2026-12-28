@@ -78,11 +78,12 @@ function stream(ctx,w,level,h,t){
 }
 
 // Ticks share the wheel's exact phase. Negative or future strokes are never displayed as observations.
-export function trail(ctx,p,a,b,t,{to=36,future=0,top=320,light=false}={}){
+export function trail(ctx,p,a,b,t,{to=36,future=0,top=320,light=false,texture}={}){
   const x=n=>71+n*782/to;
   const paper=light?"#f3d9a1":"#123c39",ink=light?"#432919":"#ffedcd";
   const l=light?"#8b3e22":amber,r=light?"#0e525a":mint;
   box(ctx,0,top,880,440-top,paper);
+  if(texture)group(ctx,{opacity:.24},()=>ctx.drawImage(texture,0,top,880,440-top));
   for(let j=0;j<=to;j++){
     const done=j<=Math.floor(t+1e-8);
     if(!done&&j>future) continue;
@@ -108,11 +109,14 @@ export function trail(ctx,p,a,b,t,{to=36,future=0,top=320,light=false}={}){
   line(ctx,[[x(t),top+5],[x(t),top+88]],ink,2.2,[4,6]);
 }
 
-export function brook(mode="lake"){
-  const sky=landscape();
+export function brook(mode="lake",late){
+  const sky=landscape(),twilight=late?landscape():null;
   return ({ctx,p,m,model})=>{
-    const {a,b,t=m.t,water=t,to=36,future=0,light=false}=model;
-    sky(ctx,880,302,mode,81);
+    const {a,b,t=m.t,water=t,to=36,future=0,light=false,texture,dusk=0}=model;
+    // Blend the light over the valley once. Wheels, tracks and lettering
+    // are common to both views. Never paint a faded copy over a label.
+    if(!twilight||dusk<1)sky(ctx,880,302,mode,81);
+    if(twilight)group(ctx,{opacity:dusk},()=>twilight(ctx,880,302,late,81));
     pine(ctx,375,271,124,"#143d34",23);
     pine(ctx,408,271,92,"#194838",55);
     stream(ctx,880,254,320,water);
@@ -126,6 +130,6 @@ export function brook(mode="lake"){
       box(ctx,360,104,144,54,"#123732",27);
       label(ctx,hit.step+" s",432,132,{face:"Fraunces",size:32,color:"#ffedcc"});
     }
-    trail(ctx,p,a,b,t,{to,future,light});
+    trail(ctx,p,a,b,t,{to,future,light,texture});
   };
 }

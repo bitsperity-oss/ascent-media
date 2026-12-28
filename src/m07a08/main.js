@@ -4,7 +4,7 @@ import { brook } from "../../shared/math/scenes/wheels.js";
 import { grain } from "../../shared/math/material/fibre.js";
 import { layer } from "../../shared/math/view/surface.js";
 
-const day=brook("autumn"),night=brook("night");
+const river=brook("autumn","night");
 const sand=layer(880,120,c=>{
   c.fillStyle="#f3d9a1";c.fillRect(0,0,880,120);
   grain(c,43,7483,8);
@@ -17,11 +17,9 @@ function scene(frame){
   const coast=Math.min(3,Math.max(0,time-16));
   const phase=Math.min(time,16)+coast-coast*coast/6;
   const ghost=17.5+18.5*m.range(26,44);
-  const model={a:3,b:5,t:phase,water:phase,to:36,future:ghost>17.5?ghost:0,light:true};
-  const f=m.range(16,35);
-  if(f<1)day({...frame,model});
-  group(ctx,{opacity:f},()=>night({...frame,model}));
-  group(ctx,{opacity:.24},()=>ctx.drawImage(sand,0,320));
+  const model={a:3,b:5,t:phase,water:phase,to:36,future:ghost>17.5?ghost:0,
+    light:true,texture:sand,dusk:m.range(16,35)};
+  river({...frame,model});
   if(m.t>22){
     group(ctx,{opacity:m.range(22,25)},()=>{
       box(ctx,302,78,276,51,"#102d2ced",18);
