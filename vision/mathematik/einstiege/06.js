@@ -43,4 +43,5 @@ export default {
   m06d08:"Auf dem Erntezettel steht nur „Morgen ein Drittel einpacken“. Zwei Kinder packen verschieden viel ein und beide haben richtig gerechnet. Welches Wort fehlt, damit sie dieselbe Menge meinen?",
   m06d09:"Für den nächsten Gast reicht der letzte Schluck vielleicht nur noch für einen Teil des Bechers. Wie erklärst du, was übrig ist? Gib die Menge in Litern und als Anteil eines Bechers an.",
   m06d10:"Der Laden schließt gleich. Vom Gartenzaun sind drei Felder gestrichen, zwei noch blank. Eine angebrochene Dose steht neben dir. Wie viele neue musst du holen, damit die Farbe bis zum Tor reicht?",
+  m06e01:"Eine winzige Spur im Sand liegt zwischen zwei Millimeterstrichen. Wie schreibst du auf, wo sie liegt? Verschiebe die Lupe auf dem Lineal, klappe die Lücke auf und setze deine eigene rote Marke.",
 };

@@ -1,0 +1,32 @@
+{
+  "name": "m06e01",
+  "title": {
+    "de": "Die Lupe auf dem Lineal"
+  },
+  "kind": "game",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 1.75,
+  "summary": {
+    "de": "Klappe einen Millimeter auf. Setze eine Marke in der Vergrößerung und finde sie auf dem ganzen Zentimeter wieder."
+  },
+  "description": {
+    "de": "Ziehe die Messlupe über das Lineal. In jedem Zehntelzentimeter kannst du zehn feinere Schritte ablesen. Schiebe sie in das Lineal zurück und suche einen Punkt, der in zwei benachbarten Ausschnitten vorkommt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
