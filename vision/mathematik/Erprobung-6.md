@@ -126,6 +126,10 @@ Nach einem Hinweis kann sie zu einer ähnlichen Aufgabe wechseln und ihren erste
 **Mit der Messlupe, etwa sieben Minuten**
 Bei **6E01 · Die Lupe auf dem Lineal** kann das Kind selbst einstellen, welcher Millimeter vergrößert wird. Gib ihm zuerst Zeit zum Ausprobieren. „Kannst du die rote Marke auf 0,40 cm bringen? Findest du denselben Punkt noch einmal mit einem anderen Ausschnitt?“ Im Abschnitt von 0,3 bis 0,4 sind das zehn feine Schritte, im nächsten Abschnitt null. „Wo wäre die Vier, wenn da 0,04 cm stünde?“ Vor dem Aufklappen eine Vermutung zeigen lassen. **6E02** macht den Unterschied auf dem Stellenwertbrett sichtbar.
 
+**Vor dem Dividieren**
+
+Haltet **6E13 · Zwei Kerben am alten Pegel** nach 57 Sekunden an. „Wenn die nächste Vergrößerung wieder nicht trifft, weißt du dann schon, dass es nie klappt?“ Nach dem Film könnt ihr die 3/12 und 5/12 auf einem 12 cm langen Papierstreifen markieren. „Wieso liegen beide Kerben auf einem Zentimeterstrich, obwohl eine beim Meterstab nie genau einen Dezimalstrich trifft?“ Auf dem kurzen Streifen liegt die obere Kerbe bei 5 cm. Am Pegel sind es 5/12 **eines Meters**. Fragt zuerst, welche Strecke jeweils das Ganze ist.
+
 **Auf einem Kassenzettel**
 Schreibt 1,76 € und 48 ct nebeneinander. Wie viel kosten beide Dinge zusammen? Nehmt zum Prüfen **6E05**. Haltet vor dem Tauschen der Zehncentstücke an und fragt, was die kleine Eins in der Rechnung mit den Münzen zu tun hat. Eine Rechnung ganz in Cent ist ein gleichwertiger Weg.
 

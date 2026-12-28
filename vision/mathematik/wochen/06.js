@@ -47,7 +47,7 @@ export const sixthYear=[
     "Lege 20 Steine. Nimm die Hälfte weg und danach die Hälfte des Rests. Schreibe neben jedes Wort „Hälfte“, auf welchen Haufen es sich bezieht.",
     "Sind nach zweimaligem Wegnehmen einer Hälfte alle Steine weg? Wie viel vom ersten Haufen bleibt liegen?",
     "Zehn Steine bleiben nach dem ersten Schritt. Von diesen zehn bleiben fünf. Fünf von zwanzig ist ein Viertel. Zweimal zehn wegzunehmen wäre eine andere Regel."],
-  ["6E04",[2,3,7],"Eine feinere Skala",
+  ["6E13",[2,3,7],"Eine feinere Skala",
     "Schreibe 0,4 und 0,5 an die Enden eines selbst gezeichneten Lineals. Teile die Strecke in zehn gleich große Schritte.",
     "Welche Zahl liegt genau in der Mitte zwischen 0,49 und 0,50? Wie kannst du die Antwort ohne Taschenrechner prüfen?",
     "Schreibe 0,490 und 0,500. Die Mitte ist 0,495, jeweils fünf Tausendstel von beiden Enden entfernt. Der Blick durch die Lupe ändert die Länge nicht."],

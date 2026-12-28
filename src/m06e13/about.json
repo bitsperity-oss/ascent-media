@@ -1,0 +1,32 @@
+{
+  "name": "m06e13",
+  "title": {
+    "de": "Zwei Kerben am alten Pegel"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.1666666666666665,
+  "summary": {
+    "de": "Drei Zwölftel Meter treffen einen Zentimeterstrich. Wie oft müsstest du die Skala verfeinern, um fünf Zwölftel genau zu markieren?"
+  },
+  "description": {
+    "de": "Begleite zwei Kerben am See von der alten Messlatte auf eine neue. In der Werkstatt prüfst du mit Primfaktoren, für welche Brüche es eine endliche Dezimaldarstellung gibt. Am Wasser zeigt sich, wie viel bei der oberen Kerbe bis zum nächsten Millimeter fehlt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

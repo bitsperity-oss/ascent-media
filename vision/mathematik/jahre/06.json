@@ -521,6 +521,14 @@
           "brief": "Zwischen Brüchen und Dezimalzahlen wechseln, Perioden erkennen, mit angehängten Nullen ordnen und ein Intervall durch eine weitere Stelle verfeinern."
         },
         {
+          "id": "m06e13",
+          "title": "Zwei Kerben am alten Pegel",
+          "format": "E",
+          "seconds": 190,
+          "field": "decimal",
+          "brief": "3/12 m und 5/12 m auf immer feinere Zehnerskalen übertragen. Aus dem Kürzen und Ergänzen von Primfaktoren beide Richtungen des Kriteriums für endliche Dezimaldarstellungen begründen. Den kleinsten Abstand zur Millimetermarke exakt bestimmen."
+        },
+        {
           "id": "m06e12",
           "title": "Unendlich viele Neunen",
           "format": "F",
