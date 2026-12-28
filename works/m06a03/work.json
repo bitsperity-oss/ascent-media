@@ -1,0 +1,32 @@
+{
+  "name": "m06a03",
+  "title": {
+    "de": "Drei Zeichen für eine Lieferung"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 3,
+  "summary": {
+    "de": "Dreimal die Aufschrift 101. Wie können in jeder Lieferung verschieden viele Bohnen stecken?"
+  },
+  "description": {
+    "de": "Lies von rechts nach links, was die Zeichen auf dem Lieferschein bedeuten. Im ersten Lager wird zu zweit gepackt, im nächsten zu fünft. Beschrifte selbst eine Lieferung und finde heraus, wie sich eine Zahl mit dreizehn Stellen lesen lässt."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
