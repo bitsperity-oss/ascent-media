@@ -1,4 +1,5 @@
 import { sequence } from "../../shared/math/stage/sequence.js";
+import { stills } from "../../shared/math/core/stills.js";
 import { track,linear } from "../../shared/math/core/motion.js";
 import { hornStage } from "../../shared/math/scenes/horn.js";
 import { powerHorn } from "../../shared/math/models/power-tail.js";
@@ -69,8 +70,10 @@ function trails({ctx,p,m}){
   label(ctx,"Fläche  "+display(value,x*x),X,319,{size:24,color:frost});
   line(ctx,[[554,347],[678,347]],frost,3,[9,8]);
 }
+const camera=stills(0,8,16);
 function leave({ctx,p,m}){
-  const t=m.reduced?0:m.t,zoom=m.range(0,16),x=1+m.range(0,14,linear)*10;
+  const frame=camera(m);
+  const t=m.reduced?0:m.t,zoom=frame.range(0,16),x=1+frame.range(0,14,linear)*10;
   horn(ctx,p,t,{pitch:-.34,scale:135-88*zoom,x,origin:[128-56*zoom,195],radiusTrail:true});
   group(ctx,{opacity:m.range(8,12)},()=>{
     box(ctx,106,291,548,75,"#0b212dd6",22);
