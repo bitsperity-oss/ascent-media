@@ -1,0 +1,32 @@
+{
+  "name": "m06d08",
+  "title": {
+    "de": "Wovon ein Drittel?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.75,
+  "summary": {
+    "de": "Vergleiche zwei fast gleiche Erntezettel. Finde den passenden Term und prüfe, ob die Reihenfolge der beiden Tage die Restmenge verändert."
+  },
+  "description": {
+    "de": "Bei 24 Bohnen kann ein Drittel einmal acht und einmal sechs Bohnen bedeuten. Nach der Zuordnung siehst du die jeweilige Bezugsmenge direkt an den Bohnen. Dann drehst du die Reihenfolge um."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

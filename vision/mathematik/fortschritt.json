@@ -783,7 +783,8 @@
     "m06d04": "Gleichzeitige Füllung aus dem Krug und flächentreue Probe. Exakte Liter- und Bechermengen, Schnitt- und Kontrastprüfung, acht Ansichten und strenges Paket.",
     "m06d05": "Zwei Fünftel Liter als Maß. Fünfzehn Zwanzigstel wandern einzeln, die Lücke oben unterscheidet Rest in Litern und Anteil eines Bechers. 14 Schnitte, acht Ansichten und strenges Paket.",
     "m06d06": "Kehrwert als Maßwechsel, Erhalt des Quotienten und Gegenprobe mit Portion null. Kartennachweis samt Fehlweg sowie offener Beweis mit Kriterien. Acht Ansichten, strenges Paket.",
-    "m06d07": "Fünf Rechenwege mit echter Eingabe. Gemischte Zahlen, ganze Faktoren, Kehrwert, Kürzen über der Summe und doppelte Umkehrung. Acht Ansichten und strenges Paket."
+    "m06d07": "Fünf Rechenwege mit echter Eingabe. Gemischte Zahlen, ganze Faktoren, Kehrwert, Kürzen über der Summe und doppelte Umkehrung. Acht Ansichten und strenges Paket.",
+    "m06d08": "Drei Erntezettel mit echter Termwahl. Bei vertauschten Anteilen bleiben gleich viele Bohnen übrig, obwohl sich beide Tagesmengen ändern. Rückmeldungen, acht Ansichten und strenges Paket."
   },
   "resume": null
 }
