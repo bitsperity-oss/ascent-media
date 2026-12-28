@@ -1,0 +1,32 @@
+{
+  "name": "m06b02",
+  "title": {
+    "de": "Wie groß war das Brot?"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.05,
+  "summary": {
+    "de": "Ein Stück von sechs Zentimetern erzählt, wie lang das ganze Brot war."
+  },
+  "description": {
+    "de": "Erst das Versprechen „ein Viertel“ macht die Länge des Brotes eindeutig. Vier gleich lange Stücke bringen das Ganze zurück. Ein weiteres Viertel führt über die Eins hinaus und bleibt genauso groß wie vorher."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
