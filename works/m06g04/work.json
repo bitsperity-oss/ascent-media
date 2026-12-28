@@ -1,0 +1,32 @@
+{
+  "name": "m06g04",
+  "title": {
+    "de": "Vier Hände voll Saat"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 2,
+  "summary": {
+    "de": "Finde mit vier abgewogenen Saatschalen die Menge für sieben Reihen. Was verrät die Gerade im Diagramm?"
+  },
+  "description": {
+    "de": "Beim direkten Dreisatz den Weg über eine Portion ausführen und in einer Tabelle verfolgen. Den konstanten Quotienten aus Masse und Portionenzahl deuten und auch für Teilportionen an der Ursprungsgeraden prüfen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
