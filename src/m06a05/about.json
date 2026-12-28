@@ -1,0 +1,32 @@
+{
+  "name": "m06a05",
+  "title": {
+    "de": "Die lange Seite des Feldes"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 2.6,
+  "summary": {
+    "de": "Im Beet erscheinen die beiden Zeilen der schriftlichen Multiplikation."
+  },
+  "description": {
+    "de": "In vierzehn Reihen stehen je 23 Setzlinge. Zwei schmale Wege trennen Zehner und Einer. Aus den vier Beeten lassen sich die beiden Teilprodukte ablesen. Ein verrutschtes Ergebnis würde eine ganz andere Ernte zählen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
