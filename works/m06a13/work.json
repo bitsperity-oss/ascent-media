@@ -1,0 +1,32 @@
+{
+  "name": "m06a13",
+  "title": {
+    "de": "Wie viel passt in den Rucksack?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Measurement",
+    "Units and Conversions"
+  ],
+  "tags": [
+    "msc2020-97f70"
+  ],
+  "minutes": 3.75,
+  "summary": {
+    "de": "Ein Rucksack, eine Handspanne und der Weg zur Fähre."
+  },
+  "description": {
+    "de": "Erst schätzen, dann messen. Beim Packen vergleichst du Längen und Massen mit passenden Einheiten. Auf dem Weg zum Anleger zählen Minuten und Cent. Dabei wechseln die Größen nach verschiedenen Regeln."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
