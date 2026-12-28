@@ -1,0 +1,32 @@
+{
+  "name": "m06k05",
+  "title": {
+    "de": "Ein Balken, ein Kreis und dieselben Daten"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Data Visualization"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 3.3833333333333333,
+  "summary": {
+    "de": "Aus zwanzig Herbstblättern werden Säulen, Balken, ein Streifen und ein Kreis. Setze die fehlenden Grenzen."
+  },
+  "description": {
+    "de": "Aus Anzahlen von Blättern die relativen Häufigkeiten und Mittelpunktswinkel gewinnen. Säulen auf einer Skala in Zweierschritten und Balken auf einer Prozentskala einzeichnen. Den Streifen und das Kreisdiagramm anhand derselben Anteile aufteilen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
