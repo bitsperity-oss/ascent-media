@@ -1,0 +1,33 @@
+{
+  "name": "m06h02",
+  "title": {
+    "de": "Wo die Schere misst"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Plane Geometry",
+    "Angles"
+  ],
+  "tags": [
+    "msc2020-97g40"
+  ],
+  "minutes": 2.2,
+  "summary": {
+    "de": "Finde den Winkel am Scherengelenk, verändere die Schenkellänge und verfolge die Drehung bis 360 Grad."
+  },
+  "description": {
+    "de": "Zwei Strahlen mit gemeinsamem Scheitel aus einer Schere entwickeln. Längenänderung und Öffnung unterscheiden und die Winkelarten vom Nullwinkel bis zum Vollwinkel am durchlaufenen Bogen einordnen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
