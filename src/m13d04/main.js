@@ -93,7 +93,7 @@ sequence([
     [80,"Unten rechts gehen die Wege von B nach B. Die Summe ist 0,83. Beide neuen Spalten summieren sich wieder zu eins."]
   ]},
   {paint:power,paper:"tide",lines:[
-    [91,"Bei gleicher Regel schreiben wir für M mal M kurz M Quadrat. Es ist ein Matrixprodukt. Die einzelnen Einträge für sich zu quadrieren würde die Rückwege verlieren."],
+    [91,"Bei gleicher Regel schreiben wir M² für das Matrixprodukt M · M. Wer nur einzelne Einträge quadriert, verliert die Rückwege."],
     [99,"Dreihundertmal die erste Spalte des Produkts bringt genau 198 und 102. Die Rechnung in einem Zug passt."],
     [107,"Nach n Schritten gilt v Index n gleich M hoch n mal Startvektor. Bei null Schritten verwenden wir die Einheitsmatrix. Sie lässt jeden Vektor unverändert."]
   ]},
@@ -101,7 +101,7 @@ sequence([
     [118,"Ändern wir eine der Nächte. P vertauscht beide Bestände vollständig. Die Einsen stehen deshalb auf der Gegendiagonalen."],
     [126,"Erst M, dann P. Lies vom Vektor aus nach links. Das Vertauschen der Ziele tauscht die Zeilen von M. Aus einem reinen Start in A landen zwanzig Prozent in A."],
     [136,"Erst P, dann M. Jetzt wechseln die Ausgangsrollen. Das vertauscht die Spalten. Aus demselben Start in A kommen nur zehn Prozent in A an."],
-    [145,"Die Reihenfolge zählt. Auch bei mehreren Schritten müssen die inneren Maße passen. Jede Zeile links braucht genau so viele Einträge wie eine Spalte rechts."]
+    [145,"Die Reihenfolge zählt. Auch hier müssen die Maße passen. Jede Zeile links braucht so viele Einträge wie eine Spalte rechts."]
   ]},
   {paint:({ctx,p,m})=>{
     arrayMath(ctx,p,[I,"·",col(["x","y"]),"=",col(["x","y"])],380,102,{size:45});
@@ -113,9 +113,9 @@ sequence([
     [167,"In beiden Reihenfolgen muss das Produkt mit M die Einheitsmatrix ergeben. Das hoch minus eins bedeutet keine einzelnen Kehrwerte."]
   ]},
   {paint:adjugate,paper:"meadow",lines:[
-    [175,"Betrachte eine beliebige reelle Zwei-mal-zwei-Matrix A. Vertausche a und d und kehre die Vorzeichen bei b und c um. Das ergibt die Hilfsmatrix D."],
+    [175,"Sei A eine reelle 2×2-Matrix. Vertausche a und d. Ersetze b und c durch −b und −c. So entsteht D."],
     [182,"Multipliziere. Oben links steht ad minus bc. Oben rechts heben sich minus ab und ba auf. Auch unten links bleibt null. Unten rechts entsteht noch einmal ad minus bc."],
-    [192,"Die umgekehrte Reihenfolge liefert dasselbe. Die Zahl ad minus bc heißt Determinante. Ist sie ungleich null, können wir durch sie teilen."],
+    [192,"Umgekehrt kommt dasselbe heraus. Die Determinante ad − bc darf nur dann als Teiler dienen, wenn sie nicht null ist."],
     [199,"Damit wird die Diagonale zu zwei Einsen. D geteilt durch die Determinante ist also die gesuchte Inverse."]
   ]},
   {paint:blocked,paper:"clay",lines:[
