@@ -1,5 +1,6 @@
 import { decodeParcel,openWork } from "./window.js";
 import { approach } from "./approach.js";
+import { workCode,workId } from "./work-code.js";
 
 const get=id=>document.getElementById(id);
 const topics=await fetch("/catalogue").then(response=>response.json());
@@ -191,7 +192,14 @@ function shelf(topic,returning=false) {
   for(const [i,w] of topic.works.entries()){
     const pic=Object.assign(document.createElement("img"),{alt:"",src:"/cover/"+w.id,loading:"lazy"});
     const item=button("",()=>route(w.id));
-    item.append(pic,label("small",(i+1)+" · "+w.format+" · "+Math.ceil(w.seconds/60)+" min"),label("strong",w.title));
+    const info=label("small",(i+1)+" · "+w.format+" · "+Math.ceil(w.seconds/60)+" min");
+    const code=workCode(w.id);
+    if(code){
+      const ref=label("span",code);
+      ref.title="Werkcode für die Suche";
+      info.append(ref);info.className="work-code";
+    }
+    item.append(pic,info,label("strong",w.title));
     cards.append(item);
   }
   const requires=label("nav","");
@@ -247,11 +255,12 @@ async function render() {
   const [,yearEnd,detour]=hash.split("/");
   const closing=hash.startsWith("beweis/")&&topics.find(t=>t.id===yearEnd&&t.year?.end);
   if(closing&&!closing.year.end.paths.includes(detour))return shelf(closing,true);
-  const id=gate?gate.work:closing?detour:annual||found?hash.slice(5):hash;
+  const direct=workId(hash);
+  const id=gate?gate.work:closing?detour:annual||found?hash.slice(5):direct??hash;
   const topic=topics.find(t=>t.works.some(w=>w.id===id));
   if(!topic) return shelf(topics.find(t=>t.id===id)??topics[0]);
   const list=annual?topics.filter(t=>t.grade===topic.grade).flatMap(t=>t.works)
-    :closing||found||gate?topic.works.filter(w=>w.id===id):topic.works;
+    :closing||found||gate||direct?topic.works.filter(w=>w.id===id):topic.works;
   const pos=list.findIndex(w=>w.id===id), work=list[pos], next=list[pos+1];
   const exit=()=>route(gate?gate.home:found?"suche":closing?"beweis/"+closing.id:topic.id);
   function advance(){

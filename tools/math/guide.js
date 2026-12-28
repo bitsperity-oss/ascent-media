@@ -1,3 +1,4 @@
+import { workCode } from "./work-code.js";
 import { landscape,windowAt } from "./guide-art.js";
 import { firstGrade,strands,views,records,search } from "./guide-index.js";
 
@@ -118,7 +119,7 @@ export async function makeFinder(topics){
     const query=el("input");
     query.type="search";
     query.autocomplete="off";
-    query.placeholder="Thema, Titel, 7F, 97H20 …";
+    query.placeholder="Thema, Titel, 6A13, 7F, 97H20 …";
     query.value=filters.query;query.maxLength=100;
     label.append(query);
     searchbox.append(label);
@@ -154,7 +155,7 @@ export async function makeFinder(topics){
       const li=el("li"),a=link("fund/"+work.id,"","hit");
       const img=Object.assign(el("img"),{src:"/cover/"+work.id,alt:"",loading:"lazy"});
       const name=el("strong",work.title);
-      const note=el("small",work.mode+" · "+work.format+" · "+Math.ceil(work.seconds/60)+" min");
+      const note=el("small",(workCode(work.id)??topic.id)+" · "+work.mode+" · "+work.format+" · "+Math.ceil(work.seconds/60)+" min");
       const desc=el("p",summary);
       const field=el("small",place.join(" › ")+" · MSC "+msc,"field");
       a.append(img,note,name,desc);

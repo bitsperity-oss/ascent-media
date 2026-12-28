@@ -89,6 +89,11 @@ try{
     assert.equal(await results.count(),12);
     await p.locator(".more").click();
     assert.equal(await results.count(),24);
+    if(has("6A")){
+      await search.fill("6A13");
+      assert.equal(await results.first().getAttribute("href"),"#fund/m06a13");
+      assert.match(await results.first().locator("small").innerText(),/6A13/);
+    }
     await search.fill("7F");
     const pilot=plan.years.find(y=>y.grade===7).topics.find(t=>t.id==="7F");
     const playable=pilot.works.filter(w=>Object.hasOwn(plan.status.completed,w.id));
@@ -117,6 +122,23 @@ try{
     await check();
     assert.ok(requests.every(url=>url.startsWith(address)||url.startsWith("blob:")||url.startsWith("data:")));
     assert.ok(!requests.some(url=>url.includes("Kiesel")));
+    if(has("6A")){
+      await p.goto(address+"#6A13");
+      await p.locator("#mount iframe").waitFor();
+      assert.equal(await p.locator("#current").innerText(),"6A · Wie viel passt in den Rucksack? · 1/1");
+      await p.locator("#skip").click();
+      await p.waitForURL("**/#6A");
+      const card=p.locator("article button").filter({hasText:"Wie viel passt in den Rucksack?"});
+      await card.waitFor();
+      assert.equal(await card.locator(".work-code span").innerText(),"6A13");
+      await card.scrollIntoViewIfNeeded();
+      await p.locator("article button img").evaluateAll(images=>Promise.all(images.filter(image=>{
+        const box=image.getBoundingClientRect();
+        return box.bottom>0&&box.top<innerHeight;
+      }).map(image=>image.decode())));
+      await shot("codes");
+      await check();
+    }
     await p.close();
     console.log("Jahreskarte und Suche · "+key);
   }

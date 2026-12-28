@@ -17,6 +17,9 @@ article{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100
 article button{padding:0 0 14px;text-align:left;background:#fffdf6;overflow:hidden;border:1px solid #153f351f}
 img{width:100%;aspect-ratio:1.6;object-fit:cover;display:block;margin-bottom:15px}
 .columns>*{min-width:0}
+.work-code{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 6px}
+.work-code span::before{content:"Code ";font-weight:400}
+.work-code span{font-size:13px;font-weight:550;letter-spacing:.04em;color:#356451}
 #shelf{overflow-wrap:anywhere}
 strong,small{display:block;padding:0 16px}
 strong{font:500 22px/1.22 Fraunces,Georgia,serif}

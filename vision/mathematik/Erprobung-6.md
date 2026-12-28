@@ -5,6 +5,8 @@ Versteht ein Kind vor dem ersten Klick das Problem? Kann es hinterher mit andere
 
 Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, messen**. Die Werke lassen sich einzeln anwählen. Nimm Papier, Stift und ein paar trockene Bohnen oder kleine Steine dazu. Beim ersten Mal genügt eine kurze Strecke. Das Kind darf überspringen, pausieren oder aufhören.
 
+**Ein Werk wiederfinden.** Die Kürzel in dieser Anleitung sind feste Werkcodes. `6A13` steht auf der Karte „Wie viel passt in den Rucksack?“. Ein zusätzlicher Film kann seine Position in der Liste verschieben. Gib das Kürzel in die Suche ein oder hänge `#6A13` an die lokale Playeradresse. Über diesen Direktlink endet die Wiedergabe nach dem gewählten Werk.
+
 ## Vier Druckausgaben
 
 Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.
