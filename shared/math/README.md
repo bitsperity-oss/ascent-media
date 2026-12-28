@@ -265,6 +265,10 @@ const levelText = readout(h, 4, { unit: "dm" })
 
 Bei der [Eichenlatte](material/staff.js) bezeichnet `y` die Bezugshöhe. Jeder Eintrag `[Abstand, Beschriftung]` in `ticks` liegt vom Bezugspunkt aus nach oben. Ein Eintrag mit `null` ergibt nur einen Teilstrich. Der Holzrand reicht unter die Null, ohne die Skala zu verschieben. Wellen und Hilfslinien zuerst zeichnen. Mit `water` die y-Koordinate der Wasserlinie an die Latte übergeben. Die nasse Maserung endet unter der hellen Einlage.
 
+### Lernbelege prüfen
+
+Eine noch leere Zeile oder ein unlesbarer Ausdruck fordert zur Eingabe auf. Wenn in derselben Abgabe eine andere Zeile bereits einen fachlichen Hinweis erhält, ist der neue Versuch unterstützt. Das gilt auch nach dem Lesen der Lösung oder beim Wechsel von einer aufgedeckten Begründung zu Beweiskarten. Eine revidierte Selbstprüfung muss neu erfolgen. Jeder Aufgabenschritt führt seine eigene Vorgeschichte. `node tools/math/evidence-tour.js` prüft diese Fälle und die angezeigte Rückmeldung direkt im Player.
+
 ### Beschriftungen und Lesedauer messen
 
 ```sh

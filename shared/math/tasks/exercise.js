@@ -74,6 +74,9 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
     const answers=()=>({...record.values,...Object.fromEntries(inputs.map((f,i)=>[step.fields[i].id,f.read()]))});
     let reads=[];
     function update(key,value){
+      // Revising after a displayed solution, even by switching proof mode,
+      // starts a supported attempt. Other steps keep their own history.
+      if(!note.hidden) record.assisted=true;
       if(value!==undefined) record.values[key]=value;
       record.values=answers();
       reads.forEach((keys,i)=>{
@@ -85,6 +88,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       note.hidden=true;
       if(record.done) {
         record.done=false;
+        record.self=false;
         dots[index].removeAttribute("data-done");
         onward.replaceChildren("Überspringen");
         onward.className="skip";
@@ -181,7 +185,8 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       if(result.accepted) return done();
       if(result.pending===-1 && result.manual) return review(false);
       const err=result.evidence[result.pending];
-      if(err.state==="retry") record.assisted=true;
+      // Focus goes to the first issue. Feedback is visible for every field.
+      if(result.evidence.some(v=>v.state==="retry")) record.assisted=true;
       compare.hidden=err.state==="empty" || (record.attempts<2 && err.state!=="unsupported");
       inputs[result.pending].focus();
       announce(live,err.message);
