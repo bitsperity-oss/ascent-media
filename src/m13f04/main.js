@@ -40,12 +40,12 @@ function pair({ctx,p,m},mode){
   const formula=a?[
     [0,["E(Dᵢ · Dⱼ)"]],[6,["i = j"," → ",tint("σ²",p.mark)]],
     [16,["i ≠ j"," → 0"]],[25,["Summe = 4σ²"]]]:
-    [[0,[data.n," · ",data.n," Paare"]],[6,[tint(data.pairs+" · σ²",b?p.other:p.mark)," ≠ 0"]],
-      [12,["Var(X̄) =",frac(data.pairs+" · 4",256)]],[18,["SE = "+se+" °C"]]];
+    [[0,[data.n," · ",data.n," Paare"]],[b?4:6,[tint(data.pairs+" · σ²",b?p.other:p.mark)," ≠ 0"]],
+      [b?8:12,["Var(X̄) =",frac(data.pairs+" · 4",256)]],[b?12:18,["SE = "+se+" °C"]]];
   mathLines(ctx,p,m,formula,{x:551,w:325,size:33,y:18,h:359});
 }
 function define({ctx,p,m}){
-  mathLines(ctx,p,m,[[0,["Dᵢ = Xᵢ − μ","   ·   ","E(Dᵢ) = 0"]],
+  mathLines(ctx,p,m,[[0,"Dᵢ = Xᵢ − μ","E(Dᵢ) = 0"],
     [7,["X̄ − μ =",frac("D₁ + ⋯ + Dₙ","n")]],
     [14,["Var(X̄) =",frac(["E[",pow("(D₁ + ⋯ + Dₙ)",2),"]"],pow("n",2))]],
     [24,[pow("(D₁ + D₂)",2),"=",pow("D₁",2),"+ D₁D₂ + D₂D₁ +",pow("D₂",2)]]],{size:37});
@@ -77,10 +77,9 @@ function quantiles({ctx,p,m}){
   chart(ctx,p,g,{dx:1,dy:.1,xTitle:"z",yTitle:"Dichte φ",size:21});
   const a=m.range(1,6),b=m.range(7,10);
   bell(ctx,p,g,Z,{lo:-z*a,hi:z*a,center:1,points:false});
-  group(ctx,{opacity:a},()=>{
-    box(ctx,g.x(0)-56,190,112,46,p.paper,12);
-    label(ctx,"95 %",g.x(0),213,{size:29,color:p.ink,weight:600});
-  });
+  // Keep the live readout clear of even the narrowest hatched band.
+  const mass=Z.between(-z*a,z*a);
+  label(ctx,decimal(100*mass,1)+" %",g.x(0),28,{size:29,color:p.mark,weight:600});
   for(const s of [-1,1])group(ctx,{opacity:b},()=>{
     densityRegion(ctx,p,g,Z,s<0?-4:z,s<0?-z:4,{ink:p.mark,plot:false});
     const x=g.x(s*2.85);
@@ -93,8 +92,7 @@ function quantiles({ctx,p,m}){
   });
 }
 function width({ctx,p,m}){
-  const se=frac("σ",root("n"));
-  mathLines(ctx,p,m,[[0,["Z =",frac("X̄ − μ","SE"),"   ·   SE =",se]],
+  mathLines(ctx,p,m,[[0,["Z =",frac("X̄ − μ","SE")],"SE = σ/√n"],
     [8,["−c ≤ Z ≤ c"]],
     [15,["−c · SE ≤ X̄ − μ ≤ c · SE"]],
     [23,[tint("X̄ − c · SE",p.other),"≤ μ ≤",tint("X̄ + c · SE",p.other)]]],{size:39});
@@ -121,16 +119,16 @@ sequence([
     [9,"Die goldene Linie zeigt das Mittel einer Reihe. Es wechselt bei neuen Daten. Wie stark schwankt es, wenn die Einzelwerte eine bekannte Standardabweichung σ von zwei Grad haben?"]
   ]},
   {paint:define,paper:"meadow",lines:[
-    [20,"Nenne die Abweichung jeder Messung von μ kurz D. Ihr Erwartungswert ist null. Positive und negative Abweichungen gleichen sich auf lange Sicht aus."],
+    [20,"Die Abweichung D ist Messwert minus μ. Im Mittel heben sich die Abweichungen auf. Der Erwartungswert von D ist null."],
     [27,"Die Abweichung des Mittelwerts ist das Mittel der Abweichungen. Denn beim Summieren ziehen wir genau n Mal μ ab."],
     [34,"Die Varianz ist der Erwartungswert der quadrierten Abweichung. Wir quadrieren den ganzen Bruch. Aus dem Nenner n wird n Quadrat."],
     [44,"Schau auf zwei Summanden. Beim Ausmultiplizieren entstehen neben den Quadraten zwei gemischte Produkte. Was geschieht mit ihnen?"]
   ]},
   {paint:f=>pair(f,"cross"),paper:"linen",lines:[
-    [53,"Vier Messungen ergeben vier mal vier Produkte. Zeile i und Spalte j wählen die beiden Faktoren. In jedem Feld steht der Erwartungswert des Produkts."],
+    [53,"Vier Messungen ergeben 16 Produkte. In Zeile i und Spalte j steht der Erwartungswert des jeweiligen Produkts."],
     [60,"Auf der Diagonalen wird jede Abweichung mit sich selbst multipliziert. Der Erwartungswert dieses Quadrats ist immer die Einzelvarianz σ Quadrat."],
     [69,"Verschiedene Messungen sind unabhängig. Der Erwartungswert des Produkts ist dann das Produkt der Erwartungswerte, also null. Ein einzelnes Produkt kann durchaus groß sein."],
-    [79,"So bleiben von sechzehn Beiträgen genau vier übrig. Für die Summe der vier Abweichungen beträgt die Varianz vier mal σ Quadrat."]
+    [79,"Vier der 16 Beiträge bleiben. Die Summe der vier Abweichungen hat die Varianz 4σ²."]
   ]},
   {paint:formula,paper:"tide",lines:[
     [86,"Für beliebig viele unabhängige Messungen gilt derselbe Gedanke. In jedem Feld abseits der Diagonalen steht null."],
@@ -150,7 +148,7 @@ sequence([
     [158,"Bei sechzehn Messungen fällt sie auf ein Viertel der Einzelstreuung. Die Glocke wird höher, die gesamte Fläche bleibt eins."]
   ]},
   {paint:quantiles,paper:"night",lines:[
-    [168,"Standardisiere den Mittelwert. Ziehe μ ab und teile durch den Standardfehler. In dieser Standardnormalverteilung suchen wir die mittleren 95 Prozent."],
+    [168,"Standardisiere. Ziehe μ ab und teile durch den Standardfehler. Suche die mittleren 95 % der Standardnormalverteilung."],
     [175,"Die übrigen fünf Prozent teilen sich wegen der Symmetrie gleichmäßig auf beide Seiten auf. Die Randflächen reichen unendlich weit."],
     [183,"Links von der positiven Grenze c liegen damit 97,5 Prozent. Suche diesen Wert in der Verteilungsfunktion Φ."],
     [192,"Die Umkehrfunktion liefert 1,95996 und weitere Ziffern. Mit 1,96 rechnen wir gerundet. Die Überdeckung liegt dann ganz knapp über 95 Prozent."]
@@ -172,7 +170,14 @@ sequence([
   {paint:f=>pair(f,"clone"),paper:"linen",lines:[
     [264,"Nun enthalten alle Produkte das Quadrat derselben Abweichung. Die Unabhängigkeit fehlt."],
     [271,"Alle 256 Felder tragen die Einzelvarianz bei. Die Division durch 256 hebt diesen Faktor auf."],
-    [277,"Der Standardfehler bleibt bei zwei Grad. Die schmale Spanne wäre irreführend."],
-    [283,"Auch bei unbekanntem σ brauchen wir ein angepasstes Verfahren, etwa das t-Intervall bei unabhängigen Normalmessungen."]
+    [277,"Der Standardfehler bleibt bei zwei Grad. Die schmale Spanne wäre irreführend."]
+  ]},
+  {paint:({ctx,p,m})=>{
+    label(ctx,"Unabhängige Messungen",380,57,{size:32,color:p.ink,face:"Fraunces"});
+    label(ctx,"gleiche Normalverteilung, n ≥ 2",380,112,{size:27,color:p.ink});
+    mathLines(ctx,p,m,[[0,"σ bekannt","z-Intervall"],[0,"σ unbekannt","t-Intervall"]],
+      {y:156,h:222,w:583,size:39});
+  },paper:"meadow",lines:[
+    [283,"Bei unbekanntem σ passt für unabhängige, gleich verteilte Normalmessungen das t-Intervall."]
   ]}
 ],{cover:14});
