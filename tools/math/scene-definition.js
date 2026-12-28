@@ -19,7 +19,12 @@ export function sceneDefinition(spec,duration){
     return {kind:"film",entries,view,openDetail,formulaAreas};
   }
   const clips=[],entries=[];
-  for(const [i,step] of spec.steps.entries()){
+  // Number the whole book like its author tours. The same kind of
+  // drawing can occur on each sheet, so name the sheet in the index.
+  const steps=spec.sheets?.flatMap(sheet=>sheet.steps.map(step=>({
+    ...step,title:sheet.name+" · "+step.title
+  })))??spec.steps;
+  for(const [i,step] of steps.entries()){
     const clip=drawingClip(step);
     if(!clip)continue;
     const record=sampleRecord(step,"start"),first=clip.frame(record,0);
@@ -30,7 +35,7 @@ export function sceneDefinition(spec,duration){
   function view({step,phase,t,calm}){
     const clip=clips[step-1];
     if(!clip)throw RangeError("Dieser Schritt erfordert eine Eingabe im Werk");
-    const record=sampleRecord(spec.steps[step-1],phase);
+    const record=sampleRecord(steps[step-1],phase);
     const shot=clip.frame(record,t,calm),entry=entries.find(e=>e.step===step);
     return {shot,entry,caption:shot.alt,alt:shot.alt};
   }

@@ -33,6 +33,7 @@ export async function sceneSource(works){
     plugins:[{name:"scene-factory",setup({onLoad}){
       const capture=name=>()=>({contents:"export function "+name+"(spec){selectedAscentSpec=spec}",loader:"js"});
       onLoad({filter:/[/\\]tasks[/\\]exercise\.js$/},capture("exercise"));
+      onLoad({filter:/[/\\]tasks[/\\]variations\.js$/},capture("variations"));
       onLoad({filter:/[/\\]stage[/\\]film\.js$/},capture("film"));
     }}]
   });

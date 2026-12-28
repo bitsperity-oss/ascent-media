@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { mkdir } from "node:fs/promises";
 import { chromium } from "playwright";
 import { probes } from "./primer/index.js";
+import { books } from "./uebungen/plan.js";
 import { sceneIndex } from "./scene-index.js";
 
 const root=new URL("../../.look/math/",import.meta.url);
@@ -133,6 +134,31 @@ async function test(width,height,quiet){
     await get("#cuts [data-step='3']").click();await wait();
     assert.equal(await get("#clock").isVisible(),false);
     assert.ok(await get("#caption").isVisible());await fits();
+    await get("#library").evaluate(e=>e.open=true);
+    await get("#clear").click();
+    // Each optional practice sheet belongs in the scene book too.
+    // These are the same codes used in the pocket edition and in the SDK.
+    for(const [code,make] of Object.entries(books)){
+      const id="m0"+code.toLowerCase(),sheet=items.find(item=>item.id===id);
+      assert.ok(sheet,id);
+      const titles=make().flatMap(s=>s.steps.map(step=>s.name+" · "+step.title));
+      assert.deepEqual(sheet.entries.map(e=>e.title),titles);
+      for(const [i,e] of sheet.entries.entries()){
+        assert.equal(e.step,i+1);
+        assert.equal(e.hintOpens,false);
+        assert.ok(e.duration>0);
+      }
+    }
+    await filter("6D Markt Naht");
+    await get('[data-id="m06d12"]').click();await wait();
+    await get('#cuts [data-step="15"]').click();await wait();
+    assert.equal(await get("#subtitle").textContent(),"Auf dem Markt · Die lange Naht");
+    await get('[data-phase="hilfe"]').click();await wait();
+    assert.equal(await get("#seek").isVisible(),false);
+    await get('[data-phase="erfolg"]').click();await wait();
+    assert.equal(state()[0].step,15);
+    assert.ok(state()[0].t>0);
+    await fits();
     await get("#library").evaluate(e=>e.open=true);
     await get("#clear").click();
     await get("#format").selectOption("primer");
