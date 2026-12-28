@@ -1,0 +1,32 @@
+{
+  "name": "m06e04",
+  "title": {
+    "de": "Wo kommt das Komma hin?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Decimals"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.9166666666666665,
+  "summary": {
+    "de": "Wechsle die Schreibweise, finde die Periode und ordne Dezimalzahlen am Maßband. In der letzten Lücke zählt jede passende eigene Marke."
+  },
+  "description": {
+    "de": "Erweitern, kürzen oder schriftlich teilen. Du entscheidest, wie ein Bruch zur Dezimalzahl wird. Am Ende verfeinerst du einen kleinen Abstand und setzt selbst eine Marke zwischen zwei Zahlen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
