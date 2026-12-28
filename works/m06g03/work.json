@@ -1,0 +1,32 @@
+{
+  "name": "m06g03",
+  "title": {
+    "de": "Lässt sich der fünfte Punkt wissen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Functions",
+    "Representations"
+  ],
+  "tags": [
+    "msc2020-97i20"
+  ],
+  "minutes": 2.5833333333333335,
+  "summary": {
+    "de": "Lies vier Messungen einer Pflanze ab und teste zwei verschiedene Vorhersagen für morgen."
+  },
+  "description": {
+    "de": "Tagesbilder, Messwerttabelle und Punkte im Koordinatensystem verbinden. Eine beobachtete Höhe von einer Voraussage und von einem angenommenen Zwischenwert unterscheiden."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
