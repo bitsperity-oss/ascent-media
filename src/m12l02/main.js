@@ -37,13 +37,14 @@ function sensor({ctx,p,m}){
 }
 
 const wide=plane([0,4],[-2,2],[78,60,604,220]);
-function slices({ctx,p,m,index}){
+function slices({ctx,p,m,index,beat}){
   const n=index<3?4:index===3?8:index===4?32:64,dx=4/n;
   const s=strips(q,stripEdges(0,4,dx));
-  const pick=[0,1,2,-1,-1,-1][index];
+  const pick=index<2?0:index===2?(beat.t<3.5?1:2):-1;
+  const phase=c=>n===4?m.stagger(c.i,1.35,0,1.7):beat.stagger(c.i,4/n,.3,1.1);
   chart(ctx,p,wide,{yTitle:"Nettozufluss in l/min",xTitle:"Minuten",size:21});
   line(ctx,[wide.point(0,0),wide.point(4,0)],p.ink,2.7);
-  if(index<5)sampleBars(ctx,p,wide,s.cells,{active:pick,mark:n<16,values:n===4,phase:c=>m.stagger(c.i,1.35,0,1.7)});
+  if(index<5)sampleBars(ctx,p,wide,s.cells,{active:pick,mark:n<16,values:n===4,phase});
   else signedRegion(ctx,p,wide,q,0,4,{zeros:[2],opacity:.48});
   curve(ctx,wide,q,p.ink,{width:3.2});
   const txt=pick>=0?decimal(s.cells[pick].height)+" l/min   ·   1 min   =   "+decimal(s.cells[pick].amount)+" l":

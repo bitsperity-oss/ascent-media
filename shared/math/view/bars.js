@@ -1,5 +1,6 @@
 import { label,line,box,dot } from "./draw.js";
 import { decimal } from "./plot.js";
+import { fixedBar } from "./fixed-bar.js";
 import { clamp } from "../core/numbers.js";
 
 // One metric is shared by the bars, tick labels, drag handles and overlays.
@@ -29,10 +30,10 @@ export function barAxes(ctx,p,s,{unit="",size=22,showTicks=true,breakMark=s.min>
 }
 export function column(ctx,p,s,i,value,{name,text,ink=p.other,fill=ink,weight=.57,size=25,progress=1,
     handle=false,offset=28}={}){
-  const w=Math.min(142,s.slot*weight),x=s.X(i),y=s.Y(s.min+(clamp(value,s.min,s.max)-s.min)*progress);
+  const w=Math.min(142,s.slot*weight),x=s.X(i),y=s.Y(clamp(value,s.min,s.max));
   const height=s.baseline-y;
   if(height>0){
-    box(ctx,x-w/2,y,w,height,fill);
+    fixedBar(ctx,x-w/2,x+w/2,s.baseline,y,ink,{fill,phase:progress,cap:0,outline:0});
     box(ctx,x-w/2,y,w,Math.min(4,height),ink);
   }
   if(name!=null)label(ctx,name,x,s.baseline+offset,{color:p.ink,size,max:s.slot-3});

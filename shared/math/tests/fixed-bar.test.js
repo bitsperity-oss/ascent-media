@@ -1,9 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { fixedBar } from "../view/fixed-bar.js";
-
 import { histogram,histScale } from "../view/histogram.js";
 import { palette } from "../material/editions.js";
+import { plane } from "../models/plane.js";
+import { strips } from "../models/strips.js";
+import { sampleBars } from "../view/sample-bars.js";
+import { column,scaleBars } from "../view/bars.js";
 import { unitBins } from "../models/histogram.js";
 
 // Observe what reaches the actual canvas API, including partial opacity.
@@ -50,5 +53,34 @@ test("the shaded area of four coin tosses stays one throughout a staggered revea
     assert.equal(marks.length,5);
     assert.ok(Math.abs(marks.reduce((s,{w,h})=>s+w*h,0)/(g.sx*g.sy)-1)<1e-12);
     assert.equal(marks[2].y,g.y(6/16));
+  }
+});
+
+test("signed sample rectangles stay on the correct side at every step",()=>{
+  const g=plane([0,4],[-2,2],[78,60,604,220]),p=palette("tide");
+  const {cells}=strips(x=>2-x,[0,1,2,3,4]);
+  for(const time of [0,.5,1,.125,1]){
+    const {ctx,marks}=recordBars();
+    sampleBars(ctx,p,g,cells,{phase:()=>time,active:1});
+    assert.equal(marks.length,4);
+    for(const [i,c] of cells.entries()){
+      const {x,y,w,h}=marks[i];
+      assert.equal(x,g.x(c.a));
+      assert.equal(y,Math.min(g.y(c.height),g.y(0)));
+      const signed=Math.sign(c.height)*w*h/(g.sx*g.sy);
+      assert.ok(Math.abs(signed-c.amount)<1e-12);
+    }
+  }
+});
+
+test("a cropped axis retains the same height under a faded column and its handle",()=>{
+  const s=scaleBars({min:46,max:51,count:2,step:1}),p=palette("meadow");
+  for(const progress of [0,.5,1]){
+    const {ctx,marks}=recordBars();
+    const [x,y]=column(ctx,p,s,1,48,{progress,handle:true});
+    assert.equal(x,s.X(1));
+    assert.equal(y,s.Y(48));
+    assert.equal(marks[0].h,s.baseline-y);
+    assert.equal(s.read(y),48);
   }
 });
