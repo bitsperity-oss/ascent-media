@@ -1,0 +1,32 @@
+{
+  "name": "m06f06",
+  "title": {
+    "de": "Ein Minus mal ein Minus"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Signed Numbers"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 2.3833333333333333,
+  "summary": {
+    "de": "Spule die Messung am See zurück und begründe mit dem Verteilungsgesetz, warum minus mal minus positiv ist."
+  },
+  "description": {
+    "de": "Aus einer konstanten Änderung pro Stunde den Pegel vor dem Messzeitpunkt rekonstruieren. Produkte über die Null fortsetzen und die Multiplikation zweier negativer Faktoren mit einem Produkt der Null begründen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

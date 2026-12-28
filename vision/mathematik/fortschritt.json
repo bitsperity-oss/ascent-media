@@ -804,7 +804,8 @@
     "m06f02": "Drehung der Pegelskala mit festem Nullpunkt. Lage von −2 und −1,5, negative Brüche und Einbettung der ganzen Zahlen. Alle 13 Schnitte, acht Ansichten und strenges Paket.",
     "m06f03": "Gegenzahl am Viertelraster ziehen, Betrag per Tastatur setzen, −5/4 mit −1,2 vergleichen, Nullfall begründen. Acht Ansichten mit Fehlversuchen und Eingabekorrektur.",
     "m06f04": "Stand und Änderung von drei Anzeigen ablesen. Ein Weg in zwei Teilstücken über null, Umkehrpfeil mit vertauschten Enden und Probe für beide Richtungen. Acht Ansichten und alle 15 Texteinsätze.",
-    "m06f05": "Termteile nach der Antwort an ihren echten Schriftbreiten markieren. Vorzeichen, Subtraktion und Gegenzahl am Klammerwert unterscheiden. Gegenbeispiel zur pauschalen Plusregel. Acht Touren mit Fehlversuch."
+    "m06f05": "Termteile nach der Antwort an ihren echten Schriftbreiten markieren. Vorzeichen, Subtraktion und Gegenzahl am Klammerwert unterscheiden. Gegenbeispiel zur pauschalen Plusregel. Acht Touren mit Fehlversuch.",
+    "m06f06": "Sinkenden Wasserstand mit der Zeit zurückfahren, Produkte an der Null fortsetzen und für beliebige positive Zahlen mit dem Verteilungsgesetz begründen. Alle 15 Schnitte und acht Ansichten."
   },
   "resume": null
 }
