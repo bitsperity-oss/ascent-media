@@ -1,3 +1,4 @@
 export default {
   m06a01:"Morgen zählt jemand deine Ernte nach. Wie legst du die Bohnen hin, damit man die Menge erkennt, ohne jede einzeln zu zählen?",
+  m06a02:["Auf einer Kiste steht 103. Jemand wischt die Null weg. Warum fehlen jetzt auf dem Zettel neunzig Bohnen?",3.5,[0.2,"wind",-0.6,0.3,0.3],[7.2,"scatter",-0.45,0.2,0.76],[10.23,"paper",0,0.45,0.65],[15.1,"turn",0,-0.3,0.52],[32.87,"stone",0.62,0.62,0.86,1.04],[40.87,"stone",0.5,0.5,0.88,0.92],[47.4,"paper",0.59,0.48,0.9],[50.3,"scatter",0.57,0,0.68],[52.7,"tap",0.25,0.25,0.62],[56.42,"paper",0,-0.2,0.72,0.72],[60.8,"lock",-0.58,-0.58,0.65,0.82],[71,"line",-0.5,0.48,0.65],[78.9,"stone",0.56,0.54,0.75,1.02],[79.42,"stone",0.58,0.59,0.79,1.13],[79.96,"stone",0.57,0.54,0.68,0.96],[87.4,"line",-0.45,0.5,0.54],[95.1,"turn",-0.21,0.12,0.65],[109.6,"paper",-0.35,0.05,0.6],[118.5,"reveal",-0.1,0,0.51],[127,"wing",-0.37,0.32,0.56]],
 };

@@ -1,0 +1,32 @@
+{
+  "name": "m06a02",
+  "title": {
+    "de": "Ein leerer Platz für die Null"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Natural Numbers"
+  ],
+  "tags": [
+    "msc2020-97f30"
+  ],
+  "minutes": 2.2,
+  "summary": {
+    "de": "98 Bohnen und fünf neue aus dem Garten. Beim Verpacken verschwinden erst zehn einzelne Bohnen und dann zehn Tüten aus ihren Fächern."
+  },
+  "description": {
+    "de": "Verfolge, was beim Schritt über 99 mit den Bohnen geschieht. Zum Schluss stehen drei fast gleiche Zahlen auf dem Tisch. Die Tüten und Kartons zeigen, an welcher Stelle die Null gebraucht wird."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
