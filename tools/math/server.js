@@ -96,7 +96,7 @@ export async function player({preview=[],port=0}={}) {
   prepareProbes(topics,plan);
   prepareTrials(topics,plan);
   const recent=new Map(),bundles=new Map();
-  let descriptions,cards,weeks;
+  let descriptions,cards,weeks,workbookFile;
   function open(id) {
     if(!recent.has(id)){
       if (recent.size>=4) recent.delete(recent.keys().next().value);
@@ -126,6 +126,11 @@ export async function player({preview=[],port=0}={}) {
         const {filename,cardBook}=await import("./lernprobe/export.js");
         res.setHeader("content-disposition",'attachment; filename="'+filename+'"');
         return send("text/html; charset=utf-8",await (cards??=cardBook(plan)));
+      }
+      if(path==="/heft/6/Werkstatt-6.html"){
+        const {filename,workbook}=await import("./uebungen/export.js");
+        res.setHeader("content-disposition",'attachment; filename="'+filename+'"');
+        return send("text/html; charset=utf-8",await (workbookFile??=workbook(plan)));
       }
       if(path.startsWith("/heft/")){
         const doc=sheet(path);

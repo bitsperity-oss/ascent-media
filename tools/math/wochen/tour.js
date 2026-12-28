@@ -78,6 +78,9 @@ async function tour(width,locale,calm,key){
     for(const n of ids){
       if(n!==1)await p.evaluate(path=>{location.hash=path;},home(n));
       const w=await show(n);
+      const download=el('.wk-return a[download="Werkstatt-6.html"]');
+      const mixed=w.works.some(id=>["m06d12","m06f12","m06i13","m06l11"].includes(id));
+      assert.equal(await download.count(),Number(mixed||w.number===36));
       const fields=topics.find(t=>t.id===w.topic)?.paper?.fields??[];
       const experiment=w.works.findIndex(id=>fields.some(f=>f.works.includes(id)));
       for(const field of fields){

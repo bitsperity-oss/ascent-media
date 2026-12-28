@@ -67,6 +67,8 @@ export function showVisits(root,topics,{cards=false,standalone=false}={}){
   if(!standalone)section.append(el("div",{class:"try-downloads"},
     el("a",{class:"try-paper",href:"/heft/6/Karten-6",target:"_blank",rel:"noopener noreferrer"},"Karten ausdrucken →"),
     el("a",{class:"try-paper",href:"/heft/6/Lernkarten-6.html",download:"Lernkarten-6.html"},"Interaktive Karten für unterwegs herunterladen")));
+  if(cards&&!standalone)section.querySelector(".try-downloads").append(
+    el("a",{class:"try-paper",href:"/heft/6/Werkstatt-6.html",download:"Werkstatt-6.html"},"Werkstatt für unterwegs · 60 Aufgaben herunterladen"));
   root.replaceChildren(section);
   window.scrollTo(0,0);
   title.focus({preventScroll:true});

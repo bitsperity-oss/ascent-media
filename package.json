@@ -25,6 +25,7 @@
     "math:studie": "node tools/math/study/render.js",
     "math:heft": "node tools/math/heft/render.js",
     "math:karten": "node tools/math/lernprobe/export.js",
+    "math:werkstatt": "node tools/math/uebungen/export.js",
     "math:answers": "node tools/math/check-answers.js",
     "math:drawings": "node tools/math/inspect-drawings.js",
     "math:primer": "node tools/math/primer-fields.js",

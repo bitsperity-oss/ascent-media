@@ -1,0 +1,55 @@
+.workbook .try-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-block:22px 33px}
+.workbook .try-list .try-caption{display:flex;flex-direction:column;align-items:flex-start}
+.workbook .try-list h3{margin:4px 0 12px}
+.workbook .try-list span{margin-top:auto}
+.workbook h3+p{margin:9px 0}
+.workbook nav{grid-template-columns:repeat(5,minmax(0,1fr));margin-block:18px}
+.workbook nav span{display:block;font-weight:410;margin-top:8px;font-size:15px}
+.workbook .switch{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;
+ border-bottom:1px solid var(--line);margin:14px 0 24px;padding-bottom:14px}
+.workbook select{min-height:44px;font:inherit;color:var(--pine);font-size:17px;font-weight:550;
+ max-width:100%;border:1px solid var(--line);border-radius:24px;padding:8px 18px;background:var(--milk)}
+.workbook select:focus-visible,.workbook a:focus-visible{outline:3px solid #b6591c;outline-offset:3px}
+.workbook .try-nav a{min-width:45px;min-height:45px;padding:6px;display:flex;position:relative;
+ align-items:center;justify-content:center;text-decoration:none;font-weight:550;border:1px solid var(--line)}
+.workbook .try-nav a[data-state=open] .warm-mark{display:none}
+.workbook .try-nav a:not([data-state=open]){padding-bottom:14px}
+.workbook .try-nav .warm-mark{position:absolute;bottom:5px}
+.workbook .try-nav .warm-mark::before{width:7px;height:7px}
+.workbook .try-nav a[aria-current]:hover{color:white;background:#143d34}
+.workbook .warm-mark{display:flex;align-items:center;gap:9px}
+.workbook .try-nav a[data-state=practice] .warm-mark::before{background:#ffcf77}
+.workbook .try-nav a[data-state=viewed] .warm-mark::before{border-style:dashed}
+.workbook p.drawing-aim{font-size:18px;max-width:67ch;margin:-6px 0 25px;border-left:3px solid #b96c2d;padding-left:17px}
+.workbook .warm-reference{font-size:16px}
+.workbook .escape{display:inline-flex;align-items:center;margin-bottom:14px}
+.workbook .warm-task p{font-size:19px}
+.workbook.exercise .other a{border:1px solid var(--line)}
+.workbook .review{max-width:760px;padding-left:29px}
+.workbook .review li::marker{font-size:15px;font-variant-numeric:tabular-nums}
+.workbook .review a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
+.workbook .review span{font-size:16px;color:#614324}
+.workbook .review [data-state=solo] span{color:#174d41}
+.workbook .review [data-state=viewed] span::before{border-style:dashed}
+.workbook .warm-result p{white-space:pre-line}
+@media(max-width:980px){
+ .workbook .try-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .workbook nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:595px){
+ .workbook .try-list{grid-template-columns:100%;gap:12px}
+ .workbook .try-list h3{margin-bottom:5px}
+ .workbook nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .workbook nav a{padding:10px 12px}
+ .workbook .switch{gap:7px;margin:6px 0 13px;padding-bottom:8px}
+ .workbook .try-nav{gap:4px}
+ .workbook .try-nav a{min-width:45px}
+ .workbook .warm-task p{font-size:17px}
+ .workbook p.drawing-aim{font-size:16px;margin:8px 0 14px;padding-left:12px}
+ .workbook .warm-task small{font-size:12px}
+ .workbook.exercise h2{font-size:clamp(25px,6.8vw,33px)}
+ .workbook .warm-task h3{margin-block:6px}
+ .workbook .warm-form .option{line-height:1.3}
+ .workbook .review a{display:block}
+ .workbook .review span{margin-top:5px}
+}

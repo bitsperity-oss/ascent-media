@@ -4,6 +4,8 @@ import { directory,home,weekRoute } from "./route.js";
 
 const link=(text,path,cls="")=>el("a",{href:"#"+path,class:cls},text);
 const sheet=(text,name)=>el("a",{href:"/heft/6/"+name,rel:"noopener noreferrer",target:"_blank"},text);
+const workbook=()=>el("a",{href:"/heft/6/Werkstatt-6.html",download:"Werkstatt-6.html"},
+  "Werkstatt für unterwegs · 60 Aufgaben herunterladen");
 const cover=id=>el("img",{src:"/cover/"+id,alt:"",loading:"lazy",width:240,height:150});
 const fold=(title,text)=>el("details",{},el("summary",{},title),el("p",{},text));
 const titleNode=title=>el("h2",{tabindex:"-1"},title);
@@ -55,7 +57,7 @@ function directoryView(section,weeks,topics,thumbnail){
     section.append(link("Woche "+last.number+" · "+last.title+" →",home(last.number),"wk-pause"));
   }
   section.append(el("div",{class:"wk-bottom"},sheet("Zum Ausdrucken · Werkheft 6","Werkheft-6"),
-    link("Alle zwölf Lernkarten","lernprobe/karten"),link("Die Jahreskarte öffnen","tal/6")));
+    link("Alle zwölf Lernkarten","lernprobe/karten"),workbook(),link("Die Jahreskarte öffnen","tal/6")));
   // Paint all twelve for the printed year too, after both fonts are ready.
   document.fonts.ready.then(()=>pending.forEach(draw=>draw()));
   return title;
@@ -122,6 +124,11 @@ function weekView(section,{week:w,weeks,now},topics,returning){
   if(w.later)body.append(el("div",{class:"wk-return"},el("small",{},"Für einen späteren Tag"),
     el("p",{},"Lass nach dem Regenversuch ein paar Wochen vergehen. Dann kannst du prüfen, ob du die Idee auf einen anderen Behälter übertragen kannst."),
     link("6L · Die letzte Karte →",now+"/danach")));
+  const drill=w.works.map(workCode).find(code=>["6D12","6F12","6I13","6L11"].includes(code));
+  if(drill||w.later)body.append(el("div",{class:"wk-return"},el("small",{},"Ohne Netz üben"),
+    el("p",{},drill?"In der Werkstatt findest du unter "+drill+" drei Blätter. Eines kannst du für einen anderen Tag aufheben.":
+      "Wähle unten in der Werkstatt eine der fünf gemischten Runden. Sie führt dich zu vier Orten aus diesem Jahr."),
+    workbook()));
   content.append(body);section.append(content);
   const foot=el("div",{class:"wk-links wk-bottom"});
   if(w.number>1)foot.append(link("← Woche "+(w.number-1),home(w.number-1)));

@@ -302,6 +302,8 @@ Ein [Kurztest](../../src/m09l06/main.js) führt nach der ersten Lösung mit `sho
 
 Für die Überprüfung `choice`, `multi`, `number` und `term` verwenden. Wenn die Rechenart schon ein eigenes Feld hat, fragt [`finalValue`](tasks/final-value.js) nach dem ausgerechneten Wert. Das Feld akzeptiert auch gleichwertige Brüche, gemischte Zahlen und exakte Dezimalzahlen. Für eine passende Rechnung zur falschen Frage lohnt sich eine Rückmeldung, die diese andere Frage stellt. Das [Bootshaus](../../src/m06d12/orders.js) gibt ein Beispiel.
 
+Die [Werkstatt für unterwegs](../../tools/math/uebungen/plan.js) verwendet die Blätter und Zeichenfunktionen der vier Werke und die [Rückmeldung für Vorwissensfragen](../../tools/math/response-form.js). Beim Wechsel in die gemischte Runde behält jede Frage genau einen Zustand. Der [Export](../../tools/math/portable.js) bündelt Schriften, Klänge, Zeichenfunktionen und Antwortprüfung nur einmal je Datei. Keine erzeugte Ausgabe einchecken. Nach `npm run math:werkstatt` prüft `node tools/math/uebungen/tour.js --links --all 390-de 1280-de-calm` die Downloadwege und alle Aufgaben ohne Netz.
+
 Jede Aufgabe liefert mit `illustrated` eine Erklärung. Die automatische Bild- und Eingabeprüfung erfasst auch die freiwilligen Blätter. Mit [`variationsTour`](../../tools/math/variations-tour.js) bei der Abnahme eine Verwechslung, Hilfe, Durchgang auf einem zweiten Blatt und Rückkehr zum eigenen Entwurf prüfen.
 
 Die [Zeitkurve](models/level-curve.js) zeigt den Übergang von der Rechnung zur Darstellung. Einen `Fraction`-Wert erst an der Grenze zur Zeichnung mit `.number()` umwandeln. Ein Bruch wie `27/2` ist als Zeichenkette ein mathematischer Ausdruck. Die reine JavaScript-Zahlenumwandlung kann ihn nicht lesen.
