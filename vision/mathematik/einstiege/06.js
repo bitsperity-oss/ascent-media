@@ -131,4 +131,5 @@ export default {
   m06l06:"Im Regenheft fehlt der Mittwoch. Freitag lief das Glas über. Die Gärtnerei möchte trotzdem wissen, ob mehr als 21 mm gefallen sind. Was kannst du sicher sagen?",
   m06l07:"Du übernimmst drei Abende lang die Pflege der jungen Bohnen. Montags sind noch vier Liter da. Kannst du alle fünf Reihen versorgen, wenn ein Teil des Regens unterwegs verloren geht?",
   m06l08:"Ein kleines Stück Glas über der Regentonne. Reicht das Wasser davon für zwei Gießkannen zu je 750 ml? Prüfe Fläche, Regenmenge und den Weg zur Tonne.",
+  m06l09:"Freitag übernimmt jemand anderes den Garten. Du kannst heute schon gießen oder bis nach dem Regen warten. Welche Nachricht kannst du der nächsten Person wirklich hinterlassen?",
 };

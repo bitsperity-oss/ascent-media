@@ -1,0 +1,32 @@
+{
+  "name": "m06l09",
+  "title": {
+    "de": "Ein Beet bis Freitag"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Mathematical Modeling",
+    "Model Selection and Validation"
+  ],
+  "tags": [
+    "msc2020-97m10"
+  ],
+  "minutes": 4.466666666666667,
+  "summary": {
+    "de": "Ein Beet, zwei Zeitpläne und eine Tonne, die überlaufen kann. Welcher Plan trägt bis Freitag?"
+  },
+  "description": {
+    "de": "Regenmenge, freien Platz, Entnahmezeit und Bedarf über zwei Tage verbinden. Die Pläne vor und nach dem Regen vergleichen. Nach einer neuen Messung die Entscheidung korrigieren und eine begründete Übergabe schreiben."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
