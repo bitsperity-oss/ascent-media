@@ -1,0 +1,16 @@
+.reading-row{padding:14px 12px;color:var(--ink);background:var(--milk)}
+.reading-row .reading-title{font-size:17px;font-weight:600;margin:0 0 8px}
+.reading-mode{display:flex;gap:6px;flex-wrap:wrap}
+.reading-mode button,.reading-cells button{padding:6px 9px;min-height:44px;font-size:16px;justify-content:center}
+.reading-mode button{flex:1 0 auto}
+.reading-row button[aria-pressed=true]{color:var(--milk);background:var(--pine)}
+.reading-row .reading-help,.reading-row .reading-info{font-size:16px;line-height:1.32;margin:10px 0 0}
+.reading-row .reading-info{color:var(--rust)}
+.reading-cells{display:grid;gap:4px;text-align:center;margin-top:8px;font-size:16px}
+.reading-cells label{display:block}
+.reading-cells input{font-size:17px;margin:2px 0 4px;padding:8px 0;width:100%;height:44px;text-align:center;
+  border:1px solid var(--quiet);border-radius:8px;background:#fffcf2;font-variant-numeric:tabular-nums}
+.reading-cells input[aria-invalid=true]{border:2px solid var(--rust)}
+.reading-cells input:disabled{background:#e8e4da}
+.reading-cells button{width:100%;padding:5px 0;border-radius:8px;font-size:15px}
+@media(max-width:375px){.reading-row{padding-inline:7px}.reading-cells{gap:3px}}

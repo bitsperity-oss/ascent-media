@@ -1,0 +1,33 @@
+{
+  "name": "m06k13",
+  "title": {
+    "de": "Der Tag ohne Messung"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Statistics",
+    "Descriptive Statistics",
+    "Measures of Center"
+  ],
+  "tags": [
+    "msc2020-97k40"
+  ],
+  "minutes": 6.416666666666667,
+  "summary": {
+    "de": "Fünf Tage am Teich, eine Lücke im Regenbuch. Bestimme zwei verschiedene Mitten für eine Beispielreihe oder deine eigenen Messungen."
+  },
+  "description": {
+    "de": "Entdecke den Unterschied zwischen einer gemessenen Null und einer fehlenden Messung. Sortiere deine Regenhöhen, verteile das Wasser gleichmäßig und zeige, wie weit der Median bei einer Lücke wandern kann."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

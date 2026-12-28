@@ -926,7 +926,8 @@
     "m13g10": "src/m13g10/main.js · 97 s, fünf Szenen. Zahlen nach Bennett u. a.: 8064 Voxel, 16 auffällig bei p < 0,001, nach Korrektur keine. Anordnung der 16 Punkte im Feld ist nachempfunden. Computer und Handy angesehen.",
     "m13h08": "src/m13h08/main.js · 96 s, vier Szenen. Umlaufzahl von z³ − 1,2z + 1,1 + 0,9i, Sprünge bei den drei Lösungen berechnet. Hundert Lösungen eines Polynoms vom Grad 100 beim Laden bestimmt. Computer und Handy angesehen.",
     "m13j08": "src/m13j08/main.js · 95 s, sechs Szenen. Karte im Maßstab 0,3 und ihr Fixpunkt aus einer Abbildung, Zoom wiederholt sich exakt. Kosinusfolge ab 1 und ab 0,1. Computer und Handy angesehen.",
-    "m06h13": "Drei gleich weit entfernte Plätze, Zirkelöffnung und Grenzfall, Faltbeweis mit Umweg, beide gültigen Paare der Gabelung und Gegenprobe am rechten Winkel. 612 Feldprüfungen, 594 Bildproben, alle Punktpaare und 181 Faltstellungen. Mit Touch und Tastatur in acht Ascent-Ansichten geprüft."
+    "m06h13": "Drei gleich weit entfernte Plätze, Zirkelöffnung und Grenzfall, Faltbeweis mit Umweg, beide gültigen Paare der Gabelung und Gegenprobe am rechten Winkel. 612 Feldprüfungen, 594 Bildproben, alle Punktpaare und 181 Faltstellungen. Mit Touch und Tastatur in acht Ascent-Ansichten geprüft.",
+    "m06k13": "Fünf Schritte mit 16 Feldern. Eigene Messreihe, Tag ohne Messung, Median, Mittelwert und Gegenbeispiele. 6.250 Reihen, alle 1.000 Zehntel als Grenzfälle, 1.676 Eingabeproben, 495 Bilder und je 6.151 Kontrast- und Überdeckungsprüfungen. Acht Ascent-Ansichten, 13 strenge Prüfungen und beide Playlist-Durchläufe bestanden."
   },
   "resume": null
 }

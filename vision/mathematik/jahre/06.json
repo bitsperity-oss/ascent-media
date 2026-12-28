@@ -1234,6 +1234,14 @@
           "brief": "Die Zahlen 2, 0, 4, 2 und 17 mm sortieren und ausgleichen. Häufigster Wert, Median, Mittelwert, Minimum, Maximum und Spannweite beantworten verschiedene Fragen."
         },
         {
+          "id": "m06k13",
+          "title": "Der Tag ohne Messung",
+          "format": "K",
+          "seconds": 385,
+          "field": "median",
+          "brief": "An fünf Tagen Regen messen oder eine Beispielreihe untersuchen. Null von einer Lücke unterscheiden, beide Mitten bestimmen und die Grenzen eines unbekannten Medians begründen."
+        },
+        {
           "id": "m06k08",
           "title": "Ein riesiger Unterschied auf Papier",
           "format": "D",
