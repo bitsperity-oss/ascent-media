@@ -1,0 +1,32 @@
+{
+  "name": "m06c09",
+  "title": {
+    "de": "Heute, morgen und der ganze Vorrat"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Fractions"
+  ],
+  "tags": [
+    "msc2020-97f40"
+  ],
+  "minutes": 3.5,
+  "summary": {
+    "de": "Zwei Saatpläne nennen für morgen „die Hälfte“. Warum können am Ende vier oder acht Bohnen übrig bleiben?"
+  },
+  "description": {
+    "de": "Spiele zwei Tage mit 24 Bohnen durch. Unterscheide die Hälfte des Anfangsvorrats von der Hälfte des Rests. Am Ende entscheidest du, welcher Plan für eine spätere Aussaat reicht, und formulierst eine eindeutige Anweisung."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
