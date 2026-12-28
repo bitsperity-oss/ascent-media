@@ -23,6 +23,18 @@ Nimm **6A13 · Wie viel passt in den Rucksack?** und **6A15 · Die letzte Fähre
 
 Für die Fähre genügen drei Striche auf Papier. „Zeig mir nach jeder Fahrt, wo die Fähre liegt.“ Eine Minute Verspätung ist überzeugend begründet, wenn die Masse eine zweite Ladung erzwingt und der leere Rückweg in der Zeit enthalten ist. Vertiefung für einen späteren Versuch mit 20 Paketen gleicher Masse. Mit 4 800 g genügt eine Fahrt, die letzte Ankunft ist um 15:22 Uhr.
 
+## Brüche zum Anfassen · 6B
+
+**Mit zwei Papierstreifen, etwa zwölf Minuten**
+Schneide zwei gleich breite Streifen zu, einen 24 cm und einen 10 cm lang. Lass das Kind die Längen zunächst schätzen und beide Streifen in der Mitte falten. „Kann eine Hälfte länger als ein Ganzes sein?“ Lass es selbst auswählen, welche zwei Stücke es zum Vergleichen übereinanderlegt. Die Hälfte des längeren Streifens misst 12 cm. Sie ist 2 cm länger als der kurze Streifen. Wenn das Kind nur „die Hälfte ist kleiner“ sagt, frag „Wovon die Hälfte?“.
+
+- **6B01 · Zwei ganz verschiedene Hälften** öffnet denselben Vergleich mit Broten. Kann das Kind durch Verändern eines einzigen Brotes einen Gleichstand herstellen?
+- **6B04 · Der Weg über die Eins** verbindet das Falten mit einer Zahl. Lass das Kind auf einem Streifen zwei gleich lange Einheiten markieren. „Wo liegen sieben Viertel?“ Achte darauf, ob es bei null startet und die Zwischenräume zählt. Wie unterscheidet sich dieser Weg vom Einstellen des Rings am Bildschirm?
+- **6B10 · Wessen Beet ist größer?** eignet sich an einem anderen Tag. Wer zwei Drittel für den größeren Anteil hält, hat recht. Lass das Kind ausprobieren, ob deshalb immer die größere Fläche blüht. Werden bei 24 und 25 Quadratmetern zunächst die ganzen Beete verglichen, bitte es, nur die Felder mit Blumen abzuzählen.
+
+**Später, ohne Papierstreifen**
+„14 Meter sind zwei Siebtel unseres Rundwegs. Wie weit sind drei Siebtel? Sind wir nach 50 Metern noch in der ersten Runde?“ Ein Siebtel sind 7 m, drei Siebtel 21 m. Die Runde misst 49 m. Nach 50 m beginnt schon der zweite Umlauf. Eine hilfreiche Rückfrage ist, woran sich in der Rechnung das ursprüngliche Ganze erkennen lässt.
+
 ## Kleine Beobachtungsnotiz
 
 | Beobachtung | Ohne Hilfe | Nach einem Hinweis | Noch offen |
