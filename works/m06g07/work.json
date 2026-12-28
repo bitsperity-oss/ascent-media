@@ -1,0 +1,32 @@
+{
+  "name": "m06g07",
+  "title": {
+    "de": "Ein Zentimeter bis zum Wald"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Scale Factors"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 3.2666666666666666,
+  "summary": {
+    "de": "Miss den Weg am eingebauten Planlineal und finde den passenden Maßstab für deine eigene Karte."
+  },
+  "description": {
+    "de": "Zentimeter auf dem Papier in Meter vor Ort umrechnen und umgekehrt. Den größten passenden Maßstab aus drei Angeboten wählen und prüfen, was bei einer vergrößerten Kopie mit einer Maßstabsleiste passiert."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
