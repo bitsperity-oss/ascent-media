@@ -29,15 +29,14 @@ export function twinScales(fine,large,{focus="both",min=730,max=760,stride=5,alt
   return {alt,explain,duration:5.25,requireAnswer:true,
     paint({ctx,p,m,model}){
       const on=model.show,t=on&&isBoth&&!range.empty?m.range(.3,1.9):focus==="large"?1:0;
-      scene(ctx,()=>{
-        if(on&&m.t>=2.35)return;
+      scene(ctx,()=>group(ctx,{opacity:on?1-m.range(1.95,2.2):1},()=>{
         scale(ctx,207,186,fine);scale(ctx,553,186,large);
         basket(ctx,mix(207,553,t),172-126*t*(1-t),154);
         box(ctx,65,338,630,49,ink,11);
-        if(!on||m.t<1.95)label(ctx,"Derselbe Korb, zwei Rundungen?",380,363,{size:32,color:ivory});
-      });
+        label(ctx,"Derselbe Korb, zwei Rundungen?",380,363,{size:32,color:ivory});
+      }));
       if(!on)return;
-      group(ctx,{opacity:m.range(1.95,2.4)},()=>{
+      group(ctx,{opacity:m.range(2.2,2.45)},()=>{
         box(ctx,14,13,732,374,p.paper,12,ink);
         label(ctx,"Mögliche Massen in Gramm",380,49,{size:35,color:ink,weight:580});
         for(let v=min;v<=max;v+=stride){
