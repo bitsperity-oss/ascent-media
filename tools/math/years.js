@@ -1,3 +1,5 @@
+import {questions} from "./entry-questions.js";
+
 // Teacher notes in the plan contain routing instructions. Only the question itself
 // and the two independent ways back belong on the learner's shelf.
 const keys={
@@ -41,7 +43,7 @@ const proofPaths={
 export function yearInfo(year,topic){
   if(!year)return;
   const first=topic===year.topics[0],last=topic===year.topics.at(-1);
-  return {count:year.topics.flatMap(t=>t.works).length,
+  return {question:questions[topic.id],count:year.topics.flatMap(t=>t.works).length,
     start:first?{...keys[year.grade],title:year.question,intro:year.intro,
       entry:year.entry.split(/ Bei (?:Bedarf|Unsicherheit)| Siehe /)[0]}:undefined,
     end:last?{...proofPaths[year.grade],proof:year.proof,zoom:year.zoom}:undefined};

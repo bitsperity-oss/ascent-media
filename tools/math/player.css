@@ -21,6 +21,10 @@ img{width:100%;aspect-ratio:1.6;object-fit:cover;display:block;margin-bottom:15p
 .work-code span::before{content:"Code ";font-weight:400}
 .work-code span{font-size:13px;font-weight:550;letter-spacing:.04em;color:#356451}
 #shelf{overflow-wrap:anywhere}
+#shelf>p{max-width:65ch}
+#shelf>details{margin:0 0 15px}
+#shelf>details summary{list-style-position:inside;min-height:44px;font-size:16px;cursor:pointer;color:#175d4d;padding-block:9px}
+#shelf>details p{max-width:65ch;margin:5px 0 0}
 strong,small{display:block;padding:0 16px}
 strong{font:500 22px/1.22 Fraunces,Georgia,serif}
 small{font-size:14px;color:#625442;margin-bottom:6px}

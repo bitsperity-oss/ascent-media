@@ -228,7 +228,8 @@ function shelf(topic,returning=false) {
     const t=topics.find(t=>t.id===id);
     if(t) requires.append(button("Rückgriff auf "+id+" · "+t.title,()=>route(id)));
   }
-  get("shelf").replaceChildren(label("h2",topic.title),label("p",topic.scope),links,cards,requires);
+  const opening=topic.year?.question?[label("p",topic.year.question),fold("Mathematische Begriffe",topic.scope)]:[label("p",topic.scope)];
+  get("shelf").replaceChildren(label("h2",topic.title),...opening,links,cards,requires);
   if(topic.year?.start)get("shelf").prepend(intro(topic.year.start,topic.trial));
   if(topic.paper&&(topic.paper.recall||topic.paper.tasks.length)) get("shelf").append(sheet(topic));
   if(topic.year?.end&&complete){

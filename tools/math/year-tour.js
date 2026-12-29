@@ -58,6 +58,13 @@ try {
       await p.locator("#topics button").nth(i).click();
       await p.locator("#shelf>h2").filter({hasText:t.title}).waitFor();
       assert.equal(await p.locator("#shelf>h2").innerText(),t.title);
+      if(grade===6){
+        const {question}=yearInfo(year,t);
+        assert.ok(question.includes("?"),t.id);
+        assert.equal(await p.locator("#shelf>p").innerText(),question);
+        await p.locator("#shelf>details summary").click();
+        assert.equal(await p.locator("#shelf>details p").innerText(),t.scope);
+      }
       assert.equal(await p.locator("article button").count(),t.works.length,t.id);
       assert.equal(await p.locator(".annual").innerText(),"Jahresplaylist starten");
       assert.deepEqual((await p.locator(".requires button").allInnerTexts()).map(s=>s.split(" ")[2]),t.requires);
