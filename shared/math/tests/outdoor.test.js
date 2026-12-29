@@ -1,3 +1,4 @@
+import {benches,festival} from "../../../tools/math/heft/news.js";
 import {pileRail,stripLength,lineOfTape} from "../../../tools/math/heft/bindery.js";
 import {runs} from "../../../src/m06f14/order.js";
 import {position,gauges} from "../../../tools/math/heft/gauge.js";
@@ -49,4 +50,12 @@ test("The full-size tape and three paper stacks have the measured lengths in the
   assert.deepEqual([a,b],[48,60]);
   assert.deepEqual([...pileRail().matchAll(/width="(\d+)" height="13"/g)].map(m=>Number(m[1])),[48,48,60]);
   assert.ok(!two.left.shown.mul(2).equals(runs[5].left.shown));
+});
+
+test("Six movable rows and a second real count distinguish relative and absolute changes",()=>{
+  assert.equal(benches().match(/<circle /g).length,48);
+  assert.equal(benches().match(/width="170" height="15"/g).length,6);
+  assert.equal(String(festival.change),"-25");
+  assert.equal(String(festival.points),"5");
+  assert.equal(String(festival.relative),"20");
 });
