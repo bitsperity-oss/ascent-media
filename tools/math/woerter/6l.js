@@ -5,7 +5,7 @@ export const rain=[
     "Stell dir den Regen als gleichmäßige Wasserschicht auf einer waagerechten Fläche vor. Die Höhe dieser Schicht ist die Regenhöhe. Bei gleicher Höhe enthält eine doppelt so große Fläche die doppelte Wassermenge.",
     "Eine gerade Schale hat viermal so viel Bodenfläche wie die andere. Beide stehen leer und waagerecht im gleichen senkrechten Regen. In welcher steht das Wasser höher?",
     "Bei senkrechten Wänden und ohne Verluste ist die Höhe gleich. In der größeren Schale liegt viermal so viel Wasser, verteilt auf die vierfache Fläche."),
-  term("6L03 6L05 6J09 6L08","Ein Millimeter Regen",["Liter pro Quadratmeter","Regenmenge","Niederschlagsmenge","Wassermenge berechnen","Millimeter in Liter","Regen in Liter umrechnen","1 mm Regen","l pro m²","Jahresbeweis"],
+  term("6L03 6L05 6J09 6L08 6L12","Ein Millimeter Regen",["Liter pro Quadratmeter","Regenmenge","Niederschlagsmenge","Wassermenge berechnen","Millimeter in Liter","Regen in Liter umrechnen","1 mm Regen","l pro m²","Jahresbeweis"],
     "1 mm Regen über 1 m² ergibt 1 l Wasser. Rechne in Dezimetern. Das Quadrat misst 10 dm mal 10 dm. Der Millimeter ist 0,01 dm hoch. Das Volumen beträgt 10 · 10 · 0,01 = 1 Kubikdezimeter.",
     "Wie viel Wasser liegt nach 6 mm Regen auf einer waagerechten Platte von einem halben Quadratmeter, wenn alles dort bleibt?",
     "Auf einem Quadratmeter wären es sechs Liter. Bei gleicher Höhe liegt auf der halben Fläche die Hälfte, also drei Liter."),
@@ -29,7 +29,7 @@ export const rain=[
     "Vergleiche, wie viel Wasser auf die Fläche fällt und wie viel davon ankommt. Kläre zuerst, ob du über denselben Zeitraum sprichst. Eine volle Tonne zeigt nur den gespeicherten Anteil.",
     "Von 50 l Regen sollen 90 % die Tonne erreichen. Die leere Tonne fasst 40 l. Wie viel fehlt vor der Tonne, wie viel läuft dort über?",
     "45 l erreichen die Tonne. Im Modell gehen auf dem Weg 5 l verloren. Weitere 5 l laufen über. Wer nur den Endstand liest, kann diese beiden Ursachen nicht auseinanderhalten."),
-  term("6L10 6L03 6I05","Auffangfläche",["Grundrissfläche","Dachfläche","Regen auf dem Dach","Waagerechte Fläche","Dach von oben","Projektion"],
+  term("6L10 6L03 6I05 6L12","Auffangfläche",["Grundrissfläche","Dachfläche","Regen auf dem Dach","Waagerechte Fläche","Dach von oben","Projektion"],
     "Bei senkrechtem und gleichmäßigem Regen zählt für die aufgefangene Menge die Fläche, die das Dach von oben gesehen überdeckt. Denke an ein waagerechtes Blatt unter dem Dach. Wo bleibt das Blatt im Regen trocken?",
     "Zwei Dächer mit verschiedener Neigung haben von oben denselben Umriss und keine Lücken. Fängt das steilere bei senkrechtem Regen mehr Wasser auf?",
     "Bei gleichem Regen trifft beide dieselbe Menge. Jede senkrechte Tropfenbahn über dem Grundriss begegnet dem Dach. Ob dann gleich viel in der Tonne ankommt, hängt auch von Rinnen und Verlusten ab.")

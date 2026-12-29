@@ -1,0 +1,32 @@
+{
+  "name": "m06l12",
+  "title": {
+    "de": "Wem gehört der Regen?"
+  },
+  "kind": "tool",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Arithmetic",
+    "Ratios and Proportions"
+  ],
+  "tags": [
+    "msc2020-97f80"
+  ],
+  "minutes": 9,
+  "summary": {
+    "de": "Zwei halbe Ernten und eine verschiebbare Trennwand. Wie teilst du den Regen so auf, dass jede Bohnenpflanze gleich viel bekommt?"
+  },
+  "description": {
+    "de": "Am Bohnentisch teilst du zwei verschieden große Ernten. Dann verfolgst du das Wasser vom ersten Millimeter Regen bis zur einzelnen Pflanze. Wenn aus jedem Beet eine Pflanze umzieht, baust du die Aufteilung um. Zum Schluss rekonstruierst du zwei Gärten, die zur selben Wandstellung passen, und prüfst, was ein einziger Messbecher verrät."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

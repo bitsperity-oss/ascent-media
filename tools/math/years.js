@@ -3,7 +3,7 @@ import {questions} from "./entry-questions.js";
 // Teacher notes in the plan contain routing instructions. Only the question itself
 // and the two independent ways back belong on the learner's shelf.
 const keys={
-  6:{paths:["V1"],solution:"In jede Schale kommen sechs Bohnen. Leere die Schalen wieder aus. Viermal sechs ergibt 24. Eine zweite Probe geht mit Plus. Sechs und sechs sind zwölf. Noch einmal zwölf, und alle sind wieder da."},
+  6:{paths:["V1"],solution:"In jede Schale kommen sechs Bohnen. Leere die Schalen wieder aus. Viermal sechs ergibt 24. Eine zweite Probe geht mit Plus. Sechs und sechs sind zwölf. Noch einmal zwölf, und alle sind wieder da. Zur Frage nach den beiden Ernten gibt es mehrere Möglichkeiten. Bei 16 und 8 Bohnen ergeben die Hälften 8 und 4. Bei einer einzigen Ernte von 24 Bohnen wären es zweimal 12. Frag also zuerst, welche Bohnen zusammen das Ganze bilden."},
   7:{paths:["V3","V8"],solution:"Eine Einheit enthält vier Viertel. Der fünfte Schritt endet bei 1,25. Beide Summen sind 12. Verschiebst du einen der acht Steine zur Vierergruppe, bekommst du sieben und fünf."},
   8:{paths:["7D","7G"],solution:"3 l sind ein Volumen. 3 l/min beschreiben eine Änderung pro Minute, also bei konstantem Zufluss etwa 6 l in zwei Minuten. Für 2x+5=17 ziehst du 5 ab und halbierst. Die Probe 2 · 6 + 5 = 17 bestätigt x=6."},
   9:{paths:["8B","8K"],solution:"Das Quadrat mit Seite a+b zerfällt in zwei Quadrate und zwei Rechtecke mit Fläche ab. Daher (a+b)² = a²+2ab+b². Verdoppelst du alle Seiten, wächst die Fläche auf das Vierfache."},

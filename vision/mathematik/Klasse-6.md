@@ -23,7 +23,7 @@ Zwei Kinder bekommen jeweils die Hälfte. Eines hält viel mehr in der Hand. Wer
 
 Wer in der Schule schon mitten im Jahr ist, kann über `#suche` einsteigen. Die Auswahl **Wörter aus dem Matheheft** enthält 140 Begriffe. Jeder führt zu einer kurzen Erklärung, einer eigenen Frage und einem aufklappbaren Vergleich. Bei „Brüche addieren“ kommt zuerst der Film über gleich große Stücke. Danach folgen der Wechsel der Einteilung, das Übungsblatt und die Probe. Für die spätere Anwendung mit negativen Zahlen führt „Rationale Zahlen addieren“ zu 6F. Man kann den Suchbegriff, den Titel eines Werks oder sein Kürzel eingeben.
 
-Die kurzen Texte und die vier Ausblicke gehören zur Lernumgebung. Die Playlist zählt weiterhin 163 eigenständige Werke. Der Wortschatz verweist auf jedes davon mindestens einmal.
+Die kurzen Texte und die vier Ausblicke gehören zur Lernumgebung. Die Playlist zählt 164 eigenständige Werke. Der Wortschatz verweist auf jedes davon mindestens einmal.
 
 ## Ein möglicher Wochenplan
 
@@ -101,6 +101,14 @@ Bei der Rinne **6L11** in Woche 35 stehen am Ende dreier Messungen unterschiedli
 Für die Zeitangabe zählt der erste Durchgang. Die anderen Blätter lassen sich später verwenden. Eine ähnliche Aufgabe direkt nach einer Hilfe kann noch durch die Erinnerung an den Hinweis gelingen. Für eine stärkere Probe nach einer Pause ein ganzes neues Blatt wählen und die Rechnung vor dem Prüfen begründen lassen.
 
 Die [Zuordnung](../../tools/math/wochen/plan.js) folgt der Reihenfolge in den Playlists, auch bei später eingefügten Filmen. `node tools/math/wochen/tour.js --all 390-de-calm 1280-de` prüft alle Wochen im Browser einschließlich der Karten, der Seitenverweise und ausgewählter Wiedergabewege.
+
+### Noch einmal die beiden Ernten
+
+[6L12 · Wem gehört der Regen?](../../src/m06l12/main.js) liegt in Woche 35 zwischen dem Gießplan **6L09** und dem Dachflug **6L10**. Die Eröffnungsfrage des Jahres lässt sich jetzt mit Material beantworten. Die Kinder teilen jeweils ihre eigene Ernte. Von 18 Bohnen nehmen sie 9, von 6 nehmen sie 3. Beides ist eine Hälfte. Aus jeder dieser Bohnen wächst im Modell eine Pflanze.
+
+Für jede Pflanze soll gleich viel Wasser bereitstehen. Bei gleichmäßigem Regen und gleicher Kastenlänge genügt es, die Breiten der beiden Fächer im Verhältnis der Pflanzenzahlen zu wählen. Beide Beete verwenden jeweils die Hälfte des aufgefangenen Wassers. Es läuft nichts über. Wenn aus jedem Beet eine Pflanze umzieht, wird aus 9 zu 3 das Verhältnis 8 zu 2. Die Schülerin überprüft an den beiden Mengen pro Pflanze, weshalb die Wand nun bei 80 cm stehen muss. Der Test verbindet das Bezugsproblem aus **6B** mit den Verhältnissen aus **6G** und dem Flächenmaß aus **6I**.
+
+Der Rückweg ist weniger eindeutig. Eine Wand bei 60 cm passt zu drei und zwei, aber auch zu sechs und vier Pflanzen. Ein Becher mit 60 ml für eine einzelne Pflanze entscheidet erst bei bekannter Regenhöhe zwischen beiden Gärten. Für eine Zusatzfrage eignet sich ein trockener Tag. Bleiben die Becher leer, liefert jede Wandstellung gleich viel Wasser pro Pflanze.
 
 ## Das letzte Bild
 

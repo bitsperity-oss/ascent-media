@@ -1,7 +1,7 @@
 import {term} from "./term.js";
 
 export const ratio=[
-  term("6G01 6G09 6D01","Verhältnis und Anteil",["Verhältnis","Verhältnisse","Mischungsverhältnis","Anteil am Ganzen","Verhältnis in Bruch umwandeln"],
+  term("6G01 6G09 6D01 6L12","Verhältnis und Anteil",["Verhältnis","Verhältnisse","Mischungsverhältnis","Anteil am Ganzen","Verhältnis in Bruch umwandeln"],
     "Bei drei roten und zwei gelben Äpfeln ist das Verhältnis Rot zu Gelb 3 zu 2. Der rote Anteil am ganzen Korb ist 3 von 5. Für den Anteil brauchst du die Zahl aller Äpfel als Nenner.",
     "Eine Mischung besteht nur aus Wasser und Saft im Verhältnis 4 zu 1. Wie viele von 15 gleich großen Schöpfern sind Saft?",
     "Fünf Schöpfer bilden eine Runde, einer davon ist Saft. In 15 Schöpfern stecken drei Runden, also drei Schöpfer Saft."),

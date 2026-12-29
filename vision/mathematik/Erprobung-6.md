@@ -331,6 +331,10 @@ Für **6L11** steht jede Bohne für einen Liter. In einem Kreis mit zehn Plätze
 Geht **6L09** mit sechs leeren Kreisen auf einem Blatt und zehn Bohnen durch. Ein Kreis ist Platz für einen Liter, eine Bohne ist ein Liter Wasser. Legt zuerst vier Bohnen hin. Bei der frühen Entnahme gehen zwei weg, dann kommen sechs dazu. Bei der späten kommen zuerst sechs dazu. Legt alles außerhalb der sechs Plätze sofort beiseite. „Wann läuft etwas über? Welche Menge steht am Freitag wirklich noch bereit?“ Morgens gießen lässt 6 l übrig, abends gießen 4 l. Nach dem Wechsel zur Messung von 1 mm kommen nur 2 l an. Wer erklärt, warum jetzt trotz der frühen Runde noch 1 l fehlt?
 
 **An einem anderen Tag, ohne Gerät**
+Für die Rückkehr zur ersten Frage in **6L12** genügen ein Blatt, ein Lineal und 24 Bohnen. Legt jeweils sechs Bohnen in vier gezeichnete Schalen. Drei Schalen bilden die linke Ernte, eine die rechte. Lasst das Kind die beiden Hälften zum Aussäen herausnehmen. Nehmt dann aus jedem Beet genau eine der gesäten Bohnen weg. „Bleibt ein Beet jetzt noch dreimal so groß, wenn wir die Zahl der Pflanzen meinen?“ Legt je eine der übrigen Bohnen auf einen von zehn gleich breiten Streifen. Der Stift ist die bewegliche Wand.
+
+Für die Gegenprobe ein 10 cm langes Band nehmen. Das Band stellt die ganze Kastenbreite dar. Lasst die Wand bei 6 cm liegen und fragt, ob ihr mit höchstens zwölf Bohnen zwei verschiedene passende Gärten legen könnt. Warum müssen bei gleich viel Wasser pro Pflanze ganze Gruppen aus drei und zwei Pflanzen entstehen? Ein Becher mit 60 ml lässt bei unbekanntem Regen beide Gärten zu.
+
 „Eine waagerechte Öffnung von 1,5 m² sammelt bei 4 mm Regen Wasser. Im zunächst leeren Fass sind hinterher 4,5 l. Es ist nichts übergelaufen. Welche Menge fehlt? Welcher Teil des erwarteten Wassers ist das?“ Erwartet sind 6 l. Es fehlen 1,5 l, also ein Viertel der erwarteten Menge. Fragt, worauf sich das Wort „Viertel“ bezieht. Bei **6L10** lohnt sich zum Schluss ein Blick auf die längeren Dachschrägen. Welcher Streifen zwischen den Tropfen bleibt auch bei steilerem Dach gleich breit?
 
 ## Nach einer Pause · Was wandert mit in die Siebte?

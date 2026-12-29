@@ -1519,6 +1519,14 @@
           "brief": "Speicher, Wetterliste und Bedarf zu einem belastbaren Gießplan verbinden. Überlauf und Zeitpunkt der Entnahme berücksichtigen. Neue Messung einsetzen und Entscheidung vertreten."
         },
         {
+          "id": "m06l12",
+          "title": "Wem gehört der Regen?",
+          "format": "T",
+          "seconds": 540,
+          "field": "ratio",
+          "brief": "Zwei halbe Ernten liefern neun und drei Bohnen. Eine Trennwand teilt den Regen für die beiden Beete. Stelle sie nach dem Umpflanzen neu ein und zeige an zwei verschiedenen Gärten, was sich aus der Wand allein nicht ablesen lässt."
+        },
+        {
           "id": "m06l10",
           "title": "Ein Schritt über das Glas hinaus",
           "format": "F",

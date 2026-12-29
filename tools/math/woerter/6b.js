@@ -9,7 +9,7 @@ export const fractions=[
     "Im Bruch 3/8 nennt der Nenner 8 die Einteilung der Einheit. Ein solches Stück ist der Stammbruch 1/8. Der Zähler 3 sagt, wie viele dieser Stücke gemeint sind. Der Nenner darf nie null sein.",
     "Auf einem Blatt sind acht Felder, drei davon blau. Ist sicher, dass 3/8 der Fläche blau sind?",
     "Nein. Du kennst den Anteil an der Anzahl der Felder. Sind alle acht Felder gleich groß, stimmen der Anteil an der Anzahl und der Anteil an der Fläche überein."),
-  term("6B02 6B06 6B09","Vom Teil zum Ganzen",["Das Ganze","Ganzes berechnen","Das Ganze berechnen","Bruchteil und Ganzes","Bruchteile berechnen","Anteil bestimmen","Bezugsgröße","Bezugsmenge"],
+  term("6B02 6B06 6B09 6L12","Vom Teil zum Ganzen",["Das Ganze","Ganzes berechnen","Das Ganze berechnen","Bruchteil und Ganzes","Bruchteile berechnen","Anteil bestimmen","Bezugsgröße","Bezugsmenge"],
     "Frage zuerst, was hier ein Ganzes ist. Kennst du die Größe mehrerer gleich großer Teile, bestimme erst einen Teil. Setze dann aus so vielen Teilen, wie der Nenner nennt, das Ganze zusammen.",
     "Sechs Knöpfe sind zwei Fünftel einer Sammlung. Wie viele gehören dazu?",
     "Bei zwei Fünfteln sind es sechs Knöpfe, also drei pro Fünftel. Fünf solche Gruppen ergeben 15 Knöpfe. Zur Probe nimm zwei der fünf Dreiergruppen zurück."),

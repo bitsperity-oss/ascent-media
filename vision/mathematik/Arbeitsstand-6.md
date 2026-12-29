@@ -1,6 +1,6 @@
 # Klasse 6 · Arbeitsstand vom 29. Dezember 2026
 
-**163 Werke in zwölf Themen** von 6A bis 6L. 13 Staunfilme und 54 Erklärfilme wechseln sich mit 96 interaktiven Werken ab. Dazu kommt bei Bedarf die Brücke V1 vor dem Einstieg. Die [Playlist](jahre/06.json) bestimmt die Reihenfolge. Werkcodes bleiben auch bei Ergänzungen stabil. Die Einordnung beginnt immer mit Science → Mathematics.
+**164 Werke in zwölf Themen** von 6A bis 6L. 13 Staunfilme und 54 Erklärfilme wechseln sich mit 97 interaktiven Werken ab. Dazu kommt bei Bedarf die Brücke V1 vor dem Einstieg. Die [Playlist](jahre/06.json) bestimmt die Reihenfolge. Werkcodes bleiben auch bei Ergänzungen stabil. Die Einordnung beginnt immer mit Science → Mathematics.
 
 ## Mit der Schülerin anfangen
 
@@ -16,11 +16,11 @@
 | `#wochen/6` | Alle Werke in 36 Wochen, jeweils mit eigenem Versuch und Schlussfrage. |
 | `#lernprobe` und `#lernprobe/karten` | Zwölf kurze Wege mit Material am Tisch und zwölf weitere Aufgaben für später. |
 | `#werkstatt` in der Jahresdatei | 60 Aufgaben in vier Themen. Fünf gemischte Runden verwenden dieselben Aufgaben in anderer Reihenfolge. |
-| `#suche` | 140 Begriffe mit Beispiel, eigener Frage und Vergleich. Die Verweise erreichen alle 163 Werke. |
+| `#suche` | 140 Begriffe mit Beispiel, eigener Frage und Vergleich. Die Verweise erreichen alle 164 Werke. |
 | `#beweis/6L` und `#tal/6` | Ein Millimeter Regen auf einem Quadratmeter, danach der Blick über acht Schuljahre. |
 | `#ausblick/6` | Vier [freiwillige Runden](Klasse-6.md#vier-ausblicke-nach-einer-pause). Die zwölf kurzen Vorfragen gehören auch zur Siebten. Jede Runde hat zusätzlich eine eigene Schlussaufgabe. |
 
-Die [Lehrplanbegründung](Klasse-6.md) und die [Arbeitsmappe](../Mathematik.xlsx) enthalten den Abgleich. Bei den letzten fünf Werken gehören die Papiersorten **6F14** in Woche 17, die Zeitungsmeldung **6G14–15** in Woche 21 und die Schilfbucht **6I14–15** in Woche 26. Bei allen drei Themen gibt es Zeichen- oder Messaufgaben im Feldheft.
+Die [Lehrplanbegründung](Klasse-6.md) und die [Arbeitsmappe](../Mathematik.xlsx) enthalten den Abgleich. Im Wochenplan gehören die Papiersorten **6F14** in Woche 17, die Zeitungsmeldung **6G14–15** in Woche 21 und die Schilfbucht **6I14–15** in Woche 26. Bei allen drei Themen gibt es Zeichen- oder Messaufgaben im Feldheft. In Woche 35 greift **6L12** die beiden Ernten vom Jahresanfang wieder auf. Die Schülerin stellt die Trennwand eines Regenkastens ein und prüft, welche Information ihr der Messbecher allein geben kann. Danach folgt der Schlussfilm **6L10**.
 
 ## Dateien erzeugen
 
