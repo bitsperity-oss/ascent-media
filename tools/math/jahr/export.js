@@ -28,18 +28,19 @@ async function style(){
   return (await transform(text,{loader:"css",minify:true,charset:"utf8"})).code;
 }
 export async function edition({entries,hashes}){
-  const [script,css,map,press,paper,license,apache]=await Promise.all([
-    bundle("./reader.js","iife"),style(),bundle("../guide-map.js","esm"),read("../heft/press.js"),
+  const [script,reader,css,map,press,paper,license,apache]=await Promise.all([
+    bundle("./boot.js","iife"),bundle("./reader.js","iife"),style(),bundle("../guide-map.js","esm"),read("../heft/press.js"),
     read("../heft/book.css"),read("../../../LICENSE"),read(new URL("../LICENSE",sdk))
   ]);
   if(/<\/script/i.test(script+press)||/<\/style/i.test(css+paper))throw Error("Unerwartete HTML-Grenze.");
   entries.set("map",Buffer.from(map));
+  entries.set("reader",Buffer.from(reader));
   entries.set("paper",Buffer.from(JSON.stringify({css:paper,press})));
   const data=archive(entries);
   const shim=SHELL.match(/<script>([\s\S]+?)<\/script>/)[1];
   // Blob documents inherit the host policy. The SDK's own bootstrap needs
   // indirect eval and its work.invalid base. Its sandbox stays unchanged.
-  const scripts=[script,press,shim].map(hash).concat([...hashes]);
+  const scripts=[script,reader,press,shim].map(hash).concat([...hashes]);
   const csp="default-src 'none'; script-src "+scripts.join(" ")+" 'unsafe-eval' blob:; "+
     "style-src 'unsafe-inline' blob:; img-src data: blob:; media-src data: blob:; font-src data: blob:; "+
     "connect-src data: blob:; worker-src blob:; base-uri https://work.invalid/; form-action 'none'; frame-src blob:";

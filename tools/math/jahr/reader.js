@@ -7,7 +7,6 @@ import {six} from "../primer/06.js";
 import {seven} from "../primer/07.js";
 import {workbookSession} from "../uebungen/show.js";
 import {workCode} from "../work-code.js";
-import {expand} from "./open.js";
 import {localPrint} from "./print.js";
 import {home,ending,notebooks,topicView} from "./library.js";
 import {routes} from "./route.js";
@@ -18,10 +17,7 @@ const fail=error=>{
   get("wait")?.remove();
   get("error").textContent=error.message??String(error);
 };
-async function begin(){
-  const data=get("data");
-  const store=await expand(data.textContent);
-  data.remove();
+async function begin(store){
   const course=store.json("course");
   const {topics,weeks,descriptions,titles}=course;
   const print=localPrint(store,course,decodeParcel(store.bytes(topics[0].works[0].id)));
@@ -118,4 +114,4 @@ async function begin(){
   window.addEventListener("pageshow",event=>{if(event.persisted)show();});
   show();
 }
-begin().catch(fail);
+document.currentScript.readYear=begin;

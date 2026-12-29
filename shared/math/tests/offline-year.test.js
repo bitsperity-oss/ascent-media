@@ -26,6 +26,21 @@ test("The year reader reconstructs binary slices across shifted common runs",asy
   assert.throws(()=>a.bytes("toString"));
 });
 
+test("The archive can group similar scripts without merging their identifiers or changing binary files",async()=>{
+  const text=name=>Buffer.from(("const "+name+" = zeichne("+name+"Blatt); // Auflösung an der Außenkante\n").repeat(94));
+  const binary=Buffer.from(Array.from({length:6150},(_,i)=>(i*31+131)%256));
+  const entries=new Map([["a",text("gold")],["b",text("blau")],["c",text("gold")],
+    ["bytes",binary],["noNewlines",Buffer.alloc(5001,255)],["one",Buffer.from([128])],["two",Buffer.from([254])]]);
+  const packed=archive(entries),copy=await expand(packed.toString("base64"));
+  for(const [id,bytes] of entries)assert.deepEqual(Buffer.from(copy.bytes(id)),bytes,id);
+  const data=gunzipSync(packed);
+  const [sizes,paths]=JSON.parse(data.subarray(4,4+data.readUInt32BE(0)));
+  const references=new Map(paths);
+  assert.deepEqual(references.get("a"),references.get("c"));
+  assert.notDeepEqual(references.get("a"),references.get("b"));
+  assert.ok(sizes.every(n=>n>0&&n<=2048));
+});
+
 test("The offline copy retains the original SDK page and font assets",()=>{
   const text='<style>/* entry:style.css */body{color:green}</style><script type="module">// work:main.js\nrun()</script>';
   const parcel={pages:new Map([["index.html",text]]),files:new Map(

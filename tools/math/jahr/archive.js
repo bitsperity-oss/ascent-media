@@ -2,38 +2,47 @@ import {gzipSync,gunzipSync} from "node:zlib";
 import {strict as assert} from "node:assert";
 import {openShelf} from "./open.js";
 
-// Rolling boundaries let two independently compiled scenes share identical
-// runs of bytes even when their offsets differ. The high bits fall out after
-// 32 bytes. A match always compares the entire block, never the rolling sum.
-let seed=741;
-const gear=Array.from({length:256},()=>seed=(Math.imul(seed,1664525)+1013904223)|0);
+// Prefer a line ending after 128 bytes. Bound the scan even for binary
+// fonts and long embedded assets. Work on bytes, not on Unicode strings.
+function slices(bytes,put){
+  const b=Buffer.from(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+  const refs=[];
+  for(let start=0,end;start<b.length;start=end){
+    end=Math.min(start+2048,b.length);
+    for(let i=start+127;i<end;i++){
+      if(b[i]===10){end=i+1;break;}
+    }
+    refs.push(put(b.subarray(start,end)));
+  }
+  return refs;
+}
+
+// Nearby copies of a drawing routine often differ only in identifiers.
+// Use their shape to order nearby blocks inside the gzip window. Two
+// different byte strings must NEVER share a block merely for looking alike.
+function shape(key){
+  return key.replace(/[a-zA-Z_$][a-zA-Z0-9_$]*/g,"_").slice(0,240);
+}
 export function archive(entries){
-  const dictionary=new Map(),blocks=[],recipes=[];
-  function put(slice){
-    const key=slice.toString("base64");
-    if(!dictionary.has(key)){
-      dictionary.set(key,blocks.length);
-      blocks.push(slice);
+  const dictionary=new Map(),recipes=[];
+  function put(bytes){
+    // Buffer latin1 is a one-to-one mapping for all 256 possible bytes.
+    const key=bytes.toString("latin1");
+    let block=dictionary.get(key);
+    if(!block){
+      block={bytes,shape:shape(key)};
+      dictionary.set(key,block);
     }
-    return dictionary.get(key);
+    return block;
   }
-  for(const [id,bytes] of entries){
-    const b=Buffer.from(bytes.buffer,bytes.byteOffset,bytes.byteLength);
-    const refs=[];
-    let h=0,start=0;
-    for(let i=0;i<b.length;i++){
-      h=(h<<1)+gear[b[i]]|0;
-      const length=i-start+1;
-      if(length>=64&&((h&255)===0||length>=1024)){
-        refs.push(put(b.subarray(start,i+1)));
-        start=i+1;
-        h=0;
-      }
-    }
-    if(start<b.length)refs.push(put(b.subarray(start)));
-    recipes.push([id,refs]);
-  }
-  const header=Buffer.from(JSON.stringify([blocks.map(b=>b.length),recipes]));
+  for(const [id,bytes] of entries)recipes.push([id,slices(bytes,put)]);
+  const sorted=[...dictionary.values()].sort((a,b)=>a.shape<b.shape?-1:a.shape>b.shape?1:0);
+  const blocks=sorted.map((block,i)=>{
+    block.index=i;
+    return block.bytes;
+  });
+  const paths=recipes.map(([id,refs])=>[id,refs.map(b=>b.index)]);
+  const header=Buffer.from(JSON.stringify([blocks.map(b=>b.length),paths]));
   const prefix=Buffer.alloc(4);
   prefix.writeUInt32BE(header.length);
   const packed=gzipSync(Buffer.concat([prefix,header,...blocks]),{level:9});
