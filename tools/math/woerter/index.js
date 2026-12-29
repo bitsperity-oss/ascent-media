@@ -5,8 +5,9 @@ import {parts} from "./6d.js";
 import {whole} from "./6a.js";
 import {decimal} from "./6e.js";
 import {signed} from "./6f.js";
+import {ratio} from "./6g.js";
 
-export const entries=[...whole,...fractions,...together,...parts,...decimal,...signed];
+export const entries=[...whole,...fractions,...together,...parts,...decimal,...signed,...ratio];
 const names=new Map();
 for(const entry of entries){
   for(const name of [entry.title,...entry.other]){
