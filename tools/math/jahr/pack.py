@@ -22,8 +22,10 @@ Probier es aus. Wähle dann „Mit den Bohnen beginnen“.
 
 Hören und mitlesen
 
-Starte einen Film, wenn du bereit bist. Mit der Wellenform schaltest du
-die Stimme ein oder aus. Das Lautsprechersymbol schaltet alles stumm.
+Wähle „Film starten“, wenn du bereit bist. Siehst du die Taste „Stimme“?
+Damit schaltest du die Erzählerin ein oder aus. Mit dem Lautsprecher
+schaltest du alle Töne aus oder wieder ein.
+
 Manche Szenen erzählen nur mit Bild und Geräuschen. Unter „Mitlesen“
 kannst du die Erklärung nachlesen und an eine Stelle im Film springen.
 Bei Aufgaben mit „Anhören“ liest dir die Erzählerin die Einstiegsfrage vor.
