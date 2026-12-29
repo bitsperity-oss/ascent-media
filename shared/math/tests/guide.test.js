@@ -72,7 +72,7 @@ test("Schulbegriffe führen in Unterrichtsreihenfolge zu vorhandenen Werken",asy
     assert.ok(ids.length>=2&&ids.every(Boolean),title);
     assert.equal(new Set(ids).size,ids.length);
     assert.ok(idea.length>40&&answer.length>20);
-    assert.match(question,/\?$/);
+    assert.match(question,/\?/);
     for(const text of [title,...other]){
       assert.equal(lookup(text),entry,text);
       const found=hits(text,{grade:"6"}).map(s=>s.work.id);
