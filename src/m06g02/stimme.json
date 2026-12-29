@@ -1,0 +1,86 @@
+[
+  [
+    0,
+    0.34,
+    8.14,
+    "Pflanz mit mir ein Dreieck. In die erste Reihe legen wir genau einen Samen. Merk dir die Zahl rechts am Rand."
+  ],
+  [
+    9,
+    9.34,
+    14.79,
+    "Jetzt kommen zwei dazu. Ist der erste noch da? Dann sind es schon drei."
+  ],
+  [
+    17,
+    17.34,
+    25.34,
+    "Links zählen wir die Reihen. Rechts alle Samen im Beet. Was müssen wir wissen, um die nächste Zahl zu finden?"
+  ],
+  [
+    26,
+    26.34,
+    33.75,
+    "Unsere Regel ist einfach. Jede neue Reihe wird um einen Platz länger. Diesmal kommen also drei dazu."
+  ],
+  [
+    35,
+    35.34,
+    43.44,
+    "Vier weitere Samen in Reihe vier. Und rechts steht schon die Zehn. Die beiden Zahlen wachsen verschieden schnell."
+  ],
+  [
+    45,
+    45.34,
+    50.56,
+    "Wo landen wir gleich? Versuch es zu sagen, bevor du die Samen siehst."
+  ],
+  [
+    54,
+    54.34,
+    62.46,
+    "Einfach noch mal vier? Das wäre eine Kopie der letzten Reihe. Wir brauchen aber einen Platz mehr."
+  ],
+  [
+    64,
+    64.34,
+    71.28,
+    "Fünf neue Samen. Zusammen fünfzehn. Jetzt weißt du, warum diese Zahlen Dreieckszahlen heißen."
+  ],
+  [
+    73,
+    73.34,
+    80.21,
+    "Geht das auch ohne Abzählen? Stell dir vor, du hast das gleiche Dreieck noch einmal, in Rot."
+  ],
+  [
+    81,
+    81.185,
+    88.765,
+    "Dreh das rote Dreieck auf den Kopf. Seine längste Reihe kommt nach oben. Schau, wie gut die beiden zusammenpassen."
+  ],
+  [
+    89,
+    89.34,
+    96.3,
+    "Oben eins und fünf. Darunter zwei und vier. Immer sechs. Fünf Reihen mal sechs ergibt dreißig."
+  ],
+  [
+    98,
+    98.34,
+    101.16,
+    "Beide Farben haben gleich viele Samen."
+  ],
+  [
+    106,
+    106.34,
+    114.22,
+    "Und mit sechs Reihen? Jetzt hat das Rechteck sechs Reihen mit je sieben Plätzen. Wie viele sind davon golden?"
+  ],
+  [
+    115,
+    115.229,
+    121.709,
+    "Die Zahlen allein verraten dir die Regel noch nicht. Das Beet zeigt dir, wie es weitergeht."
+  ]
+]
