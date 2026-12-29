@@ -47,13 +47,13 @@ function shelter({ctx,m}){
   const away=m.range(9,14);
   ground(ctx,{scale:0});storm(ctx,mix(1.7,4.1,away),{flash:Math.max(flash(m,1.2),flash(m,10)*.7),t:m.t,calm:m.reduced,opacity:1-.4*away});
   glow(ctx,HOME,GROUND-24,170+10*Math.sin(m.reduced?0:m.t));
-  if(m.t<8.8)group(ctx,{opacity:m.range(2,3)*(1-m.range(8,8.8))},()=>{number(ctx,"unter 30 s",430,300,84);});
+  if(m.t<8.8)group(ctx,{opacity:m.range(2,3)*(1-m.range(8,8.8))},()=>{number(ctx,"Sofort ins Haus",430,300,64);});
   if(away>0)group(ctx,{opacity:away},()=>{for(let i=0;i<34;i++)dot(ctx,(i*173)%560+10,(i*71)%190+12,1+(i%3)*.6,"#fff6d8");});
 }
 
 sequence([
   {paint:count,paper:"night",width:W,height:H,lines:[
-    [0,"Ein Gewitter zieht auf. Ist es noch weit weg oder schon nah? Das kannst du ausrechnen."],
+    [0,"Wir sind im Haus. Draußen zieht ein Gewitter auf. Wie weit sind die beiden Blitze im Film entfernt?"],
     [8.5,"Ein Blitz! Den siehst du sofort. Der Donner braucht länger. Zähl mit, bis er da ist."],
     [18.5,"Neun Sekunden. In drei Sekunden schafft der Donner etwa einen Kilometer."],
     [28,"Dreimal drei Sekunden, also drei Kilometer.","9 : 3 = 3"],
@@ -62,8 +62,8 @@ sequence([
   {paint:graph,paper:"night",width:W,height:H,lines:[
     [50,"Doppelt so viele Sekunden, doppelt so weit. Die Punkte liegen auf einer Geraden durch null."],
     [59,"Und bei zwölf Sekunden? Geh auf der Geraden weiter. Vier Kilometer."],
-    [67,"30 Sekunden sind zehn Kilometer. Sogar von dort kann dich ein Blitz noch treffen."]]},
+    [67,"30 Sekunden entsprechen etwa zehn Kilometern. Auch dann kann es gefährlich sein."]]},
   {paint:shelter,paper:"night",width:W,height:H,lines:[
-    [75,"Zählst du weniger als 30 Sekunden, dann geh ins Haus oder ins Auto."],
-    [84,"Und wenn der Donner jedes Mal länger braucht, zieht das Gewitter weiter."]]}
+    [75,"Hörst du draußen Donner, geh sofort in ein festes Gebäude. Warte nicht erst aufs Zählen."],
+    [84,"Die Zeit verrät ungefähr, wie weit der Blitz weg war. Sie sagt dir nicht, ob es draußen sicher ist."]]}
 ],{cover:39});

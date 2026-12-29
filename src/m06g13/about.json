@@ -15,10 +15,10 @@
   ],
   "minutes": 1.5333333333333334,
   "summary": {
-    "de": "Es blitzt. Zähl die Sekunden bis zum Donner und rechne aus, wie weit er lief."
+    "de": "Vom Haus aus siehst du zwei Blitze. Wie weit sind sie entfernt? Zähl im Film die Sekunden bis zum Donner."
   },
   "description": {
-    "de": "Der Blitz ist sofort zu sehen, der Donner braucht Zeit. Du zählst zweimal mit, rechnest Sekunden in Kilometer um und findest eine Gerade, die auch für längere Zeiten gilt. Am Ende weißt du, wann du besser hineingehst."
+    "de": "Der Blitz ist sofort zu sehen, der Donner braucht Zeit. Du zählst zweimal mit, rechnest Sekunden in Kilometer um und findest eine Gerade, die auch für längere Zeiten gilt. Draußen gilt schon beim ersten Donner, sofort Schutz in einem festen Gebäude zu suchen."
   },
   "languages": [
     "de"
