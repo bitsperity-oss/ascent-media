@@ -40,9 +40,10 @@ function soundtrackModule(voiced){
 const quietEdition={
   name:"without-narrator",
   setup({onLoad}){
-    onLoad({filter:/[/\\]math[/\\](?:stage[/\\](?:film|mount)|tasks[/\\](?:exercise|variations))\.js$/},async({path})=>{
+    onLoad({filter:/[/\\]math[/\\](?:stage[/\\](?:film|mount)|tasks[/\\](?:exercise|variations)|audio[/\\]sync)\.js$/},async({path})=>{
       const source=await readFile(path,"utf8");
-      const contents=source.replace(/^ *if\(import\.meta\.six(?:&&.*)?\).*;\r?\n/gm,"");
+      const contents=source.replace(/^ *if\(import\.meta\.six(?:&&.*)?\).*;\r?\n/gm,"")
+        .replace(/\(import\.meta\.six\?\.\d+:(\.\d+)\)/g,"$1");
       if(contents.includes("import.meta.six"))throw Error("Mehrzeiliger Tonanschluss in "+path);
       return {contents,loader:"js"};
     });
