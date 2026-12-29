@@ -1,3 +1,4 @@
+import { wordBook } from "./woerter/view.js";
 import { workCode } from "./work-code.js";
 import { landscape,windowAt } from "./guide-art.js";
 import { firstGrade,strands,views,records,search } from "./guide-index.js";
@@ -141,6 +142,10 @@ export function finderFor(topics,descriptions){
     filter("mode","Lernziel",rows.map(r=>r.work.mode));
     filter("format","Format",rows.map(r=>r.work.format).sort((a,b)=>a.localeCompare(b,"de")));
     filter("subject","Fachgebiet",rows.map(r=>r.subject).sort((a,b)=>a.localeCompare(b,"de")));
+    const book=wordBook(rows,filters,value=>{
+      filters.query=query.value=value;
+      refresh();
+    });
     const counter=el("p","","match-count");
     counter.setAttribute("role","status");
     const reset=el("button","Zurücksetzen");
@@ -170,7 +175,10 @@ export function finderFor(topics,descriptions){
     function populate(append=false){
       const offset=append?hits.children.length:0;
       const next=results.slice(offset,limit).map(card);
-      if(!append)hits.replaceChildren();
+      if(!append){
+        hits.replaceChildren();
+        book.show(results);
+      }
       hits.append(...next);
       more.hidden=limit>=results.length;
       const n=results.length;
@@ -184,7 +192,7 @@ export function finderFor(topics,descriptions){
       populate();
     }
     more.onclick=()=>{limit+=12;populate(true);};
-    root.replaceChildren(heading,searchbox,status,hits,more);
+    root.replaceChildren(heading,searchbox,book.node,status,hits,more);
     results=search(rows,filters);
     populate();
     const previous=selected&&hits.querySelector('[href="#fund/'+selected+'"]');

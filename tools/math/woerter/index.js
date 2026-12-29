@@ -1,0 +1,20 @@
+import {fold} from "./term.js";
+import {together} from "./6c.js";
+
+export const entries=[...together];
+const names=new Map();
+for(const entry of entries){
+  for(const name of [entry.title,...entry.other]){
+    const key=fold(name);
+    if(names.has(key)&&names.get(key)!==entry)throw Error("Mehrdeutiger Unterrichtsbegriff · "+name);
+    names.set(key,entry);
+  }
+}
+
+// Match whole phrases. In particular "Brüche durch ganze Zahlen teilen"
+// and "ganze Zahlen durch Brüche teilen" need different examples.
+export function lookup(query){
+  const key=fold(query);
+  const subject=key.replace(/^(?:was (?:bedeutet|sind|ist)|erklare(?: mir)?) /,"");
+  return names.get(key)??names.get(subject)??names.get(subject.replace(/^(?:der|die|das|ein|eine) /,""));
+}

@@ -1,3 +1,6 @@
+import {fold} from "./woerter/term.js";
+import {lookup} from "./woerter/index.js";
+
 // Four connected readings of the same eight years. The destination is a
 // full theme with prerequisites, so each stop has a route back to its roots.
 export const strands=[
@@ -81,11 +84,6 @@ export const disciplines={
 
 // Search pupil-facing text only. In particular there are no solution keys,
 // production notes or off-device requests in the index.
-function fold(text){
-  return text.toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replaceAll("ß","ss")
-    .replace(/([aou])e/g,"$1").replace(/[^\p{L}\d√π∞∫σ]+/gu," ").trim();
-}
-
 export function records(topics,descriptions){
   return topics.flatMap(topic=>topic.works.map(work=>{
     const {summary,description,place,msc}=descriptions[work.id];
@@ -97,13 +95,23 @@ export function records(topics,descriptions){
   }));
 }
 
-export function search(rows,{query="",grade="",mode="",format="",subject=""}={}){
+export function fits({topic,work,subject:field},{grade,mode,format,subject}){
+  return (!grade||topic.grade===grade)&&(!mode||work.mode===mode)&&(!format||work.format===format)&&
+    (!subject||field===subject);
+}
+
+export function search(rows,filters={}){
+  const {query=""}=filters,match=lookup(query);
   const words=fold(query).split(/\s+/).filter(Boolean);
   const hits=[];
   for(const item of rows){
     const {topic,work}=item;
-    if(grade&&topic.grade!==grade||mode&&work.mode!==mode||format&&work.format!==format||
-      subject&&item.subject!==subject)continue;
+    if(!fits(item,filters))continue;
+    const rank=match?.ids.indexOf(work.id)??-1;
+    if(rank>=0){
+      hits.push({item,score:100+match.ids.length-rank});
+      continue;
+    }
     let score=0,ok=true;
     for(const word of words){
       const code=/^(?:(?:[6-9]|1[0-3])[a-l]|v[1-9])$/.test(word);

@@ -64,3 +64,29 @@ test("German spelling, roles, codes, bridge and format filters compose",()=>{
   assert.equal(hits("7F",{grade:"8"}).length,0);
   assert.equal(hits("V3",{mode:"Verstehen"}).length,1);
 });
+
+test("Schulbegriffe führen in Unterrichtsreihenfolge zu vorhandenen Werken",async()=>{
+  const {entries,lookup}=await import("../../../tools/math/woerter/index.js");
+  for(const entry of entries){
+    const {ids,title,other,idea,question,answer}=entry;
+    assert.ok(ids.length>=2&&ids.every(Boolean),title);
+    assert.equal(new Set(ids).size,ids.length);
+    assert.ok(idea.length>40&&answer.length>20);
+    assert.match(question,/\?$/);
+    for(const text of [title,...other]){
+      assert.equal(lookup(text),entry,text);
+      const found=hits(text,{grade:"6"}).map(s=>s.work.id);
+      assert.deepEqual(found.slice(0,ids.length),ids,text);
+    }
+    assert.equal(lookup("Was bedeutet "+title+"?"),entry);
+    assert.equal(hits(title,{grade:"7"}).some(r=>r.topic.grade==="6"),false);
+    for(const id of ids){
+      const row=data.find(t=>t.work.id===id);
+      assert.equal(row?.topic.grade,"6",id);
+      assert.ok(hits(title,{grade:"6",mode:row.work.mode,subject:row.subject,format:row.work.format}).includes(row));
+    }
+  }
+  assert.equal(hits("Was ist das kgV?")[0].work.id,"m06c03");
+  assert.equal(hits("Brueche addieren")[0].work.id,"m06c02");
+  assert.equal(lookup("ein ausgedachtes Wort"),undefined);
+});
