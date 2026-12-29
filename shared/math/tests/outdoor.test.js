@@ -1,3 +1,4 @@
+import {faces,glowCards} from "../../../tools/math/heft/lanterns.js";
 import {bank} from "../../../tools/math/heft/inlet.js";
 import {fine} from "../../../src/m06i14/logbook.js";
 import {benches,festival} from "../../../tools/math/heft/news.js";
@@ -68,4 +69,17 @@ test("The print has the bank from the film with the same scale along both axes",
     assert.deepEqual(bank.find(v=>v[0]===x),[x,y]);
   }
   assert.ok(bank.every(([x,y],i)=>x>=6&&x<=166&&y>=1&&y<=78&&(!i||x>bank[i-1][0])));
+});
+
+test("Every number from zero to 31 corresponds to exactly one selection of cards",()=>{
+  const keys=new Set();
+  for(let n=0;n<32;n++){
+    const cards=[0,1,2,3,4].filter(i=>faces(i).includes(n));
+    const key=cards.join(",");
+    assert.ok(!keys.has(key));keys.add(key);
+    assert.equal(cards.reduce((v,i)=>v+faces(i)[0],0),n);
+  }
+  for(let i=0;i<5;i++)assert.equal(faces(i).length,16);
+  assert.equal(glowCards().match(/<rect /g).length,6);
+  assert.deepEqual(faces(3),[8,9,10,11,12,13,14,15,24,25,26,27,28,29,30,31]);
 });

@@ -48,6 +48,7 @@ Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorb
 
 | Woche | Werk | Feldheft | Begleitung | Material und zweite Frage |
 |---|---|---|---|---|
+| 2 | 6A16 | 21–22 | 38 | Schere und fünf Laternenkarten. Kann man aus den übrigen Karten die Zahl noch eindeutig bestimmen, wenn eine Karte fehlt? |
 | 4 | 6B12 | 11–12 | 33 | Schere und Stift. Reicht die Farbe für die Sonnen, obwohl sie für die Wellen zu knapp ist? Wie viel Platz nimmt eine einzelne Fliese ein? |
 | 7 | 6C10 | 5–6 | 30 | Schere, Bleistift und Lineal. Kann die Fähre mit dem größeren Anteil die kürzere Strecke gefahren sein? |
 | 12 | 6E13–14 | 13–14 | 34 | Geodreieck, Lineal und Schere. Warum trifft die fünfte Kerbe auf dem Papier einen Millimeterstrich, am wirklichen Pegel aber nicht? |
