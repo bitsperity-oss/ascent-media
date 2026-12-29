@@ -57,9 +57,9 @@
 .try-list a:hover{background:#f1eddd;color:var(--pine);text-decoration:none}
 .try-list a:hover h3{text-decoration:underline;text-underline-offset:.2em}
 .try-art{display:grid;place-items:center;aspect-ratio:1.9;background:#eee6d4}
-.try-art canvas{width:100%;height:auto;display:block}
+.try-art :is(canvas,img.still){width:100%;height:auto;display:block}
 .has-cards .try-art{padding:9px 16px;aspect-ratio:1.55;background:#e9e9d8}
-.has-cards .try-art canvas{max-width:100%;max-height:100%;height:100%;object-fit:contain;border-radius:8px}
+.has-cards .try-art :is(canvas,img.still){max-width:100%;max-height:100%;height:100%;object-fit:contain;border-radius:8px}
 .try-caption{padding:15px 19px 20px;display:grid;grid-template-rows:auto 1fr auto;flex:1}
 .try-list .try-caption h3{font-size:clamp(23px,2.25vw,30px);margin:4px 0;font-weight:500;line-height:1.14}
 .try-list .try-caption small{text-transform:none;letter-spacing:0;font-size:15px;line-height:1.3}
@@ -72,7 +72,7 @@
  .try-list{grid-template-columns:100%;gap:13px}
  .try-list a{display:grid;grid-template-columns:35% minmax(0,1fr)}
  .try-list .try-art{align-self:center;aspect-ratio:auto;background:none;padding:8px 0 8px 8px}
- .try-art canvas{border-radius:8px}
+ .try-art :is(canvas,img.still){border-radius:8px}
  .try-shelf{padding:12px 0}
  .try-shelf>p{font-size:17px}
  .try-caption{padding:13px 10px 14px 14px}

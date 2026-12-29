@@ -69,14 +69,28 @@ try{
         assert.deepEqual(errors,[],key+" "+label+" "+errors.join(" / "));
         assert.deepEqual(issues,[],key+" "+label);
       }
+      // The title, chapter shelf, walks, weeks and proof all refer to
+      // the same twelve local pictures. Recall prompts have their own.
+      async function pictures(count=12){
+        const src=await el("#guide img.still").evaluateAll(async images=>{
+          await Promise.all(images.map(image=>image.decode()));
+          return images.map(img=>img.naturalWidth>0&&img.naturalHeight>0&&img.alt===""?img.src:null);
+        });
+        assert.equal(src.length,count,key+" "+p.url());
+        assert.equal(new Set(src).size,count);
+        assert(src.every(url=>url?.startsWith("blob:")));
+        return src;
+      }
       await p.goto(file.href);
       await el(".opening").waitFor();
       assert.equal(await el(".try-list a").count(),12);
+      const scenes=await pictures();
       await fits("beginn",true);
       await el(".first-step>summary").click();
       await fits("beginn-offen");
       await el('.opening [href="#themen"]').click();
       await el(".shelf-title h1").waitFor();
+      assert.deepEqual(await pictures(),scenes);
       await fits("themen",true);
       for(const t of year.topics){
         await visit(t.id,'.works a[href="#'+t.works[0].id+'"]');
@@ -89,8 +103,10 @@ try{
         await fits(t.id,["6A","6G","6I","6L"].includes(t.id));
       }
       await visit("beweis/6L",".proof");
+      assert.deepEqual(await pictures(1),scenes.slice(-1));
       await fits("beweis",true);
       await visit("wochen/6",".wk-shelf");
+      assert.deepEqual(await pictures(),scenes);
       await fits("jahr");
       for(const w of weeks.filter(w=>all||[1,18,26,36].includes(w.number))){
         await visit("wochen/6/"+w.number,".wk-main h2");
@@ -101,7 +117,11 @@ try{
         if(w.number===36)assert.equal(await el(".wk-go").getAttribute("href"),"#beweis/6L");
         await fits("woche-"+w.number,w.number===1);
       }
+      await visit("lernprobe",".try-shelf");
+      assert.deepEqual(await pictures(),scenes);
       await visit("lernprobe/karten",".has-cards");
+      const later=await pictures();
+      assert(!later.some(url=>scenes.includes(url)));
       assert.equal(await el(".try-list a").count(),12);
       await fits("karten",true);
       await el('.try-list [href="#lernprobe/6A/karte"]').click();

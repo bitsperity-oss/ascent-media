@@ -41,9 +41,9 @@ function directoryView(section,weeks,topics,thumbnail){
     for(const [id,rows] of groups){
       const topic=topics.find(t=>t.id===id);
       const head=link("",id,"wk-topic");
-      const {canvas,draw}=thumbnail(topic,false,336);
-      pending.push(()=>{if(canvas.isConnected)draw();});
-      head.append(canvas,el("div",{},el("small",{},id),el("h4",{},topic.title)));
+      const {node,draw}=thumbnail(topic,false,336);
+      if(draw)pending.push(()=>{if(node.isConnected)draw();});
+      head.append(node,el("div",{},el("small",{},id),el("h4",{},topic.title)));
       const li=el("li",{},head);
       for(const row of rows){
         const a=link("",home(row.number),"wk-line");

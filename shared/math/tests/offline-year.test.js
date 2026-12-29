@@ -41,6 +41,23 @@ test("The archive can group similar scripts without merging their identifiers or
   assert.ok(sizes.every(n=>n>0&&n<=2048));
 });
 
+test("Grouped short names and untouched preview blocks share a reversible stream",()=>{
+  const marked=Buffer.from("let x = é + y;\x01 i\n".repeat(103));
+  const image=Buffer.from(Array.from({length:6000},(_,i)=>i&255));
+  for(const group of [id=>id==="lesson",()=>false,()=>true]){
+    const files=new Map([["lesson",marked],["tile",image],["again",marked]]);
+    const raw=gunzipSync(archive(files,{group}));
+    const original=Buffer.from(raw);
+    for(let i=0;i<2;i++){
+      const store=openShelf(raw);
+      for(const [key,value] of files)assert.deepEqual(Buffer.from(store.bytes(key)),value);
+    }
+    assert.deepEqual(raw,original);
+    assert.throws(()=>openShelf(raw.subarray(0,-1)),/unvollständig/);
+    assert.throws(()=>openShelf(Buffer.concat([raw,Buffer.from([1])])),/unvollständig/);
+  }
+});
+
 test("The offline copy retains the original SDK page and font assets",()=>{
   const text='<style>/* entry:style.css */body{color:green}</style><script type="module">// work:main.js\nrun()</script>';
   const parcel={pages:new Map([["index.html",text]]),files:new Map(

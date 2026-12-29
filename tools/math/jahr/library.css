@@ -26,7 +26,8 @@
 .volume nav a.go:hover{background:#0d382e;text-decoration:underline}
 .opening,.proof{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:4%}
 .opening{margin-top:34px}
-.opening canvas,.proof canvas{display:block;width:100%;height:auto;border-radius:16px 70px 16px 16px;box-shadow:0 9px 22px #411e0f18}
+.volume img.still,.try-art img.still,.wk-topic img.still{margin:0;aspect-ratio:auto}
+.opening canvas,.proof img.still{display:block;width:100%;height:auto;border-radius:16px 70px 16px 16px;box-shadow:0 9px 22px #411e0f18}
 .opening p{max-width:46ch;font-size:clamp(17px,1.58vw,21px)}
 .opening small,.last-step small,.chapter small{letter-spacing:.13em;text-transform:uppercase}
 .opening nav{margin-top:24px}
@@ -38,6 +39,10 @@
 .bookmark{font-size:16px}
 .volume .try-list{margin-block:23px}
 .volume .try-list a{text-decoration:none}
+@media(min-width:596px){
+  .volume .try-art{position:relative;overflow:hidden}
+  .volume .try-art img.still{position:absolute;inset:0;height:100%;object-fit:cover}
+}
 .last-step{background:#e2edde;border-radius:20px;padding:clamp(22px,3vw,39px);margin-top:34px}
 .proof{margin-top:42px}
 .proof nav{margin-top:18px}

@@ -17,7 +17,7 @@
 .wk-shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .wk-shelf>li{padding:13px 15px 9px;border-radius:18px;border:1px solid var(--line);background:var(--milk)}
 .weeks .wk-topic{display:flex;width:100%;gap:16px;margin-bottom:10px;text-decoration:none}
-.wk-topic canvas{width:35%;flex:none;height:auto;border-radius:10px}
+.wk-topic :is(canvas,img.still){width:35%;flex:none;height:auto;border-radius:10px}
 .wk-topic h4{font-size:21px}
 .weeks .wk-line{display:flex;border-top:1px solid var(--line);gap:10px;text-decoration:none;padding:9px 0;line-height:1.35}
 .wk-line b{flex:none;color:var(--copper);font-size:15px;text-align:center;min-width:28px;font-variant-numeric:tabular-nums}

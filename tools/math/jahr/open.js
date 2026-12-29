@@ -3,14 +3,19 @@
 export function openShelf(data){
   const n=new DataView(data.buffer,data.byteOffset,data.byteLength).getUint32(0);
   const text=new TextDecoder();
-  const [sizes,entries]=JSON.parse(text.decode(data.subarray(4,4+n)));
-  let pos=4+n;
+  const [sizes,entries,marked=0]=JSON.parse(text.decode(data.subarray(4,4+n)));
+  let tail=4+n+sizes.reduce((sum,size)=>sum+size,0);
+  // Don't change the source. Restore the short names once, before slicing.
+  const body=new Uint8Array(data.subarray(4+n,tail));
+  if(marked>body.length)throw Error("Die Datei ist unvollständig.");
+  for(let i=0;i<marked;i++)if(body[i]===1)body[i]=data[tail++];
+  if(data.length!==tail)throw Error("Die Datei ist unvollständig.");
+  let pos=0;
   const blocks=sizes.map(length=>{
     const start=pos;
     pos+=length;
-    return data.subarray(start,pos);
+    return body.subarray(start,pos);
   });
-  if(data.length!==pos)throw Error("Die Datei ist unvollständig.");
   const parts=new Map(entries);
   function bytes(id){
     const refs=parts.get(id);

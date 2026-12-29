@@ -23,7 +23,14 @@ async function begin(store){
   const print=localPrint(store,course,decodeParcel(store.bytes(topics[0].works[0].id)));
   const shell=blob(SHELL,"text/html;charset=utf-8");
   const map=blob(store.bytes("map"),"text/javascript;charset=utf-8");
-  for(const w of topics.flatMap(t=>t.works))w.cover=blob(store.bytes("cover/"+w.id),"image/webp");
+  const picture=key=>blob(store.bytes(key),"image/webp");
+  for(const t of topics){
+    for(const w of t.works)w.cover=picture("cover/"+w.id);
+    if(t.year){
+      t.topicImage=picture("topic/"+t.id);
+      t.cardImage=picture("card/"+t.id);
+    }
+  }
   await print.ready;
   const root=get("guide");
   let sound=true,active,recent,handle,view,closing;

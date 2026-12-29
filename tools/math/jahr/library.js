@@ -1,6 +1,6 @@
 import {el} from "../../../shared/math/stage/dom.js";
 import {alpineLake} from "../../../shared/math/material/alpine-lake.js";
-import {thumbnail,pictureQueue} from "../lernprobe/shelf.js";
+import {thumbnail} from "../lernprobe/shelf.js";
 import {workCode} from "../work-code.js";
 
 const link=(text,hash,cls="")=>el("a",{href:"#"+hash,class:cls},text);
@@ -18,15 +18,17 @@ function place(root,page){
 
 // A single, brief ripple on the opening spread. Both this cover and the
 // films use the same mountain profile. No loop, and still in reduced motion.
+let landscape;
 function opening(canvas){
-  const paint=alpineLake(),ctx=canvas.getContext("2d");
+  landscape??=alpineLake();
+  const ctx=canvas.getContext("2d");
   ctx.scale(2,2);
   const calm=matchMedia("(prefers-reduced-motion: reduce)");
   let timer;
   const start=performance.now();
   function draw(){
     const t=Math.min(4,(performance.now()-start)/1000);
-    paint(ctx,calm.matches?0:t-t*t/8);
+    landscape(ctx,calm.matches?0:t-t*t/8);
     if(!calm.matches&&t<4)timer=setTimeout(draw,50);
   }
   draw();
@@ -55,13 +57,11 @@ export function home(root,{topics,weeks},recent){
   else startAt.replaceWith(el("h1",{},"Zwölf Themen im Tal"));
   if(recent)page.append(el("p",{class:"bookmark"},"Zuletzt geöffnet · ",link(recent.title,recent.hash)));
   page.append(section);
-  const art=pictureQueue();
   for(const t of year){
-    const {draw,canvas}=thumbnail(t);
-    art.add(canvas,draw);
+    const {node}=thumbnail(t);
     const a=link("",t.id);
     const months=weeks.filter(w=>w.topic===t.id);
-    a.append(el("div",{class:"try-art"},canvas),
+    a.append(el("div",{class:"try-art"},node),
       el("div",{class:"try-caption"},small(t.id+" · Woche "+months[0].number+"–"+months.at(-1).number),
         el("h3",{},t.title),el("span",{},t.works.length+" Werke")));
     shelf.append(el("li",{},a));
@@ -71,7 +71,7 @@ export function home(root,{topics,weeks},recent){
     el("nav",{},link("Zum Jahresbeweis →","beweis/6L","go"),link("Drei Ideen für eine neue Aufgabe","ausblick/6"),link("Vom Glasdach zum ganzen Tal","tal/6"))));
   place(root,page);
   const lake=canvas.isConnected?opening(canvas):undefined;
-  return {destroy(){art.destroy();lake?.destroy();}};
+  return lake;
 }
 
 function information(w,descriptions){
@@ -130,13 +130,12 @@ export function ending(root,{topics}){
     const w=last.works.find(w=>w.id===id);
     recaps.append(link(w.title,"beweis/"+last.id+"/"+id));
   }
-  const {canvas,draw}=thumbnail(last);
+  const {node}=thumbnail(last);
   const page=el("div",{class:"volume proof"},el("div",{},small("Klasse 6 · Zum Abschluss"),
     el("h1",{},"Dein Jahresbeweis"),el("p",{},e.proof),fold("Ein erster Gedanke",e.hint),
     fold("Den eigenen Beweis vergleichen",e.solution),fold("Was du jetzt von oben siehst",e.zoom),recaps,
-    el("nav",{},link("Drei Ideen für eine neue Aufgabe →","ausblick/6","go"),link("Auf der Jahreskarte herauszoomen","tal/6"),link("Zurück zu 6L",last.id))),canvas);
+    el("nav",{},link("Drei Ideen für eine neue Aufgabe →","ausblick/6","go"),link("Auf der Jahreskarte herauszoomen","tal/6"),link("Zurück zu 6L",last.id))),node);
   place(root,page);
-  draw();
 }
 
 export function notebooks(root,{topics,editions}){

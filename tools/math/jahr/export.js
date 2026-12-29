@@ -36,7 +36,7 @@ export async function edition({entries,hashes}){
   entries.set("map",Buffer.from(map));
   entries.set("reader",Buffer.from(reader));
   entries.set("paper",Buffer.from(JSON.stringify({css:paper,press})));
-  const data=archive(entries);
+  const data=archive(entries,{group:id=>/^m(?:\d\d[a-l]|v)\d\d$|^heft\//.test(id)});
   const shim=SHELL.match(/<script>([\s\S]+?)<\/script>/)[1];
   // Blob documents inherit the host policy. The SDK's own bootstrap needs
   // indirect eval and its work.invalid base. Its sandbox stays unchanged.

@@ -11,8 +11,13 @@ export function thumbnail(topic,cards=false,pixels=684){
   const shot=cards?primerClip(later[id]().picture).frame({done:false},0,true):null;
   const figure=shot??scenes[id](0);
   const {width=760,height=400}=figure;
-  const canvas=el("canvas",{"aria-hidden":"true",width:pixels,height:Math.round(pixels*height/width)});
-  return {canvas,draw(){
+  const dims={width:pixels,height:Math.round(pixels*height/width)};
+  // The full year carries these stills once. The player and small card
+  // edition can draw the identical scene without an extra image file.
+  const src=cards?topic.cardImage:topic.topicImage;
+  if(src)return {node:el("img",{...dims,src,alt:"",class:"still"})};
+  const canvas=el("canvas",{"aria-hidden":"true",...dims});
+  return {node:canvas,draw(){
     const ctx=canvas.getContext("2d");
     if(shot)paintShot(ctx,shot,canvas.width,canvas.height);
     else{
@@ -58,9 +63,9 @@ export function showVisits(root,topics,{cards=false,standalone=false}={}){
   for(const t of topics.filter(t=>t.trial)){
     const {id}=t,w=walks[id];
     const a=link("",home(id)+(cards?"/karte":""));
-    const {canvas,draw}=thumbnail(t,cards);
-    pictures.add(canvas,draw);
-    const art=el("div",{class:"try-art"},canvas);
+    const {node,draw}=thumbnail(t,cards);
+    if(draw)pictures.add(node,draw);
+    const art=el("div",{class:"try-art"},node);
     const caption=el("div",{class:"try-caption"},el("small",{},id+" · "+t.title),
       el("h3",{},cards?later[id]().goal:w.name));
     if(!cards){
