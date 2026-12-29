@@ -36,5 +36,9 @@ export const together=[
   term("6C02 6C07","Gegenprobe",["Umkehraufgabe","Umkehraufgaben","Probe durch Umkehren","Rückwärtsrechnen mit Brüchen"],
     "Mache den letzten Schritt rückgängig und vergleiche mit dem Anfang. Nach einer Subtraktion zählst du den abgezogenen Teil wieder dazu.",
     "Ein Band war 7/10 m lang. Nach dem Abschneiden von 1/5 m sollen 4/10 m bleiben. Kann das stimmen?",
-    "Zurückgelegt ergeben 4/10 m und 2/10 m nur 6/10 m. Da fehlt 1/10 m. Der Rest muss 5/10 m lang sein.")
+    "Zurückgelegt ergeben 4/10 m und 2/10 m nur 6/10 m. Da fehlt 1/10 m. Der Rest muss 5/10 m lang sein."),
+  term("6C09 6D08 6B11","Anteil vom Rest",["Hälfte vom Rest","Hälfte des Rests","Vom Rest","Restmenge","Wechselnde Bezugsgröße","Teil vom Rest","Vom ursprünglichen Ganzen"],
+    "Wenn aufeinanderfolgende Anteile dasselbe Ganze meinen, kannst du sie addieren. Meint der zweite Anteil den Rest, hat sich sein Bezug geändert. Markiere auf deinem Streifen, welches Stück beim zweiten Schritt als Ganzes zählt.",
+    "Eine Kiste enthält 40 Nüsse. Erst nimmst du ein Viertel heraus. Wie viele bleiben nach einer weiteren Hälfte? Welche Angabe fehlt für eine eindeutige Antwort?",
+    "Nach zehn Nüssen sind noch 30 da. Eine Hälfte des Rests umfasst 15, damit bleiben 15. Die Hälfte des Anfangsvorrats umfasst 20, damit bleiben zehn. Sag dazu, welche Menge du halbierst.")
 ];
