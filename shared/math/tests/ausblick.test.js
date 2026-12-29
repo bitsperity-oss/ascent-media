@@ -5,6 +5,7 @@ import {approach} from "../../../tools/math/primer/approach.js";
 import {school} from "../../../tools/math/jahr/collect.js";
 import {probes} from "../../../tools/math/primer/index.js";
 import {rounds} from "../../../tools/math/ausblick/rounds.js";
+import {winter,paintBox} from "../../../tools/math/ausblick/winter.js";
 import {moth,stripAt} from "../../../tools/math/ausblick/moth.js";
 import {beansAt,seeds} from "../../../tools/math/ausblick/seeds.js";
 import {briefCheck} from "../tasks/brief-check.js";
@@ -77,4 +78,21 @@ test("Die Faltlinie halbiert den Winkel und erhält in jeder Lage die Länge",()
   assert.ok(evaluate(moth.fields,result).accepted);
   for(const mistake of [{gap:"0"},{half:"68"},{why:"same"}])
     assert.ok(!evaluate(moth.fields,{...result,...mistake}).accepted);
+});
+test("Die Tische ändern sich, die Töpfchen und die verschenkten zwölf bleiben",()=>{
+  const nine=paintBox(9),six=paintBox(6);
+  for(const [i,pot] of nine.entries()){
+    const item=six[i];
+    assert.deepEqual([pot.x,pot.y,pot.id],[item.x,item.y,item.id]);
+    assert.equal(pot.table===null,item.table===null);
+  }
+  for(const [n,pots] of [[6,six],[9,nine]]){
+    assert.equal(new Set(pots.map(o=>o.x+","+o.y)).size,48);
+    assert.equal(pots.filter(o=>o.table===null).length,12);
+    for(let i=0;i<n;i++)assert.equal(pots.filter(o=>o.table===i).length,36/n);
+  }
+  const numbers={morning:String(-2+4.5),all:String(9*4*4/3),six:String(9*4/6)};
+  assert.ok(evaluate(winter.fields,numbers).accepted);
+  for(const mistake of [{morning:"-6,5"},{all:"36"},{all:"45"},{all:"32"},{six:"8"}])
+    assert.ok(!evaluate(winter.fields,{...numbers,...mistake}).accepted);
 });
