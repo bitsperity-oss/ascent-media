@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import {existsSync,readFileSync as read} from "node:fs";
 import test from "node:test";
 import {contacts} from "../audio/six/desk.js";
-import {variations} from "../audio/six/mix.js";
+import {recordings,variations} from "../audio/six/mix.js";
 import {voiceTimes} from "../audio/six/speech.js";
 import {gestures} from "../audio/six/gestures.js";
 import {plucks,pitch} from "../../../src/m06d11/notes.js";
@@ -32,13 +32,19 @@ function duration(bytes,channels){
 
 test("class six has one portable stereo bank and ordered mono speech on the picture clock",()=>{
   const bank=read(file("shared/math/audio/six/tal.ogg"));
-  const seconds=duration(bank,2);
   assert.ok(bank.length<512*1024);
   let end=0;
-  for(const [start,length] of Object.values(gestures)){
-    assert.ok(start>=end&&length>0&&start+length<=seconds);
-    end=start+length;
+  const serials=new Set();
+  for(const [start,stop,length] of Object.values(gestures)){
+    assert.equal(start,end);
+    assert.ok(length>0&&stop>start&&stop<=bank.length);
+    const stream=bank.subarray(start,stop),serial=stream.readUInt32LE(14);
+    assert.ok(!serials.has(serial));
+    serials.add(serial);
+    assert.equal(duration(stream,2),length);
+    end=stop;
   }
+  assert.equal(bank.length,end);
   const plan=load();
   const withoutVoice=new Set(["m06b05","m06g13","m06k01","m06k03","m06k05"]);
   for(const topic of [...plan.bridges,...plan.years.flatMap(year=>year.topics)]){
@@ -110,18 +116,57 @@ test("foley varies between gestures without changing the score or measured sound
   }
 });
 
+test("one request for all effects, a small independent decode for each distinct gesture",async()=>{
+  const data=read(file("shared/math/audio/six/tal.ogg"));
+  const calls=[];
+  let requests=0;
+  const bank=recordings(()=>{requests++;return Uint8Array.from(data).buffer;});
+  const decoder={async decodeAudioData(bytes){
+    // Like Web Audio, consume the input. The next gesture still needs
+    // the original compressed recording and the first sound stays cached.
+    const raw=Buffer.from(structuredClone(bytes,{transfer:[bytes]}));
+    calls.push(raw.length);
+    return {duration:duration(raw,2)};
+  }};
+  await bank.prepare();
+  assert.equal(calls.length,0);
+  const a=bank.clip(decoder,"scatter"),b=bank.clip(decoder,"scatter");
+  assert.equal(a,b);
+  assert.equal((await a).duration,.83);
+  assert.equal((await bank.clip(decoder,"tap")).duration,.34);
+  assert.equal((await bank.clip(decoder,"paper")).duration,.69);
+  assert.equal(await bank.clip(decoder,"scatter"),await b);
+  assert.equal(requests,1);
+  assert.equal(calls.length,3);
+  assert.ok(calls.reduce((n,k)=>n+k)<20000);
+});
+
+test("one failed decode can retry without losing the other clips",async()=>{
+  let failed=true;
+  const bank=recordings(()=>new ArrayBuffer(16));
+  const decoder={async decodeAudioData(){
+    if(failed){failed=false;throw Error("abgebrochen");}
+    return {};
+  }};
+  await assert.rejects(bank.clip(decoder,"tap"),/abgebrochen/);
+  const tap=await bank.clip(decoder,"tap");
+  assert.equal(await bank.clip(decoder,"tap"),tap);
+});
+
+const settle=()=>new Promise(done=>setImmediate(done));
 function studio(){
   let resolve,count=0;
   const decoded=new Promise(done=>{resolve=done;});
   const starts=[],stops=[];
   const node=()=>({connect(n){return n;},disconnect(){}});
   const context={state:"running",currentTime:0,destination:{},
-    decodeAudioData(){count++;return decoded;},
+    decodeAudioData(){return decoded;},
     createDynamicsCompressor(){return {...node(),threshold:{},knee:{},ratio:{},attack:{},release:{}};},
     createGain(){return {...node(),gain:{cancelScheduledValues(){},setTargetAtTime(){}}};},
     createBufferSource(){return {...node(),playbackRate:{},start(...args){starts.push(args);},stop(t){stops.push(t);}};},
     close:async()=>{}};
-  const desk=contacts({hidden:()=>false,create:()=>context,load:decoder=>decoder.decodeAudioData(new ArrayBuffer(16))});
+  const bank=recordings(()=>{count++;return new ArrayBuffer(1024);});
+  const desk=contacts({hidden:()=>false,create:()=>context,bank});
   return {desk,starts,stops,async open(){
     context.currentTime=1;
     resolve({});
@@ -137,10 +182,12 @@ test("slow decoding keeps just the latest verdict, cancels scrubs and rotates th
   desk.stop("film");
   desk.act("check");
   await open();
-  assert.deepEqual(starts,[[1,...gestures.check]]);
+  assert.deepEqual(starts,[[1,0,gestures.check[2]]]);
   desk.act("check");
+  await settle();
   desk.act("check");
-  assert.deepEqual(starts.slice(1),[[1,...gestures.check2],[1,...gestures.check3]]);
+  await settle();
+  assert.deepEqual(starts.slice(1),[[1,0,gestures.check2[2]],[1,0,gestures.check3[2]]]);
   desk.toggle();desk.act("check");desk.destroy();
   assert.equal(stops.length,3);
   assert.equal(starts.length,3);
@@ -154,10 +201,10 @@ test("a cold start can join the wind but never echo a late flash or pluck",async
   desk.cue("thunder",{layer:"film",delay:.8});
   desk.cue("string",{layer:"film",delay:.9});
   await open();
-  const [offset,length]=gestures.wind;
+  const length=gestures.wind[2];
   assert.equal(starts.length,1);
   assert.equal(starts[0][0],1);
-  assert.ok(Math.abs(starts[0][1]-(offset+.72))<1e-6);
+  assert.ok(Math.abs(starts[0][1]-.72)<1e-6);
   assert.ok(Math.abs(starts[0][2]-(length-.72))<1e-6);
   desk.destroy();
 });

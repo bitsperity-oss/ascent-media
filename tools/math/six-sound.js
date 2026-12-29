@@ -4,29 +4,19 @@
 import {button,icon} from "../../shared/math/stage/dom.js";
 import {contacts} from "../../shared/math/audio/six/desk.js";
 import {decode} from "./jahr/open.js";
+import {recordings} from "../../shared/math/audio/six/mix.js";
 
-let bank,reading;
-async function recording(){
+// Only the few responses the student actually uses live in this cache.
+const bank=recordings(async()=>{
   const inline=document.getElementById("audio-tal");
-  if(inline)return decode(inline.textContent);
+  if(inline)return decode(inline.textContent).buffer;
   const r=await fetch("/klasse-6/tal.ogg");
   if(!r.ok)throw Error("Geräusche fehlen.");
-  return new Uint8Array(await r.arrayBuffer());
-}
-// AudioBuffers can cross contexts. Avoid decoding the whole bank for each
-// new question, without keeping 20 MiB alive when the student leaves.
-async function load(decoder){
-  const cached=bank?.deref();
-  if(cached)return cached;
-  if(!reading)reading=recording().then(bytes=>decoder.decodeAudioData(bytes.buffer)).then(decoded=>{
-    if(globalThis.WeakRef)bank=new WeakRef(decoded);
-    return decoded;
-  }).finally(()=>{reading=undefined;});
-  return reading;
-}
+  return r.arrayBuffer();
+});
 
 export function listenToSix(preference){
-  const sound=contacts({enabled:preference.get(),load});
+  const sound=contacts({enabled:preference.get(),bank});
   const ear=button("Geräusche",()=>{
     sound.toggle();
     preference.set(sound.enabled);

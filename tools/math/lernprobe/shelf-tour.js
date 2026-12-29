@@ -39,9 +39,9 @@ async function tour(width,locale,calm,key){
       const start=AudioBufferSourceNode.prototype.start;
       AudioBufferSourceNode.prototype.start=function(...args){
         start.apply(this,args);
-        if(rewards.includes(args[1])&&this.buffer?.numberOfChannels===2)window.heard++;
+        if(rewards.includes(args[2])&&this.buffer?.numberOfChannels===2)window.heard++;
       };
-    },[gestures.check[0],gestures.check2[0],gestures.check3[0]]);
+    },[gestures.check[2],gestures.check2[2],gestures.check3[2]]);
     async function check(name){
       await p.evaluate(async()=>{
         await document.fonts.ready;

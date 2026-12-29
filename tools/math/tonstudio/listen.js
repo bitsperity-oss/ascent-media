@@ -29,7 +29,7 @@ async function printBatch(batch){
   await page.addScriptTag({content:outputFiles[0].text});
   await page.evaluate(async data=>{
     window.decode=(ctx,src)=>ctx.decodeAudioData(Uint8Array.fromBase64(src).buffer);
-    window.bank=await decode(new OfflineAudioContext(2,1,48000),data);
+    window.bank=studio.recordings(()=>Uint8Array.fromBase64(data).buffer);
   },bytes("shared/math/audio/six/tal.ogg"));
   const pcm=[];
   await page.exposeFunction("saveBlock",s=>{pcm.push(Buffer.from(s,"base64"));});
@@ -59,8 +59,10 @@ async function printBatch(batch){
           bus.duck(true,Math.max(0,a-.13));bus.duck(false,b);
         }
       }
-      for(const [time,name,pan=0,to=pan,level=.8,speed=1] of events)
-        bus.play(bank,vary({time,name,pan,to,level,speed,layer:film?"film":"hand"}));
+      for(const [time,name,pan=0,to=pan,level=.8,speed=1] of events){
+        const event=vary({time,name,pan,to,level,speed,layer:film?"film":"hand"});
+        bus.play(await bank.clip(ctx,event.name),event);
+      }
       const print=await ctx.startRendering();
       const left=print.getChannelData(0),right=print.getChannelData(1);
       const block=240000;

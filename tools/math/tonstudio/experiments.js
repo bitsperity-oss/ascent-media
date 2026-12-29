@@ -51,7 +51,7 @@ try{
       assert.equal(heard.length,wanted.length,JSON.stringify({id,heard}));
       for(const [i,[at,name,,,,pitch]] of wanted.entries()){
         const event=heard[i];
-        assert.deepEqual([event.from,event.length],gestures[name]);
+        assert.deepEqual([event.from,event.length],[0,gestures[name][2]]);
         assert.ok(Math.abs(event.rate-pitch)<.00001);
         // The displayed slider resolves tenths and is drawn after sound.
         assert.ok(Math.abs(event.picture-at)<.2,id+" · "+JSON.stringify({at,event}));

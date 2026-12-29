@@ -47,11 +47,10 @@ try{
         const a=HTMLMediaElement.prototype,p=AudioBufferSourceNode.prototype;
         const {start}=p,{play}=a;
         const decode=AudioContext.prototype.decodeAudioData;
+        window.decode=[];
         AudioContext.prototype.decodeAudioData=async function(...args){
-          const times=window.decode=[this.currentTime];
-          const value=await decode.apply(this,args);
-          times.push(this.currentTime,value.duration);
-          return value;
+          window.decode.push(args[0].byteLength);
+          return decode.apply(this,args);
         };
         p.start=function(...args){
           window.events.push([this.buffer.numberOfChannels,...args.slice(1)]);
@@ -97,9 +96,10 @@ try{
     await frame.waitForFunction(()=>window.track?.currentTime>.42&&window.events.length);
     let status=await audit();
     assert.equal(status.plays,1);
-    const [channels,from,length]=status.events[0],[offset,duration]=gestures.wind;
+    const [channels,from,length]=status.events[0],[start,end,duration]=gestures.wind;
     assert.equal(channels,2);
-    assert.ok(from>=offset&&length>.4&&Math.abs(from+length-offset-duration)<.001,JSON.stringify(status));
+    assert.ok(status.decode.includes(end-start));
+    assert.ok(from>=0&&length>.4&&Math.abs(from+length-duration)<.001,JSON.stringify(status));
     assert.ok(Math.abs(status.picture-status.time)<.36);
     await press("Pause");
     status=await audit();
@@ -133,11 +133,20 @@ try{
     await press("Einstieg anhören");
     await frame.waitForFunction(()=>window.track?.currentTime>.15);
     await press("Fünfer");
-    await frame.waitForFunction(()=>window.events.length);
-    assert.ok((await audit()).paused);
-    assert.deepEqual((await audit()).events[0],[2,...gestures.scatter]);
+    // Concurrent decodes can finish in any order. The three starts are
+    // scheduled on the audio clock, independent of promise completion.
+    const heard=name=>frame.waitForFunction(wanted=>window.events.some(([channels,from,length])=>
+      channels===2&&from===0&&length===wanted),gestures[name][2]);
+    await heard("scatter");
+    status=await audit();
+    assert.ok(status.paused);
+    // With reduced motion the bundles move instantly, so there is no
+    // delayed sound of paper sliding under them.
+    const expected=width===320?["scatter","tap"]:["scatter","paper","tap"];
+    assert.deepEqual(status.decode.sort((a,b)=>a-b),expected
+      .map(k=>gestures[k][1]-gestures[k][0]).sort((a,b)=>a-b));
     await press("Zehner");
-    await frame.waitForFunction(wanted=>window.events.some(([,offset])=>offset===wanted),gestures.scatter2[0]);
+    await heard("scatter2");
     await enter("m06a03");await layout("frage");
     await press("Einstieg anhören");
     await frame.waitForFunction(()=>window.track?.currentTime>.15);
@@ -150,9 +159,9 @@ try{
     });
     status=await audit();
     assert.equal(status.paused,true);
-    assert.deepEqual(status.events.at(-1),[2,...gestures.again]);
+    assert.deepEqual(status.events.at(-1),[2,0,gestures.again[2]]);
     await attempt(frame,{box:4});
-    assert.deepEqual((await audit()).events.at(-1),[2,...gestures.check]);
+    await heard("check");
     await proceed(frame);await layout("weiter");
     await enter("m06a02");
     assert.equal(await find(".voice").getAttribute("aria-pressed"),"false");

@@ -2,6 +2,27 @@ import {gestures} from "./gestures.js";
 
 const clamp=v=>Math.max(-1,Math.min(1,v));
 
+// Each link in the Ogg chain is a complete Opus file. decodeAudioData
+// consumes its input, so pass it only a copy of the requested link. Share
+// the in-flight promise for a chord or several fingers on the same piece.
+export function recordings(open){
+  let bytes;
+  const clips=new Map();
+  function prepare(){
+    return bytes??=Promise.resolve().then(open).catch(error=>{bytes=undefined;throw error;});
+  }
+  function clip(decoder,name){
+    if(!clips.has(name)){
+      const [start,end]=gestures[name];
+      const task=prepare().then(data=>decoder.decodeAudioData(data.slice(start,end)));
+      clips.set(name,task);
+      task.catch(()=>clips.delete(name));
+    }
+    return clips.get(name);
+  }
+  return {prepare,clip};
+}
+
 // Separate strikes of the same object. Only unpitched movements get
 // small timing variations within the sample. Never vary a measurement,
 // an authored rate, a reward, or the instant of contact with the picture.
@@ -35,7 +56,7 @@ export function mixer(context,under=false){
     bus.gain.setTargetAtTime(levelFor(on),when,on?.04:.17);
   }
   function play(buffer,{name,time,level,pan,to,speed,layer,skip=0},ended){
-    const [offset,length]=gestures[name];
+    const length=gestures[name][2];
     const at=Math.max(context.currentTime,time);
     const source=context.createBufferSource(),gain=context.createGain();
     const panner=context.createStereoPanner?.();
@@ -54,7 +75,7 @@ export function mixer(context,under=false){
       ended?.(item);
       source.disconnect();gain.disconnect();panner?.disconnect();
     };
-    source.start(at,offset+skip,length-skip);
+    source.start(at,skip,length-skip);
     return item;
   }
   return {duck,play};

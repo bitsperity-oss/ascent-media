@@ -59,12 +59,12 @@ async function trial(key){
     const start=AudioBufferSourceNode.prototype.start;
     AudioBufferSourceNode.prototype.start=function(...args){
       start.apply(this,args);
-      if(rewards.includes(args[1])&&this.buffer?.numberOfChannels===2)window.heard++;
+      if(rewards.includes(args[2])&&this.buffer?.numberOfChannels===2)window.heard++;
     };
     for(const name of ["sessionStorage","localStorage"])Object.defineProperty(window,name,{get(){
       throw Error("Kein Speicher");
     }});
-  },[gestures.check[0],gestures.check2[0],gestures.check3[0]]);
+  },[gestures.check[2],gestures.check2[2],gestures.check3[2]]);
   const button=text=>p.getByRole("button",{name:text,exact:true});
   const ready=selector=>el(selector).waitFor();
   const at=hash=>ready('[data-card="'+hash+'"] .drawing-ink[aria-label]');
