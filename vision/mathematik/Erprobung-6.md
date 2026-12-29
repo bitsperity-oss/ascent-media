@@ -51,6 +51,7 @@ Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorb
 | 2 | 6A16 | 21–22 | 38 | Schere und fünf Laternenkarten. Kann man aus den übrigen Karten die Zahl noch eindeutig bestimmen, wenn eine Karte fehlt? |
 | 4 | 6B12 | 11–12 | 33 | Schere und Stift. Reicht die Farbe für die Sonnen, obwohl sie für die Wellen zu knapp ist? Wie viel Platz nimmt eine einzelne Fliese ein? |
 | 7 | 6C10 | 5–6 | 30 | Schere, Bleistift und Lineal. Kann die Fähre mit dem größeren Anteil die kürzere Strecke gefahren sein? |
+| 10 | 6D04–06 | 23–24 | 39 | Schere und zwei Farben. Was bedeutet der letzte Tropfen als Teil eines Liters und als Teil eines Bechers? |
 | 12 | 6E13–14 | 13–14 | 34 | Geodreieck, Lineal und Schere. Warum trifft die fünfte Kerbe auf dem Papier einen Millimeterstrich, am wirklichen Pegel aber nicht? |
 | 17 | 6F13–14 | 15–16 | 35 | Papier, Lineal und Schere. Muss die Summe zweier gerundeter Messwerte mit dem gerundeten Ergebnis des ganzen Stapels übereinstimmen? |
 | 21 | 6G14–15 | 17–18 | 36 | Schere und Stift. Könnte es für uns weniger Plätze im Schatten geben, obwohl der Anteil gestiegen ist? |

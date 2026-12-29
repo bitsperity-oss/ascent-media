@@ -44,7 +44,7 @@ test("Screen time distinguishes film durations from estimates and excludes both 
   const six=works.filter(w=>w.topic.startsWith("6"));
   assert.deepEqual(weeks.flatMap(w=>w.works),six.map(w=>w.code));
   assert.deepEqual(weeks.flatMap(w=>w.fields.map(range=>[w.number,w.topic,...range])),
-    [[2,"6A",21,22],[4,"6B",11,12],[7,"6C",5,6],[12,"6E",13,14],[17,"6F",15,16],[21,"6G",17,18],[24,"6H",1,2],[26,"6I",19,20],[30,"6J",7,8],[31,"6K",9,10],[32,"6K",3,4],[33,"6K",9,10]]);
+    [[2,"6A",21,22],[4,"6B",11,12],[7,"6C",5,6],[10,"6D",23,24],[12,"6E",13,14],[17,"6F",15,16],[21,"6G",17,18],[24,"6H",1,2],[26,"6I",19,20],[30,"6J",7,8],[31,"6K",9,10],[32,"6K",3,4],[33,"6K",9,10]]);
   for(const week of weeks){
     const entries=week.works.map(id=>index.get(id));
     for(const [key,film] of [["fixed",true],["estimate",false]]){

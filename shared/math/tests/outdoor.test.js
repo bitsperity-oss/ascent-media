@@ -1,3 +1,4 @@
+import {apple,berry,portions,measures} from "../../../tools/math/heft/cups.js";
 import {faces,glowCards} from "../../../tools/math/heft/lanterns.js";
 import {bank} from "../../../tools/math/heft/inlet.js";
 import {fine} from "../../../src/m06i14/logbook.js";
@@ -82,4 +83,14 @@ test("Every number from zero to 31 corresponds to exactly one selection of cards
   for(let i=0;i<5;i++)assert.equal(faces(i).length,16);
   assert.equal(glowCards().match(/<rect /g).length,6);
   assert.deepEqual(faces(3),[8,9,10,11,12,13,14,15,24,25,26,27,28,29,30,31]);
+});
+
+test("Every movable drop exactly fits a printed cell and survives the unit change",()=>{
+  for(const [q,qty,slots,mm,rest] of [[apple,15,16,14,"7/8"],[berry,10,12,13,"1/3"]]){
+    const count=html=>html.split('width="'+mm+'" height="15"').length-1;
+    assert.equal(count(portions(q)),qty);
+    assert.equal(count(measures(q)),slots);
+    assert.equal(measures(q,true).match(/M0 -4C/g).length,qty);
+    assert.equal(String(q.fraction),rest);
+  }
 });
