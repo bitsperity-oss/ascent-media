@@ -84,10 +84,11 @@ test("The eight cutouts match the lesson down to the millimetre, and keep both c
   }
 });
 
-test("The five field copies use the same student pages, keep their folios and never include the key",()=>{
+test("The field copies use the same student pages, keep their folios and never include the key",()=>{
   const plan=load(),editions=printCatalogue(plan),get=localSheets(plan);
   const volume=editions.get("Feldheft-6"),key=editions.get("Loesungswege-6");
-  assert.equal(volume.pages.length,10);
+  assert.equal(volume.pages.length,fieldTrips.length*2);
+  assert.equal(new Set(fieldTrips.map(trip=>trip.edition)).size,fieldTrips.length);
   const weeks=timetable(plan),ids=[];
   for(const {start,edition,guide,works,topic} of fieldTrips){
     const part=editions.get(edition);
@@ -101,10 +102,13 @@ test("The five field copies use the same student pages, keep their folios and ne
     assert.match(printed,/Originalgröße/);
     const answer=key.pages.find(p=>p.id===guide);
     assert.ok(answer?.body.includes('class="answer"'));
+    const folio=volume.pages.findIndex(p=>p.id===start)+1;
+    assert.equal(folio%2,1);
+    assert.ok(answer.label.endsWith("Seiten "+folio+" und "+(folio+1)));
     for(const page of part.pages){
       const i=volume.pages.findIndex(p=>p.id===page.id);
       assert.equal(page.body,volume.pages[i].body);
-      assert.equal(page.folio,"Feldheft 6 · "+(i+1)+" / 10");
+      assert.equal(page.folio,"Feldheft 6 · "+(i+1)+" / "+volume.pages.length);
       ids.push(page.id);
     }
     assert.ok(!documentOf(part).includes(answer.body));

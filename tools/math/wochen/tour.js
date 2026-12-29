@@ -74,7 +74,8 @@ async function tour(width,locale,calm,key){
       c.getContext("2d").getImageData(c.width/2,c.height/2,1,1).data[3]>0));
     await check("jahr",true);
     await el(".wk-head .wk-go").click();
-    const ids=all?weeks.map(w=>w.number):[1,2,6,7,18,24,29,30,31,32,33,36];
+    const practical=new Set(topics.flatMap(t=>(t.paper?.fields??[]).flatMap(f=>f.works)));
+    const ids=weeks.filter(w=>all||[1,2,6,18,29,36].includes(w.number)||w.works.some(id=>practical.has(id))).map(w=>w.number);
     for(const n of ids){
       if(n!==1)await p.evaluate(path=>{location.hash=path;},home(n));
       const w=await show(n);

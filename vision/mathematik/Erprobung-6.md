@@ -32,22 +32,23 @@ Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, mess
 
 ## Druckausgaben
 
-Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. In 6C, 6H, 6J und 6K öffnen die Feldheft-Links die zwei passenden Seiten. Die Wochenansicht zeigt die Blätter genau dann, wenn ihr euch mit dem zugehörigen Werk beschäftigt. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.
+Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblätter. Die Seitenzahlen bleiben dieselben wie im ganzen Werkheft. In 6J lässt sich der Faltbogen separat öffnen. Die Feldheft-Links öffnen jeweils die zwei passenden Seiten. Die Wochenansicht zeigt die Blätter genau dann, wenn ihr euch mit dem zugehörigen Werk beschäftigt. Beim Drucken A4, Originalgröße und 100 % wählen, Kopf- und Fußzeilen ausschalten. Die Kontrollstrecke zwischen den äußeren Strichen muss 5 cm messen.
 
 | Ausgabe | Einsatz |
 |---|---|
 | Erste Runde | Heute nur die Bohnen auf Seite 1. An einem anderen Tag die Steine auf Seite 2, ohne den ersten Versuch daneben. Dafür einseitig drucken. |
 | Werkheft 6 | 77 Aufgaben in zwölf Themen, der Literbeweis und ein Blick aufs Dach der siebten Klasse. Für die eigenen Zeichnungen reicht oft ein einzelnes Blatt. Der letzte Bogen zum Falten beginnt auch bei beidseitigem Druck auf einem neuen Blatt. |
 | Karten 6 | Einseitig drucken und an den gestrichelten Linien trennen. Einige Tage später eine Frage mit neuen Zahlen ohne Vorlage bearbeiten lassen. |
-| Feldheft 6 | Fünf kurze Untersuchungen, einseitig drucken. Die Reihenfolge darf sich nach der Jahreszeit richten. |
-| Lösungswege 6 | Separat aufbewahren. Auf der ersten Seite stehen die Beobachtungshilfe und die Antworten zur ersten Runde. Es folgen Beispielwege mit Zeichnungen und Rückfragen, dann Hinweise zu den Karten. Die fünf Seiten zum Feldheft sind unten zugeordnet. |
+| Feldheft 6 | Kurze Untersuchungen auf je zwei Seiten, einseitig drucken. Die Reihenfolge darf sich nach der Jahreszeit richten. |
+| Lösungswege 6 | Separat aufbewahren. Auf der ersten Seite stehen die Beobachtungshilfe und die Antworten zur ersten Runde. Es folgen Beispielwege mit Zeichnungen und Rückfragen, dann Hinweise zu den Karten. Die Seiten zum Feldheft sind unten zugeordnet. |
 
-### Fünf Untersuchungen im Feldheft
+### Untersuchungen im Feldheft
 
 Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorbereitung genügen die zwei angegebenen Schülerseiten. Die Fragen in der letzten Spalte eignen sich für das Gespräch, wenn die erste Rechnung schon steht.
 
 | Woche | Werk | Feldheft | Begleitung | Material und zweite Frage |
 |---|---|---|---|---|
+| 4 | 6B12 | 11–12 | 33 | Schere und Stift. Reicht die Farbe für die Sonnen, obwohl sie für die Wellen zu knapp ist? Wie viel Platz nimmt eine einzelne Fliese ein? |
 | 7 | 6C10 | 5–6 | 30 | Schere, Bleistift und Lineal. Kann die Fähre mit dem größeren Anteil die kürzere Strecke gefahren sein? |
 | 24 | 6H13 | 1–2 | 28 | Zirkel und Lineal. Weshalb liegt die Falte auf der Verbindung der beiden Schnittpunkte? |
 | 30 | 6J14–15 | 7–8 | 31 | Messbecher, Wasser und Kiesel oder die drei Zeichnungen. Könnten zwei verschiedene Steine zu denselben drei Ablesungen passen? |

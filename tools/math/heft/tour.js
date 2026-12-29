@@ -25,7 +25,7 @@ try{
     const p=await context.newPage();
     const fits=async page=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+" · "+page.url());
     const deep=locale==="de"&&calm===(width===390);
-    const topics=deep?"ABCDEFGHIJKL":"ACHJK";
+    const topics=deep?"ABCDEFGHIJKL":Array.from(new Set(["A",...fieldTrips.map(t=>t.topic.at(-1))])).join("");
     for(const letter of topics){
       const topic="6"+letter;
       await p.goto(address+"#"+topic);
