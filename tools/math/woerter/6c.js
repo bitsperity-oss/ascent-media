@@ -21,7 +21,7 @@ export const together=[
     "Das kgV zweier positiver ganzer Zahlen ist die erste positive Zahl in beiden Vielfachenreihen. Auf einem Weg ist das die erste gemeinsame Markierung nach dem Start.",
     "Du setzt alle 6 m eine Fahne und alle 15 m einen Stein. Wo stehen beide zum ersten Mal nach dem Start zusammen?",
     "Nach 30 m. Die erste Steinmarke bei 15 m liegt zwischen den Fahnen bei 12 m und 18 m. Die zweite trifft genau die fünfte Fahne."),
-  term("6C10 6C03","Primfaktorzerlegung",["Zerlegung in Primfaktoren","Primfaktor","Primfaktoren","Primfaktoren bestimmen"],
+  term("6C10 6A12 6C03","Primfaktorzerlegung",["Zerlegung in Primfaktoren","Primfaktor","Primfaktoren","Primfaktoren bestimmen"],
     "Zerlege eine ganze Zahl größer als eins so lange in Faktoren größer als eins, bis alle Faktoren Primzahlen sind. Für 30 bekommst du etwa 2 · 15 = 2 · 3 · 5. Die Reihenfolge darf sich ändern.",
     "Jemand zerlegt 40 in 4 · 10. Was fehlt noch?",
     "4 und 10 lassen sich weiter zerlegen. Aus 2 · 2 und 2 · 5 wird 2 · 2 · 2 · 5. Alle vier Faktoren sind prim und ergeben beim Multiplizieren wieder 40."),

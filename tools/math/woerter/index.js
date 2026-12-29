@@ -2,8 +2,9 @@ import {fold} from "./term.js";
 import {together} from "./6c.js";
 import {fractions} from "./6b.js";
 import {parts} from "./6d.js";
+import {whole} from "./6a.js";
 
-export const entries=[...fractions,...together,...parts];
+export const entries=[...whole,...fractions,...together,...parts];
 const names=new Map();
 for(const entry of entries){
   for(const name of [entry.title,...entry.other]){
