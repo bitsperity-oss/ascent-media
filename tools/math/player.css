@@ -59,6 +59,9 @@ small{font-size:14px;color:#625442;margin-bottom:6px}
 .intro h2{font-size:clamp(28px,3vw,38px)}
 .intro summary{cursor:pointer;color:#175d4d}
 .intro button{background:#fffcf2;margin-top:12px}
+.take-year{margin-top:12px;font-size:16px}
+.take-year button,.take-year a{display:inline-flex;min-height:44px;align-items:center;color:#154637;text-decoration:underline;text-underline-offset:.2em;background:none;padding:6px 0;margin-top:0;text-align:left}
+.take-year span{display:block}
 .closing{background:#f4e3c9;border-radius:20px;margin-top:16px;padding:24px;scroll-margin:20px}
 .closing small{padding:0;text-transform:uppercase;letter-spacing:.075em}
 .closing h3{margin:0;font:500 32px/1.2 Fraunces,Georgia,serif}

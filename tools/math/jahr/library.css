@@ -1,0 +1,105 @@
+/* One quiet masthead across the shelves, probes and exercises. */
+#library{padding:24px 0 32px;width:min(93%,1180px)}
+.catalogue,.shelf-title,.turn,.notebooks section{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap}
+.catalogue{padding-bottom:18px;border-bottom:1px solid #26423142}
+.catalogue .brand{text-decoration:none;color:#154738;font-size:13px;font-weight:600;letter-spacing:.1em}
+#library:has(.primer) .catalogue .brand{display:block}
+#library:has(.primer) #guide{margin-block:20px}
+.imprint{padding-top:18px;border-top:1px solid #26423142;margin-top:44px;font-size:14px;color:#42594f}
+#overview a{padding:7px 12px}
+#overview a[aria-current]:hover{background:#134337}
+#current{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar button:focus-visible{outline:2px solid #ffe6aa;outline-offset:-3px}
+#bar button{padding-inline:10px}
+#error:not(:empty){position:fixed;inset:auto 2% 2%;z-index:10;border-radius:14px;box-shadow:0 10px 24px #44200030}
+.volume{--pine:#174d41;--line:#22433435;--milk:#fffdf6}
+.volume h1{font-size:clamp(34px,4.7vw,65px);margin-top:12px;line-height:1.04;max-width:21ch;text-wrap:balance}
+.volume h1:focus{outline:none}
+.volume h2{font-size:clamp(27px,3.3vw,39px);margin:0}
+.volume h3{margin:0;font:500 clamp(21px,2.1vw,28px)/1.15 Fraunces,Georgia,serif;letter-spacing:-.02em}
+.volume p{max-width:62ch;margin:12px 0 18px;text-wrap:pretty}
+.volume a{color:var(--pine);text-underline-offset:.2em}
+.volume small{padding:0;color:#824221;font-size:14px;font-weight:550;letter-spacing:.03em}
+.volume nav,.editions{gap:5px 15px}
+.volume nav a,.shelf-title a,.editions a,.back{display:inline-flex;align-items:center;min-height:44px;font-size:16px;padding:8px 0}
+.volume nav a.go{background:#184e42;color:#fffdf6;border-radius:12px;padding:12px 20px;text-decoration:none}
+.volume nav a.go:hover{background:#0d382e;text-decoration:underline}
+.opening,.proof{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:4%}
+.opening{margin-top:34px}
+.opening canvas,.proof canvas{display:block;width:100%;height:auto;border-radius:16px 70px 16px 16px;box-shadow:0 9px 22px #411e0f18}
+.opening p{max-width:46ch;font-size:clamp(17px,1.58vw,21px)}
+.opening small,.last-step small,.chapter small{letter-spacing:.13em;text-transform:uppercase}
+.opening nav{margin-top:24px}
+.volume summary{font-size:17px;color:#155247;cursor:pointer;padding:10px 0}
+.first-step{margin:17px 0 4px;padding-block:4px}
+.first-step details{border-left:3px solid #b05c36;padding-left:17px}
+.shelf-title{padding-top:22px;border-top:1px solid var(--line);margin-top:21px}
+.shelf-title h1{margin-top:0}
+.bookmark{font-size:16px}
+.volume .try-list{margin-block:23px}
+.volume .try-list a{text-decoration:none}
+.last-step{background:#e2edde;border-radius:20px;padding:clamp(22px,3vw,39px);margin-top:34px}
+.proof{margin-top:42px}
+.proof nav{margin-top:18px}
+.chapter{padding:10px 0 22px}
+.chapter h1{max-width:29ch}
+.chapter p{max-width:65ch;margin-bottom:5px}
+.chapter details{margin-bottom:13px}
+.editions{flex-wrap:wrap;display:flex;list-style:none;padding:7px 0 0;margin:0 0 16px;border-top:1px solid var(--line)}
+.works{display:grid;grid-template-columns:1fr 1fr;gap:15px;list-style:none;margin:15px 0 28px;padding:0}
+.works li{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:15px;background:#fffcf3;min-width:0}
+.works li[data-mode="Verstehen"]{background:#edf1e8}
+.works li[data-mode="Faszination"]{background:#f6ead7}
+.volume-item{display:grid;grid-template-columns:30% 1fr;gap:18px;padding:19px 19px 12px;flex-grow:1;text-decoration:none;border-radius:15px}
+.volume-item:hover h3{text-decoration:underline}
+.volume-item img{width:100%;height:auto;border-radius:10px;margin:0}
+.volume-item small{font-size:13px}
+.volume-item p{font-size:16px;margin:9px 0 0;line-height:1.42}
+.works small.field{display:block;margin:0;color:#486157;padding:3px 19px 13px;font-size:12px;font-weight:440}
+.turn{border-top:1px solid var(--line);margin-top:16px;padding-block:24px}
+.notebooks h2{margin-block:26px 15px}
+.notebooks section{padding-block:14px;gap:6px;border-top:1px solid var(--line)}
+@media(max-width:1000px){
+  .works{grid-template-columns:1fr}
+  .opening,.proof{grid-template-columns:1fr 1fr;gap:22px}
+  .opening nav{margin-top:12px}
+}
+@media(max-width:750px){
+  #library,#library:has(.primer){padding-top:14px}
+  #overview{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));background:#e8e8d9;padding:2px;gap:1px}
+  #overview a{font-size:15px;grid-column:span 4;padding-inline:3px}
+  #overview :is(a:nth-child(4),a:nth-child(7)){grid-column:span 3}
+  #overview a:nth-child(5){grid-column:span 2}
+  .catalogue{gap:8px;padding-bottom:9px}
+  .catalogue .brand{font-size:12px}
+  #guide,#library:has(.primer) #guide{margin-block:13px 10px}
+  .opening,.proof{grid-template-columns:1fr;gap:19px;margin-top:20px}
+  .opening canvas{border-radius:14px 43px 14px 14px;max-height:270px;object-fit:cover}
+  .opening h1{font-size:clamp(37px,9vw,54px);max-width:100%;margin-bottom:13px}
+  .opening small{font-size:13px}
+  .volume nav a.go{padding-inline:14px}
+  .shelf-title{gap:3px}
+  .volume .try-list{margin-top:7px}
+  .volume-item{grid-template-columns:29% 1fr;gap:12px;padding:12px;align-items:start}
+  .works small.field{padding-inline:12px}
+  .volume-item p{font-size:15px}
+  .volume-item h3{font-size:22px}
+  .first-step{margin-top:12px}
+  .volume nav,.editions{gap:4px 11px}
+  .turn{flex-wrap:wrap}
+}
+@media(min-width:630px) and (max-width:785px){
+  #overview{display:flex;width:100%;justify-content:space-between}
+  #overview a{font-size:15px;padding-inline:8px}
+}
+@media(max-width:365px){
+  #overview a{font-size:14px;padding-inline:1px}
+  #bar button{padding-inline:6px;font-size:14px}
+  .volume-item{display:block}
+  .volume-item img{float:left;width:33%;margin:0 12px 8px 0}
+}
+@media print{
+  .catalogue,.imprint,.volume nav,.volume .back{display:none!important}
+  .volume li,.notebooks section{break-inside:avoid}
+  #library{width:100%;padding:0}
+}

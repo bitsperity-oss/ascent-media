@@ -31,6 +31,14 @@ und Ton in einer einzigen HTML-Datei mitnehmen. `npm run math:heft` erzeugt die
 [Blätter zum Ausdrucken](vision/mathematik/Erprobung-6.md) mit getrennten Lösungen.
 Alle Ausgaben liegen lokal in `.look/math/Klasse6/`.
 
+**Das sechste Schuljahr ohne Netz** passt in eine einzige HTML-Datei. Im lokalen
+Player unter `#6A` „Klasse 6 für unterwegs vorbereiten“ wählen und danach die Datei
+herunterladen. Alternativ erzeugt `npm run math:jahr` die Datei
+`.look/math/Klasse6/Klasse-6.html`. Zum Erstellen wird Chromium für Playwright
+benötigt. Zum Lernen genügt ein aktueller Browser. Für die [erste Runde](vision/mathematik/Erprobung-6.md)
+die Datei öffnen und „Mit den Bohnen beginnen“ wählen. Die Lösungswege für
+Erwachsene bleiben separat.
+
 **Für ein ganzes Schuljahr** führt `#wochen/6` zum [Beispielplan über 36 Wochen](vision/mathematik/Klasse-6.md#ein-möglicher-wochenplan).
 Jede Woche beginnt mit einem eigenen Versuch. Die Wiedergabe endet bei der
 Schlussfrage dieser Woche. Wer will, kann die passenden Heftseiten öffnen.

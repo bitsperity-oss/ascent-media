@@ -86,7 +86,7 @@ export async function player({preview=[],port=0}={}) {
   prepareProbes(topics,plan);
   prepareTrials(topics,plan);
   const recent=new Map(),bundles=new Map();
-  let descriptions,cards,weeks,workbookFile;
+  let descriptions,cards,weeks,workbookFile,portableYear;
   function open(id) {
     if(!recent.has(id)){
       if (recent.size>=4) recent.delete(recent.keys().next().value);
@@ -111,6 +111,18 @@ export async function player({preview=[],port=0}={}) {
           weeks=JSON.stringify(list);
         }
         return send("application/json",weeks);
+      }
+      // Only a deliberate request from our own player starts the bigger
+      // export with Chromium. Share one build between tabs, retry on error.
+      if(path==="/heft/6/Klasse-6.html"){
+        if(req.headers["x-ascent-export"]!=="6")return res.writeHead(404).end();
+        const {filename,year}=await import("./jahr/export.js");
+        portableYear??=year(plan).then(html=>Buffer.from(html)).catch(error=>{
+          portableYear=undefined;
+          throw error;
+        });
+        res.setHeader("content-disposition",'attachment; filename="'+filename+'"');
+        return send("text/html; charset=utf-8",await portableYear);
       }
       if(path==="/heft/6/Lernkarten-6.html"){
         const {filename,cardBook}=await import("./lernprobe/export.js");

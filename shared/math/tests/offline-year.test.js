@@ -1,0 +1,107 @@
+import {test} from "node:test";
+import {strict as assert} from "node:assert";
+import {gunzipSync} from "node:zlib";
+import {load} from "../../../vision/mathematik/plan.mjs";
+import {archive} from "../../../tools/math/jahr/archive.js";
+import {expand,openShelf} from "../../../tools/math/jahr/open.js";
+import {forReading,school} from "../../../tools/math/jahr/collect.js";
+import {routes} from "../../../tools/math/jahr/route.js";
+import {workCode} from "../../../tools/math/work-code.js";
+import {exercises} from "../../../tools/math/uebungen/plan.js";
+import {further} from "../../../tools/math/uebungen/further.js";
+
+test("The year reader reconstructs binary slices across shifted common runs",async()=>{
+  let seed=127;
+  const bytes=Buffer.from(Array.from({length:50000},()=>((seed=Math.imul(seed,1664525)+1013904223|0)>>>24)));
+  const entries=new Map([["empty",new Uint8Array(0)],["first",bytes],["last",bytes.subarray(327)],
+    ["again",Buffer.concat([Buffer.from("Über den See"),bytes,Buffer.from("123")])]]);
+  const packed=archive(entries),data=gunzipSync(packed);
+  assert.ok(data.length<bytes.length*1.25);
+  assert.deepEqual(archive(entries),packed);
+  const a=await expand(packed.toString("base64"));
+  for(const [id,value] of entries)assert.deepEqual(a.bytes(id),new Uint8Array(value));
+  a.bytes("first").fill(0);
+  assert.deepEqual(a.bytes("first"),new Uint8Array(bytes));
+  assert.throws(()=>openShelf(data.subarray(0,data.length-1)));
+  assert.throws(()=>a.bytes("toString"));
+});
+
+test("The offline copy retains the original SDK page and font assets",()=>{
+  const text='<style>/* entry:style.css */body{color:green}</style><script type="module">// work:main.js\nrun()</script>';
+  const parcel={pages:new Map([["index.html",text]]),files:new Map(
+    ["fonts/font.woff2","fonts/OFL.txt","main.js","sound.js","style.css","preview.jpg"].map(name=>[name,{}])
+  )};
+  const copy=forReading(parcel);
+  assert.equal(parcel.files.size,6);
+  assert.deepEqual([...copy.files.keys()],["fonts/font.woff2","fonts/OFL.txt"]);
+  assert.equal(copy.pages.get("index.html"),text);
+  for(const variant of [text+'<img src="preview.jpg">',text+'<script src="main.js"></script>',"<h1>Ohne Paket</h1>"])
+    assert.throws(()=>forReading({...parcel,pages:new Map([["index.html",variant]])}));
+  parcel.pages.set("other.html","extra");
+  assert.throws(()=>forReading(parcel));
+});
+
+const course=school(load());
+const {weeks,topics}=course;
+const year=topics.filter(t=>t.year);
+const works=year.flatMap(t=>t.works);
+const model=exercises();
+const route=routes(course,{open(key){
+  const item=model.open(key);
+  if(item)return {recall:further[item.card.step.idea][0]};
+}});
+test("Every sixth-grade path returns to the right question, week or proof",()=>{
+  assert.equal(year.length,12);
+  assert.equal(weeks.length,36);
+  assert.deepEqual(topics.filter(t=>!t.year).map(t=>t.id),["V1"]);
+  assert.deepEqual(weeks.flatMap(w=>w.works),works.map(w=>w.id));
+  for(const [i,w] of works.entries()){
+    const single=route(workCode(w.id)),annual=route("jahr/"+w.id);
+    assert.equal(single.work,w);
+    assert.equal(single.back,single.topic.id);
+    assert.equal(single.next,single.back);
+    assert.equal(annual.next,i===works.length-1?"beweis/6L":"jahr/"+works[i+1].id);
+    assert.equal(annual.position,(i+1)+"/"+works.length);
+  }
+  for(const t of year){
+    assert.match(t.year.question,/\?/);
+    for(const {from,work,quiz} of t.prepare)for(const id of [work,quiz].filter(Boolean)){
+      const home="vorwissen/"+t.id+"/"+from,step=route(home+"/"+id);
+      assert.equal(step.next,home);
+      assert.equal(step.back,home);
+      assert.equal(step.work.id,id);
+      assert.equal(step.skip,t.id);
+    }
+    const walk="lernprobe/"+t.id;
+    for(const [i,id] of t.trial.steps.entries()){
+      const step=route(walk+"/"+(i+1)+"/"+id);
+      assert.equal(step.back,walk+(i?"/"+(i+1):""));
+      assert.equal(step.next,walk+"/"+(i+1===t.trial.steps.length?"pause":i+2));
+      assert.equal(step.work.id,id);
+    }
+  }
+  for(const w of weeks){
+    const home="wochen/6/"+w.number;
+    for(const [i,id] of w.works.entries()){
+      const step=route(home+"/"+id);
+      assert.equal(step.work.id,id);
+      assert.equal(step.next,w.works[i+1]?home+"/"+w.works[i+1]:home);
+      assert.equal(step.back,home);
+    }
+  }
+  for(const id of year.at(-1).year.end.paths)assert.equal(route("beweis/6L/"+id).back,"beweis/6L");
+});
+test("A worksheet can revisit only its assigned example. Unknown paths never launch a work",()=>{
+  for(const group of [...model.units,...model.combos]){
+    for(const [i,s] of group.sets.entries())for(const [j,c] of s.entries.entries()){
+      const raw=model.url(group,i,j);
+      const review=route("ansehen/"+raw);
+      assert.equal(review.back,raw);
+      assert.equal(review.next,raw);
+      assert.equal(workCode(review.work.id),further[c.step.idea][0]);
+    }
+  }
+  for(const key of ["jahr/mv01","../6A01","lernprobe/6A/1/m06l01","wochen/6/1/m06l01",
+    "vorwissen/6A/V1/m06l01","beweis/6L/m06a01","ansehen/6D12/1/1/m06l01","fund/toString","7F01"])
+    assert.equal(route(key).screen,"year",key);
+});

@@ -23,18 +23,7 @@ export function thumbnail(topic,cards=false,pixels=684){
   }};
 }
 
-export function showVisits(root,topics,{cards=false,standalone=false}={}){
-  const title=el("h2",{tabindex:"-1"},cards?"Ein paar Tage später":"Mathe am Tisch");
-  const section=el("section",{class:"primer try try-shelf"+(cards?" has-cards":"")},
-    el("small",{},"Science → Mathematics · Klasse 6"),title,
-    el("p",{},cards?"Wie viel weißt du noch ohne Vorlage? Nimm eine Karte zu einem Thema, das du schon erkundet hast. Nach deinem Versuch kannst du dir den Weg im Bild ansehen.":
-      "Nimm dir eine Frage vor. Lege, zeichne oder miss zuerst selbst. Danach begleiten dich zwei oder drei kurze Werke. Die Minuten gelten für die Werke. Fürs Ausprobieren nimm dir so viel Zeit, wie du brauchst."));
-  if(!standalone){
-    const today=link("Ausprobieren",directory),later=link("Karten für später",directory+"/karten");
-    (cards?later:today).setAttribute("aria-current","page");
-    section.append(el("div",{class:"try-tabs",role:"navigation","aria-label":"Lernproben"},today,later));
-  }
-  const ul=el("ul",{class:"try-list"});
+export function pictureQueue(){
   const pending=new Map();
   const observer=new IntersectionObserver(entries=>{
     for(const entry of entries){
@@ -47,11 +36,30 @@ export function showVisits(root,topics,{cards=false,standalone=false}={}){
       });
     }
   },{rootMargin:"180px"});
+  return {
+    add(canvas,draw){pending.set(canvas,draw);observer.observe(canvas);},
+    destroy(){observer.disconnect();pending.clear();}
+  };
+}
+
+export function showVisits(root,topics,{cards=false,standalone=false}={}){
+  const title=el("h2",{tabindex:"-1"},cards?"Ein paar Tage später":"Mathe am Tisch");
+  const section=el("section",{class:"primer try try-shelf"+(cards?" has-cards":"")},
+    el("small",{},"Science → Mathematics · Klasse 6"),title,
+    el("p",{},cards?"Wie viel weißt du noch ohne Vorlage? Nimm eine Karte zu einem Thema, das du schon erkundet hast. Nach deinem Versuch kannst du dir den Weg im Bild ansehen.":
+      "Nimm dir eine Frage vor. Lege, zeichne oder miss zuerst selbst. Danach begleiten dich zwei oder drei kurze Werke. Die Minuten gelten für die Werke. Fürs Ausprobieren nimm dir so viel Zeit, wie du brauchst."));
+  if(!standalone){
+    const today=link("Ausprobieren",directory),later=link("Karten für später",directory+"/karten");
+    (cards?later:today).setAttribute("aria-current","page");
+    section.append(el("div",{class:"try-tabs",role:"navigation","aria-label":"Lernproben"},today,later));
+  }
+  const ul=el("ul",{class:"try-list"});
+  const pictures=pictureQueue();
   for(const t of topics.filter(t=>t.trial)){
     const {id}=t,w=walks[id];
     const a=link("",home(id)+(cards?"/karte":""));
     const {canvas,draw}=thumbnail(t,cards);
-    pending.set(canvas,draw);
+    pictures.add(canvas,draw);
     const art=el("div",{class:"try-art"},canvas);
     const caption=el("div",{class:"try-caption"},el("small",{},id+" · "+t.title),
       el("h3",{},cards?later[id]().goal:w.name));
@@ -61,7 +69,6 @@ export function showVisits(root,topics,{cards=false,standalone=false}={}){
     }
     a.append(art,caption);
     ul.append(el("li",{},a));
-    observer.observe(canvas);
   }
   section.append(ul);
   if(!standalone)section.append(el("div",{class:"try-downloads"},
@@ -72,5 +79,5 @@ export function showVisits(root,topics,{cards=false,standalone=false}={}){
   root.replaceChildren(section);
   window.scrollTo(0,0);
   title.focus({preventScroll:true});
-  return {destroy(){observer.disconnect();pending.clear();}};
+  return pictures;
 }

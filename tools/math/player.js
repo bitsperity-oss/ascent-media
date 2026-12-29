@@ -132,6 +132,35 @@ function sheet(topic) {
   }
   return section;
 }
+let classFile;
+function takeYear(){
+  const area=label("div","");
+  area.className="take-year";
+  area.setAttribute("role","status");
+  function ready(url){
+    const link=label("a","Klasse 6 herunterladen · eine HTML-Datei");
+    link.download="Klasse-6.html";link.href=url;
+    area.replaceChildren(link);
+  }
+  function failed(){
+    area.replaceChildren(label("span","Die Ausgabe braucht Chromium für Playwright. Im Projektordner hilft npm run math:jahr."),create);
+    create.disabled=false;
+  }
+  const create=button("Klasse 6 für unterwegs vorbereiten",()=>{
+    create.disabled=true;
+    area.replaceChildren(label("span","Die Werke und Hefte werden auf diesem Rechner gepackt. Das kann einen Moment dauern."));
+    classFile??=fetch("/heft/6/Klasse-6.html",{headers:{"X-Ascent-Export":"6"}}).then(res=>{
+      if(!res.ok)throw Error("Export fehlgeschlagen");
+      return res.blob();
+    }).then(file=>URL.createObjectURL(file)).catch(error=>{classFile=undefined;throw error;});
+    classFile.then(ready,failed);
+  });
+  if(classFile){
+    area.textContent="Jahresdatei wird vorbereitet …";
+    classFile.then(ready,failed);
+  }else area.append(create);
+  return area;
+}
 function intro(year,trials){
   const section=label("section","");
   section.className="intro";
@@ -153,6 +182,7 @@ function intro(year,trials){
   }
   section.append(label("small","Zum Jahresanfang"),label("h2",year.title),label("p",year.intro),
     label("p",year.entry),fold("Nach dem eigenen Versuch",year.solution),nav);
+  if(trials&&weeksAvailable)section.append(takeYear());
   return section;
 }
 function ending(topic) {

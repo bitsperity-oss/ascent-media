@@ -1,5 +1,5 @@
-// One local document for the twelve later questions. Only the full player
-// serves Ascent works, with the original SDK window and response headers.
+// Small file with the twelve later questions. The complete year including
+// Ascent works and the SDK window is built separately in jahr/export.js.
 import { fileURLToPath } from "node:url";
 import { load } from "../../../vision/mathematik/plan.mjs";
 import { paper } from "../paper.js";
