@@ -156,6 +156,10 @@ Probiert es mit 50 oder 100 Blättern aus demselben Paket. Legt das Lineal mit d
 
 Haltet bei 108 Sekunden an. Jetzt füllen im Film hundert Blätter den ganzen Zentimeter. „Wie viele Blätter passen in den nächsten Ausschnitt, wie viele in den übernächsten?“ Am Ende des Films könnt ihr den Weg zurück gehen. „Wie viele Stapel zu 100 Blättern passen im Modell bis zur Höhe von einem Meter?“
 
+**Zwei Sorten für die Buchbinderei · 6F14**
+
+Probiert nach dem Messversuch eine Behauptung ohne Bildschirm. „Ich messe zwei Stapel aus je 30 Blättern A. Addiere ich die Anzeigen, erhalte ich die Anzeige für alle 60 Blätter zusammen.“ Jedes Blatt misst im Modell genau 0,08 mm. Lasst das Kind beide Wege zeichnen. Bei 30 Blättern werden 2,4 mm auf 2 mm gerundet. Zwei solche Anzeigen ergeben 4 mm. Bei 60 Blättern ergeben 4,8 mm gerundet 5 mm. Überlegt, was bei einer feineren Anzeige in Zehntelmillimetern passieren würde.
+
 **Die Lampe im Schacht · 6F12**
 
 Zieht eine waagerechte Linie auf einem hochkant liegenden A4-Blatt. Spannt eine Schnur mit einer aufgefädelten Perle senkrecht zur Linie über das Papier. Markiert 5 cm oberhalb der Linie den Start und 15 cm darunter die Wende. Im Modell stehen 10 cm für einen Meter. Schiebt die Perle vom Start zur Wende und wieder zurück. „Kann eine Hälfte der Fahrt abwärts gehen, obwohl die Höhe sich insgesamt gar nicht ändert?“ Die fünfte Fahrt in der Kristallhöhle zeigt genau diesen Fall.

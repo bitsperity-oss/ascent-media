@@ -1,0 +1,32 @@
+{
+  "name": "m06f14",
+  "title": {
+    "de": "Zwei Sorten für die Buchbinderei"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Algebra",
+    "Exponents"
+  ],
+  "tags": [
+    "msc2020-97h20"
+  ],
+  "minutes": 8.166666666666666,
+  "summary": {
+    "de": "Zwei dünne Blätter, zwei gleiche Anzeigen. Wähle die kleinste Zahl an Zehnerbündeln, mit der du die Papiersorten unterscheiden kannst."
+  },
+  "description": {
+    "de": "Mit einer Halbierung die negative Hochzahl überprüfen. Zwei Dicken von Metern in Millimeter umrechnen und einen eigenen Versuch bauen. Bestimme, welche Blattdicken zu einem gerundeten Messwert passen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}
