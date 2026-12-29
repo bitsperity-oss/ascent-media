@@ -1,3 +1,5 @@
+import {pileRail,stripLength,lineOfTape} from "../../../tools/math/heft/bindery.js";
+import {runs} from "../../../src/m06f14/order.js";
 import {position,gauges} from "../../../tools/math/heft/gauge.js";
 import {decimalStaff} from "../models/decimal-staff.js";
 import {test} from "node:test";
@@ -37,4 +39,14 @@ test("Only the expected inner ticks coincide on the equal-length paper scales",(
     assert.equal(decimalStaff(n).count,k);
     assert.equal(gauges([n],true).match(/<circle /g).length,k);
   }
+});
+
+test("The full-size tape and three paper stacks have the measured lengths in the book",()=>{
+  assert.ok(lineOfTape().includes('width="125" height="13"'));
+  const two=runs[2];
+  const a=stripLength(two.left),b=stripLength(two.right);
+  assert.equal(a+a,stripLength(runs[5].left));
+  assert.deepEqual([a,b],[48,60]);
+  assert.deepEqual([...pileRail().matchAll(/width="(\d+)" height="13"/g)].map(m=>Number(m[1])),[48,48,60]);
+  assert.ok(!two.left.shown.mul(2).equals(runs[5].left.shown));
 });

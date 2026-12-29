@@ -51,6 +51,7 @@ Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorb
 | 4 | 6B12 | 11–12 | 33 | Schere und Stift. Reicht die Farbe für die Sonnen, obwohl sie für die Wellen zu knapp ist? Wie viel Platz nimmt eine einzelne Fliese ein? |
 | 7 | 6C10 | 5–6 | 30 | Schere, Bleistift und Lineal. Kann die Fähre mit dem größeren Anteil die kürzere Strecke gefahren sein? |
 | 12 | 6E13–14 | 13–14 | 34 | Geodreieck, Lineal und Schere. Warum trifft die fünfte Kerbe auf dem Papier einen Millimeterstrich, am wirklichen Pegel aber nicht? |
+| 17 | 6F13–14 | 15–16 | 35 | Papier, Lineal und Schere. Muss die Summe zweier gerundeter Messwerte mit dem gerundeten Ergebnis des ganzen Stapels übereinstimmen? |
 | 24 | 6H13 | 1–2 | 28 | Zirkel und Lineal. Weshalb liegt die Falte auf der Verbindung der beiden Schnittpunkte? |
 | 30 | 6J14–15 | 7–8 | 31 | Messbecher, Wasser und Kiesel oder die drei Zeichnungen. Könnten zwei verschiedene Steine zu denselben drei Ablesungen passen? |
 | 31 und 33 | 6K14–15 | 9–10 | 32 | Lineal, Schere und Umschlag. In Woche 31 die Karten messen und sortieren. Für Woche 33 aufbewahren. Kann sich die Tabelle ändern, obwohl der Boxplot gleich bleibt? |
