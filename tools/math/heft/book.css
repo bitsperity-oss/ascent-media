@@ -95,6 +95,7 @@ thead th{color:var(--pine);font-weight:550;border-top:var(--thin) solid var(--li
   .scale{display:flex;flex-direction:column;align-items:flex-start}
   footer{flex-wrap:wrap;gap:2mm}
   table,th,td{font-size:clamp(10px,2.85vw,14.67px);overflow-wrap:anywhere}
+  #weg th,#weg td{font-size:clamp(11px,3.3vw,14.67px);overflow-wrap:normal}
   .prompt p,.answer p{font-size:12pt}
   .rules{display:none}
   svg{max-width:100%;height:auto}

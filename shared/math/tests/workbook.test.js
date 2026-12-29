@@ -43,6 +43,20 @@ test("Every grade six prompt is on the numbered sheet cited in the separate answ
   assert.ok(workbook.find(p=>p.id==="Ziel").body.includes(text(six.proof)));
 });
 
+test("The guide points to the first actual page in each book and the separate card answers",()=>{
+  const opening=answers.find(p=>p.id==="weg").body;
+  const rows=Array.from(opening.matchAll(/<tr><th scope="row">([^<]+)<\/th><td>(\d+)<\/td><td>(\d+)<\/td><td>(\d+)<\/td><\/tr>/g),r=>r.slice(1));
+  assert.deepEqual(rows,six.topics.map(t=>[
+    text(t.id+" · "+t.title),
+    String(1+workbook.findIndex(p=>p.body.includes('id="a-'+t.id+'-1"'))),
+    String(1+answers.findIndex(p=>p.body.includes('id="w-'+t.id+'-1"'))),
+    String(paper(plan,t).tasks.length)
+  ]));
+  const cardPages=answers.flatMap((p,i)=>p.body.includes('id="k-6')?[i+1]:[]);
+  assert.equal(cardPages.length,pages("Karten-6").length);
+  assert.ok(opening.includes("S. "+cardPages[0]+"–"+cardPages.at(-1)+"."));
+});
+
 test("The last cutting pattern starts on a new sheet even when printing the workbook double-sided",()=>{
   assert.equal(workbook.at(-1).id,"Bau");
   assert.equal(workbook.length%2,1);

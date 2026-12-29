@@ -48,14 +48,13 @@ export function extra(id){
   return "";
 }
 
-function opening(start,topics,index){
-  const rows=topics.map(t=>[t.id,t.title,index.get(t.id+"-1"),t.tasks.length]);
+function opening(start,rows,firstCard,lastCard){
   return page("weg","Zum Werkheft · Begleitung","Eine gute Frage zuerst",
-    lead("„Zeig mir, was du herausfinden willst.“ Dann warten. Wo stimmen Bild und Rechnung überein?")+
+    lead("„Zeig mir, wo du die Rechnung in deinem Bild siehst.“")+
     aside("Startfrage im Werkheft",start.solution)+
-    table("Alle Wege verwenden dieselben Aufgabennummern wie das Werkheft.",["Thema","Titel","Ab Seite","Aufgaben"],rows)+
-    aside("Eine zweite Gelegenheit","Zieh nach einigen Tagen eine Karte. Lass zuerst ohne Vorlage arbeiten. Hinweise und Lösungen stehen vor den Lösungen zum Feldheft.")+
-    aside("Woher die Aufgaben kommen","Die Nummern hinter BW verbinden unsere Aufgaben mit dem Bildungsplan Baden-Württemberg für die Klassen 5 und 6. Die Formulierungen und Lösungsbeispiele stammen von Ascent. Andere richtige Wege sind willkommen."));
+    table("Auf welcher Seite beginnt das Thema im jeweiligen Heft?",["Thema","Werkheft","Lösungen","Aufgaben"],rows)+
+    aside("An einem anderen Tag","Zieh eine Karte. Lass zuerst ohne Vorlage arbeiten. Hilfe und Lösungen auf S. "+firstCard+"–"+lastCard+".")+
+    aside("Woher die Aufgaben kommen","BW verweist auf den Bildungsplan Baden-Württemberg für Klasse 5 und 6. Die Aufgaben und Beispielwege stammen von Ascent. Andere richtige Wege sind willkommen."));
 }
 function ending(end){
   return page("beweis","6L · Literbeweis und Ausblick","Was die Tonne verschweigt",
@@ -68,8 +67,10 @@ function ending(end){
     answer(3,"Fange das überlaufende Wasser zusätzlich auf. Addiere diese Menge zur Zunahme in der Tonne. Alternativ ein ausreichend großes, anfangs leeres Messgefäß direkt unter den Auslass stellen."));
 }
 export function solutions(start,topics,index,end){
-  const pages=[observe(),opening(start,topics,index)];
+  // Reserve the index until both books and the card answers have folios.
+  const pages=[observe(),null],rows=[];
   for(const t of topics){
+    rows.push([t.id+" · "+t.title,index.get(t.id+"-1"),pages.length+1,t.tasks.length]);
     let n=0;
     for(const [to,headline,prompt] of cues[t.id]){
       const first=n+1;
@@ -85,11 +86,13 @@ export function solutions(start,topics,index,end){
     if(n!==t.tasks.length)throw Error("Lösungsweg fehlt in "+t.id);
   }
   pages.push(ending(end));
+  const firstCard=pages.length+1;
   for(let i=0;i<topics.length;i+=4){
     const cards=topics.slice(i,i+4).map(t=>answer(t.id,t.recall.solution,t.title,"","k-"+t.id));
     const hints=topics.slice(i,i+4).map(t=>[t.id,t.recall.hint]);
     pages.push(page("hinweise-"+i,"Karten · Nach dem Versuch","Eine kleine Hilfe",
       table("Nur den Hinweis zur gewählten Karte vorlesen.",["Karte","Erster Hinweis"],hints)+cards.join("")));
   }
+  pages[1]=opening(start,rows,firstCard,pages.length);
   return {title:"Lösungswege",label:"Lösungswege 6",pages};
 }

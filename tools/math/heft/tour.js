@@ -23,6 +23,7 @@ try{
     context.on("page",p=>p.on("pageerror",error=>errors.push(String(error))));
     await context.addInitScript(()=>{window.print=()=>window.printed=true;});
     const p=await context.newPage();
+    let checkedGuide=false;
     const fits=async page=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+" · "+page.url());
     const deep=locale==="de"&&calm===(width===390);
     const topics=deep?"ABCDEFGHIJKL":Array.from(new Set(["A",...fieldTrips.map(t=>t.topic.at(-1))])).join("");
@@ -49,8 +50,22 @@ try{
           }else assert.ok(await first.locator(".answer").count()>0);
           await first.evaluate(el=>el.scrollIntoView());
           await view.screenshot({path:dir+"/"+id+"-"+edition+(proof?"-weg":"")+".png"});
+          if(proof&&!checkedGuide){
+            const index=view.locator("#weg");
+            await index.screenshot({path:dir+"/"+id+"-verzeichnis.png"});
+            assert.ok(await index.locator("thead th").evaluateAll(cells=>cells.length>0&&cells.every(cell=>{
+              const range=document.createRange();
+              range.selectNodeContents(cell);
+              return range.getClientRects().length===1;
+            })),id+" · Verzeichnis");
+          }
           await view.emulateMedia({media:"print"});
-          assert.ok(await first.locator(".content").evaluate(el=>el.scrollHeight<=el.clientHeight+1));
+          if(!proof||!checkedGuide){
+            const overflow=await view.locator(".page .content").evaluateAll(nodes=>
+              nodes.filter(n=>n.scrollHeight>n.clientHeight+1).map(n=>n.closest(".page").id));
+            assert.deepEqual(overflow,[],id+" · "+view.url());
+            if(proof)checkedGuide=true;
+          }
           await view.close();
         }
       }
@@ -93,6 +108,7 @@ try{
         await doc.close();
       }
     }
+    assert.ok(checkedGuide,id+" · Lösungswege");
     await p.goto(address+"#7F");
     await p.locator(".paper").waitFor();
     assert.equal(await p.locator(".workbooks").count(),0);
