@@ -1,6 +1,7 @@
 import {seeds} from "./seeds.js";
+import {moth} from "./moth.js";
 
-export const rounds={saat:seeds};
+export const rounds={saat:seeds,falter:moth};
 
 // The first three questions belong to real prerequisite edges. Their
 // illustrations, answer parsers and help history are shared with grade 7.

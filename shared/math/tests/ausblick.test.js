@@ -5,6 +5,7 @@ import {approach} from "../../../tools/math/primer/approach.js";
 import {school} from "../../../tools/math/jahr/collect.js";
 import {probes} from "../../../tools/math/primer/index.js";
 import {rounds} from "../../../tools/math/ausblick/rounds.js";
+import {moth,stripAt} from "../../../tools/math/ausblick/moth.js";
 import {beansAt,seeds} from "../../../tools/math/ausblick/seeds.js";
 import {briefCheck} from "../tasks/brief-check.js";
 import {evaluate} from "../tasks/answer.js";
@@ -59,4 +60,21 @@ test("24 Bohnen bleiben einzeln verfolgbar und landen genau paarweise",()=>{
         assert.ok(Math.hypot(a.x-b.x,a.y-b.y)>a.radius+b.radius+3.99);
     }
   }
+});
+test("Die Faltlinie halbiert den Winkel und erhält in jeder Lage die Länge",()=>{
+  const [x0,y0]=stripAt(0);
+  const direction=([x,y])=>Math.atan2(x-x0,y0-y)*180/Math.PI;
+  const left=stripAt(4),right=stripAt(5,Math.PI);
+  assert.ok(Math.abs(direction(right)-direction(left)-68)<1e-10);
+  for(let i=0;i<=720;i++){
+    const [x,y,z]=stripAt(4,Math.PI*i/720);
+    assert.ok(Math.abs(Math.hypot(x-x0,y-y0,z)-4*64)<1e-10);
+  }
+  const end=stripAt(4,Math.PI);
+  assert.ok(Math.abs(direction(right)-direction(end))<1e-10);
+  assert.ok(Math.abs(Math.hypot(end[0]-right[0],end[1]-right[1])-64)<1e-10);
+  const result={half:"34",gap:"0,125",why:"line"};
+  assert.ok(evaluate(moth.fields,result).accepted);
+  for(const mistake of [{gap:"0"},{half:"68"},{why:"same"}])
+    assert.ok(!evaluate(moth.fields,{...result,...mistake}).accepted);
 });
