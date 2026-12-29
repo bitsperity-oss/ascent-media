@@ -1,5 +1,4 @@
 import { listening } from "../../shared/math/stage/orientation.js";
-import { probes } from "./primer/index.js";
 import { el } from "../../shared/math/stage/dom.js";
 import { briefCheck } from "../../shared/math/tasks/brief-check.js";
 import { states,responseForm } from "./response-form.js";
@@ -7,21 +6,26 @@ import { states,responseForm } from "./response-form.js";
 // Explanations and quick checks open in the real work window. Unsaved
 // writing survives the round trip in memory only. Neither typed answers
 // nor attempt states are part of the address or a server request.
-const practice=new Map();
 const link=(text,hash,cls="")=>el("a",{href:"#"+hash,class:cls},text);
 const keyOf=(topic,path)=>topic.id+"/"+path.from;
-function trial({topic,path}){
-  const key=keyOf(topic,path);
-  if(!practice.has(key))practice.set(key,briefCheck(probes[key].fields));
-  return practice.get(key);
+export function createPrimer(probes){
+  const practice=new Map();
+  function trial({topic,path}){
+    const key=keyOf(topic,path);
+    if(!practice.has(key))practice.set(key,briefCheck(probes[key].fields));
+    return practice.get(key);
+  }
+  return {
+    consult(gate){trial(gate).help();},
+    showPrimer(...args){return showPrimer(probes,trial,...args);}
+  };
 }
-export function consult(gate){trial(gate).help();}
 
 function reference(previous,gate){
   const {path,home}=gate;
   const work=previous.works.find(w=>w.id===path.work);
   const a=link("",home+"/"+work.id,"warm-book");
-  a.append(el("img",{src:"/cover/"+work.id,alt:""}),
+  a.append(el("img",{src:work.cover??"/cover/"+work.id,alt:""}),
     el("span",{},el("small",{},previous.id+" · "+work.format),el("strong",{},work.title)));
   const part=el("section",{class:"warm-reference"},el("h3",{},"Noch einmal ansehen"),a);
   if(path.quiz){
@@ -32,7 +36,7 @@ function reference(previous,gate){
   return part;
 }
 
-export function showPrimer(root,topics,gate,returning=false,preference){
+function showPrimer(probes,trial,root,topics,gate,returning,preference){
   const desk=listening(preference);
   const {topic,path}=gate;
   const list=topic.prepare,number=list.indexOf(path),next=list[number+1];

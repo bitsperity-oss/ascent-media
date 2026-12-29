@@ -76,7 +76,7 @@ function shelf(root,model,titles,art){
   return {destroy(){observer.disconnect();pending.clear();art.clear();}};
 }
 
-function task(root,model,item,titles,art,desk){
+function task(root,model,item,titles,art,desk,returnPath){
   const {card,section:chapter,set,i,back}=item;
   const {code,step,state}=card;
   const variant=chapter.sets.indexOf(set);
@@ -115,7 +115,8 @@ function task(root,model,item,titles,art,desk){
   const proceed=link(back?"Zur eigenen Aufgabe →":next?"Nächste Frage →":"Blatt ansehen →",onward,"warm-next");
   if(!back&&!next)proceed.href="#ende/"+item.hash;
   const more=el("div",{class:"other"});
-  const reference=el("p",{class:"warm-reference"},"In Ascent noch einmal ansehen · "+recall+" · "+titles[recall].title);
+  const caption="In Ascent noch einmal ansehen · "+recall+" · "+titles[recall].title;
+  const reference=el("p",{class:"warm-reference"},returnPath?link(caption,returnPath):caption);
   const response=responseForm({spec,state,desk,proceed,follow:"Zum Weiterdenken",step:next,report(){
     marks.forEach(show=>show());
     const other=state.shown&&state.assisted?model.detour(item):undefined;
@@ -148,26 +149,42 @@ function review(root,model,item){
   section.append(el("p",{class:"warm-source"},"„Selbstständig“ bedeutet, dass es hier ohne Hilfe geklappt hat. Prüfe deinen Weg auch nach einer Pause an einem anderen Beispiel."));
   start(root,section,heading);
 }
+// The exercise sheets and the complete year share the same in-memory
+// notebook. Navigating away releases sound and drawings, not the answers.
+export function workbookSession(titles,preference,{linked=false}={}){
+  const model=exercises(),art=studio();
+  function open(raw){
+    const end=raw.startsWith("ende/");
+    const item=model.open(end?raw.slice(5):raw);
+    if(!item&&raw!==overview)return;
+    const recall=item&&further[item.card.step.idea][0];
+    return {recall,show(root){
+      const desk=item&&!end?listening(preference):undefined;
+      let page;
+      if(!item)page=shelf(root,model,titles,art);
+      else if(end)review(root,model,item);
+      else page=task(root,model,item,titles,art,desk,linked?"ansehen/"+raw:undefined);
+      return {destroy(){page?.destroy();desk?.close();}};
+    }};
+  }
+  return {open,destroy(){art.clear();}};
+}
+
 export function mountWorkbook(titles){
   const root=document.getElementById("guide");
-  let page,model,art,desk,tone=true;
+  let page,book,tone=true;
   function show(){
-    page?.destroy();page=undefined;
-    const raw=location.hash.slice(1),end=raw.startsWith("ende/");
-    const item=model.open(end?raw.slice(5):raw);
-    if(!item)page=shelf(root,model,titles,art);
-    else if(end)review(root,model,item);
-    else page=task(root,model,item,titles,art,desk);
+    page?.destroy();
+    page=(book.open(location.hash.slice(1))??book.open(overview)).show(root);
   }
   function begin(){
-    model=exercises();art=studio();
-    desk=listening({get:()=>tone,set:value=>{tone=value;}});
+    book=workbookSession(titles,{get:()=>tone,set:value=>{tone=value;}});
     show();
   }
-  window.addEventListener("hashchange",()=>{if(model)show();});
+  window.addEventListener("hashchange",()=>{if(book)show();});
   window.addEventListener("pagehide",()=>{
-    page?.destroy();art?.clear();desk?.close();
-    page=art=model=desk=undefined;
+    page?.destroy();book?.destroy();
+    page=book=undefined;
     root.replaceChildren();
   });
   window.addEventListener("pageshow",event=>{if(event.persisted)begin();});

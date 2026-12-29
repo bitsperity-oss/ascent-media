@@ -6,7 +6,7 @@ const link=(text,path,cls="")=>el("a",{href:"#"+path,class:cls},text);
 const sheet=(text,name)=>el("a",{href:"/heft/6/"+name,rel:"noopener noreferrer",target:"_blank"},text);
 const workbook=()=>el("a",{href:"/heft/6/Werkstatt-6.html",download:"Werkstatt-6.html"},
   "Werkstatt für unterwegs · 60 Aufgaben herunterladen");
-const cover=id=>el("img",{src:"/cover/"+id,alt:"",loading:"lazy",width:240,height:150});
+const cover=work=>el("img",{src:work.cover??"/cover/"+work.id,alt:"",loading:"lazy",width:240,height:150});
 const fold=(title,text)=>el("details",{},el("summary",{},title),el("p",{},text));
 const titleNode=title=>el("h2",{tabindex:"-1"},title);
 let data;
@@ -73,7 +73,7 @@ function watch(week,topic){
     el("p",{},"Du kannst mit jedem Werk starten. Die Wiedergabe endet nach dieser Liste."),items);
   for(const work of works){
     const a=link("",home(week.number)+"/"+work.id);
-    a.append(cover(work.id),el("div",{},el("small",{},workCode(work.id)+" · "+work.format),el("h4",{},work.title)));
+    a.append(cover(work),el("div",{},el("small",{},workCode(work.id)+" · "+work.format),el("h4",{},work.title)));
     items.append(el("li",{},a));
   }
   return section;

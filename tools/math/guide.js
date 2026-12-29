@@ -20,7 +20,7 @@ function nav(title,name){
 const fmt=value=>value.toLocaleString("de-DE",{maximumFractionDigits:4});
 let strand=0;
 
-export function showValley(root,topics,initial){
+export function showValley(root,topics,initial,script){
   const layout=el("div","","valley");
   const map=el("section","","atlas");
   const picture=el("div","","landscape");
@@ -97,7 +97,7 @@ export function showValley(root,topics,initial){
       el("h2",start?.title??title),el("p",start?.intro??scene),actions);
     paintSteps();
     if(art)art.go(grade);
-    else art=landscape(canvas,grade);
+    else art=landscape(canvas,grade,script);
   }
   display(initial);
   return {display,destroy:()=>art.destroy()};
@@ -111,7 +111,10 @@ let limit=12,selected;
 export async function makeFinder(topics){
   const response=await fetch("/descriptions");
   if(!response.ok)throw new Error("Die lokalen Werkbeschreibungen fehlen.");
-  const rows=records(topics,await response.json());
+  return finderFor(topics,await response.json());
+}
+export function finderFor(topics,descriptions){
+  const rows=records(topics,descriptions);
   return root=>{
     const heading=el("h2","Mathematik finden");
     const searchbox=el("search","","finder");
@@ -119,7 +122,7 @@ export async function makeFinder(topics){
     const query=el("input");
     query.type="search";
     query.autocomplete="off";
-    query.placeholder="Thema, Titel, 6A13, 7F, 97H20 …";
+    query.placeholder=topics.some(t=>t.grade==="7")?"Thema, Titel, 6A13, 7F, 97H20 …":"Thema, Titel, 6A13, 6F, 97H20 …";
     query.value=filters.query;query.maxLength=100;
     label.append(query);
     searchbox.append(label);
@@ -153,7 +156,7 @@ export async function makeFinder(topics){
     };
     function card({work,topic,summary,place,msc}){
       const li=el("li"),a=link("fund/"+work.id,"","hit");
-      const img=Object.assign(el("img"),{src:"/cover/"+work.id,alt:"",loading:"lazy"});
+      const img=Object.assign(el("img"),{src:work.cover??"/cover/"+work.id,alt:"",loading:"lazy"});
       const name=el("strong",work.title);
       const note=el("small",(workCode(work.id)??topic.id)+" · "+work.mode+" · "+work.format+" · "+Math.ceil(work.seconds/60)+" min");
       const desc=el("p",summary);

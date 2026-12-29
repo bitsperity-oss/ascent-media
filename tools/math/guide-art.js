@@ -7,7 +7,7 @@ import { firstGrade,views } from "./guide-index.js";
 
 export const mapSize=[2.25,1.25];
 export const windowAt=mapWindow(mapSize);
-export function landscape(canvas,grade){
+export function landscape(canvas,grade,script="/guide-map.js"){
   const width=Math.ceil(canvas.getBoundingClientRect().width*(window.devicePixelRatio||1)/9)*9;
   const options={last:views.length-1,margin:1.16,size:mapSize,resolution:Math.max(900,Math.min(1620,width*2))};
   const travel=mapFlight(grade-firstGrade,options),tiles=new Map();
@@ -38,7 +38,7 @@ export function landscape(canvas,grade){
   async function fallback(key){
     // Keep a working map on browsers without transferable canvases.
     if(!paint){
-      const renderer=await import("/guide-map.js");
+      const renderer=await import(script);
       if(disposed)return;
       paint=renderer.renderMap(options);
     }
@@ -63,7 +63,7 @@ export function landscape(canvas,grade){
   motion.addEventListener("change",motionChanged);
   if(typeof Worker==="function"&&typeof OffscreenCanvas==="function"){
     try{
-      worker=new Worker("/guide-map.js",{type:"module"});
+      worker=new Worker(script,{type:"module"});
       worker.onmessage=event=>receive(event.data);
       worker.onerror=event=>{
         event.preventDefault();

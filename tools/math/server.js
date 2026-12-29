@@ -1,10 +1,10 @@
 // Read-only local player. Only the catalogue, built packages and the SDK window are served.
 import { readFile,readdir } from "node:fs/promises";
 import { createServer } from "node:http";
-import { relative,join,sep } from "node:path";
+import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
-import { pack,isWorkFile } from "@bitsperity/ascent-work";
+import { readWork } from "./read-work.js";
 import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window";
 import { load } from "../../vision/mathematik/plan.mjs";
 import { paper } from "./paper.js";
@@ -39,7 +39,7 @@ const staticFiles=new Map([
 
 // The overview is optional. Only build fixed entry points on first
 // use. No source path, arbitrary import or user search term comes from a URL.
-const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer.js"],["/walk.js","./lernprobe/show.js"],
+const guides=new Map([["/guide.js","./guide.js"],["/guide-map.js","./guide-map.js"],["/primer.js","./primer/all.js"],["/walk.js","./lernprobe/show.js"],
   ["/wochen.js","./wochen/show.js"]]);
 async function compile(entry){
   const source=fileURLToPath(new URL(entry,import.meta.url));
@@ -61,17 +61,7 @@ async function describe(ids){
 }
 
 async function prepare(id) {
-  const dir=join(root,id);
-  const files=new Map();
-  for(const entry of await readdir(dir,{recursive:true,withFileTypes:true})){
-    if(!entry.isFile()) continue;
-    const path=join(entry.parentPath,entry.name);
-    const key=relative(dir,path).split(sep).join("/");
-    if(isWorkFile(key)) files.set(key,await readFile(path));
-  }
-  const packed=await pack(files);
-  if(packed.notes.length) throw new Error(packed.notes.join("\n"));
-  return encodeParcel(packed);
+  return encodeParcel(await readWork(join(root,id)));
 }
 
 export async function player({preview=[],port=0}={}) {
