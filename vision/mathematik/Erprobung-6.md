@@ -222,6 +222,12 @@ Zeichnet einen Steg von 16 Kästchen Länge. Ein Kästchen steht für einen Mete
 
 Nach der Messung von 7 m bei Stelle 6 die alte Linie stehen lassen. „Wie groß ist das neue Stück? Zeig mir an deiner Zeichnung, was bei dir rechtwinklig aufeinandersteht.“ Die senkrechte Zusatzstrecke von 2 m wird zur gemeinsamen Grundseite. Links und rechts liegen die Spitzen waagerecht je 2 m von der Geraden entfernt. Der linke Lotfuß liegt auf der Verlängerung. Vor Sekunde 146 fragen, ob eine weitere Messung die Karte wieder auf 56 m² bringen könnte. Am Schluss mit einem Bleistift einen kleinen Bogen zwischen zwei Punkten zeichnen. Welche Aussage über die echte Bucht bleibt jetzt noch sicher?
 
+**Eine Messung vor dem Nebel · 6I15**
+
+Legt Transparentpapier auf Karopapier. Bei Meter 0, 4, 8, 12 tragt ihr die Breiten 0, 4, 4, 0 ein. Zeichnet auf zwei Blätter verschiedene Uferlinien durch dieselben Punkte. Pro Blatt dürft ihr einen neuen Eckpunkt einfügen. „Du darfst einmal messen. Wo könntest du beide Zeichnungen auseinanderhalten? Welche Breite erwartest du auf jedem Blatt?“ Wer die Marke 2 oder 10 in der Bildschirmaufgabe wählt, kann mit einem Stift zeigen, was an dieser Stelle passiert. Legt danach das Ergebnis aus dem Messbuch vor. Bei Meter 5 sind es 5 m. Genügt das für eine Zusage von mindestens 35 m²?
+
+Lasst beim letzten Teich den ersten Entwurf auch dann liegen, wenn er die Fläche verändert. „Was hast du gleich groß gemacht, die Breitenänderungen oder die Dreiecke?“ Bei den Grundseiten 6 m und 4 m gleichen sich zum Beispiel eine Verbreiterung um 1 m und eine Verengung um 1,5 m aus. Die Tauschstücke haben je 3 m². Bei umgekehrten Vorzeichen bleibt die Rechnung gültig.
+
 **Die letzte Rolle vom Bootshaus**
 Schneidet wie für **6I13** ein Rechteck von 4 cm mal 3 cm entlang der Diagonalen durch. Ihre Länge von 5 cm dürft ihr nachmessen. Ein Zentimeter auf dem Tisch steht für einen Meter am Steg. Legt die beiden Dreiecke Kante an Kante. Um welche Form passt ein Faden von 15 cm? Die beiden Einzelränder messen zusammen 24 cm. Je nach Naht bleiben außen 18, 16 oder 14 cm. Bei der längsten Naht ist 1 cm Faden übrig. „Wofür wären 19 cm genau richtig?“ Sie reichen für die 14 cm außen und für einmal 5 cm in der Mitte. Lasst das Kind die beiden verschwundenen Kanten wieder auseinanderziehen und zeigen, warum dieselben 12 cm² Papier jetzt mehr Rand haben.
 

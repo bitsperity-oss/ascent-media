@@ -1,0 +1,32 @@
+{
+  "name": "m06i15",
+  "title": {
+    "de": "Eine Messung vor dem Nebel"
+  },
+  "kind": "simulation",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 8.433333333333334,
+  "summary": {
+    "de": "Zwei Karten, eine letzte Messung. Wo kannst du sie unterscheiden? Entwirf im Schulgarten ein neues Ufer mit derselben Wasserfläche."
+  },
+  "description": {
+    "de": "Du wählst am Steg eine Messstelle und sagst für zwei Uferlinien die Breiten voraus. Eine Notiz aus dem Messbuch passt zu mehreren Karten. Du prüfst, ob die Schule mit mindestens 35 Quadratmetern planen kann. Zum Schluss gestaltest du ein eigenes Ufer. Zwei Dreiecke sollen je gleich viel Wasserfläche geben und nehmen."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

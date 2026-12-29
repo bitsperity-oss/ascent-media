@@ -1084,6 +1084,14 @@
           "brief": "Mit Loten vom Steg aus eine Bucht durch Dreiecke und Trapeze annähern. Zwei neue Messungen ändern die Form und heben sich in der Fläche auf. Warum bleibt ein Schätzwert?"
         },
         {
+          "id": "m06i15",
+          "title": "Eine Messung vor dem Nebel",
+          "format": "K",
+          "seconds": 506,
+          "field": "length",
+          "brief": "Mit einer frei gewählten Messstelle zwei Uferkarten unterscheiden. Am selben Messprotokoll Schätzungen von 34 und 36 m² begründen. Zwei verschieden breite Abschnitte so verändern, dass sich die Flächen ausgleichen."
+        },
+        {
           "id": "m06i07",
           "title": "Ein Rad rollt genau einmal",
           "format": "E",
