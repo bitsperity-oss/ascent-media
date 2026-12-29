@@ -16,7 +16,9 @@ export function soundtrack(sound,events){
       live=true;
     }
     previous=t;rate=speed;
-    while(index<events.length&&events[index][0]<=t+.18*rate){
+    // The longer sixth-grade bank decodes during the first frames.
+    // Schedule its opening from the play gesture, even on a slow paint.
+    while(index<events.length&&events[index][0]<=t+(import.meta.six?.46:.18)*rate){
       const [when,kind,pan=0,to=pan,level=.8,pitch=1]=events[index++];
       const lag=(when-t)/rate;
       if(lag<-.055)continue;

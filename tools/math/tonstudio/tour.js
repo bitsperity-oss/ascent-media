@@ -83,7 +83,9 @@ try{
     await frame.waitForFunction(()=>window.track?.currentTime>.42&&window.events.length);
     let status=await audit();
     assert.equal(status.plays,1);
-    assert.deepEqual(status.events[0],[2,...gestures.wind]);
+    const [channels,from,length]=status.events[0],[offset,duration]=gestures.wind;
+    assert.equal(channels,2);
+    assert.ok(from>=offset&&length>.4&&Math.abs(from+length-offset-duration)<.001,JSON.stringify(status));
     assert.ok(Math.abs(status.picture-status.time)<.36);
     await press("Pause");
     status=await audit();
@@ -112,6 +114,15 @@ try{
     assert.ok(await find(".spoken").count()>6);
     await layout("schrift");
     await press("Erzählstimme");
+    await enter("m06a01");
+    await press("Einstieg anhören");
+    await frame.waitForFunction(()=>window.track?.currentTime>.15);
+    await press("Fünfer");
+    await frame.waitForFunction(()=>window.events.length);
+    assert.ok((await audit()).paused);
+    assert.deepEqual((await audit()).events[0],[2,...gestures.scatter]);
+    await press("Zehner");
+    await frame.waitForFunction(wanted=>window.events.some(([,offset])=>offset===wanted),gestures.scatter2[0]);
     await enter("m06a03");await layout("frage");
     await press("Einstieg anhören");
     await frame.waitForFunction(()=>window.track?.currentTime>.15);

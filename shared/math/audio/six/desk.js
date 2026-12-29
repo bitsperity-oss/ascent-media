@@ -1,4 +1,5 @@
 import {gestures} from "./gestures.js";
+import {mixer,variations} from "./mix.js";
 import {narrator} from "./speech.js";
 
 // One stereo recording per work, decoded once and only after a gesture.
@@ -9,11 +10,11 @@ async function local(decoder){
   if(!file.ok)throw Error("Geräusche fehlen.");
   return decoder.decodeAudioData(await file.arrayBuffer());
 }
-const clamp=v=>Math.max(-1,Math.min(1,v));
 export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>document.hidden,load=local}={}){
   const active=new Set(),pending=new Set();
   let context,bus,buffer,voice,blocked=false,closed=false;
-  let checks=0,taps=0,lastTap=-1,under=false;
+  const eventFor=variations();
+  let lastTap=-1,under=false;
   let loading=false,removeWarmup;
   function decode(decoder){
     if(loading)return;
@@ -35,13 +36,8 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
     if(!enabled||closed||blocked||hidden())return false;
     try{
       if(!context){
-        const desk=context=create();
-        const limit=desk.createDynamicsCompressor();
-        limit.threshold.value=-9;limit.knee.value=6;limit.ratio.value=8;
-        limit.attack.value=.003;limit.release.value=.17;
-        bus=desk.createGain();bus.gain.value=under?.47:.9;
-        bus.connect(limit).connect(desk.destination);
-        decode(desk);
+        context=create();bus=mixer(context,under);
+        decode(context);
       }
       if(context.state==="suspended")context.resume().catch(()=>{});
       return context.state!=="closed";
@@ -50,7 +46,7 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
   function duck(on){
     if(under===on)return;
     under=on;
-    if(bus&&!closed)bus.gain.setTargetAtTime(on?.47:.9,context.currentTime,on?.04:.17);
+    if(bus&&!closed)bus.duck(on,context.currentTime);
   }
   function hush(item){
     active.delete(item);
@@ -64,31 +60,20 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
     for(const item of active)if(!layer||layer===item.layer)hush(item);
     if(!layer)voice?.pause();
   }
-  function play({name,time,level,pan,to,speed,layer}){
-    // A verdict waits for the bank unless another answer or step
-    // superseded it. Old movement sounds should never play on catch-up.
-    if(closed||!enabled||hidden()||(layer!=="answer"&&time<context.currentTime-.35))return;
+  function play(event){
+    if(closed||!enabled||hidden())return;
+    const {layer,time,name,speed}=event,late=context.currentTime-time;
+    // Feedback belongs to the current answer. A measured attack belongs
+    // to the picture. Only long backgrounds can fade into an ongoing scene.
+    if(layer==="film"&&(name==="string"||name==="thunder")&&late>.055)return;
+    if(layer!=="answer"&&late>.35){
+      if(layer!=="film"||!["wind","flow","rain"].includes(name))return;
+      if((late+.4)*speed>=gestures[name][1])return;
+      event={...event,skip:late*speed};
+    }
     try{
-      const [offset,length]=gestures[name];
-      const at=Math.max(context.currentTime,time);
-      const source=context.createBufferSource(),gain=context.createGain();
-      const panner=context.createStereoPanner?.();
-      source.buffer=buffer;
-      source.playbackRate.value=speed;
-      gain.gain.value=Math.min(1,level);
-      source.connect(gain);
-      if(panner){
-        panner.pan.setValueAtTime(clamp(pan),at);
-        if(to!==pan)panner.pan.linearRampToValueAtTime(clamp(to),at+length/speed);
-        gain.connect(panner).connect(bus);
-      }else gain.connect(bus);
       if(active.size>=9)hush(active.values().next().value);
-      const item={source,gain,layer};
-      source.onended=()=>{
-        active.delete(item);
-        source.disconnect();gain.disconnect();panner?.disconnect();
-      };
-      source.start(at,offset,length);
+      const item=bus.play(buffer,event,ended=>active.delete(ended));
       active.add(item);
     }catch{blocked=true;}
   }
@@ -96,10 +81,8 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
     if(closed||!enabled||blocked||!context||hidden()||context.state==="closed")return;
     if(!Object.hasOwn(gestures,name)||![delay,level,pan,to,speed].every(Number.isFinite)||level<=0||speed<=0)return;
     const time=context.currentTime+Math.max(0,delay);
-    if(name==="tap"){
-      if(taps++%2)name="tap2";
-    }else if(name==="check")name=["check","check2","check3"][checks++%3];
-    const event={name,time,level,pan,to,layer,speed:Math.max(.45,Math.min(2,speed))};
+    if(layer==="hand")voice?.leaveQuestion();
+    const event=eventFor({name,time,level,pan,to,layer,speed});
     if(buffer)play(event);
     else if(pending.size<16)pending.add(event);
   }

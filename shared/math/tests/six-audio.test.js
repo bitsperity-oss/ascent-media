@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {existsSync,readFileSync as read} from "node:fs";
 import test from "node:test";
 import {contacts} from "../audio/six/desk.js";
+import {variations} from "../audio/six/mix.js";
 import {voiceTimes} from "../audio/six/speech.js";
 import {gestures} from "../audio/six/gestures.js";
 import {plucks,pitch} from "../../../src/m06d11/notes.js";
@@ -93,6 +94,22 @@ test("pluck rates correspond to the visible string lengths, thunder arrives afte
   assert.ok(storm.every(([at])=>!(at>=9&&at<18||at>=35&&at<41)));
 });
 
+test("foley varies between gestures without changing the score or measured sounds",()=>{
+  const next=variations();
+  const play=(name,speed=1)=>next({name,time:3,pan:-.22,to:.43,level:.4,speed,layer:"film"});
+  for(const name of ["water","stone","line","drop","paper","tap","turn","lock","snip","scatter"]){
+    const first=play(name),second=play(name),third=play(name,.91);
+    assert.deepEqual([first.name,second.name,third.name],[name,name+"2",name]);
+    assert.ok(Object.hasOwn(gestures,second.name));
+    assert.deepEqual({...second,name,speed:1},first);
+    assert.equal(third.speed,.91);
+  }
+  for(const name of ["string","thunder","glint"]){
+    for(const speed of [1,1,.5,.75,1,1.125])assert.deepEqual(play(name,speed),
+      {name,time:3,pan:-.22,to:.43,level:.4,speed,layer:"film"});
+  }
+});
+
 function studio(){
   let resolve,count=0;
   const decoded=new Promise(done=>{resolve=done;});
@@ -127,6 +144,22 @@ test("slow decoding keeps just the latest verdict, cancels scrubs and rotates th
   desk.toggle();desk.act("check");desk.destroy();
   assert.equal(stops.length,3);
   assert.equal(starts.length,3);
+});
+
+test("a cold start can join the wind but never echo a late flash or pluck",async()=>{
+  const {desk,starts,open}=studio();
+  desk.enable();
+  desk.cue("wind",{layer:"film",delay:.2,speed:.9});
+  desk.cue("paper",{layer:"film",delay:.1});
+  desk.cue("thunder",{layer:"film",delay:.8});
+  desk.cue("string",{layer:"film",delay:.9});
+  await open();
+  const [offset,length]=gestures.wind;
+  assert.equal(starts.length,1);
+  assert.equal(starts[0][0],1);
+  assert.ok(Math.abs(starts[0][1]-(offset+.72))<1e-6);
+  assert.ok(Math.abs(starts[0][2]-(length-.72))<1e-6);
+  desk.destroy();
 });
 
 test("leaving or muting a work while loading discards even delayed audio",async()=>{

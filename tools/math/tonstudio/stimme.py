@@ -139,7 +139,9 @@ def print_work(name, takes, work, draft):
         margin = until - at - len(samples)/RATE
         if margin < .10:
             raise ValueError(f"{name} bei {at} · Fehlender Platz {margin:.3f} · {key}")
-        delay = min(.34 if film else .07, margin*.44)
+        # A listener needs the attack of the real string in the clear.
+        pluck = name == "d11" and at in (15, 75, 87)
+        delay = min(.34 if film and not pluck else .07, margin*.44)
         start = round((at+delay)*RATE)
         stop = start + len(samples)
         track[start:stop] = level(samples)
