@@ -5,6 +5,7 @@ import {approach} from "../../../tools/math/primer/approach.js";
 import {school} from "../../../tools/math/jahr/collect.js";
 import {probes} from "../../../tools/math/primer/index.js";
 import {rounds} from "../../../tools/math/ausblick/rounds.js";
+import {sail,sailPlan} from "../../../tools/math/ausblick/sail.js";
 import {winter,paintBox} from "../../../tools/math/ausblick/winter.js";
 import {moth,stripAt} from "../../../tools/math/ausblick/moth.js";
 import {beansAt,seeds} from "../../../tools/math/ausblick/seeds.js";
@@ -41,6 +42,7 @@ test("Die Runden führen zur wirklichen Vorwissensfrage und nur zu deren früher
       assert.equal(check.status(),"solo");
     }
   }
+  assert.deepEqual([...seen].sort(),topics.filter(t=>/^6[A-L]$/.test(t.id)).map(t=>t.id).sort());
   for(const bad of ["ausblick/6/saat/0","ausblick/6/saat/4/m06k09","ausblick/6/saat/5",
     "ausblick/6/saat/2/m06a11","ausblick/6/saat/2/m06e02/mehr","ausblick/6/","ausblick/7"])
     assert.equal(approach(bad,topics),undefined,bad);
@@ -95,4 +97,20 @@ test("Die Tische ändern sich, die Töpfchen und die verschenkten zwölf bleiben
   assert.ok(evaluate(winter.fields,numbers).accepted);
   for(const mistake of [{morning:"-6,5"},{all:"36"},{all:"45"},{all:"32"},{six:"8"}])
     assert.ok(!evaluate(winter.fields,{...numbers,...mistake}).accepted);
+});
+test("Das Regensegel behält beim Scheren Fläche, Zufluss und Überlauf",()=>{
+  for(let i=0;i<=400;i++){
+    for(const height of [3,2]){
+      const {triangle:[a,b,c],area,water}=sailPlan(i/100,height);
+      const measured=Math.abs((b[0]-a[0])*(c[1]-a[1])-(c[0]-a[0])*(b[1]-a[1]))/2;
+      assert.equal(measured,area);
+      assert.equal(water.inlet.number(),120/(15*10)*10*measured);
+      assert.equal(water.available.number(),32);
+      assert.equal(water.overflow.number(),height===2?0:16);
+    }
+  }
+  const numbers={depth:"120 / 15",area:"4*3/2",excess:"48-32"};
+  assert.ok(evaluate(sail.fields,numbers).accepted);
+  for(const mistake of [{depth:"0,8"},{area:"12"},{excess:"32"},{excess:"48"}])
+    assert.ok(!evaluate(sail.fields,{...numbers,...mistake}).accepted);
 });

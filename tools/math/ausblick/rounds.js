@@ -1,8 +1,9 @@
 import {seeds} from "./seeds.js";
 import {moth} from "./moth.js";
 import {winter} from "./winter.js";
+import {sail} from "./sail.js";
 
-export const rounds={saat:seeds,falter:moth,frost:winter};
+export const rounds={saat:seeds,falter:moth,frost:winter,segel:sail};
 
 // The first three questions belong to real prerequisite edges. Their
 // illustrations, answer parsers and help history are shared with grade 7.
