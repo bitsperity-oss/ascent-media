@@ -1,0 +1,92 @@
+[
+  [
+    0,
+    0.312,
+    8.602,
+    "Der See sinkt gleichmäßig. Zwei Zentimeter in jeder Stunde. Wir legen die Null genau auf den Wasserstand von jetzt."
+  ],
+  [
+    9,
+    9.34,
+    15.92,
+    "Eine Stunde später sind wir zwei Zentimeter tiefer. Die Änderung pro Stunde ist minus zwei."
+  ],
+  [
+    17,
+    17.34,
+    22.46,
+    "Drei Stunden später? Dreimal minus zwei. Sechs Zentimeter tiefer."
+  ],
+  [
+    25,
+    25.34,
+    30.98,
+    "Noch mal zurück auf Anfang. Keine Zeit vergangen. Kein Unterschied zu jetzt."
+  ],
+  [
+    34,
+    34.34,
+    41.95,
+    "Spul mal eine Stunde zurück. Dafür schreiben wir minus eins. Stand das Wasser damals höher oder tiefer?"
+  ],
+  [
+    45,
+    45.34,
+    53.74,
+    "Und vor drei Stunden? Für jede Stunde, die du zurückgehst, steigt der Wasserstand in unserem Film um zwei Zentimeter."
+  ],
+  [
+    55,
+    55.34,
+    62.33,
+    "Sechs Zentimeter höher. Das eine Minus steht für den Blick zurück. Das andere für das Sinken."
+  ],
+  [
+    65,
+    65.34,
+    67.81,
+    "Lies die Tabelle von rechts nach links."
+  ],
+  [
+    75,
+    75.34,
+    83.43,
+    "Das klappt sogar über die Null hinaus. Können wir auch ohne den See begründen, warum minus mal minus positiv ist?"
+  ],
+  [
+    86,
+    86.34,
+    94.23,
+    "Drei und minus drei ergeben null. Multiplizierst du diese Summe mit minus zwei, muss wieder null herauskommen."
+  ],
+  [
+    96,
+    96.34,
+    105.51,
+    "Nach dem Verteilungsgesetz darfst du jeden Teil der Summe einzeln mit minus zwei multiplizieren. Dann addierst du beide Ergebnisse."
+  ],
+  [
+    106,
+    106.34,
+    112.68,
+    "Dreimal minus zwei ist minus sechs. Was musst du dazugeben, damit die Summe null ist?"
+  ],
+  [
+    115,
+    115.34,
+    120.6,
+    "Genau. Plus sechs. Das zweite Produkt kann also nur plus sechs sein."
+  ],
+  [
+    123,
+    123.34,
+    131.95,
+    "Statt drei und zwei kannst du beliebige positive Zahlen nehmen. Die beiden Produkte müssen sich immer gegenseitig aufheben."
+  ],
+  [
+    133,
+    133.34,
+    141.45,
+    "Und am See? Wir starten sechs Zentimeter höher. Drei Stunden lang sinkt das Wasser. Da ist unsere Null wieder."
+  ]
+]
