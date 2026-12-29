@@ -854,6 +854,14 @@
           "brief": "Eine Meldung der Schülerzeitung prüfen. Aus einem Viertel und drei Achteln werden 25 und 37,5 Prozent. Den Abstand von 12,5 Prozentpunkten und den relativen Anstieg um die Hälfte unterscheiden. An drei Sitzplänen nachweisen, warum daraus keine eindeutige neue Anzahl folgt."
         },
         {
+          "id": "m06g15",
+          "title": "Vor dem Druck",
+          "format": "T",
+          "seconds": 550,
+          "field": "percent",
+          "brief": "Mit einer eigenen Achtervorlage die geänderte Anzahl der Schattenplätze bestimmen und eine Zeitungsmeldung prüfen. Einen zweiten Hof entwerfen. Dieselbe Frage nach dem Grundwert auf Jahreszinsen übertragen und eine Behauptung mit einem eigenen Anfangsbetrag widerlegen."
+        },
+        {
           "id": "m06g11",
           "title": "Die Saat für zwölf Reihen",
           "format": "P",

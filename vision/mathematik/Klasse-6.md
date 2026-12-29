@@ -68,6 +68,10 @@ Die Gesamtmessung verknüpft diesen Weg mit dem Runden aus **6E09**. Bei gleiche
 
 Die Reihenfolge der Themen hat eine Funktion. **6G10** klärt am Preis, was als Grundwert zählt. In **6G14** bleibt die Gesamtzahl offen. **6K04** vergleicht später tatsächlich beobachtete Gruppen mit bekannten Gesamtzahlen. In **7E07** formulieren die Lernenden zwei Überschriften selbst und untersuchen zusätzlich die umgekehrte Änderung.
 
+In **6G15** kommen die fehlenden Daten an. Von 40 Plätzen liegen 15 im Schatten. Die Anzahl ist gegenüber den früheren 12 um ein Viertel gestiegen, der Anteil gegenüber dem früheren Viertel um die Hälfte. Alle 56 Bildvorlagen mit drei Markierungen zeigen denselben Anteil. Die tatsächliche Lage der Schattenplätze bleibt unbekannt. Das Kind erfindet anschließend einen Hof, der die Behauptung des Lesers widerlegt.
+
+Die zweite Meldung greift den einfachen Jahreszins aus [M6 3.1](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) auf. Beide Fälle betreffen ein volles Jahr ohne weitere Zahlungen. Bei gleichen Anfangsbeträgen wachsen die Zinsen von acht auf zwölf Euro. Der Vergleich der beiden Endbeträge liefert einen anderen Bezug. Die letzte Aufgabe lässt den Anfangsbetrag selbst variieren. Vier Beträge führen unter den vereinbarten Bedingungen zu einem Gegenbeispiel. Zinseszins folgt erst in **8A04**.
+
 ### Wenn die Überschrift die Rechnung nicht verrät
 
 Bei der Einführung bleibt Zeit für mehrere Aufgaben mit demselben Verfahren. Später geht es um die Entscheidung zwischen bekannten Wegen. Eine [randomisierte Unterrichtsstudie von Rohrer, Dedrick, Hartwig und Cheung](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=2) untersuchte gemischte Übungsfolgen in 54 siebten Klassen. Die Gruppe mit mehr Wechseln schnitt in einem späteren Test besser ab. Die [Einschränkungen der Autoren](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=22) betreffen unter anderem die erste Übung eines neuen Verfahrens und die Rückmeldung. Für unsere sechste Klasse ist das ein Anlass zur Erprobung. Wie gut diese konkreten Aufgaben wirken, ist noch offen.
