@@ -1,0 +1,32 @@
+{
+  "name": "m06i14",
+  "title": {
+    "de": "Zwei Karten für die Schilfbucht"
+  },
+  "kind": "film",
+  "place": [
+    "Science",
+    "Mathematics",
+    "Geometry",
+    "Length and Area"
+  ],
+  "tags": [
+    "msc2020-97g30"
+  ],
+  "minutes": 3.35,
+  "summary": {
+    "de": "Wir messen eine Bucht vom Steg aus. Mehr Messstellen, eine neue Karte und wieder dieselbe Fläche. Hat der Steg uns getäuscht?"
+  },
+  "description": {
+    "de": "Am geraden Steg teilen wir die Schilfbucht in Dreiecke und Trapeze. Zwei neue Messungen verändern die Karte. Durch einen Schnitt und bewegliche Dreiecksspitzen finden wir die Fläche, die jeweils dazukommt oder wegfällt. Am Ende untersuchen wir unter der Lupe, was der Schätzwert über die wirkliche Bucht verrät."
+  },
+  "languages": [
+    "de"
+  ],
+  "preview": "preview.jpg",
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-4.0 AND OFL-1.1"
+}

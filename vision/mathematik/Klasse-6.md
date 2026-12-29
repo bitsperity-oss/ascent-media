@@ -72,6 +72,12 @@ In **6G15** kommen die fehlenden Daten an. Von 40 Plätzen liegen 15 im Schatten
 
 Die zweite Meldung greift den einfachen Jahreszins aus [M6 3.1](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) auf. Beide Fälle betreffen ein volles Jahr ohne weitere Zahlungen. Bei gleichen Anfangsbeträgen wachsen die Zinsen von acht auf zwölf Euro. Der Vergleich der beiden Endbeträge liefert einen anderen Bezug. Die letzte Aufgabe lässt den Anfangsbetrag selbst variieren. Vier Beträge führen unter den vereinbarten Bedingungen zu einem Gegenbeispiel. Zinseszins folgt erst in **8A04**.
 
+### Was eine Karte verspricht
+
+Nach dem Trapez in **6I06** folgt in Woche 26 die Schilfbucht **6I14**. [LehrplanPLUS Bayern, M6 2.1](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/mathematik) verlangt, Flächen mit geeigneten Figuren näherungsweise zu bestimmen und die Wahl des Modells zu prüfen. Am Steg gilt für jedes Teilstück die gleiche Frage. Wie breit ist es an beiden Enden und wie weit liegen die Messstellen auseinander? An der Spitze wird aus dem Trapez ein Dreieck.
+
+Der Film trennt drei Ebenen. Die Breite am neuen Messpunkt lässt sich für die erste Karte genau ausrechnen. Die Breite der Bucht muss man dort erst messen. Mit der neuen Breite ändert sich die Fläche der Karte um zwei Dreiecksflächen. Der Unterschied der Breiten ist die gemeinsame Grundseite. Die Abstände zu ihrer Geraden werden **entlang** des Stegs gemessen. So erscheint die äußere Höhe aus **6I05** in einem praktischen Problem. Zwei Messungen ändern die Fläche um +4 m² und −4 m². Die Karten stimmen im Ergebnis überein. Das beweist weder einen genauen Flächeninhalt für die Bucht noch eine Fehlergrenze für den Schätzwert.
+
 ### Wenn die Überschrift die Rechnung nicht verrät
 
 Bei der Einführung bleibt Zeit für mehrere Aufgaben mit demselben Verfahren. Später geht es um die Entscheidung zwischen bekannten Wegen. Eine [randomisierte Unterrichtsstudie von Rohrer, Dedrick, Hartwig und Cheung](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=2) untersuchte gemischte Übungsfolgen in 54 siebten Klassen. Die Gruppe mit mehr Wechseln schnitt in einem späteren Test besser ab. Die [Einschränkungen der Autoren](https://files.eric.ed.gov/fulltext/ED595322.pdf#page=22) betreffen unter anderem die erste Übung eines neuen Verfahrens und die Rückmeldung. Für unsere sechste Klasse ist das ein Anlass zur Erprobung. Wie gut diese konkreten Aufgaben wirken, ist noch offen.

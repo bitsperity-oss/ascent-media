@@ -103,7 +103,7 @@ export const sixthYear=[
     "Knote die Enden einer Schnur zusammen. Lege zwei verschiedene Rechtecke auf Kästchenpapier und zähle jeweils die eingeschlossenen Felder.",
     "Die Schnur reicht für genau 16 Kästchenkanten. Welches Rechteck mit ganzzahligen Seitenlängen schließt die meisten Felder ein? Begründe, dass du keines vergessen hast.",
     "Länge und Breite zusammen ergeben acht Kanten. Bis zum Drehen bleiben 1 · 7, 2 · 6, 3 · 5 und 4 · 4. Das Quadrat gewinnt mit 16 Feldern."],
-  ["6I06",[6],"Eine Höhe außerhalb des Dreiecks",
+  ["6I14",[6],"Eine Höhe außerhalb des Dreiecks",
     "Zeichne ein Dreieck mit einer sehr schrägen Seite. Verlängere die Grundlinie. Finde den kürzesten Weg von der Spitze zu dieser ganzen Linie.",
     "Die Grundseite misst 6 cm. Die Spitze liegt 5 cm senkrecht über der Grundlinie. Der Fußpunkt liegt außerhalb der Seite. Wie groß ist die Fläche?",
     "Auch eine äußere Höhe steht senkrecht auf der Grundlinie. Zwei Kopien haben im Parallelogramm 6 · 5 = 30 cm². Ein Dreieck hat 15 cm²."],

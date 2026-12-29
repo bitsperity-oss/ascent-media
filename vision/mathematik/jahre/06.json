@@ -1076,6 +1076,14 @@
           "brief": "Zwei gleiche Trapeze zu einem Parallelogramm fügen. Die Summe paralleler Seiten als neue Grundseite begründen. Rechtwinkligen Sonderfall prüfen."
         },
         {
+          "id": "m06i14",
+          "title": "Zwei Karten für die Schilfbucht",
+          "format": "E",
+          "seconds": 201,
+          "field": "length",
+          "brief": "Mit Loten vom Steg aus eine Bucht durch Dreiecke und Trapeze annähern. Zwei neue Messungen ändern die Form und heben sich in der Fläche auf. Warum bleibt ein Schätzwert?"
+        },
+        {
           "id": "m06i07",
           "title": "Ein Rad rollt genau einmal",
           "format": "E",

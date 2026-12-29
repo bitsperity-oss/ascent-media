@@ -216,6 +216,12 @@ Umfahrt den Deckel auf Papier. Faltet den ausgeschnittenen Papierkreis dreimal d
 **Eine Frage zum Garten**
 Schneidet an einem Rechteck aus Karopapier mittig eine 2 mal 2 Kästchen große Nische aus, die an der langen oberen Seite beginnt. „Hat der Rand jetzt auch vier verloren?“ Mit dem Finger einmal ganz außen entlangfahren. Das quer verlaufende Stück hat sich verschoben. Hinzu kommen zwei Strecken zu je zwei Kästchenlängen, die Fläche sinkt um vier Kästchen. Wer an der Nische Luftlinie geht, kann in **6I09** die Spur noch einmal mitfahren.
 
+**Zwei Karten für die Schilfbucht · 6I14**
+
+Zeichnet einen Steg von 16 Kästchen Länge. Ein Kästchen steht für einen Meter je Seite. An den Stellen 0, 4, 8, 12 und 16 Kästchen beträgt der Abstand zum gegenüberliegenden Ufer der Reihe nach 0, 4, 6, 4 und 0 Kästchen. Verbindet die Punkte geradlinig. Haltet bei Sekunde 92 an. „Was erwartest du an der Stelle 6? Was müssten wir tatsächlich messen, damit deine Karte dort passt?“
+
+Nach der Messung von 7 m bei Stelle 6 die alte Linie stehen lassen. „Wie groß ist das neue Stück? Zeig mir an deiner Zeichnung, was bei dir rechtwinklig aufeinandersteht.“ Die senkrechte Zusatzstrecke von 2 m wird zur gemeinsamen Grundseite. Links und rechts liegen die Spitzen waagerecht je 2 m von der Geraden entfernt. Der linke Lotfuß liegt auf der Verlängerung. Vor Sekunde 146 fragen, ob eine weitere Messung die Karte wieder auf 56 m² bringen könnte. Am Schluss mit einem Bleistift einen kleinen Bogen zwischen zwei Punkten zeichnen. Welche Aussage über die echte Bucht bleibt jetzt noch sicher?
+
 **Die letzte Rolle vom Bootshaus**
 Schneidet wie für **6I13** ein Rechteck von 4 cm mal 3 cm entlang der Diagonalen durch. Ihre Länge von 5 cm dürft ihr nachmessen. Ein Zentimeter auf dem Tisch steht für einen Meter am Steg. Legt die beiden Dreiecke Kante an Kante. Um welche Form passt ein Faden von 15 cm? Die beiden Einzelränder messen zusammen 24 cm. Je nach Naht bleiben außen 18, 16 oder 14 cm. Bei der längsten Naht ist 1 cm Faden übrig. „Wofür wären 19 cm genau richtig?“ Sie reichen für die 14 cm außen und für einmal 5 cm in der Mitte. Lasst das Kind die beiden verschwundenen Kanten wieder auseinanderziehen und zeigen, warum dieselben 12 cm² Papier jetzt mehr Rand haben.
 
