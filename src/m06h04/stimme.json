@@ -1,0 +1,86 @@
+[
+  [
+    0,
+    0.286,
+    7.636,
+    "Zehn Meter bis zum anderen Ufer? Unser Holz reicht nur für sechs. Wo könnte der Steg noch hinführen?"
+  ],
+  [
+    8,
+    8.34,
+    13.49,
+    "Drüben stehen zwei Pfähle. Die Strecke dazwischen hat zwei Endpunkte."
+  ],
+  [
+    16,
+    16.34,
+    23.23,
+    "Fang am ersten Pfahl an und denk dir die Linie über den zweiten hinaus. So entsteht ein Strahl."
+  ],
+  [
+    24,
+    24.34,
+    32.52,
+    "Verlängerst du sie auch in die andere Richtung, bekommst du eine Gerade. Jetzt gibt es auf beiden Seiten kein Ende."
+  ],
+  [
+    33,
+    33.34,
+    40.54,
+    "Wir nehmen diese Gerade als Modell für das Ufer. Welcher Punkt darauf liegt unserem Start am nächsten?"
+  ],
+  [
+    42,
+    42.34,
+    48.97,
+    "Schieb den Steg ein Stück nach oben. Da. Jetzt bildet er mit dem Ufer einen rechten Winkel."
+  ],
+  [
+    51,
+    51.34,
+    59.34,
+    "Die senkrechte Verbindung heißt Lot. Ihre Länge ist der Abstand zum Ufer. Den Treffpunkt nennen wir Lotfußpunkt."
+  ],
+  [
+    60,
+    60.34,
+    67.48,
+    "Woher wissen wir, dass es wirklich nicht kürzer geht? Stell dir vor, das Ufer wäre ein Spiegel."
+  ],
+  [
+    69,
+    69.34,
+    75.7,
+    "Der schräge Weg führt bis zum Ufer. Dann noch einmal genau so weit bis zum Spiegelbild."
+  ],
+  [
+    77,
+    77.255,
+    84.675,
+    "Und jetzt direkt zum Spiegelbild. Ohne den Knick ist der Weg kürzer. Siehst du in der Mitte das Lot?"
+  ],
+  [
+    85,
+    85.34,
+    92.55,
+    "Der Knick macht den Umweg. Halbierst du beide Wege, ist die gerade Strecke immer noch die kürzere."
+  ],
+  [
+    94,
+    94.34,
+    102.76,
+    "Unsere beiden Ufer verlaufen parallel. Auch ein Stück weiter oben sind es genau sechs Meter, wenn wir senkrecht messen."
+  ],
+  [
+    104,
+    104.34,
+    111.12,
+    "Dreh die Karte. Zeigt das Lot immer noch zum nächsten Punkt? Achte auf den rechten Winkel."
+  ],
+  [
+    112,
+    112.34,
+    118.12,
+    "Da muss der Steg hin. Sechs Meter Holz. Und es reicht auf den Zentimeter."
+  ]
+]
