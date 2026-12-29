@@ -1,4 +1,4 @@
-import {decode} from "./open.js";
+import {decode,unzip} from "./open.js";
 import {decodeParcel,openWork,SHELL} from "@bitsperity/ascent-work/window";
 import {showValley,finderFor} from "../guide.js";
 import {showWalk,showVisits,thumbnail} from "../lernprobe/show.js";
@@ -51,7 +51,7 @@ async function begin(store){
     root.replaceChildren();
     get("error").textContent="";
   }
-  function play(route,hash){
+  async function play(route,hash){
     const {topic,work,gate}=route;
     recent={title:(workCode(work.id)??topic.id)+" · "+work.title,hash};
     get("current").textContent=recent.title+(route.position?" · "+route.position:"");
@@ -69,7 +69,12 @@ async function begin(store){
     const speech=get("audio-"+work.id);
     if(work.id.startsWith("m06")){
       parcel.files.set("tal.ogg",{type:"audio/ogg",bytes:decode(get("audio-tal").textContent)});
-      if(speech)parcel.files.set("stimme.ogg",{type:"audio/ogg",bytes:decode(speech.textContent)});
+      if(speech){
+        const bytes=speech.hasAttribute("data-gzip")?await unzip(speech.textContent):decode(speech.textContent);
+        // Rapid changes of title or leaving the reader must win the race.
+        if(route!==active)return;
+        parcel.files.set("stimme.ogg",{type:"audio/ogg",bytes});
+      }
     }
     handle=openWork(get("mount"),parcel,{
       shell,title:work.title,languages:["de"],stored:{"math-sound":sound?"on":"off",...(speech?{"math-voice6":voice?"on":"off"}:{})},
@@ -99,7 +104,7 @@ async function begin(store){
     active=route;
     get("library").hidden=screen==="player";
     get("show").hidden=screen!=="player";
-    if(screen==="player")return play(route,hash);
+    if(screen==="player")return play(route,hash).catch(e=>{if(active===route)fail(e);});
     for(const a of get("overview").querySelectorAll("a")){
       if(a.hash==="#"+tab)a.setAttribute("aria-current","page");
       else a.removeAttribute("aria-current");

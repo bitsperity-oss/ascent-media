@@ -2,6 +2,7 @@
 import {readFile} from "node:fs/promises";
 import {fileURLToPath} from "node:url";
 import {createHash} from "node:crypto";
+import {gzipSync} from "node:zlib";
 import {build,transform} from "esbuild";
 import {SHELL} from "@bitsperity/ascent-work/window";
 import {load} from "../../../vision/mathematik/plan.mjs";
@@ -37,11 +38,14 @@ export async function edition({entries,hashes,recordings=new Map()}){
   entries.set("reader",Buffer.from(reader));
   entries.set("paper",Buffer.from(JSON.stringify({css:paper,press})));
   const data=archive(entries,{group:id=>/^m(?:\d\d[a-l]|v)\d\d$|^heft\//.test(id)});
-  // Opus is compressed already. Store each recording as inert data outside
-  // the gzip stream, so a phone never has to inflate a year of audio on load.
+  // Long thinking pauses contain repeated Opus packets. Compress each
+  // voice separately when worthwhile. Only open the selected recording.
   const audio=Array.from(recordings,([id,bytes])=>{
     if(!/^(?:tal|m06[a-l]\d\d)$/.test(id))throw Error("Tonspur unbekannt.");
-    return '<script id="audio-'+id+'" type="application/octet-stream">'+bytes.toString("base64")+'</script>';
+    const packed=id==="tal"?bytes:gzipSync(bytes);
+    const gzip=packed.length+2048<bytes.length;
+    return '<script id="audio-'+id+'" type="application/octet-stream"'+(gzip?" data-gzip":"")+'>'+
+      (gzip?packed:bytes).toString("base64")+'</script>';
   }).join("\n");
   const shim=SHELL.match(/<script>([\s\S]+?)<\/script>/)[1];
   // Blob documents inherit the host policy. The SDK's own bootstrap needs

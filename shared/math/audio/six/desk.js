@@ -4,10 +4,10 @@ import {narrator} from "./speech.js";
 // One stereo recording per work, decoded once and only after a gesture.
 // No request leaves the work. The year's extra exercises supply their own
 // copy of the same bytes from the shelf.
-async function local(){
+async function local(decoder){
   const file=await fetch("tal.ogg");
   if(!file.ok)throw Error("Geräusche fehlen.");
-  return file.arrayBuffer();
+  return decoder.decodeAudioData(await file.arrayBuffer());
 }
 const clamp=v=>Math.max(-1,Math.min(1,v));
 export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>document.hidden,load=local}={}){
@@ -18,7 +18,7 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
   function decode(decoder){
     if(loading)return;
     loading=true;
-    Promise.resolve().then(load).then(bytes=>decoder.decodeAudioData(bytes)).then(decoded=>{
+    Promise.resolve().then(()=>load(decoder)).then(decoded=>{
       if(closed)return;
       buffer=decoded;
       for(const cue of pending)play(cue);
@@ -122,7 +122,7 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
       enabled=!enabled;
       if(enabled)enable();
       else stop();
-      voice?.refresh();
+      voice?.update();
     },
     enable,cue,act,stop,
     tap(weight=1,delay=0,pan=0){cue("tap",{speed:1/weight,delay,pan,level:.72});},
@@ -135,7 +135,8 @@ export function contacts({enabled=true,create=()=>new AudioContext(),hidden=()=>
         root.removeEventListener("keydown",warm,true);
       };
       if(!root.dataset.voice)return {follow(){},quote(){}};
-      voice=narrator({root,ear,film,duck,on:()=>enabled&&!closed&&!hidden()});
+      // Visibility suspends playback, never the saved control state.
+      voice=narrator({root,ear,film,duck,hidden,on:()=>enabled&&!closed});
       return voice;
     },
     destroy(){

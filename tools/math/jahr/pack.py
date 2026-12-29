@@ -20,6 +20,14 @@ Nimm eine Handvoll Bohnen oder kleine Steine. Wie könntest du sie so
 hinlegen, dass jemand anderes die Anzahl leicht prüfen kann?
 Probier es aus. Wähle dann „Mit den Bohnen beginnen“.
 
+Hören und mitlesen
+
+Starte einen Film, wenn du bereit bist. Mit der Wellenform schaltest du
+die Stimme ein oder aus. Das Lautsprechersymbol schaltet alles stumm.
+Manche Szenen erzählen nur mit Bild und Geräuschen. Unter „Mitlesen“
+kannst du die Erklärung nachlesen und an eine Stelle im Film springen.
+Bei Aufgaben mit „Anhören“ liest dir die Erzählerin die Einstiegsfrage vor.
+
 Du hast eine Frage aus der Schule?
 
 Gib in der Suche ein Wort aus deinem Heft ein, zum Beispiel „Brüche“.

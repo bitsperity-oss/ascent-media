@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {existsSync,readFileSync as read} from "node:fs";
 import test from "node:test";
 import {contacts} from "../audio/six/desk.js";
+import {voiceTimes} from "../audio/six/speech.js";
 import {gestures} from "../audio/six/gestures.js";
 import {plucks,pitch} from "../../../src/m06d11/notes.js";
 import {direction} from "../../../vision/mathematik/einstiege/index.js";
@@ -38,6 +39,7 @@ test("class six has one portable stereo bank and ordered mono speech on the pict
     end=start+length;
   }
   const plan=load();
+  const withoutVoice=new Set(["m06b05","m06g13","m06k01","m06k03","m06k05"]);
   for(const topic of [...plan.bridges,...plan.years.flatMap(year=>year.topics)]){
     for(const {id,format,seconds} of topic.works){
       const built=path=>file("works/"+id+"/"+path);
@@ -49,13 +51,20 @@ test("class six has one portable stereo bank and ordered mono speech on the pict
       assert.equal(existsSync(built("stimme.ogg")),spoken,id);
       if(!six){assert.equal(spoken,false,id);continue;}
       assert.ok(read(built("tal.ogg")).equals(bank),id);
-      if(!spoken)continue;
+      if(!spoken){
+        assert.ok(withoutVoice.has(id),id+" · Stimme fehlt");
+        continue;
+      }
       const voice=read(src("stimme.ogg"));
       assert.ok(read(built("stimme.ogg")).equals(voice),id);
       const length=duration(voice,1);
       const lines=JSON.parse(read(src("stimme.json")));
       if(film)assert.equal(length,seconds,id);
-      else assert.equal(lines.length,1,id);
+      else {
+        assert.equal(lines.length,1,id);
+        assert.equal(lines[0][0],0,id);
+      }
+      assert.ok(lines.length>0,id);
       let stop=0;
       for(const [cue,start,end,text] of lines){
         assert.ok(stop<=cue&&cue<=start&&start<end&&end<=length+.001,id+" · "+cue);
@@ -64,6 +73,15 @@ test("class six has one portable stereo bank and ordered mono speech on the pict
       }
     }
   }
+});
+
+test("opening times distinguish thinking pauses, late narration and spoken passages",()=>{
+  const text=(...lines)=>voiceTimes(lines,120);
+  assert.equal(text([0,.31,5],[15,15.2,116]),"");
+  assert.equal(text([60,60.3,113]),"Erzählung ab 1:00");
+  assert.equal(text([0,.3,51.6]),"Erzählung bis 0:52");
+  assert.equal(text([41,41.3,91.1]),"Erzählung von 0:41 bis 1:31");
+  assert.equal(text([0,.3,43],[93,93.3,114]),"Erzählung bis 0:43 und ab 1:33");
 });
 
 test("pluck rates correspond to the visible string lengths, thunder arrives after the counted interval",()=>{
@@ -86,7 +104,7 @@ function studio(){
     createGain(){return {...node(),gain:{cancelScheduledValues(){},setTargetAtTime(){}}};},
     createBufferSource(){return {...node(),playbackRate:{},start(...args){starts.push(args);},stop(t){stops.push(t);}};},
     close:async()=>{}};
-  const desk=contacts({hidden:()=>false,create:()=>context,load:async()=>new ArrayBuffer(16)});
+  const desk=contacts({hidden:()=>false,create:()=>context,load:decoder=>decoder.decodeAudioData(new ArrayBuffer(16))});
   return {desk,starts,stops,async open(){
     context.currentTime=1;
     resolve({});

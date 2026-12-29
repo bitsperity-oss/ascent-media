@@ -39,9 +39,13 @@ export function decode(base64){
   return bytes;
 }
 
-export async function expand(base64){
+export async function unzip(base64){
   if(typeof DecompressionStream!=="function")throw Error("Bitte öffne die HTML-Datei in einem aktuellen Browser, der gzip entpacken kann.");
   const bytes=decode(base64);
   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-  return openShelf(new Uint8Array(await new Response(stream).arrayBuffer()));
+  return new Uint8Array(await new Response(stream).arrayBuffer());
+}
+
+export async function expand(base64){
+  return openShelf(await unzip(base64));
 }

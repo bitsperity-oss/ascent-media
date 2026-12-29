@@ -5,7 +5,7 @@ import {button,icon} from "../../shared/math/stage/dom.js";
 import {contacts} from "../../shared/math/audio/six/desk.js";
 import {decode} from "./jahr/open.js";
 
-let bank;
+let bank,reading;
 async function recording(){
   const inline=document.getElementById("audio-tal");
   if(inline)return decode(inline.textContent);
@@ -13,10 +13,16 @@ async function recording(){
   if(!r.ok)throw Error("Geräusche fehlen.");
   return new Uint8Array(await r.arrayBuffer());
 }
-async function load(){
-  const bytes=await (bank??=recording());
-  // decodeAudioData takes ownership of the supplied buffer.
-  return bytes.slice().buffer;
+// AudioBuffers can cross contexts. Avoid decoding the whole bank for each
+// new question, without keeping 20 MiB alive when the student leaves.
+async function load(decoder){
+  const cached=bank?.deref();
+  if(cached)return cached;
+  if(!reading)reading=recording().then(bytes=>decoder.decodeAudioData(bytes.buffer)).then(decoded=>{
+    if(globalThis.WeakRef)bank=new WeakRef(decoded);
+    return decoded;
+  }).finally(()=>{reading=undefined;});
+  return reading;
 }
 
 export function listenToSix(preference){
