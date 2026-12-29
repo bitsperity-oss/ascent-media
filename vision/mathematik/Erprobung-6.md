@@ -54,6 +54,7 @@ Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorb
 | 17 | 6F13–14 | 15–16 | 35 | Papier, Lineal und Schere. Muss die Summe zweier gerundeter Messwerte mit dem gerundeten Ergebnis des ganzen Stapels übereinstimmen? |
 | 21 | 6G14–15 | 17–18 | 36 | Schere und Stift. Könnte es für uns weniger Plätze im Schatten geben, obwohl der Anteil gestiegen ist? |
 | 24 | 6H13 | 1–2 | 28 | Zirkel und Lineal. Weshalb liegt die Falte auf der Verbindung der beiden Schnittpunkte? |
+| 26 | 6I14–15 | 19–20 | 37 | Geodreieck und zwei Farben. Beweisen zwei gleiche Flächenwerte, dass die Schilfbucht genau so viel Wasserfläche hat? |
 | 30 | 6J14–15 | 7–8 | 31 | Messbecher, Wasser und Kiesel oder die drei Zeichnungen. Könnten zwei verschiedene Steine zu denselben drei Ablesungen passen? |
 | 31 und 33 | 6K14–15 | 9–10 | 32 | Lineal, Schere und Umschlag. In Woche 31 die Karten messen und sortieren. Für Woche 33 aufbewahren. Kann sich die Tabelle ändern, obwohl der Boxplot gleich bleibt? |
 | 32 | 6K13 | 3–4 | 29 | Regenmesser oder die Beispieldaten. Bei eigener Messung fünf Tage einplanen. Wo liegt der Unterschied zwischen einem trockenen Tag und einem verpassten Termin? |

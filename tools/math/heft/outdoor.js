@@ -2,11 +2,12 @@ import {page} from "./layout.js";
 import {gauge} from "./gauge.js";
 import {bindery} from "./bindery.js";
 import {news} from "./news.js";
+import {inlet} from "./inlet.js";
 import {mosaic} from "./mosaic.js";
 
 // Each investigation has two learner sheets and one separate adult page.
 // Derive the link, the year and both page references from the same entry.
-export const extras=[mosaic,gauge,bindery,news];
+export const extras=[mosaic,gauge,bindery,news,inlet];
 export function info({works,label,edition,first}){
   const topic=works[0].slice(2,4).toUpperCase();
   if(!works.every(w=>w.slice(2,4).toUpperCase()===topic))throw Error("Feldheft · Thema prüfen");

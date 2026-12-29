@@ -1,3 +1,5 @@
+import {bank} from "../../../tools/math/heft/inlet.js";
+import {fine} from "../../../src/m06i14/logbook.js";
 import {benches,festival} from "../../../tools/math/heft/news.js";
 import {pileRail,stripLength,lineOfTape} from "../../../tools/math/heft/bindery.js";
 import {runs} from "../../../src/m06f14/order.js";
@@ -58,4 +60,12 @@ test("Six movable rows and a second real count distinguish relative and absolute
   assert.equal(String(festival.change),"-25");
   assert.equal(String(festival.points),"5");
   assert.equal(String(festival.relative),"20");
+});
+
+test("The print has the bank from the film with the same scale along both axes",()=>{
+  for(const p of fine.points){
+    const x=6+10*p.x.number(),y=78-10*p.w.number();
+    assert.deepEqual(bank.find(v=>v[0]===x),[x,y]);
+  }
+  assert.ok(bank.every(([x,y],i)=>x>=6&&x<=166&&y>=1&&y<=78&&(!i||x>bank[i-1][0])));
 });
