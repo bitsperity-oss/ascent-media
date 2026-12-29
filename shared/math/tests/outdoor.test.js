@@ -1,3 +1,4 @@
+import {levels,receivers} from "../../../tools/math/heft/catchment.js";
 import {apple,berry,portions,measures} from "../../../tools/math/heft/cups.js";
 import {faces,glowCards} from "../../../tools/math/heft/lanterns.js";
 import {bank} from "../../../tools/math/heft/inlet.js";
@@ -93,4 +94,15 @@ test("Every movable drop exactly fits a printed cell and survives the unit chang
     assert.equal(measures(q,true).match(/M0 -4C/g).length,qty);
     assert.equal(String(q.fraction),rest);
   }
+});
+
+test("The inner depth and the rainfall agree only at the reference opening",()=>{
+  assert.ok(levels().includes("M28 2V49H128V2"));
+  const [a,b,c]=receivers;
+  assert.ok(a.height(150).equals(15));
+  for(const rain of [1,5,8,12]){
+    assert.ok(a.height(a.amount(rain)).equals(rain));
+    assert.ok(b.height(b.amount(rain)).equals(2*rain));
+  }
+  assert.ok(c.height(c.amount(8)).equals(12));
 });

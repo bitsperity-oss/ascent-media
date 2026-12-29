@@ -1,3 +1,4 @@
+import {readFileSync} from "node:fs";
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {equalDistance} from "../models/equal-distance.js";
@@ -114,4 +115,22 @@ test("The field copies use the same student pages, keep their folios and never i
     assert.ok(!documentOf(part).includes(answer.body));
   }
   assert.deepEqual(ids,volume.pages.map(p=>p.id));
+});
+
+test("The preparation table agrees with each sheet, its answer page and its weekly hand-off",()=>{
+  const plan=load(),editions=printCatalogue(plan),weeks=timetable(plan);
+  const learner=editions.get("Feldheft-6"),adult=editions.get("Loesungswege-6");
+  const document=readFileSync(new URL("../../../vision/mathematik/Erprobung-6.md",import.meta.url),"utf8");
+  const lines=document.split("### Untersuchungen im Feldheft")[1].split("**Für die Redaktion**")[0]
+    .split("\n").filter(s=>/^\| \d/.test(s)).map(s=>s.split(" | "));
+  assert.equal(lines.length,fieldTrips.length);
+  assert.deepEqual([...new Set(fieldTrips.map(x=>x.topic))].sort(),plan.years.find(y=>y.grade===6).topics.map(t=>t.id));
+  for(const {start,works,guide} of fieldTrips){
+    const hits=weeks.filter(w=>w.works.some(id=>works.includes(id))).map(w=>w.number);
+    const a=learner.pages.findIndex(p=>p.id===start)+1;
+    const b=adult.pages.findIndex(p=>p.id===guide)+1;
+    const source=works[0].slice(2).toUpperCase()+(works.length===1?"":"–"+works.at(-1).slice(-2));
+    const row=lines.find(v=>v[1]===source);
+    assert.deepEqual(row?.slice(0,4),["| "+hits.join(" und "),source,a+"–"+(a+1),String(b)]);
+  }
 });

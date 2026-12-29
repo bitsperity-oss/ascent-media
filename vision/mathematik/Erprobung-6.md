@@ -39,10 +39,12 @@ Im Player unter **Im eigenen Heft** gibt es für jedes Thema eigene Zeichenblät
 | Erste Runde | Heute nur die Bohnen auf Seite 1. An einem anderen Tag die Steine auf Seite 2, ohne den ersten Versuch daneben. Dafür einseitig drucken. |
 | Werkheft 6 | 77 Aufgaben in zwölf Themen, der Literbeweis und ein Blick aufs Dach der siebten Klasse. Für die eigenen Zeichnungen reicht oft ein einzelnes Blatt. Der letzte Bogen zum Falten beginnt auch bei beidseitigem Druck auf einem neuen Blatt. |
 | Karten 6 | Einseitig drucken und an den gestrichelten Linien trennen. Einige Tage später eine Frage mit neuen Zahlen ohne Vorlage bearbeiten lassen. |
-| Feldheft 6 | Kurze Untersuchungen auf je zwei Seiten, einseitig drucken. Die Reihenfolge darf sich nach der Jahreszeit richten. |
+| Feldheft 6 | 13 Untersuchungen auf je zwei Seiten, einseitig drucken. Die Reihenfolge darf sich nach der Jahreszeit richten. |
 | Lösungswege 6 | Separat aufbewahren. Auf der ersten Seite stehen die Beobachtungshilfe und die Antworten zur ersten Runde. Es folgen Beispielwege mit Zeichnungen und Rückfragen, dann Hinweise zu den Karten. Die Seiten zum Feldheft sind unten zugeordnet. |
 
 ### Untersuchungen im Feldheft
+
+Für ein kurzes Rätsel zu zweit mit wenig Material eignen sich die Laternenkarten auf den Seiten 21 und 22. Zuerst nur die Karten auslegen. Die fünf Zahlen unter den Laternen auf Seite 21 sind schon ein Hinweis. Am Schilfufer auf Seite 19 erst messen und dann den Film ansehen. Die gekrümmte Linie und alle neun Messstellen sind dieselben wie im Film.
 
 Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorbereitung genügen die zwei angegebenen Schülerseiten. Die Fragen in der letzten Spalte eignen sich für das Gespräch, wenn die erste Rechnung schon steht.
 
@@ -60,6 +62,7 @@ Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorb
 | 30 | 6J14–15 | 7–8 | 31 | Messbecher, Wasser und Kiesel oder die drei Zeichnungen. Könnten zwei verschiedene Steine zu denselben drei Ablesungen passen? |
 | 31 und 33 | 6K14–15 | 9–10 | 32 | Lineal, Schere und Umschlag. In Woche 31 die Karten messen und sortieren. Für Woche 33 aufbewahren. Kann sich die Tabelle ändern, obwohl der Boxplot gleich bleibt? |
 | 32 | 6K13 | 3–4 | 29 | Regenmesser oder die Beispieldaten. Bei eigener Messung fünf Tage einplanen. Wo liegt der Unterschied zwischen einem trockenen Tag und einem verpassten Termin? |
+| 34 | 6L04 | 25–26 | 40 | Lineal, bei Bedarf Messbecher und durchsichtiges Gefäß. Wann bedeutet ein doppelt so hoher Wasserstand denselben Regen? |
 
 **Für die Redaktion** erzeugt `npm run math:heft` nach `npm ci` mit installiertem Playwright-Chromium fünf eigenständig lesbare HTML-Dateien und fünf PDFs in `.look/math/Klasse6/`. Keine dieser Dateien gehört in Git. Der Generator prüft Schriften, Maßstab, Bildgrenzen, Überläufe und Seitenzahl. `node tools/math/heft/tour.js` testet die Themenblätter über den lokalen Player.
 
