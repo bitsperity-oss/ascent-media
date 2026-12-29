@@ -9,8 +9,9 @@ import {ratio} from "./6g.js";
 import {plane} from "./6h.js";
 import {areas} from "./6i.js";
 import {solids} from "./6j.js";
+import {data} from "./6k.js";
 
-export const entries=[...whole,...fractions,...together,...parts,...decimal,...signed,...ratio,...plane,...areas,...solids];
+export const entries=[...whole,...fractions,...together,...parts,...decimal,...signed,...ratio,...plane,...areas,...solids,...data];
 const names=new Map();
 for(const entry of entries){
   for(const name of [entry.title,...entry.other]){
