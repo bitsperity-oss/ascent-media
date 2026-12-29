@@ -4,6 +4,7 @@ import {showWalk,showVisits,thumbnail} from "../lernprobe/show.js";
 import {showWeeks} from "../wochen/show.js";
 import {createPrimer} from "../primer.js";
 import {six} from "../primer/06.js";
+import {seven} from "../primer/07.js";
 import {workbookSession} from "../uebungen/show.js";
 import {workCode} from "../work-code.js";
 import {expand} from "./open.js";
@@ -37,7 +38,7 @@ async function begin(){
     lab??=workbookSession(titles,preference,{linked:true});
     return lab.open(raw);
   }};
-  const primer=createPrimer(six);
+  const primer=createPrimer({...six,...seven});
   const resolve=routes(course,book);
   function close(){
     active=undefined;

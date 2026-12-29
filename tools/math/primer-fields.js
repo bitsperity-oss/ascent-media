@@ -7,6 +7,7 @@ import { chromium } from "playwright";
 import { player } from "./server.js";
 import { links } from "./primer/source.js";
 import { probes } from "./primer/index.js";
+import {submit,layout} from "./form-test.js";
 
 const {values,positionals}=parseArgs({allowPositionals:true,options:{
   width:{type:"string",default:"390"},calm:{type:"boolean"},png:{type:"boolean"},ink:{type:"boolean"},en:{type:"boolean"}
@@ -22,38 +23,6 @@ const lang=values.en?"en":"de",calm=values.calm;
 const prefix=width+"-"+lang+(calm?"-calm":"");
 const errors=[],requests=[];
 let total=0,pictures=0,animations=0,fields=0;
-
-function submit(inputs){
-  const form=document.querySelector(".warm-form");
-  for(const [id,value] of inputs){
-    const choices=Array.from(form.querySelectorAll("[name=warm-"+id+"]"));
-    if(!choices.length)throw Error(id);
-    if(choices[0].type==="text"){
-      choices[0].value=value;choices[0].dispatchEvent(new Event("input",{bubbles:true}));
-    }else{
-      for(const field of choices){
-        const selected=[value].flat().includes(field.value);
-        if(selected!==field.checked&&(selected||field.type==="checkbox"))field.click();
-      }
-    }
-  }
-  form.requestSubmit();
-}
-
-function layout(){
-  const issue=[];
-  const root=document.querySelector(".primer");
-  const controls=root.querySelectorAll("button,input,legend,a,.option span,h3,p,h4,canvas,.warm-mark");
-  for(const element of controls){
-    const box=element.getBoundingClientRect();
-    if(box.width===0||box.height===0)continue;
-    if(box.left<-.5||box.right>innerWidth+.5)issue.push(element.outerHTML.slice(0,136));
-    if(["P","H3","H4","LEGEND","SPAN","BUTTON","A"].includes(element.tagName)&&
-      element.scrollWidth-element.clientWidth>1&&!element.classList.contains("warm-live"))issue.push(element.innerText);
-  }
-  if(document.documentElement.scrollWidth>innerWidth)issue.push("Seitenbreite "+document.documentElement.scrollWidth);
-  return issue;
-}
 
 try{
   const p=await browser.newPage({viewport:{width,height},locale:lang,hasTouch:width<600,

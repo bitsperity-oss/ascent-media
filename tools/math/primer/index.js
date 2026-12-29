@@ -1,3 +1,4 @@
+import { crossings } from "../ausblick/rounds.js";
 import { bridges } from "./bridges.js";
 import { six } from "./06.js";
 import { seven } from "./07.js";
@@ -30,4 +31,5 @@ export function prepare(topics,plan){
     if(paths.length&&paths.every(Boolean))topic.prepare=paths;
     else delete topic.prepare;
   }
+  crossings(topics,plan,probes);
 }

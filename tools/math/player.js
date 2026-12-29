@@ -204,6 +204,10 @@ function ending(topic) {
   mapLink.href="#tal/"+topic.grade;
   mapLink.className="to-map";
   section.append(mapLink);
+  if(topic.year.outlook?.length){
+    const check=label("a","Drei Ideen für eine neue Aufgabe →");
+    check.className="to-map";check.href="#ausblick/6";section.append(check);
+  }
   if(next){
     const onward=button("Weiter in Klasse "+next.grade+" · "+next.year.start.title,()=>route(next.id));
     onward.className="new-year";

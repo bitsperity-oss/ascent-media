@@ -68,7 +68,7 @@ export function home(root,{topics,weeks},recent){
   }
   page.append(el("div",{class:"last-step"},small("Das ganze Jahr im Blick"),el("h2",{},"Wie viel ist ein Millimeter Regen?"),
     el("p",{},"Auf dem Glasdach treffen Brüche, Messen und Raum zusammen. Zeige an einem einzigen Quadrat, was du jetzt erklären kannst."),
-    el("nav",{},link("Zum Jahresbeweis →","beweis/6L","go"),link("Vom Glasdach zum ganzen Tal","tal/6"))));
+    el("nav",{},link("Zum Jahresbeweis →","beweis/6L","go"),link("Drei Ideen für eine neue Aufgabe","ausblick/6"),link("Vom Glasdach zum ganzen Tal","tal/6"))));
   place(root,page);
   const lake=canvas.isConnected?opening(canvas):undefined;
   return {destroy(){art.destroy();lake?.destroy();}};
@@ -134,7 +134,7 @@ export function ending(root,{topics}){
   const page=el("div",{class:"volume proof"},el("div",{},small("Klasse 6 · Zum Abschluss"),
     el("h1",{},"Dein Jahresbeweis"),el("p",{},e.proof),fold("Ein erster Gedanke",e.hint),
     fold("Den eigenen Beweis vergleichen",e.solution),fold("Was du jetzt von oben siehst",e.zoom),recaps,
-    el("nav",{},link("Auf der Jahreskarte herauszoomen →","tal/6","go"),link("Zurück zu 6L",last.id))),canvas);
+    el("nav",{},link("Drei Ideen für eine neue Aufgabe →","ausblick/6","go"),link("Auf der Jahreskarte herauszoomen","tal/6"),link("Zurück zu 6L",last.id))),canvas);
   place(root,page);
   draw();
 }

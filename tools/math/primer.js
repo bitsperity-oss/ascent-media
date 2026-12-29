@@ -1,3 +1,4 @@
+import {showOutlook} from "./ausblick/show.js";
 import { listening } from "../../shared/math/stage/orientation.js";
 import { el } from "../../shared/math/stage/dom.js";
 import { briefCheck } from "../../shared/math/tasks/brief-check.js";
@@ -10,14 +11,18 @@ const link=(text,hash,cls="")=>el("a",{href:"#"+hash,class:cls},text);
 const keyOf=(topic,path)=>topic.id+"/"+path.from;
 export function createPrimer(probes){
   const practice=new Map();
-  function trial({topic,path}){
-    const key=keyOf(topic,path);
-    if(!practice.has(key))practice.set(key,briefCheck(probes[key].fields));
-    return practice.get(key);
+  function get(key,extra){
+    const spec=probes[key]??extra;
+    if(!practice.has(key))practice.set(key,briefCheck(spec.fields));
+    return {spec,state:practice.get(key)};
   }
+  const trial=({topic,path})=>get(path.key??keyOf(topic,path)).state;
   return {
     consult(gate){trial(gate).help();},
-    showPrimer(...args){return showPrimer(probes,trial,...args);}
+    showPrimer(root,topics,gate,returning,preference){
+      if(gate.trips)return showOutlook(root,topics,gate,returning,preference,{get,reference});
+      return showPrimer(probes,trial,root,topics,gate,returning,preference);
+    }
   };
 }
 

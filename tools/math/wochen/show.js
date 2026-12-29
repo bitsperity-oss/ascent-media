@@ -130,6 +130,10 @@ function weekView(section,{week:w,weeks,now},topics,returning){
       "Wähle unten in der Werkstatt eine der fünf gemischten Runden. Sie führt dich zu vier Orten aus diesem Jahr."),
     workbook()));
   content.append(body);section.append(content);
+  if(w.later&&topics.find(t=>t.id==="6L")?.year?.outlook?.length)
+    body.append(el("div",{class:"wk-return"},el("small",{},"Wenn du noch weitergehen willst"),
+      el("p",{},"Was kannst du mit drei Ideen aus verschiedenen Themen herausfinden? Wähle eine Runde für einen späteren Tag."),
+      link("Ausblick auf Klasse 7 →","ausblick/6")));
   const foot=el("div",{class:"wk-links wk-bottom"});
   if(w.number>1)foot.append(link("← Woche "+(w.number-1),home(w.number-1)));
   foot.append(w.number<weeks.length?link("Woche "+(w.number+1)+" →",home(w.number+1),"wk-go"):link("Weiter in Klasse 7 →","7A","wk-go"));
