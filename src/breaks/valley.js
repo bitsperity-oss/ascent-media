@@ -67,7 +67,7 @@ function check(c, x, y, visible) {
 }
 
 export function ownership({ c, w, h, tall, cache, t }, s, de) {
-  const { gather, close, apart, dawn, distant, fifth, saving } = s;
+  const { gather = 0, close = 0, apart = 0, dawn = 1, distant, fifth, saving } = s;
   const mid = w / 2, base = h * 0.493;
   const dx = min(w * 0.317, 409);
   const size = min(dx * 0.52, h * 0.209);
@@ -134,8 +134,8 @@ export function ownership({ c, w, h, tall, cache, t }, s, de) {
   if (dawn <= 0) return;
   c.save();
   c.globalAlpha = dawn;
-  letter(c, de ? "Das fünfte Brot" : "The fifth loaf", mid, h * 0.112, tall ? 63 : 49, cream, 0.86 * w);
-  const label = de ? "Idas Budget · 40 Münzen" : "Ida’s budget · 40 coins";
+  letter(c, de ? "Die Backstube" : "The bakery", mid, h * 0.112, tall ? 63 : 49, cream, 0.86 * w);
+  const label = de ? "Idas Budget · 40 €" : "Ida’s budget · €40";
   letter(c, label, mid, h * 0.198, tall ? 35 : 28, moss, 0.84 * w, sans);
   const y = h * (tall ? 0.666 : 0.674);
   const width = min(w * 0.159, h * 0.205);
@@ -166,7 +166,7 @@ export function ownership({ c, w, h, tall, cache, t }, s, de) {
     loaf(c, x, py, width, sin(1.63 * j) * 0.27, j);
     c.restore();
   }
-  const formula = saving > 0.55 ? "40 ÷ 8 = 5" : "40 ÷ 10 = 4";
+  const formula = saving > 0.55 ? (de ? "40 € ÷ 8 € = 5" : "€40 ÷ €8 = 5") : (de ? "40 € ÷ 10 € = 4" : "€40 ÷ €10 = 4");
   letter(c, formula, mid, h * 0.792, tall ? 58 : 42, saving > 0.55 ? sun : cream, w * 0.76);
   c.restore();
 }

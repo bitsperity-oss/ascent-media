@@ -88,46 +88,26 @@ const face = (photo) => Object.assign(document.createElement("img"), { src: phot
 export function createPost(photos) {
   const box = make("article", "post");
   document.body.append(box);
-  let letters = [];
   return {
     box,
-    fill({ text, ago, record, replies }) {
-      const head = make("header");
-      const name = make("div", "name");
-      name.append(make("b", "", "Jonas Weidt"), make("small", "", ago));
-      const picture = make("span", "face");
-      picture.append(face(photos.jonas));
-      head.append(picture, name, make("i", "dots"));
-      const words = make("p", "words");
-      letters = [...text].map((letter) => make("span", "", letter));
-      words.append(...letters);
-      const foot = make("footer");
-      foot.innerHTML = `${HEART}<b>12</b>${BUBBLE}<b>0</b>`;
-      const known = make("p", "record", record);
-      const list = make("div", "replies");
-      for (const [who, by, said] of replies) {
-        const reply = make("p", "reply");
-        const line = make("span");
-        line.append(make("b", "", by), said);
-        reply.append(face(photos[who]), line);
-        list.append(reply);
-      }
-      const sheet = make("div", "sheet");
-      sheet.append(head, words, foot);
-      box.replaceChildren(known, sheet, list);
-    },
-    count(likes, replies) {
-      const [a, b] = box.querySelectorAll("footer b");
-      [a.textContent, b.textContent] = [likes, replies];
-    },
-    part: (query) => box.querySelector(query),
-    spot(i) {
-      const r = letters[i].getBoundingClientRect();
-      return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
-    },
-    change(i, to) {
-      letters[i].textContent = to;
-      letters[i].className = "forged";
+    fill({ text, ago, to }) {
+      // The exact same image twice, down to the paper grain and time.
+      const sheet = (line) => {
+        const head = make("header");
+        const name = make("div", "name");
+        name.append(make("b", "", "Jonas Weidt"), make("small", "", ago));
+        const picture = make("span", "face");
+        picture.append(face(photos.jonas));
+        head.append(picture, name, make("i", "dots"));
+        const words = make("p", "words");
+        words.append(line.slice(0, -1), make("span", "mark", line.at(-1)));
+        const foot = make("footer");
+        foot.innerHTML = `${HEART}<b>12</b>${BUBBLE}<b>0</b>`;
+        const page = make("div", "sheet");
+        page.append(head, words, foot);
+        return page;
+      };
+      box.replaceChildren(sheet(text), sheet(text.slice(0, -1) + to));
     },
   };
 }

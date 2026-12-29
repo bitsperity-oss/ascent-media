@@ -1,4 +1,4 @@
-// Local, read-only screening of Pass It On. Only the files on this list leave the server.
+// Local, read-only screening of The 39 Minutes. Only the files on this list leave the server.
 import { readdir, readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { join, relative, sep } from "node:path";
@@ -20,10 +20,15 @@ const assets = new Map([
   ["/parcel.js", ["text/javascript", new URL("parcel.js", sdk)]],
 ]);
 for (const font of ["fraunces", "plex-sans"]) assets.set(`/${font}.woff2`, ["font/woff2", `shared/together/public/fonts/${font}.woff2`]);
+// Only film 17 has a playable companion. It is not a chapter of the series.
+const { title: gameTitle } = JSON.parse(await readFile(new URL("works/starlings/work.json", root), "utf8"));
+const game = { name: "starlings", title: gameTitle };
 const films = [];
-for (const [name, note] of Object.entries(fieldnotes)) {
-  const { title, minutes } = JSON.parse(await readFile(new URL(`works/${name}/work.json`, root), "utf8"));
-  films.push({ name, title, minutes, question: { en: note.en.question, de: note.de.question } });
+for (const name of Object.keys(fieldnotes)) {
+  const { title, minutes, summary } = JSON.parse(await readFile(new URL(`works/${name}/work.json`, root), "utf8"));
+  const film = { name, title, minutes, summary };
+  if (name === "dont-read") film.game = game;
+  films.push(film);
   assets.set(`/${name}.webp`, ["image/webp", `works/${name}/preview.webp`]);
 }
 
@@ -63,7 +68,7 @@ const server = createServer(async (request, response) => {
     const path = new URL(request.url, `http://${host}`).pathname;
     if (path === "/shell") return response.writeHead(200, SHELL_HEADERS).end(SHELL);
     if (path === "/films") return send("application/json", JSON.stringify(films));
-    const film = films.find(({ name }) => path === `/film/${name}`);
+    const film = [...films, game].find(({ name }) => path === `/film/${name}`);
     if (film) return send("application/octet-stream", await open(film.name));
     if (!assets.has(path)) return response.writeHead(404).end();
     if (path === "/") {

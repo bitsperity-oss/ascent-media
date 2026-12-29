@@ -58,6 +58,7 @@ export const sands = {
   hasShadow: { value: 0 },
   key: { value: 1 }, // how strong the sun is
   fill_: { value: 1 },
+  beach: { value: 0 }, // light returned from the open sky and the palm
   flame: { value: new THREE.Vector4(0, 0, 0, 0) }, // a light among the grains: where, and how strong
   eye: { value: new THREE.Vector3() },
 };
@@ -78,7 +79,7 @@ float shaded(vec3 p, float soft){
 const FRAGMENT = `
 ${GLSL}
 ${SHADOWS}
-uniform float key, fill_; uniform vec4 flame; uniform vec3 eye;
+uniform float key, fill_, beach; uniform vec4 flame; uniform vec3 eye;
 varying vec3 place, stone, eyed; varying vec4 mine, turned, dyed; varying float lit;
 ${SPIN}
 uniform vec4 cuts[CUTS];
@@ -126,6 +127,10 @@ void main(){
   float sees = .25 + .75 * s;
   c += room(out_) * tint * tint * key * sees * (1. - fresnel) * (1. - milk) * (.35 + .65 * open);
   c += room(reflect(-v, n)) * fresnel * key * sees * (.3 + .7 * open);
+  // Once we pull back, a facet is smaller than a pixel. Integrate its warm
+  // reflection in the shade too, so the little pile reads as pale sand in sunlight.
+  float ridge = smoothstep(.5, 9., place.y - .15 * place.x - .10 * place.z);
+  c += tint * vec3(1., .70, .31) * beach * (.19 + .18 * open + .29 * ridge) * (.7 + .30 * seed);
   // Another grain that shines, close by.
   if (flame.w > .001) {
     vec3 to = flame.xyz - place; float d = dot(to, to);

@@ -1,6 +1,6 @@
 // It Never Left: a stone in a hand, and many other hands that would like to have it.
 import { Vector3 } from "three/src/math/Vector3.js";
-import { clamp, createFilm, follow, isCalm, mix, outBack, outCubic, smooth, smoother } from "../../shared/together/film.js";
+import { clamp, createFilm, follow, isCalm, mix, outCubic, smooth, smoother } from "../../shared/together/film.js";
 import { ANSWER, sound, THEME } from "../../shared/together/sound.js";
 import { opening } from "../../shared/together/star.js";
 import { createTeller } from "../../shared/together/tell.js";
@@ -10,7 +10,6 @@ import { createKeys } from "./keys.js";
 import { createStage, CROWD, RINGS } from "./stage.js";
 import { voice } from "./voice.js";
 import times from "./voice.json";
-import { twoDoors } from "./doors.js";
 import { twoLetters } from "./permission.js";
 import { SPOKEN } from "./words.js";
 
@@ -166,13 +165,17 @@ const inHand = (one) => () => ({ ...stage.project(one.P), size: 0.14, light: 0 }
 // ---------------------------------------------------------------- the other hands
 
 // Palms face the stone when an app asks to use it.
+// In the opening the hand points to the app's name. In landscape,
+// its fingers reach much farther down the screen than in portrait.
 const WIDE = {
+  centre: { at: [0, .78], side: -1 },
   left: { at: [-.66, .52], side: -1 },
   right: { at: [.66, .52], side: 1 },
   farLeft: { at: [-.86, -.22], side: -1 },
   farRight: { at: [.86, -.22], side: 1 },
 };
 const TALL = {
+  centre: { at: [0, .816], side: -1 },
   left: { at: [-.49, .816], side: -1 },
   right: { at: [.49, .816], side: 1 },
 };
@@ -188,8 +191,8 @@ function come(slot, { row = 1 + (count % 7), late = 0 } = {}) {
     one.side = place.side;
   };
   one.words = () => ({
-    x: film.W * (.5 + one.side * (film.isTall ? .25 : .334)),
-    y: film.H * (film.isTall ? .365 : .595),
+    x: film.W * (.5 + (slot === "centre" ? 0 : one.side) * (film.isTall ? .25 : .334)),
+    y: film.H * (slot === "centre" ? (film.isTall ? .48 : .63) : film.isTall ? .365 : .595),
   });
   lay();
   one.lay = lay;
@@ -358,53 +361,35 @@ const table = () => (film.isTall ? 10 : 6.5);
 
 /** Where the words of a hand stand: under its fingers, and never on the words of the film. */
 const byHand = (one) => () => one.words();
-const APPS = ["mail", "shop", "photo", "music"];
-
-/** The thing everybody knows: a password here, a password there. */
-async function passwords() {
-  act = "passwords";
-  Object.assign(S, { wake: 0, grow: 0, dist: table(), distTo: table(), at: film.isTall ? [0, -0.46] : [0, -0.24], atTo: film.isTall ? [0, -0.46] : [0, -0.24], pane: 1.3 });
-  // The stone is not there yet.
+/** First a harmless greeting, then the price of handing over the key. */
+async function greeting() {
+  act = "greeting";
+  const at = film.isTall ? [0, -0.46] : [0, -0.24];
+  Object.assign(S, { wake: 0, grow: 0, dist: table(), distTo: table(), at, atTo: [...at], pane: 1.3 });
   S.pull.set(0, -30, 0);
-  teller.ready("many", "cracked", "nostr");
-  await opening(film, { to: () => ({ x: film.W / 2, y: film.H * 0.45, size: 20 }), hold: 0.7, seconds: 1.1 });
+  teller.ready("hello", "danger", "nostr");
+  await opening(film, { to: () => ({ x: film.W * 0.5, y: film.H * 0.45, size: 20 }), hold: 0.45, seconds: 1 });
   sound.mood("alone", { loud: 0.42, open: 460, seconds: 2 });
-  const slots = film.isTall || film.W < 700 ? ["left", "right"] : ["left", "right", "farLeft", "farRight"];
-  const all = slots.map((slot, i) => come(slot, { row: 1 + i, late: i * .5 }));
-  const doors = twoDoors(film, stage, all);
-  for (const [i, one] of all.entries()) {
-    void one.here.then(() => {
-      one.label = label(byHand(one), () => [words.of("apps")[APPS[i]], words.of("password") + " ••••••••"], "account");
-      one.lay();
-    });
-  }
-  await tell("many", { rest: 0.7 });
-  const bad = all[1];
-  const said = tell("cracked", { rest: 0.6 });
-  await film.wait(1.9);
-  // One of them is broken into, and what comes out of it says it is you.
+  const one = come("centre", { row: 1 });
+  const greeting = tell("hello", { rest: 0.7 });
+  await one.here;
+  one.label = label(byHand(one), () => [words.of("apps").chat, words.of("posts").hello], "account pair");
+  await film.wait(Math.max(0, teller.at("hello", words.language === "de" ? "Dafür" : "For that") - 1.35));
   sound.thump({ note: 33, loud: 0.5, seconds: 1.2 });
   sound.mood("tense", { loud: 0.5, open: 420, seconds: 0.6 });
-  doors.leaked();
-  bad.label.lines = () => [words.of("apps")[APPS[1]], words.of("broken")];
-  fill(bad.label);
-  bad.label.box.classList.add("bad");
-  bad.gold = 0.7;
-  await film.wait(0.92);
-  const mail = all[0];
-  mail.label.lines = () => [words.of("apps").mail, words.of("risk")];
-  fill(mail.label);
-  mail.label.box.classList.add("bad");
-  mail.gold = 0.54;
-  await said;
-  void doors.leave();
-  for (const one of all) quiet(one.label), void leave(one, { isGlad: false });
-  await film.wait(0.9);
+  one.label.lines = () => [words.of("apps").chat, words.of("request")];
+  fill(one.label);
+  one.label.box.classList.add("bad");
+  one.gold = 0.7;
+  await greeting;
+  await tell("danger", { rest: 0.2 });
+  quiet(one.label);
+  await leave(one, { isGlad: false, seconds: 1.05 });
 }
 /** The one key. */
 async function key() {
   act = "key";
-  teller.ready("both", "danger", "ask", "need");
+  teller.ready("both", "ask", "stepOne");
   S.pull.set(0, 0, 0);
   S.ease = 1;
   S.dist = S.distTo = near();
@@ -426,10 +411,9 @@ async function key() {
   S.toBlue = 1;
   await tell("both", { rest: 0.8 });
   S.toBlue = 0;
-  await tell("danger", { rest: 0.5 });
   return mine;
 }
-/** Every app would like to have it. */
+/** Several apps can ask the same signer. */
 async function everybody(mine) {
   act = "everybody";
   teller.ready("stepOne", "stepTwo", "stepThree");
@@ -444,12 +428,11 @@ async function everybody(mine) {
   const all = ["left", "right"].map((slot, i) => {
     const one = come(slot, { row: 1 + i, late: i * .7 });
     void one.here.then(() => {
-      one.label = label(byHand(one), () => [words.of("apps")[i ? "photo" : "chat"], words.of("give")], "request");
+      one.label = label(byHand(one), () => [words.of("apps")[i ? "photo" : "chat"], words.of("sign")], "request");
     });
     return one;
   });
   await tell("ask", { rest: 1.6 });
-  await tell("need", { rest: 0.4 });
   const [first, ...others] = all;
   for (const one of others) quiet(one.label), void leave(one, { isGlad: false });
   quiet(first.label);
@@ -485,72 +468,25 @@ async function scope() {
   void sound.cue("wood");
   await sheet.set("seal", 0.86);
   await scope;
-  const single = tell("once", { rest: 1.24 });
+  await tell("limit", { rest: 0.7 });
+  teller.ready("rewind", "name", "denied", "keeps");
+  const rewind = tell("rewind", { rest: 0.4 });
   void sound.cue("page", { level: 0.82 });
-  void sheet.set("back", 1.05);
-  await film.wait(teller.at("once", words.language === "de" ? "einen Auftrag" : "this request"));
-  sound.note("bowl", 71, { loud: 0.16, pan: 0.3 });
+  await sheet.set("back", 1.05);
+  await rewind;
+  await sheet.fade(0);
+  await box();
+  sheet.revoke();
+  act = "replay";
+  await sheet.fade(1);
+  const retry = tell("denied", { rest: 0.68 });
+  void sound.cue("page", { level: 0.62 });
   await sheet.set("limit", 1.28);
-  await single;
+  sound.note("bowl", 71, { loud: 0.16, pan: 0.3 });
+  await retry;
+  await tell("keeps", { rest: 0.73 });
   await sheet.fade(0);
   sheet.remove();
-}
-async function tooMuch() {
-  act = "tooMuch";
-  teller.ready("tooMuch", "nothing", "agent");
-  sound.mood("tense", { loud: 0.4, open: 420, seconds: 1.5 });
-  const one = come("right", { row: 2 });
-  await one.here;
-  const answer = await request(one, { app: "shop", key: "letters", wanted: "no", lines: ["tooMuch"] });
-  sound.mood("warm", { loud: 0.5, open: 800, seconds: 1.4 });
-  if (answer === "no") await tell("nothing", { rest: 0.5 });
-  void leave(one, { isGlad: answer === "yes" });
-  await film.wait(0.6);
-}
-async function agent(mine) {
-  act = "agent";
-  quiet(mine);
-  teller.ready("agent", "hundred");
-  sound.mood("night", { loud: 0.45, open: 520, seconds: 2 });
-  const tall = film.isTall;
-  S.ease = 0.9;
-  S.atTo = tall ? [0, -0.5] : [-0.42, -0.36];
-  void film.during(2.5, (k) => (S.sleep = 0.6 * smoother(k)));
-  const isLow = film.H < 500 && !tall;
-  const lay = stage.inPlane(...(tall ? [-0.3, 0.5] : isLow ? [0.5, 0.54] : [0.3, 0.45]));
-  const size = tall ? 0.85 : isLow ? 0.8 : 0.88;
-  Object.assign(S.plumb, { x: lay.x, y: lay.y + 2.2, z: 0.3, size, work: 0, come: 0, sheets: [] });
-  await film.during(2, (k) => ((S.plumb.come = smooth(k * 2)), (S.plumb.y = lay.y + 2.2 * (1 - outBack(k, isCalm ? 0 : 0.7)))));
-  [74, 78, 81].forEach((note, i) => sound.note("glass", note, { loud: 0.07, late: i * 0.2, pan: 0.3 }));
-  const at = (dx, dy) => () => { const p = stage.project(new Vector3(S.plumb.x + dx, S.plumb.y + dy, 0.3)); return { x: p.x, y: p.y }; };
-  const his = [
-    label(at(size * (tall ? 1.05 : 0.95), size * 0.42), () => [words.of("plumb")]),
-    label(at(size * (tall ? 1 : 0.95), -size * 0.6), () => [words.of("plumbKey"), words.of("plumbMay")], "key"),
-  ];
-  const story = tell("agent", { rest: 0.96 });
-  await film.wait(teller.at("agent", words.language === "de" ? "So sieht" : "Ida can") - 0.36);
-  his.forEach(quiet);
-  const target = stage.inPlane(...(tall ? [0.18, 0.02] : [0.27, 0.014]));
-  const radius = Math.min(tall ? 0.67 : 0.91, S.distTo * 0.254 * film.W / film.H * 0.54);
-  const drawing = { x: target.x, y: target.y, z: 0.44, size: radius, paper: 0, sign: diagrams[0], light: 0, lit: 0, pen: 0, beam: 0, roll: -0.07 };
-  S.plumb.sheets = [drawing];
-  void sound.cue("page", { level: 0.45 });
-  await film.during(0.75, (k) => {
-    drawing.y = target.y - (isCalm ? 0 : 0.38 * (1 - smooth(k)));
-    drawing.light = smooth(k);
-  });
-  voice.write(0.3, [69, 74, 76]);
-  await film.during(1.31, (k) => {
-    drawing.beam = S.plumb.work = Math.sin(k * Math.PI);
-    drawing.pen = smooth(k);
-    drawing.lit = 0.6 + 0.3 * drawing.beam;
-  });
-  await story;
-  await film.during(0.6, (k) => (drawing.light = 1 - smooth(k)));
-  S.plumb.sheets.length = 0;
-  void film.during(1.6, (k) => ((S.plumb.y = lay.y + 2.6 * smoother(k)), (S.plumb.come = 1 - smooth(k * 1.4 - 0.4))));
-  S.isShut = true;
-  await film.wait(1);
 }
 async function crowd() {
   act = "crowd";
@@ -560,7 +496,9 @@ async function crowd() {
   S.ease = 1;
   S.atTo = film.isTall ? [0, 0.1] : [0, 0.06];
   S.distTo = table() * 0.72;
-  teller.ready("name", "keeps", "take", "next");
+  teller.ready("hundred", "take");
+  S.isShut = true;
+  await film.during(0.9, (k) => (S.sleep = smoother(k)));
   await film.wait(1.2);
   // Two seconds of nothing. Then the hand opens, and we fall back.
   S.isShut = false;
@@ -611,8 +549,7 @@ async function box() {
   S.touched = undefined;
   sound.mood("open", { loud: 0.45, open: 700, seconds: 1.5 });
   S.ease = isCalm ? 2 : 0.9;
-  await film.during(1.8, (k) => ((S.crowd.come = 1 - smoother(k)), (S.shade = 0.88 * (1 - k))));
-  S.crowd.come = 0;
+  S.shade = 0;
   const lay = () => {
     S.distTo = film.isTall ? 9.4 : 6.2;
     S.atTo = film.isTall ? [0, -0.52] : [-0.6, -0.3];
@@ -635,7 +572,7 @@ async function box() {
   void film.during(1.6, () => (S.slab.press *= 0.97));
   await film.during(1.5, (k) => (S.slab.changed = smoother(k)));
   await naming;
-  await tell("keeps", { rest: 0.73 });
+  await film.wait(0.7);
   act = "close";
   void film.during(1.2, (k) => (S.slab.come = 1 - smooth(k)));
   S.atTo = [0, 0.16];
@@ -644,11 +581,16 @@ async function box() {
 }
 async function home() {
   act = "home";
+  S.touched = undefined;
+  S.ease = isCalm ? 2 : 0.9;
+  S.atTo = [0, 0.16];
+  S.distTo = film.isTall ? 7 : 4.9;
+  await film.during(1.8, (k) => ((S.crowd.come = 1 - smoother(k)), (S.shade = 0.88 * (1 - k))));
+  S.crowd.come = 0;
   sound.mood("home", { loud: 0.6, open: 1000, seconds: 2 });
   S.spin.set(0, 0.9, 0);
   await tell("take", { rest: 1.8 });
   sound.mood("open", { loud: 0.4, open: 700, seconds: 2 });
-  await tell("next", { rest: 0.8 });
   void film.during(2, (k) => (S.curlTo = 0.3 * smooth(k)));
   void film.during(3, (k) => ((S.core = 1 + 1.4 * smooth(k * 3)), (S.light = 1)));
   await words.end({ from: () => stage.core() });
@@ -669,14 +611,12 @@ globalThis.film = Object.assign(film, {
   },
 });
 Object.defineProperties(film, { act: { get: () => act }, line: { get: () => document.getElementById("together-line").textContent } });
-await passwords();
+await greeting();
 const mine = await key();
 const first = await everybody(mine);
 await steps(first);
+quiet(mine);
 await scope();
-await tooMuch();
-await agent(mine);
 await crowd();
-await box();
 await home();
 void signing;

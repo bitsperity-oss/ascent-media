@@ -5,12 +5,12 @@ import { clamp, mix, smooth, smoother } from "../../shared/together/film.js";
 import { body, flesh, handScene } from "./body.js";
 import { castShadow, createGrains, sands } from "./crystals.js";
 import { RADIUS, ground, lookDown, surface } from "./ground.js";
-import { createHeap } from "./heap.js";
+import { createHeap, GRAIN_CM } from "./heap.js";
 import { front } from "./front.js";
 import { HOME, balls, ballsOf, dust, field, fieldScene, galaxy, galaxyScene, hero, lookAtGalaxy, starScene, stars } from "./space.js";
 import { begin, camera, finish, isSmall, layer, lens, look, stand, wash } from "./stage.js";
 
-export const GRAIN = 0.0008; // metres
+export const GRAIN = GRAIN_CM / 100; // metres
 export const COUNT = isSmall ? 3000 : 4600;
 export const heap = createHeap(COUNT);
 export const sand = createGrains(COUNT, { isShading: true });
@@ -169,6 +169,7 @@ export function draw(dt, { W, H, ratio }) {
     flesh.warm.value.set(0.024, 0.55, 0.016, now.lamp);
     sands.eye.value.copy(camera.position);
     sands.key.value = now.key;
+    sands.beach.value = now.palm * smooth((q + 1.37) / 0.82) * smooth((now.day - 0.2) / 0.8);
     body.one && (body.one.visible = q > -1);
     // From a house's height the heap is smaller than a pixel.
     sand.group.visible = again.visible = q < 1.25;

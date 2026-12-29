@@ -59,7 +59,9 @@ function bus(context) {
   const master = new GainNode(context, { gain: isMuted ? 0 : 1, channelCount: 2, channelCountMode: "explicit" });
   const voice = new GainNode(context, { gain: NARRATION });
   voice.connect(master);
-  master.connect(new GainNode(context, { gain: 0.5 })).connect(bend);
+  // The curve spans ±2 across the shaper’s ±1 input. At a 0 dB trim
+  // the input gain is 0.5. Keep the balance of voices and music intact.
+  master.connect(new GainNode(context, { gain: typeof __PROGRAMME_HALF__ === "undefined" ? 0.5 : __PROGRAMME_HALF__ })).connect(bend);
   return { master, voice, output: bend };
 }
 

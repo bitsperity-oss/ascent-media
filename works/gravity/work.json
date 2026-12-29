@@ -5,12 +5,12 @@
     "de": "Gib ihr Gewicht"
   },
   "summary": {
-    "en": "Mira delivers a model. A line by the river is missing. Who spots it before Nora pays?",
-    "de": "Mira liefert ein Modell. Am Ufer fehlt eine Linie. Wer entdeckt das, bevor Nora bezahlt?"
+    "en": "A bridge would put the bakery a minute away. How does Nora get someone on Horizon to turn her sketch into a model?",
+    "de": "Mit einem Steg käme Nora in einer Minute zum Brot. Wie wird auf Horizon aus ihrer Skizze ein Modell?"
   },
   "description": {
-    "en": "Nora posts a footbridge idea on Horizon and offers a small digital job. Mira makes a bid. Their signatures record the agreement.\n\nAn old photograph changes the model. A revision, a Lightning payment and a review show what each of them can check.",
-    "de": "Nora veröffentlicht auf Horizon eine Idee für einen Steg und vergibt einen ersten digitalen Auftrag. Mira macht ein Angebot. Beide halten ihre Vereinbarung mit Signaturen fest.\n\nEin altes Foto verändert das Modell. Eine Korrektur, eine Zahlung per Lightning und eine Bewertung zeigen, was die Beteiligten selbst überprüfen können."
+    "en": "Engineer Mira finds Nora’s idea. How much room would there have been under the bridge during the last flood? They agree on a digital model.\n\nNora can only judge the gap after asking for a change. She accepts that particular version, pays Mira and reviews their collaboration.",
+    "de": "Die Ingenieurin Mira entdeckt Noras Idee. Wie viel Platz wäre bei der letzten Flut unter dem Steg geblieben? Die beiden vereinbaren einen Auftrag für ein digitales Modell.\n\nErst nach einer Rückfrage kann Nora den Abstand einschätzen. Sie nimmt genau diese Fassung an, bezahlt Mira und beschreibt die Zusammenarbeit."
   },
   "kind": "film",
   "place": [
@@ -27,14 +27,14 @@
     "reputation",
     "bridge",
     "light",
-    "austrian economics"
+    "collaboration"
   ],
   "languages": [
     "en",
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 3,
+  "minutes": 3.4,
   "devices": [
     "phone",
     "desktop"

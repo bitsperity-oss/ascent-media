@@ -1,4 +1,4 @@
-// Give It Gravity. Nora's idea, the website that keeps a part, the black hole that pulls in whom the idea fits, one job in three steps, and a bridge.
+// A sketch, a search, a shared task and a view of one possible future.
 import * as THREE from "three";
 import { clamp, createFilm, follow, isCalm, mix, outBack, outCubic, smooth, smoother } from "../../shared/together/film.js";
 import { ANSWER, sound } from "../../shared/together/sound.js";
@@ -7,11 +7,10 @@ import { createTeller } from "../../shared/together/tell.js";
 import { createWords } from "../../shared/together/words.js";
 import * as gorge from "./bridge/gorge.js";
 import { deckAt } from "./bridge/model.js";
-import { find, good, goodPart, layTags, mark, marks, quiet, shot, showShot, site, tag, writeFind, writeGood, writeSite } from "./cards.js";
+import { find, good, goodPart, layTags, mark, marks, quiet, shot, showShot, tag, writeFind, writeGood } from "./cards.js";
 import { develop, fit, look, renderer } from "./print.js";
 import { beds, bird, boom, caught, creak, play, score, scratch, stepScore } from "./score.js";
 import { createSigner, fits } from "./signatures.js";
-import { extras } from "./space/extras.js";
 import { guestGroup, guests, invite, moveGuests, pull, showGuests } from "./space/guests.js";
 import { createSwarm, swarm } from "./space/lanterns.js";
 import { sheetFor, terms, posting } from "./folio.js";
@@ -28,7 +27,7 @@ const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const ZERO = V();
 const isSmall = matchMedia("(pointer: coarse)").matches;
 const people = createSwarm(isSmall ? 3000 : 5600);
-scene.add(paper, ...extras, people, guestGroup);
+scene.add(paper, people, guestGroup);
 let act = "idea";
 let spun = 0;
 
@@ -115,7 +114,6 @@ function stepSpace(dt, time) {
 }
 const words = createWords(film, sound, spoken, (_, lines) => {
   write(lines.notes);
-  writeSite(lines.site);
   writeFind(lines.find);
 });
 const teller = createTeller(film, sound, words, times);
@@ -152,14 +150,12 @@ function before(mesh, { x, y, high, wide, turn = 0 }, time) {
   mesh.quaternion.copy(q1);
   return { t, far };
 }
-/** Where the three sheets hang: her own, the sign and the song. */
-const HANGS = {
-  wide: [{ x: 0.03, y: 0.3, high: 0.48, wide: 0.5 }, { x: 0.76, y: 0.62, high: 0.2, wide: 0.2, turn: -0.12 }, { x: 0.76, y: 0.1, high: 0.2, wide: 0.2, turn: -0.12 }],
-  tall: [{ x: 0, y: 0.5, high: 0.3, wide: 0.82 }, { x: -0.1, y: 0.09, high: 0.12, wide: 0.34 }, { x: 0.62, y: 0.02, high: 0.12, wide: 0.34 }],
+const sketch = {
+  wide: { x: 0.03, y: 0.3, high: 0.5, wide: 0.56 },
+  tall: { x: 0, y: 0.5, high: 0.3, wide: 0.82 },
 };
-const hangs = () => HANGS[film.isTall ? "tall" : "wide"];
 function hang(dt, time) {
-  const { t, far } = before(paper, hangs()[0], time);
+  const { t, far } = before(paper, sketch[film.isTall ? "tall" : "wide"], time);
   sheet.lampAt.value.set(-0.62 * t * far * camera.aspect, -0.05 * t * far, -far * 0.72).applyMatrix4(camera.matrixWorld);
   const e = paperAt.fall;
   q2.setFromEuler(new THREE.Euler(-1.15 + Math.sin(time * 0.3) * 0.2, paperAt.turn, 0.2 + Math.sin(time * 0.24) * 0.2, "YXZ"));
@@ -175,10 +171,6 @@ function hang(dt, time) {
   paper.position.addScaledVector(near.set(Math.sin(e * 9), 0, Math.cos(e * 7)), sail * 0.9);
   paper.scale.setScalar(mix(1, film.isTall ? 3.9 : 4.4, e) * paperAt.scale);
   sheet.curl.value = 1 + sail * 2.2;
-  extras.forEach((one, i) => {
-    one.visible = one.uniforms.shown.value > 0.004;
-    if (one.visible) before(one, hangs()[i + 1], time);
-  });
 }
 
 // ---------------------------------------------------------------------------------------------------------- the people
@@ -207,22 +199,20 @@ async function walkIn(seconds = 1.9) {
 }
 const hand = (one) => one.hand("right", V()).add(V(0, 0.12, 0.25));
 const bow = (a, b, high, k) => a.clone().multiplyScalar((1 - k) ** 2).addScaledVector(b, k * k).addScaledVector(V((a.x + b.x) / 2, Math.max(a.y, b.y) + high, 0.3), 2 * k * (1 - k));
-/** The coins go from Nora to Mira, one after the other. `cut` is the number of the one that somebody keeps on the way, `keptAt` where. */
-async function pay({ high, seconds = 1.5, beat = 0.13, cut = -1, keptAt } = {}) {
+/** Exactly the agreed fee goes to Mira after the revision has been approved. */
+async function pay({ high, seconds, beat }) {
   await Promise.all(coins.map(async (coin, i) => {
     await film.wait(i * beat);
-    const [a, b] = [hand(nora), i === cut ? keptAt() : hand(mira)];
+    const [a, b] = [hand(nora), hand(mira)];
     coin.visible = true;
     coin.scale.setScalar(1);
     sound.note("glass", 74 + (i % 4) * 2, { loud: 0.06, pan: -0.5 });
     await film.during(seconds, (k) => {
-      const e = smooth(k);
-      if (i === cut) coin.position.lerpVectors(a, b, e).add(V(0, Math.sin(e * Math.PI) * 0.2, 0));
-      else coin.position.copy(bow(a, b, high, e));
-      coin.scale.setScalar(Math.min(1, k * 7) * (i === cut ? mix(1, 1.5, smooth(k * 3 - 2)) : Math.min(1, (1 - k) * 9)));
+      coin.position.copy(bow(a, b, high, smooth(k)));
+      coin.scale.setScalar(Math.min(1, k * 7, (1 - k) * 9));
     });
-    if (i !== cut) coin.visible = false;
-    sound.note(i === cut ? "wood" : "glass", i === cut ? 45 : 81 + (i % 3) * 2, { loud: i === cut ? 0.3 : 0.08, pan: i === cut ? 0 : 0.5 });
+    coin.visible = false;
+    sound.note("glass", 81 + (i % 3) * 2, { loud: 0.08, pan: 0.5 });
   }));
 }
 
@@ -344,84 +334,27 @@ async function idea() {
   hole.gas.value = 0;
   nora.lantern.light = 1;
   mira.lantern.light = 0;
-  teller.ready("idea", "sites", "pull");
+  teller.ready("idea", "help", "pull", "join");
   await film.wait(0.05);
   await opening(film, { to: () => ({ ...onStand(nora.lantern.position(V())), size: 34 }), hold: 0.7, seconds: 1.2 });
   sound.mood("alone", { loud: 0.4, open: 420 });
   nora.lookAt(fromPage(film.W * 0.5, film.H * 0.3, -1));
   nameOf("nora");
-  const line = say("idea", { rest: 0.4 });
-  await film.wait(0.8);
-  const gap = tag(film, spot(0.5, film.isTall ? 0.62 : film.H < 520 ? 0.62 : 0.7), () => words.of("gorge"), { className: "name", grow: [-0.5, -0.5] });
-  const labels = [];
-  for (const [i, key] of [["orSign"], ["orSong"]].entries()) {
-    await line.at(key[0], 0.35);
-    const one = extras[i];
-    glide(one.uniforms.shown, { value: 1 }, 0.7);
-    sound.note("glass", 74 + i * 4, { loud: 0.09, pan: 0.6, wet: 0.9 });
-    labels.push(tag(film, () => {
-      const at = hangs()[i + 1];
-      const high = Math.min(film.H * at.high, (film.W * at.wide) / 1.414);
-      return { x: (at.x * 0.5 + 0.5) * film.W, y: (0.5 - at.y * 0.5) * film.H + high * 0.55 };
-    }, () => words.of(i ? "aSong" : "aSign"), { grow: [-0.5, 0] }));
-  }
-  await line.at("alone", 0.1);
-  quiet(...labels, gap);
-  for (const one of extras) glide(one.uniforms.shown, { value: 0 }, 0.8);
-  glide(sheet.lamp, { value: 0.34 }, 1.6);
+  const first = say("idea", { rest: 0.35 });
+  await film.wait(0.7);
+  const gap = tag(film, spot(0.5, film.isTall || film.H < 520 ? 0.62 : 0.68), () => words.of("gorge"), { className: "name", grow: [-0.5, -0.5] });
+  await first.done;
+  quiet(gap);
+  glide(sheet.lamp, { value: 0.54 }, 1.6);
   sound.mood("alone", { loud: 0.3, open: 300, seconds: 1.4 });
   nora.lookAt(fromPage(film.W * 0.9, film.H * 0.55));
-  await film.wait(0.4);
+  const help = say("help", { rest: 0.6 });
   const empty = tag(film, () => onStand(V(-places.nora.x, film.isTall ? 0.5 : 0.75, 0)), () => words.of("nobody"), { className: "ghost" });
-  await line.done;
+  await help.done;
   quiet(empty);
-}
-/** How it usually goes: a company sits in between. It keeps a part of the money, and later the reviews. */
-async function sites() {
-  act = "sites";
-  void glide(paperAt, { fall: 1 }, 2);
-  void glide(sheet.shown, { value: 0 }, 1.3);
-  sound.mood("open", { loud: 0.4, open: 620, seconds: 1.5 });
-  const line = say("sites", { rest: 0.7 });
-  site.classList.add("shown");
   nora.lookAt(null);
-  await film.wait(0.4);
-  void walkIn(1.7);
-  await film.wait(0.7);
-  nameOf("mira");
-  await line.at("cut", 1.1);
-  const kept = () => {
-    const { right, top } = site.getBoundingClientRect();
-    return fromPage(right - 46, top - (film.H < 520 ? 12 : 20), 0.2);
-  };
-  nora.pose("reach");
-  void pay({ high: 2.2, cut: 2, keptAt: kept, seconds: 1.6 }).then(() => nora.pose("stand"));
-  await film.wait(1.9);
-  const cut = tag(film, () => {
-    const { x, y, metre } = onStand(coins[2].position);
-    return { x: x - metre * 0.24, y };
-  }, () => words.of("theCut"), { className: "bad", grow: [-1, -0.5] });
-  await line.at("leave");
-  nora.pose("stand");
-  mira.pose("walk");
-  mira.lookAt(null);
-  glide(places.mira, { turn: Math.PI / 2 }, 0.6);
-  unname("mira");
-  void glide(places.mira, { off: film.isTall ? 2 : 2.6 }, 2.5, (k) => k * k * (2 - k));
-  await line.at("stay", 0.2);
-  quiet(cut);
-  coins[2].visible = false;
-  site.classList.add("left");
-  sound.note("wood", 50, { loud: 0.25 });
-  const stay = tag(film, () => {
-    const { left, right, bottom } = site.querySelector(".hers").getBoundingClientRect();
-    return { x: film.isTall ? (left + right) / 2 : right - 70, y: bottom + 6 };
-  }, () => words.of("stays"), { className: "bad", grow: [-0.5, 0] });
-  await line.done;
-  quiet(stay);
-  site.classList.remove("shown");
-  mira.lantern.light = 0;
-  mira.pose("stand");
+  void glide(sheet.shown, { value: 0 }, 1.3);
+  await glide(paperAt, { fall: 1 }, isCalm ? 1 : 1.66);
 }
 const ray = new THREE.Raycaster();
 /** The point of the disk that is seen at this part of the page. */
@@ -440,7 +373,7 @@ async function gravity() {
   glide(hole.stars, { value: 1 }, 3);
   sound.mood("night", { loud: 0.45, open: 560, seconds: 2 });
   void sound.cue("orbit", { level: 0.94 });
-  const line = say("pull", { rest: 2.31 });
+  const line = say("pull", { rest: 0.66 });
   nora.pose("lift", 0.6);
   nora.lookAt(fromPage(film.W * 0.5, film.H * 0.3));
   await film.wait(0.3);
@@ -471,7 +404,8 @@ async function gravity() {
   await line.at("answers", 0.1);
   const answer = tag(film, over(mira), () => words.of("sayHelp"), { className: "says" });
   nora.lookAt(mira);
-  await line.at("pulls");
+  await line.done;
+  const join = say("join", { rest: 0.88 });
   // What she found becomes the drawing in the middle, and it stays there.
   S.findFrom = () => onPage(ZERO);
   glide(sheet.shown, { value: 1 }, 0.8);
@@ -514,7 +448,7 @@ async function gravity() {
   mira.lookAt(fromPage(film.W * 0.5, film.H * 0.38, -7));
   void film.wait(1.7).then(() => quiet(...labels));
   await growing;
-  await line.done;
+  await join.done;
   quiet(mine);
 }
 /** Under the drawing in the middle. */
@@ -525,7 +459,7 @@ const underIdea = () => {
 /** A moment without a sound. It gets dark, one single light runs round, and then even the light bends round the idea. */
 async function stand() {
   act = "stand";
-  teller.ready("river", "stepOne", "stepTwo");
+  teller.ready("ask", "weather", "river", "stepOne", "stepTwo");
   score.figure = null;
   sound.hush(0.12);
   for (const bed of [beds.low, beds.wind]) bed.set({ loud: 0 }, 0.12);
@@ -583,6 +517,24 @@ async function river() {
   // Let the river take over from the organ before the first words.
   sound.mood("home", { loud: 0.48, open: 1000, seconds: 1.5 });
   beds.low.set({ loud: 0.07, frequency: 70 }, 1.1);
+  // The drawing is still visible. Only fetch the photograph once the viewer
+  // knows which gap to look for.
+  glide(sheet.shown, { value: 1 }, 0.8);
+  glide(eye, { dim: 0.24 }, 1);
+  nora.lookAt(mira);
+  mira.lookAt(nora);
+  nameOf("nora");
+  nameOf("mira");
+  const question = say("ask", { rest: 0.25 });
+  await film.wait(0.7);
+  mira.pose("lift");
+  await question.done;
+  mira.pose("stand");
+  nora.pose("lift");
+  nora.lookAt(fromPage(film.W * 0.5, film.H * 0.3));
+  mira.lookAt(fromPage(film.W * 0.5, film.H * 0.3));
+  await teller.tell("weather", { rest: 0.38 });
+  nora.pose("stand");
   await scenes.witness();
 }
 /** The first job covers only a model. */
@@ -619,7 +571,7 @@ async function stepTwo() {
   act = "two";
   teller.steps(STEPS, 2);
   const line = say("stepTwo", { rest: 1.96 });
-  teller.ready("deliver", "revise");
+  teller.ready("deliver", "request", "revise", "version", "stepThree");
   mira.pose("lift", 0.6);
   await bring("offer", mira, 0.75);
   mira.pose("stand");
@@ -654,7 +606,7 @@ const rating = {};
 async function stepThree() {
   act = "three";
   teller.steps(STEPS, 3);
-  teller.ready("name", "honest");
+  teller.ready("name");
   glide(sheet.shown, { value: 0 }, 0.6);
   const line = say("stepThree", { rest: 2.4 });
   mira.pose("reach");
@@ -744,18 +696,16 @@ async function goodName() {
   await walk;
   mira.pose("stand");
 }
-/** Ten endorsements need not mean ten independent observations. */
-async function honest() {
-  act = "honest";
-  teller.ready("build", "take", "next");
-  glide(S, { good: 0 }, 0.5);
+// The review belongs to one job. Leave it there and go back to Nora's sketch.
+async function home() {
+  act = "home";
+  teller.ready("build", "take");
+  glide(S, { good: 0 }, 0.52);
   sound.mood("night", { loud: 0.28, open: 600, seconds: 1.5 });
   to.x = 0;
   glide(eye, { close: 0, dim: 0.66 }, 1.5);
-  glide(places.mira, { off: 0 }, 1.5);
-  glide(places.mira, { turn: -1.05 }, 0.9);
-  mira.pose("stand");
-  await scenes.weigh();
+  await film.wait(0.58);
+  await walkIn(1.72);
 }
 async function build() {
   act = "build";
@@ -907,7 +857,8 @@ async function morning() {
   glide(cam, film.isTall ? { x: -1.5, y: 1.7, z: 8.7, tx: 0.75, ty: 0.87 } : { x: -1.7, y: 1.8, z: 6.4, tx: 0.95, ty: 1.2 }, 9, smooth);
   await film.wait(2.35);
   quiet(name);
-  await teller.tell("next", { rest: 0.8 });
+  // Let the answer resolve on their meeting, with the river still audible.
+  await film.wait(3.75);
   const { x, y } = onBridge(mira.lantern.position(V()));
   document.body.classList.remove("morning");
   beds.river.set({ loud: 0 }, 2);
@@ -933,4 +884,4 @@ document.fonts?.load?.("400 24px Fraunces").catch(() => {});
 film.start(renderer);
 aim();
 await film.wait(0.25);
-for (const one of [idea, sites, gravity, stand, river, stepOne, stepTwo, revise, stepThree, goodName, honest, build, fall, morning]) await one();
+for (const one of [idea, gravity, stand, river, stepOne, stepTwo, revise, stepThree, goodName, home, build, fall, morning]) await one();

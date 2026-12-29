@@ -74,7 +74,9 @@ if (process.env.RECAPTION === "1") {
     "-i", destination + ".mp4", "-i", file + ".srt",
     "-map", "0:v:0", "-map", "0:a:0", "-map", "1:s:0", "-c:v", "copy", "-c:a", "copy",
     "-c:s", "mov_text", "-metadata:s:s:0", "language=" + tag,
-    "-metadata:s:s:0", "handler_name=" + edition, "-disposition:s:0", "0", "-movflags", "+faststart", temp,
+    "-metadata:s:s:0", "handler_name=" + edition, "-disposition:s:0", "0",
+    ...Object.entries(metadata).flatMap(([key, value]) => ["-metadata", key + "=" + value]),
+    "-movflags", "+faststart", temp,
   ]);
 } else if (process.env.VERIFY_ONLY !== "1") {
   const size = cues.fps * 24;

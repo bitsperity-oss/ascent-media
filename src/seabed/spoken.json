@@ -1,56 +1,60 @@
 {
  "en": {
   "line": {
-   "line": "What’s actually in your bank account? If you opened a drawer at the bank, you wouldn’t find a bundle of notes with your name on it.",
-   "seconds": 7.71
-  },
-  "trust": {
-   "line": "The bank owes you the money. Here it debits forty euros from your account. Who keeps the book if there’s no bank?",
-   "seconds": 7.2
+   "line": "Ida wants to pay with this stone. It’s at the bottom of the sea. Who’s going down to get it?",
+   "seconds": 5.83
   },
   "idea": {
-   "line": "On the islands of Yap, great stone discs are a form of wealth. A story tells of one lost in a storm. The family was still wealthy. Their neighbours knew the story of the stone.",
-   "seconds": 12.23
+   "line": "There’s a story from the islands of Yap. In a storm, a huge stone used as money sank to the bottom of the sea. The family was still wealthy. Everyone remembered whose stone it was.",
+   "seconds": 11.73
   },
   "stepOne": {
-   "line": "Let’s leave the stone on the seabed. In our story it belongs to Ida. Everyone in the village writes that down in their own book.",
-   "seconds": 8.2
+   "line": "Leave it down there. Now let’s invent a village where the stone belongs to Ida. And give everyone a book of their own.",
+   "seconds": 7.16
   },
   "stepTwo": {
    "line": "Ida pays Amara with the stone. The news travels from house to house. Everyone checks whether it was Ida’s to give.",
    "seconds": 8.75
   },
   "stepThree": {
-   "line": "Now someone else claims the stone. But how is he going to prove it? Every book says Amara.",
-   "seconds": 6.42
+   "line": "Someone writes “me” in red. He’s changed his book. But when did Amara give him the stone?",
+   "seconds": 7.17
+  },
+  "trust": {
+   "line": "Your bank keeps the book for your account. When you spend forty euros, the bank owes you forty euros less.",
+   "seconds": 6.53
   },
   "name": {
-   "line": "Anyone can check Bitcoin’s records for themselves. You don’t need a list of names. A computer checks the conditions for spending each amount.",
-   "seconds": 9.32
+   "line": "Who checks a Bitcoin payment? Anyone can. Is that amount still available? Does the payment meet the conditions for spending it, like having the right signature?",
+   "seconds": 9.85
   },
   "small": {
-   "line": "The smallest unit is a satoshi, or sat for short. Ida’s digital wallet says ten thousand sats.",
-   "seconds": 7.5
+   "line": "We’ve added the names to help you follow along. Ida received ten thousand sats. Sats are tiny fractions of a bitcoin.",
+   "seconds": 8.2
   },
   "piece": {
-   "line": "They came from a single earlier payment. Ida wants to spend three thousand sats at the shop. How much will be left of that original entry?",
-   "seconds": 8.44
+   "line": "A hundred pearls. Each one stands for a hundred sats. Ida wants to spend three thousand at the shop. How can she split one payment?",
+   "seconds": 9.54
   },
   "whole": {
-   "line": "None of it is left to spend. The whole amount goes in. Two new amounts come out.",
-   "seconds": 6.19
+   "line": "Think of paying with a large banknote. The whole amount goes in. Two new amounts come out.",
+   "seconds": 6.37
   },
   "change": {
    "line": "Three thousand for the shop. Six thousand eight hundred back to Ida as change. What about the missing two hundred?",
    "seconds": 7.9
   },
   "fee": {
-   "line": "The difference is the fee. The miner who includes the payment in a valid block can claim it.",
-   "seconds": 6.56
+   "line": "Those two pearls are the fee. Whoever adds a valid page with Ida’s payment to the book can claim the fee.",
+   "seconds": 7.29
   },
   "take": {
-   "line": "When Ida checks her balance, her wallet adds up what she can still spend. You can still read the old entry.",
-   "seconds": 7.26
+   "line": "Ida’s digital wallet adds up what she can still spend. You can still read the old entry.",
+   "seconds": 5.37
+  },
+  "again": {
+   "line": "The stone hasn’t moved an inch. But now only Amara can pass it on.",
+   "seconds": 5.41
   },
   "next": {
    "line": "What if, for just a moment, two books tell two different stories?",
@@ -59,56 +63,60 @@
  },
  "de": {
   "line": {
-   "line": "Was liegt eigentlich auf deinem Konto? In der Schublade der Bank wirst du kein Bündel Scheine mit deinem Namen finden.",
-   "seconds": 6.31
-  },
-  "trust": {
-   "line": "Die Bank schuldet dir das Geld. Hier bucht sie vierzig Euro ab. Wer führt das Buch, wenn es keine Bank gibt?",
-   "seconds": 5.78
+   "line": "Ida will mit diesem Stein bezahlen. Er liegt auf dem Meeresgrund. Wer holt ihn jetzt rauf?",
+   "seconds": 5.6
   },
   "idea": {
-   "line": "Auf den Inseln von Yap gelten große Steinscheiben als Reichtum. Eine davon soll im Sturm versunken sein. Die Familie blieb reich. Die anderen kannten die Geschichte des Steins.",
-   "seconds": 9.38
+   "line": "Von den Inseln Yap wird eine Geschichte erzählt. In einem Sturm versank ein riesiger Geldstein. Die Familie blieb reich. Die anderen wussten ja, wem der Stein gehörte.",
+   "seconds": 9.56
   },
   "stepOne": {
-   "line": "Lassen wir den Stein am Meeresgrund. In unserer Geschichte gehört er Ida. Und jeder im Dorf schreibt das in sein eigenes Buch.",
-   "seconds": 6.87
+   "line": "Er bleibt unten. Jetzt erfinden wir ein Dorf, in dem der Stein Ida gehört. Und wir geben jedem ein eigenes Buch.",
+   "seconds": 6.56
   },
   "stepTwo": {
    "line": "Ida bezahlt Amara mit dem Stein. Die Nachricht wandert von Haus zu Haus. Jeder schaut nach, ob Ida den Stein überhaupt hergeben durfte.",
    "seconds": 8.12
   },
   "stepThree": {
-   "line": "Jetzt ruft jemand, der Stein gehöre ihm. Aber wie will er das belegen? In jedem Buch steht Amara.",
-   "seconds": 6.34
+   "line": "Da schreibt einer in Rot „mir“. Sein Buch hat er geändert. Aber wo ist die Übergabe von Amara an ihn?",
+   "seconds": 6.8
+  },
+  "trust": {
+   "line": "Über dein Konto führt die Bank Buch. Zahlst du vierzig Euro, schuldet sie dir vierzig Euro weniger.",
+   "seconds": 5.58
   },
   "name": {
-   "line": "Bei Bitcoin kann jeder die Einträge selbst prüfen. Dafür braucht man keine Liste mit Namen. Ein Rechner prüft bei jedem Betrag die Bedingungen zum Ausgeben.",
-   "seconds": 8.71
+   "line": "Wer prüft das bei Bitcoin? Jeder kann es selbst prüfen. Ist der Betrag noch frei? Liegt die nötige Freigabe vor, etwa eine passende Unterschrift?",
+   "seconds": 9.03
   },
   "small": {
-   "line": "Die kleinste Einheit heißt Satoshi, kurz Sat. In Idas Wallet, ihrer digitalen Brieftasche, steht zehntausend Sats.",
-   "seconds": 7.37
+   "line": "Die Namen schreiben wir nur für dich dazu. Ida hat zehntausend Sats bekommen. Das sind winzige Teile eines Bitcoin.",
+   "seconds": 6.81
   },
   "piece": {
-   "line": "Die stammen hier aus einer einzigen früheren Zahlung. Dreitausend Sats möchte Ida im Laden ausgeben. Was bleibt von diesem einen Eintrag übrig?",
-   "seconds": 8.16
+   "line": "Hundert Perlen. Jede steht für hundert Sats. Dreitausend will Ida im Laden ausgeben. Wie teilt sie eine einzige Zahlung auf?",
+   "seconds": 7.25
   },
   "whole": {
-   "line": "Gar nichts davon ist noch verfügbar. Der ganze Betrag wird ausgegeben. Dafür entstehen zwei neue Einträge.",
-   "seconds": 6.12
+   "line": "Wie beim Bezahlen mit einem großen Schein. Der ganze Betrag geht hinein. Zwei neue Beträge kommen heraus.",
+   "seconds": 6.83
   },
   "change": {
    "line": "Dreitausend für den Laden. Sechstausendachthundert als Wechselgeld für Ida. Und die fehlenden zweihundert?",
    "seconds": 5.98
   },
   "fee": {
-   "line": "Die Differenz ist die Gebühr. Wer die Zahlung in einen gültigen Block aufnimmt, kann sie beanspruchen.",
-   "seconds": 5.23
+   "line": "Die beiden Perlen sind die Gebühr. Wer dem Buch eine gültige Seite mit Idas Zahlung hinzufügt, darf die Gebühr behalten.",
+   "seconds": 6.57
   },
   "take": {
-   "line": "Wenn Ida jetzt nachsieht, zählt ihre Wallet zusammen, was sie noch ausgeben kann. Der alte Eintrag bleibt lesbar.",
-   "seconds": 6.47
+   "line": "Idas digitale Brieftasche zählt alles zusammen, was sie noch ausgeben kann. Der alte Eintrag bleibt lesbar.",
+   "seconds": 6.75
+  },
+  "again": {
+   "line": "Der Stein hat sich keinen Zentimeter bewegt. Aber nur Amara darf ihn jetzt weitergeben.",
+   "seconds": 4.65
   },
   "next": {
    "line": "Und wenn zwei Bücher für einen Moment zwei verschiedene Geschichten erzählen?",

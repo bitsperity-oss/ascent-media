@@ -1,7 +1,8 @@
 // The same mountain pass, first for the delivery and then for the
 // people downstream. A counterfactual, with no numerical water data.
-import { colors, glow, isCalm, line, oval, plane, random, smooth, tau, tooth } from "../../shared/together/print.js";
+import { colors, glow, isCalm, line, mix, oval, plane, random, smooth, tau, tooth } from "../../shared/together/print.js";
 import { box, letter, sans } from "../../shared/together/typeset.js";
+import { letteringAt } from "../../shared/together/dissolve.js";
 import { fir, lodge, skyline } from "../../shared/together/reach.js";
 
 const { sin, cos, min } = Math;
@@ -87,7 +88,7 @@ function delivery(c, x, y, unit) {
   c.restore();
 }
 
-export function gale({ c, w, h, cache, tall, t }, s, de) {
+export function gale({ c, w, h, cache, tall, t }, s, de, ink = 1) {
   const mid = w / 2;
   const u = min(w / 961, h / 810);
   const y = h * 0.531;
@@ -116,6 +117,8 @@ export function gale({ c, w, h, cache, tall, t }, s, de) {
     const r = wind() * 17;
     line(c, [x, y, x + 1.8 * r, y + r], "#bcd2d92c", 1.32);
   }
+  c.save();
+  c.globalAlpha *= ink;
   letter(c, de ? "Der Pass ist gesperrt" : "The pass is blocked", mid, h * 0.119, tall ? 55 : 48, cream, w * 0.878);
   if (s.sign > 0) {
     c.save();
@@ -130,6 +133,7 @@ export function gale({ c, w, h, cache, tall, t }, s, de) {
     letter(c, de ? "2 Bretter   ·   ? " : "2 boards   ·   ?", mid, h * 0.741, tall ? 42 : 36, cream, w * 0.87, sans);
     c.restore();
   }
+  c.restore();
 }
 
 function wheel(c, x, y, radius, angle) {
@@ -179,6 +183,30 @@ function bed(c, w, h, k) {
   for (let j = 0; j < 5; j++) box(c, x - 42 * k, y - 51 * k + j * 7 * k, 92 * k, 6 * k, k, j % 2 ? "#d99750" : "#b47f46");
 }
 
+// The little landscape on the price tag is the same stretch of river
+// we visit once we know what the village has been asked to pay for.
+function marker(c, x, y, r) {
+  for (const [radius, ink] of [[2.24, "#ffd36348"], [1.32, sun], [0.83, "#38242e"], [0.59, cream]]) {
+    oval(c, x, y, radius * r, radius * r, ink);
+  }
+}
+
+export function riverTag() {
+  const map = document.createElement("canvas");
+  map.width = 352;
+  map.height = 209;
+  map.setAttribute("aria-hidden", "true");
+  const c = map.getContext("2d");
+  const w = 1024, h = 820;
+  c.scale(map.width / w, map.width / w);
+  c.translate(0, -114);
+  bed(c, w, h, 1);
+  wheel(c, w * 0.218 - 13, run(h, 0.218) - 52, 49, 0.73);
+  const x = w * 0.785, y = run(h, 0.785) - 130;
+  const light = () => marker(c, x, y, 42);
+  return { map, light };
+}
+
 function filter(c, x, y, size, installed) {
   c.save();
   c.translate(x, y);
@@ -214,7 +242,7 @@ function ledger(c, x, y, u, title, caption, ink, right, strong) {
   c.restore();
 }
 
-export function banks({ c, w, h, tall, cache, t }, s, de) {
+export function banks({ c, w, h, tall, cache, t }, s, de, ink = 1) {
   const mid = w / 2;
   const u = min(h / 839, w / 838);
   const size = min(h / 780, w / 817);
@@ -249,10 +277,20 @@ export function banks({ c, w, h, tall, cache, t }, s, de) {
   const y = run(h, 0.218);
   wheel(c, gate - u * 13, y - 52 * u, 49 * u, clock * 0.73);
   filter(c, outletX, y - 48 * u, u * (1.22 - 0.22 * s.filter), s.filter);
-  const tag = s.named || s.shared > 0.2 ? de ? "Externe Kosten" : "External costs"
+  const [ledgerInk, waveInk] = letteringAt(s.map);
+  if (waveInk) {
+    c.save();
+    c.globalAlpha *= waveInk;
+    correspondence(c, w, h, tall, clock, s, de);
+    c.restore();
+  }
+  if (!ledgerInk) return;
+  c.save();
+  c.globalAlpha *= ledgerInk * ink;
+  const tag = s.named ? de ? "Externe Kosten" : "External costs"
     : de ? "Wer hört die Pumpe?" : "Who hears the pump?";
   letter(c, tag, mid, h * 0.113, tall ? 55 : 47, cream, w * 0.9);
-  const bill = s.filter > 0.24;
+
   if (s.receipt) {
     const gap = min(w * 0.244, 323 * size);
     const at = h * (tall ? 0.255 : 0.25);
@@ -266,15 +304,94 @@ export function banks({ c, w, h, tall, cache, t }, s, de) {
       line(c, [x, at + size * 45, root, run(h, root / w) - 109 * u], "#fff3bf8a", 1.9);
       c.restore();
       const place = after ? de ? "Dorf" : "Village" : de ? "Werkstatt" : "Workshop";
-      const what = bill ? after ? de ? "Wie viel gespart?" : "Savings?" : de ? "Filterkosten?" : "Filter cost?"
-        : after ? de ? "Reinigung" : "Water treatment" : de ? "Holz und Arbeit" : "Wood and labour";
+      const what = after ? de ? "Reinigung" : "Water treatment" : de ? "Holz und Arbeit" : "Wood and labour";
       ledger(c, x, at, size, place, what, after ? "#884027" : "#176267", after, s.receipt);
     }
   }
   c.save();
   c.globalAlpha *= s.external;
-  const text = s.shared ? de ? "Messwerte und Rechnungen teilen" : "Share readings and bills"
-    : de ? "Die Nachbarn zahlen" : "The neighbours pay";
-  letter(c, text, mid, h * 0.743, tall ? 41 : 33, s.shared ? moss : coral, w * 0.903, sans);
+  letter(c, de ? "Die Nachbarn zahlen" : "The neighbours pay", mid, h * 0.731, tall ? 41 : 33, coral, w * 0.903, sans);
+  c.restore();
+  c.restore();
+}
+
+// Wave is a narrative preview. The bill on each bank becomes a piece
+// of correspondence. The first sentence remains legible throughout.
+function correspondence(c, w, h, tall, clock, s, de) {
+  const size = min(w * .00114, h * .00122);
+  const mid = w / 2;
+  const span = min(w * .247, size * 366);
+  const high = h * (tall ? .253 : .245);
+  const place = (left) => left ? .218 : .785;
+  const x = left => mid + (left ? -1 : 1) * span;
+  const light = (left, k) => {
+    const u = place(left);
+    const y = Math.max(high + 108 * size, run(h, u) - (left ? 171 : 189) * size);
+    const px = u * w, r = (13 + 1.41 * sin(clock * 2.45)) * size;
+    c.save();
+    c.globalAlpha *= k;
+    c.setLineDash([6, 6]);
+    line(c, [px, y, x(left), high + 53 * size], "#fedfa4b8", 2);
+    c.setLineDash([]);
+    marker(c, px, y, r);
+    c.restore();
+  };
+
+  function card(left, k, title, words, ink) {
+    if (k <= 0) return;
+    c.save();
+    c.globalAlpha *= k;
+    c.translate(x(left), high - (isCalm ? 0 : (1 - k) * 21));
+    c.rotate(left ? -.037 : .032);
+    c.scale(size, size);
+    c.shadowBlur = 13;
+    c.shadowOffsetY = 4;
+    c.shadowColor = "#14122488";
+    box(c, -182, -74, 364, 148, 4, "#ffe9bd");
+    c.shadowColor = "transparent";
+    box(c, -176, -68, 352, 136, 2, "#875334ab", 1.45);
+    line(c, [-156, -20, 156, -20], "#73432f6e", 1.5);
+    letter(c, title, 0, -42, 30, "#362c36", 312, sans);
+    for (let i = 0; i < words.length; i++) letter(c, words[i], 0, 4 + 35 * i, 33, ink, 314);
+    c.restore();
+  }
+
+  c.save();
+  letter(c, de ? "Wave  ·  Vorschau" : "Wave  ·  Preview", mid, h * .081, tall ? 48 : 36, cream, w * .84);
+  // A point of light carries the objection upstream. A reply is a
+  // second journey along the same reference. Only the water flows down.
+  if (s.link > 0) {
+    // On a phone the two slips nearly touch. Let the moving light
+    // dip below their edges so the whole round trip stays visible.
+    const p = k => [mix(x(false), x(true), k), high + size * (53 + sin(k * Math.PI) * (tall ? 109 : 53))];
+    const arc = [];
+    for (let i = 0; i <= 50; i++) arc.push(...p(s.link * i / 50));
+    line(c, arc, "#122534a1", 8 * size);
+    line(c, arc, sun, 2.7 * size);
+    if (!isCalm) {
+      const current = s.link < 1 ? s.link : 1 - s.reply;
+      const [a, b] = p(current);
+      for (const [r, ink] of [[23, "#ffcb5632"], [14, "#ffcb5672"], [8, cream]]) oval(c, a, b, r * size, r * size, ink);
+    }
+  }
+  light(false, 1);
+  light(true, s.link);
+  const village = de ? "Dorf" : "Village";
+  const [question, post] = letteringAt(s.post);
+  card(false, question, village, de ? ["Warum zahlen", "wir dafür?"] : ["Why are we", "paying for this?"], "#884027");
+  card(false, post, village, de ? ["Wir zahlen für", "euer Abwasser."] : ["We pay to clean up", "your wastewater."], "#884027");
+  card(true, s.reply, de ? "Werkstatt" : "Workshop", de ? ["Wir testen", "einen Filter."] : ["We’ll test", "a filter."], "#176267");
+
+  const status = (k, text, color) => {
+    if (!k) return;
+    c.save();
+    c.globalAlpha *= k;
+    c.shadowBlur = 7;
+    c.shadowColor = "#0e141b";
+    letter(c, text, mid, h * .724, tall ? 38 : 32, color, w * .91, sans);
+    c.restore();
+  };
+  status(s.possible, de ? "Simulation  ·  So könnte es aussehen" : "Simulation  ·  One possible result", cream);
+  status(s.status, de ? "Filtertest zugesagt  ·  Messung steht aus" : "Test promised  ·  Measurement pending", sun);
   c.restore();
 }

@@ -54,6 +54,13 @@ async function observe() {
   await document.fonts.ready;
   const line = document.getElementById("together-line");
   const controls = ["#together-tools", "#together-sound"].map(selector => document.querySelector(selector));
+  // Beacon opens a real PNG from the backup. A batch of synchronous
+  // simulation steps would measure the browser's image decode in film
+  // time. Keep the actual decoder and its errors, and let it finish.
+  if (film.archive) {
+    const decode = globalThis.createImageBitmap.bind(globalThis);
+    globalThis.createImageBitmap = (...args) => (globalThis.decodingPhoto = decode(...args));
+  }
   const result = globalThis.screening = { starts: [], captions: [], issues: [] };
   const time = () => Math.round(film.time * 100) / 100;
   const controlsIn = (rect, control) => {
@@ -96,6 +103,10 @@ async function project(frames) {
   // simulation steps and observe all subtitle changes even between paints.
   for (let i = 0; i < (frames ? 1 : 6); i++) {
     await film.run(1.99, 0.05);
+    if (globalThis.decodingPhoto) {
+      await globalThis.decodingPhoto;
+      delete globalThis.decodingPhoto;
+    }
     const again = document.querySelector("#together-again");
     if (again && !again.hidden) return { end: true, time: film.time };
     if (film.time > 600) throw Error("No ending by 600s: " + JSON.stringify(screening.starts.at(-1)));
@@ -155,7 +166,20 @@ async function visit(browser, address, name, size, language, calm, folder, archi
     }
     // Dead time in a scene should surface even when the subtitles are complete.
     const dialogue = Object.values(expected).reduce((sum, row) => sum + row.seconds, 0);
-    assert(result.seconds < dialogue * 1.65 + 52, "Unexplained pause in " + name + " (" + result.seconds + " s)");
+    let picture = 0;
+    if (name === "dont-read") {
+      // The mountain and its lights play without narration. Check those
+      // sequences against the score before accounting for their duration.
+      const at = key => result.starts.find(line => line.key === key).at;
+      const lift = calm ? 7 + 5 : 9.5 + 7.5;
+      const refocus = language === "de" ? 7.19 : 7.10;
+      const pane = at("falcon") - at("line") - refocus - lift;
+      assert(pane > 0.8 && pane < 2.3, "The first window lost the summit cue (" + pane + " s)");
+      const sky = at("dark") - at("sky");
+      assert(Math.abs(sky - (6 + 7.5)) < 0.3, "The unlit window missed its cue (" + sky + " s)");
+      picture = lift + 7.5;
+    }
+    assert(result.seconds - picture < dialogue * 1.65 + 52, "Unexplained pause in " + name + " (" + result.seconds + " s)");
     assert.deepEqual(result.issues, []);
     assert.deepEqual(errors, []);
     return { seconds: result.seconds, lines: result.starts.length, parts: result.captions.length, rows: Math.max(...result.captions.map(c => c.rows)), images: saved.size };

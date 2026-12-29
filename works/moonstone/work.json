@@ -5,12 +5,12 @@
     "de": "Er war nie weg"
   },
   "summary": {
-    "en": "A good morning and a workshop for sale. Both are short notes. Which did Nora give her app permission to sign?",
-    "de": "Ein Morgengruß und der Verkauf einer Werkstatt. Für die App sind beides kurze Texte. Wie weit reicht Noras Ja?"
+    "en": "A notes app asks Nora for her secret key just to say good morning. How does Moonstone let her keep it at home?",
+    "de": "Für ein „Guten Morgen“ soll Nora der App ihren geheimen Schlüssel geben. Wie geht das mit Moonstone anders?"
   },
   "description": {
-    "en": "Nora keeps her key, yet one message too many gets signed. Watch the same scene twice.\n\nMoonstone shows how an app can ask a signer at home for a signature. The scope of the permission determines when the app must ask again.",
-    "de": "Der Schlüssel bleibt bei Nora. Trotzdem bekommt eine App eine Unterschrift zu viel. Wir spielen dieselbe Szene zweimal.\n\nMoonstone zeigt, wie ein Signierdienst und eine App zusammenarbeiten können. Der Umfang einer Erlaubnis entscheidet darüber, wann die App erneut fragen muss."
+    "en": "Moonstone signs a greeting on Nora’s own computer. The app receives the signed post. Just how far does her yes go?\n\nThe same app sends the same second request in two versions of the scene. Nora changes one setting.",
+    "de": "Moonstone signiert den Gruß auf Noras eigenem Rechner. Die App bekommt den unterschriebenen Beitrag. Aber wie weit reicht das Ja?\n\nZweimal stellt dieselbe App dieselbe zweite Anfrage. Dazwischen ändert Nora genau eine Einstellung."
   },
   "kind": "film",
   "place": [
@@ -32,7 +32,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 3,
+  "minutes": 2.4,
   "devices": [
     "phone",
     "desktop"

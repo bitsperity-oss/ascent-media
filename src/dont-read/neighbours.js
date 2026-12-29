@@ -129,7 +129,7 @@ export function lens({ c, w, h, tall, cache, t }, s, de) {
   const heading = de ? "Wer fliegt neben ihm?" : "Who flies beside it?";
   const title = s.zone > 0.7 ? active ? de ? "Eine feste Zahl" : "A fixed number" : de ? "Ein fester Radius" : "A fixed radius" : heading;
   const accent = s.reach > 0.16 ? moss : sun;
-  const labels = s.research > 0.4 ? de ? "ÜBER ROM BEOBACHTET" : "OBSERVED OVER ROME" : de ? "MODELL" : "MODEL";
+  const labels = de ? "MODELL" : "MODEL";
   // A finite group around the observer. Expose one count at a time.
   c.save();
   c.globalAlpha *= s.zone;
@@ -179,8 +179,8 @@ export function lens({ c, w, h, tall, cache, t }, s, de) {
   if (s.zone) {
     c.globalAlpha *= s.zone;
     const panel = h * (tall ? 0.665 : 0.488);
-    const number = s.research > 0.4 ? "6–7" : String(count);
-    const text = s.research > 0.4 ? de ? "Nachbarn im Mittel" : "neighbours on average" : de ? "Nachbarn" : "neighbours";
+    const number = String(count);
+    const text = de ? "Nachbarn" : "neighbours";
     letter(c, number, left, panel, tall ? 102 : 89, mark, width * 0.825);
     letter(c, text, left, panel + (tall ? 78 : 74), tall ? 42 : 31, cream, width, sans);
   }
@@ -191,7 +191,7 @@ export function lens({ c, w, h, tall, cache, t }, s, de) {
 export async function lookCloser(film, sound, teller, words) {
   const read = performanceOf(film, teller, words);
   const s = {
-    focus: 0, zone: 0, stretch: 0, reach: 0, research: 0,
+    focus: 0, zone: 0, stretch: 0, reach: 0,
     get sample() { return formation(this.stretch, this.reach); },
   };
   film.birds = s;
@@ -204,25 +204,22 @@ export async function lookCloser(film, sound, teller, words) {
   await shot.fade(1, 1);
   film.reading = true;
   document.body.classList.remove("paper");
-  const watch = read("reach", [["Vogel", "bird"], ["Jetzt", "Now"]]);
+  const watch = read("reach", [["Vogel", "bird"], ["alle achten", "watch all"]]);
   await watch.until(0, 0.48);
   await light("focus", 1, 0.81);
   await watch.until(1, 0.23);
   await Promise.all([light("stretch", 0.03, 2.68), light("zone", 1, 1.68)]);
   await watch.done;
-  const circle = read("radius", [["festen Kreis", "fixed circle"], ["nur zwei", "only two"], ["sieben nächsten", "seven nearest"]]);
+  const circle = read("radius", [["Kreis gleich", "circle the same"], ["nur zwei", "only two"], ["sieben nächsten", "seven nearest"]]);
   await circle.until(0, 0.48);
   const travel = Math.max(1.4, circle.times[1] - circle.times[0] + 0.6);
   await light("stretch", 1, travel);
   await circle.until(2, 0.25);
   await light("reach", 1, 2.13);
   await circle.done;
-  const datum = read("better", [["sechs bis sieben", "Six or seven"], ["unserem Modell", "our model"]], 1.22);
-  await datum.until(0, 0.47);
-  await light("research", 1, 0.76);
-  await datum.until(1, 0.23);
-  await light("research", 0, 0.65);
-  await datum.done;
+  // Hold on the same seven birds. The measured average in the Roman
+  // flocks belongs to the notes and is never the count on this plate.
+  await read("better", [], 0.98).done;
   film.reading = false;
   await shot.fade(0, 1.28);
   shot.remove();

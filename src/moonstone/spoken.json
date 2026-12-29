@@ -1,174 +1,142 @@
 {
  "en": {
-  "many": {
-   "line": "How many passwords have you got? And how often have you used one twice?",
-   "seconds": 4.42
-  },
-  "cracked": {
-   "line": "If the password for the shop also opens your inbox, a leak at the shop could open both doors.",
-   "seconds": 6.39
-  },
-  "nostr": {
-   "line": "On Nostr, Nora can use the same identity across many apps.",
-   "seconds": 4.88
-  },
-  "both": {
-   "line": "Here’s her private key. Imagine it tucked away deep inside this stone.",
-   "seconds": 5.68
+  "hello": {
+   "line": "Nora types “Good morning, Ida.” For that, the app wants her secret key.",
+   "seconds": 5.48
   },
   "danger": {
-   "line": "Every copy could sign in her name. Even years from now.",
-   "seconds": 5.05
+   "line": "If Nora hands it over, the app could still be signing in her name years from now.",
+   "seconds": 5.51
+  },
+  "nostr": {
+   "line": "Nora’s apps speak the same language. It’s called Nostr. She can sign messages in all of them with a single key.",
+   "seconds": 7.94
+  },
+  "both": {
+   "line": "She keeps her key at home in a program called Moonstone. In this film, it’s the stone.",
+   "seconds": 6.62
   },
   "ask": {
-   "line": "Now her new app would like a copy.",
-   "seconds": 2.34
-  },
-  "need": {
-   "line": "But all the app needs for Nora’s greeting is a signature.",
-   "seconds": 3.99
+   "line": "How can the app get a signature for Nora’s greeting?",
+   "seconds": 3.8
   },
   "stepOne": {
-   "line": "The app sends a draft to Moonstone, on Nora’s computer at home.",
-   "seconds": 4.61
+   "line": "It sends the draft to Moonstone on Nora’s computer.",
+   "seconds": 3.31
   },
   "stepTwo": {
-   "line": "Good morning, Ida. Nora gives the app permission to sign short text posts like this.",
-   "seconds": 5.37
+   "line": "“Good morning, Ida.” Nora gives this app permission to have short text posts signed.",
+   "seconds": 5.69
   },
   "stepThree": {
    "line": "The app gets the signed greeting back. The key stays in the stone.",
    "seconds": 4.04
   },
   "second": {
-   "line": "And now this. I’m selling my workshop.",
-   "seconds": 2.98
+   "line": "The same app sends Moonstone a second draft. “I’m selling my workshop.”",
+   "seconds": 5.32
   },
   "scope": {
    "line": "It’s a short text post too. Same app, same type of post. The permission still applies.",
    "seconds": 6.75
   },
-  "once": {
-   "line": "Back to that greeting. If Nora approves just this request, the app has to ask again for the next post.",
-   "seconds": 7.11
+  "limit": {
+   "line": "Now there’s a signed post. That doesn’t mean Nora has sold the workshop.",
+   "seconds": 4.89
   },
-  "tooMuch": {
-   "line": "This time a shop wants permission to decrypt messages. Why would it need that to sell two loaves of bread?",
-   "seconds": 6.81
-  },
-  "nothing": {
-   "line": "Nora says no. That’s the end of this request.",
-   "seconds": 3.61
-  },
-  "agent": {
-   "line": "Nora gives her drawing assistant a separate identity. Ida can see which key signed each drawing.",
-   "seconds": 6.76
-  },
-  "hundred": {
-   "line": "Each of these lines comes from a different signature. The private key is still where it started.",
-   "seconds": 6.26
+  "rewind": {
+   "line": "Back to the greeting. What if Nora cuts off the app’s access right after that?",
+   "seconds": 5.19
   },
   "name": {
    "line": "In Moonstone, Nora can see which apps she’s let in. And she can take that access away.",
    "seconds": 6.61
   },
+  "denied": {
+   "line": "Here comes the same second post. This time the app gets no signature.",
+   "seconds": 5.35
+  },
   "keeps": {
-   "line": "That changes what happens next. Anything already signed stays signed.",
-   "seconds": 6.19
+   "line": "The greeting is still signed. Taking away access only affects new requests.",
+   "seconds": 5.51
+  },
+  "hundred": {
+   "line": "Each line comes from a different signature. All from the same stone.",
+   "seconds": 4.79
   },
   "take": {
-   "line": "Where’s my key? And just how far does my yes go?",
-   "seconds": 3.79
-  },
-  "next": {
-   "line": "Amara’s signed a post with a song. Where will Ida find it tomorrow?",
-   "seconds": 4.88
+   "line": "The signatures travel far and wide. And Nora’s key? It never left.",
+   "seconds": 5.86
   }
  },
  "de": {
-  "many": {
-   "line": "Wie viele Passwörter hast du? Und wie oft hast du eins davon zweimal benutzt?",
-   "seconds": 4.48
-  },
-  "cracked": {
-   "line": "Wenn das Passwort für den Laden auch dein Postfach öffnet, kann ein Leck im Laden beide Türen öffnen.",
-   "seconds": 4.95
-  },
-  "nostr": {
-   "line": "Bei Nostr kann Nora dieselbe Identität in vielen Apps verwenden.",
-   "seconds": 3.46
-  },
-  "both": {
-   "line": "Hier ist ihr privater Schlüssel. Stell dir vor, er läge tief in diesem Stein.",
-   "seconds": 3.85
+  "hello": {
+   "line": "Nora tippt „Guten Morgen, Ida“. Dafür verlangt die App ihren geheimen Schlüssel.",
+   "seconds": 5.2
   },
   "danger": {
-   "line": "Jede Kopie davon könnte in ihrem Namen unterschreiben. Auch noch Jahre später.",
-   "seconds": 4.21
+   "line": "Gibt Nora ihn heraus, könnte die App noch Jahre später in ihrem Namen unterschreiben.",
+   "seconds": 4.1
+  },
+  "nostr": {
+   "line": "Noras Apps sprechen dieselbe Sprache. Sie heißt Nostr. So kann Nora in jeder von ihnen mit demselben Schlüssel unterschreiben.",
+   "seconds": 7.59
+  },
+  "both": {
+   "line": "Ihren Schlüssel lässt sie zu Hause. In einem Programm namens Moonstone. Im Film ist das dieser Stein.",
+   "seconds": 6.82
   },
   "ask": {
-   "line": "Jetzt will ausgerechnet die neue App eine Kopie.",
-   "seconds": 2.5
-  },
-  "need": {
-   "line": "Dabei braucht sie für Noras Gruß nur eine Unterschrift.",
-   "seconds": 2.4
+   "line": "Wie kommt die App jetzt an die Unterschrift für Noras Gruß?",
+   "seconds": 2.73
   },
   "stepOne": {
-   "line": "Die App schickt den Entwurf zur Prüfung an Moonstone, auf Noras Rechner zu Hause.",
-   "seconds": 4.29
+   "line": "Sie schickt den Entwurf an Moonstone, auf Noras Rechner.",
+   "seconds": 3.06
   },
   "stepTwo": {
-   "line": "Guten Morgen, Ida. Nora erlaubt der App, solche kurzen Textbeiträge zu unterschreiben.",
-   "seconds": 5.63
+   "line": "Guten Morgen, Ida. Nora erlaubt dieser App, kurze Textbeiträge unterschreiben zu lassen.",
+   "seconds": 5.32
   },
   "stepThree": {
    "line": "Die App bekommt den unterschriebenen Gruß zurück. Der Schlüssel bleibt im Stein.",
    "seconds": 4.36
   },
   "second": {
-   "line": "Und jetzt das hier. Ich verkaufe meine Werkstatt.",
-   "seconds": 3.04
+   "line": "Die App schickt einen zweiten Entwurf. „Ich verkaufe meine Werkstatt.“",
+   "seconds": 4.11
   },
   "scope": {
    "line": "Das ist auch ein kurzer Textbeitrag. Dieselbe App, dieselbe Beitragsart. Die Erlaubnis gilt noch.",
    "seconds": 6.82
   },
-  "once": {
-   "line": "Zurück zum ersten Gruß. Wenn Nora nur diesen einen Auftrag freigibt, muss die App beim nächsten Text wieder fragen.",
-   "seconds": 6.92
+  "limit": {
+   "line": "Jetzt steht da ein unterschriebener Beitrag. Die Werkstatt hat Nora damit noch lange nicht verkauft.",
+   "seconds": 5.07
   },
-  "tooMuch": {
-   "line": "Diesmal möchte ein Laden Nachrichten entschlüsseln. Wozu braucht er das für zwei Brote?",
-   "seconds": 4.73
-  },
-  "nothing": {
-   "line": "Nora lehnt ab. Die Anfrage ist erledigt.",
-   "seconds": 3.27
-  },
-  "agent": {
-   "line": "Für ihren Zeichenhelfer nimmt Nora eine eigene Identität. So sieht Ida später, wer welche Zeichnung unterschrieben hat.",
-   "seconds": 6.53
-  },
-  "hundred": {
-   "line": "Jede dieser Linien stammt aus einer anderen Unterschrift. Der private Schlüssel ist immer noch da, wo er war.",
-   "seconds": 5.86
+  "rewind": {
+   "line": "Gehen wir zurück zum Gruß. Was, wenn Nora gleich danach der App den Zugang entzieht?",
+   "seconds": 4.41
   },
   "name": {
    "line": "In Moonstone kann Nora nachsehen, welche Apps sie zugelassen hat. Und sie kann den Zugang wieder entziehen.",
    "seconds": 5.44
   },
+  "denied": {
+   "line": "Da kommt derselbe zweite Text. Diesmal bekommt die App keine Unterschrift.",
+   "seconds": 4.16
+  },
   "keeps": {
-   "line": "Für künftige Anfragen. Was schon unterschrieben wurde, bleibt unterschrieben.",
-   "seconds": 4.13
+   "line": "Der erste Gruß ist immer noch unterschrieben. Der Entzug gilt für neue Anfragen.",
+   "seconds": 4.18
+  },
+  "hundred": {
+   "line": "Jede dieser Linien stammt aus einer anderen Unterschrift. Alle vom selben Stein.",
+   "seconds": 4.5
   },
   "take": {
-   "line": "Wo liegt mein Schlüssel? Und wie weit reicht mein Ja?",
-   "seconds": 2.87
-  },
-  "next": {
-   "line": "Amara hat ein Lied unterschrieben. Wo kann Ida es morgen noch finden?",
-   "seconds": 3.94
+   "line": "Die Unterschriften gehen auf Reisen. Und Noras Schlüssel? Er war nie weg.",
+   "seconds": 4.46
   }
  }
 }

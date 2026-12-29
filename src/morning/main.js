@@ -1,25 +1,23 @@
-// Morning: the evening on which the lamp went out, and what is still there afterwards. Every line gets one picture out of the film it comes from.
+// The value of yesterday’s work. A carpenter’s plane, two clocks and
+// the morning when the valley first takes a shorter way across the river.
 import { clamp, createFilm, follow, isCalm, mix, smooth, smoother } from "../../shared/together/film.js";
 import { createCrowd } from "../../shared/together/people.js";
 import { sound } from "../../shared/together/sound.js";
-import { opening } from "../../shared/together/star.js";
+import { print } from "../../shared/together/print.js";
+import { performanceOf } from "../../shared/together/typeset.js";
 import { createTeller } from "../../shared/together/tell.js";
 import { createWords } from "../../shared/together/words.js";
-import { createValley, heightAt, makeMeadow, people, PLACES, THREE } from "../../shared/together/valley.js";
-import { createCord } from "../switch/cord.js";
-import { makeLines } from "../switch/lines.js";
+import { createValley, heightAt, makeMeadow, THREE } from "../../shared/together/valley.js";
+import { compare } from "../gravity/survey.js";
 import { makeBirds, makeSmoke, makeStorks } from "./air.js";
 import { light, makeDay, missing, NOTCH } from "./day.js";
 import { makeHill, NEAR } from "./hill.js";
 import { clay, flame, sparks } from "./kit.js";
-import { contract, label, layLabels, makeSum, over, quiet, relabel, show } from "./labels.js";
+import { label, layLabels, over, quiet, relabel } from "./labels.js";
 import { makeBeach } from "./places/beach.js";
-import { makeFall } from "./places/fall.js";
 import { along, deck, LONG, makeGorge } from "./places/gorge.js";
-import { makeHeights } from "./places/heights.js";
-import { makeVillage } from "./places/village.js";
 import * as score from "./score.js";
-import { observations } from "./time.js";
+import { workbench } from "./time.js";
 import { paths } from "./paths.js";
 import { createWarm, pause, secondsFor, wait } from "./slowly.js";
 import times from "./voice.json";
@@ -52,7 +50,8 @@ const hill = await makeHill(valley, crowd, film.isTall);
 await warm.show(hill.group, isCaster);
 const words = createWords(film, sound, WORDS, () => queueMicrotask(again));
 const teller = createTeller(film, sound, words, times);
-const moments = observations({ film, sound, words, teller, state });
+const measure = workbench({ film, sound, words, teller, state });
+const read = performanceOf(film, teller, words);
 const route = paths({ film, sound, words, teller, state });
 /** Begins a line. `over` is kept when it is said, at("name") when the narrator comes to that word of it, or so many seconds before. */
 function say(key, rest) {
@@ -71,21 +70,16 @@ const smoke = makeSmoke();
 const storks = makeStorks();
 const starlings = makeBirds({ many: isSmall ? 150 : 340, at: [62, 101, 520], wide: 72, high: 26, wing: 0.95, beat: 15, speed: 21, glide: 0.75, seed: 4 });
 const gulls = makeBirds({ many: 26, at: [-60, 15, 60], wide: 60, high: 20, wing: 0.72, beat: 5.5, speed: 9, glide: 0.95, tint: [0.72, 0.72, 0.74], seed: 9, body: 0.8 });
-const cord = createCord({ onClick: goesOut });
-const lines = makeLines(valley, []);
-lines.hang.tint.value.set(1, 0.66, 0.32);
-lines.hang.pulses.value = 1;
-scene.add(smoke, storks.group, starlings, gulls, cord.group);
+scene.add(smoke, storks.group, starlings, gulls);
 const places = {};
-for (const make of [() => makeHeights(valley, words), makeFall, () => makeGorge(words), () => makeVillage(words), () => makeBeach(words)]) {
+for (const make of [() => makeGorge(words), () => makeBeach(words)]) {
   await pause();
   const some = [await make()].flat();
   scene.add(some[0].group);
   await warm.show(some[0].group, isCaster);
   for (const place of some) places[place.name] = place;
 }
-const { huts, page, fall, table, bridge, village, beach } = places;
-const climbers = sparks(valley, page.climb.length);
+const { table, bridge, beach } = places;
 /** The lanterns of those on the bridge, as bright as they were at night. */
 const carried = sparks(valley, bridge.walkers.length);
 await warm.show(storks.group, isCaster);
@@ -105,9 +99,6 @@ const n0 = hill.seat;
 /** eye, where it looks, how wide. The second one is for a phone held upright. */
 const SHOTS = {
   evening: [[21, 101.6, 685, 6, 96, 0, 40], [20.4, 102.4, 688, 6, 72, 0, 54]],
-  after: [[20.6, 101.2, 681, 6, 88, 0, 42], [20.2, 102, 684, 6, 74, 0, 54]],
-  left: [[21, 104, 672, -150, 52, 0, 40], [20.6, 104.6, 674, -120, 40, 0, 50]],
-  right: [[21, 104, 672, 190, 52, 0, 40], [20.6, 104.6, 674, 150, 40, 0, 50]],
   toSun: [[21.4, 99.4, 682, 74, 128, 0, 41], [20.6, 100.2, 684, 96, 132, 0, 52]],
   whole: [[22.4, 97.6, 678.4, 92, 122, 0, 42], [20.9, 98.6, 680, 112, 128, 0, 56]],
   nora: [[n0.x - 2.05, n0.y + 0.62, n0.z + 0.42, n0.x + 0.5, n0.y + 0.44, n0.z - 0.55, 37], [n0.x - 2.1, n0.y + 0.62, n0.z + 0.5, n0.x + 0.12, n0.y + 0.36, n0.z - 0.12, 50]],
@@ -192,7 +183,6 @@ addEventListener("pointermove", (event) => {
 /** What is on its way to its value by itself. */
 const go = { gold: 1, air: 1, people: 0.42, tone: 0, az: NOTCH, el: -0.12, reach: -400, strong: 1, mist: 1, exposure: 1, glassy: 0, clear: 0.5, wide: 0.99994, lamp: 1, given: 0, bridge: 0, shown: 0 };
 let here; // the place one looks at, nothing on the hill
-let clockRuns = false;
 /** How high the shadow of the mountains stands over a spot. */
 function shadowOver(x, z, az, el) {
   let high = -1e9;
@@ -215,7 +205,7 @@ function shine(dt) {
   world.glow.value.multiplyScalar(go.gold);
   world.haze.value *= go.air;
   day.people = go.people;
-  light.glassy.value = here === page ? 1 : 0;
+  light.glassy.value = 0;
   light.clear.value = here === beach ? 1 : 0.5;
   light.sunWide.value = go.wide;
   valley.lens.exposure = here?.exposure ?? go.exposure;
@@ -248,7 +238,6 @@ function enter(name, focus = ON_HILL) {
   smoke.visible = go.tone > 0.5 || Boolean(here);
   storks.group.visible = !here && go.tone > 1;
   gulls.visible = here ? here === beach : go.tone > 1;
-  climbers.points.visible = here === page;
   carried.points.visible = here === bridge;
   // From above one would see where the high grass ends.
   for (const one of Object.values(places)) one.group.traverse((mesh) => mesh.userData.isTuft && (mesh.visible = Boolean(here)));
@@ -278,8 +267,7 @@ function cross(dt) {
 function step(dt, time) {
   if (film.reading) return;
   valley.step(dt);
-  day.isStill = state.act === "begin" || state.act === "valley";
-  if (clockRuns) valley.now += dt;
+  day.isStill = state.act === "begin";
   shine(dt);
   look(dt, time);
   hill.glow = 1 - smooth((go.tone - 0.7) / 1.3);
@@ -290,12 +278,8 @@ function step(dt, time) {
     for (const person of here.persons) person.update(dt);
     here.step?.(dt, time, here.k, isCalm);
   }
-  if (here === page) page.climb.forEach((at, i) => climbers.set(i, at.x, at.y, at.z, 0.85, 17));
   crowd.update(dt);
   if (storks.group.visible) storks.step(dt, time);
-  cord.step(dt, camera);
-  cord.group.visible &&= !here;
-  lines.step();
   score.step(dt);
   layLabels(film, valley.lens.dark);
 }
@@ -311,7 +295,6 @@ function resize({ W, H, ratio }) {
   const next = { W, H, ratio: Math.max(Math.min(0.6, ratio), ratio * fewer) };
   // Making all pictures anew takes time, so not for the same size.
   if (sized !== (sized = Object.values(next).join())) valley.resize(next);
-  cord.fit(W, H);
   if (state.act !== "begin") shotOf(shot).forEach((n, i) => (view[i] = n));
 }
 const { sharpen } = film;
@@ -335,8 +318,6 @@ function sunAt() {
 // ------------------------------------------------------------------------------------------------ the film
 
 const of = (key) => Object.assign(() => words.of("label")[key], { key });
-/** A spot in the valley as a place for a label. */
-const spot = (x, y, z) => over(valley, (v) => v.set(x, y, z));
 const place = (name, change = () => {}) => dip(() => {
   quiet();
   enter(name);
@@ -345,259 +326,80 @@ const place = (name, change = () => {}) => dip(() => {
 });
 const ease = (seconds, fn, how = smooth) => film.during(seconds, (k) => fn(how(k)));
 
-/** Somebody pulls the cord. */
-function goesOut() {
-  state.beat = "out";
-  sound.note("wood", 50, { loud: 0.5, wet: 0.3 });
-  sound.thump({ note: 33, loud: 0.55, seconds: 1.2, late: 0.05 });
-  sound.air({ from: 2400, to: 160, seconds: 1.1, loud: 0.08, wet: 0.7 });
-  sound.hush(0.05);
-  // The thread in the glass glows on for a moment. The dark needs one second to the last window.
-  void film.during(0.09, (k) => (go.lamp = 1 - k));
-  void film.during(0.5, (k) => (lines.hang.strong.value = 0.5 * (1 - k)));
-  void film.during(2.2, (k) => (world.lampWarmth.value = mix(1.6, 0, k ** 0.5)));
-  void film.during(isCalm ? 1.6 : 1.1, (k) => (valley.wave = 1 + 940 * k ** 1.35)).then(() => {
-    valley.wave = 9999;
-    cord.show(false);
-  });
-}
-/** One company's lamp, and what is there when it is out. */
-async function evening() {
-  cutTo("evening");
-  enter();
-  spread.none();
-  valley.now = 0;
-  cord.now(false);
-  world.current.value = 1;
+/** A longer horizon. From Ida’s bench to the timber at Nora’s table. */
+async function plans(dial) {
+  state.act = "plans";
+  Object.assign(go, { tone: 1.52, az: NOTCH, el: 0.11, reach: 57, strong: 1, mist: 0.42, wide: 0.99994, air: 0.7, exposure: 0.91, lamp: 0, given: 1 });
+  spread.all();
+  valley.now = 9999;
+  valley.parts.cables.visible = false;
   starlings.userData.uniforms.rise.value = 0;
-  sound.mood("night", { loud: 0.35, open: 380, seconds: 3 });
-  score.nature.sea = 0.7;
-  teller.ready("valley", "voice");
-  void film.wait(1.2).then(() => film.during(1.6, (k) => ((lines.hang.grown.value = smooth(k)), (lines.hang.strong.value = 0.5 * smooth(k * 2)))));
-  cord.show(true);
-  await opening(film, { to: () => ({ ...valley.project(PLACES.mast.x, PLACES.mast.lamp, PLACES.mast.z), size: 62 }), hold: 0.45, seconds: 1.4 });
-  state.act = "valley";
-  void fly("after", 9, smooth);
-  const one = label(spot(PLACES.mast.x, PLACES.mast.lamp + 14, PLACES.mast.z), of("company"), { up: film.isTall ? 26 : 34, side: film.isTall ? -0.45 : 0 });
-  const line = say("valley", 1.9);
-  await line.at("out", 0.6);
-  void cord.pull(film).then(() => quiet(one));
-  await line.at("have");
-  await film.until(() => state.beat === "out", 3);
-  // Everybody lights the next one, and it is soon everywhere.
-  state.beat = "lights";
-  Object.assign(spread.pace, { from: valley.now, speed: 90, double: 0.7, most: 420 });
-  clockRuns = true;
-  // Some on the hill, some in every part of the valley
-  for (const [x, z] of [[20, 660], [-330, -60], [-150, -130], [300, 60], [150, -160], [-60, 40], [430, -120]]) {
-    const far = (one) => Math.hypot(one.x - x, one.z - z);
-    spread.give(people.reduce((best, one, i) => (far(one) < far(people[best]) ? i : best), 0), valley.now + Math.random() * 0.4);
-  }
-  sound.mood("hope", { loud: 0.4, open: 800, seconds: 1.5 });
-  for (let i = 0; i < 14; i++) sound.note("glass", [69, 74, 78, 81, 86, 90][i % 6], { loud: 0.09, late: i * 0.12 + 0.1, pan: Math.random() * 1.4 - 0.7, wet: 1 });
-  void ease(1.2, (k) => (go.given = k));
-  void ease(4.5, (k) => (go.tone = 0.85 * k));
-  score.nature.birds = 0.3;
-  await film.wait(0.9);
-  label(spot(-60, 34, -60), of("lights"), { up: 20 });
-  await line.over;
+  enter(undefined, OVER_ALL);
+  hill.group.visible = meadow.visible = false;
+  cutTo("rising");
+  film.reading = false;
+  Object.assign(score.nature, { sea: 0.38, birds: 0.35, fall: 0.17 });
+  sound.mood("warm", { loud: 0.42, open: 1300, seconds: 1.6 });
+  void fly("above", 8.18);
+  await dial.fade(0, 1.38);
+  dial.remove();
+  await teller.tell("plans", { rest: 0.96 });
 }
-/** Your account at a company falls to pieces. One grain of it is yours, and the stone keeps it. */
-async function voice() {
-  await place("village", () => {
-    clockRuns = false;
-    spread.all();
-    valley.now = 9999;
-    valley.parts.cables.visible = false;
-    go.given = 1;
-    Object.assign(score.nature, { sea: 0.15, birds: 0.7 });
-    sound.mood("warm", { loud: 0.4, open: 800, seconds: 1.4 });
-  });
-  state.act = "voice";
-  teller.steps(["s1", "s2", "s3"], 1);
-  teller.ready("words");
-  const { account, stone } = village;
-  const old = label(over(valley, (v) => village.card(v)), of("account"), { up: 8 });
-  const line = say("voice", 1.1);
-  const falling = line.at("gone").then(() => {
-    state.beat = "crumbles";
-    void film.wait(0.7).then(() => quiet(old));
-    sound.air({ from: 3000, to: 700, seconds: 2.2, loud: 0.07, attack: 0.2, wet: 0.2 });
-    return film.during(2.5, (k) => account.fall(1.72 * k ** 1.15));
-  });
-  await Promise.all([line.at("key"), falling]);
-  const rising = ease(0.81, (k) => account.rise(k * 0.5, stone.position));
-  sound.note("grain", 86, { loud: 0.6, wet: 0.9 });
-  sound.note("glass", 86, { loud: 0.14, wet: 1 });
-  const key = label(over(valley, (v) => village.grain(v)), of("key"), { up: 14 });
-  await Promise.all([line.at("tool", 0.75), rising]);
-  quiet(key);
-  await ease(0.85, (k) => account.rise(0.5 + k * 0.5, stone.position));
-  show(label(over(valley, (v) => village.egg(v)), of("stone"), { up: 14 }));
-  state.beat = "kept";
-  sound.note("bowl", 62, { loud: 0.3, wet: 0.8 });
-  sound.note("glass", 81, { loud: 0.14, wet: 1 });
-  await ease(0.8, (k) => village.glow(k));
-  await line.over;
-}
-/** What you say lies in many houses, and one of them is your own. */
-async function sayings() {
-  await place("beach", () => {
-    Object.assign(score.nature, { sea: 1, gulls: 0.7 });
-    sound.mood("open", { loud: 0.4, open: 800, seconds: 1.4 });
-  });
-  state.act = "words";
-  teller.ready("money");
-  const { amara, homes } = beach;
-  let isHome = false;
-  const pair = label(over(valley, (v) => (isHome ? beach.lamp(v) : amara.head(v))), of("words"), { up: 34 });
-  const line = say("words", 1.3);
-  await film.wait(0.4);
-  beach.sing();
-  for (const [i, note] of [74, 78, 81, 86].entries()) sound.note("voice", note - 12, { loud: 0.2, late: i * 0.42, long: 0.45, wet: 1, pan: -0.3 });
-  await film.wait(1.95);
-  state.beat = "relays";
-  sound.note("wood", 62, { loud: 0.2, pan: 0.2 });
-  sound.note("wood", 66, { loud: 0.2, late: 0.12, pan: 0.35 });
-  // On a small picture there is no room for the names of all three.
-  for (const one of homes.filter((_, i) => i !== (film.isTall ? 2 : isLow() ? 1 : 3))) label(over(valley, (v) => v.copy(one.top)), of("relay"), { up: film.isTall && one !== homes[0] ? 38 : 4 });
-  await line.at("tool");
-  isHome = true;
-  show(pair);
-  state.beat = "home";
-  sound.note("whistle", 74, { loud: 0.12, long: 0.9, wet: 1 });
-  sound.note("bell", 62, { loud: 0.2, wet: 0.9 });
-  await line.over;
-}
-/** From the hill: one more part of the valley has the morning. */
-async function wakes(name, part, n) {
-  await dip(() => {
-    quiet();
-    Object.assign(go, { tone: 1.12, az: 1.32, el: 0.3, reach: 60, strong: 5.5, mist: 0.3, air: 0.6, exposure: 1.1 });
-    light.parts.value.w = 1;
-    enter(undefined, OVER_ALL);
-    cutTo(name);
-    drift = name === "left" ? [-3, 0, -5] : [3, 0, -5];
-    Object.assign(score.nature, { sea: 0.4, birds: 0.8, gulls: 0.2 });
-  });
-  state.act = `wakes${n}`;
-  score.rise(n);
-  label(n === 1 ? spot(-190, 60, -60) : spot(230, 60, -60), of(name), { up: film.isTall ? 60 : 84, className: "gold" });
-  await film.during(2.2, (k) => (light.parts.value[part] = smooth(k)));
-  await film.wait(0.8);
-}
-/** Bitcoin, Lightning, Cashu: three pictures in one sentence. */
-async function money() {
-  await place("fall", () => {
-    Object.assign(score.nature, { sea: 0, birds: 0.3, gulls: 0, fall: 1 });
-    sound.mood("hope", { loud: 0.45, open: 700, seconds: 1 });
-  });
-  state.act = "money";
-  teller.steps(["s1", "s2", "s3"], 2);
-  teller.ready("work");
-  const line = say("money", 1.5);
-  const pair = label(over(valley, fall.book), of("money"), { up: 40 });
-  await line.at("coin");
-  show(pair);
-  state.beat = "coin";
-  sound.note("deep", 38, { loud: 0.5 });
-  sound.note("gong", 50, { loud: 0.2, wet: 1 });
-  label(over(valley, fall.mark), of("most"), { up: 10, side: film.isTall ? 0 : 0.6, className: "gold" });
-  await line.at("fast", 0.3);
-  await dip(() => {
-    quiet();
-    enter("huts");
-    cutTo("huts");
-    score.nature.fall = 0;
-  }, 0.2);
-  show(label(over(valley, huts.hop), of("fast"), { up: 90 }));
-  state.beat = "fast";
-  huts.strike();
-  sound.air({ from: 5200, to: 900, seconds: 0.35, loud: 0.14, wet: 0.8 });
-  sound.note("string", 86, { loud: 0.25, long: 0.5, wet: 0.9 });
-  sound.note("string", 90, { loud: 0.2, long: 0.6, late: 0.3, wet: 0.9 });
-  await line.at("cash");
-  quiet();
-  show(label(over(valley, huts.letter), of("cash"), { up: film.isTall ? 40 : 60 }));
-  state.beat = "cash";
-  sound.note("bell", 78, { loud: 0.22, wet: 0.9 });
-  sound.note("paper", 66, { loud: 0.3 });
-  void ease(1.1, (k) => huts.lift(k));
-  await line.over;
-}
-/** An idea that pulls people in, and a contract with two names on it. */
-async function work() {
+
+async function idea() {
   await place("table", () => {
-    Object.assign(score.nature, { birds: 0.5, fall: 0.5 });
+    Object.assign(score.nature, { birds: 0.38, fall: 0.4 });
     sound.mood("lift", { loud: 0.45, open: 800, seconds: 1 });
   });
   state.act = "work";
-  teller.steps(["s1", "s2", "s3"], 3);
-  teller.ready("learn");
+  const beam = read("beam", [["Steg", "footbridge"]]);
+  await beam.until(0, 0.66);
   void ease(1.6, table.raise);
   void film.during(6, (k) => (table.ring.come.value = k));
-  const pair = label(over(valley, table.idea), of("work"), { up: film.isTall ? 70 : 105 });
-  const line = say("work", 1.7);
-  void film.wait(0.5).then(table.come);
   for (const [i, note] of [50, 57, 62, 66].entries()) sound.note("organ", note, { loud: 0.09, late: 0.3 + i * 0.5, long: 4 - i * 0.5, wet: 0.9 });
-  await line.at("tool");
-  show(pair);
-  state.beat = "found";
-  await line.at("sign", 0.2);
+  await beam.done;
+  table.come();
+  const work = read("work", [["Wie viel Platz", "How much room"]], 0.67);
+  await work.until(0);
   table.agree();
-  contract.show(words.of("contract"));
-  state.beat = "signed";
-  sound.note("paper", 57, { loud: 0.4 });
-  sound.air({ from: 3600, to: 2600, seconds: 0.35, loud: 0.05, late: 0.5 });
-  sound.air({ from: 3300, to: 2500, seconds: 0.35, loud: 0.05, late: 1.15 });
-  await line.over;
-  contract.hide();
+  await work.done;
+
+  // Return to the very photograph and drawing used in films 6 and 16.
+  // Show the physical gap once more, with no review or version metadata.
+  const s = film.survey = { memory: true, reference: 1, first: 0, proposal: 0,
+    photo: 0, match: 0, draw: 0, look: 0, accept: 0, space: 0 };
+  const page = print(film, "footbridge", f => compare(f, s, words.language === "de"));
+  await page.fade(1, 0.82);
+  film.reading = true;
+  const level = read("photo", [["Spur", "mark"], ["Mira", "Mira"], ["Platz", "room"]], 1.56);
+  await level.until(0, 0.51);
+  void ease(0.9, k => { s.match = k; });
+  await level.until(1, 0.45);
+  sound.note("paper", 57, { loud: 0.35 });
+  await ease(0.58, k => { s.proposal = k; });
+  await ease(1.38, k => { s.draw = k; });
+  await level.until(2, 0.59);
+  await ease(0.62, k => { s.space = k; });
+  await level.done;
+  return page;
 }
-/** A page in a book, until somebody touches it. */
-async function learn() {
-  await place("page", () => {
-    Object.assign(score.nature, { birds: 0.3, fall: 0 });
-    sound.mood("open", { loud: 0.4, open: 700, seconds: 1 });
-  });
-  state.act = "learn";
-  teller.ready("question", "tool", "price");
-  const { page: sheet } = page;
-  const pair = label(over(valley, (v) => v.copy(sheet.top)), of("learn"), { up: 8 });
-  const line = say("learn", 2.2);
-  await line.at("tool");
-  show(pair);
-  await line.at("touch", 0.9);
-  page.reach();
-  void ease(0.8, sheet.glad);
-  await film.wait(0.75);
-  sound.air({ from: 1200, to: 4200, seconds: 0.9, loud: 0.14, attack: 0.05, wet: 0.5 });
-  sound.note("piano", 62, { loud: 0.3, wet: 0.8 });
-  for (const [i, note] of [69, 74, 78, 81, 86].entries()) sound.note("ice", note, { loud: 0.16, late: 0.25 + i * 0.13, wet: 1 });
-  state.beat = "torn";
-  void ease(0.8, (k) => sheet.glad(1 - k));
-  page.marvel();
-  await ease(1.35, sheet.open, (k) => 1 - (1 - k) ** 3);
-  quiet();
-  teller.noSteps();
-  Object.assign(score.nature, { birds: 0, sea: 0, fall: 0, gulls: 0 });
-  await Promise.all([line.over, moments.turn()]);
-}
+
 /** Nothing for a moment. Then the sun comes over the mountains, and for the first time all voices of the series sound at once. */
-async function sunbreak(pair) {
+async function sunbreak(page) {
   teller.ready("bridge", "nobody");
   sound.hush(0.25);
   Object.assign(score.nature, { sea: 0.1, birds: 0, gulls: 0, fall: 0 });
   await dip(() => {
     quiet();
-    teller.noSteps();
     Object.assign(go, { tone: 1.6, az: NOTCH, el: 0.128, reach: 70, strong: 1.4, mist: 0.42, wide: 0.99984, air: 0.5, exposure: 1 });
     light.parts.value.set(1, 1, 0, 1);
     enter();
     cutTo("toSun");
   }, 0.6);
   state.act = "still";
-  await pair.fade(0, 1.16);
-  pair.remove();
+  film.reading = false;
+  await page.fade(0, 1.16);
+  page.remove();
   await film.wait(1.5);
   state.act = "sunbreak";
   const long = score.together();
@@ -649,7 +451,7 @@ async function sunbreak(pair) {
 }
 /** There it stands. The lights on it were people. */
 async function crossing() {
-  teller.ready("name", "start");
+  teller.ready("tray", "hour", "take", "returning");
   sound.mood("home", { loud: 0.4, open: 1100, seconds: 2 });
   score.nature.fall = 0.7;
   void sound.cue("crossing", { level: 0.6, pan: -0.1 });
@@ -688,52 +490,12 @@ async function nobody() {
   await line.at("brought");
   void sound.cue("hammer", { level: 0.43, pan: 0.23 });
   state.beat = "brought";
-  for (const [i, one] of bridge.others.entries()) {
-    label(over(valley, (v) => one.head(v)), of(one.brings), { up: film.isTall ? 18 : 28, className: "small" });
+  for (const i of bridge.others.keys()) {
+    // The rope, loaf, plank and singer are visible as the camera passes.
+    // Four simultaneous labels used to pile up at the edge of a phone.
     sound.note(["wood", "pluck", "wood", "voice"][i], [62, 66, 69, 74][i], { loud: 0.22, wet: 0.7, long: 0.8 });
     await film.wait(0.45);
   }
-  await line.over;
-}
-/** Up from the bridge, until everything lies there that belongs together. */
-async function name() {
-  await dip(() => {
-    quiet();
-    state.act = "name";
-    Object.assign(go, { tone: 3.1, az: 0.98, el: 0.4, reach: 60, strong: 1, mist: 0.35, exposure: 0.88, gold: 1, given: 0, air: 0.7, wide: 0.99994 });
-    light.parts.value.w = 0;
-    enter(undefined, OVER_ALL);
-    hill.group.visible = meadow.visible = false;
-    cutTo("rising");
-  }, 0.3);
-  Object.assign(score.nature, { sea: 0.6, birds: 0.9, gulls: 0.2, fall: 0.3 });
-  sound.mood("home", { loud: 0.5, open: 1300, seconds: 1.5 });
-  void fly("above", isCalm ? 1 : 6.5);
-  teller.ready("tray", "hour", "take", "returning");
-  const sum = makeSum(() => words.of("sum"));
-  const line = say("name", 1.6);
-  await line.at("tools");
-  state.beat = "tools";
-  await sum.tell(film, (i) => sound.note("glass", [74, 78, 81][i], { loud: 0.16, wet: 1 }));
-  await line.over;
-  sum.hide();
-}
-/** The key, once more. */
-async function start() {
-  await place("village", () => {
-    village.kept();
-    village.k = 0.7;
-    Object.assign(score.nature, { sea: 0.2, birds: 0.8, fall: 0 });
-    sound.mood("warm", { loud: 0.4, open: 900, seconds: 1.4 });
-  });
-  cutTo("village.close");
-  state.act = "start";
-  const line = say("start", 1.1);
-  await line.at("key");
-  label(over(valley, (v) => village.egg(v)), of("yours"), { up: 16, className: "gold" });
-  state.beat = "key";
-  sound.note("bowl", 62, { loud: 0.3, wet: 0.9 });
-  sound.note("grain", 86, { loud: 0.5, wet: 0.9 });
   await line.over;
 }
 /** Nora does not need the lantern any more. She looks over the valley, and then at you. */
@@ -832,21 +594,11 @@ async function end() {
   await words.end({ from: () => ({ ...sunAt(), size: 60 }) });
 }
 async function story() {
-  await evening();
-  await voice();
-  await sayings();
-  await wakes("left", "x", 1);
-  await money();
-  await wakes("right", "y", 2);
-  await work();
-  await learn();
-  const dial = await moments.workbench();
-  const pair = await moments.payments(dial);
-  await sunbreak(pair);
+  const dial = await measure();
+  await plans(dial);
+  await sunbreak(await idea());
   await crossing();
   await nobody();
-  await name();
-  await start();
   quiet();
   const landscape = await route.across();
   await take(landscape);

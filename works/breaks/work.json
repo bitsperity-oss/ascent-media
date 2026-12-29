@@ -5,12 +5,12 @@
     "de": "Wie Geld zerbricht"
   },
   "summary": {
-    "en": "Same work, same pay. Only one workshop gets the machine. A film about credit, the Cantillon effect and who can enforce a rule.",
-    "de": "Gleiche Arbeit, gleiche Bezahlung. Nur eine Werkstatt bekommt die Maschine. Ein Film über Kredit, den Cantillon-Effekt und die Grenzen von Regeln."
+    "en": "A loaf costs eight euros in both stories. In one, sales revenue holds steady. In the other, Tomás is half a loan payment short. Why?",
+    "de": "Zweimal kostet das Brot acht Euro. Einmal bleibt der Umsatz gleich. Einmal fehlt Tomás die halbe Kreditrate. Wieso?"
   },
   "description": {
-    "en": "From the first entry for a bank loan to the distribution of purchasing power. Two winters separate liquidity problems from insolvency.\n\nWe explore a thought experiment, US M2 and an idea from the Austrian school. A court ruling on deficit procedures and a Bitcoin block show two ways of enforcing rules.",
-    "de": "Vom ersten Eintrag eines Bankkredits bis zur Verteilung der Kaufkraft. Zwei Winter zeigen den Unterschied zwischen fehlender Liquidität und Überschuldung.\n\nWir prüfen ein Gedankenexperiment, verfolgen die US-Geldmenge M2 und eine These der österreichischen Schule. Ein Gerichtsurteil zum Defizitverfahren und ein Bitcoin-Block zeigen, wie unterschiedlich Regeln durchgesetzt werden."
+    "en": "Closing time at the bakery. Eight euros a loaf. Which side of the counter tells you whether it was a good day?\n\nA carousel stops. Two workshops want the same lathe. Gold rains onto a hillside. Ida wants to know what protects her savings and who checks the supply of bitcoin.",
+    "de": "Kurz vor Feierabend in der Backstube. Acht Euro je Brot. Auf welcher Seite der Theke erkennt man, ob heute ein guter Tag war?\n\nEin Karussell kommt zum Stehen. Zwei Werkstätten wollen dieselbe Drehbank. Auf dem Hügel regnet es Gold. Ida will wissen, was ihre Ersparnisse schützt und wer die Ausgabe von Bitcoin prüft."
   },
   "kind": "film",
   "place": [
@@ -24,16 +24,17 @@
     "deflation",
     "inflation",
     "gold",
-    "rome",
+    "scarcity",
     "bitcoin",
-    "bitsperity"
+    "bitsperity",
+    "banking"
   ],
   "languages": [
     "en",
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 6,
+  "minutes": 7.3,
   "devices": [
     "phone",
     "desktop"

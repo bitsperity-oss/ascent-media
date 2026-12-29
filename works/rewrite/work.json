@@ -5,12 +5,12 @@
     "de": "Nimm es zurück"
   },
   "summary": {
-    "en": "The car is gone. Two computers have both checked correctly, yet they disagree. How can a confirmation disappear?",
-    "de": "Ein Auto ist schon unterwegs. Zwei Rechner haben richtig geprüft und sind sich trotzdem uneinig. Wie kann eine Bestätigung wieder verschwinden?"
+    "en": "The buyer has your car. A week later he wants to cancel the bitcoin payment. Can he?",
+    "de": "Der Käufer hat dein Auto. Eine Woche später will er seine Bitcoin-Zahlung stornieren. Geht das?"
   },
   "description": {
-    "en": "One block includes the payment, the other leaves it out. Follow both branches until one carries more work.\n\nSee how proof of work, validity and confirmations fit together, and why selling a car can call for a different decision from selling bread.",
-    "de": "Ein Block enthält die Zahlung, der andere noch nicht. Wir folgen beiden Zweigen, bis einer mehr Arbeit enthält.\n\nWas Arbeitsnachweis, Gültigkeit und Bestätigungen miteinander zu tun haben. Und warum es einen Unterschied macht, ob man ein Brot oder ein Auto verkauft."
+    "en": "Your payment lies deep inside the tower. What links one page to the next? Why does writing a different history take so much work?\n\nRewind to the sale. Two miners find valid blocks at almost the same time. Follow the payment to its sixth confirmation and back to the phone call.",
+    "de": "Die Zahlung liegt tief im Turm. Was verbindet eine Seite mit der nächsten? Warum macht es so viel Arbeit, eine andere Geschichte zu schreiben?\n\nZurück zum Verkauf. Zwei Miner finden fast gleichzeitig einen gültigen Block. Wir verfolgen die Zahlung bis zur sechsten Bestätigung und zurück zum Anruf."
   },
   "kind": "film",
   "place": [

@@ -7,7 +7,7 @@ import { change, m2, position } from "./figures.js";
 const { sin, cos, min, max, PI } = Math;
 const ink = "#2d3838", rust = "#93361d", blue = "#0e584e", faint = "#5b5241";
 
-function bound(c, w, h, tall, blank) {
+export function bound(c, w, h, tall, blank) {
   const d = random(4210);
   c.fillStyle = "#101d26";
   c.fillRect(0, 0, w, h);
@@ -58,7 +58,7 @@ function bound(c, w, h, tall, blank) {
   c.restore();
 }
 
-function disc(c, x, y, radius, face = "10") {
+export function disc(c, x, y, radius, face = "10") {
   const r = radius;
   oval(c, x, y + 3.2, r, r * 0.92, "#704c2b");
   const shade = colors(c.createLinearGradient(x - r, y - r, x + r, y + r), [[0, "#885127"], [0.42, "#efb957"], [0.61, "#f6d884"], [1, "#9d561d"]]);
@@ -92,7 +92,7 @@ function note(c, x, y, r, defaults) {
   c.restore();
 }
 
-function printed(c, alpha, draw) {
+export function printed(c, alpha, draw) {
   if (!alpha) return;
   c.save();
   c.globalAlpha *= alpha;

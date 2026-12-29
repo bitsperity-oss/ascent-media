@@ -115,8 +115,23 @@ function phone(c, x, y, u, tilt, title, hue) {
   box(c, -36, -211, 72, 10, 6, "#0a111e");
   box(c, -51, 188, 102, 4.5, 4, "#eeeac5ae");
   line(c, [-109, -93, 109, -93], hue + "92", 1.4);
-  letter(c, title, 0, -141, 43, hue, 227);
+  letter(c, title, 0, -161, 43, hue, 227);
   c.restore();
+}
+
+// Keep the paper below the heading. On wide screens it can rise
+// higher once it has cleared both names. The glints follow its path.
+export function flight(progress, dx, u, h) {
+  // Round the crest where the nearer phone changes sides. A linear
+  // minimum here would give the paper a sharp turn on square screens.
+  const away = dx - Math.hypot(dx * (2 * progress - 1), 24 * u);
+  const free = smooth((away / u - 198) / 138);
+  const lift = sin(PI * progress);
+  return {
+    height: lift * mix(30 * u, min(h * 0.166, dx * 0.56), free),
+    size: u * (0.787 + lift * mix(0.135, 0.41, free)),
+    angle: mix(-0.07, 0.068, progress),
+  };
 }
 
 function handset({ c, w, h, tall }, s, de) {
@@ -128,15 +143,21 @@ function handset({ c, w, h, tall }, s, de) {
   letter(c, title, mid, h * 0.115, tall ? 55 : 44, cream, w * 0.895);
   phone(c, a, y, u, -0.07, "Ida", sun);
   phone(c, b, y, u, 0.068, "Tomás", moss);
-  if (s.pass > 0 && s.pass < 1) {
+  if (isCalm && s.pass > 0 && s.pass < 1) {
+    // The second copy comes later. Keep just one slip visible in transit.
+    c.save();
+    const there = s.pass >= 0.5;
+    c.globalAlpha *= smooth(Math.abs(2 * s.pass - 1));
+    note(c, there ? b : a, y, u * 0.787, s.serial, there ? 0.068 : -0.07, 1, Number(there));
+    c.restore();
+  } else if (s.pass > 0 && s.pass < 1) {
     const now = s.pass;
-    const lift = sin(PI * now);
-    const value = min(h * 0.293, dx * 0.63);
     for (let j = 0; j < 11; j++) {
       const k = max(0, now - 0.024 * j);
-      glow(c, mix(a, b, k), y - sin(k * PI) * value, 42 * u, "#f6b55b59");
+      glow(c, mix(a, b, k), y - flight(k, dx, u, h).height, 42 * u, "#f6b55b59");
     }
-    note(c, mix(a, b, now), y - (isCalm ? 0 : lift * value), u * (0.787 + lift * 0.41), s.serial, -0.07 + 0.138 * now, 1, lift);
+    const { height, size, angle } = flight(now, dx, u, h);
+    note(c, mix(a, b, now), y - height, size, s.serial, angle, 1, sin(PI * now));
   } else note(c, s.pass ? b : a, y, u * 0.787, s.serial, s.pass ? 0.068 : -0.07, 1, s.pass);
   if (s.duplicate) {
     c.save();
@@ -148,7 +169,8 @@ function handset({ c, w, h, tall }, s, de) {
     const captions = de ? ["Kopie möglich", "erhalten"] : ["can be copied", "received"];
     for (const i of [1, 0]) {
       c.save();
-      c.globalAlpha *= i ? s.pass : s.duplicate;
+      // Only acknowledge the transfer as the paper lands in Tomás’s phone.
+      c.globalAlpha *= i ? smooth((s.pass - 0.9) / 0.1) : s.duplicate;
       letter(c, captions[i], (i ? b - 8 : a + 8), y + 135 * u, 34 * u, i ? moss : sun, u * 225, sans);
       c.restore();
     }
@@ -159,7 +181,7 @@ function handset({ c, w, h, tall }, s, de) {
   loaf(c, mid, base, size, -0.2, 1);
 }
 
-function die(c, x, y, u, de, k) {
+function redemptionStamp(c, x, y, u, de, k, refused) {
   if (k <= 0) return;
   c.save();
   c.translate(x, y);
@@ -167,8 +189,11 @@ function die(c, x, y, u, de, k) {
   c.globalAlpha *= k;
   c.rotate(-0.2);
   box(c, -119, -29, 238, 58, 4, "#ffeac1dc");
-  box(c, -119, -29, 238, 58, 4, "#a23621", 4);
-  letter(c, de ? "EINGELÖST" : "SPENT", 0, 0, 34, "#932017", 222, sans, "center", 660);
+  // Both files contain the very same number. Only its first use pays.
+  const text = refused ? de ? "ABGELEHNT" : "REJECTED" : de ? "EINGELÖST" : "REDEEMED";
+  const ink = refused ? "#932017" : "#075d50";
+  box(c, -119, -29, 238, 58, 4, ink, 4);
+  letter(c, text, 0, 0, 34, ink, 222, sans, "center", 660);
   c.restore();
 }
 
@@ -180,15 +205,17 @@ function redeem({ c, w, h, tall }, s, de, missing) {
   const label = missing ? de ? "Vertrauen bei der Einlösung" : "Trust at redemption" : de ? "Ein Schein · zwei Dateien" : "One note · two files";
   letter(c, heading, mid, h * 0.118, tall ? 56 : 49, cream, w * 0.92);
   letter(c, label, mid, h * 0.204, tall ? 36 : 28, sun, w * 0.88, sans);
-  const entries = missing ? de ? ["alter Schein", "neuer Schein"] : ["old note", "new note"] : de ? ["Original", "Kopie"] : ["Original", "Copy"];
+  const entries = missing ? de ? ["alter Schein", "neuer Schein"] : ["old note", "new note"] : de ? ["Erster Tausch", "Zweiter Versuch"] : ["First swap", "Second attempt"];
   const noteY = y + 4 * u;
   for (let i = 0; i < 2; i++) {
     const x = i === 0 ? left : right;
     letter(c, entries[i], x, h * (tall ? 0.336 : 0.297), (tall ? 44 : 33) * u, cream, w * 0.41, sans);
     if (!i || !missing) {
       note(c, x, noteY, u, s.serial, i === 0 ? -0.061 : 0.035);
-      const reveal = missing ? s.lost : smooth(1.33 * s.used - i * 0.31);
-      die(c, x, y + 40 * u, u, de, reveal);
+      const reveal = missing ? s.lost : smooth(1.95 * s.used - i * 0.95);
+      // The verdict clips the lower border. Both lines of the serial
+      // remain readable so the eye can still compare the two files.
+      redemptionStamp(c, x, y + 79 * u, u, de, reveal, i === 1);
       if (s.match && !s.used) {
         c.save();
         c.translate(x, y);
@@ -216,7 +243,7 @@ function redeem({ c, w, h, tall }, s, de, missing) {
       tall ? 39 : 33, coral, w * 0.888, sans);
     c.restore();
   } else if (s.safe) {
-    const small = de ? "Tomás hat die neue Nummer" : "Tomás holds a fresh note";
+    const small = de ? "Tomás hat den neuen Schein" : "Tomás holds a fresh note";
     const lineY = h * 0.739;
     c.save();
     c.globalAlpha *= s.safe;

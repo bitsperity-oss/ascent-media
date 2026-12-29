@@ -215,7 +215,12 @@ export function createChild() {
   const frame = new THREE.Shape(hole(0.07).getPoints(12));
   frame.holes.push(hole(-0.005));
   const P = { edge: 0.012, thick: 0.05 };
+  // The same three folds flank the last window as the valley darkens.
+  // They tell us which house Ida has to find on the far side of the ridge.
   mesh([
+    tree(1, 1.98, "mauve", "plum", -1.02, -0.07, -0.50, -0.42),
+    tree(1, 1.32, "wine", "plum", -1.56, -0.13, -0.34, 0.88),
+    tree(1, 1.64, "mauve", "plum", 1.15, -0.17, -0.46, 0.32),
     cut(wall, "rose", { z: 0, ...P, fine: 12 }),
     cut(frame, "white", { z: 0.05, ...P, fine: 12 }),
     cut("M 0 2.42 L -.96 1.6 L -.96 1.4 L 0 2.2 Z", "wine", { z: 0.12, ...P }), cut("M 0 2.42 L .96 1.6 L .96 1.4 L 0 2.2 Z", "wine", { z: 0.12, ...P, shade: () => 0.8 }),

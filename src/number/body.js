@@ -58,24 +58,26 @@ const material = (isPerson) => new THREE.ShaderMaterial({
 void main(){ place = position; n_ = normal; baked = light; along = arm; lies = vec2((lie.x + .7) / 1.6, (lie.y + .3) / 2.5); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`,
   fragmentShader: `${GLSL}
 ${SHADOWS}
-uniform float key, fill_, there, isPerson; uniform vec4 warm; uniform vec3 eye; uniform sampler2D palm;
+uniform float key, fill_, there, isPerson, beach; uniform vec4 warm; uniform vec3 eye; uniform sampler2D palm;
 varying vec2 lies; varying float along; varying vec3 place, n_; varying vec4 baked;
 void main(){
   if (isPerson < .5 && along > 18.) discard; // the rest of the arm is in the sleeve
   vec3 v = normalize(eye * .08 - place);
   vec3 n = normalize(n_);
-  vec3 base; float rough = 1., soft = 0.;
+  vec3 base; float soft = 0.;
   if (isPerson < .5) {
     // Skin: an even, warm colour, folds that are only a little deeper in it, and pores that one feels more than sees.
     vec2 p = place.xz, e = vec2(1.6 / 1024., 2.5 / 1024.) * 1.5 / vec2(1.6, 2.5);
     float inner = smoothstep(-.05, .45, n.y) * smoothstep(-.32, -.12, lies.y * 2.5 - .3);
-    float fold = texture(palm, lies).r * inner;
+    float fold = texture(palm, lies).r * inner * .78;
     vec2 g = vec2(texture(palm, lies + vec2(e.x, 0.)).r - texture(palm, lies - vec2(e.x, 0.)).r, texture(palm, lies - vec2(0., e.y)).r - texture(palm, lies + vec2(0., e.y)).r) * inner * .55;
     g += vec2(n2(p * .8) - n2(p * .8 + vec2(.006, 0.)), n2(p * .8) - n2(p * .8 + vec2(0., .006))) * .35;
     n = normalize(n + vec3(g.x, 0., g.y));
     float blush = n2(p * .025 + .2);
-    base = mix(vec3(.68, .44, .30), vec3(.76, .51, .36), blush);
+    base = mix(vec3(.69, .41, .29), vec3(.78, .50, .36), blush);
     base = mix(base, vec3(.78, .44, .34), .45 * smoothstep(1.55, 1.95, lies.y * 2.5 - .3)); // the tips are a little redder
+    float pad = smoothstep(.10, .4, abs(lies.x * 1.6 - .7));
+    base *= mix(vec3(1.), vec3(1.03, .86, .83), inner * pad);
     base *= mix(vec3(1.), vec3(.90, .79, .73), fold);
     soft = 1.;
   } else {
@@ -84,24 +86,34 @@ void main(){
     float weave = n2(place.xy * .9) * .5 + n2(place.zy * 1.1) * .5;
     base *= .62 + .76 * weave;
   }
-  float sunny = baked.x * (isPerson < .5 ? mix(shaded(place / .08, .01), 1., step(.001, warm.w)) : 1.);
+  float sunny = baked.x;
+  if (isPerson < .5) {
+    // Soft light from the sand reaches the skin underneath.
+    float contact = mix(shaded(place / .08, .012), 1., max(step(.001, warm.w), .44 * beach));
+    sunny = mix(sunny, 1., .18) * contact;
+  }
   float open = baked.y * baked.y * .85 + .15 * baked.y;
   float facing = dot(n, sun);
-  float wrap = soft * .22;
-  float direct = max((facing + wrap) / (1. + wrap), 0.);
-  vec3 red = mix(vec3(1.), vec3(1.25, .80, .62), soft * smoothstep(.45, .0, facing));
+  float wrap = soft * .38;
+  float direct = max((facing + wrap) / (1. + wrap), 0.) * (1. - .10 * soft);
+  vec3 red = mix(vec3(1.), vec3(1.13, .86, .72), soft * (1. - smoothstep(.0, .45, facing)));
   vec3 c = base * LIGHT * red * direct * sunny * key * .86;
   c += base * mix(vec3(.10, .115, .155), vec3(.155, .118, .108), soft) * fill_ * open * (.5 + .5 * n.y) * 1.5;
   c += base * vec3(.42, .27, .15) * open * max(-n.y * .6 + .25, 0.) * .5 * key * step(.5, isPerson); // the sand gives light back
   vec3 h = normalize(sun + v);
   float edge = pow(1. - max(dot(n, v), 0.), 4.);
-  c += LIGHT * pow(max(dot(n, h), 0.), 26.) * sunny * .22 * key * soft;
+  c += LIGHT * pow(max(dot(n, h), 0.), 21.) * sunny * .11 * key * soft;
   c += LIGHT * edge * smoothstep(-.2, .8, facing) * baked.x * .55 * key;
   if (warm.w > .001) {
     vec3 to = warm.xyz - place; float d = dot(to, to); vec3 l = to / sqrt(d);
     float w = max((dot(n, l) + .35) / 1.35, 0.);
     c += base * vec3(1., .56, .24) * warm.w * w / (.30 + d * .62) * (.35 + .65 * open) * 1.05;
     c += vec3(1., .20, .05) * warm.w * soft * .10 / (.6 + d * .4) * (1. - w * .6);
+  }
+  if (isPerson < .5 && along > 5.) {
+    // The wool occludes the sky just before the wrist enters its sleeve.
+    float distanceToCuff = distance(place, vec3(2.4, -4., 14.2));
+    c *= mix(vec3(.29, .23, .22), vec3(1.), smoothstep(3.75, 6.7, distanceToCuff));
   }
   gl_FragColor = vec4(c * there, 1.);
 }` });

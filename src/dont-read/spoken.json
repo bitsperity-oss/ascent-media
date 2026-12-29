@@ -1,182 +1,182 @@
 {
  "en": {
   "page": {
-   "line": "The man by the river opens his old schoolbook. This page describes how birds gather before they settle for the night.",
-   "seconds": 7.42
+   "line": "I could send you a video of starlings dodging a falcon. But I want you to fly.",
+   "seconds": 4.63
   },
-  "forget": {
-   "line": "He knows this flock from his window. One thing still puzzles him. How does a turn travel from one end to the other?",
-   "seconds": 8.38
+  "share": {
+   "line": "On Ascent, people share games, instruments, entire worlds. You can try them for yourself.",
+   "seconds": 6.18
   },
   "word": {
-   "line": "Let’s stay with one word.",
-   "seconds": 1.82
+   "line": "This world begins with a word.",
+   "seconds": 2.46
   },
   "flock": {
-   "line": "Starlings. A research team photographed real flocks over Rome from different angles and reconstructed the position of each bird in space.",
-   "seconds": 8.74
+   "line": "Starlings. When you open this book on Ascent, your device works out each flight path. How does a bird in the program know who to follow?",
+   "seconds": 9.21
   },
   "reach": {
-   "line": "Look at the bird in the light. Who’s flying close to it? Now the flock spreads out. How many neighbours does it keep?",
-   "seconds": 7.7
+   "line": "Look at the bird in the light. Let’s have it watch all the birds inside this circle.",
+   "seconds": 5.4
   },
   "radius": {
-   "line": "Draw a fixed circle around it and soon only two birds are inside. Pick its seven nearest neighbours and the circle simply grows.",
-   "seconds": 8.6
+   "line": "Keep the circle the same size, and soon there are only two. What if the bird follows its seven nearest neighbours?",
+   "seconds": 8.06
   },
   "better": {
-   "line": "A fixed number of neighbours fitted the Rome data better. Six or seven on average. For our model we choose exactly seven.",
-   "seconds": 8.37
+   "line": "The circle grows with them. The same seven birds, even though they’re farther away.",
+   "seconds": 5.4
   },
   "turn": {
-   "line": "Too close? Move away. Then close the gap and match direction. Small corrections can add up to one wide turn.",
-   "seconds": 8.99
+   "line": "Each bird turns a little to follow its neighbours and steers away if they get too close. Watch the whole flock turn.",
+   "seconds": 6.58
   },
   "more": {
-   "line": "And now the sea. A beating heart. Letters circling a planet. Look at the inner ring. It gets around faster.",
-   "seconds": 10.34
+   "line": "Here’s the sea. The next word has a heartbeat. And here, even the letters are in orbit around Saturn.",
+   "seconds": 7.23
   },
-  "nowhere": {
-   "line": "Every model invites the same question. What did someone observe? And which rules did they choose to represent it?",
-   "seconds": 8.09
+  "flight": {
+   "line": "I still want to know what it feels like to fly right through that flock.",
+   "seconds": 4.29
   },
   "ask": {
-   "line": "The man by the river writes a sentence. Behind the big rock the leaves float a little way upstream.",
-   "seconds": 6.51
+   "line": "What if I could be the falcon?",
+   "seconds": 1.39
   },
   "line": {
-   "line": "One observation for others to check. Other people know things he’s never thought about.",
-   "seconds": 5.85
+   "line": "Someone made a game out of that very question.",
+   "seconds": 3.06
   },
-  "ascent": {
-   "line": "This is Ascent. Each light on the mountain stands for a work somebody shares.",
-   "seconds": 5.11
+  "falcon": {
+   "line": "There he is. What you see in this film is a preview.",
+   "seconds": 4.06
   },
-  "stepOne": {
-   "line": "The author signs the work. You can check the signature. Whether the explanation is right is a separate question.",
-   "seconds": 7.18
+  "link": {
+   "line": "You can share the game on Ascent with a link. Whoever opens it gets to steer the falcon.",
+   "seconds": 6.05
   },
-  "stepTwo": {
-   "line": "Ascent opens the work in its own isolated window. It can even compute an entire flock right here on your device.",
-   "seconds": 7.73
+  "canoe": {
+   "line": "In the canoe, you steer by the stars.",
+   "seconds": 2.8
   },
-  "stepThree": {
-   "line": "If you learned something you can give the work a light. Or choose to support its author with a few sats.",
-   "seconds": 6.14
+  "heartbeat": {
+   "line": "Your thumb keeps this heart beating.",
+   "seconds": 2.43
   },
-  "alone": {
-   "line": "If you find a better explanation, you can share a model of your own.",
-   "seconds": 3.98
+  "aurora": {
+   "line": "And here, the sound of your humming turns into light.",
+   "seconds": 3.18
+  },
+  "lighthouse": {
+   "line": "You turn the lighthouse beam to guide the last boat home.",
+   "seconds": 3.87
+  },
+  "lights": {
+   "line": "Every light on the mountain is a work someone has shared with you.",
+   "seconds": 4.61
   },
   "sky": {
-   "line": "Every perspective changes the mountain a little.",
-   "seconds": 2.81
+   "line": "You can share what you’ve made here, too.",
+   "seconds": 2.69
   },
   "dark": {
-   "line": "One spot is still dark.",
-   "seconds": 1.93
+   "line": "One light is missing.",
+   "seconds": 1.85
   },
   "yours": {
-   "line": "What do you see every day that someone else has yet to discover?",
-   "seconds": 3.96
-  },
-  "take": {
-   "line": "A whole model might begin with one sentence by a river.",
-   "seconds": 4.27
-  },
-  "next": {
-   "line": "And down in the valley, it’s almost light.",
-   "seconds": 2.82
+   "line": "What would you let someone else try?",
+   "seconds": 2.14
   }
  },
  "de": {
   "page": {
-   "line": "Der Mann vom Fluss schlägt sein altes Schulbuch auf. Hier steht, wie Vögel vor dem Schlafengehen zusammenfinden.",
-   "seconds": 6.76
+   "line": "Ich kann dir im Film zeigen, wie Stare einem Falken ausweichen. Aber ich möchte, dass du selbst fliegst.",
+   "seconds": 5.67
   },
-  "forget": {
-   "line": "Er kennt den Schwarm von seinem Fenster aus. Eine Frage hat er bis heute. Wie kommt die Kurve von einem Ende ans andere?",
-   "seconds": 6.74
+  "share": {
+   "line": "Auf Ascent teilen Menschen Spiele, Instrumente, ganze Welten. Du kannst sie selbst ausprobieren.",
+   "seconds": 5.54
   },
   "word": {
-   "line": "Bleiben wir bei einem Wort.",
-   "seconds": 1.99
+   "line": "Diese Welt beginnt mit einem Wort.",
+   "seconds": 1.76
   },
   "flock": {
-   "line": "Stare. Ein Forschungsteam hat echte Schwärme über Rom aus mehreren Blickwinkeln aufgenommen und die Positionen der Vögel im Raum rekonstruiert.",
-   "seconds": 8.49
+   "line": "Stare. Wenn du das Buch auf Ascent öffnest, berechnet dein Gerät jede Flugbahn. Woher weiß ein Vogel im Programm, wem er folgen soll?",
+   "seconds": 8.01
   },
   "reach": {
-   "line": "Schau auf den Vogel im Licht. Wer fliegt in seiner Nähe? Jetzt zieht sich der Schwarm auseinander. Wie viele Nachbarn bleiben ihm?",
-   "seconds": 7.98
+   "line": "Schau auf den Vogel im Licht. Wir lassen ihn auf alle achten, die in diesem Kreis fliegen.",
+   "seconds": 4.88
   },
   "radius": {
-   "line": "Ziehen wir einen festen Kreis um ihn, bleiben bald nur zwei Vögel darin. Nehmen wir die sieben nächsten, wächst der Kreis einfach mit.",
-   "seconds": 7.5
+   "line": "Bleibt der Kreis gleich groß, sind es bald nur zwei. Und wenn er sich an den sieben nächsten orientiert?",
+   "seconds": 6.16
   },
   "better": {
-   "line": "Zu den Daten aus Rom passte eine feste Zahl von Nachbarn besser. Im Mittel sechs bis sieben. In unserem Modell wählen wir genau sieben.",
-   "seconds": 7.7
+   "line": "Dann wächst der Kreis mit. Die gleichen sieben, auch wenn sie jetzt weiter weg sind.",
+   "seconds": 4.68
   },
   "turn": {
-   "line": "Zu nah? Ausweichen. Dann wieder Anschluss finden und die Flugrichtung angleichen. So kann aus kleinen Korrekturen eine große Kurve werden.",
-   "seconds": 9.0
+   "line": "Jeder Vogel gleicht seine Richtung ein wenig an und weicht aus, wenn es eng wird. Schau, wie der ganze Schwarm abbiegt.",
+   "seconds": 6.68
   },
   "more": {
-   "line": "Und jetzt das Meer. Ein schlagendes Herz. Buchstaben, die einen Planeten umkreisen. Schau auf den inneren Ring. Er kommt schneller herum.",
-   "seconds": 9.8
+   "line": "Hier öffnet sich das Meer. Das nächste Wort hat einen Herzschlag. Und hier kreisen sogar die Buchstaben um Saturn.",
+   "seconds": 6.23
   },
-  "nowhere": {
-   "line": "Bei jedem Modell lohnt dieselbe Frage. Was hat jemand beobachtet? Und welche Regeln hat er für die Darstellung gewählt?",
-   "seconds": 6.56
+  "flight": {
+   "line": "Aber ich will immer noch wissen, wie es ist, mitten durch diesen Schwarm zu fliegen.",
+   "seconds": 3.68
   },
   "ask": {
-   "line": "Der Mann vom Fluss schreibt einen Satz auf. Hinter dem großen Felsen treiben die Blätter ein Stück flussaufwärts.",
-   "seconds": 5.85
+   "line": "Was, wenn ich selbst der Falke bin?",
+   "seconds": 1.59
   },
   "line": {
-   "line": "Eine Beobachtung. Zum Nachprüfen. Andere Menschen kennen sich mit ganz anderen Dingen aus.",
-   "seconds": 5.94
+   "line": "Jemand hat aus dieser Frage ein Spiel gemacht.",
+   "seconds": 2.21
   },
-  "ascent": {
-   "line": "Das ist Ascent. Jedes dieser Lichter am Berg steht für ein Werk, das jemand mit anderen teilt.",
-   "seconds": 5.08
+  "falcon": {
+   "line": "Da ist er. Hier im Film siehst du einen Ausschnitt.",
+   "seconds": 3.24
   },
-  "stepOne": {
-   "line": "Wer ein Werk veröffentlicht, signiert es. Die Signatur lässt sich prüfen. Ob die Erklärung stimmt, bleibt eine eigene Frage.",
-   "seconds": 7.67
+  "link": {
+   "line": "Das Spiel auf Ascent kannst du mit einem Link teilen. Wer ihn öffnet, steuert den Falken selbst.",
+   "seconds": 5.61
   },
-  "stepTwo": {
-   "line": "Ascent öffnet das Werk in einem eigenen, abgeschirmten Fenster. Es kann sogar hier auf deinem Gerät einen ganzen Schwarm berechnen.",
-   "seconds": 6.82
+  "canoe": {
+   "line": "Im Kanu findest du deinen Weg nach den Sternen.",
+   "seconds": 2.22
   },
-  "stepThree": {
-   "line": "Wer etwas gelernt hat, kann dem Werk ein Licht geben. Oder die Person dahinter freiwillig mit ein paar Sats unterstützen.",
-   "seconds": 6.15
+  "heartbeat": {
+   "line": "Diesem Herzen gibst du mit dem Daumen den Takt.",
+   "seconds": 2.35
   },
-  "alone": {
-   "line": "Und wer eine bessere Erklärung findet, kann ein eigenes Modell danebenstellen.",
-   "seconds": 4.17
+  "aurora": {
+   "line": "Und hier wird aus deinem Summen Licht.",
+   "seconds": 1.52
+  },
+  "lighthouse": {
+   "line": "Mit dem Licht deines Leuchtturms führst du das letzte Boot nach Hause.",
+   "seconds": 3.04
+  },
+  "lights": {
+   "line": "Jedes Licht am Berg ist ein Werk, das jemand mit dir teilt.",
+   "seconds": 2.74
   },
   "sky": {
-   "line": "Mit jeder Perspektive verändert sich der Berg ein wenig.",
-   "seconds": 2.79
+   "line": "Was du selbst gebaut hast, kannst du hier auch anderen geben.",
+   "seconds": 2.56
   },
   "dark": {
-   "line": "Eine Stelle liegt noch im Dunkeln.",
-   "seconds": 1.6
+   "line": "Ein Licht fehlt noch.",
+   "seconds": 1.39
   },
   "yours": {
-   "line": "Was siehst du jeden Tag, das andere erst entdecken müssten?",
-   "seconds": 2.88
-  },
-  "take": {
-   "line": "Vielleicht beginnt ein ganzes Modell mit einem Satz am Fluss.",
-   "seconds": 2.88
-  },
-  "next": {
-   "line": "Und dort, im Tal, wird es langsam hell.",
-   "seconds": 2.4
+   "line": "Was würdest du andere ausprobieren lassen?",
+   "seconds": 1.92
   }
  }
 }

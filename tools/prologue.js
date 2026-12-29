@@ -119,7 +119,7 @@ try {
         words(de ? "18 KAPITEL" : "18 CHAPTERS", 880, "500 36px Plex", "#ffe5b6", 6.5, note);
       } else {
         words(de ? "18 KAPITEL" : "18 CHAPTERS", 847, "500 27px Plex", "#ffe5b6", 5.7, note);
-        words(de ? "In Kapitel 13 und 18 sind helle Blitze zu sehen." : "Chapters 13 and 18 contain bright flashes.",
+        words(de ? "In Kapitel 13 sind helle Blitze zu sehen." : "Chapter 13 contains bright flashes.",
           914, "420 29px Plex", "#d4e5e2", .1, note);
       }
       const side = 1080 * .30 * (100 / 86) * (.04 + .99 * arrive);

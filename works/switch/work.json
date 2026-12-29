@@ -5,12 +5,12 @@
     "de": "Ein Schalter"
   },
   "summary": {
-    "en": "Nora can see the bakery, but it’s a long walk round the gorge. As she sends out a sketch for a footbridge, the lights go out.",
-    "de": "Nora sieht die Backstube. Der Weg dorthin führt um die ganze Schlucht. Als sie ihren Plan für einen Steg verschickt, erlischt das Licht."
+    "en": "Nora sends her drawing through three apps. Why do the lights go out in all three at once?",
+    "de": "Drei Apps. Nora verschickt ihre Zeichnung über alle drei. Warum geht überall zugleich das Licht aus?"
   },
   "description": {
-    "en": "One power line serves an entire valley. When the lights go out, Nora looks for her drawing. What would let her reach her neighbours tomorrow?\n\nThe first of eighteen films in Pass It On. A story from the valley meets a real outage on 4 October 2021.",
-    "de": "Eine einzige Leitung für das ganze Tal. Als die Lampen erlöschen, sucht Nora nach ihrer Zeichnung. Was muss erhalten bleiben, damit sie ihre Nachbarn auch morgen erreicht?\n\nDer Beginn von Gib es weiter. Eine Geschichte aus dem Tal und der wirkliche Ausfall vom 4. Oktober 2021."
+    "en": "Nora can hear the baking tray across the gorge. A footbridge would save her a long walk. How can she share her plan if three apps go down together?\n\nThe first of eighteen films in Pass It On. A story from the valley meets a real outage on 4 October 2021.",
+    "de": "Nora hört das Blech auf der anderen Seite der Schlucht. Ein Steg würde den Weg abkürzen. Wie erreicht ihr Plan die Nachbarn, wenn drei Apps gleichzeitig ausfallen?\n\nDer Beginn von Gib es weiter führt vom erfundenen Tal zu einem echten Ausfall am 4. Oktober 2021."
   },
   "kind": "story",
   "place": [
@@ -32,7 +32,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 2,
+  "minutes": 2.3,
   "devices": [
     "phone",
     "desktop"

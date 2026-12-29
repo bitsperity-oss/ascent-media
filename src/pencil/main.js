@@ -18,6 +18,7 @@ import { sign, stepSign, write } from "./sign.js";
 import { GLOBE, aim, draw, fine, fit, isSmall, lens, onScreen, renderer, view, world } from "./stage.js";
 import { layTags, quiet, quietAll, refill, retag, tag } from "./tags.js";
 import { sawmill } from "./sawmill.js";
+import { riverTag } from "./water.js";
 import times from "./voice.json";
 import { spoken } from "./words.js";
 
@@ -177,7 +178,12 @@ const cues = (line, what, origin = film.time) => Promise.all(Object.entries(what
 const under = (one, dz = 1.1) => () => { const { x, y } = onScreen(one.px ?? one.x, 0, (one.pz ?? one.z) + dz); return { x, y }; };
 const text = (key) => () => [words.of(key)].flat();
 const partTag = (one) => tag(() => { const { x, y } = onScreen(one.px + (one.id === "core" ? 2.6 : 0), 0, one.pz + 1.5); return { x, y }; }, () => [words.of("parts")[one.id]]);
-const penTag = (key) => tag(() => { const { x, y } = film.isTall ? along(1.6) : along(3.4); const off = film.isTall ? 84 : film.H < 500 ? 34 : 62; return { x: x + (film.isTall ? 44 : 0), y: y + off }; }, text(key), { kind: "file" });
+const penTag = (key, stamp) => tag(() => {
+  const { x, y } = film.isTall ? along(1.6) : along(3.4);
+  if (stamp && film.isTall) return { x: film.W * 0.52, y: film.H * 0.59 };
+  const off = film.isTall ? 84 : film.H < 500 ? 34 : 62;
+  return { x: x + (film.isTall ? 44 : 0), y: y + off };
+}, text(key), { kind: stamp ? "file village" : "file", stamp });
 
 // ---- the price of graphite ----
 let shownPrice;
@@ -201,7 +207,7 @@ crowdStands.then(() => (areThere = true));
 const named = (id, from) => nodes.find((one) => one.id === id && one.parent?.id === from);
 const byId = Object.fromEntries(parts.map((one) => [one.id, one]));
 
-/** Something that costs nothing, and a question about it. */
+/** A bill that reaches someone who never ordered a pencil. */
 async function pencilAct() {
   act = "pencil";
   look({ x: 0.2, z: film.isTall ? 0.2 : 1.1, far: nearPen() * 1.04, down: 0.86 }, 0.5);
@@ -209,11 +215,14 @@ async function pencilAct() {
   music.quietRoom();
   teller.ready("pencil", "apart", "who");
   let file;
-  const said = tell("pencil", { rest: 0.3 });
+  const place = riverTag();
+  const said = tell("pencil", { rest: 0.65 });
   void cue("pencil", "nora").then(() => {
-    file = penTag("file");
+    file = penTag("file", place.map);
+    void sound.cue("pump", { level: 0.38, duration: 2.2, fade: 0.8, pan: 0.22 });
     sound.note("wood", 69, { loud: 0.14, wet: 0.3 });
   });
+  void cue("pencil", "pin").then(place.light);
   await cue("pencil", "inside");
   quiet(file);
   // It slides apart by itself, notch by notch.

@@ -519,7 +519,7 @@ async function swap() {
   await film.wait(0.4);
   think(POTTER, 3, good.loaf);
   think(BAKER, 3, good.jug);
-  await film.wait(Math.max(0.45, teller.at("swap", words.language === "de" ? "Beide" : "They look") - 1.3));
+  await film.wait(Math.max(0.45, teller.at("swap", words.language === "de" ? "Sie tauschen" : "They trade") - 1.3));
   for (const i of [POTTER, BAKER]) (folk[i].longing = 0), (clouds[i].until = 0);
   trade(POTTER, BAKER, { seconds: 1.05 });
   music.loud = 0.9;
@@ -598,13 +598,13 @@ async function both() {
 /** Everybody else wants what somebody has who wants something else. */
 async function stuck() {
   act = "stuck";
-  teller.ready("stepThree", "money");
+  teller.ready("stepThree", "pass", "boots", "money");
   teller.steps(STEPS, 2);
   void goTo("wishes", 2.6);
   void film.during(6, (k) => ((music.loud = mix(0.9, 0, smooth(k))), (world.cloud.value = smooth(k) * 0.75)));
   sound.mood("tense", { loud: 0.2, open: 420, seconds: 2.5 });
   const line = tell("stepTwo", { rest: 0.6 });
-  // Four who go round in a ring, and nobody can begin.
+  // Everybody would trade, but no pair of wishes meets.
   for (const [n, i] of [YOU, COBBLER, AMARA, FARMER, BEEKEEPER].entries()) {
     think(i, 11 - n * 0.3);
     folk[i].longing = 0;
@@ -616,8 +616,10 @@ async function stuck() {
   await offer(YOU, COBBLER, 0.8);
   void offer(FARMER, BEEKEEPER, 0.8);
   await film.wait(0.8);
+  const singer = label(atFeet(AMARA), shows("singer"));
   await offer(COBBLER, AMARA, 0.8);
   await line;
+  quiet(singer);
   // Nothing moves any more.
   sound.hush(0.8);
   music.loud = 0;
@@ -647,34 +649,50 @@ async function shell() {
   items[SHELL].shine = 1.4;
   await film.wait(0.9);
   teller.steps(STEPS, 3);
-  const line = tell("stepThree", { rest: 0.4 });
-  await said("stepThree", 0.09);
+  const at = (key, de, en) => teller.at(key, words.language === "de" ? de : en);
+  const start = film.time;
+  const line = tell("stepThree", { rest: 0.56 });
+  // “She” still means the singer. Give the next name to the farmer
+  // only as the gaze changes, before the shell starts to move.
+  const singer = label(atFeet(AMARA), shows("singer"));
   trail.much = 1;
+  long(AMARA, SHELL, 3.3);
+  await film.wait(Math.max(0.8, at("stepThree", "Das weiß", "The farmer") - 0.37));
+  quiet(tag, singer);
   clouds[CHILD].until = 0;
+  await film.wait(0.39);
+  const farmer = label(atFeet(FARMER), shows("farmer"));
+  // The farmer could take the shell to the singer. The beekeeper
+  // offers something still higher on the farmer’s own list.
+  think(FARMER, 2.45, good.fiddle);
+  watch(FARMER, items[SHELL], 2.9);
+  await film.wait(Math.max(0.85, start + at("stepThree", "Also nimmt", "So she") - film.time - 0.12));
+  quiet(farmer);
   await film.wait(pass({ seconds: 1.1 }));
-  await said("stepThree", 0.08);
-  // She has no use for it. But she sees who has what she would like.
-  think(FARMER, times[words.language].stepThree * 0.24, SHELL, false);
-  watch(FARMER, items[SHELL], 1.5);
-  folk[FARMER].no = 1;
-  await said("stepThree", 0.27);
-  watch(FARMER, items[good.honey], 3);
-  long(BEEKEEPER, SHELL, 2);
-  void goTo("square", 2.6);
-  await said("stepThree", 0.12);
-  pass({ seconds: 0.95, run: true });
-  think(YOU, 2, SHELL);
-  await film.wait(1.35);
-  quiet(tag);
-  pass({ seconds: 1.1, run: true });
   await line;
+  void goTo("square", 2.2);
+  watch(FARMER, items[good.honey], 3);
+  long(BEEKEEPER, SHELL, 1.75);
+  await film.wait(1.2);
+  const seller = label(atFeet(BEEKEEPER), shows("beekeeper"));
+  const atMarket = film.time;
+  const along = tell("pass", { rest: 0.63 });
+  await film.wait(Math.max(0.45, at("pass", "Honig", "honey") - 0.78));
+  await film.wait(pass({ seconds: 0.95, run: true }));
+  think(YOU, 2, SHELL);
+  await film.wait(Math.max(0.57, atMarket + at("pass", "bekommst", "gives you") - film.time - 0.3));
+  quiet(seller);
+  pass({ seconds: 1.1, run: true });
   await settle();
-  // And now the shoemaker takes what is held out to him.
+  await along;
   teller.noSteps();
   void goTo("you", 1.7);
   think(YOU, 2.2, good.boots);
-  await film.wait(1.4);
+  await film.wait(1.12);
+  const shoeTime = film.time;
+  const boots = tell("boots", { rest: 0.69 });
   watch(COBBLER, items[SHELL], 2);
+  await film.wait(Math.max(0.35, at("boots", "Muschel", "shell") - 0.63));
   pass({ seconds: 1.15 });
   await settle();
   folk[YOU].dance = 3;
@@ -682,12 +700,17 @@ async function shell() {
   const mine = label(atFeet(YOU), shows("mine"));
   crowd.isOn = true;
   void film.during(4, (k) => (world.cloud.value = 0.75 * (1 - smooth(k))));
-  await film.wait(2.1);
+  await film.wait(Math.max(1.22, shoeTime + at("boots", "Geige", "fiddle") - film.time - 1.85));
   quiet(mine);
-  void goTo("square", 2);
-  await film.wait(0.9);
+  void goTo("square", 1.85);
+  think(COBBLER, 1.55, good.fiddle);
+  await film.wait(1.14);
   pass({ seconds: 0.9, run: true });
   await settle();
+  const tune = label(atFeet(COBBLER), shows("fiddle"));
+  await boots;
+  await film.wait(0.75);
+  quiet(tune);
 }
 /** The whole square starts to move. */
 async function money() {
@@ -750,16 +773,9 @@ async function quotes() {
   await pairs;
   act = "prices";
   const prices = tell("prices", { rest: 1.45 });
-  const a = at("prices", "Zwei Muscheln", "Two shells");
-  const b = at("prices", "sechs", "six");
-  const d = at("prices", "Also drei", "That’s three");
-  await film.during(a, (k) => (state.quotes = smooth(k * 1.74)));
-  void film.during(0.43, (k) => (state.bread = smooth(k)));
-  await film.wait(b - a);
-  void film.during(0.43, (k) => (state.jug = smooth(k)));
-  await film.wait(d - b);
+  const done = at("prices", "Zehn Preise", "Ten prices");
+  await film.during(Math.max(1.55, done), (k) => (state.quotes = smooth(k)));
   void sound.cue("wood", { level: 0.6 });
-  await film.during(0.86, (k) => (state.equal = smooth(k)));
   await prices;
   await shot.fade(0);
   shot.remove();
@@ -777,7 +793,7 @@ async function keeps() {
   const at = (x, y) => () => { const { x: a, y: b } = onScreen(hand.shell.getWorldPosition(spot)), high = film.isTall ? film.W * 0.72 : film.H; return { x: a + x * high, y: b + y * high }; };
   const tags = [];
   let elapsed = 0;
-  const cues = [["haltbar", "should last", "lasts", -0.37, -0.16], ["schwer", "hard to make", "nobody", 0, -0.29], ["selten", "rare", "rare", 0.37, -0.16]];
+  const cues = [["haltbar", "should last", "lasts", -0.37, -0.16], ["Schwer", "hard to make", "nobody", 0, -0.29], ["jemand", "someone", "rare", 0.37, -0.16]];
   for (const [n, [de, en, key, x, y]] of cues.entries()) {
     const mark = teller.at("good", words.language === "de" ? de : en);
     await film.wait(Math.max(0, mark - elapsed));

@@ -1,28 +1,42 @@
-// The fictional values on Ida’s workbench. A wage is what she can keep,
-// so that price / wage measures hours of her own paid work.
+// The same plane, the same person and the amount Ida can put towards
+// the purchase for each paid hour. All prices here belong to the story.
 export function hours(price, wage, savings = 0) {
   const net = savings - price;
-  return { price, wage, net, minutes: Math.round(Math.max(0, -net) * 60 / wage) };
+  return { price, wage, savings, net, minutes: Math.round(Math.max(0, -net) * 60 / wage) };
 }
 
-export const tools = {
-  first: hours(100, 20),
-  dearer: hours(125, 20),
-  raise: hours(125, 25),
-  high: hours(125, 20, 150),
-  low: hours(125, 20, 75),
+const first = hours(100, 20);
+const dearer = hours(125, first.wage);
+const raise = hours(dearer.price, 25);
+export const tools = { first, dearer, raise };
+
+export function purchase(value, wage = first.wage) {
+  const result = hours(dearer.price, wage, value);
+  return {
+    ...result,
+    initial: first.price,
+    short: Math.max(0, -result.net),
+    left: Math.max(0, result.net),
+  };
+}
+
+// The two alternatives start with one and the same five hours of work.
+// Today's bitcoin amount is its euro value after costs in this example.
+export const euros = purchase(first.price);
+export const bitcoin = purchase(150);
+export const saved = euros.minutes - bitcoin.minutes;
+export const dialMinutes = 90;
+
+// A separate, historical USD comparison for the reader. Bitstamp daily
+// closes, December CPI-U (all items, unadjusted). Keep it out of the model.
+export const decade = {
+  start: { day: "2015-12-31", usd: 430.89, cpi: 236.525 },
+  end: { day: "2025-12-31", usd: 87496, cpi: 324.054 },
 };
-
-// Same request and fee on both paths. In this example both wallets have
-// already been funded. The recipient can use the amount at the end.
-// The callback is a feature of this incident, not a feature of Lightning.
-export function payment(active, waiting, start = 100000, amount = 84000, fees = 10) {
-  return { active, elapsed: active + waiting, start, amount, fees, left: start - amount - fees };
+export function baskets({ start, end } = decade) {
+  const dollar = start.cpi / end.cpi;
+  return { dollar, btc: end.usd / start.usd * dollar };
 }
-export const self = payment(3, 1);
-export const provider = payment(15, 45);
-export const smoothPath = payment(1, 0);
-export const saved = provider.active - self.active;
 
 export function crossing(trips) {
   const before = 40, after = 1;
@@ -35,3 +49,5 @@ export function asTime(minutes, de) {
   const m = de ? " Min." : " min";
   return [whole ? whole + h : "", part || !whole ? part + m : ""].filter(Boolean).join(" ");
 }
+
+export const euro = (n, de) => de ? n + " €" : "€" + n;

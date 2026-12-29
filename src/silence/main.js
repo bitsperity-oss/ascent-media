@@ -10,7 +10,7 @@ import { createBirds, createHouses, createPeople } from "./paper/houses.js";
 import { createSheets } from "./paper/sheets.js";
 import { camera, createGlow, dim, draw, renderer, resize as fit, RINGS, spill, THREE, world } from "./paper/stage.js";
 import { createSky, createValley, EARLY, lower, ridge, ROWS, rowZ } from "./paper/valley.js";
-import { hillside } from "./hillside.js";
+import { addressBook, hillside } from "./hillside.js";
 import { spoken } from "./lines.js";
 import { createMusic, EIGHTH, TUTTI_SECONDS, VOICES } from "./song/music.js";
 import times from "./voice.json";
@@ -653,7 +653,7 @@ async function many() {
   [...early].sort((a, b) => Math.hypot(a.x - place.stage.x, a.y - place.stage.y) - Math.hypot(b.x - place.stage.x, b.y - place.stage.y)).forEach((house, i) => open(house, { late: 0.9 + i * 0.1 }));
   void film.wait(1.8).then(() => open(near));
   const said = tell("idea", { rest: 0.7 });
-  const atWord = Object.fromEntries(["club", "firm", "neighbour", "relay"].map((key) => [key, cue("idea", key)]));
+  const relay = cue("idea", "relay");
   const [club, firm] = place.isTall ? [early[4], early[9]] : [early[2], early[10]];
   const three = [];
   const show = (house, key, note, more) => {
@@ -661,13 +661,13 @@ async function many() {
     house.hit = 0.5;
     sound.note("glass", note, { loud: 0.12, wet: 0.8 });
   };
-  await atWord.club;
+  await film.wait(0.9);
   show(club, "club", 74);
-  await atWord.firm;
+  await film.wait(0.55);
   show(firm, "firm", 78);
-  await atWord.neighbour;
+  await film.wait(0.55);
   show(near, "neighbour", 81);
-  await atWord.relay;
+  await relay;
   three.forEach((one) => retag(one, "relay", "good"));
   [74, 78, 81].forEach((note, i) => sound.note("glass", note, { loud: 0.1, late: i * 0.06, wet: 0.8 }));
   await said;
@@ -692,20 +692,22 @@ async function steps() {
   const signs = all.map((house, i) => tag(() => roof(house), "relay", { up: 4, lean: i % 2 ? 1.2 : -1.2 }));
   let said = tell("stepOne", { rest: 0.4 });
   await film.wait(0.5);
-  // One song, and a copy of it for each of them.
-  for (let wave = 0; wave < 5; wave++) all.forEach((house, i) => send(house, { late: wave * 0.62 + i * 0.05, seconds: 1.9 }));
+  // The club has never accepted a copy. Its window stays dim until it refuses.
+  const keepers = all.filter((house) => house !== no);
+  for (let wave = 0; wave < 5; wave++) keepers.forEach((house, i) => send(house, { late: wave * 0.62 + i * 0.05, seconds: 1.9 }));
   sound.theme("glass", { beat: 0.31, loud: 0.05, answer: false, up: 12 });
   await said;
   quiet(app);
   // From the window it has gone on to those who listen there.
   const reader = guests.filter((one) => one.house === no).sort((a, b) => a.x - b.x)[0];
   const them = tag(() => ({ x: reader.x, y: reader.y + 0.02, z: reader.z }), "follower", { up: -36, lean: 1.3 });
-  await film.until(() => guests.every((one) => one.has), 2);
+  await film.until(() => guests.every((one) => one.house === no || one.has), 2);
   await film.wait(0.9);
 
   teller.steps(["s1", "s2", "s3"], 2);
   said = tell("stepTwo", { rest: 0.5 });
   const late = teller.at("stepTwo", words.of("cues").refuse);
+  retag(signs[all.indexOf(no)], "club");
   for (let wave = 0; wave < 5; wave++) all.forEach((house, i) => send(house, { late: Math.max(0, late - 1.5) + wave * 0.7 + i * 0.05, seconds: 1.8 }));
   await film.wait(late);
   shut(no, 0.16);
@@ -729,6 +731,15 @@ async function steps() {
   await said;
   quiet(them, ...signs);
   teller.noSteps();
+  await film.wait(0.45);
+  const addresses = addressBook(film, words);
+  const keeps = tell("keep", { rest: 0.6 });
+  void sound.cue("page", { level: 0.69 });
+  await addresses.fade(1);
+  state.hasList = true;
+  await keeps;
+  await addresses.fade(0);
+  addresses.remove();
 }
 
 /** The falling shutters make a rhythm. It returns with the choir. */
@@ -783,11 +794,9 @@ async function search() {
   state.route = map.state;
   await map.fade(1);
   void sound.cue("stream", { level: 0.57 });
-  const wrong = tell("ridge", { rest: 0.5 });
-  await film.wait(teller.at("ridge", words.language === "de" ? "Von hier" : "From here"));
-  void sound.cue("page", { level: 0.76 });
-  await map.move("see", 1.75);
-  await wrong;
+  // Keep the hill in our way for as long as it is in Ida’s. The
+  // second address on the paper is what opens the view of the house.
+  await tell("ridge", { rest: 0.5 });
   const list = tell("list", { rest: 0.6 });
   const ready = teller.at("list", words.language === "de" ? "Liste" : "list");
   await film.wait(Math.max(0, ready - 0.72));
@@ -795,6 +804,8 @@ async function search() {
   await film.wait(0.55);
   void sound.cue("nib", { duration: 1.3, fade: 0.23 });
   await map.move("mark", 1.06);
+  void sound.cue("page", { level: 0.76 });
+  await map.move("see", 1.75);
   await list;
   const reply = tell("anybody", { rest: 0.69 });
   await cue("anybody", "choose");
@@ -814,12 +825,12 @@ async function search() {
 async function anybody() {
   state.act = "new";
   state.sends = "all";
-  teller.ready("take", "next");
+  teller.ready("share", "take", "next");
   music.hold(true);
   Object.assign(state, { songTo: 0.6, skyTo: 0.55, nightTo: 0.55 });
   for (const house of early) house.has = false;
   await film.wait(0.86);
-  const said = film.wait(5.1);
+  const said = Promise.all([tell("share", { rest: 0.5 }), film.wait(5.1)]);
   void go(whole_(), 4.6);
   const order = place.isTall ? [0, 3, 1, 4, 7, 8, 6, 5] : [1, 7, 2, 8, 14, 9, 6, 3, 13, 10];
   let fresh;

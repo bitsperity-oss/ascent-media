@@ -4,12 +4,13 @@ import assert from "node:assert/strict";
 import { copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { fieldnotes } from "../shared/together/fieldnotes.js";
-import { annual as waves } from "../src/drop/figures.js";
+import { flight, packFlight } from "./series/falcon.js";
 import { scenes } from "./series/scenes.js";
 import { firstPlate, glossary } from "./series/glossary.js";
 import { appendix } from "./series/appendix.js";
 import { makeCovers } from "./covers.js";
 import { written } from "./captions.js";
+import { manuscript } from "./film-script.js";
 
 const proof = process.argv.includes("--proof");
 const read = file => readFile(file, "utf8");
@@ -24,11 +25,12 @@ const films = Object.keys(fieldnotes);
 assert.deepEqual(Object.keys(scenes), films);
 assert.equal(films.length, 18);
 await mkdir(directory, { recursive: true });
+await packFlight(root);
 if (!["Steg", "Tal"].every(name => existsSync(directory + "/" + name + ".webp")) || process.argv.includes("--covers")) {
   await makeCovers(directory);
 }
 await mkdir(root + "/Daten", { recursive: true });
-for (const name of ["Rechenwege.xlsx", "Schwankungen.csv", "Tagesbewegungen.csv"]) {
+for (const name of ["Rechenwege.xlsx", "Tagesbewegungen.csv"]) {
   await copyFile("vision/" + name, root + "/Daten/" + name);
 }
 const source = "shared/together/public/";
@@ -40,10 +42,10 @@ const records = [];
 for (const [i, name] of films.entries()) {
   await copyFile(`${proof ? "src/" + name + "/public" : "works/" + name}/preview.webp`, directory + "/" + name + ".webp");
   const work = await json(`src/${name}/about.json`);
-  const spoken = await json(`src/${name}/spoken.json`);
+  const spoken = proof ? await manuscript(name) : await json(`src/${name}/spoken.json`);
   const scene = scenes[name], data = fieldnotes[name], editions = {};
   const number = two(i + 1);
-  assert.equal(scene.moments.length, 3);
+  assert(scene.moments.length >= 3);
   assert.deepEqual(Object.keys(spoken.de), Object.keys(spoken.en));
   let previous = -1;
   for (const [key, de, en] of scene.moments) {
@@ -53,7 +55,7 @@ for (const [i, name] of films.entries()) {
   }
   for (const language of ["de", "en"]) {
     const path = `.look/roll/${language}/${name}-1080-25-soft/`;
-    if (proof && !existsSync(path + "encoded.json")) continue;
+    if (proof && (!existsSync(path + "proof.json") || !existsSync(".look/roll/de/" + name + "-1080-25-soft/proof.json"))) continue;
     const { destination, duration } = await json(path + "encoded.json");
     const { lines } = await json(path + "cues.json");
     assert(existsSync(destination + ".mp4"));
@@ -64,13 +66,6 @@ for (const [i, name] of films.entries()) {
 }
 
 const brand = '<span class="brand"><img alt="" src="Bilder/star.webp"><b>bitsperity</b> Ascent</span>';
-const annual = (await read("vision/Schwankungen.csv")).trim().split(/\r?\n/).slice(1).map(row => row.split(",").map(Number));
-assert.equal(annual.length, 14);
-assert.deepEqual(annual.map(([year, days]) => [year, days]), Array.from({ length: 14 }, (_, i) => {
-  const year = 2012 + i;
-  return [year, (Date.UTC(year + 1, 0) - Date.UTC(year, 0)) / 86400000];
-}));
-assert.deepEqual(annual.map(row => row[2]), waves, "Film and book must use the same Bitstamp series");
 const book = language => {
   const de = language === "de", j = de ? 0 : 1;
   const title = de ? "Die 39 Minuten" : "The 39 Minutes";
@@ -78,8 +73,8 @@ const book = language => {
   const groups = de ? ["Deine Stimme", "Dein Geld", "Was wir gemeinsam bauen"] : ["Your voice", "Your money", "What we build together"];
   const group = i => groups[i < 6 ? 0 : i < 14 ? 1 : 2];
   const parts = ["I", "II", "III"];
-  const extras = de ? ["Kaufkraft und Zeit", "Geldmenge und Macht", "Die Wellen im Kurs"] : ["Purchasing power and time", "Money and power", "Waves in the price"];
-  const extraKeys = ["time", "power", "waves"];
+  const extras = de ? ["Der Wert von 100 Euro", "Ein Preis, zwei Geschichten", "Die geschenkte Zeit"] : ["What €100 buys", "One price, two stories", "The gift of time"];
+  const extraKeys = ["time", "power", "hours"];
   const link = (id, text) => `<a href="#${language}-${id}">${text}</a>`;
   const heading = (number, heading, side = title) => `<div class="running"><span>${number} &nbsp;·&nbsp; ${heading}</span><span>${side}</span></div>`;
   const page = (id, number, body, extra = "") => `<section class="page ${extra}" id="${language}-${id}" aria-labelledby="${language}-${id}-title">
@@ -103,8 +98,8 @@ const book = language => {
   const index = page("toc", 2, heading("18", de ? "Kurzfilme" : "Short films", total ? total + " min" : title) + `
     <h2>${de ? "Ein Weg durch das Tal" : "A path through the valley"}</h2>
     <p class="lead">${de
-      ? "Nora kann die Backstube von ihrer Haustür aus sehen. Warum ist das Brot jedes Mal kalt, wenn sie ankommt?"
-      : "Nora can see the bakery from her doorstep. Why is the bread cold every time she gets there?"}</p>
+      ? "Nora kann die Backstube von ihrer Haustür aus sehen. Was würde sie mit den 39 Minuten anfangen, die sie mit dem Steg sparen könnte?"
+      : "Nora can see the bakery from her doorstep. What would she do with the 39 minutes she could save by taking the bridge?"}</p>
     <div class="toc">${groups.map((label, part) => `<div><h3>${parts[part]} &nbsp; ${label}</h3>
       ${records.filter(f => group(f.i) === label).map(({ i, number, work, name }) => link(name, `<span>${number}</span><b>${escape(work.title[language])}</b><span>${two(i + 3)}</span>`)).join("")}
       </div>`).join("")}
@@ -112,8 +107,8 @@ const book = language => {
       ${extras.map((label, i) => link(extraKeys[i], `<span>${["A", "B", "C"][i]}</span><b>${label}</b><span>${21 + i}</span>`)).join("")}
       ${link(firstPlate, `<span>D</span><b>${de ? "Bilderwörterbuch" : "Illustrated glossary"}</b><span>24</span>`)}</div>
     </div>
-    <p class="imprint">${de ? "Nora, Mira und die Menschen im Tal sind erfunden. Die Figuren und ihre Rechnungen helfen, reale Zusammenhänge zu prüfen. Historische Daten und Modelle sind getrennt ausgewiesen. Die Reihe verwendet eigens gestaltete synthetische Stimmen. In den Filmen 13 und 18 sind helle Blitze zu sehen."
-      : "Nora, Mira and the people of the valley are fictional. Their choices and calculations help us test ideas. Historical data and models are identified separately. Original synthetic voices were designed for the German and English narrations. Films 13 and 18 contain bright flashes."}</p>`, "index");
+    <p class="imprint">${de ? "Nora, Mira und die Menschen im Tal sind erfunden. Die Figuren und ihre Rechnungen helfen, reale Zusammenhänge zu prüfen. Historische Daten und Modelle sind getrennt ausgewiesen. Die Reihe verwendet eigens gestaltete synthetische Stimmen. In Film 13 sind helle Blitze zu sehen."
+      : "Nora, Mira and the people of the valley are fictional. Their choices and calculations help us test ideas. Historical data and models are identified separately. Original synthetic voices were designed for the German and English narrations. Film 13 contains bright flashes."}</p>`, "index");
   function passage(name, key, text) {
     const print = records.find(r => r.name === name).editions[language];
     if (!print) return `<span>${text}</span>`;
@@ -128,25 +123,27 @@ const book = language => {
     const timed = (key, text) => passage(name, key, text);
     const transcript = Object.entries(spoken[language]).map(([key, { line }]) =>
       `<p>${timed(key, escape(written(line, language)))}</p>`).join("");
-    const back = name === "drop" ? 2 : name === "breaks" ? 1 : ["hold", "morning"].includes(name) ? 0 : -1;
+    const back = ["morning", "gravity", "drop"].includes(name) ? 2 : name === "breaks" ? 1 : name === "hold" ? 0 : -1;
     const aside = back < 0 ? "" : `<p class="cross">${link(extraKeys[back], extras[back] + " &nbsp; → &nbsp; " + (21 + back))}</p>`;
+    const play = name !== "dont-read" ? "" :
+      `<p class="cross"><a href="${flight}?language=${language}">${de ? "Den Falken jetzt selbst steuern" : "Fly the falcon yourself"} &nbsp; →</a></p>`;
     const light = work.warning ? (de ? " · Enthält helle Blitze" : " · Contains bright flashes") : "";
     return page(name, i + 3, heading(number, group(i) + light, print ? clock(print.duration) : title) + `
       <header><img src="Bilder/${name}.webp" alt="">
         <div><h2>${escape(work.title[language])}</h2><p>${escape(note.question)}</p></div>
       </header>
       <div class="markers">${scene.moments.map(([key, german, english]) => timed(key, escape(de ? german : english))).join("")}</div>
-      <p class="lead">${escape(note.simple)}</p>
+      <p class="lead">${escape(scene.lead?.[j] ?? note.simple)}</p>
       <div class="columns">
         <div><h3>${de ? "Beim zweiten Hinsehen" : "Look again"}</h3>
-          <p>${escape(note.detail)}</p><p class="prompt">${escape(note.tryIt)}</p>${aside}</div>
+          <p>${escape(note.detail)}</p><p class="prompt">${escape(note.tryIt)}</p>${aside}${play}</div>
         <div><h3>${escape(scene.title[j])}</h3>
           <p>${escape(scene.detail[j])}</p><p>${escape(scene.note[j])}</p></div>
       </div>
       <details class="transcript"><summary>${de ? "Gesprochenen Text lesen" : "Read the narration"}</summary>${transcript}</details>
       ${sources([...data.sources, ...(scene.sources ?? [])])}`, "film");
   }
-  const more = appendix({ de, annual, extras, extraKeys, page, heading, link, passage });
+  const more = appendix({ de, extras, extraKeys, page, heading, link, passage });
   const lexicon = glossary({ de, records, page, heading, link, escape });
   const back = `<section class="cover page back" id="${language}-back">
     <img class="vista" alt="" src="Bilder/Steg.webp">
@@ -161,4 +158,4 @@ const document = ui.replace("/* stylesheet */", () => css)
   .replace("<!-- content -->", () => book("de") + book("en"))
   .replaceAll("index.html#", screening + "#");
 await writeFile(root + "/" + prefix + ".html", document);
-console.log(prefix, "·", records.length, "films ·", 2 * records.length * 3, "passages");
+console.log(prefix, "·", records.length, "films ·", 2 * records.reduce((sum, r) => sum + r.scene.moments.length, 0), "markers");

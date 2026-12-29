@@ -5,12 +5,12 @@
     "de": "Der letzte Tropfen"
   },
   "summary": {
-    "en": "The flow halves. The lake rises. Why does the price still move? A bakery reveals three ways to use money.",
-    "de": "Der Zufluss halbiert sich. Der See steigt. Wieso schwankt der Preis? An der Bäckerei entdecken wir die drei Rollen von Geld."
+    "en": "What happens to the lake when the flow halves? From the first bitcoin to a price tag in a bakery.",
+    "de": "Was passiert mit dem See, wenn sich der Zufluss halbiert? Vom ersten Bitcoin zum Preisschild in der Backstube."
   },
   "description": {
-    "en": "From the first block to the last satoshi. The waterfall follows Bitcoin’s issuance rule. People decide what goes on the price tag.\n\nWe explore a possible path from store of value to medium of exchange to unit of account. Two markets separate velocity from depth. Fourteen waves turn into 5,114 lights. Watch what happened to the big jumps and to a typical day.",
-    "de": "Vom ersten Bitcoin-Block bis zum letzten Satoshi. Der Wasserfall folgt der Ausgaberegel. Was auf Tomás’ Preisschild steht, entscheiden Menschen.\n\nWir verfolgen Bitcoin als Wertspeicher, Tauschmittel und Recheneinheit. Zwei Märkte zeigen, warum Umlaufgeschwindigkeit und Markttiefe verschiedene Dinge sind. Aus 14 Wellen werden 5.114 Lichter. Wurden die großen Sprünge seltener? Was änderte sich an einem typischen Tag?"
+    "en": "The flow halves. The lake keeps rising. What happens to the bitcoin already in the lake when the last new units arrive?\n\nNora pays for a loaf in sats. The sign still says three euros. How can we tell which unit the baker thinks in?",
+    "de": "Der Zufluss halbiert sich. Der See steigt weiter. Was ändert sich für die Bitcoin im See, wenn die letzten neuen Einheiten dazukommen?\n\nNora bezahlt ihr Brot in Sats. Auf dem Schild stehen drei Euro. Woran erkennt man, in welcher Einheit der Bäcker rechnet?"
   },
   "kind": "film",
   "place": [
@@ -32,7 +32,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 5,
+  "minutes": 3.1,
   "devices": [
     "phone",
     "desktop"

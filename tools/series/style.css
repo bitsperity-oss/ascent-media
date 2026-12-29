@@ -165,8 +165,8 @@ dialog a:hover, dialog button:hover { text-decoration: underline; }
    would wrap the same sentence into five or six lines. */
 #stage video.upright::cue { font-size: min(4vw, 2.25vh); }
 footer { display: flex; flex-wrap: wrap; gap: .3rem 2rem; margin-top: 2rem; }
-footer a { color: var(--gold); display: inline-flex; min-height: 44px; align-items: center; }
-footer a:hover { text-decoration: underline; }
+footer a, a.flight { color: var(--gold); display: inline-flex; min-height: 44px; align-items: center; }
+footer a:hover, a.flight { text-decoration: underline; text-underline-offset: .2em; }
 #player:not([hidden]) + nav:not(:focus-within,:hover) { opacity: .46; }
 @media (prefers-reduced-motion: no-preference) {
   nav { transition: opacity .35s ease; }

@@ -2,7 +2,7 @@
 import { asset } from "../../shared/together/assets.js";
 import * as THREE from "three";
 import { clamp, createFilm, follow, isCalm, mix, outBack, outCubic, smooth, smoother } from "../../shared/together/film.js";
-import { opening, skip } from "../../shared/together/star.js";
+import { skip } from "../../shared/together/star.js";
 import { createTeller } from "../../shared/together/tell.js";
 import { createWords } from "../../shared/together/words.js";
 import * as body from "./body.js";
@@ -12,7 +12,7 @@ import { glow, print } from "../../shared/together/print.js";
 import { letter } from "../../shared/together/typeset.js";
 import { number, place as placeNumber } from "./digits.js";
 import { ground } from "./ground.js";
-import { compare } from "./names.js";
+import { compare, invitation } from "./names.js";
 import { drawKey } from "./key.js";
 import { fill, label, lay, quiet, refill } from "./labels.js";
 import { music, sound } from "./music.js";
@@ -182,11 +182,12 @@ const acts = {
     poise();
     layCard();
     card.plane.visible = true;
-    teller.ready("account", "locked", "idea");
+    teller.ready("guess", "account", "locked", "wish", "idea");
     sound.mood("open", { loud: 0.4, open: 700 });
-    // The star becomes the light on the portrait.
-    void film.during(4, (k) => (card.light.value = smooth((k - 0.42) / 0.35)));
-    await opening(film, { to: () => { const { x, y, high } = cardAt(); return { x: x - high * 0.3, y: y - high * 0.14, size: 40 }; }, hold: 0.7, seconds: 1.3 });
+    // Light the original under the two prints. As they dissolve, the
+    // account is already there, even before its label appears.
+    card.light.value = 1;
+    await compare(film, teller, words);
     const yours = label(() => { const { x, y, high } = cardAt(); return { x, y: y - high / 2 - (film.H < 500 ? 14 : 26) }; }, () => [words.of("yours")]);
     const said = tell("account", { rest: 0.6 });
     await film.wait(saidAt("account", "ownedAt"));
@@ -222,7 +223,8 @@ const acts = {
     sound.mood("night", { loud: 0.45, open: 700, seconds: 2 });
     findOpen();
     glimmer = 9;
-    await Promise.all([tell("idea", { rest: 0.4 }), isCalm ? undefined : travel(-1.42, 6.5)]);
+    await Promise.all([tell("wish", { rest: 0.4 }), isCalm ? undefined : travel(-1.42, 5.2)]);
+    await tell("idea", { rest: 0.85 });
   },
   async pick() {
     teller.steps(STEPS, 1);
@@ -231,7 +233,7 @@ const acts = {
     void aim(0, 3.4, 0, 2);
     void travel(-1.33, 3);
     const said = tell("stepOne", { rest: 0.3 });
-    await film.wait(times[words.language].stepOne * 0.55);
+    await film.wait(teller.at("stepOne", words.language === "de" ? "geheime Zahl" : "secret number"));
     void sound.cue("crystal");
     take(toScreen(new THREE.Vector3(1.5, 7, 3)));
     await Promise.all([said, chosen()]);
@@ -406,7 +408,7 @@ const acts = {
   },
   async key() {
     act = "key";
-    teller.ready("honest", "take", "next");
+    teller.ready("files", "honest", "take", "next");
     const from = secret.at.clone(), before = now.aim.clone(), to = new THREE.Vector3(0.3, 0.6, 0.2), [q, size] = [now.q, secret.size];
     sound.mood("home", { loud: 0.45, open: 900, seconds: 2 });
     const said = tell("name", { rest: 0.7 });
@@ -436,6 +438,7 @@ const acts = {
     void film.during(2.4, (k) => (now.lamp = 1 + 0.9 * Math.sin(Math.PI * k)));
     sound.note("bowl", 62, { loud: 0.2, wet: 1 });
     await said;
+    await tell("files", { rest: 0.64 });
     mine.label = yours;
   },
   async honest() {
@@ -465,7 +468,7 @@ const acts = {
     await film.wait(0.5);
     await tell("take", { rest: 2.4 });
     sound.mood("open", { loud: 0.4, open: 800, seconds: 2 });
-    await tell("next", { rest: 0.6 });
+    await invitation(film, teller, words);
     music.quiet();
     await words.end({ from: () => ({ ...toScreen(secret.at), size: 20 }) });
     act = "over";

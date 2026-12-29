@@ -1,17 +1,12 @@
-// Presses in a repeatable example. The two requests belong to the same
-// client. A one-off approval applies to a single pending request, even
-// when a later one has the same words. A kind grant has no content filter.
+// The two posts belong to the same client and kind. Roll back to the
+// greeting and revoke the grant before issuing the second request again.
 import { colors, glow, isCalm, line, oval, print, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
 
-export function permissions(request, once) {
-  let used = false;
-  return (next) => {
-    if (once) {
-      if (used || request !== next) return false;
-      used = true;
-      return true;
-    }
-    return request.app === next.app && request.kind === next.kind;
+export function permissions({ app, kind }) {
+  let granted = true;
+  return {
+    allows: (next) => granted && app === next.app && kind === next.kind,
+    revoke() { granted = false; },
   };
 }
 
@@ -57,9 +52,12 @@ function seal(c, path, k) {
 }
 
 export function twoLetters(film, words, requests, outlines) {
-  const broad = permissions(requests[0], false);
-  const once = permissions(requests[0], true);
-  const decisions = [requests.map(broad), requests.map(once)];
+  const access = permissions(requests[0]);
+  const decisions = [requests.map(access.allows), [access.allows(requests[0])]];
+  const revoke = () => {
+    access.revoke();
+    decisions[1][1] = access.allows(requests[1]);
+  };
   const seals = {};
   const state = { second: 0, seal: 0, back: 0, limit: 0 };
   const shot = print(film, "permission", ({ c, w, h, tall, cache, t }) => {
@@ -67,7 +65,7 @@ export function twoLetters(film, words, requests, outlines) {
     const paths = seals[words.language] ??= outlines(words.language).map((outline) => new Path2D(outline));
     const scale = Math.min(1.34, h / (tall ? 1330 : 810), w / (tall ? 724 : 1270));
     const { second, seal: done, back, limit } = state;
-    const rule = back > 0.5 ? 1 : 0;
+    const rule = decisions[1].length === 2 ? 1 : 0;
     cache("blue", (g) => {
       g.fillStyle = "#07111e";
       g.fillRect(0, 0, w, h);
@@ -87,8 +85,10 @@ export function twoLetters(film, words, requests, outlines) {
     c.font = "500 40px Fraunces";
     c.fillStyle = "#ffe6b0";
     c.globalAlpha = 1 - Math.sin(Math.PI * back);
-    c.fillText(rule ? (de ? "Nur diese Anfrage" : "Just this request") :
-      (de ? "Alle kurzen Textbeiträge" : "All short text posts"), 0, tall ? -408 : -225, 675);
+    const heading = rule ? (de ? "Zugang entzogen" : "Access revoked")
+      : back > 0.5 ? (de ? "Zurück zum Gruß" : "Back to the greeting")
+      : (de ? "Alle kurzen Textbeiträge" : "All short text posts");
+    c.fillText(heading, 0, tall ? -408 : -225, 675);
     c.globalAlpha = 1;
     for (let i = 0; i < 2; i++) {
       const k = i ? smooth(second) : 1;
@@ -116,7 +116,7 @@ export function twoLetters(film, words, requests, outlines) {
       c.restore();
       c.fillStyle = "#574e43";
       c.font = "500 25px Plex Sans";
-      c.fillText(de ? "Chat-App   ·   Text   ·   Typ 1" : "Chat app   ·   Text   ·   Kind 1", 0, -103);
+      c.fillText(de ? "Schreib-App   ·   Text   ·   Typ 1" : "Notes app   ·   Text   ·   Kind 1", 0, -103);
       line(c, [-248, -70, 248, -70], "#93836766");
       c.fillStyle = "#212839";
       c.font = "500 38px Fraunces";
@@ -128,7 +128,7 @@ export function twoLetters(film, words, requests, outlines) {
       c.globalAlpha *= written;
       c.font = "550 29px Plex Sans";
       c.fillStyle = allowed ? "#425c4b" : "#994623";
-      c.fillText(allowed ? (de ? "Unterschrieben" : "Signed") : (de ? "Erneut fragen" : "Ask again"), -46, 99);
+      c.fillText(allowed ? (de ? "Unterschrieben" : "Signed") : (de ? "Keine Unterschrift" : "No signature"), -46, 99);
       c.translate(185, 97);
       if (allowed) seal(c, paths[i], written);
       else {
@@ -139,12 +139,12 @@ export function twoLetters(film, words, requests, outlines) {
         c.setLineDash([5, 6]);
         c.stroke();
         c.font = "500 47px Fraunces";
-        c.fillText("?", 0, 3);
+        c.fillText("–", 0, 0);
       }
       c.restore();
     }
   });
-  return { ...shot, decisions, set: (key, seconds) => film.during(seconds, (k) => (state[key] = k)) };
+  return { ...shot, decisions, revoke, set: (key, seconds) => film.during(seconds, (k) => (state[key] = k)) };
 }
 
 // Illustrated extract of the permission view. Texture for the piece of
@@ -165,7 +165,7 @@ export function accessPlate(g, tall, de, revoked) {
   c.fillText(de ? "Noras Freigaben" : "Nora’s permissions", w / 2, h * 0.34);
   c.fillStyle = "#f4d8a6";
   c.font = "500 59px Fraunces";
-  c.fillText(de ? "Chat-App" : "Chat app", w / 2, h * 0.51);
+  c.fillText(de ? "Schreib-App" : "Notes app", w / 2, h * 0.51);
   c.font = "500 44px Plex Sans";
   c.fillStyle = "#f1f0ef";
   c.fillText(revoked ? (de ? "Kein Zugriff" : "Access removed") : (de ? "Kurze Textbeiträge" : "Short text posts"), w / 2, h * 0.62);

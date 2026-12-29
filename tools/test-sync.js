@@ -4,6 +4,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { resumeAt } from "./resume.js";
 import { direction, stagePortrait } from "./portrait.js";
 
 Object.assign(globalThis, {
@@ -35,17 +36,25 @@ for (const rate of [44100, 48000, 96000]) {
   test("complete speech with a slow output clock at " + rate + " Hz", async () => {
     const { film, advance } = await playback(rate);
     let nextWord = false;
-    const complete = film.wait(lines.en.pairs + .92 + .60).then(() => { nextWord = true; });
-    // 6.6 s of display time have passed. Only 4.4 s of the 5.03 s
-    // voice recording have actually reached the audio thread.
-    for (let i = 0; i < 110; i++) advance(60, .04);
+    const duration = lines.en.pairs + .92 + .60;
+    const complete = film.wait(duration).then(() => { nextWord = true; });
+    // The display has reached the next line, but the voice is still
+    // playing. Use the actual take length, including a re-recorded line.
+    const slow = Math.ceil(duration / .06);
+    const before = Math.ceil(duration / .04) - 1;
+    assert(slow * .04 < lines.en.pairs);
+    for (let i = 0; i < slow; i++) advance(60, .04);
     await Promise.resolve();
-    assert(Math.abs(film.time - 4.4) < 1 / rate);
+    assert(Math.abs(film.time - slow * .04) < 1 / rate);
     assert(!nextWord);
-    for (let i = 0; i < 56; i++) advance(25, .04);
+    for (let i = slow; i < before; i++) advance(25, .04);
+    await Promise.resolve();
+    assert(!nextWord);
+    advance(25, .04);
+    advance(25, .04);
     await complete;
     assert(nextWord);
-    assert(Math.abs(film.time - 6.64) < 1 / rate);
+    assert(Math.abs(film.time - (before + 2) * .04) < 1 / rate);
   });
 }
 
@@ -109,110 +118,138 @@ async function upright(t, name, cues, language = "de") {
   return { ...shot, tick: () => shot.advance(40, 1920 / 48000) };
 }
 
-test("vertical grains settle on cue without changing the clock or the spoken track", async t => {
-  const { film, tick } = await upright(t, "number", { idea: 484, stepTwo: 925 });
-  film.card = { isFalling: true, time: 0 };
-  for (let i = 1; i <= 866; i++) {
-    const before = film.card.time;
-    tick();
-    const extra = (film.card.time - before) * 25;
-    assert(extra >= 0 && extra <= .06);
-    if (i <= 382 || i > 482) assert.equal(extra, 0);
-    assert.equal(Math.round(film.time * 25), i);
-  }
-  assert.equal(Math.round(film.card.time * 25), 4);
-  film.act = "pick";
-  let seen = false;
-  const still = film.wait(2.2).then(() => { seen = true; });
-  for (let i = 0; i < 58; i++) tick();
+test("the last message in the English valley lands on its wooden note", async t => {
+  assert.equal(direction("switch", "de"), undefined);
+  const { film, tick } = await upright(t, "switch", { question: 644 }, "en");
+  globalThis.stage = { state: { act: "outage" } };
+  t.after(() => { delete globalThis.stage; });
+  for (let i = 0; i < 519; i++) tick();
+  let arrived = false;
+  const last = film.wait(4.2).then(() => { arrived = true; });
+  for (let i = 0; i < 124; i++) tick();
   await Promise.resolve();
-  assert.equal(seen, false);
+  assert.equal(arrived, false);
   tick();
-  await still;
-  assert.equal(Math.round(film.time * 25), 925);
-  assert.deepEqual(globalThis.portraitNotes.map(item => item.correction), [-4, 4]);
+  await last;
+  assert.equal(Math.round(film.time * 25), 644);
+  assert.deepEqual(globalThis.portraitNotes, [{ shot: "messages", start: 519, end: 644, correction: 20 }]);
+  assert.throws(() => film.wait(4.2), /Rehearse/);
 });
+
+// These are the cue frames heard in the two prints. In German the hold
+// already fits. English needs four more frames once the grains have settled.
+for (const [language, wish, pick, stepTwo, correction] of [
+  ["de", 658, 1162, 1217, 0],
+  ["en", 694, 1222, 1281, 4],
+]) {
+  test("vertical grains settle on cue with the original " + language + " track", async t => {
+    const { film, tick } = await upright(t, "number", { wish, stepTwo }, language);
+    film.card = { isFalling: true, time: 0 };
+    for (let i = 1; i <= pick; i++) {
+      const before = film.card.time;
+      tick();
+      const extra = (film.card.time - before) * 25;
+      assert(extra >= 0 && extra <= .06);
+      if (i <= wish - 102 || i > wish - 2) assert.equal(extra, 0);
+      assert.equal(Math.round(film.time * 25), i);
+    }
+    assert.equal(Math.round(film.card.time * 25), 4);
+    film.act = "pick";
+    let seen = false;
+    const still = film.wait(2.2).then(() => { seen = true; });
+    for (let i = pick; i < stepTwo - 1; i++) tick();
+    await Promise.resolve();
+    assert.equal(seen, false);
+    tick();
+    await still;
+    assert.equal(Math.round(film.time * 25), stepTwo);
+    assert.deepEqual(globalThis.portraitNotes, [
+      { shot: "fall", start: wish - 102, end: wish - 2, correction: -4 },
+      { shot: "pick", start: pick, end: stepTwo, correction },
+    ]);
+  });
+}
 
 test("only the German island hold changes, before the next spoken line", async t => {
   assert.equal(direction("seabed", "en"), undefined);
-  const { film, tick } = await upright(t, "seabed", { stepThree: 1301 });
+  const { film, tick } = await upright(t, "seabed", { stepThree: 1121 });
   film.state = { act: "books" };
   const ordinary = film.wait(2.4);
-  for (let i = 0; i < 1225; i++) tick();
+  for (let i = 0; i < 1045; i++) tick();
   await ordinary;
   assert.equal(globalThis.portraitNotes.length, 0);
   film.state.act = "news";
   const still = film.wait(2.4);
   for (let i = 0; i < 58; i++) tick();
   await still;
-  assert.equal(Math.round(film.time * 25), 1283);
+  assert.equal(Math.round(film.time * 25), 1103);
   assert.equal(globalThis.portraitNotes[0].correction, -2);
   assert.throws(() => film.wait(2.4), /Rehearse/);
 });
 
-test("the tide waits for the very last letter, then holds on the water until the cue", async t => {
-  const { film, tick } = await upright(t, "sand", { yours: 407 });
-  film.act = { name: "tide" };
-  film.written = { isGone: false };
-  const ordinary = film.wait(.9);
-  for (let i = 0; i < 379; i++) tick();
-  await ordinary;
-  assert.deepEqual(globalThis.portraitNotes, []);
-  film.written.isGone = true;
-  let moving = false;
-  const still = film.wait(.9).then(() => { moving = true; });
-  for (let i = 0; i < 16; i++) tick();
-  await Promise.resolve();
-  assert.equal(moving, false);
-  tick();
-  await still;
-  assert.equal(Math.round(film.time * 25), 396);
-  const recede = film.wait(.4);
-  for (let i = 0; i < 11; i++) tick();
-  await recede;
-  assert.equal(Math.round(film.time * 25), 407);
-  assert.deepEqual(globalThis.portraitNotes, [{ shot: "tide", start: 379, end: 396, correction: -6 }]);
-  assert.throws(() => film.wait(.9), /Rehearse/);
-});
-
-test("English: leave room for the hand to lift before bringing in the water", async t => {
-  const { film, tick } = await upright(t, "sand", { tide: 211, yours: 425 }, "en");
-  film.act = { name: "write" };
-  for (let i = 0; i < 180; i++) tick();
-  let handLifted = false;
-  const finish = film.until(() => Math.round(film.time * 25) >= 209, 8).then(() => { handLifted = true; });
-  for (let i = 0; i < 30; i++) tick();
-  await Promise.resolve();
-  assert.equal(handLifted, false);
-  tick();
-  await finish;
-  assert.equal(Math.round(film.time * 25), 211);
+test("the longer English inscription starts one frame earlier and leaves the wave intact", async t => {
+  assert.equal(direction("sand", "de"), undefined);
+  const { film, tick } = await upright(t, "sand", { photos: 67 }, "en");
+  film.act = { name: "open" };
+  for (let i = 0; i < 67; i++) tick();
+  const write = film.wait(2);
+  for (let i = 0; i < 49; i++) tick();
+  await write;
+  assert.equal(Math.round(film.time * 25), 116);
+  assert.throws(() => film.wait(2), /Rehearse/);
   film.act.name = "tide";
-  film.written = { isGone: true };
-  for (let i = 0; i < 176; i++) tick();
-  const hold = film.wait(.9);
-  for (let i = 0; i < 27; i++) tick();
-  await hold;
-  assert.equal(Math.round(film.time * 25), 414);
-  assert.deepEqual(globalThis.portraitNotes.map(item => item.correction), [2, 4]);
+  const water = film.wait(.9);
+  for (let i = 0; i < 23; i++) tick();
+  await water;
+  assert.equal(Math.round(film.time * 25), 139);
+  assert.deepEqual(globalThis.portraitNotes, [{ shot: "writing", start: 67, end: 116, correction: -1 }]);
 });
 
-test("the tall page finishes turning, then settles into focus on the question", async t => {
-  const { film, tick } = await upright(t, "dont-read", { ask: 2594 });
-  film.state = { act: "page", isTurned: false };
-  const page = film.during(.9, () => {});
-  for (let i = 0; i < 2574; i++) tick();
-  await page;
-  assert.deepEqual(globalThis.portraitNotes, []);
-  film.state.isTurned = true;
-  const ease = [];
-  const settle = film.during(.9, k => ease.push(k));
-  for (let i = 0; i < 20; i++) tick();
-  await settle;
-  assert.equal(Math.round(film.time * 25), 2594);
-  assert.equal(ease.length, 20);
-  assert.equal(ease.at(-1), 1);
-  assert(ease.every((n, i) => i === 0 || n > ease[i - 1]));
-  assert.deepEqual(globalThis.portraitNotes, [{ shot: "page", start: 2574, end: 2594, correction: -3 }]);
-  assert.throws(() => film.during(.9, () => {}), /Rehearse/);
+for (const [language, ask] of [["de", 2186], ["en", 2310]]) {
+  test("the tall page settles into focus on the first syllable in " + language, async t => {
+    const { film, tick } = await upright(t, "dont-read", { ask }, language);
+    film.state = { act: "page", isTurned: false };
+    const page = film.during(.9, () => {});
+    for (let i = 0; i < ask - 20; i++) tick();
+    await page;
+    assert.deepEqual(globalThis.portraitNotes, []);
+    film.state.isTurned = true;
+    const ease = [];
+    const settle = film.during(.9, k => ease.push(k));
+    for (let i = 0; i < 20; i++) tick();
+    await settle;
+    assert.equal(Math.round(film.time * 25), ask);
+    assert.equal(ease.length, 20);
+    assert.equal(ease.at(-1), 1);
+    assert(ease.every((n, i) => i === 0 || n > ease[i - 1]));
+    assert.deepEqual(globalThis.portraitNotes, [{ shot: "page", start: ask - 20, end: ask, correction: -3 }]);
+    assert.throws(() => film.during(.9, () => {}), /Rehearse/);
+  });
+}
+
+test("a resumed print keeps each signature, serial number and payment path in a single take", () => {
+  const cues = (keys) => keys.split(" ").map((key, index) => ({ key, begin: 10 * (index + 1) }));
+  for (const [name, keys] of [["hers", "idea take"], ["gravity", "river build"]]) {
+    const lines = cues(keys);
+    assert.equal(resumeAt(name, 100, 25, lines), 75);
+    assert.equal(resumeAt(name, 400, 25, lines), 250);
+    assert.equal(resumeAt(name, 524, 25, lines), 250);
+    assert.equal(resumeAt(name, 525, 25, lines), 500);
+    assert.equal(resumeAt(name, 400, 25), 0);
+  }
+  // Ida's four unspent notes are still legible after the desk scene.
+  const wallet = cues("idea honest little take");
+  assert.equal(resumeAt("hers", 820, 25, wallet), 250);
+  assert.equal(resumeAt("hers", 1024, 25, wallet), 250);
+  assert.equal(resumeAt("hers", 1025, 25, wallet), 1000);
+  const numbers = cues("stepOne stepTwo stepThree next");
+  assert.equal(resumeAt("number", 574, 25, numbers), 250);
+  assert.equal(resumeAt("number", 575, 25, numbers), 550);
+  assert.equal(resumeAt("number", 1000, 25, numbers), 725);
+  assert.equal(resumeAt("say", 4000, 25), 0);
+  assert.equal(resumeAt("moonstone", 4000, 25, cues("ask take")), 0);
+  assert.equal(resumeAt("flash", 3907, 25, cues("network problem quick")), 0);
+  assert.equal(resumeAt("hold", 24, 25), 0);
+  assert.equal(resumeAt("hold", 4000, 25), 3975);
+  assert.throws(() => resumeAt("hers", 800, 25, []), /Missing cue/);
 });

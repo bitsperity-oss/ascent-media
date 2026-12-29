@@ -1,16 +1,20 @@
 {
  "en": {
   "letters": {
-   "line": "Ida has nineteen letters to send and fifteen euros twenty. In Germany in 2021, that was just enough.",
-   "seconds": 8.49
+   "line": "Ida saved enough postage for all nineteen letters. Exactly fifteen euros twenty. In Germany in 2021 that was enough.",
+   "seconds": 9.99
   },
   "three": {
    "line": "Four years later a stamp for the same letter costs ninety-five cents. Three letters stay on the table.",
    "seconds": 6.85
   },
+  "short": {
+   "line": "Mira, Jonas and Nora have to wait. Ida’s two euros eighty-five short. She’ll have to save up the difference.",
+   "seconds": 7.88
+  },
   "basket": {
-   "line": "Postage is just one price. Over those four years, food and non-alcoholic drinks went up by nearly a third.",
-   "seconds": 8.02
+   "line": "That was one price. What if a whole basket of goods gets more expensive?",
+   "seconds": 4.98
   },
   "drawer": {
    "line": "Let’s go further back. A hundred euros have sat in a drawer since 2002, earning no interest. What will they buy in 2025?",
@@ -21,52 +25,60 @@
    "seconds": 8.76
   },
   "idea": {
-   "line": "Imagine you could hold that purchasing power in your hand.",
-   "seconds": 3.37
-  },
-  "stepOne": {
-   "line": "Let’s run a little experiment. People spend ten coins on ten loaves. A new loan adds six coins.",
-   "seconds": 7.8
-  },
-  "stepTwo": {
-   "line": "Now there are twelve loaves. If all sixteen coins are spent on them at the same price, a coin buys three quarters of a loaf.",
-   "seconds": 8.51
+   "line": "Imagine putting aside the pay for an afternoon’s work. How much will it buy when you retire?",
+   "seconds": 5.72
   },
   "stepThree": {
-   "line": "Small changes add up too. If prices rise by two percent each year, after thirty-five years, money that earns no interest buys about half as much.",
-   "seconds": 9.41
-  },
-  "goal": {
-   "line": "Prices can rise. They can stay level. Or they can fall as we get better at making things.",
-   "seconds": 5.69
+   "line": "Here’s an example. If prices rise by two percent every year and you earn no interest, your money buys about half as much in thirty-five years.",
+   "seconds": 9.1
   },
   "cost": {
-   "line": "One person saves for a house. Others save for their children or for old age. Wages and interest matter too.",
-   "seconds": 8.27
+   "line": "A house. Time with the children. A free afternoon in old age. You’d have to put aside more to reach the same goal.",
+   "seconds": 8.6
+  },
+  "goal": {
+   "line": "In our example, prices rise. They could also stay level. Or even fall.",
+   "seconds": 6.5
   },
   "build": {
-   "line": "What if Ida’s money bought the same amount in thirty-five years? What if it bought her more?",
-   "seconds": 5.82
+   "line": "Here’s that afternoon again. This time its purchasing power lasts.",
+   "seconds": 4.38
+  },
+  "yearsPass": {
+   "line": "The house is finished. The children have grown. And thirty-five years later, that money still buys just as much.",
+   "seconds": 6.34
+  },
+  "more": {
+   "line": "What if that money could buy you even more one day? How would that work?",
+   "seconds": 5.03
   },
   "oven": {
    "line": "An oven maker shows Tomás how to improve the airflow. With extra flour and the same hours of work he can bake a quarter more bread.",
    "seconds": 8.49
   },
   "loaves": {
-   "line": "The idea spreads. A hundred loaves become a hundred and twenty-five. Customers still spend a thousand coins between them.",
-   "seconds": 8.81
+   "line": "The idea spreads. A hundred loaves become a hundred and twenty-five. Customers still spend a thousand euros between them.",
+   "seconds": 8.5
   },
   "price": {
-   "line": "If every loaf sells at the same price, each one now costs eight coins instead of ten.",
-   "seconds": 6.01
+   "line": "If every loaf sells at the same price, each one now costs eight euros instead of ten.",
+   "seconds": 7.19
+  },
+  "four": {
+   "line": "Ida has forty euros. That used to buy her four loaves. And now? Count them.",
+   "seconds": 6.28
   },
   "fifth": {
-   "line": "Ida didn’t get a raise. She doesn’t own a share of the bakery. Yet there’s a fifth loaf on her table.",
-   "seconds": 6.25
+   "line": "A fifth loaf. Ida didn’t have to work a minute longer for it.",
+   "seconds": 4.05
+  },
+  "spread": {
+   "line": "One cheaper loaf on its own isn’t deflation. When prices fall this way across the economy, money gains purchasing power.",
+   "seconds": 8.47
   },
   "take": {
-   "line": "When a price falls, a stranger’s invention can reach all the way to your kitchen table.",
-   "seconds": 4.64
+   "line": "The oven maker has never met Ida. Yet her idea is right there on Ida’s breakfast table.",
+   "seconds": 7.0
   },
   "next": {
    "line": "And if money is just an entry in a book, who gets to write in that book?",
@@ -75,16 +87,20 @@
  },
  "de": {
   "letters": {
-   "line": "Ida will neunzehn Briefe verschicken. Sie hat fünfzehn Euro zwanzig. In Deutschland hat das 2021 genau gereicht.",
-   "seconds": 7.32
+   "line": "Ida hat das Porto für alle neunzehn Briefe zurückgelegt. Genau fünfzehn Euro zwanzig. In Deutschland hat das 2021 gereicht.",
+   "seconds": 8.98
   },
   "three": {
    "line": "Vier Jahre später kostet die Marke für denselben Brief fünfundneunzig Cent. Drei Briefe bleiben liegen.",
    "seconds": 5.4
   },
+  "short": {
+   "line": "Mira, Jonas und Nora müssen warten. Für die drei fehlen Ida zwei Euro fünfundachtzig. Die muss sie erst noch sparen.",
+   "seconds": 7.14
+  },
   "basket": {
-   "line": "Ein Preis erzählt nur einen Teil. Über denselben Zeitraum stiegen die Preise für Lebensmittel und alkoholfreie Getränke um fast ein Drittel.",
-   "seconds": 8.27
+   "line": "Das war ein einzelner Preis. Was, wenn ein ganzer Einkauf teurer wird?",
+   "seconds": 3.94
   },
   "drawer": {
    "line": "Gehen wir weiter zurück. Hundert Euro liegen seit 2002 unverzinst in einer Schublade. Was kaufen sie 2025 noch?",
@@ -95,52 +111,60 @@
    "seconds": 6.82
   },
   "idea": {
-   "line": "Stell dir vor, du könntest die Kaufkraft in die Hand nehmen.",
-   "seconds": 3.4
-  },
-  "stepOne": {
-   "line": "Ein kleines Modell. Zehn Münzen werden für zehn Brote ausgegeben. Jetzt kommen sechs Münzen aus einem neuen Kredit dazu.",
-   "seconds": 7.82
-  },
-  "stepTwo": {
-   "line": "Es gibt jetzt zwölf Brote. Werden alle sechzehn Münzen gleichmäßig dafür ausgegeben, kauft eine Münze noch drei Viertel eines Brotes.",
-   "seconds": 7.97
+   "line": "Stell dir vor, du legst den Lohn für einen Nachmittag Arbeit zur Seite. Wie viel davon kommt im Alter bei dir an?",
+   "seconds": 5.88
   },
   "stepThree": {
-   "line": "Auch kleine Veränderungen sammeln sich an. Steigen Preise jedes Jahr um zwei Prozent, hat unverzinstes Geld nach fünfunddreißig Jahren nur noch etwa die halbe Kaufkraft.",
-   "seconds": 8.82
-  },
-  "goal": {
-   "line": "Preise können steigen. Sie können gleich bleiben. Oder fallen, wenn uns eine Arbeit immer leichter von der Hand geht.",
-   "seconds": 5.95
-  },
-  "cost": {
-   "line": "Ein Mensch spart für ein Haus. Andere für die Kinder oder fürs Alter. Wie weit sie damit kommen, hängt auch von Löhnen und Zinsen ab.",
+   "line": "Ein Rechenbeispiel. Steigen Preise jedes Jahr um zwei Prozent, kauft dein Geld ohne Zinsen nach fünfunddreißig Jahren nur noch ungefähr halb so viel.",
    "seconds": 8.19
   },
+  "cost": {
+   "line": "Ein Haus. Zeit für die Kinder. Ein freier Nachmittag im Alter. Wer das Gleiche erreichen will, muss dann mehr zurücklegen.",
+   "seconds": 7.55
+  },
+  "goal": {
+   "line": "Wir haben die Preise steigen lassen. Sie könnten auch gleich bleiben. Oder sogar fallen.",
+   "seconds": 4.96
+  },
   "build": {
-   "line": "Was wäre, wenn Ida für denselben Betrag in fünfunddreißig Jahren noch genauso viel bekäme? Und was, wenn sie sogar mehr bekäme?",
-   "seconds": 7.11
+   "line": "Dieser Nachmittag noch einmal. Diesmal bleibt seine Kaufkraft erhalten.",
+   "seconds": 3.61
+  },
+  "yearsPass": {
+   "line": "Das Haus ist fertig. Die Kinder sind groß. Und fünfunddreißig Jahre später kannst du dir für das Geld noch genauso viel leisten.",
+   "seconds": 7.05
+  },
+  "more": {
+   "line": "Und wenn du dir dafür später sogar mehr leisten kannst? Wie soll das gehen?",
+   "seconds": 3.64
   },
   "oven": {
    "line": "Eine Ofenbauerin zeigt Tomás, wie die heiße Luft besser zirkuliert. Mit mehr Mehl und in derselben Arbeitszeit backt er ein Viertel mehr Brot.",
    "seconds": 8.15
   },
   "loaves": {
-   "line": "Die Idee verbreitet sich. Hundert Brote werden hundertfünfundzwanzig. Die Kunden geben weiterhin zusammen tausend Münzen aus.",
-   "seconds": 7.18
+   "line": "Die Idee verbreitet sich. Aus hundert Broten werden hundertfünfundzwanzig. Die Kunden geben insgesamt weiter tausend Euro aus.",
+   "seconds": 7.45
   },
   "price": {
-   "line": "Wenn alle Brote zum selben Preis verkauft werden, kostet eines jetzt acht Münzen statt zehn.",
-   "seconds": 5.36
+   "line": "Wenn alle Brote zum selben Preis verkauft werden, kostet eines jetzt acht Euro statt zehn.",
+   "seconds": 5.32
+  },
+  "four": {
+   "line": "Ida hat vierzig Euro. Früher bekam sie dafür vier Brote. Und jetzt? Zähl mal.",
+   "seconds": 5.95
   },
   "fifth": {
-   "line": "Ida hat keine Gehaltserhöhung bekommen. Sie besitzt keinen Anteil an der Backstube. Und trotzdem liegt da jetzt ein fünftes Brot.",
-   "seconds": 6.92
+   "line": "Ein fünftes Brot. Dafür musste Ida keine Minute länger arbeiten.",
+   "seconds": 4.03
+  },
+  "spread": {
+   "line": "Ein günstigeres Brot allein macht noch keine Deflation. Wenn viele Dinge so billiger werden, steigt die Kaufkraft des Geldes.",
+   "seconds": 7.08
   },
   "take": {
-   "line": "Wenn ein Preis fällt, kann die Erfindung eines fremden Menschen bis zu dir nach Hause kommen.",
-   "seconds": 4.39
+   "line": "Die Ofenbauerin kennt Ida gar nicht. Trotzdem liegt ihre Idee auf Idas Frühstückstisch.",
+   "seconds": 5.1
   },
   "next": {
    "line": "Und wenn Geld nur noch als Eintrag in einem Buch existiert, wer darf dann in dieses Buch schreiben?",

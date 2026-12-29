@@ -25,6 +25,13 @@ export default async function ({ page, work, snap, size }) {
 
   await when("film.act === 'pencil'");
   await run(3.2, "01-pencil");
+  await when("document.querySelector('.tag.village.shown canvas')");
+  const place = await work.locator(".tag.village.shown span").boundingBox();
+  const view = page.viewportSize();
+  if (!place || place.x < 0 || place.x + place.width > view.width || place.y + place.height > view.height * .8) {
+    throw new Error("The village has to stay in shot, clear of the captions. " + JSON.stringify(place));
+  }
+  await run(2.6, "01-village");
   await when("film.pencil.pull > 0.98");
   await run(0.5, "02-in-it");
   await when("film.act === 'apart'");
@@ -75,6 +82,10 @@ export default async function ({ page, work, snap, size }) {
   await run(0.1, "22c-before");
   await when("film.act === 'storm' && film.mill.ask === 1");
   await run(0.22, "22d-storm");
+  await when("film.act === 'yield' && film.mill.saving > 0.25");
+  await run(0.13, "22da-make-room");
+  await when("film.mill.percent > 0.25");
+  await run(0.13, "22db-two-answers");
   await when("film.act === 'yield' && film.mill.percent === 1");
   if (!(await ask(`(() => {
     const { before, after } = film.mill;
@@ -84,8 +95,19 @@ export default async function ({ page, work, snap, size }) {
   await run(0.21, "22e-after");
   await when("film.mill.receipt === 1 && film.mill.plume === 1");
   await run(0.18, "22f-downstream");
-  await when("film.mill.filter === 1");
-  await run(1.2, "22g-receipts");
+  await when("film.mill.post === 1");
+  await run(0.33, "22g-village");
+  await when("film.mill.link === 1");
+  await run(0.28, "22h-reference");
+  await when("film.mill.reply === 1");
+  if (!(await ask("film.mill.clean === 0 && film.mill.filter === 0"))) throw new Error("A promise cannot purify water");
+  await run(0.29, "22i-promise");
+  await when("film.mill.clean === 1");
+  if (!(await ask("film.mill.possible === 1 && film.mill.status === 0"))) throw new Error("A possible outcome must be labelled");
+  await run(0.49, "22j-simulation");
+  await when("film.mill.status === 1");
+  if (!(await ask("film.mill.clean === 0 && film.mill.filter === 0 && film.mill.plume === 1 && film.mill.possible === 0"))) throw new Error("No measurements have arrived yet");
+  await run(0.9, "22k-pending");
   await when("film.act === 'take'");
   await run(3, "23-take-home");
   await when("film.act === 'draw'");

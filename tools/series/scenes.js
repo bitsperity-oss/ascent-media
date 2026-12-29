@@ -5,7 +5,7 @@ export const scenes = {
     moments: [
       ["bread", "Die Backstube", "The bakery"],
       ["command", "Ein einziger Befehl", "One command"],
-      ["pass", "Zwei Leitungen", "Two lines"],
+      ["pass", "Amaras eigene Kopie", "Amara’s own copy"],
     ],
     title: ["Zwei Kopien, ein Risiko", "Two copies, one risk"],
     detail: [
@@ -19,7 +19,8 @@ export const scenes = {
   },
   number: {
     moments: [
-      ["locked", "Die Tür fällt zu", "The door closes"],
+      ["guess", "Wem würdest du antworten?", "Who would you reply to?"],
+      ["idea", "Eine gemeinsame Sprache", "A common language"],
       ["stepOne", "Ein Sandkorn", "A grain of sand"],
       ["twins", "Zweimal Nora", "Two Noras"],
     ],
@@ -37,7 +38,8 @@ export const scenes = {
     moments: [
       ["stepOne", "Der Knoten", "The knot"],
       ["empty", "Blick zum Fluss", "A look at the river"],
-      ["clock", "Eine falsch gestellte Uhr", "A clock set wrong"],
+      ["stepTwo", "Ein Zeichen", "One mark"],
+      ["known", "Drei Prüfungen", "Three checks"],
     ],
     title: ["Drei Fragen an eine Nachricht", "Three questions for a message"],
     detail: [
@@ -51,25 +53,24 @@ export const scenes = {
   },
   moonstone: {
     moments: [
-      ["stepOne", "Der Gruß", "A greeting"],
-      ["second", "Die Werkstatt", "The workshop"],
-      ["once", "Einmal erlauben", "Allow once"],
+      ["stepTwo", "Ein Ja für welche Texte?", "Which posts did she approve?"],
+      ["second", "Auch die Werkstatt?", "Even the workshop?"],
+      ["denied", "Nach dem Widerruf", "After revocation"],
     ],
-    title: ["Wie groß ist die Erlaubnis?", "How broad is the permission?"],
+    title: ["Wie weit reicht ein Ja?", "How far does one yes go?"],
     detail: [
-      "Der Gruß an Ida und die Ankündigung eines Verkaufs passen in dieselbe technische Kategorie. Für Nora ist der Unterschied riesig. Drei Entscheidungen helfen ihr beim Freigeben. Welche App fragt? Welche Handlung möchte sie ausführen? Für wie viele Anfragen soll das Ja gelten?",
-      "A greeting to Ida and the announcement of a sale fit in the same technical category. To Nora the difference is enormous. Three decisions matter. Which app is asking? What does it want to do? How many requests should this approval cover?",
+      "Nora erlaubt der Schreib-App kurze Textbeiträge. Der Gruß und das Angebot gehören beide zum Typ 1. Dasselbe Ja umfasst beide. Erst der Widerruf sperrt den nächsten Auftrag dieser App. Bereits verteilte Beiträge kann Ida weiterhin prüfen.",
+      "Nora lets the notes app request signatures for short text posts. Both the greeting and the offer are kind 1. Her yes covers both. Revoking access blocks the next request. Ida can still verify any posts she already received.",
     ],
     note: [
-      "Moonstone kann den Schlüssel für Nora verwahren. So muss sie ihn der anfragenden App nicht geben. Für neue Freigaben muss sie den Rechner mit Moonstone erreichen können. Bereits verbreitete Unterschriften bestehen auch nach dem Entzug des Zugangs weiter.",
-      "Moonstone can hold the key for Nora, so the requesting app need not receive a copy. To approve a new request, she needs a way to reach the computer running Moonstone. Revoking access leaves signatures that have already circulated intact.",
+      "Die Erlaubnis gilt für diese App und diese Beitragsart. Zum Entschlüsseln von Briefen bräuchte die App eine eigene Freigabe. Ein Zeichenprogramm könnte mit einem eigenen Schlüssel für seine Zeichnungen unterschreiben. Dann erkennt Ida, wer den Plan geprüft hat.",
+      "The permission belongs to this app and this kind of post. Decrypting letters would require separate permission. A drawing tool could sign its plans with a key of its own. Ida could then tell whose signature was on a plan.",
     ],
-    sources: [["bitsperity · Moonstone", "https://github.com/bitsperity-oss/moonstone"]],
   },
   silence: {
     moments: [
       ["stepOne", "Lichter am Hang", "Lights on the hill"],
-      ["one", "Das letzte Fenster", "The last window"],
+      ["keep", "Ida hebt die Liste auf", "Ida saves the list"],
       ["list", "Amaras Adressliste", "Amara’s list"],
     ],
     title: ["Die Kopie hat eine Adresse", "A copy has an address"],
@@ -94,8 +95,8 @@ export const scenes = {
       "A post contains the image address. It can also contain a fingerprint of the file. Nora can use that to check the copy she gets back. The fingerprint cannot reconstruct the photograph. Even saving the photograph again as a JPEG can change the file while leaving it looking the same.",
     ],
     note: [
-      "Auf Noras Handy liegt noch der signierte Text. Von dort schickt sie ihn auch an Beacon. Für die Wasserlinie braucht sie zusätzlich die Bilddatei. Die hat Jonas separat aufgehoben.",
-      "Nora’s phone still holds the signed text. From there she sends a copy to Beacon too. To see the high-water mark she also needs the image file. Jonas has kept it separately.",
+      "Auf Noras Handy liegt noch der signierte Text. Von dort schickt sie ihn auch an Beacon. Um das Foto zu öffnen, braucht sie zusätzlich die Bilddatei. Die hat Jonas separat aufgehoben. Anschließend sichert Nora beides auf einem anderen Speicher.",
+      "Nora’s phone still holds the signed text. From there she sends a copy to Beacon too. To open the photo she also needs the image file. Jonas kept it separately. Nora now backs up both files on a different drive.",
     ],
   },
   trade: {
@@ -110,8 +111,8 @@ export const scenes = {
       "Tomás compares the jug with the use he gives up by parting with one loaf. With twenty loaves, that might be a spare. With just one, it could be dinner. Economists call the value of the additional unit to the person making the decision its marginal utility.",
     ],
     note: [
-      "Warum teilen wir durch zwei? Brot gegen Krug und Krug gegen Brot sind dasselbe Paar. Zwei Muscheln je Brot, sechs je Krug. 6 ÷ 2 = 3 Brote je Krug. Carl Menger beschreibt einen möglichen Weg zum Geld. Ob eine bestimmte Gesellschaft diesen Weg nahm, ist eine historische Frage.",
-      "Why divide by two? A loaf for a jug and a jug for a loaf count as the same pair. At two shells per loaf and six per jug, 6 ÷ 2 gives three loaves per jug. Carl Menger describes one way money might emerge. Whether a particular society followed that path is a question for historians.",
+      "Warum teilen wir durch zwei? Brot gegen Krug und Krug gegen Brot sind dasselbe Paar. Versuch es mit neuen Preisen. Zwei Muscheln je Brot, sechs je Krug. 6 ÷ 2 = 3 Brote je Krug. Carl Menger beschreibt einen möglichen Weg zum Geld. Ob eine bestimmte Gesellschaft diesen Weg nahm, ist eine historische Frage.",
+      "Why divide by two? A loaf for a jug and a jug for a loaf count as the same pair. Try new prices. At two shells per loaf and six per jug, 6 ÷ 2 gives three loaves per jug. Carl Menger describes one way money might emerge. Whether a particular society followed that path is a question for historians.",
     ],
   },
   hold: {
@@ -122,8 +123,8 @@ export const scenes = {
     ],
     title: ["Drei Maßstäbe für dieselben Euro", "Three ways to measure the same euros"],
     detail: [
-      "2021 konnte Ida mit 15,20 € genau 19 Standardbriefe zu je 80 Cent frankieren. 2025 reichen 15,20 € bei 95 Cent für 16. Bei Lebensmitteln und alkoholfreien Getränken stieg der Jahresindex von 103,1 auf 136,2, also um 32,1 %. Ihr eigener Warenkorb kann anders aussehen.",
-      "In 2021, €15.20 paid for 19 standard letters at 80 cents each. At 95 cents in 2025, it covered 16. The annual index for food and non-alcoholic drinks rose from 103.1 to 136.2, or 32.1%. Ida’s own spending may look different.",
+      "2021 konnte Ida mit 15,20 € genau 19 Standardbriefe zu je 80 Cent frankieren. 2025 reichen 15,20 € bei 95 Cent für 16. Für die drei fehlenden Marken muss sie 2,85 € nachlegen. Bei Lebensmitteln und alkoholfreien Getränken stieg der Jahresindex von 103,1 auf 136,2, also um 32,1 %. Ihr eigener Warenkorb kann anders aussehen.",
+      "In 2021, €15.20 paid for 19 standard letters at 80 cents each. At 95 cents in 2025, it covered 16. The missing stamps cost another €2.85. The annual index for food and non-alcoholic drinks rose from 103.1 to 136.2, or 32.1%. Ida’s own spending may look different.",
     ],
     note: [
       "Der Verbraucherpreisindex für Deutschland lag 2002 bei 78,1 und 2025 bei 121,9. Gemessen in Kaufkraft von 2002 entsprechen 100 € im Jahr 2025 rund 64,07 € (100 × 78,1 ÷ 121,9). Die Brote sind ein separates Modell. Bei gleichen Gesamtausgaben und mehr verkauften Laiben sinkt der Preis pro Stück.",
@@ -166,129 +167,137 @@ export const scenes = {
   drop: {
     moments: [
       ["lake", "Bestand und Zufluss", "Stock and flow"],
-      ["young", "Drei Rollen für die Sats", "Three roles for sats"],
-      ["depth", "Derselbe Verkauf", "The same sale"],
+      ["check", "Wer prüft die Grenze?", "Who checks the limit?"],
+      ["unit", "Die Rückseite des Preisschilds", "The back of the price tag"],
     ],
-    title: ["Was die Welle wirklich misst", "What the wave measures"],
+    title: ["Womit rechnet der Bäcker?", "What unit does the baker use?"],
     detail: [
-      "Ein Verkauf von drei Einheiten trifft auf Gebote für je eine Einheit. Links sind das 100, 99 und 98. Rechts 100, 94 und 81. Die letzten Abschlüsse liegen bei 98 und 81, die durchschnittlichen Verkaufspreise bei 99 und 91⅔. Breiter verteilte Bestände können helfen, wenn daraus mehr ausführbare Angebote entstehen.",
-      "A sale of three units meets bids for one unit each. On the left they are 100, 99 and 98. On the right they are 100, 94 and 81. The last trades are at 98 and 81. The average proceeds per unit are 99 and 91⅔. Broader ownership may help if it leads to more orders available to trade.",
+      "Tomás verlangt drei Euro. In unserem Beispiel entspricht ein Euro tausend Sats. Bezahlt Nora dreitausend Sats, hat sie das Zahlungsmittel gewechselt. Tomás rechnet weiter in Euro.",
+      "Tomás asks for three euros. In our example a euro is worth a thousand sats. When Nora pays three thousand sats, she changes the means of payment. Tomás still prices his bread in euros.",
     ],
     note: [
-      "Jeder Jahreswert beruht auf täglichen BTC/USD-Schlusskursen bei Bitstamp in UTC. Gemessen wird die Stichprobenstreuung von ln(Kurs heute ÷ Kurs gestern) × √365, in Prozent. Von 43,57 % im Jahr 2023 stieg sie 2024 auf 53,06 % und sank 2025 auf 41,94 %. Diese Reihe beschreibt einen Markt. Eine Ursache kann sie allein nicht belegen.",
-      "Each annual value uses daily BTC/USD closes on Bitstamp in UTC. We take the sample standard deviation of ln(today’s close ÷ yesterday’s close), multiply by √365 and express it as a percentage. It rose from 43.57% in 2023 to 53.06% in 2024 and fell to 41.94% in 2025. This series describes one market. It cannot establish a cause on its own.",
+      "Später kalkuliert Tomás direkt in Sats. 500 für Mehl, 1.700 für Arbeit, 800 für weitere Posten. Wieder 3.000 Sats. Für diese Rechnung braucht er keinen Eurokurs. Ob Nora kauft, entscheidet sie.",
+      "Later Tomás uses sats from the start. He allows 500 for flour, 1,700 for labour and 800 for other items. The same 3,000 sats. This calculation needs no euro exchange rate. Nora decides whether to buy.",
     ],
   },
   breaks: {
     moments: [
-      ["idea", "Zwei Buchungen", "Two entries"],
+      ["cutPrice", "Zweimal acht Euro", "Eight euros twice"],
+      ["short", "Eine halbe Rate", "Half a payment"],
       ["early", "Wer bekommt die Drehbank?", "Who gets the lathe?"],
-      ["limits", "Wer setzt Regeln durch?", "Who enforces a rule?"],
+      ["eleven", "Der elfte Schein", "The eleventh note"],
+      ["reject", "Ein Sat zu viel", "One sat too many"],
     ],
-    title: ["Der Vorsprung vom Montag", "Monday’s advantage"],
+    lead: [
+      "Ida trägt beide Male fünf Brote nach Hause. Tomás hat einmal 1.000 € in der Kasse, einmal 800 €.",
+      "Ida takes home five loaves either way. Tomás has €1,000 in the till in one story and €800 in the other.",
+    ],
+    title: ["Vor und hinter der Theke", "On both sides of the counter"],
     detail: [
-      "Zwei Betriebe erhalten für dieselbe Leistung je 100 €. Einer wird bezahlt, bevor die Drehbank 125 € kostet. Kredit kann den Vorsprung vergrößern, wenn die Maschine als Sicherheit dient. Liefert eine dritte Werkstatt rechtzeitig Nachschub, kann der Vorteil verschwinden. Der Cantillon-Effekt erklärt, warum der Weg des Geldes zählt. Eine Konzentration von Eigentum ist eine mögliche Folge.",
-      "Two workshops each earn €100 for the same work. One is paid before the lathe costs €125. If the owner uses it as collateral, credit can amplify that head start. Timely supply from a third workshop can erase the advantage. The Cantillon effect explains why the path of new money matters. Concentration of ownership is one possible outcome.",
+      "Mit dem neuen Ofen schafft Tomás 125 Brote. Der Umsatz bleibt gleich. Was kostet ihn das zusätzliche Mehl? Mit dem alten Ofen verkauft er 100 Brote. Bei schwacher Nachfrage bleiben ihm nach 750 € Ausgaben nur 50 € für die Rate von 100 €. Was passiert mit Noras Auftrag?",
+      "With the new oven Tomás makes 125 loaves. Revenue holds steady. How much does the extra flour cost him? With the old oven he sells 100 loaves. When demand falls he has only €50 left after €750 in bills. He owes the bank €100. What happens to Nora’s order?",
     ],
     note: [
-      "US-Geldmenge M2, Dezemberwerte ohne Saisonbereinigung. Von 2019 bis 2025 stieg sie um 45,4 %, von 2022 bis 2023 sank sie um 2,6 %. Die Baupläne sind ein Modell der österreichischen Konjunkturtheorie. Die Geldreihe allein belegt weder eine Fehlplanung noch eine bestimmte Preisänderung.",
-      "US M2, December values without seasonal adjustment, rose 45.4% from 2019 to 2025 and fell 2.6% from 2022 to 2023. The two building plans illustrate Austrian business cycle theory. The money series alone establishes neither misallocation nor a particular change in prices.",
+      "Gold aus Stein würde das Gold selbst vermehren. Mehr Scheine vermehren nur die Ansprüche darauf. Bei Bitcoin prüft Ida die Ausgabe selbst. Ihr Rechner weist den ganzen Block mit dem einen Sat zu viel zurück.",
+      "Making gold from rock would increase the gold supply. Printing more notes only increases the claims on that gold. With Bitcoin, Ida can check issuance herself. Her computer rejects the entire block for claiming one sat too many.",
     ],
   },
   flash: {
     moments: [
-      ["bank", "Vom falschen Ende aus", "At the wrong end"],
-      ["stepTwo", "Drei Schlösser", "Three locks"],
-      ["time", "Wer hat noch Zeit?", "Who still has time?"],
+      ["slow", "Schon bezahlt", "Already paid"],
+      ["second", "Zwei hier, neun dort", "Two here, nine there"],
+      ["stepThree", "Der Weg zurück", "The way back"],
     ],
-    title: ["Sieben gehen hinein. Fünf kommen an.", "Seven go in. Five arrive."],
+    title: ["Sieben, sechs, fünf", "Seven, six, five"],
     detail: [
-      "Ida kann die fünf Lichtpunkte für das Brot im direkten Kanal gerade nicht senden. Auf dem Umweg bindet sie sieben. Die erste Station bindet sechs eigene, die zweite fünf. Nach der Zahlung ändern sich die Anteile der vier Beteiligten um −7, +1, +1 und +5. Die beiden Einser sind die Gebühren. In jedem der drei Kanäle bleiben zwölf Punkte.",
-      "Ida cannot send the five lights for the loaf through the direct channel right now. On the route around it she commits seven. The first relay commits six of its own and the second commits five. The four net changes are −7, +1, +1 and +5. Each +1 is a routing fee. Each of the three channels still holds twelve lights.",
+      "Drei Zusagen über unterschiedliche Beträge. Ida setzt sieben ihrer neun Punkte ein. A setzt sechs eigene ein, B fünf. Das Geheimnis von Tomás löst sie in umgekehrter Reihenfolge ein.",
+      "Three promises for different amounts. Ida commits seven of her nine points. A commits six of its own, B five. Tomás’s secret fulfils them in reverse order.",
     ],
     note: [
-      "120, 80 und 40 sind beispielhafte Abstände zum Ablauf in Bitcoin-Blöcken. Die Fristen lassen jeder Station Zeit für ihren eigenen Anspruch, nachdem sie das Geheimnis erfahren hat. Beträge und Gebühren sind für das Modell gewählt. Eine Wallet berücksichtigt auch Reserven und weitere Kanalgrenzen.",
-      "The 120, 80 and 40 are example distances to expiry in Bitcoin blocks. The staggered deadlines give each relay time to claim its payment after it learns the secret. Amounts and fees are illustrative. A wallet must also account for reserves and other channel limits.",
+      "Das Modell vergrößert die Gebühren. Bei jeder Station bleibt ein Punkt. Jeder Kanal enthält vor und nach der Zahlung zwölf Punkte. Der direkte Kanal zwischen Ida und Tomás bleibt bei zwei und zehn.",
+      "The model exaggerates the fees. Each stop keeps one point. Every channel holds twelve points before and after. The direct channel between Ida and Tomás stays at two and ten.",
     ],
   },
   hers: {
     moments: [
-      ["stepTwo", "Kohlepapier im Umschlag", "Carbon paper in the envelope"],
-      ["copy", "Die zweite Datei", "The second file"],
-      ["drawer", "Keine Schublade für Ida", "No drawer for Ida"],
+      ["statement", "Drei Zeilen", "Three entries"],
+      ["try", "Welche Nummer war Idas?", "Which number was Ida’s?"],
+      ["copy", "Ein Stempel, zwei Dateien", "One stamp, two files"],
     ],
-    title: ["Was die Mint erfährt", "What the mint learns"],
+    title: ["Die Schuhe im Fenster", "Shoes by the window"],
     detail: [
-      "Die zwölf Zettel haben denselben Wert und gehören zum selben Ausgabeschlüssel. An den blinden Signaturen allein erkennt die Mint bei keinem, wem der Zettel gehört. Sie kann eine eingereichte Nummer als verbraucht erkennen. Sie kann damit keinen persönlichen Kontostand nachschlagen. Wer den Zettel ursprünglich erhalten hat, kann ihn längst weitergegeben haben.",
-      "The twelve notes have the same value and share an issuing key. For any one of them, the blind signatures alone do not tell the mint who holds the note. It can recognise that a submitted note has been spent. That is different from looking up a personal balance. The person who obtained the note may have passed it on long ago.",
+      "Idas Name steht auf dem Kontoauszug. Auf dem Umschlag fehlt er. Erst nach dem Abstempeln lernen wir den Ausdruck „blinde Signatur“ kennen. Zwölf gleichwertige Zettel zeigen, was sich daraus ableiten lässt.",
+      "Ida’s name is on her bank statement. It is absent from the envelope. We hear the term ‘blind signature’ after watching a stamp pass through the paper. Twelve equal slips show what that means.",
     ],
     note: [
-      "Nimmt die Mint die ganze Deckung mit, betrifft das alle noch offenen Scheine dieser Mint. Bei einem bestimmten Tausch kann sie trotzdem die Antwort verweigern. Bei einer verlorenen Antwort ist eine Wiederherstellung mit NUT-09 unter Umständen möglich, sofern die Mint mitwirkt. Der Film führt die klassische Cashu-Variante aus. Die aktuelle Spezifikation beschreibt auch die neue Signaturvariante.",
-      "If a mint takes all the reserves, every outstanding note from that mint is affected. It can still withhold the response to a particular swap. In some cases NUT-09 can help recover a lost response if the mint cooperates. The film runs the classic Cashu variant. The current specification also describes the newer signature scheme.",
+      "Tomás tauscht seinen Schein erfolgreich. Die Kopie hat denselben gültigen Stempel, aber ihre Nummer ist schon benutzt. Die Mint verwahrt die Bitcoin. Zeit und Betrag können Informationen preisgeben.",
+      "Tomás successfully swaps the note. The copy has the same valid stamp but its number is spent. The mint holds the bitcoin. Timing and amounts can give clues.",
     ],
   },
   pencil: {
     moments: [
-      ["apart", "Bis zum Kaffee", "All the way to the coffee"],
-      ["boards", "Ein anderer Schnitt", "A different cut"],
-      ["pump", "Unten am Fluss", "Downstream"],
+      ["apart", "Bis zur Kaffeepflanze", "All the way to the coffee plant"],
+      ["storm", "Was sind zwei Bretter wert?", "What are two boards worth?"],
+      ["wave", "Die zweite Rechnung", "The other bill"],
+      ["status", "Was aus dem Einwand wurde", "What happened to the objection"],
     ],
-    title: ["Der Kipppunkt liegt bei zwölf Euro", "The turning point is twelve euros"],
+    title: ["Für wen lohnt sich der neue Schnitt?", "Who benefits from the new cut?"],
     detail: [
-      "Für 1.000 gleich gute Stifte spart der neue Schnitt zwei Bretter und kostet 24 € zusätzliche Arbeit. Bei 10 € je Brett kostet der Wechsel 4 € mehr. Bei 12 € je Brett sind beide Verfahren gleich teuer. Bei 18 € lohnt er sich mit 12 € Ersparnis. Die Holzmenge sinkt um 20 %. Die Zahl der Stifte je Brett steigt von 100 auf 125, also um 25 %.",
-      "For 1,000 pencils of equal quality, the new cut saves two boards and costs €24 in extra labour. At €10 a board the switch costs €4 more. At €12 the two methods cost the same. At €18 it saves €12. Wood use falls 20%. Output per board rises from 100 to 125 pencils, a 25% gain.",
+      "Ein besserer Zuschnitt spart zwei von zehn Brettern und kostet 24 € zusätzliche Arbeit. Bei 10 € je Brett lohnt er sich noch nicht. Bei 18 € spart er 12 € gegenüber dem alten Verfahren. Beide Rechnungen liefern 1.000 Stifte.",
+      "A different cut saves two out of ten boards at €24 in extra labour. At €10 per board it costs more. At €18 it saves €12 over the old method. Either cut produces 1,000 pencils.",
     ],
     note: [
-      "Wer den Filter bezahlt und wem er nützt, entscheidet mit darüber, ob er eingebaut wird. Offene Messergebnisse machen die Folgen sichtbar. Für eine gemeinsame Lösung müssen sich die Beteiligten auch über Kosten, Zuständigkeit und spätere Kontrollen verständigen.",
-      "Who pays for the filter and who benefits matters for whether it gets installed. Open measurements make the impact visible. To act together people still need agreement on cost, responsibility and future checks.",
+      "Ein anderer Arbeitsschritt verschmutzt den Fluss. Diese Rechnung zahlt das Dorf. In Wave verfolgt die Nachbarin, wie ihr Einwand die Werkstatt erreicht. Der Filtertest ist zugesagt, eine Messung steht noch aus. Die Szene ist eine Vorschau.",
+      "A different operation pollutes the river. The village pays that bill. On Wave a neighbour follows her objection to the workshop. The filter test has been promised. Measurements are still outstanding. This scene is a preview.",
     ],
   },
   gravity: {
     moments: [
-      ["river", "Die helle Linie", "The pale line"],
-      ["stepTwo", "Miras Zusage", "Mira’s proposal"],
-      ["revise", "Welche Fassung?", "Which revision?"],
+      ["pull", "Mira findet Nora", "Mira finds Nora"],
+      ["weather", "Die Frage zum Steg", "A question about the bridge"],
+      ["deliver", "Das Foto neben dem Entwurf", "The photo beside the draft"],
+      ["version", "Die zweite Fassung", "The second version"],
     ],
-    title: ["Einen Auftrag prüfbar machen", "A job someone can check"],
+    title: ["Wann ist das Modell fertig?", "When is the model finished?"],
     detail: [
-      "Mira verspricht ein digitales Modell innerhalb von 21 Tagen für 84.000 Sats. Nora fordert eine Ansicht, Maße und die Hochwasserlinie. Im ersten Entwurf fehlt der dritte Punkt. Wer die Rückmeldung, das Foto und beide Fassungen hat, kann nachvollziehen, was Mira geändert hat. Dazu braucht es keine Sternezahl.",
-      "Mira offers a digital model in 21 days for 84,000 sats. Nora asks for a view, dimensions and the high-water mark. The first draft misses the third item. Anyone with the feedback, photograph and both versions can see what Mira changed without relying on a star rating.",
+      "Nora braucht ein Modell für den Steg. Mira bietet an, es in 21 Tagen zu liefern. Sie vereinbaren 84.000 Sats. Die Maße stehen schon im ersten Entwurf. Aber wo hätte das Wasser bei der letzten Flut gestanden?",
+      "Nora needs a model of the bridge. Mira offers to deliver it in 21 days. They agree on 84,000 sats. The first draft has all the dimensions. Where would the water have been during the last flood?",
     ],
     note: [
-      "Der Auftrag auf Horizon, der öffentliche Änderungsvorschlag und die Lightning-Zahlung sind getrennte Schritte. Die gezeichneten Karten verdichten den Ablauf. Die Unterschrift unter dem Modell ersetzt keine bauliche Prüfung. Für den Steg braucht das Tal Fachleute vor Ort.",
-      "The job on Horizon, the public change proposal and the Lightning payment are separate steps. The illustrated cards condense the process. A signature on the model cannot replace structural review. The valley needs local specialists for the bridge.",
+      "Die beiden vergleichen den Entwurf mit dem Foto. Erst die überarbeitete Zeichnung zeigt, wie viel Platz damals ungefähr unter dem Steg geblieben wäre. Die Zustimmung gilt genau dieser Fassung. Über den Bau ist damit noch nichts entschieden.",
+      "They compare the draft with the photo. The revised drawing shows roughly how much room would have remained under the bridge. Approval applies to that particular version. The decision whether to build is still open.",
     ],
   },
   "dont-read": {
     moments: [
-      ["flock", "Über den Dächern Roms", "Above Rome"],
-      ["radius", "Sieben Nachbarn", "Seven neighbours"],
-      ["ask", "Ein Satz vom Fluss", "A sentence from the river"],
+      ["word", "Der Riss im Papier", "The tear in the paper"],
+      ["ask", "Der Wunsch zu fliegen", "The wish to fly"],
+      ["falcon", "Das Spiel hinter dem Licht", "The game behind the light"],
     ],
-    title: ["Welche Entfernung zählt?", "Which distance matters?"],
+    title: ["Was, wenn du der Falke bist?", "What if you were the falcon?"],
     detail: [
-      "Wir verdoppeln alle Abstände im Schwarm. Im Kreis mit festem Radius bleiben von sieben Vögeln nur zwei. Eine solche Nachbarschaft heißt metrisch. Ordnen wir die Vögel nach ihrer Entfernung, bleibt die Reihenfolge gleich. Die sieben nächsten sind immer noch dieselben. Diese Nachbarschaft heißt topologisch.",
-      "We double every distance in the flock. Just two of the seven birds remain inside the circle of fixed radius. This is a metric neighbourhood. Now rank the birds by distance. They are still in the same order, so the seven nearest are still the same seven birds. This is a topological neighbourhood.",
+      "Auf Ascent berechnet dein Gerät den Flug jedes Stars. Hier siehst du eine Aufnahme. Am Berg öffnen sich Fenster zu sechs Werken. Öffne „Such dir einen aus“ über den Link und steuere selbst den Falken. Im Kanu bestimmst du den Kurs. Die Nordlichter folgen deiner Stimme.",
+      "On Ascent your device calculates the flight of each starling. Here you see a recording. Six windows open on the mountain. Follow the link to Pick One to steer the falcon yourself. In the canoe you set the course. The northern lights trace your voice.",
     ],
     note: [
-      "Die Beobachtung in Rom und die Bewegung der Buchstaben sind zwei verschiedene Dinge. Der Film wählt sieben Nachbarn und einfache Bewegungsregeln. Das Forschungsteam ermittelte einen Mittelwert aus dreidimensionalen Daten. Weder der einzelne Vogel noch jeder Schwarm muss sich an eine feste Sieben halten.",
-      "The observations in Rome and the letters in motion serve different purposes. The film uses seven neighbours and simple rules of motion. The research team estimated an average from three-dimensional data. Individual birds and other flocks can differ.",
+      "Der Kreis erklärt eine Entscheidung beim Programmieren. Im gleichen Umkreis bleiben zwei der sieben Vögel. Die sieben nächsten bleiben dieselben, weil wir alle Abstände mit demselben Faktor vergrößern. Die Studie über Rom schätzt im Mittel sechs bis sieben Nachbarn. Den Bogen des großen Schwarms führen wir zusätzlich durch das Bild.",
+      "The circle illustrates a programming choice. Two of seven birds stay within the original radius. All distances increase by the same factor, so the seven nearest are still the same seven. The study over Rome estimated six or seven on average. We also guide the larger flock through the shot.",
     ],
   },
   morning: {
     moments: [
-      ["question", "Die Zeit im Werkzeug", "Time inside a tool"],
-      ["clocks", "Die zwei Uhren", "The two clocks"],
+      ["past", "Die Stunden von damals", "Hours already worked"],
+      ["clocks", "Was noch fehlt", "What remains to be earned"],
       ["tray", "Dasselbe Blech", "The same baking tray"],
     ],
     title: ["Wem gehören die 39 Minuten?", "Whose 39 minutes?"],
     detail: [
-      "Idas Werkzeug kostet bei 20 € verfügbarem Stundenlohn zuerst 5 Stunden, dann 6 Stunden und 15 Minuten. Bei 25 € Stundenlohn reichen wieder 5 Stunden. Hat sie beim Kauf nur 75 € gespart, fehlen für das 125-€-Werkzeug 50 €. Zum alten Lohn sind das 2½ Stunden. Auch die Zeit für Verwaltung und Pflege gehört in die Rechnung.",
-      "With €20 available per hour worked, Ida’s tool costs five hours at first, then six hours and fifteen minutes. At €25 per hour it is back to five hours. If her savings are worth only €75 when she buys the €125 tool, the €50 shortfall costs 2½ hours at the old wage. Administration and upkeep take time too.",
+      "Ida kann damals wie heute 20 € pro Stunde beiseitelegen. Für den Hobel hat sie 100 € gespart. Heute kostet er 125 €. Die fehlenden 25 € kosten sie 75 Minuten Arbeit. Aus denselben 100 € in Bitcoin sind im Beispiel nach Kosten 150 € geworden. Ida braucht keine zusätzliche Stunde und behält noch 25 €.",
+      "Ida can set aside €20 for every hour at work. She saved €100 for a plane that now costs €125. Earning the missing €25 takes 75 minutes. In the example, the same €100 saved in bitcoin has grown to €150 after costs. She needs no extra work and has €25 left.",
     ],
     note: [
-      "Beim Bezahlen messen die Uhren Wartezeit und eigene Arbeit getrennt. Beim Steg sind es 40 Minuten minus eine. Zehn Wege ergeben 390 Minuten oder 6½ Stunden. Wie viel das Tal insgesamt gewinnt, hängt auch von Bau und Pflege ab. Nora hat jetzt die Wahl, welchen Weg sie gehen möchte.",
-      "The payment clocks measure elapsed time and personal effort separately. The bridge takes Nora’s journey from 40 minutes to one. Ten journeys save 390 minutes, or 6½ hours. The valley’s overall gain also depends on construction and maintenance. Nora can now choose which way to walk.",
+      "Die zwei Uhren messen Idas Nacharbeit. Noras Gewinn an Zeit kommt von einem gemeinsam gebauten Steg. Er kürzt ihren Weg von 40 Minuten auf eine ab. Zehn abgekürzte Wege ergeben 390 Minuten oder 6½ Stunden. Für das Tal zählen auch Bau und Pflege. Am freien Morgen kann Nora den langen Weg wählen.",
+      "The two clocks measure Ida’s extra work. Nora saves time because people built a bridge together. It cuts her journey from 40 minutes to one. Ten shorter trips save 390 minutes or 6½ hours. The valley must also count construction and upkeep. On her morning off, Nora can choose the long way.",
     ],
   },
 };

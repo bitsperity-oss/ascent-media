@@ -4,11 +4,11 @@ import { clamp, follow, isCalm, mix, outBack, outCubic, smooth } from "../../sha
 import { sound } from "../../shared/together/sound.js";
 import { opening } from "../../shared/together/star.js";
 import { camera, canvas, renderer, sky, world } from "./stage.js";
-import { archive, printPhoto } from "./photograph.js";
+import { archive, openBackup, printPhoto } from "./photograph.js";
 import { bedAt, mark, outer, sea } from "./beach.js";
 import { act, crab, film, flyTo, ghost, ghostWrite, grains, gulls, HIGH, isLow, jonas, laid, jumpTo, long, others, paper, pointAt, POST, posted, rays, stick, teller, tide, TOWER, tower, ufo, WIDE, words, written } from "./play.js";
 import { card, change, label, make, nameAgain, press, putAway, quiet } from "./labels.js";
-import { DRAWN, lettering, widthOf } from "./letters.js";
+import { DRAWN } from "./letters.js";
 import { noises } from "./noises.js";
 import { spray } from "./crew.js";
 import { room, SOCKET } from "./room.js";
@@ -19,13 +19,6 @@ const STEPS = ["s1", "s2", "s3"];
 const says = (key) => () => words.of(key);
 function later(seconds, fn) {
   void wait(seconds).then(fn);
-}
-
-/** What Tomás left there, in the language of the person. */
-function neighbours() {
-  const { x, z, size, how } = act.other;
-  const line = words.of("bread_");
-  for (const one of lettering(line, x, z + size * 0.4, Math.min(size, 2.6 / widthOf(line)), { deep: 1.35, tilt: -0.05 })) for (let i = 1; i < one.length; i++) mark(...one[i - 1], ...one[i], how);
 }
 
 // ------------------------------------------------------------------------------------------------------------------ the tower and its light
@@ -302,32 +295,35 @@ const byPost = (up, down = 0) => () => { const { x, z, high } = POST(); const at
 async function copy() {
   act.name = "add";
   const isOut = outOfRoom("post", 2.2, 0.34);
-  teller.ready("stepThree", "honest");
+  teller.ready("sendHome", "stepThree", "missing");
   teller.steps(STEPS, 2);
   sound.mood("open", { loud: 0.4, open: 800 });
   await wait(1.2);
   const app = appCard();
   await wait(0.5);
+  const address = tell("sendHome", { rest: 0.35 });
   const isTyped = typeAddress(app);
   await isOut;
   await isTyped;
+  await address;
   await press(film, app);
   app.querySelector(".press").classList.add("added");
   sound.note("bell", 74, { loud: 0.2 });
   void film.during(1, (k) => (tower.flare.value = Math.sin(k * Math.PI)));
   await wait(1);
   putAway(app);
-  const said = tell("stepTwo", { rest: 0.5 });
   const own = label(besideTower(film.isTall ? 4 : 5.2), says("own"), "own");
   act.name = "post";
   written.isGone = false;
   written.lines = [];
   ghostWrite(post, 2.6);
   await wait(0.7);
-  const outside = label(film.isTall ? byPost(0.78) : isLow() ? byPost(-0.5, -24) : byPost(0.95), () => words.of("post").slice(0, isLow() ? 1 : 2));
+  const outside = label(film.isTall ? byPost(0.72) : isLow() ? byPost(-0.5, -24) : byPost(0.84), says("post"));
   await film.until(() => !ghost.isOn, 5);
   // The post stays where it is. A copy of it goes into the tower.
   act.name = "copy";
+  const began = film.time;
+  const said = tell("stepTwo", { rest: 0.5 });
   paper.copy(post);
   grains.fill(post);
   tower.wound.value = tower.scroll.value = 0;
@@ -338,11 +334,16 @@ async function copy() {
   // Out there something stands up.
   sea.crest.value = 0.03;
   void film.during(6.2, (k) => sea.bore.value.set(mix(-80, -3, k), 2.1 * smooth(k * 2.4) * (1 - smooth((k - 0.96) / 0.04)), 0.55));
-  await wait(1.1);
-  saved.save();
-  if (saved.proof.saved) change(own, says("copy"));
+  await wait(1.5);
+  saved.store();
+  change(own, says("stored"));
+  const there = teller.at("stepTwo", words.language === "de" ? "Da ist" : "There it");
+  await wait(Math.max(0, there - (film.time - began) - 0.24));
+  saved.read();
+  change(own, says("copy"));
+  sound.note("bell", 81, { loud: 0.09, wet: 0.72 });
   await said;
-  await wait(1.9);
+  await wait(Math.max(0.4, 6.18 - (film.time - began)));
   return { own, outside };
 }
 /** 3. Out there it is gone. Here it is not, and it goes out again. */
@@ -366,7 +367,7 @@ async function again({ own, outside }) {
   void film.during(3.6, (k, t) => (spray.own.t.value = t)).then(() => (spray.points.visible = false));
   void film.during(1.1, (k) => (act.shake = (1 - k) * 0.06));
   outside.put = byPost(0);
-  change(outside, says("gone"), "gone");
+  change(outside, says("noPhone"), "gone");
   await wait(1.2);
   quiet(outside);
   tide.wish = 0.5;
@@ -430,7 +431,8 @@ async function photo() {
   const picture = printPhoto(film, words, saved);
   void sound.cue("page");
   await picture.fade(1);
-  await tell("missing", { rest: 0.61 });
+  await tell("missing", { rest: 1.45 });
+  await tell("where", { rest: 0.82 });
   const link = tell("link");
   await wait(teller.at("link", words.language === "de" ? "Adresse" : "address") - 0.27);
   await picture.move("broken", 0.55);
@@ -462,11 +464,15 @@ async function honest() {
   sound.mood("warm", { loud: 0.5, open: 800, seconds: 2 });
   room.own.eyes.value = 0;
   await wait(0.5);
+  teller.ready("open", "take");
   const said = tell("honest", { rest: 1.3 });
-  await wait(long("honest") * 0.52);
+  const cut = teller.at("honest", words.language === "de" ? "ausfallen" : "fail") - 0.2;
+  const copy = teller.at("honest", words.language === "de" ? "Sicherung" : "backup") - 0.84;
+  await wait(cut);
   const power = label(() => { const { x, y } = pointAt(SOCKET[film.isTall ? "tall" : "wide"][0], 1.6, SOCKET[film.isTall ? "tall" : "wide"][1]); return { x: x + Math.min(80, film.W * 0.06), y: y - 12 }; }, says("power"));
   sound.note("wood", 57, { loud: 0.2 });
-  await wait(long("honest") * 0.12);
+  await wait(Math.max(1.1, copy - cut));
+  quiet(power);
   void film.during(1.1, (k) => room.backup(outCubic(k), film.isTall));
   sound.air({ from: 900, to: 400, seconds: 0.6, loud: 0.05 });
   await wait(1);
@@ -476,33 +482,46 @@ async function honest() {
     const { x, y } = film.isTall ? pointAt(10.5, -7, 22) : pointAt(21.5, -7, 9);
     return { x, y: y + 24 };
   }, says("backup"));
+  const backedUp = saved.backup();
   await said;
-  quiet(power, spare);
+  quiet(spare);
+  const local = await backedUp;
+  const picture = openBackup(film, words, local);
+  act.name = "offline";
+  await picture.fade(1);
+  const test = tell("open", { rest: 1.35 });
+  const until = (word) => teller.at("open", word);
+  const postAt = until(words.language === "de" ? "Der Text" : "the text");
+  const fileAt = until(words.language === "de" ? "das Foto" : "the photo");
+  const start = film.time;
+  await wait(Math.max(0, postAt - 0.68));
+  void sound.cue("page", { level: 0.65 });
+  await picture.move("post");
+  await wait(Math.max(0.3, fileAt - (film.time - start) - 0.58));
+  sound.note("glass", 78, { loud: 0.14, wet: 0.72 });
+  await picture.move("picture");
+  saved.proof.opened = true;
+  await test;
+  await picture.fade(0);
+  picture.remove();
+  local.image.close();
 }
 async function takeHome() {
   act.name = "take";
-  teller.ready("next");
   sound.mood("home", { loud: 0.6, open: 1000, seconds: 2 });
-  flyTo("calm", 5);
-  noises.purr(0.12, 6);
-  await wait(0.5);
-  await tell("take", { rest: 2.4 });
-}
-/** The stick draws what comes next. */
-async function bread() {
-  act.name = "next";
-  sound.mood("open", { loud: 0.4, open: 700, seconds: 2 });
-  const said = (async () => {
-    await wait(0.5);
-    await tell("next", { rest: 1.8 });
-  })();
+  flyTo("calm", 3);
+  noises.purr(0.12, 4);
+  await wait(1.1);
   sea.crest.value = 0.06;
   tide.wish = 0;
   await outOfRoom("post", 2.4, 0.3);
-  await wait(Math.max(0, long("next") * 0.5 - 2));
+  sound.mood("open", { loud: 0.4, open: 700, seconds: 2 });
+  const said = tell("take", { rest: 2.1 });
+  await wait(0.65);
   const { x, z, deep } = POST();
   written.lines = [];
-  ghostWrite(DRAWN.loaf(x, z, film.isTall ? 1.5 : 1.7, deep), 3.2);
+  ghostWrite(DRAWN.photo(x, z, film.isTall ? 1.45 : 1.57, deep), 3.2);
+  await film.until(() => !ghost.isOn && written.idle > 0.3, 8);
   await said;
   await words.end({ from: () => ({ ...pointAt(...ufo.lampAt.toArray()), size: 34 }) });
   act.name = "over";
@@ -536,7 +555,6 @@ globalThis.film = Object.assign(film, {
     return isFound;
   },
 });
-neighbours();
 sea.crest.value = 0.09;
 await photos();
 await flood();
@@ -548,4 +566,3 @@ await again(labels);
 await photo();
 await honest();
 await takeHome();
-await bread();

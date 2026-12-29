@@ -5,12 +5,12 @@
     "de": "Am Morgen"
   },
   "summary": {
-    "en": "Does Bitcoin give you time back? Ida counts working hours. Nora walks across the bridge. On her next morning off she has a choice.",
-    "de": "Bitcoin schenkt Lebenszeit? Ida rechnet in Arbeitsstunden. Nora geht über den Steg. Am nächsten freien Morgen hat sie die Wahl."
+    "en": "Ida saved €100 for a hand plane. That used to be enough. How could bitcoin save her time today?",
+    "de": "Ida hat 100 € für einen Hobel zurückgelegt. Damals reichte das. Wie kann Bitcoin ihr heute Zeit schenken?"
   },
   "description": {
-    "en": "A minute to the bakery. What has changed for Nora? Whose work went into the time she saved?\n\nTwo clocks separate time spent waiting from time spent working. A tool connects prices, wages and purchasing power. By the river the people and tools of the series come together again.",
-    "de": "Eine Minute bis zur Backstube. Was hat sich für Nora verändert? Und wessen Arbeit steckt in den gesparten Minuten?\n\nZwei Uhren unterscheiden Wartezeit und eigenen Aufwand. Ein Werkzeug zeigt den Zusammenhang zwischen Preisen, Löhnen und Kaufkraft. Am Fluss treffen die Menschen und Werkzeuge der Reihe wieder zusammen."
+    "en": "The same work, the same hand plane, two ways to save. A pair of clocks shows how bitcoin can give Ida time back.\n\nIn the valley, people build a footbridge. On her way to the bakery Nora saves 39 minutes. What will she do with them?",
+    "de": "Dieselbe Arbeit, derselbe Hobel, zwei Wege, das Geld zurückzulegen. Zwei Uhren zeigen, wann Bitcoin Ida Zeit schenken kann.\n\nIm Tal bauen Menschen einen Steg. Auf dem Weg zur Backstube gewinnt Nora 39 Minuten. Was macht sie mit der Zeit?"
   },
   "kind": "story",
   "place": [
@@ -19,11 +19,11 @@
   ],
   "tags": [
     "bitsperity",
-    "nostr",
     "bitcoin",
-    "decentralization",
-    "beginners",
-    "identity",
+    "savings",
+    "inflation",
+    "purchasing-power",
+    "work",
     "community",
     "valley"
   ],
@@ -32,11 +32,10 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 4,
+  "minutes": 4.2,
   "devices": [
     "phone",
     "desktop"
   ],
-  "license": "MIT AND CC-BY-SA-4.0",
-  "warning": "A lightning bolt lights up a mountain. With reduced motion the glow rises more slowly."
+  "license": "MIT AND CC-BY-SA-4.0"
 }

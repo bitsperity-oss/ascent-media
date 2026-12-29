@@ -5,6 +5,8 @@ import { pathToFileURL } from "node:url";
 import { chromium } from "playwright";
 import { fieldnotes } from "../shared/together/fieldnotes.js";
 import { written } from "./captions.js";
+import { manuscript } from "./film-script.js";
+import { scenes } from "./series/scenes.js";
 
 const proof = process.argv.includes("--proof");
 const folder = ".look/player/book";
@@ -28,10 +30,16 @@ try {
     assert.equal(await active.locator(".page").count(), 28);
     assert.equal(await active.locator(".lexicon dt").count(), 24);
     assert.equal(await active.locator(".film").count(), 18);
-    assert.equal(await active.locator(".markers > *").count(), 54);
-    if (!proof) assert.equal(await active.locator(".markers > a").count(), 54);
+    const markers = Object.values(scenes).flatMap(scene => scene.moments.map(row => row[language === "de" ? 1 : 2]));
+    const labels = await active.locator(".markers > *").evaluateAll(items => items.map(item => {
+      const copy = item.cloneNode(true);
+      copy.querySelector("time")?.remove();
+      return copy.textContent;
+    }));
+    assert.deepEqual(labels, markers);
+    if (!proof) assert.equal(await active.locator(".markers > a").count(), markers.length);
     const scripts = await Promise.all(Object.keys(fieldnotes).map(async name => {
-      const voices = JSON.parse(await readFile(`src/${name}/spoken.json`, "utf8"))[language];
+      const voices = (proof ? await manuscript(name) : JSON.parse(await readFile(`src/${name}/spoken.json`, "utf8")))[language];
       return Object.values(voices).map(({ line }) => written(line, language));
     }));
     const actual = await active.locator(".transcript").evaluateAll(sections =>
@@ -76,19 +84,19 @@ try {
       await area.screenshot({ style: "nav { visibility: hidden !important }", path: `${folder}/${language}-${label}-${id}.jpg`, type: "jpeg", quality: 93, timeout: 50000 });
     };
     if (language === "de") {
-      for (const item of ["front", "toc", "drop", "breaks", "power", "waves", "words", "change", "money", "payment", "back"]) await save("desktop", item);
+      for (const item of ["front", "toc", "drop", "breaks", "power", "hours", "words", "change", "money", "payment", "back"]) await save("desktop", item);
     }
     for (const width of [320, 390, 720, 768, 1024]) {
       await page.setViewportSize({ width, height: 844 });
       const overflow = await active.evaluate(book => {
         for (const d of book.querySelectorAll("details")) d.open = true;
         const spill = [...book.querySelectorAll(".page")].filter(div => div.scrollWidth - div.clientWidth > 1).map(div => div.id);
-        for (const svg of book.querySelectorAll(".lexicon svg")) {
+        for (const svg of book.querySelectorAll(".lexicon svg, .appendix svg")) {
           const box = svg.getBoundingClientRect();
           for (const text of svg.querySelectorAll("text")) {
             const rect = text.getBoundingClientRect();
             if (rect.left < box.left || rect.top < box.top || rect.right > box.right || rect.bottom > box.bottom) {
-              spill.push([svg.closest(".lexicon").id, text.textContent]);
+              spill.push([svg.closest(".page").id, text.textContent]);
             }
           }
         }
@@ -97,7 +105,7 @@ try {
         return spill;
       });
       if (overflow.length) faults.push([language, width, ...overflow]);
-      if (width === 390 && language === "de") for (const id of ["front", "drop", "time", "money", "payment"]) await save("phone", id);
+      if (width === 390 && language === "de") for (const id of ["front", "drop", "time", "power", "hours", "money", "payment"]) await save("phone", id);
     }
     await page.setViewportSize({ width: 794, height: 1123 });
     await page.emulateMedia({ media: "print" });

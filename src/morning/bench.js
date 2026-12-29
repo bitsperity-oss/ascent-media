@@ -3,7 +3,7 @@
 import { colors, glow, isCalm, line, mix, oval, plane, random, spark, tau, tooth } from "../../shared/together/print.js";
 import { arc, box, letter, mono, sans } from "../../shared/together/typeset.js";
 import { plank } from "../../shared/together/bread.js";
-import { asTime, tools } from "./measure.js";
+import { asTime, euro, euros, tools } from "./measure.js";
 
 const { sin, cos, PI, min } = Math;
 export const gold = "#ffd98e", paper = "#fff2cc", moss = "#b1f5d3";
@@ -24,7 +24,7 @@ export function dusk(c, w, h, tall) {
   tooth(c, w, h, 0.04);
 }
 
-export function bezel(c, x, y, radius, count, marks) {
+export function bezel(c, x, y, radius, count, marks, scale = 12, dial = 1) {
   c.save();
   c.translate(x, y);
   c.scale(radius / 280, radius / 280);
@@ -49,15 +49,20 @@ export function bezel(c, x, y, radius, count, marks) {
     c.lineWidth = 0.5;
     c.stroke();
   }
+  c.save();
+  c.globalAlpha *= dial;
   for (let i = 0; i < count; i++) {
     const a = i * tau / count - PI / 2;
     const main = !(i % (count / marks));
     const p = main ? 221 : 235;
     line(c, [p * cos(a), p * sin(a), 246 * cos(a), 246 * sin(a)], main ? paper : "#e4c884a6", main ? 2.85 : 1.32);
     if (!main) continue;
-    const v = (i || count) * (marks === 12 ? 12 : 60) / count;
+    // Only the twelve-hour clock starts at twelve. On an elapsed
+    // minute scale the point above the centre is zero.
+    const v = (i || (marks === 12 ? count : 0)) * scale / count;
     letter(c, String(v), 200 * cos(a), 200 * sin(a), marks === 12 ? 23 : 29, gold, 60, mono, "center", 450);
   }
+  c.restore();
   for (let k = 0; k < 4; k++) {
     c.rotate(PI / 2);
     oval(c, 187.8, 187.8, 5.2, 5.2, "#5f391c");
@@ -106,7 +111,7 @@ function shaving(c, x, y, curl, depth, width) {
 }
 
 /** A side elevation of a real hand plane, with rosewood handles and a brass cap iron. */
-function carpenter(c, x, y, size, curl, shift) {
+export function carpenter(c, x, y, size, curl, shift) {
   c.save();
   c.translate(x + shift, y);
   c.scale(size, size);
@@ -155,27 +160,45 @@ function carpenter(c, x, y, size, curl, shift) {
   c.restore();
 }
 
-export function bench({ c, w, h, tall, cache, t }, s, de) {
-  const x = w * (tall ? 0.5 : 0.29);
-  const y = h * (tall ? 0.285 : 0.432);
-  const r = min(w * (tall ? 0.346 : 0.22), h * (tall ? 0.197 : 0.348));
+export function pairLayout(w, h, tall) {
+  const cy = h * (tall ? 0.437 : 0.461);
+  const r = min(w * (tall ? 0.225 : 0.175), h * (tall ? 0.144 : 0.204));
+  const apart = tall ? w * 0.242 : min(w * 0.211, r * 1.58);
+  return { cy, r, apart, faces: [[w / 2 - apart, cy], [w / 2 + apart, cy]] };
+}
+
+export function bench({ c, w, h, tall, cache, t }, s, de, letters = 1) {
+  // One plane, one rim. Clear the hour scale before showing minutes.
+  // The cut itself uses the actual centre and radius of the left clock.
+  const pair = pairLayout(w, h, tall);
+  const travel = isCalm ? 0 : 1 - letters;
+  const x = mix(w * (tall ? 0.5 : 0.29), pair.faces[0][0], travel);
+  const y = mix(h * (tall ? 0.285 : 0.432), pair.cy, travel);
+  const r = mix(min(w * (tall ? 0.346 : 0.22), h * (tall ? 0.197 : 0.348)), pair.r, travel);
   const size = r / 280;
-  cache("bench", (g) => {
-    dusk(g, w, h, tall);
-    bezel(g, x, y, r, 60, 12);
-  });
-  const held = s.case === "high" || s.case === "low";
-  const question = s.case === "question";
-  const buy = tools[s.case] ?? tools.first, roll = s.hand / 720;
-  if (!question) {
-    track(c, x, y, 235 * size, 0, roll, held ? moss : gold, 9 * size);
-    if (!held) track(c, x, y, 235 * size, 5 / 12, roll, "#ff8056", 9.5 * size);
+  if (letters === 1 || letters === 0) {
+    cache(letters ? "bench" : "rest", (g) => {
+      dusk(g, w, h, tall);
+      if (letters || !isCalm) bezel(g, x, y, r, 60, 12, 12, letters);
+    });
+  } else {
+    cache("oak", g => dusk(g, w, h, tall));
+    c.save();
+    if (isCalm) c.globalAlpha *= letters;
+    bezel(c, x, y, r, 60, 12, 12, letters);
+    c.restore();
+  }
+  const roll = s.hand / 720;
+  if (s.hand > 0 && letters) {
+    c.save();
+    c.globalAlpha *= letters;
+    track(c, x, y, 235 * size, 0, roll, gold, 9 * size);
+    track(c, x, y, 235 * size, tools.first.minutes / 720, roll, "#ff8056", 9.5 * size);
     const a = roll * tau - PI / 2;
-    if (s.hand > 0) {
-      const px = x + 235 * size * cos(a), py = y + 235 * size * sin(a);
-      glow(c, px, py, 40 * size, "#ffc66de0");
-      spark(c, px, py, 10.5 * size, paper);
-    }
+    const px = x + 235 * size * cos(a), py = y + 235 * size * sin(a);
+    glow(c, px, py, 40 * size, "#ffc66de0");
+    spark(c, px, py, 10.5 * size, paper);
+    c.restore();
   }
   const fire = mix(0.03, 0.38, s.evening);
   // The last hour turns the sunlight on the bench from yellow to copper.
@@ -186,41 +209,48 @@ export function bench({ c, w, h, tall, cache, t }, s, de) {
   c.fillRect(0, 0, w, h);
   glow(c, x, y + 0.1 * r, r, "rgba(255,132,49," + fire + ")");
   const action = isCalm ? 1 : s.stroke;
-  carpenter(c, x, y - 0.031 * r, size * 1.04, action, (1 - action) * r * 0.093);
+  c.save();
+  if (isCalm || s.case === "gift") c.globalAlpha *= letters;
+  carpenter(c, x, y - 0.031 * r * (1 - travel), size * mix(1.04, 0.96, travel), action, (1 - action) * r * 0.093);
+  c.restore();
   if (!isCalm) for (let i = 0; i < 28; i++) {
     const u = (t / 7 + i * 0.713) % 1;
     oval(c, x - r * (0.32 + 0.23 * sin(11 * i + u)) + 53 * sin(i * 673), y - r * (u * 0.9 - 0.28), 1.72 * size, 0.84 * size, "rgba(255,223,160," + sin(u * PI) * 0.55 + ")", i + u * PI);
   }
+  c.globalAlpha *= letters;
+  const buy = tools[s.case] ?? tools.first;
   const left = w * (tall ? 0.5 : 0.751);
   const width = w * (tall ? 0.87 : 0.411);
   const cy = h * (tall ? 0.615 : 0.42), up = min(1.11, h / (tall ? 1530 : 780));
   const say = (phrase, dy, point, ink, family, weight) =>
     letter(c, phrase, left, cy + dy * up, point * (tall ? 1.12 : 1) * (tall ? up : 1), ink, width, family, "center", weight);
-  if (question) {
-    say(de ? "Bitcoin schenkt" : "Bitcoin gives you", -39, 62, paper);
-    say(de ? "Lebenszeit" : "time back", 34, 77, gold);
-    if (s.ask) {
-      c.save();
-      c.globalAlpha *= s.ask;
-      say("?", 132, 85, paper);
-      c.restore();
-    }
+  const cash = n => euro(n, de);
+  const old = s.case === "past";
+  const then = s.case === "first";
+  const title = then ? de ? "IDAS HOBEL   ·   DAMALS" : "IDA’S HAND PLANE   ·   THEN"
+    : old ? de ? "DAMALS GESPART" : "SAVED BACK THEN"
+    : s.case === "raise" ? de ? "MIT LOHNERHÖHUNG" : "WITH A RAISE"
+    : de ? "JAHRE SPÄTER" : "YEARS LATER";
+  if (s.case === "gift") {
+    say(de ? "Bitcoin kann dir" : "Bitcoin can give", -43, 61, paper);
+    say(de ? "Zeit schenken." : "you time back.", 37, 71, gold);
     return;
   }
-  say(held ? de ? "BEISPIEL  ·  100 € IN BITCOIN" : "EXAMPLE  ·  €100 IN BITCOIN"
-    : de ? "BEISPIEL  ·  IDAS HOBEL" : "EXAMPLE  ·  IDA’S HAND PLANE", -152, 23, gold, sans, 570);
-  const euro = (n) => de ? n + " €" : "€" + n;
-  if (!held) {
-    if (s.tag) say(euro(buy.price), -82, 61, paper);
-    if (s.wage) say(de ? "bei " + euro(buy.wage) + " pro Stunde" : "at " + euro(buy.wage) + " per hour", -13, 30, paper, sans, 410);
-    if (s.hand) say(asTime(Math.round(s.hand), de), 79, 58, buy === tools.dearer ? "#ffa681" : moss);
-    if (buy === tools.dearer && s.hand === buy.minutes) say(de ? "1 Std. 15 Min. länger" : "1 h 15 min longer", 148, 29, paper, sans);
-  } else {
-    say(de ? "Hobel für 125 €" : "A €125 plane", -86, 45, paper);
-    if (s.valued) {
-      say(euro(buy.net + buy.price) + (de ? " nach Kosten" : " after costs"), -18, 32, paper, sans);
-      say(euro(Math.abs(buy.net)) + (buy.net >= 0 ? de ? " übrig" : " left" : de ? " fehlen" : " short"), 59, 49, buy.net >= 0 ? moss : "#ffad85");
-      if (s.hand) say(asTime(Math.round(s.hand), de) + (de ? " bei 20 €/Std." : " at €20/h"), 136, 32, gold, sans);
-    }
+  say(de ? "BEISPIEL" : "EXAMPLE", -168, 22, gold, sans, 540);
+  say(title, -122, 28, paper, sans, 560);
+  if (old) {
+    say(cash(euros.savings), -44, 62, gold);
+    say((de ? "Hobel heute   " : "Plane today   ") + cash(euros.price), 26, 34, paper, sans);
+    say(de ? cash(euros.short) + " fehlen" : cash(euros.short) + " short", 111, 58, "#ffa681");
+    return;
+  }
+  // Withhold the readings while the hand sweeps. In particular a raise
+  // must never appear next to a time calculated at the previous wage.
+  if (s.moving) return;
+  if (s.tag) say(cash(buy.price), -51, 60, paper);
+  if (s.wage) say(de ? cash(buy.wage) + " pro Stunde" : cash(buy.wage) + " per hour", 14, 33, paper, sans, 410);
+  if (s.hand === buy.minutes) say(asTime(buy.minutes, de), 96, 63, buy === tools.dearer ? "#ffa681" : moss);
+  if (buy === tools.dearer && s.hand === buy.minutes) {
+    say(de ? "1 Std. 15 Min. länger" : "1 h 15 min longer", 157, 30, paper, sans);
   }
 }

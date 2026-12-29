@@ -107,7 +107,7 @@ export function lastLoaf(film, words) {
   return { ...shot, state };
 }
 
-const rates = [2, 1, 3, 10, 1, 6, 4, 9, 8, 2];
+const rates = [1, 2, 3, 1, 1, 1, 4, 9, 8, 2];
 const total = rates.length;
 const pairs = [];
 // Around the edge, then towards the middle. Opposites occur only once.
@@ -122,14 +122,13 @@ function disc(c, x, y, size) {
 }
 
 export function pricebook(film, words) {
-  const state = { threads: 0, quotes: 0, bread: 0, jug: 0, equal: 0 };
-  // Only the two quantities in the picture are used to derive this ratio.
+  const state = { threads: 0, quotes: 0 };
   const example = {
     get count() { return Math.floor(pairs.length * state.threads); },
-    get ratio() { return state.equal >= 1 ? rates[5] / rates[0] : null; },
+    get prices() { return Math.floor(total * state.quotes); },
   };
   const shot = print(film, "woven", ({ c, w, h, cache, t }) => {
-    const { threads, quotes, bread, jug: pot, equal } = state;
+    const { threads, quotes } = state;
     const de = words.language === "de";
     const side = w / h >= 1.24;
     const area = min(w * (side ? 0.88 : 0.94), h * (side ? 1.58 : 0.79));
@@ -159,7 +158,7 @@ export function pricebook(film, words) {
     });
     const count = pairs.length * threads;
     c.save();
-    c.globalAlpha = 1 - quotes * 0.87;
+    c.globalAlpha = 1 - smooth(quotes);
     for (let j = 0; j < Math.ceil(count); j++) {
       const [a, b] = pairs[j];
       const p = points[a], q = points[b];
@@ -170,6 +169,13 @@ export function pricebook(film, words) {
       if (k < 1) spark(c, x, y, 9, "#fff3af");
     }
     c.restore();
+    if (quotes > 0) {
+      // The tangle becomes one spoke per quoted good.
+      for (const [i, [x, y]] of points.entries()) {
+        const k = smooth(quotes * 1.5 - i * 0.05);
+        line(c, [x, y, mix(x, x0, k), mix(y, y0, k)], "#ffdf8baf", radius * 0.009);
+      }
+    }
     cache("goods", (g) => {
       points.forEach(([x, y], i) => {
         disc(g, x, y, radius * 0.222);
@@ -179,7 +185,7 @@ export function pricebook(film, words) {
     if (quotes > 0) {
       points.forEach(([x, y], i) => {
         c.save();
-        const active = i === 0 ? bread : i === 5 ? pot : 0;
+        const active = isCalm ? 0 : Math.max(0, 1 - Math.abs(total * quotes - i - 0.6) * 0.81);
         const size = radius * (0.114 + 0.036 * active);
         const qx = mix(x, x0, 0.23), qy = mix(y, y0, 0.23);
         if (active) glow(c, x, y, radius * 0.34, "#ffd3894c");
@@ -201,7 +207,7 @@ export function pricebook(film, words) {
     title(c, de ? "Am nächsten Markttag" : "Next market day", x1, top, size * 0.52, "#f5cc91", max, "Plex Sans");
     if (quotes < 1) {
       c.save();
-      c.globalAlpha = 1 - quotes;
+      c.globalAlpha = 1 - smooth(quotes * 3);
       const label = de ? "Zehn Waren" : "Ten goods";
       const full = example.count;
       if (side) {
@@ -215,32 +221,15 @@ export function pricebook(film, words) {
     }
     if (quotes) {
       c.save();
-      c.globalAlpha = quotes;
-      const text = de ? "Preise in Muscheln" : "Prices in shells";
-      title(c, text, x1, side ? y1 - size * 1.7 : y1 - size * 0.11, size * 0.8, paper, max);
-      const y = y1 + (side ? 0.16 : 1.21) * size;
-      const distance = min(size * 1.92, max * 0.255);
-      for (const [i, active, sign] of [[0, bread, -1], [5, pot, 1]]) {
-        const x = x1 + distance * sign;
-        if (active) glow(c, x, y, size * 1.28, "#ffc8863c");
-        good(c, i, x, y, size * 1.74);
-        title(c, rates[i], x, y + size * 1.51, size, active ? gold : paper);
-      }
-      if (equal > 0) {
-        c.fillStyle = "#1c121a";
-        c.globalAlpha = 0.94 * equal;
-        c.beginPath();
-        c.roundRect(x1 - max * 0.53, y - size, max * 1.06, size * 3.19, size * 0.31);
-        c.fill();
-        c.globalAlpha = equal;
-        for (let i = 0; i < rates[5] / rates[0]; i++) {
-          const shift = (i - 1) * size * 0.71;
-          loaf(c, x1 - distance + shift, y + (i % 2 ? -0.09 : 0.24) * size, size * 1.27, i * 0.12 - 0.2, i);
-        }
-        title(c, "=", x1 + size * 0.16, y + size * 0.16, size * 1.1, gold);
-        jug(c, x1 + distance, y + size * 0.04, size * 1.32, -0.08);
-        title(c, de ? "3 Brote" : "3 loaves", x1 - distance, y + size * 1.45, size * 0.72);
-        title(c, de ? "1 Krug" : "1 jug", x1 + distance, y + size * 1.45, size * 0.72);
+      c.globalAlpha = smooth(quotes * 2 - 0.77);
+      const label = de ? "Zehn Waren" : "Ten goods";
+      const inShells = de ? "Preise in Muscheln" : "prices in shells";
+      if (side) {
+        title(c, label, x1, y1 - size * 1.37, size, paper, max);
+        title(c, example.prices, x1, y1 + size * 0.41, size * 2.15, gold, max);
+        title(c, inShells, x1, y1 + size * 2.03, size * 0.8, paper, max);
+      } else {
+        title(c, example.prices + " " + inShells, x1, y1 + size * 0.18, size, gold, max);
       }
       c.restore();
     }

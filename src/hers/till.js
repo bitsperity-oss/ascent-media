@@ -1,6 +1,6 @@
-// Four cuts from the model mint to the two wallets. At no point does
+// Two cuts from the model mint to the two wallets. At no point does
 // the mint learn the name on a phone. Keep these layers jump-safe.
-import { isCalm, print, smooth } from "../../shared/together/print.js";
+import { print, smooth } from "../../shared/together/print.js";
 import { performanceOf } from "../../shared/together/typeset.js";
 import { onDesk } from "./pieces.js";
 
@@ -32,25 +32,10 @@ export async function till(key, { go, film, sound, teller, words, state, serial,
       await draw("match", 0.4);
       await go.on(line.until(1));
       cue("wood", 0.77);
-      await draw("used", 0.32);
+      await draw("used", 0.89);
       await go.on(line.until(2));
       cue("unseal", 0.64, 0.22);
       await draw("safe", 0.85);
-      await go.on(line.done);
-    } else if (key === "drawer") {
-      const line = say(key, [["Wo wäre", "Where would"], ["niemandem", "nobody’s"]], 1.1);
-      await go.on(line.until(0, 0.2));
-      cue("drawer", 0.8);
-      await draw("open", 1.36);
-      if (!isCalm) go.beside(draw("glint", 3.18));
-      await go.on(line.until(1));
-      await draw("known", 1.02);
-      await go.on(line.done);
-    } else {
-      const line = say(key, [["entwerten", "cancel"]], 1.23);
-      await go.on(line.until(0));
-      cue("wood", 0.6, -0.12);
-      await draw("lost", 0.55);
       await go.on(line.done);
     }
     film.reading = false;

@@ -349,8 +349,8 @@ function layOut() {
   };
   {
     const a = tall ? on(0.27, 0.455) : on(0.165, 0.50);
-    const size = tall ? 0.19 : 0.25;
-    act.other = { x: a.x, z: a.z, size, how: old };
+    // A little framed landscape by the heart, like the one Nora will leave.
+    draw(DRAWN.photo(a.x, a.z, tall ? 0.32 : 0.46), { ...old, radius: 0.035 });
     const h = tall ? on(0.13, 0.415) : on(0.12, 0.425);
     draw(DRAWN.heart(h.x, h.z, tall ? 0.26 : 0.34), old);
     const d = tall ? on(0.27, 0.79) : on(0.16, 0.85);

@@ -4,12 +4,12 @@ import { clamp } from "../../shared/together/film.js";
 const all = [];
 let count = 0;
 /** put() says where the thing is on the screen, lines() what stands on the label. up: it stands over the thing instead of under it. */
-export function tag(put, lines, { kind = "", up = false } = {}) {
+export function tag(put, lines, { kind = "", up = false, stamp } = {}) {
   const box = Object.assign(document.createElement("p"), { className: `tag ${kind} ${up ? "up" : ""}` });
   box.style.setProperty("--lean", `${[-1.4, 1, -0.7, 1.5][count++ % 4]}deg`);
   box.append(document.createElement("span"));
   document.body.append(box);
-  const one = { box, put, lines, up };
+  const one = { box, put, lines, up, stamp };
   fill(one);
   all.push(one);
   // Asked for its size, so that the browser has seen it small before it grows.
@@ -17,8 +17,9 @@ export function tag(put, lines, { kind = "", up = false } = {}) {
   box.classList.add("shown");
   return one;
 }
-function fill({ box, lines }) {
-  box.firstChild.replaceChildren(...lines().map((text, i) => Object.assign(document.createElement(i ? "small" : "b"), { textContent: text })));
+function fill({ box, lines, stamp }) {
+  const copy = lines().map((text, i) => Object.assign(document.createElement(i ? "small" : "b"), { textContent: text }));
+  box.firstChild.replaceChildren(...(stamp ? [stamp, ...copy] : copy));
 }
 export const refill = () => all.forEach(fill);
 /** Writes something else on the same label. */

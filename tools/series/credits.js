@@ -3,6 +3,7 @@ import { existsSync } from "node:fs";
 import { copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import { prices } from "../../src/hold/figures.js";
 import { m2 } from "../../src/breaks/figures.js";
+import { baskets, decade } from "../../src/morning/measure.js";
 
 const hands = [
   ["marck", "Marck Script"], ["aurore", "La Belle Aurore"], ["nothing", "Nothing You Could Do"],
@@ -97,15 +98,15 @@ function credits(films, language, proof, cinema, stereo) {
         "Open the library and start at the beginning or pick any film. The following films play in order. To take the collection with you, copy the entire <b>Filme</b> folder. You can also play each MP4 on its own."))}
       ${cut ? row(either("Kinofassung", "Continuous cut"), links([[cut.programme, edition + " · " + clock(cut.seconds)]]) + " &nbsp; · &nbsp; " +
         links([[cut.file, either("MP4 direkt öffnen", "Open MP4")]]) + "<br>" +
-        either("Am See gehen die 18 Kapitel ineinander über. Für unterwegs genügen zwei Dateien aus dem Ordner <b>Kino</b>. Nimm die MP4 und die gleichnamige HTML-Datei mit. Darin stehen Zeitmarken, Untertitel und Quellen. Im Druck passen alle Kapitel auf eine Seite. In den Kapiteln 13 und 18 sind helle Blitze zu sehen.",
-          "The lake connects all 18 chapters. To take the screening with you, copy just the MP4 and the matching HTML file from <b>Kino</b>. The page includes timestamps, captions and sources. Print it for a one-page programme. Chapters 13 and 18 contain bright flashes.")) : ""}
+        either("Am See gehen die 18 Kapitel ineinander über. Für unterwegs genügen zwei Dateien aus dem Ordner <b>Kino</b>. Nimm die MP4 und die gleichnamige HTML-Datei mit. Darin stehen Zeitmarken, Untertitel und Quellen. Im Druck passen alle Kapitel auf eine Seite. In Kapitel 13 sind helle Blitze zu sehen.",
+          "The lake connects all 18 chapters. To take the screening with you, copy just the MP4 and the matching HTML file from <b>Kino</b>. The page includes timestamps, captions and sources. Print it for a one-page programme. Chapter 13 contains bright flashes.")) : ""}
       ${films.every(film => film.editions[language]?.portrait) ? row(either("Telefon", "Phone"), either(
         "Falls du dein Telefon aufrecht hältst, öffnet sich die eigene Hochformatfassung. Die Tonspur ist in beiden Aufnahmen identisch. Beim Drehen läuft der Film weiter. Die Bildauswahl wechselt erst beim nächsten Film.",
         "Hold your phone upright to open the portrait composition. Both formats carry the same audio. Rotate during playback and the picture keeps moving. The next film will use the new orientation.")) : ""}
       ${row(either("Sprachen", "Languages"), either("Die Taste oben wechselt im selben Erzählabschnitt zwischen Deutsch und Englisch. Im Player kannst du Untertitel einschalten. Die MP4-Dateien enthalten je eine eigene Textspur. Im jeweiligen Ordner <b>CC</b> findest du sie auch als SRT und WebVTT.",
         "The language button switches between English and German within the same passage. Enable captions in the player. Each MP4 carries a subtitle track. SRT and WebVTT copies are in the corresponding <b>CC</b> folder."))}
-      ${row(either("Bild & Ton", "Picture & sound"), either("Full HD mit 25 Bildern pro Sekunde, Stereo mit 48 kHz. In den Filmen 13 und 18 sind helle Blitze zu sehen. In der Ascent-Fassung mit reduzierter Bewegung glüht der Himmel langsam auf.",
-        "Full HD at 25 frames per second with 48 kHz stereo. Films 13 and 18 contain bright flashes. With reduced motion in the native Ascent version, the sky glows slowly."))}
+      ${row(either("Bild & Ton", "Picture & sound"), either("Full HD mit 25 Bildern pro Sekunde, Stereo mit 48 kHz. In Film 13 sind helle Blitze zu sehen. In der Ascent-Fassung mit reduzierter Bewegung glüht der Himmel langsam auf.",
+        "Full HD at 25 frames per second with 48 kHz stereo. Film 13 contains bright flashes. With reduced motion in the native Ascent version, the sky glows slowly."))}
       ${stereo ? row(either("Stereoprüfung", "Stereo check"), either(
         "Wie viel ändert die Kompression? Für links und rechts vergleichen wir den fertigen Film alle 50 Millisekunden mit der Mischung vor dem Export. Jedes Messfenster ist eine Viertelsekunde lang. Null Dezibel Unterschied bedeutet gleicher Pegel. Ein Kosinus von eins bedeutet gleicher Signalverlauf. Die Zeiten geben den Beginn des jeweiligen Fensters an.",
         "How much does compression change? Every 50 milliseconds we compare a quarter second of each channel with the original stereo mix. A difference of zero decibels means equal levels. A cosine similarity of one means identical waveform shape. Times mark the beginning of each window.") + " " +
@@ -117,14 +118,14 @@ function credits(films, language, proof, cinema, stereo) {
   </section>
   <section>
     <h2>${either("Hinter den Zahlen", "Behind the numbers")}</h2>
-    <p>${either("Ein deutscher Warenkorb, eine amerikanische Geldmenge und ein Bitcoin-Handelsplatz beantworten jeweils eine andere Frage. Zum Nachrechnen stehen alle drei Zeitreihen getrennt bereit.",
-      "A German basket of goods, a US measure of money and a single Bitcoin exchange answer different questions. The three series are available separately for your own calculations.")}</p>
+    <p>${either("Für Film 8 zählen deutsche Verbraucherpreise. Für die historische Rechnung zu Film 18 vergleichen wir zwei Stichtage am Handelsplatz Bitstamp mit dem US-Preisindex für den jeweiligen Dezember. Die Geldmenge M2 ist eine eigene Datenreihe.",
+      "Film 8 follows German consumer prices. For the historical example in film 18 we compare two year-end bitcoin prices on Bitstamp with the US consumer price index for each December. The M2 money supply is a separate series.")}</p>
     <div class="links">${links([
       ["Daten/Rechenwege.xlsx", either("Rechenwege", "Worked examples in German") + " · XLSX"],
       ["Daten/VPI.csv", either("Verbraucherpreise", "Consumer prices") + " · CSV"],
-      ["Daten/M2.csv", "M2 · CSV"],
-      ["Daten/Schwankungen.csv", "BTC/USD · " + either("Jahreswerte", "Annual volatility") + " · CSV"],
+      ["Daten/Kaufkraft.csv", either("Kaufkraft 2015 und 2025", "Purchasing power in 2015 and 2025") + " · CSV"],
       ["Daten/Tagesbewegungen.csv", "BTC/USD · " + either("Tagesrenditen", "Daily log returns") + " · CSV"],
+      ["Daten/M2.csv", "M2 · CSV"],
     ])}</div>
   </section>
   ${filmmakers(language)}
@@ -155,6 +156,13 @@ export async function makeCredits(folder, films, proof, cinema) {
     const lines = values.map((value, i) => [start + i, value.toFixed(1)].join(","));
     await writeFile(data + "/" + name + ".csv", ["Jahr," + heading, ...lines, ""].join("\n"));
   }
+  // These are two observations, not the hypothetical euro amounts on Ida’s bench.
+  const comparison = ["UTC,BTC/USD (Bitstamp close),US CPI-U (December NSA),USD purchasing power (2015=1),BTC purchasing power (2015=1)"];
+  for (const end of [decade.start, decade.end]) {
+    const { dollar, btc } = baskets({ start: decade.start, end });
+    comparison.push([end.day, end.usd.toFixed(2), end.cpi.toFixed(3), dollar.toFixed(8), btc.toFixed(8)].join(","));
+  }
+  await writeFile(data + "/Kaufkraft.csv", comparison.join("\n") + "\n");
   const stereo = !proof && existsSync(data + "/Stereo.csv");
   const css = await readFile("tools/series/credits.css", "utf8");
   const sheet = `<!doctype html>
@@ -184,7 +192,7 @@ DEUTSCH
 
 Öffne index.html im Browser und wähle „Reihe starten“ oder einen Film.
 Die 18 Filme laufen der Reihe nach. Untertitel findest du im Videoplayer.
-In den Filmen 13 und 18 sind helle Blitze zu sehen.
+In Film 13 sind helle Blitze zu sehen.
 
 Kinofassung mit 18 Kapiteln  ·  ${clock(cinema.de.seconds)}
     ${cinema.de.programme}
@@ -197,7 +205,7 @@ ENGLISH
 
 Open index.html in your browser and choose EN. Start the series or pick
 a film. The films play in order. Turn on captions in the video player.
-Films 13 and 18 contain bright flashes.
+Film 13 contains bright flashes.
 
 Continuous cut with 18 chapters  ·  ${clock(cinema.en.seconds)}
     ${cinema.en.programme}
@@ -206,6 +214,7 @@ For a screening, take just these two files and keep them together.
 Open the HTML file for chapters and sources, or play the MP4 directly.
 Kino/Programme-EN.pdf lists all 18 questions and start times.
 
+17-selbst-fliegen.html Den Falken aus Film 17 steuern  /  Fly the falcon from film 17
 Begleitbuch.html       Szenen und Quellen  /  Scenes and sources
 Abspann.html           Mitwirkende und Daten  /  Credits and data
 `;

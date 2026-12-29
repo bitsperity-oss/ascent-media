@@ -3,24 +3,27 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
   const copy = {
     de: {
       title: "Die 39 Minuten", count: "Kurzfilme", length: "etwa eine Stunde", begin: "Reihe starten",
-      story: "Ein Steg würde Noras Weg zur Backstube verkürzen. Sie schickt ihren Entwurf ins Tal. Dann geht das Licht aus.",
-      light: "In den Filmen 13 und 18 sind helle Blitze zu sehen.", ease: "Bei reduzierter Bewegung in Ascent glüht der Himmel langsam auf.",
+      story: "Nora braucht vierzig Minuten zur Backstube. Mit einem Steg wäre sie in einer Minute dort. Sie schickt ihre Skizze ins Tal. Dann geht das Licht aus.",
+      light: "In Film 13 sind helle Blitze zu sehen.", ease: "Bei reduzierter Bewegung in Ascent glüht der Himmel langsam auf.",
       heading: "Die Filme", filters: ["Alle", "Deine Stimme", "Dein Geld", "Was wir gemeinsam bauen"],
       all: "Zur Filmübersicht", previous: "Vorheriger Film", next: "Nächster Film", language: "Auf Englisch ansehen",
       leave: "Externe Seite öffnen?", stay: "Hierbleiben", visit: "In neuem Tab öffnen",
-      error: "Dieser Film konnte nicht geladen werden.", retry: "Noch einmal versuchen",
+      error: "Dieser Film konnte nicht geladen werden.", gameError: "Das Spiel konnte nicht geladen werden.", retry: "Noch einmal versuchen",
     },
     en: {
       title: "The 39 Minutes", count: "short films", length: "about an hour", begin: "Start the series",
-      story: "A bridge would shorten Nora’s walk to the bakery. She sends her sketch across the valley. The lights go out.",
-      light: "Films 13 and 18 contain bright flashes.", ease: "In Ascent with reduced motion, the sky glows slowly.",
+      story: "It takes Nora forty minutes to walk to the bakery. A footbridge would cut that to one. She sends her neighbors a sketch. Then the lights go out.",
+      light: "Film 13 contains bright flashes.", ease: "In Ascent with reduced motion, the sky glows slowly.",
       heading: "The films", filters: ["All", "Your voice", "Your money", "What we build together"],
       all: "All films", previous: "Previous film", next: "Next film", language: "Watch in German",
       leave: "Open an external site?", stay: "Stay here", visit: "Open in a new tab",
-      error: "This film could not be loaded.", retry: "Try again",
+      error: "This film could not be loaded.", gameError: "The game could not be loaded.", retry: "Try again",
     },
   };
 
+  // Navigation also knows the game from film 17. Only films count toward
+  // chapter numbers and running time. Autoplay stays on the film list.
+  const works = [...films, ...films.flatMap(film => film.game ? [film.game] : [])];
   const $ = (selector) => document.querySelector(selector);
   const parameters = () => new URLSearchParams(portable && location.hash ? location.hash.slice(1) : location.search);
   const query = parameters();
@@ -31,14 +34,14 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
   const href = film => (portable ? "Bilder/" : "/") + film.name + ".webp";
   let current = -1, requested = 0, filter = 0, opened, pending, lastLink;
   const number = (index) => films[index]?.number ?? String(index + 1).padStart(2, "0");
-  const link = (index, passage = 0) => (portable ? "#" : "?") + (films[index] ? `film=${films[index].name}&language=${language}` : `language=${language}`)
+  const link = (index, passage = 0) => (portable ? "#" : "?") + (works[index] ? `film=${works[index].name}&language=${language}` : `language=${language}`)
     + (passage ? `&passage=${passage}` : "");
   const label = (button, title) => {
     button.title = title;
     button.setAttribute("aria-label", title);
   };
 
-  const hasLightning = name => name === "flash" || name === "morning";
+  const hasLightning = name => name === "flash";
   const lightning = films.some(film => hasLightning(film.name));
   $("#light").hidden = !lightning;
   function catalogue() {
@@ -67,7 +70,7 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
     const list = $("ol");
     list.replaceChildren();
     films.forEach((film, index) => {
-      const { name, title, question } = film;
+      const { name, title, summary } = film;
       const id = Number(number(index));
       const chapter = id <= 6 ? 1 : id <= 14 ? 2 : 3;
       const minutes = Math.max(1, Math.round(length(film) / 60));
@@ -80,20 +83,32 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
       card.querySelector("img").src = href(film);
       card.querySelector("span").textContent = `${number(index)} · ${minutes} min`;
       card.querySelector("h3").textContent = title[language];
-      card.querySelector("p").textContent = question[language];
+      // The same invitation as in Ascent. Save the reader’s question
+      // for someone who has seen the film.
+      card.querySelector("p").textContent = summary[language];
       if (hasLightning(name)) {
         const warning = document.createElement("small");
         warning.textContent = language === "de" ? "Helle Blitze" : "Bright flashes";
         card.append(warning);
       }
       item.append(card);
+      if (film.game || film.flight) {
+        const play = document.createElement("a");
+        play.className = "flight";
+        if (film.game) {
+          play.dataset.game = film.game.name;
+          play.href = link(works.indexOf(film.game));
+        } else play.href = film.flight + "?language=" + language;
+        play.textContent = language === "de" ? "Den Falken selbst steuern" : "Fly the falcon yourself";
+        item.append(play);
+      }
       list.append(item);
     });
   }
 
   function translate() {
     const text = copy[language];
-    const title = films[current]?.title[language];
+    const title = works[current]?.title[language];
     const book = $("#book");
     if (book) {
       book.href = "Begleitbuch.html?language=" + language;
@@ -115,11 +130,13 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
     $("#language").textContent = language === "en" ? "DE" : "EN";
     if (!title) return catalogue();
     for (const id of ["all", "previous", "next"]) label($("#" + id), text[id]);
-    $("#position").textContent = `${number(current)} / ${total}`;
+    const game = current >= films.length;
+    $("#position").hidden = $("#previous").hidden = $("#next").hidden = game;
+    $("#position").textContent = game ? "" : `${number(current)} / ${total}`;
     $("#previous").disabled = current === 0;
-    $("#next").disabled = current === films.length - 1;
+    $("#next").disabled = current >= films.length - 1;
     $("#retry").textContent = text.retry;
-    $("#loading span").textContent = $("#retry").hidden ? title : text.error;
+    $("#loading span").textContent = $("#retry").hidden ? title : game ? text.gameError : text.error;
     if (opened) {
       opened.frame.title = title;
       opened.prefer([language]);
@@ -146,7 +163,7 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
     outside.close();
     current = index;
     requested = passage;
-    const film = films[index];
+    const film = works[index];
     $("#library").hidden = $("#lake").hidden = Boolean(film);
     $("#player").hidden = $("#controls").hidden = !film;
     $("#retry").hidden = true;
@@ -177,13 +194,13 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
       if (signal.aborted) return;
       console.error(reason);
       $("#loading").hidden = $("#retry").hidden = false;
-      $("#loading span").textContent = copy[language].error;
+      $("#loading span").textContent = index >= films.length ? copy[language].gameError : copy[language].error;
     }
   }
 
   // A screening is one history entry, even after automatic advances.
   function play(index) {
-    if (!films[index]) return;
+    if (!works[index]) return;
     if (current === -1) history.pushState({ screening: true }, "", link(index));
     else history.replaceState(history.state, "", link(index));
     show(index);
@@ -199,18 +216,20 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
     const address = parameters();
     if (available.includes(address.get("language"))) language = address.get("language");
     const name = address.get("film");
-    const index = films.findIndex((film) => film.name === name);
+    const index = works.findIndex((film) => film.name === name);
     const passage = portable ? Number(address.get("passage")) : 0;
     const resume = Number.isSafeInteger(passage) && passage > 0 && films[index]?.editions?.[language]?.times[passage];
     history.replaceState(history.state, "", link(index, resume ? passage : 0));
     show(index, resume ? passage : 0);
   }
   $("#library").onclick = (event) => {
-    const card = event.target.closest("a[data-film], a#begin");
+    const card = event.target.closest("a[data-film], a[data-game], a#begin");
     if (!card || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    lastLink = card.id ? "#begin" : `[data-film="${card.dataset.film}"]`;
-    play(card.id ? 0 : films.findIndex((film) => film.name === card.dataset.film));
+    const kind = card.dataset.game ? "game" : "film";
+    const name = card.dataset[kind];
+    lastLink = card.id ? "#begin" : `[data-${kind}="${name}"]`;
+    play(card.id ? 0 : works.findIndex((work) => work.name === name));
   };
   $("#all").onclick = close;
   $("#previous").onclick = () => play(current - 1);

@@ -1,32 +1,32 @@
 {
  "en": {
-  "fake": 6.12,
-  "trust": 5.73,
-  "idea": 3.16,
-  "stepOne": 9.23,
+  "claim": 1.36,
+  "doubt": 0.95,
+  "trust": 1.58,
+  "idea": 5.27,
+  "stepOne": 8.52,
   "empty": 3.13,
-  "lie": 6.71,
+  "lie": 5.48,
   "stepTwo": 4.07,
   "why": 6.71,
-  "stepThree": 8.73,
-  "clock": 6.17,
-  "name": 8.51,
-  "take": 6.78,
-  "next": 4.61
+  "known": 6.87,
+  "stepThree": 7.41,
+  "name": 8.39,
+  "take": 5.79
  },
  "de": {
-  "fake": 5.05,
-  "trust": 5.05,
-  "idea": 3.02,
-  "stepOne": 8.22,
+  "claim": 0.82,
+  "doubt": 0.81,
+  "trust": 2.36,
+  "idea": 5.7,
+  "stepOne": 7.62,
   "empty": 2.82,
-  "lie": 6.73,
+  "lie": 5.49,
   "stepTwo": 2.4,
   "why": 6.19,
-  "stepThree": 7.3,
-  "clock": 6.34,
-  "name": 7.06,
-  "take": 5.04,
-  "next": 4.23
+  "known": 6.31,
+  "stepThree": 7.11,
+  "name": 7.85,
+  "take": 4.12
  }
 }

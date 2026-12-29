@@ -5,12 +5,12 @@
     "de": "Sag etwas"
   },
   "summary": {
-    "en": "Jonas says the bridge is up. His signature checks out. The view downriver tells a different story.",
-    "de": "Jonas meldet, der Steg sei fertig. Die Unterschrift stimmt. Der Blick zum Fluss erzählt eine andere Geschichte."
+    "en": "“The bridge is up.” Or “The bridge is up?” Ida has two screenshots. Which sentence did Jonas sign?",
+    "de": "„Der Steg steht.“ Oder „Der Steg steht?“ Ida hat zwei Bilder derselben Nachricht. Welchen Satz hat Jonas unterschrieben?"
   },
   "description": {
-    "en": "A signed message crosses the water on a paper lantern. The knot holds until someone changes a full stop to a question mark.\n\nYour device checks the signature as the film plays. Ida still needs to take a look down into the gorge.",
-    "de": "Auf einer Papierlaterne fährt eine signierte Nachricht übers Wasser. Ihr Knoten hält. Bis jemand aus einem Punkt ein Fragezeichen macht.\n\nDas Gerät prüft die Nachricht direkt im Film. Es zeigt auch, warum Ida trotz einer gültigen Signatur einen Blick in die Schlucht werfen sollte."
+    "en": "A paper lantern carries Jonas’s words across the river. A knot holds the signature. What would it take to undo it?\n\nYour device checks the signature as the film plays. From the bank Ida can see something no signature could tell her.",
+    "de": "Eine Papierlaterne trägt Jonas’ Worte über den Fluss. Ein Knoten hält seine Unterschrift fest. Was müsste passieren, damit er aufgeht?\n\nDein Gerät prüft die Nachricht während des Films. Vom Ufer aus sieht Ida etwas, das ihr keine Unterschrift sagen kann."
   },
   "kind": "film",
   "place": [
@@ -32,7 +32,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 2,
+  "minutes": 1.8,
   "devices": [
     "phone",
     "desktop"

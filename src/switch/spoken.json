@@ -1,16 +1,24 @@
 {
  "en": {
   "bread": {
-   "line": "Hear that? Across the valley, Tomás is taking the bread out of the oven.",
-   "seconds": 4.37
+   "line": "Hear that baking tray? That’s how close the bakery is.",
+   "seconds": 4.0
   },
   "detour": {
-   "line": "From here, Nora can see when it’s ready. By the time she gets there, it’s cold.",
-   "seconds": 5.16
+   "line": "Nora can even see when the bread is ready. But it takes her forty minutes to get there.",
+   "seconds": 5.08
   },
   "plan": {
-   "line": "A footbridge would save that long walk. She draws one and sends the sketch to her neighbours. And then…",
-   "seconds": 7.71
+   "line": "A footbridge would link the two banks. Nora sketches one.",
+   "seconds": 4.17
+  },
+  "appsThree": {
+   "line": "She sends the drawing to her neighbours. Three different apps.",
+   "seconds": 3.83
+  },
+  "question": {
+   "line": "Three ways to reach Amara. Right?",
+   "seconds": 2.45
   },
   "outage": {
    "line": "Three services go dark together. That happened to Facebook, Instagram and WhatsApp on the fourth of October, 2021.",
@@ -21,62 +29,70 @@
    "seconds": 4.03
   },
   "hang": {
-   "line": "The computers were still running. But from outside, the routes to them had disappeared. Look at all those windows. One power line serves them all.",
-   "seconds": 10.97
+   "line": "The data was still there. People just couldn’t reach it. See those windows? They all share one power line.",
+   "seconds": 7.86
   },
   "own": {
-   "line": "What if Nora kept a copy of her own? On a little computer right there in her house.",
-   "seconds": 5.4
+   "line": "Same morning. This time Nora saves the drawing on her own computer at home.",
+   "seconds": 4.88
   },
   "pass": {
-   "line": "She gives Amara another copy. Amara’s lamp is on a different circuit.",
-   "seconds": 4.94
+   "line": "And before the apps go down, Amara gets a copy on her own computer.",
+   "seconds": 4.24
   },
   "nobody": {
-   "line": "One light goes out. Look where it’s still bright. Someone there can read the plans and pass them on.",
-   "seconds": 7.46
+   "line": "Amara can still open the drawing. And pass it on.",
+   "seconds": 3.61
   },
   "three": {
-   "line": "What would you like to keep in your own hands?",
-   "seconds": 2.58
+   "line": "Now the whole valley can see the footbridge Nora has in mind.",
+   "seconds": 3.31
   },
   "stepOne": {
-   "line": "Your voice. How can anyone tell it’s really you writing?",
-   "seconds": 4.33
+   "line": "How can Amara tell who sent the drawing?",
+   "seconds": 2.89
   },
   "stepTwo": {
-   "line": "Your money. What will your work today buy you tomorrow?",
-   "seconds": 4.01
+   "line": "How much will the timber cost? Who’ll pay for it?",
+   "seconds": 3.76
   },
   "stepThree": {
-   "line": "And what you know. How does one drawing become a way across for everyone?",
-   "seconds": 5.04
+   "line": "And who knows how to build a bridge like this?",
+   "seconds": 2.68
   },
   "name": {
    "line": "That’s what bitsperity builds tools for. You can run them at home, or choose someone you trust to help.",
    "seconds": 6.18
   },
   "take": {
-   "line": "If two copies share a switch, one pull is enough. What matters is what keeps running on its own.",
-   "seconds": 7.24
+   "line": "You can pull that cord all day. Amara’s copy was never on that line.",
+   "seconds": 4.75
   },
   "next": {
-   "line": "If Nora writes from somewhere else tomorrow, how will Amara know it’s her?",
-   "seconds": 5.21
+   "line": "Tomorrow Nora writes from a different app. How will Amara know it’s her?",
+   "seconds": 4.07
   }
  },
  "de": {
   "bread": {
-   "line": "Hörst du das? Drüben holt Tomás gerade das Brot aus dem Ofen.",
-   "seconds": 3.7
+   "line": "Hörst du das Blech? So nah ist die Backstube.",
+   "seconds": 3.3
   },
   "detour": {
-   "line": "Von hier aus sieht Nora, wann es fertig ist. Bis sie drüben ist, ist es kalt.",
-   "seconds": 4.31
+   "line": "Nora sieht sogar, wann das Brot fertig ist. Aber bis sie drüben ist, vergehen vierzig Minuten.",
+   "seconds": 5.35
   },
   "plan": {
-   "line": "Ein Steg würde den Weg abkürzen. Nora zeichnet ihn und schickt die Skizze an ihre Nachbarn. Und dann …",
-   "seconds": 5.88
+   "line": "Ein Steg würde die beiden Ufer verbinden. Nora zeichnet ihn.",
+   "seconds": 3.61
+  },
+  "appsThree": {
+   "line": "Sie schickt die Zeichnung an ihre Nachbarn. Über drei verschiedene Apps.",
+   "seconds": 4.29
+  },
+  "question": {
+   "line": "Drei Wege zu Amara. Oder?",
+   "seconds": 2.15
   },
   "outage": {
    "line": "Drei Dienste sind auf einmal weg. Genau das ist am vierten Oktober 2021 mit Facebook, Instagram und WhatsApp passiert.",
@@ -87,48 +103,48 @@
    "seconds": 4.1
   },
   "hang": {
-   "line": "Die Rechner liefen noch. Aber von draußen fand niemand mehr den Weg zu ihnen. Wie hier im Tal. So viele Fenster, eine einzige Leitung.",
-   "seconds": 8.0
+   "line": "Die Daten waren noch da. Aber keiner kam mehr dran. Siehst du die Fenster? Sie hängen alle an derselben Leitung.",
+   "seconds": 7.06
   },
   "own": {
-   "line": "Was, wenn Nora eine eigene Kopie behält? Auf einem kleinen Rechner bei sich zu Hause.",
-   "seconds": 5.03
+   "line": "Noch mal derselbe Morgen. Diesmal speichert Nora den Plan zu Hause auf ihrem Rechner.",
+   "seconds": 4.49
   },
   "pass": {
-   "line": "Amara bekommt eine zweite. Ihre Lampe hängt an einer anderen Leitung.",
-   "seconds": 4.33
+   "line": "Und noch bevor die Apps ausfallen, bekommt Amara eine Kopie. Auf ihrem eigenen Rechner.",
+   "seconds": 5.28
   },
   "nobody": {
-   "line": "Jetzt geht eine Lampe aus. Schau, wo es hell bleibt. Dort kann jemand die Skizze noch lesen und weitergeben.",
-   "seconds": 5.7
+   "line": "Amara kann den Plan immer noch öffnen. Und ihn weitergeben.",
+   "seconds": 3.78
   },
   "three": {
-   "line": "Was würdest du gern in der eigenen Hand behalten?",
+   "line": "Jetzt schaut sich das ganze Tal den Steg an.",
    "seconds": 2.31
   },
   "stepOne": {
-   "line": "Deine Stimme. Woran erkennen andere, dass wirklich du schreibst?",
-   "seconds": 4.01
+   "line": "Woher weiß Amara, wer den Plan geschickt hat?",
+   "seconds": 2.48
   },
   "stepTwo": {
-   "line": "Dein Geld. Was kannst du dir für deine Arbeit morgen noch kaufen?",
-   "seconds": 3.7
+   "line": "Was kostet das Holz? Wer bezahlt es?",
+   "seconds": 2.88
   },
   "stepThree": {
-   "line": "Und dein Wissen. Wie wird aus Noras Zeichnung ein Weg für alle?",
-   "seconds": 4.16
+   "line": "Und wer weiß, wie man so einen Steg baut?",
+   "seconds": 1.92
   },
   "name": {
    "line": "Dafür baut bitsperity Werkzeuge. Wer will, kann sie zu Hause betreiben. Du kannst aber auch jemanden wählen, dem du vertraust.",
    "seconds": 8.07
   },
   "take": {
-   "line": "Wenn zwei Kopien denselben Schalter haben, reicht ein Griff. Entscheidend ist, was unabhängig weiterläuft.",
-   "seconds": 5.88
+   "line": "Zieh noch so oft an dieser Schnur. Amaras Kopie hängt da gar nicht dran.",
+   "seconds": 4.1
   },
   "next": {
-   "line": "Und wenn Nora morgen woanders schreibt, woran erkennt Amara sie wieder?",
-   "seconds": 3.56
+   "line": "Morgen schreibt Nora aus einer anderen App. Woran erkennt Amara sie dann?",
+   "seconds": 4.13
   }
  }
 }

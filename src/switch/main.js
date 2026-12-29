@@ -270,7 +270,7 @@ const DOING = film.isTall
 async function bakery() {
   const view = reach(film, { close: 1, opacity: 1, minutes: true });
   state.act = "bread";
-  teller.ready("bread", "detour", "plan");
+  teller.ready("bread", "detour", "plan", "appsThree", "question");
   void sound.cue("first-light", { late: 1.4 });
   sound.mood("alone", { loud: 0.16, open: 340 });
   await opening(film, { to: view.light, hold: 0.5, seconds: 1.6 });
@@ -278,13 +278,13 @@ async function bakery() {
   await film.wait(1.09);
   void sound.cue("stream");
   const warm = tell("bread");
-  await film.wait(teller.at("bread", words.language === "de" ? "Drüben" : "Across"));
+  await film.wait(teller.at("bread", words.language === "de" ? "So nah" : "That’s"));
   void view.pan("close", 0, times[words.language].bread * 0.88 + 1.8, smoother);
   await warm;
   state.act = "detour";
   const walk = tell("detour", { rest: 0.78 });
-  await film.wait(1.6);
-  void view.pan("way", 1, times[words.language].detour * 0.58);
+  await film.wait(teller.at("detour", words.language === "de" ? "Aber" : "But") - 0.35);
+  void view.pan("way", 1, 2.45);
   await walk;
   state.act = "plan";
   const paper = tell("plan", { rest: 0.7 });
@@ -314,36 +314,40 @@ async function outage() {
   lines.hang.tint.value.set(1, 0.66, 0.32);
   lines.hang.pulses.value = 1;
   void film.during(5, (k) => ((lines.hang.grown.value = smooth(k)), (lines.hang.strong.value = 0.4 * smooth(k * 2)), (valley.world.current.value = smooth(k))));
-  const all = [label(over(spot(PLACES.mast.x, PLACES.mast.lamp + 16, PLACES.mast.z), film.isTall ? 26 : 34, film.isTall ? -0.45 : 0), () => [words.of("company"), words.of("apps")], "gold")];
+  const all = [];
   const talk = TALK.slice(0, isLow() ? 2 : 3).map(async ([key, at, late]) => {
     await film.wait(late);
     if (state.isDark) return;
     sound.note("wood", 74 + late, { loud: 0.12, pan: at[0] / 600 });
     all.push(label(over(spot(...at), 6), () => (state.isDark ? [words.of("talk")[key], words.of("notSent")] : [words.of("talk")[key]]), "talk"));
   });
-  await tell("outage", { rest: 0.35 });
+  await tell("appsThree", { rest: 0.35 });
   await Promise.all(talk);
 
   state.act = "command";
-  const long = times[words.language].command;
-  void film.wait(long * 0.18).then(() => {
-    cord.nudge(0.006);
-    // On a phone there is no room for both.
-    if (film.isTall) quiet(all[0]);
-    all.push(label(beadAt, () => [words.of("wrong")], "bad"));
-  });
-  void film.wait(long - 0.95).then(() => cord.pull(film));
-  void tell("command", { rest: 1.3 });
+  // Give the audience the switch before telling them what happened.
+  const doubt = tell("question", { rest: 0.8 });
+  await film.wait(0.65);
+  cord.nudge(0.006);
+  all.push(label(beadAt, () => [words.of("wrong")], "bad"));
+  await doubt;
+  await cord.pull(film);
   await film.until(() => state.isDark);
   for (const one of all.filter(({ box: box_ }) => box_.classList.contains("talk"))) {
     one.box.classList.add("lost");
     fill(one);
   }
-  quiet(all[0]);
-  await film.wait(2.4);
+  quiet(all.at(-1));
+  await film.wait(1.27);
+  const event = tell("outage", { rest: 0.38 });
+  await said("outage", 0.36);
   quiet(...all);
+  const date = label(over(spot(PLACES.mast.x, PLACES.mast.lamp + 16, PLACES.mast.z), film.isTall ? 26 : 34), () => [words.of("date"), words.of("apps")], "cold");
+  await event;
+  await tell("command", { rest: 0.42 });
+  quiet(date);
 }
-/** Not only that one company: nearly everything hangs like this. */
+/** Trace the shared connection back to the switch. */
 async function hang() {
   state.act = "hang";
   teller.ready("own", "pass");
@@ -439,15 +443,16 @@ async function nobody() {
   }
   await film.wait(0.25);
   // One goes out, all others burn on.
-  const line = tell("nobody", { rest: 0.6 });
-  await film.wait(teller.at("nobody", words.language === "de" ? "Lampe" : "light"));
   one.wanted = 0;
   state.isOut = true;
   sound.air({ from: 1400, to: 300, seconds: 0.5, loud: 0.12, attack: 0.02 });
   sound.note("wood", 45, { loud: 0.25 });
   const out = label(over(head(one), 22), () => [words.of("out")], "cold");
-  await line;
+  await film.wait(1.14);
   quiet(out);
+  const copy = label(over(head(cast.amara), film.isTall ? 29 : 38), () => [words.of("neighbour")], "gold");
+  await tell("nobody", { rest: 0.76 });
+  quiet(copy);
   one.pose("reach", 0.7, { seconds: 0.3 });
   cast.nora.lookAt(one.group);
   void hand2(cast.nora, one, 0.6).then(() => one.pose("lift", 0.45));
@@ -475,9 +480,8 @@ async function steps() {
   const all = [];
   for (const [i, key] of ["stepOne", "stepTwo", "stepThree"].entries()) {
     state.act = key;
-    teller.steps(["s1", "s2", "s3"], i + 1);
     void fly(`s${i + 1}`, 2.2);
-    const line = tell(key, { rest: 0.7 });
+    const line = tell(key, { rest: 1.22 });
     await film.wait(0.35);
     // Its cord comes off, and then it shines by itself.
     sound.note("string", 38 + i * 2, { loud: 0.1, long: 0.3 });
@@ -496,7 +500,6 @@ async function steps() {
     all.push(label(over(spot(x, y - size * 1.05, z), -26), () => [words.of("things")[i]], "gold"));
     await line;
   }
-  teller.noSteps();
   quiet(...all);
 }
 /** The name, the small computer at home, and how they all meet. */
@@ -508,7 +511,7 @@ async function called() {
   const mark = label(() => ({ x: film.W / 2, y: film.H * (film.isTall ? 0.17 : isLow() ? 0.15 : 0.125) }), () => ["bitsperity"], "mark");
   sound.theme("glass", { beat: 0.5, loud: 0.16, answer: false });
   const line = tell("name", { rest: 0.9 });
-  await said("name", 0.2);
+  await film.wait(Math.max(2.55, times[words.language].name * 0.25));
   state.act = "box";
   quiet(mark);
   void film.during(1.5, (k) => (box.light.value = smooth(k)));
@@ -516,9 +519,8 @@ async function called() {
   await fly("box", 1.9);
   const all = [
     label(over(() => p3.copy(box.at(box.computer, 0.045)), film.isTall ? 16 : 26, film.isTall ? 0.05 : 0.15), () => [words.of("computer")], "gold"),
-    label(over(() => p3.copy(box.at(box.book, 0.045)), film.isTall ? 16 : 26, film.isTall ? -0.3 : -0.15), () => [words.of("book")]),
   ];
-  await film.wait(Math.max(1.7, times[words.language].name * 0.27));
+  await film.wait(Math.max(1.75, times[words.language].name * 0.23));
   quiet(...all);
   state.act = "net";
   void fly("whole", 2.4);
@@ -527,7 +529,7 @@ async function called() {
   lines.net.strong.value = 0.5;
   sound.mood("hope", { loud: 0.6, open: 1300, seconds: 2 });
   void film.during(isCalm ? 1 : 4.5, (k) => (lines.net.grown.value = smooth(k)));
-  await line;
+  await Promise.all([line, film.wait(2.65)]);
 }
 /** The cord once more. */
 async function again() {

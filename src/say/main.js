@@ -4,7 +4,6 @@ import { clamp, createFilm, follow, isCalm, mix, outBack, outCubic, smooth, smoo
 import { place as placeStar, opening } from "../../shared/together/star.js";
 import { sound } from "../../shared/together/sound.js";
 import { reach } from "../../shared/together/reach.js";
-import { timepiece } from "./timepiece.js";
 import { createTeller } from "../../shared/together/tell.js";
 import { createWords } from "../../shared/together/words.js";
 import * as bay from "./bay.js";
@@ -296,23 +295,24 @@ function layPage(dt, time) {
     const small = isLow() ? 0.92 : 1;
     const top = film.H * pick(0.15, 0.17, 0.16);
     box.style.opacity = smooth(k * 1.6);
+    box.style.setProperty("--pair", postAt.pair);
     box.style.transform = `perspective(1100px) translate(0, ${top + (1 - outCubic(k)) * 60 + Math.sin(time * 0.8) * 3 * calm}px) rotateY(${Math.sin(time * 0.42) * 3.4 * calm}deg) rotateX(${2 + Math.sin(time * 0.57) * 1.6 * calm}deg) rotateZ(${-0.8 + Math.sin(time * 0.35) * 0.5 * calm}deg) scale(${small})`;
   } else box.style.opacity = 0;
   windows.forEach((one) => one.lay?.(one.box, dt));
   layPrints();
   layLabels();
 }
-const postAt = { box: post.box, k: 0 };
+const postAt = { box: post.box, k: 0, pair: 0 };
 
 /** The person changed the language in the middle of the film. What is already signed stays as it was signed. */
 function relabel(language) {
   pointer.call(words.of("stranger"));
   labels.forEach(fill);
-  for (const one of windows) one.name?.replaceChildren(words.of("apps")[one.app]), one.ask?.replaceChildren(words.of("give"));
+  for (const one of windows) one.name?.replaceChildren(words.of("apps")[one.app]);
   if (language !== spokenBy) startVoices(language);
   if (["open", "post"].includes(act) && spoken?.language !== language) {
     spoken = { ...words.of("sentence"), language };
-    post.fill({ ...spoken, ago: words.of("ago"), record: words.of("record"), replies: words.of("replies") });
+    post.fill({ ...spoken, ago: words.of("ago") });
   }
 }
 
@@ -413,9 +413,9 @@ async function problem() {
   hear.shore(1);
   act = "open";
   relabel(words.language);
-  teller.ready("fake", "trust", "idea");
+  teller.ready("claim", "doubt", "trust", "idea");
   // The star lies down in the folded paper on the water and waits there.
-  await opening(film, { to: flame, hold: 0.7, seconds: 1.4, stays: true });
+  await opening(film, { to: flame, hold: 0.45, seconds: 1.18, stays: true });
   touchWater(0, 0.3, 1);
   hear.drop(0.8);
   void film.during(1.2, (k) => {
@@ -426,53 +426,16 @@ async function problem() {
   void sound.cue("page", { level: 0.74 });
   sound.note("paper", 62, { loud: 0.2, late: 0.2 });
   void film.during(0.9, (k) => (postAt.k = k));
-  await film.wait(1.6);
-  const fake = tell("fake", { rest: 0.5 });
-  const { at, to } = spoken;
-  const mark = (query) => post.part(query).classList.add("lit");
-  void film.wait(0.2).then(() => mark(".name"));
-  void film.wait(1.1).then(() => mark(".face"));
-  await fake.at(1, -1.08);
-  // Somebody else's pointer comes and writes over one letter.
-  const goal = () => post.spot(at);
-  pointer.show(true);
-  await film.during(1.1, (k) => {
-    const e = smoother(k);
-    const { x, y } = goal();
-    pointer.put(mix(film.W * 0.9, x + 4, e), mix(y + film.H * 0.2, y + 6, e));
-  });
-  await film.during(0.24, (k) => pointer.put(goal().x + 4, goal().y + 6, Math.sin(k * Math.PI)));
-  post.change(at, to);
-  film.forged = true;
-  hear.wipe();
-  hear.touch();
+  await film.wait(0.7);
+  // No pointer, verdict or different author gives the answer away.
+  await teller.tell("claim", { rest: 0.47 });
+  hear.slip();
+  const question = teller.tell("doubt", { rest: 0.81 });
+  await film.during(0.62, (k) => (postAt.pair = smooth(k)));
+  await question;
   sound.mood("tense", { loud: 0.3, open: 420, seconds: 0.8 });
-  post.part(".name").classList.remove("lit");
-  post.part(".face").classList.remove("lit");
-  await fake.at(1, 0.5);
-  const from = { ...pointer.at };
-  await film.during(1.3, (k) => pointer.put(mix(from.x, film.W * 0.86, smoother(k)), from.y + film.H * 0.16 * smoother(k)));
-  pointer.show(false);
-  await fake.done;
-
-  const trust = tell("trust", { rest: 0.6 });
-  await film.wait(1.0);
-  post.part(".record").classList.add("out");
-  hear.slip();
-  await trust.at(1, 0.65);
-  post.part(".record").classList.remove("out");
-  hear.slip();
-  // To everybody else it looks like any other post.
-  post.box.classList.add("trusted");
-  const replies = post.box.querySelectorAll(".reply");
-  for (const [i, reply] of [...replies].entries()) {
-    await film.wait(i ? 0.75 : 0.35);
-    reply.classList.add("out");
-    post.count(12 + (i + 1) * 17, i + 1);
-    sound.note("wood", 74 + i * 4, { loud: 0.12, wet: 0.4, pan: i ? -0.3 : 0.3 });
-  }
-  void film.during(2, (k) => post.count(46 + Math.round(214 * k * k), 2 + Math.round(27 * k * k)));
-  await trust.done;
+  post.box.classList.add("compare");
+  await teller.tell("trust", { rest: 0.6 });
 }
 
 /** The folded paper stands up. */
@@ -480,7 +443,7 @@ async function idea() {
   act = "idea";
   teller.ready("stepOne", "stepTwo");
   go("first", 2.6);
-  void film.during(1, (k) => (postAt.k = 1 - k));
+  void film.during(1.15, (k) => (postAt.k = 1 - k));
   sound.mood("night", { loud: 0.42, open: 620 });
   const line = tell("idea", { rest: 0.35 });
   await film.wait(0.5);
@@ -546,10 +509,10 @@ async function signIt() {
   await film.wait(0.35);
   mine.hold = undefined;
   void film.during(0.8, (k) => (phone.power = mix(1.9, 1, k)));
-  await line.at(2, 0.1);
+  await line.at(3, -0.28);
   quiet(yours);
   const knot = label(besideKnot, () => [words.of("signature")], "gold", "right");
-  await line.at(2, 0.42);
+  await line.at(3, 0.07);
   secret.lines = () => [words.of("secret"), words.of("stays")];
   fill(secret);
   void film.during(1.4, (k) => (phone.power = 1 + 1.1 * Math.sin(k * Math.PI)));
@@ -561,7 +524,7 @@ async function signIt() {
 /** The sentence goes out into the world. The key stays. */
 async function travel(secret) {
   act = "travel";
-  teller.ready("why", "stepThree");
+  teller.ready("empty", "lie", "why", "known", "stepThree");
   sound.mood("open", { loud: 0.5, open: 900, seconds: 2 });
   sound.theme("paper", { beat: 0.62, loud: 0.12, answer: false, wet: 0.9 });
   shore.jonas.lookAt(mine.group);
@@ -600,6 +563,7 @@ async function river() {
   hear.closed();
   const still = label(underKnot, () => [words.of("fits")], "gold", wideSide("right"));
   await reply.done;
+  await film.wait(1.08);
   quiet(still);
 }
 
@@ -624,6 +588,7 @@ async function bend() {
   sound.mood("alone", { loud: 0.12, open: 300, seconds: 0.4 });
   await film.wait(0.42);
   pointer.show(false);
+  await film.until(() => mine.tie < 0.1 && !isWhole(mine), 3);
   const fails = label(underKnot, () => [words.of("fails")], "bad", wideSide("right"));
   await line.done;
   await film.wait(1.8);
@@ -669,6 +634,11 @@ async function others() {
   restore();
   sound.mood("open", { loud: 0.5, open: 900, seconds: 1 });
   await film.wait(0.7);
+  // Bring the three ingredients together on this one, verified copy
+  // before the boats give us three separate tests.
+  const key = label(underKnot, () => [words.of("key"), words.of("signature")], "gold plate", wideSide("right"));
+  await teller.tell("known", { rest: 0.72 });
+  quiet(key);
   const { event, first } = said.get(mine);
   for (const one of copies) {
     one.at.copy(mine.at);
@@ -768,7 +738,7 @@ async function net() {
   await film.wait(2);
   const line = tell("name", { rest: 0.6 });
   void film.wait(3).then(() => sound.mood("home", { loud: 0.8, open: 1600, seconds: 1.4 }));
-  await line.at(2, 1.3);
+  await line.at(1, 0.12);
   const frames = [0, 1].map((i) => {
     const one = Object.assign(createWindow(), { app: i, k: 0 });
     one.lay = (box) => {
@@ -785,7 +755,7 @@ async function net() {
     sound.note("glass", 69 + i * 5, { loud: 0.12, wet: 0.9, pan: i ? 0.4 : -0.4 });
     await film.wait(0.7);
   }
-  await line.at(3, 0.2);
+  await line.at(2, 0.06);
   const under = (ones) => () => {
     const spots = ones.map((one) => project(one.group.localToWorld(V(0, 0, 0))));
     return { x: spots.reduce((sum, spot) => sum + spot.x, 0) / ones.length, y: Math.max(...spots.map((spot) => spot.y)) + (low ? 14 : film.isTall ? 17 : 24) };
@@ -820,7 +790,7 @@ function layPrints() {
 }
 async function home() {
   act = "home";
-  teller.ready("take", "next");
+  teller.ready("take");
   sound.mood("open", { loud: 0.6, open: 1000, seconds: 2 });
   copies.forEach((one, i) => void fly(one, () => inWindow(pick(0.2 + i * 0.6, 0.4 + i * 0.2), pick(-0.1, -0.1), 13), 3.2, { turn: 0 }).then(() => one.show(false)));
   nearTo = 1;
@@ -830,49 +800,19 @@ async function home() {
   prints.out = 0;
   void film.during(2, (k) => (prints.k = k));
   [0, 1, 2, 3].forEach((i) => hear.slip(0.1 + i * 0.32));
-  await line.at(1, 0.3);
   shine(mine);
   hear.closed();
   const knot = label(() => (film.isTall ? { x: film.W / 2, y: spotOn(mine, 0, 0).y + 26 } : { x: spotOn(mine, WIDE, KNOT).x + 26, y: spotOn(mine, 0, KNOT).y }), () => [words.of("signature")], "gold", wideSide("left"));
-  await line.done;
+  await line.at(1, -0.22);
   quiet(knot);
-}
-
-/** The question of the next film: everybody would like to have the key. */
-async function question() {
-  act = "question";
   void film.during(0.8, (k) => (prints.out = k));
-  nearTo = 0;
-  sound.mood("night", { loud: 0.5, open: 760, seconds: 2 });
-  void fly(mine, () => inWindow(0.5, pick(-0.2, -0.3), 9), 3, { turn: 0 });
-  phone.fixed = undefined;
-  phone.at = () => ({ x: film.W / 2, y: film.H * pick(0.34, 0.33, 0.34) });
-  phone.to = 1;
-  phone.power = 1.2;
-  const mark = label(() => ({ x: film.W / 2, y: phone.at().y - (isLow() ? 62 : 82) }), () => [words.of("key")], "gold plate");
-  await film.wait(0.5);
-  const spots = pick([[0.27, 0.15], [0.73, 0.47], [0.27, 0.57]], [[0.21, 0.25], [0.79, 0.3], [0.27, 0.52]], [[0.2, 0.22], [0.8, 0.28], [0.24, 0.56]]);
-  const line = tell("next", { rest: 0.8 });
-  for (const [i, [x, y]] of spots.entries()) {
-    const one = Object.assign(createWindow("asks"), { app: i, k: 0, ask: make("span", "", words.of("give")) });
-    one.name.textContent = words.of("apps")[i];
-    one.box.append(one.ask);
-    one.lay = (box, dt = 0) => {
-      one.k = Math.min(1, one.k + dt / 0.9);
-      const e = 1 - outCubic(one.k);
-      const breath = isCalm ? 0 : Math.sin(film.time * 0.9 + i * 2) * 4;
-      const half = box.offsetWidth / 2 + 12;
-      box.style.transform = `translate(${clamp(film.W * x + (x - 0.5) * e * 160, half, film.W - half)}px, ${film.H * y + breath}px) translate(-50%, -50%)`;
-    };
-    windows.push(one);
-    one.lay(one.box);
-    appear(one.box);
-    sound.note("wood", 62 + i * 4, { loud: 0.2, pan: x * 2 - 1 });
-    await film.wait(0.6);
-  }
+  const bank = reach(film, { friends: false });
+  void sound.cue("stream", { level: 0.59, duration: 6.52, fade: 1.61 });
+  await bank.fade(1, 1.12);
+  act = "bank";
   await line.done;
-  quiet(mark);
-  for (const one of windows) one.box.classList.remove("shown");
+  await film.wait(1.17);
+  return bank;
 }
 
 async function begin() {
@@ -884,30 +824,20 @@ async function begin() {
   await bend();
   await why();
   await others();
-  act = "clock";
+  // Check the timestamp for the reader, without interrupting the fleet.
   const signed = film.event;
   const corrected = { ...signed, created_at: signed.created_at + 1800 };
   film.clock = { original: holds(signed), changed: holds(corrected) };
-  const watch = timepiece(film, words, signed, corrected, film.clock);
-  void sound.cue("wood", { level: 0.58 });
-  await watch.fade(1, 0.8);
-  const hour = tell("clock", { rest: 1.1 });
-  await hour.at(1);
-  void watch.reveal();
-  sound.note("glass", 78, { loud: 0.07, wet: 0.55 });
-  await hour.done;
-  await watch.fade(0);
-  watch.remove();
   await net();
-  await home();
-  await question();
+  const bank = await home();
   act = "over";
   const { sig, id } = film.event;
   const last = words.of("truth_");
   last[1] = `${last[1]} ${sig.slice(0, 16)}…${sig.slice(-8)}`;
   film.id = id;
   phone.to = 0;
-  await words.end({ from: () => ({ ...phone.at(), size: 40 }) });
+  await words.end({ from: bank.light });
+  bank.remove();
 }
 
 // For the tour: what is so, and where things are on the screen.

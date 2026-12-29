@@ -4,6 +4,7 @@
 import { NARRATION } from "../shared/together/balance.js";
 import { framing, portrait, shelf } from "./framing.js";
 import { direction, stagePortrait } from "./portrait.js";
+import { resumeAt } from "./resume.js";
 import { setup } from "./camera.js";
 import { captureVersion } from "./capture-version.js";
 import { printCaptions } from "./captions.js";
@@ -143,6 +144,23 @@ try {
   if (name === "moonstone") await work.waitForFunction(() => film.S.isSigned, null, { timeout: 95000, polling: 120 });
   if (name === "pencil") await work.waitForFunction(() => film.isReady(), null, { timeout: 120000, polling: 120 });
   if (name === "silence") await work.waitForFunction(() => film.music.ready, null, { timeout: 95000, polling: 120 });
+  // Beacon decodes a second copy of the PNG when the backup is opened.
+  // Between two fast-forwarded frames let the real decoder finish. Otherwise
+  // a few milliseconds of IO can add seconds of silence to a rehearsal.
+  if (name === "sand") await work.evaluate(() => {
+    const decode = globalThis.createImageBitmap.bind(globalThis);
+    const advance = shutter.next;
+    let photo;
+    globalThis.createImageBitmap = (...args) => (photo = decode(...args));
+    shutter.next = async function () {
+      const result = await advance.call(this);
+      if (photo) {
+        await photo;
+        photo = undefined;
+      }
+      return result;
+    };
+  });
   // An insert keeps the finished soundtrack from its full performance.
   // Advance exactly the same 48 kHz clock but do not synthesise discarded
   // PCM or transfer audio buffers. All asset decoding and cues still run.
@@ -189,18 +207,8 @@ try {
   if (saved && !slice) {
     // Regenerate the last second across the join. Run the final half
     // second of discarded frames with all render layers warmed up.
-    let from = Math.max(0, saved - fps);
-    if (name === "number" && existsSync(trackPath)) {
-      // The key changes at each performance. Record the row of dots in
-      // one take, then the whole public name and both visiting cards
-      // in one take. Never fix, store or replay a private key.
-      const timings = JSON.parse(await readFile(trackPath, "utf8")).lines;
-      const at = key => Math.round(timings.find(line => line.key === key).begin * fps);
-      for (const [first, last] of [[at("stepOne"), at("stepTwo") + 2 * fps],
-        [at("stepThree") - fps, at("next")]]) {
-        if (from > first && from < last) from = first;
-      }
-    }
+    const lines = existsSync(trackPath) ? JSON.parse(await readFile(trackPath, "utf8")).lines : undefined;
+    const from = resumeAt(name, saved, fps, lines);
     for (let i = from; i < saved; i++) existing.delete(frame(i));
     saved = from;
     if (saved > 0) {

@@ -120,7 +120,7 @@ function buildDesk() {
     pen.fillStyle = "#1d1813";
     car(660, 338, 1.35);
     pen.font = "700 66px Martian";
-    pen.fillText("10.000".replace(".", draw.mark ?? ","), 745, 338, 230);
+    pen.fillText(draw.note ?? "", 755, 338, 216);
     if (crossed > 0) {
       pen.strokeStyle = "#ff5a0a";
       pen.lineWidth = 20;

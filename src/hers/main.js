@@ -167,12 +167,10 @@ function writeTicket(many) {
 // None of them comes from the real number.
 const blurred = Array.from(crypto.getRandomValues(new Uint8Array(47)), (n) => (n % 16).toString(16));
 let ticketMany = 0;
-function writeEnvelope(one, number, name) {
+function writeEnvelope(one, number) {
   const { pen, canvas: page, done } = one.ink;
   pen.clearRect(0, 0, page.width, page.height);
   pen.fillStyle = "rgb(52 44 62)";
-  pen.font = "560 60px Fraunces";
-  pen.fillText(name, 34, page.height - 32, 440);
   pen.font = "500 33px Plex Mono";
   pen.textAlign = "right";
   pen.fillText(group(number, 2, 3), page.width - 30, page.height - 34);
@@ -265,7 +263,7 @@ function writeAll() {
 // -------------------------------------------------------------------------------------------------- the acts, in order
 const STOP = Symbol("stop");
 let run = 0;
-const LIST = ["statement", "cash", "idea", "number", "stamp", "paid", "back", "try", "wallet", "honest", "home", "end"];
+const LIST = ["statement", "cash", "idea", "number", "stamp", "try", "wallet", "paid", "back", "honest", "home", "end"];
 /** Everything an act waits for goes through here, so that a jump can end it. */
 function guard() {
   const mine = run;
@@ -562,7 +560,7 @@ function prepareHers() {
   state.exchanged = state.replacement = state.copyIsReal = state.secondRejected = false;
   delete state.nextSerial;
   hersInside = envelope(mint.K, bag);
-  writeEnvelope(hers, digits(hersInside.outside), SPOKEN.en.holder);
+  writeEnvelope(hers, digits(hersInside.outside));
 }
 function waxOn(one, pressed) {
   one.wax.visible = true;
@@ -656,8 +654,8 @@ function asIfStamped() {
 const ACTS = {
   async statement(go) {
     void go.on(over.fly(atWindow(8.5), 2.3)).catch(() => {});
-    await go.wait(1.35);
-    await fade(go, 1, 0.45);
+    await go.wait(0.65);
+    await fade(go, 1, 0.35);
     make.baker();
     people.baker.group.visible = false;
     ida.group.visible = false;
@@ -937,8 +935,11 @@ const ACTS = {
     let looked;
     await go.tell("stepTwo", { inside: () => (looked = look()), rest: 0.6 });
     await looked;
-    await go.wait(1.4);
+    await go.wait(0.73);
     untag(mine);
+    teller.noSteps();
+    // Name the operation only after the impression is visible below the carbon.
+    await go.tell("blind", { rest: 0.68 });
     go.beside(go.during(0.4, (k) => (way.own.strong.value = 0.25 * (1 - k))));
     await fade(go, 1, 0.4);
     way.visible = false;
@@ -1098,19 +1099,20 @@ const ACTS = {
     ticket.scale.setScalar(SLIP_SIZE);
   },
   async try(go) {
-    // Rewind the example to twelve indistinguishable issuances. No
-    // slip in this set has been spent, and all have the same value.
-    prepareHers();
-    sign(hersInside);
-    if (stage !== desk) { setTable(); print.dark.value = 0; }
-    // Eleven more, each with a real hidden number and the name of whoever brought it.
+    // For the thought experiment, place the issued note among eleven
+    // others of equal value. Keep the actual note in Ida’s own wallet.
+    asIfStamped();
+    const issued = bag;
+    bag = newBag();
+    bag.drop(issued.slips[0]);
+    state.pressed = 1;
+    state.picked = -1;
     const theirs = Array.from({ length: COUNT }, (_, i) => (i ? envelope(mint.K, bag) : undefined));
-    const names = ["Ida Holm", "Tomás Rivera", "Nora Lind", "Jonas Weidt", "Amara Diallo", "Yuki Tanabe", "Mira Aydın", "Maren Voigt", "Matteo Costa", "Nika Sato", "Nils Bauer", "Ines Ortiz"];
     teller.noSteps();
     await fade(go, 1, 0.3);
     setTable("rows");
     envelopes.forEach((one, i) => {
-      if (i) writeEnvelope(one, digits(theirs[i].outside), names[i] ?? "");
+      if (i) writeEnvelope(one, digits(theirs[i].outside));
       waxOn(one, i ? 0 : 1);
       one.scale.setScalar(0.4);
       one.wax.own.heat.value = 0.8;
@@ -1127,7 +1129,7 @@ const ACTS = {
     go.beside(fade(go, 0, 0.35));
     const mine = [tag(at(desk, () => V(envelopes[0].position.x, 0.1, envelopes[0].position.z - 0.95 * hers.scale.x), 0, T() ? -14 : -18), say("hers"), { kind: "loud" })];
     // On the phone Ida’s envelope comes to rest above the grid. Leave
-    // that space to its moving label and date the scene below the slips.
+    // that space to its moving label and give the count below the slips.
     mine.push(tag(() => ({ x: film.W / 2, y: film.H * (T() ? 0.737 : 0.109) }), say("earlier")));
     const CH = ["night", "night", "open", "open", "warm", "warm", "lift", "lift", "hope", "hope", "home", "home"];
     const stamped = (async () => {
@@ -1221,13 +1223,17 @@ const ACTS = {
     await go.tell("cannot", { rest: 1.3 });
     await go.until(() => state.isIn, 3);
     untag(all, mine);
+    bag = issued;
+    state.pressed = issued.size;
   },
   async wallet(go) {
     if (!bag.size) asIfStamped();
     if (stage !== desk || !desk.slips[0].visible) { setTable(); near.set(shots.rows()); print.dark.value = 0; }
-    // Everything leaves the table, a telephone comes in. Four fresh numbers, stamped by the mint, go into it.
+    // Cut back to her wallet. Keep the same note through the handover,
+    // Tomás’s swap and the rejection of the duplicate.
     const notes = newBag();
-    for (let i = 0; i < 4; i++) { const one = envelope(mint.K, notes); one.open(mint.press(one.outside)); }
+    notes.drop(bag.slips[0]);
+    for (let i = 1; i < 4; i++) { const one = envelope(mint.K, notes); one.open(mint.press(one.outside)); }
     const from = desk.slips.map((one) => one.position.clone());
     const was = hers.position.clone();
     tone.paper(1);
@@ -1277,7 +1283,7 @@ const ACTS = {
       rest: 1.0,
     });
     untag(mine);
-    await paper(go, "drawer");
+    await fade(go, 1, 0.35);
   },
   async honest(go) {
     if (stage !== desk || !phone.visible) { setTable("phone"); near.set(shots.phone()); print.dark.value = 0; }
@@ -1293,24 +1299,8 @@ const ACTS = {
       tag(at(desk, () => V(seal.position.x, 1.95, seal.position.z), T() ? 74 : 0, T() ? 34 : -18), say("mint"), { late: 1.0 }),
       tag(at(desk, V(TRAY.x, 0.1, TRAY.z + 0.75), 0, 24), say("holds"), { kind: "loud", late: 1.4 }),
     ];
-    // The mint holds the backing for all the slips.
-    const lying = coins.map((coin) => coin.position.clone());
-    const slide = (from, to, seconds) => go.during(seconds, (k) => {
-      const far = mix(from, to, smoother(k));
-      coins.forEach((coin, n) => coin.position.set(lying[n].x - far * 1.5, lying[n].y + far * 1.1, lying[n].z - far * 2.2));
-    });
-    await go.tell("honest", {
-      runs() {
-        untag(mine[1]);
-        mine.push(tag(at(desk, V(TRAY.x, 0.1, TRAY.z + 0.75), 0, 24), say("gone"), { kind: "loud" }));
-        tone.coin(3);
-        go.beside(slide(0, 1, 1.6));
-      },
-      rest: 0.5,
-    });
+    await go.tell("honest", { rest: 0.7 });
     untag(mine);
-    await go.on(slide(1, 0, 1.39));
-    await paper(go, "everybody");
     await go.tell("little", {
       async goes() {
         // Most of it goes home. A handful stays.
@@ -1367,14 +1357,16 @@ const ACTS = {
     office.smoke.visible = true;
     go.beside(over.fly(atWindow(T() ? 3.0 : 3.2), 5.2, smoother));
     await go.wait(2.6);
-    await go.tell("take", { rest: 1.3 });
+    await go.tell("take", { rest: 1.5 });
   },
   async end(go) {
     if (stage !== field || !people.room?.group.visible) { dressWindows(); field.smooth(); [stage, next, blend] = [field, null, 0]; over.set(atWindow(3.2)); print.dark.value = 0; }
     // And up again, over all the houses.
     const low = T() ? { at: V(3, 6.5, 38), to: V(-13, 12.5, 0), fov: 58, focus: 40, open: 0.15, lift: 0 } : { at: V(5, 5.6, 27), to: V(-9.5, 10.6, 0), fov: 53, focus: 32, open: 0.2, lift: 0 };
-    go.beside(over.fly(low, 5.5, smoother));
-    await go.tell("next", { rest: 0.5 });
+    const leaving = over.fly(low, 5.5, smoother);
+    await go.wait(0.55);
+    await go.tell("next", { rest: 1.65 });
+    await go.on(leaving);
     const { pane } = field.houses.home;
     const spot = onScreen(field, pane.x, pane.y, pane.z);
     state.act = "over";

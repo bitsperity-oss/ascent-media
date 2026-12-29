@@ -1,118 +1,134 @@
 {
  "en": {
   "shoes": {
-   "line": "You’ve got bread and a hole in your shoes. The shoemaker has a new pair. He’s also just had lunch. What now?",
-   "seconds": 7.81
+   "line": "Your shoes have a hole in them. You’ve got bread. The shoemaker has a new pair. And he’s just had lunch. What now?",
+   "seconds": 8.91
   },
   "swap": {
-   "line": "At the next stall the potter would love a loaf. The baker needs a jug. They look at each other.",
-   "seconds": 6.44
+   "line": "Look next door. The potter would love a loaf. The baker needs a jug. They trade.",
+   "seconds": 6.49
   },
   "richer": {
-   "line": "One loaf. One jug. Just like before. What changed?",
-   "seconds": 5.61
+   "line": "One loaf. One jug. The scales read exactly the same. Why are they both so pleased?",
+   "seconds": 6.68
   },
   "why": {
-   "line": "The baker had twenty loaves. To him that jug was worth more than his twentieth loaf. For the hungry potter it was the other way round.",
-   "seconds": 7.83
+   "line": "The baker had twenty loaves. He needs the jug more than his twentieth loaf. For the potter, that loaf is breakfast.",
+   "seconds": 7.74
   },
   "edge": {
    "line": "Now imagine that was the last loaf he had for supper. Same jug. Same bread. He might have said no.",
    "seconds": 7.59
   },
   "stepOne": {
-   "line": "A trade can happen when both expect to gain.",
-   "seconds": 3.26
+   "line": "When two people trade freely, each expects to be better off.",
+   "seconds": 4.04
   },
   "stepTwo": {
-   "line": "But both wants have to line up at the same time. The person with shoes might be looking for a blanket.",
-   "seconds": 5.99
+   "line": "Back to your shoes. The shoemaker wants a fiddle. And the singer won’t trade her fiddle for shoes.",
+   "seconds": 6.31
   },
   "stepThree": {
-   "line": "There’s a shell. The singer likes it. Someone else takes it because he knows the singer likes it.",
-   "seconds": 5.72
+   "line": "But she likes the child’s shell. The farmer knows that. So she takes the shell for her hen.",
+   "seconds": 6.42
+  },
+  "pass": {
+   "line": "Look, the beekeeper gives her honey for it. And the beekeeper gives you the shell for your bread.",
+   "seconds": 5.88
+  },
+  "boots": {
+   "line": "Now the shoemaker takes the shell. You’ve got your shoes. And he can get his fiddle.",
+   "seconds": 5.22
   },
   "money": {
-   "line": "Each time the shell changes hands, it gets easier to trade. Eventually people take it for that very reason. That’s one way Carl Menger thought money might emerge.",
-   "seconds": 10.83
+   "line": "The more people accept the shell, the easier it is to pass on. Soon people take it for that very reason. That’s one way money could emerge.",
+   "seconds": 10.25
   },
   "pairs": {
-   "line": "Ten goods. Compare each one with every other and there are forty-five pairs.",
-   "seconds": 5.03
+   "line": "Ten goods at the market. Compare each one with every other. That’s forty-five pairs.",
+   "seconds": 5.31
   },
   "prices": {
-   "line": "Ten prices in shells give you all those comparisons. Two shells for bread and six for the jug. That’s three loaves to a jug.",
-   "seconds": 8.43
+   "line": "In shells, you only need one price per good. Ten prices. You can compare them all.",
+   "seconds": 6.37
   },
   "good": {
-   "line": "Something you keep for tomorrow should last. And it helps if more is hard to make. Being rare on its own won’t do.",
-   "seconds": 7.61
+   "line": "If you keep a shell for tomorrow, it should last. More should be hard to make. And tomorrow someone still has to accept it.",
+   "seconds": 7.11
   },
   "take": {
-   "line": "The shell separates two moments. You sell your bread today. You buy shoes tomorrow.",
-   "seconds": 5.7
+   "line": "You sell your bread to someone who’s hungry. That’s how you get your shoes, even though the shoemaker’s full.",
+   "seconds": 6.82
   },
   "next": {
-   "line": "How much will today’s work buy you later on?",
-   "seconds": 3.75
+   "line": "What if tomorrow everyone finds a thousand shells on the beach? How much will yours buy you then?",
+   "seconds": 6.41
   }
  },
  "de": {
   "shoes": {
-   "line": "Du hast Brot. Deine Schuhe haben ein Loch. Der Schuster hat ein neues Paar und gerade zu Mittag gegessen. Was jetzt?",
-   "seconds": 7.93
+   "line": "Deine Schuhe haben ein Loch. Du hast Brot. Der Schuster hat ein neues Paar. Und gerade zu Mittag gegessen. Was jetzt?",
+   "seconds": 8.08
   },
   "swap": {
-   "line": "Am Stand nebenan wünscht sich die Töpferin einen Laib. Der Bäcker braucht einen Krug. Beide schauen einander an.",
-   "seconds": 6.54
+   "line": "Schau mal nebenan. Die Töpferin hätte gern ein Brot. Der Bäcker braucht einen Krug. Sie tauschen.",
+   "seconds": 6.05
   },
   "richer": {
-   "line": "Ein Brot. Ein Krug. Genau wie eben. Was hat sich verändert?",
-   "seconds": 4.52
+   "line": "Ein Brot. Ein Krug. Die Waage zeigt genau dasselbe an. Wieso freuen sich beide?",
+   "seconds": 5.8
   },
   "why": {
-   "line": "Der Bäcker hatte zwanzig Brote. Für ihn war der Krug wertvoller als das zwanzigste Brot. Für die hungrige Töpferin war es umgekehrt.",
-   "seconds": 7.37
+   "line": "Der Bäcker hatte zwanzig Brote. Er braucht den Krug dringender als das zwanzigste Brot. Für die Töpferin ist dieser Laib ihr Frühstück.",
+   "seconds": 7.47
   },
   "edge": {
    "line": "Stell dir vor, es wäre sein letztes Brot fürs Abendessen gewesen. Derselbe Krug. Dasselbe Brot. Vielleicht hätte er abgelehnt.",
    "seconds": 8.0
   },
   "stepOne": {
-   "line": "Ein Tausch gelingt, wenn beide sich davon etwas versprechen.",
-   "seconds": 3.28
+   "line": "Bei einem freiwilligen Tausch erwarten beide, dass sich etwas für sie verbessert.",
+   "seconds": 3.6
   },
   "stepTwo": {
-   "line": "Nur müssen die Wünsche auf beiden Seiten gleichzeitig zusammenpassen. Wer Schuhe hat, sucht vielleicht eine Decke.",
-   "seconds": 5.91
+   "line": "Aber komm zurück zu deinen Schuhen. Der Schuster will eine Geige. Und für die Geige will die Sängerin keine Schuhe.",
+   "seconds": 6.74
   },
   "stepThree": {
-   "line": "Da ist eine Muschel. Die Sängerin mag sie. Jemand anders nimmt sie, weil er weiß, dass die Sängerin sie mag.",
-   "seconds": 6.33
+   "line": "Sie mag aber die Muschel des Kindes. Das weiß die Bäuerin. Also nimmt sie die Muschel für ihr Huhn.",
+   "seconds": 5.73
+  },
+  "pass": {
+   "line": "Schau, die Imkerin gibt ihr Honig dafür. Und von der Imkerin bekommst du die Muschel für dein Brot.",
+   "seconds": 5.6
+  },
+  "boots": {
+   "line": "Jetzt nimmt der Schuster die Muschel. Du hast deine Schuhe. Und er kann sich die Geige holen.",
+   "seconds": 4.87
   },
   "money": {
-   "line": "Mit jeder Erfahrung wird die Muschel leichter einzutauschen. Irgendwann nehmen Leute sie eigens dafür an. So könnte Geld entstehen, meinte Carl Menger.",
-   "seconds": 7.66
+   "line": "Je mehr Leute die Muschel annehmen, desto leichter gibst du sie weiter. Bald nimmt man sie genau deshalb an. So könnte Geld entstehen.",
+   "seconds": 8.08
   },
   "pairs": {
-   "line": "Zehn Waren. Willst du jede mit jeder vergleichen, gibt es fünfundvierzig Paare.",
-   "seconds": 4.66
+   "line": "Zehn Waren auf dem Markt. Vergleiche jede mit jeder. Das sind fünfundvierzig Paare.",
+   "seconds": 5.52
   },
   "prices": {
-   "line": "Mit zehn Preisen in Muscheln kannst du alle diese Verhältnisse ausrechnen. Zwei Muscheln fürs Brot, sechs für den Krug. Also drei Brote für einen Krug.",
-   "seconds": 8.7
+   "line": "Mit Muscheln reicht ein Preis pro Ware. Zehn Preise. Und du kannst alle miteinander vergleichen.",
+   "seconds": 5.75
   },
   "good": {
-   "line": "Was du bis morgen aufhebst, sollte haltbar sein. Und möglichst schwer zu vermehren. Nur selten zu sein genügt noch lange nicht.",
-   "seconds": 7.11
+   "line": "Wenn du die Muschel bis morgen behältst, sollte sie haltbar sein. Schwer zu vermehren. Und morgen muss sie noch jemand annehmen.",
+   "seconds": 6.63
   },
   "take": {
-   "line": "Die Muschel trennt zwei Momente. Heute verkaufst du dein Brot. Morgen kaufst du Schuhe.",
-   "seconds": 5.5
+   "line": "Du verkaufst dein Brot an jemanden, der Hunger hat. So kommst du an Schuhe, obwohl der Schuster satt ist.",
+   "seconds": 5.85
   },
   "next": {
-   "line": "Wie viel kannst du dir für deine Arbeit von heute später noch leisten?",
-   "seconds": 3.67
+   "line": "Und wenn morgen jeder am Strand tausend Muscheln findet? Was bekommst du dann noch für deine?",
+   "seconds": 4.92
   }
  }
 }

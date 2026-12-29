@@ -157,7 +157,6 @@ export function currents(film, words) {
     plot(sign * (1 - smooth(amount)), () => {
       cache("stone", (g) => ring(g, center, horizon, radius * 0.865));
       letter(c, text("1 Bitcoin · 100 Millionen Sats", "1 bitcoin · 100 million sats"), center, horizon - radius * 1.42, font * 0.95, salt, width);
-      plot(leave(amount), () => letter(c, text("1 Sat", "1 sat"), center, horizon + radius * 1.39, font * 0.84, warm));
       spark(c, center, horizon, radius * (0.12 + 0.011 * cos(still * 2)), salt);
     });
     plot(smooth(amount * 1.4), () => {
@@ -179,7 +178,7 @@ export function currents(film, words) {
         plot(gone, () => letter(c, text("ausgegeben", "spent"), center, previous + font * 0.98, font * 0.71, pink, width, sans));
       }
       plot(enter(selected) * leave(used), () => letter(c, text("Laden", "Shop") + "  ·  " + sats(shop), center, horizon + radius * 1.51, font * 0.94, warm, width));
-      plot(heading * leave(selected), () => letter(c, text("1 Perle · 100 Sats", "1 pearl · 100 sats"), center, horizon + radius * 1.51, font * 0.72, salt, width, sans));
+      plot(heading * leave(selected), () => letter(c, text("1 Perle = 100 Sats", "1 pearl = 100 sats"), center, horizon + radius * 1.51, font * 0.72, salt, width, sans));
       const ly = horizon + h * (side ? 0.027 : 0.056);
       const xL = center - width * 0.245, xR = center + width * 0.245;
       const dy = step * 3.26;

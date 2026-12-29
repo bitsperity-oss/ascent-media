@@ -1,6 +1,7 @@
 // The same two workshops in both runs. The only parameter changed
 // for the second performance is the order in which the invoices are paid.
 import { colors, glow, isCalm, line, mix, oval, plane, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
+import { letteringAt } from "../../shared/together/dissolve.js";
 import { arc, box, letter, sans, serif } from "../../shared/together/typeset.js";
 import { fir, skyline } from "../../shared/together/reach.js";
 import { workshops } from "./figures.js";
@@ -204,7 +205,7 @@ function smoke(c, x, y, scale, t, visible) {
   c.restore();
 }
 
-export function workshop({ c, w, h, tall, t, cache }, state, de) {
+export function workshop({ c, w, h, tall, t, cache }, state, de, letters = 1) {
   const { jobs, monday, friday, sold, rise, flip, cantillon, credit, keys, available } = state;
   const mid = w / 2, dx = min(w * 0.247, 344), floorY = h * (tall ? 0.618 : 0.638);
   const unit = min(w / 1050, h / 900);
@@ -224,8 +225,16 @@ export function workshop({ c, w, h, tall, t, cache }, state, de) {
     : flip > 0.5 ? de ? "B zuerst" : "B goes first"
     : de ? "Zwei Werkstätten" : "Two workshops";
   const label = de ? "GEDANKENEXPERIMENT" : "THOUGHT EXPERIMENT";
+  // Monday's receipt travels across the heading on its way to B.
+  // Lower the type first. In reduced motion each slip stays above a
+  // roof and dissolves into its new place, without crossing the other.
+  const [leaving, entering] = letteringAt(flip);
+  const titleInk = isCalm ? leaving + entering : 1 - smooth(min(flip, 1 - flip) / 0.2);
+  c.save();
+  c.globalAlpha *= letters * titleInk;
   letter(c, label, mid, h * 0.086, tall ? 28 : 21, sun, w * 0.83, sans);
   letter(c, title, mid, h * 0.157, tall ? 60 : 48, cream, w * 0.87);
+  c.restore();
   for (const { id, early, price, short } of items) {
     const x = sx(id) - 10 * unit;
     const y = floorY - 23 * unit;
@@ -269,8 +278,9 @@ export function workshop({ c, w, h, tall, t, cache }, state, de) {
   // The same two receipts change hands before the second delivery.
   for (const i of [1, 0]) {
     const from = items.find((item) => item.early === (i === 0));
-    const a = i ? 1 - flip : flip;
-    const shown = (i ? friday : monday) * (1 - credit);
+    const position = isCalm ? Number(flip >= 0.5) : flip;
+    const a = i ? 1 - position : position;
+    const shown = (i ? friday : monday) * (1 - credit) * (isCalm ? titleInk : 1);
     if (shown <= 0) continue;
     const mobile = tall ? min(h * 0.316, floorY - 355 * unit) : h * 0.267;
     const lift = (i ? 1 : -1) * sin(PI * flip) * min(tall ? 127 : 74, h * 0.1);
@@ -309,7 +319,7 @@ export function workshop({ c, w, h, tall, t, cache }, state, de) {
 
 // Orthographic drawings in white lead on blue paper. Each plan is complete
 // except for one lintel. The same piece of wood fits either empty outline.
-function elevation(c, x, y, scale, i, amount, gap, de) {
+function elevation(c, x, y, scale, i, amount, gap, de, placed) {
   if (!amount) return;
   c.save();
   c.translate(x, y);
@@ -317,22 +327,25 @@ function elevation(c, x, y, scale, i, amount, gap, de) {
   let index = 0;
   const traces = [];
   if (i) {
-    // Bridge with abutments and the first and last walkable bays.
-    for (let side of [-1, 1]) {
-      traces.push([side * 342, -18, side * 288, -15, side * 244, 30, side * 225, 107, side * 171, 152]);
-      traces.push([side * 184, 10, side * 254, 10, side * 246, 93, side * 171, 122, side * 184, 10]);
-      for (let j = 0; j < 5; j++) traces.push([side * (185 - j), 25 + j * 18, side * (251 - j * 4), 25 + j * 18]);
-      traces.push([side * 286, -4, side * 202, -4, side * 202, 9, side * 286, 9, side * 286, -4]);
-      for (let j = 0; j < 4; j++) {
-        const a = side * j * 78;
-        traces.push([a, -5, a, -85, a + 8, -85, a + 8, -5]);
-        traces.push([a, -7, a + (side * 78), -78]);
+    // A detail of the deck, four railing bays above one beam.
+    // The broken edges carry on past the sheet, as in Nora's drawing.
+    for (const side of [-1, 1]) {
+      traces.push([side * 318, -4, side * 202, -4, side * 202, 19, side * 318, 19]);
+      traces.push([side * 308, -104, side * 328, -52, side * 309, -44, side * 329, 33]);
+      traces.push([side * 288, -104, side * 308, -52, side * 289, -44, side * 309, 33]);
+      traces.push([side * 315, 83, side * 226, 53, side * 153, 37, side * 69, 24, 0, 20]);
+      traces.push([side * 315, 103, side * 226, 73, side * 153, 57, side * 69, 44, 0, 40]);
+      for (let j = 0; j < 3; j++) {
+        const a = side * j * 101;
+        traces.push([a - 4, -5, a - 4, -85, a + 4, -85, a + 4, -5]);
+        traces.push([a, -7, a + (side * 101), -78]);
       }
     }
     traces.push([-322, -74, 321, -74, 321, -83, -322, -83, -322, -74]);
     for (let j = 0; j < 3; j++) traces.push([-141 + j * 37, 112 + j * 16, -24 + j * 37, 112 + j * 16, -12 + j * 37, 107 + j * 16, 86 + j * 37, 107 + j * 16]);
   } else {
-    // Open-sided covered market.
+    // Open-sided shed and the workbench under its roof. The village will
+    // face this same choice again in the last film.
     traces.push([-291, 7, 0, -180, 297, 7], [-264, 13, 0, -157, 265, 13]);
     for (let j = -5; j <= 5; j++) traces.push([j * 40, -146 + Math.abs(j) * 25, j * 40, -10]);
     for (let side of [-1, 1]) {
@@ -359,14 +372,14 @@ function elevation(c, x, y, scale, i, amount, gap, de) {
     if (k < 1) spark(c, path.at(-2), path.at(-1), 13, cream);
   }
   c.globalAlpha *= smooth(amount * 4 - 2);
-  const title = i ? de ? "Steg" : "Footbridge" : de ? "Markthalle" : "Market hall";
+  const title = i ? de ? "Steg · Detail" : "Bridge detail" : de ? "Schuppen" : "Shed";
   letter(c, title, 0, -257, 58, i ? moss : cream, 423, sans);
   line(c, [-217, -216, 217, -216], i ? moss : cream, 1.2);
   c.setLineDash([12, 9]);
   box(c, -202, -4, 404, 24, 1, sun, 3.2);
   c.setLineDash([]);
-  if (gap > 0) {
-    c.globalAlpha *= gap;
+  if (placed < 0.25 && gap > 0) {
+    c.globalAlpha *= gap * (1 - smooth(placed * 4));
     box(c, -201, -2, 402, 21, 1, "#ffc3605c");
     for (const sign of [-1, 1]) {
       const a = sign * 201;
@@ -374,18 +387,27 @@ function elevation(c, x, y, scale, i, amount, gap, de) {
       line(c, [a - 11, 243, a + 11, 230], sun, 4);
     }
     line(c, [-221, 236, 221, 236], sun, 1.9);
-    letter(c, "6 m", 0, 283, 56, sun, 130, serif);
+    letter(c, de ? "1 Balken" : "1 beam", 0, 283, 51, sun, 296, serif);
+  }
+  if (placed > 0.75) {
+    c.globalAlpha = smooth(placed * 4 - 3);
+    letter(c, i ? de ? "jetzt" : "now" : de ? "später" : "later", 0, 283, 56, i ? moss : cream, 296, serif);
   }
   c.restore();
 }
 
-function timber(c, x, y, size) {
+function timber(c, x, y, size, fitted) {
   const d = random(413);
   c.save();
   c.translate(x, y);
   c.scale(size, size);
-  c.rotate(-0.027);
-  glow(c, -4, 42, 565, "#03101acc", "transparent", 69);
+  c.rotate(-0.027 * (1 - fitted));
+  if (fitted < 1) {
+    c.save();
+    c.globalAlpha *= 1 - fitted;
+    glow(c, -4, 42, 565, "#03101acc", "transparent", 69);
+    c.restore();
+  }
   const grain = colors(c.createLinearGradient(0, -38, 0, 39), [[0, "#ebb571"], [0.64, "#cc8441"], [1, "#925331"]]);
   plane(c, [-356, -21, 329, -21, 329, 32, -356, 32], grain);
   plane(c, [-356, -21, -324, -44, 361, -44, 329, -21], "#ffdf9a");
@@ -419,9 +441,9 @@ function timber(c, x, y, size) {
   c.restore();
 }
 
-export function blueprint({ c, w, h, tall, cache, t }, s, de) {
+export function blueprint({ c, w, h, tall, cache, t }, s, de, letters = 1) {
   const mid = w / 2, dx = min(w * 0.247, 443);
-  const scale = min(dx / 373, h / 1200);
+  const drawingScale = min(dx / 373, h / 1200);
   cache("paper", (g) => {
     g.fillStyle = colors(g.createLinearGradient(0, 0, 0, h), [[0, "#091729"], [0.53, "#16536b"], [1, "#081327"]]);
     g.fillRect(0, 0, w, h);
@@ -441,15 +463,24 @@ export function blueprint({ c, w, h, tall, cache, t }, s, de) {
     }
     tooth(g, w, h, 0.053);
   });
-  const title = de ? "Österreichische Schule" : "Austrian school";
-  const subtitle = s.wood > 0.39 ? de ? "Zwei Pläne, ein Balken" : "Two plans, one beam"
+  const title = de ? "Zwei günstige Kredite" : "Two low-interest loans";
+  const delay = s.delay ?? 0;
+  const place = s.place ?? 0;
+  const subtitle = delay > 0.55 ? de ? "Wenn der Schuppen wartet" : "If the shed can wait"
+    : s.wood > 0.39 ? de ? "Zwei Pläne, ein Balken" : "Two plans, one beam"
     : de ? "Wofür reicht das Material?" : "Are there enough materials?";
+  c.save();
+  c.globalAlpha *= letters;
   letter(c, title.toUpperCase(), mid, h * 0.089, tall ? 29 : 21, moss, 0.8 * w, sans);
   letter(c, subtitle, mid, h * 0.16, tall ? 59 : 45, cream, w * 0.9);
+  c.restore();
   const y = h * 0.473;
   for (let i = 0; i < 2; i++) {
     const x = mid + (i ? 1 : -1) * dx;
-    elevation(c, x, y, scale, i, i ? s.right : s.left, s.gaps, de);
+    c.save();
+    if (!i) c.globalAlpha *= 1 - delay * 0.5;
+    elevation(c, x, y, drawingScale, i, i ? s.right : s.left, s.gaps, de, place);
+    c.restore();
   }
   if (s.wood > 0) {
     c.save();
@@ -462,13 +493,27 @@ export function blueprint({ c, w, h, tall, cache, t }, s, de) {
       const draw = s.trace;
       const offset = isCalm ? 0 : 17 * t;
       c.save();
-      c.globalAlpha *= draw;
+      c.globalAlpha *= draw * (i < 0 ? 1 - delay : 1 - smooth(place * 4));
       c.setLineDash([7, 9]);
       c.lineDashOffset = offset;
-      arc(c, mid + i * scale * 309, Y - 23, bx + i * 143, Y - 10, bx + i * min(180, 0.19 * w), y + 6, sun + "a8", 2.4);
+      arc(c, mid + i * scale * 309, Y - 23, bx + i * 227 * drawingScale, Y - 10, bx + i * 201 * drawingScale, y + 8 * drawingScale, sun + "a8", 2.4);
       c.restore();
     }
-    timber(c, mid, Y, scale);
+    // The grain and both knots follow the same piece of wood. As the
+    // drawing takes over, only its projection changes to fit the plan.
+    const inset = min(1, place * 1.65);
+    const targetY = y + 10 * drawingScale;
+    const targetScale = drawingScale * 402 / 717;
+    if (isCalm) {
+      // Fade through the drawing with only one beam visible at a time.
+      c.globalAlpha *= Math.abs(1 - place * 2);
+      if (place < 0.5) timber(c, mid, Y, scale, 0);
+      else timber(c, mid + dx, targetY, targetScale, 1);
+    } else {
+      const along = smooth(min(1, place * 1.42));
+      const height = mix(Y, targetY, smooth(max(0, (place - 0.18) / 0.82)));
+      timber(c, mid + dx * along, height, mix(scale, targetScale, inset), place);
+    }
     c.restore();
   }
 }

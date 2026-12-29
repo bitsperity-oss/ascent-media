@@ -1,20 +1,28 @@
 {
  "en": {
   "slow": {
-   "line": "Tomás puts a warm loaf on the counter. The average wait for a new Bitcoin block is ten minutes. Space in each block is limited. The whole world shares it.",
-   "seconds": 10.43
+   "line": "Paid. It took Ida just seconds to buy her bread. A new page in Bitcoin’s ledger is called a block. One appears every ten minutes on average. How can both be true?",
+   "seconds": 12.07
   },
   "idea": {
-   "line": "Two people lock bitcoin into a channel. They can change their shares over and over. When they close it together, Bitcoin records the final split. Channels like these form the Lightning Network.",
-   "seconds": 12.82
+   "line": "This is Lightning. Two people lock bitcoin into a channel. They can change their shares over and over. When they close it together, Bitcoin records the final balances.",
+   "seconds": 11.34
+  },
+  "network": {
+   "line": "Channels like these form a network. Ida and Tomás even have a direct channel. Look at who owns what in it.",
+   "seconds": 7.87
   },
   "bank": {
    "line": "There are twelve points of light in the channel. Tomás has ten and Ida has two. The loaf costs five. Which of them can send five right now?",
    "seconds": 10.46
   },
   "route": {
-   "line": "Tomás could. Ida is three short. That’s liquidity. What matters is how much can move in the right direction. But there’s another way through.",
-   "seconds": 9.23
+   "line": "Tomás could. Ida is three short. What matters is how much can move in the right direction. That’s liquidity.",
+   "seconds": 8.2
+  },
+  "second": {
+   "line": "But there’s another way. In her channel to the first stop Ida has nine points. She can use seven here. Five for bread and, in this example, two for the detour.",
+   "seconds": 11.21
   },
   "problem": {
    "line": "The other route runs through two strangers. What stops the first one from just keeping the money?",
@@ -25,54 +33,58 @@
    "seconds": 8.66
   },
   "stepTwo": {
-   "line": "Ida locks up seven points of light. The first stop locks up six of its own. The second locks up five for Tomás. All three locks open to the same secret.",
-   "seconds": 10.25
+   "line": "Ida locks up seven of her nine points. The first stop locks up six of its own. The second locks up five for Tomás. All three locks open with the same secret.",
+   "seconds": 10.77
   },
   "stepThree": {
-   "line": "Tomás opens the last box and gets his five. Now his neighbour knows the secret. He claims six. And the one before him gets seven.",
-   "seconds": 9.46
+   "line": "Tomás reveals the secret and gets his five. Now his neighbour knows it. He claims six. And the one before him gets seven.",
+   "seconds": 8.34
   },
   "fees": {
-   "line": "Each stop receives one more point than it passes on. That’s its fee. The balances in the channels have shifted. The total in each channel is unchanged.",
-   "seconds": 10.82
+   "line": "Each stop gets one more point than it gives up. Its fee. We’ve made the fees extra large so you can see them. The balances change. The total in each channel stays the same.",
+   "seconds": 13.2
   },
   "safe": {
-   "line": "What if the payment fails? Without the secret the box stays locked. If someone drops out, the parties can release the funds. In a dispute they may have to wait for time limits to expire.",
-   "seconds": 12.73
-  },
-  "time": {
-   "line": "The deadline at the bakery comes first. That leaves the previous stop time to use the secret to claim its money. It can go to the Bitcoin network if necessary.",
-   "seconds": 10.22
+   "line": "What if Tomás never reveals the secret? The box stays locked. If someone drops out, the parties can release the funds. In a dispute they have to wait for deadlines.",
+   "seconds": 10.68
   },
   "quick": {
-   "line": "Here’s what Ida sees. She scans the invoice and confirms. A few seconds later the bread is paid for.",
-   "seconds": 7.18
+   "line": "Back at the counter. Ida scans the invoice and confirms. A few seconds later the bread is paid for. No new block was needed.",
+   "seconds": 8.11
   },
   "take": {
-   "line": "The payment goes forward. Confirmation runs back. That’s how Ida can pay through strangers when she finds a route with enough room.",
-   "seconds": 7.66
+   "line": "Promises travel forward. The secret that fulfils them travels back.",
+   "seconds": 5.24
   },
   "next": {
-   "line": "And who gets to know what Ida bought?",
-   "seconds": 2.27
+   "line": "How private can a payment on your phone be?",
+   "seconds": 2.66
   }
  },
  "de": {
   "slow": {
-   "line": "Tomás legt das warme Brot auf den Tresen. Bis zum nächsten Bitcoin-Block vergehen im Mittel zehn Minuten. Der Platz im Block ist begrenzt. Und alle teilen ihn sich.",
-   "seconds": 9.55
+   "line": "Bezahlt. Ida hat für ihr Brot nur ein paar Sekunden gebraucht. Im Zahlungsbuch von Bitcoin heißt eine neue Seite Block. Im Schnitt kommt alle zehn Minuten eine dazu. Wie passt das zusammen?",
+   "seconds": 11.17
   },
   "idea": {
-   "line": "Zwei Menschen legen Bitcoin in einem Kanal fest. Sie können ihre Anteile immer wieder neu aufteilen. Beim gemeinsamen Schließen kommt der Endstand ins Bitcoin-Buch. Solche Kanäle bilden das Lightning-Netz.",
-   "seconds": 11.38
+   "line": "Das ist Lightning. Zwei Menschen legen Bitcoin in einem Kanal fest. Sie können ihre Anteile immer wieder neu aufteilen. Beim gemeinsamen Schließen kommt der Endstand ins Bitcoin-Buch.",
+   "seconds": 10.25
+  },
+  "network": {
+   "line": "Solche Kanäle bilden ein Netz. Ida und Tomás haben sogar einen direkten Kanal. Schau, wem dort wie viel gehört.",
+   "seconds": 7.07
   },
   "bank": {
    "line": "Zwölf Lichtpunkte im Kanal. Zehn gehören Tomás und zwei gehören Ida. Das Brot kostet fünf. Wer von beiden kann gerade fünf verschicken?",
    "seconds": 10.03
   },
   "route": {
-   "line": "Tomás könnte es. Ida fehlen drei. Das ist Liquidität. Entscheidend ist, wie viel in die richtige Richtung fließen kann. Aber da ist noch ein Weg.",
-   "seconds": 9.05
+   "line": "Tomás könnte es. Ida fehlen drei. Entscheidend ist, wie viel in die richtige Richtung fließen kann. Das nennt man Liquidität.",
+   "seconds": 8.09
+  },
+  "second": {
+   "line": "Aber da ist noch ein Weg. Im Kanal zur ersten Station hat Ida neun Punkte. Hier kann sie sieben einsetzen. Fünf fürs Brot und in diesem Beispiel zwei für den Umweg.",
+   "seconds": 10.66
   },
   "problem": {
    "line": "Auf dem Umweg liegen zwei fremde Stationen. Was hält die erste davon ab, das Geld einfach zu behalten?",
@@ -83,36 +95,32 @@
    "seconds": 9.19
   },
   "stepTwo": {
-   "line": "Ida legt sieben Lichtpunkte unter Verschluss. Die erste Station bindet sechs eigene. Die zweite fünf für Tomás. Alle drei Schlösser passen zum gleichen Geheimnis.",
-   "seconds": 9.4
+   "line": "Ida legt sieben ihrer neun Punkte unter Verschluss. Die erste Station bindet sechs eigene. Die zweite fünf für Tomás. Alle drei Schlösser passen zum gleichen Geheimnis.",
+   "seconds": 9.8
   },
   "stepThree": {
-   "line": "Tomás öffnet die letzte Kiste und bekommt seine fünf. Jetzt kennt sein Nachbar das Geheimnis. Er holt sich sechs. Und die Station davor bekommt sieben.",
-   "seconds": 8.36
+   "line": "Tomás gibt das Geheimnis preis und bekommt seine fünf. Jetzt kennt es sein Nachbar. Er holt sich sechs. Und die Station davor bekommt sieben.",
+   "seconds": 8.01
   },
   "fees": {
-   "line": "Jede Station erhält einen Punkt mehr, als sie weitergibt. Das ist ihre Gebühr. Die Anteile in den Kanälen haben sich verschoben. Die Summe in jedem Kanal ist gleich geblieben.",
-   "seconds": 10.1
+   "line": "Jede Station bekommt einen Punkt mehr, als sie abgibt. Ihre Gebühr. Wir haben sie extra groß gezeichnet. Die Anteile verschieben sich. Die Summe in jedem Kanal bleibt gleich.",
+   "seconds": 10.74
   },
   "safe": {
-   "line": "Was passiert bei einem Abbruch? Ohne das Geheimnis bleibt die Kiste zu. Steigt jemand aus, können die Beteiligten die Beträge wieder freigeben. Im Streitfall müssen sie Fristen abwarten.",
-   "seconds": 10.15
-  },
-  "time": {
-   "line": "Die Frist bei Tomás endet zuerst. So hat die Station davor noch Zeit, mit dem Geheimnis das eigene Geld einzufordern. Zur Not direkt auf Bitcoin.",
-   "seconds": 9.37
+   "line": "Und wenn Tomás das Geheimnis gar nicht verrät? Die Kiste bleibt zu. Steigt jemand aus, können die Beteiligten die Beträge wieder freigeben. Im Streitfall müssen sie Fristen abwarten.",
+   "seconds": 10.44
   },
   "quick": {
-   "line": "Ida sieht davon nur das hier. Sie scannt die Rechnung und bestätigt. Ein paar Sekunden später ist das Brot bezahlt.",
-   "seconds": 6.43
+   "line": "Zurück an der Theke. Ida scannt die Rechnung und bestätigt. Ein paar Sekunden später ist das Brot bezahlt. Kein neuer Block war nötig.",
+   "seconds": 8.36
   },
   "take": {
-   "line": "Das Geld geht nach vorn. Die Bestätigung läuft zurück. So kann Ida über Fremde bezahlen, sobald sie einen passenden Weg findet.",
-   "seconds": 7.53
+   "line": "Nach vorn laufen die Zusagen. Zurück kommt das Geheimnis, das sie einlöst.",
+   "seconds": 4.64
   },
   "next": {
-   "line": "Und wer erfährt dabei, was Ida gekauft hat?",
-   "seconds": 2.2
+   "line": "Wie privat kann eine Zahlung mit dem Handy eigentlich sein?",
+   "seconds": 2.95
   }
  }
 }

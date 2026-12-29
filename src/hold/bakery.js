@@ -80,7 +80,7 @@ function convection(c, strength, time) {
   }
 }
 
-function inside(c, w, h, state, time, de, cache) {
+export function inside(c, w, h, state, time, de, cache) {
   const size = min(w * 0.91, h * 0.97);
   const x = w / 2, y = h * 0.42;
   cache("brick", (g) => {
@@ -100,7 +100,7 @@ function inside(c, w, h, state, time, de, cache) {
   c.restore();
 }
 
-function batch(c, w, h, state, de, cache) {
+export function batch(c, w, h, state, de, cache, figures) {
   const side = w / h >= 1.2;
   const { extra, spent, compare, lower } = state;
   const dx = min(w * (side ? 0.039 : 0.073), h * (side ? 0.071 : 0.038));
@@ -108,7 +108,7 @@ function batch(c, w, h, state, de, cache) {
   const x0 = w / 2 - (side ? 11.46 : 4.64) * dx;
   const y0 = h * (side ? 0.451 : 0.302) - dx * (side ? 3.16 : 4.61);
   const count = oven.initial + Math.round(extra * (oven.improved - oven.initial));
-  const amount = de ? "1.000 Münzen" : "1,000 coins";
+  const amount = de ? "1.000 €" : "€1,000";
   const label = de ? " Brote" : " loaves";
   const x = w / 2 + (side ? dx * 7.72 : 0);
   const y = h * (side ? 0.45 : 0.655);
@@ -136,6 +136,7 @@ function batch(c, w, h, state, de, cache) {
     box(c, x, y, 5.22 * dx, (side ? 3.64 : 3.83) * dx, dx * 0.18, "#ffcf74c4", dx * 0.037);
     for (let i = oven.initial; i < count; i++) put(c, i, true);
   }
+  if (figures) return figures({ x, y, size, dx, count, side });
   if (!compare) {
     letter(c, count + label, x, y - size * (side ? 0.86 : 0.42), size * 1.24, paper);
     if (spent) {
@@ -150,7 +151,7 @@ function batch(c, w, h, state, de, cache) {
     const spend = de ? "1.000" : "1,000";
     const top = side ? y - size * 2.67 : y - size * 0.76;
     letter(c, de ? "Preis pro Brot" : "Price per loaf", x, top, size * 0.9, paper, dx * 8.7, sans);
-    const row = (n) => spend + " ÷ " + n + " = " + perLoaf(n);
+    const row = (n) => (de ? spend + " €" : "€" + spend) + " ÷ " + n + " = " + (de ? perLoaf(n) + " €" : "€" + perLoaf(n));
     letter(c, row(oven.initial), x, top + size * (side ? 2 : 1.2), size, paper, dx * 8.8);
     if (lower > 0) {
       c.globalAlpha *= lower;
@@ -160,35 +161,53 @@ function batch(c, w, h, state, de, cache) {
   }
 }
 
-function supper(c, w, h, de, fifth, time) {
+// In “Hold This” the audience counts before the answer. When the same
+// loaves return in “How Money Breaks”, the price is already known.
+export function supper(c, w, h, de, fifth, time, count = null) {
+  const present = count ?? fifth;
   const side = w >= h * 1.28;
   const size = min(w * (side ? 0.164 : 0.29), h * (side ? 0.32 : 0.23));
   const x = w / 2, y = h * (side ? 0.45 : 0.456);
   const original = inBasket(oven.initial), final = inBasket(oven.improved);
   const font = min(0.06 * w, 0.067 * h);
   const high = side ? y - 0.8 * size : y - 1.04 * size;
-  letter(c, de ? "Idas 40 Münzen" : "Ida’s 40 coins", x, high, font * 1.08, paper);
+  letter(c, de ? "Idas " + oven.purse + " €" : "Ida’s €" + oven.purse, x, high, font * 1.08, paper);
   for (let i = 0; i < final; i++) {
     const last = i === final - 1;
     const u = size * (side ? i - 2 : i < 2 ? i - 0.5 : i - 3);
     const v = side ? 0 : (i < 2 ? -0.31 : 0.42) * size;
-    const px = x + u, py = y + v;
-    if (last && !fifth) continue;
+    const centreFour = count !== null && !isCalm && !last && (side || i >= 2);
+    const px = x + u + (centreFour ? (1 - present) * size * 0.5 : 0), py = y + v;
+    if (last && !present) continue;
     c.save();
     if (last) {
-      c.globalAlpha *= fifth;
+      c.globalAlpha *= present;
+      c.save();
+      if (count !== null) c.globalAlpha *= fifth;
       glow(c, px, py, size * 0.94, "#ffd36b80");
       spark(c, px + 0.29 * size, py - 0.31 * size, size * 0.085, "#ffecab");
-      if (!isCalm) c.translate(0, -size * 0.21 * (1 - fifth));
+      c.restore();
+      if (!isCalm) c.translate(0, -size * 0.21 * (1 - present));
     }
     loaf(c, px, py, 0.97 * size, sin(i * 83.1) * 0.19, i);
     if (last) steam(c, px, py - size * 0.16, size, time);
     c.restore();
   }
   const bread = de ? " Brote" : " loaves";
-  const table = (fifth < 0.5 ? original + " × " + perLoaf(oven.initial) : final + " × " + perLoaf(oven.improved)) + " = " + oven.purse;
+  const euros = (n) => de ? n + " €" : "€" + n;
+  const table = (fifth < 0.5 ? original + " × " + euros(perLoaf(oven.initial)) : final + " × " + euros(perLoaf(oven.improved))) + " = " + euros(oven.purse);
   const bottom = y + (side ? 0.63 : 1.03) * size;
-  letter(c, table, x, bottom, font, gold);
+  if (count === null || count === 0 || fifth === 1) {
+    letter(c, table, x, bottom, font, gold);
+  } else {
+    const price = euros(perLoaf(oven.improved));
+    const per = de ? "Heute · " + price + " pro Brot" : "Today · " + price + " per loaf";
+    const note = count < 0.5 || fifth >= 0.5 ? table : per;
+    c.save();
+    c.globalAlpha *= Math.abs(1 - 2 * (fifth > 0 ? fifth : count));
+    letter(c, note, x, bottom, font, gold, w * 0.9);
+    c.restore();
+  }
   if (fifth > 0) {
     c.save();
     c.globalAlpha *= fifth;
@@ -198,7 +217,7 @@ function supper(c, w, h, de, fifth, time) {
 }
 
 export function bakery(film, words) {
-  const state = { air: 0, flour: 0, list: 0, extra: 0, spent: 0, compare: 0, lower: 0, kitchen: 0, fifth: 0 };
+  const state = { air: 0, flour: 0, list: 0, extra: 0, spent: 0, compare: 0, lower: 0, kitchen: 0, count: 0, fifth: 0 };
   const shot = print(film, "loaves", ({ c, w, h, t, cache }) => {
     const de = words.language === "de";
     const { list, kitchen, fifth } = state;
@@ -218,8 +237,10 @@ export function bakery(film, words) {
       c.restore();
     };
     pass(1 - list, () => inside(c, w, h, state, time, de, cache));
-    pass(list * (1 - kitchen), () => batch(c, w, h, state, de, cache));
-    pass(kitchen, () => supper(c, w, h, de, fifth, time));
+    // Give the counter a beat between the two calculations. On a
+    // phone the price per loaf and the family budget share a baseline.
+    pass(list * Math.max(0, 1 - 2 * kitchen), () => batch(c, w, h, state, de, cache));
+    pass(Math.max(0, 2 * kitchen - 1), () => supper(c, w, h, de, fifth, time, state.count));
   });
   return { ...shot, state };
 }

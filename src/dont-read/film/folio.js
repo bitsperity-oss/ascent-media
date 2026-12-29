@@ -1,4 +1,4 @@
-// The book by the river. Printed ink stays fixed in page coordinates.
+// The book of worlds. Printed ink stays fixed in page coordinates.
 // A branch and a flock between the late sun and the window throw their
 // shadows on the paper. The word under the last bird is the first tear.
 import { isCalm, mix, random, smooth, tau } from "../../../shared/together/print.js";
@@ -14,16 +14,22 @@ const ink = surface(1200, 1440);
 const tree = surface(1024, 1024);
 const flight = surface(512, 512);
 
+export function captionBird(de) {
+  const { c, image } = ink;
+  c.clearRect(0, 1252, 1200, 188);
+  c.textAlign = "center";
+  c.fillStyle = "#342c26";
+  c.font = 'italic 400 58px Fraunces, serif';
+  c.fillText(de ? "Star  ·  Sturnus vulgaris" : "Starling  ·  Sturnus vulgaris", 600, 1320);
+  image.needsUpdate = true;
+}
+
 export async function printBird() {
   const bird = new Image();
   bird.src = "starling.webp";
   await Promise.all([bird.decode(), document.fonts.load('400 54px Fraunces')]);
   const { c, image } = ink;
   c.drawImage(bird, 73, 24, 1054, 1054 * bird.naturalHeight / bird.naturalWidth);
-  c.textAlign = "center";
-  c.fillStyle = "#342c26";
-  c.font = 'italic 400 62px Fraunces, serif';
-  c.fillText("Sturnus vulgaris", 600, 1320);
   c.lineWidth = 2;
   c.strokeStyle = "#947548";
   for (const x of [190, 686]) {
@@ -93,7 +99,7 @@ const flock = (() => {
   }));
 })();
 
-// The shadow is a projection. It only appears during the question. The
+// The shadow is a projection during the opening wish. The
 // three-dimensional birds on the following page use their own flight rules.
 function silhouettes(u, time) {
   const { c, image } = flight;
@@ -111,34 +117,91 @@ function silhouettes(u, time) {
     c.rotate(heading);
     c.scale(b.span, b.span);
     c.globalAlpha = smooth(t * 7) * smooth(a * 6);
-    // Head, bill, the tapered tail and the two pointed wings.
-    c.beginPath();
-    c.moveTo(.76, 0);
-    c.lineTo(.46, -.09);
-    c.quadraticCurveTo(.36, -.22, .13, -.15);
-    c.lineTo(-.72, -.085);
-    c.lineTo(-.72, .10);
-    c.quadraticCurveTo(.21, .22, .46, .09);
-    c.closePath();
-    c.fill();
-    for (const s of [1, -1]) {
-      const reach = s * (.70 + .33 * beat);
-      c.beginPath();
-      c.moveTo(-.37, 0);
-      c.quadraticCurveTo(-.1, reach * .51, -.51 - beat * .12, reach);
-      c.quadraticCurveTo(.28, reach * .58, .25, 0);
-      c.fill();
-    }
+    starling(c, beat);
     c.restore();
   }
   image.needsUpdate = true;
 }
 
+function starling(c, beat) {
+  // Head, bill, the tapered tail and the two pointed wings.
+  c.beginPath();
+  c.moveTo(.76, 0);
+  c.lineTo(.46, -.09);
+  c.quadraticCurveTo(.36, -.22, .13, -.15);
+  c.lineTo(-.72, -.085);
+  c.lineTo(-.72, .10);
+  c.quadraticCurveTo(.21, .22, .46, .09);
+  c.closePath();
+  c.fill();
+  for (const s of [1, -1]) {
+    const reach = s * (.70 + .33 * beat);
+    c.beginPath();
+    c.moveTo(-.37, 0);
+    c.quadraticCurveTo(-.1, reach * .51, -.51 - beat * .12, reach);
+    c.quadraticCurveTo(.28, reach * .58, .25, 0);
+    c.fill();
+  }
+}
+
+// The same birds cross the unprinted part of the sheet. For the first
+// time they part around a single long-winged shadow. It leaves the space
+// for the question. No cut or change to the timing of the paper rustle.
+function passThrough(u, time) {
+  const { c, image } = flight;
+  c.clearRect(0, 0, 512, 512);
+  const a = isCalm ? .54 : u;
+  const centre = 256 + Math.sin((a - .08) * 4.4) * 40 - 20;
+  const front = 495 - 421 * a;
+  for (const [i, bird] of flock.entries()) {
+    const t = a * 1.17 - bird.lag;
+    const side = i % 2 ? 1 : -1;
+    const split = smooth((a - .21 - bird.lag * .6) / .37);
+    const x = 256 + bird.side * 1.45 + side * (26 + split * (83 + 75 * bird.lag));
+    const y = 316 - t * 285 + 21 * Math.sin(t * 7 + bird.phase);
+    const lean = side * (.24 + .88 * Math.sin(split * Math.PI)) + .15 * Math.cos(t * 4 + bird.phase);
+    c.save();
+    c.translate(x, y);
+    c.rotate(-Math.PI / 2 + lean);
+    c.scale(bird.span * .86, bird.span * .86);
+    c.globalAlpha = .67 * smooth(y / 110) * smooth((510 - y) / 86);
+    starling(c, Math.sin(time * bird.rate + bird.phase));
+    c.restore();
+  }
+
+  c.save();
+  c.translate(centre, front);
+  c.rotate(.31 * Math.cos((a - .08) * 4.4));
+  c.globalAlpha = .97;
+  const scale = 40 + 35 * smooth((a - .12) / .65);
+  c.scale(scale, scale);
+  // Foreshortening in a bank, long pointed primaries and a narrow fan.
+  for (const side of [-1, 1]) {
+    c.save();
+    c.scale(side * (.95 + side * .06 * Math.sin(6 * a)), 1);
+    c.beginPath();
+    c.moveTo(-.01, -.68);
+    c.bezierCurveTo(.12, -.69, .14, -.56, .15, -.41);
+    c.bezierCurveTo(.52, -.53, .9, -.48, 1.4, .11);
+    c.quadraticCurveTo(1.09, -.04, .81, .02);
+    c.quadraticCurveTo(.54, .12, .17, .05);
+    c.lineTo(.12, .31);
+    c.lineTo(.18, .72);
+    c.quadraticCurveTo(.09, .78, -.01, .77);
+    c.closePath();
+    c.fill();
+    c.restore();
+  }
+  c.restore();
+  image.needsUpdate = true;
+}
+
+const crossing = { value: new THREE.Vector4() };
 const binding = { value: new THREE.Vector4() };
 const sun = { value: new THREE.Vector4(1, 0, 0, 0) };
 const key = { value: new THREE.Vector4() };
 export const folio = {
-  binding, sun, starlingAt: key,
+  binding, sun, crossing, starlingAt: key,
   engraving: { value: ink.image }, branches: { value: tree.image }, passage: { value: flight.image },
 };
 
@@ -153,10 +216,16 @@ export function bookSize(sheet) {
   return { y, height, half, width };
 }
 
-export function throughWindow(time, question, opened, leaf, paints) {
+export function throughWindow(time, question, opened, leaf, paints, flightTime, turn, blank, span) {
   const t = isCalm ? 0 : time;
-  const pass = isCalm ? 0 : smooth((question + .55) / 8.6);
+  // The shadows accompany the very first mention of the flock. The reflection
+  // still settles on the type just as the camera reaches the right page.
+  const pass = isCalm ? 0 : smooth((flightTime + .55) / 8.6);
   if (paints && pass > 0 && pass < 1) silhouettes(pass, t);
+  const across = (turn - .88) / 4.12;
+  const light = smooth(across * 5.2) * smooth((1 - across) * 4.1);
+  if (paints && light > 0) passThrough(across, t);
+  crossing.value.set(0, blank, span * 1.24, light);
   sun.value.set((1 - smooth(opened * 1.6)) * (1 - leaf), t, pass > 0 && pass < 1 ? 1 : 0,
     smooth((question - 4.5) / 2.6));
 }
@@ -169,7 +238,9 @@ export function readAcross(desk, aspect, word, elapsed, doubt) {
   const portrait = Math.max(2.42 * half, 1.92 * half / Math.max(.32, aspect));
   const first = mix(half * 2.28, half * 4.42, spread);
   const opening = mix(portrait, Math.max(height * 1.16, first / aspect), smooth((aspect - .62) / .42));
-  const across = isCalm ? 1 : smooth((elapsed - .65) / 6.8);
+  // In reduced motion, cut between two stills. Starting on the
+  // second still used to hide the starling entirely on a phone.
+  const across = isCalm ? Number(doubt >= 0) : smooth((elapsed - .65) / 6.8);
   const close = isCalm ? 0 : smooth((doubt + 1.7) / 10.1);
   const reading = Math.max(height * .965, (half * 2 - 3.6) / aspect);
   const study = Math.max(19.2, (half * 2 - 5.3) / aspect);
@@ -184,13 +255,19 @@ export function readAcross(desk, aspect, word, elapsed, doubt) {
 // All distances below are in em on the flat sheet. Light and wear belong
 // to the material, so they remain registered as the camera gets closer.
 export const DESK = `
-uniform vec4 binding, sun, starlingAt;
+uniform vec4 binding, sun, crossing, starlingAt;
 uniform sampler2D engraving, branches, passage;
 float roundRect(vec2 p, vec2 span, float r) {
   vec2 q = abs(p) - span + r;
   return length(max(q, vec2(0.))) + min(max(q.x, q.y), 0.) - r;
 }
 vec3 oldBook(vec3 base, vec2 p) {
+  if (crossing.w > 0.) {
+    vec2 uv = (p - crossing.xy) / crossing.z + .5;
+    float edge = max(abs(uv.x - .5), abs(uv.y - .5));
+    float shadow = textureLod(passage, uv, 1.94).a * (1. - smoothstep(.44, .5, edge));
+    return base * (1. - crossing.w * shadow * vec3(.63,.55,.44));
+  }
   if (sun.x <= 0.) return base;
   float t = sun.y, w = binding.x, h = binding.y;
   vec2 page = p - vec2(-w, binding.z);

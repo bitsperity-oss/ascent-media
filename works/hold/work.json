@@ -5,12 +5,12 @@
     "de": "Halt das mal"
   },
   "summary": {
-    "en": "Three letters stay on the table. Later a fifth loaf appears. How can someone else’s invention reach Ida’s kitchen?",
-    "de": "Drei Briefe bleiben liegen. Später liegt ein fünftes Brot auf dem Tisch. Wie kommt der Fortschritt einer anderen Person bei Ida an?"
+    "en": "Ida saved for 19 stamps. Now she’s three short. How much will an afternoon’s pay buy when she retires?",
+    "de": "Ida hat für 19 Briefmarken gespart. Jetzt fehlen drei. Was bleibt im Alter von einem Nachmittag Arbeit?"
   },
   "description": {
-    "en": "Ida counts stamps. German postal rates and a price index show how purchasing power changes over time. Ice melts in an open hand.\n\nThen an oven maker shares what she knows. A worked example shows how falling prices can bring the gains from productivity to people whose pay stayed the same.",
-    "de": "Ida zählt die Briefmarken. Der deutsche Standardbrief und ein Preisindex zeigen, wie sich Kaufkraft verändert. In einer offenen Hand schmilzt das Eis.\n\nIn einer zweiten Geschichte teilt eine Ofenbauerin ihr Wissen. Ein Rechenbeispiel macht sichtbar, wann sinkende Preise auch Menschen erreichen, deren Lohn gleich geblieben ist."
+    "en": "Letters for Mira, Jonas and Nora are still on Ida’s desk. How much more does she need? German postage rates and a price index show what purchasing power means.\n\nSavings melt in an open hand. An invention in a bakery shows how prices can move the other way.",
+    "de": "Auf Idas Tisch liegen Briefe an Mira, Jonas und Nora. Wie viel fehlt für die drei? Das Porto und der deutsche Verbraucherpreisindex zeigen, wie sich Kaufkraft verändert.\n\nDann schmilzt das Ersparte in einer offenen Hand. Eine Erfindung in der Backstube erzählt, wie der Preis auch in die andere Richtung gehen kann."
   },
   "kind": "film",
   "place": [
@@ -33,7 +33,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 3,
+  "minutes": 3.4,
   "devices": [
     "phone",
     "desktop"

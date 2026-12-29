@@ -21,13 +21,23 @@ export default async function ({ page, work, snap, size }) {
   const order = ["account", "idea", "pick", "number", "fall", "back", "name", "key", "honest", "home"];
   const has = (act) => order.indexOf(act) >= order.indexOf(from);
   if (has("account")) {
+    await line("guess");
+    await when("film.cardsApart > 0.3");
+    await run(0.08, "00-draw-the-card");
+    await when("film.cardsApart === 1");
+    await run(0.77, "00-two");
+    if (await ask("Boolean(film.comparison || film.mine.name)")) throw new Error("Identity revealed before the draw");
     await line("account");
+    if (!await ask("film.card.plane.visible && film.card.light.value === 1")) throw new Error("Missing account under the two prints");
+    await snap("00-from-two-to-one");
     await run(1.0, "01-your-account");
     await when("film.card.state === 'owned'");
     await run(1.2, "02-the-companys");
     await when("film.card.state === 'locked'");
     await run(1, "03-locked");
     for (const [i, seconds] of [1.5, 1.5, 1.6, 1.8].entries()) await run(seconds, `04-sand-${i}`);
+    await line("wish");
+    await run(1.5, "04-wish");
     await line("idea");
     await run(4, "05-idea");
   }
@@ -76,14 +86,28 @@ export default async function ({ page, work, snap, size }) {
     await run(4.6, "23-copy");
     await run(2.6, "24-careful");
     await line("twins");
-    await run(4.5, "24-portraits");
+    await when("film.cardsApart > 0.4");
+    await run(0.07, "24-separate");
+    if (await ask("film.cardsApart === 1")) throw new Error("Missing photographs during the reveal");
+    await when("film.cardsApart === 1");
+    await run(0.43, "24-portraits");
     await line("compare");
-    await run(6.7, "24-match");
+    await run(3.75, "24-breakfast");
+    if (await ask("Boolean(film.comparison)")) throw new Error("The scan has not finished yet");
+    await line("match");
+    await run(1.42, "24-scan");
+    await run(1.65, "24-match");
     if (!(await ask("film.comparison?.filter(Boolean).length === 1"))) throw new Error("Expected one matched identity");
     await line("take");
     await run(3.4, "25-take-home");
     await line("next");
-    await run(2.5, "26-next");
+    await run(1.7, "26-next");
+    if (await ask("film.punctuation > 0")) throw new Error("Too early to single out the question mark");
+    await when("film.punctuation === 1", 10);
+    await run(0.08, "26-punctuation");
+    if (!(await ask("document.querySelector('[data-print=breakfast]')?.style.opacity === '1'"))) {
+      throw new Error("The new message is missing while Amara asks about it");
+    }
     console.log(`  the last line after ${Math.round(await ask("film.time"))} seconds`);
     await when("film.act === 'over' || film.words.isOver", 40);
     await run(0.5, "27-end");

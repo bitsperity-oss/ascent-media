@@ -18,8 +18,9 @@ npm run series
 Open the printed loopback address. Add `?language=de` or `?language=en` to select the language.
 The control bar, optional text, footnotes and reduced motion belong to the native edition. The
 films play through without an exercise or a required tap. A browser may need an initial gesture
-for sound. Episodes 13 and 18 contain bright flashes. Use the system’s reduced motion setting to see
-the gentler native versions.
+for sound. The link under film 17 opens the original falcon game in its own Ascent frame. It
+does not interrupt a continuous screening. Episode 13 contains bright flashes. Use the system’s reduced motion setting to see
+the gentler native version.
 
 For changes, edit the sources and rebuild. A single work can be built with `npm run build -w hold`.
 Use the pinned Playwright browser for the tours and tests.
@@ -67,7 +68,7 @@ injected, so also try the real draft in Brave on iOS with normal settings.
 
 Check on an actual iPhone as well. In Ascent, open the draft of
 `https://github.com/bitsperity-oss/ascent-media/tree/main/works/moonstone` in Safari
-and from the Home Screen. Listen for the opening question about passwords. If the
+and from the Home Screen. Listen for Nora’s greeting and the request for her secret key. If the
 browser asks for a tap, one tap on the speaker should start sound. Try mute, unmute,
 a sentence in the transcript and a return from the background. Listen for a single
 voice each time. The speaker icon reports playback state. Only the listener can
@@ -133,7 +134,7 @@ the timeline. The test harness hides the controls and makes room for optional su
 It uses Chromium’s headless compositor. `ANGLE` selects an ANGLE backend when the default
 `gl-egl` is unavailable.
 
-For a visual study before a full performance, try `SAMPLE=6060-6240 node tools/render.js de morning`.
+For a visual study before a full performance, try `SAMPLE=3650-3830 node tools/render.js de morning`.
 This saves only the requested sequence under `.look/studies/`. Its images and metadata are
 kept separate from the print.
 
@@ -143,7 +144,15 @@ The comparison covers one instant. A `crop=width:height:x:y` beside a score loca
 whose brightness differs by more than 40 levels. Inspect this region at full size too.
 An altered pen stroke can fit in a few thousand pixels of an otherwise matching frame.
 Follow persistent details across the shot, especially a public identifier, a receipt or a
-signature. When necessary record an uninterrupted insert.
+signature. Films 3, 4 and 13 start over after an interruption. In film 3 the knots
+come from one set of signatures and stay on screen into the final scene. In film 4
+the key determines the shape of the stone itself. In film 13
+the flowers on the locks are still visible when new payments light up the bay.
+For films 2, 14 and 16, `resume.js` rewinds to the start of the affected sequence.
+In film 14 the four serial numbers on Ida’s phone stay visible after the mint scene.
+Keep the take running until the camera returns to the house. Without a cue sheet these
+takes start over.
+When necessary record an uninterrupted insert.
 For example, the following frame numbers refer to one take of episode 2. Both ends are inclusive.
 
 ```sh
@@ -178,7 +187,12 @@ python3 -B tools/proof.py de hold
 The default is libx264 at CRF 15. `VIDEO_ENCODER=nvenc` uses the optional NVIDIA encoder at
 QP 14. Both write BT.709 H.264, stereo AAC and a selectable subtitle track. Text also goes to
 `CC/` as UTF-8 WebVTT and SRT. After a captions-only correction, `RECAPTION=1` on the reel
-command copies the original audio and video streams. Repeat the export measurements and proof.
+command copies the original audio and video streams and refreshes the catalogue metadata.
+The fixed subtitle track keeps expressions like “beim letzten Hochwasser” in one cue.
+After grouping the words, the final timing pass can move an internal boundary by up to
+four frames at 25 fps to make a faster phrase easier to read. The first and last frame
+of the spoken line stay fixed.
+Repeat the export measurements and proof.
 
 The proof checks presentation times, decodes every frame and compares embedded and separate
 captions. It also lists dark spans, long holds, abrupt changes and local spikes of light. Check
@@ -234,12 +248,14 @@ runs the film clock without storing any JPEGs and leaves the timing in
 `.look/rehearsals/portrait-de` or `.look/rehearsals/portrait-en`. It can catch a shift
 before a long take. It cannot certify pictures or account for all rendering side effects.
 
+In English film 1, two messages share the narrow valley. The second arrives on
+the wooden note that accompanies the last of the three messages in the wide shot.
 The taller calling card in film 2 gives the sand a longer fall. The portrait direction
 eases the fall and times the hold on the masked number to the next voice entrance.
-On the narrow shore in film 6, the writing spans a different patch of sand. Once the
-tide has erased the last letter, time the quiet pause on the water to the same cue.
-In English, leave two more frames on the finished inscription before the wave arrives.
-The wave, the words and the next camera move retain their own pace.
+On the narrow shore in English film 6, the writing takes one extra frame.
+The stick sets down one frame earlier, leaving every stroke and the tide intact.
+The German shore follows the native clock. In both languages the camera waits
+for the PNG to be decoded from the backup before advancing a frame.
 In German film 9 the camera watches a different neighbour. The moment of agreement
 comes two frames later, so we shorten the following hold. In film 17 the taller page
 takes three more frames to turn. Its final refocus takes 20 frames instead of 23.
@@ -301,8 +317,8 @@ Review the joins in motion as well.
 Each complete film must fit in a single file smaller than 4 GiB. Most shots use an average
 rate per chapter. The foam, light on the seafloor, waterfall, snow and pencil dust get
 additional bits around named dialogue cues. The window moves with the speech in each
-language. On NVENC the historical carousel keeps its moving grain at CQ 14.
-Among CQ 12, 14 and 16 this gave the highest minimum SSIM over the shot in German.
+language. On NVENC the flying chairs and the first part of the carousel’s descent
+use CQ 14. The cut follows the first two numbered steps of the demonstration.
 The other detail shots use CQ 16. With x264 both rates use the same mode
 to preserve the picture parameter set when the streams are joined. The assembler
 compares decoder headers across all segments before joining them. A mean SSIM below 0.965
@@ -370,9 +386,13 @@ With `--print` it also puts the checked handouts in `Kino/Programm-DE.pdf` and
 embedded chapter markers in the final MP4s.
 
 The guide includes a spoken transcript, timed chapter links, readings, source notes, three
-charts and an illustrated glossary of 24 terms. The two BTC/USD tables in `Daten/` provide
-annual volatility and daily log returns. The test examples reconstruct each of the 14 annual
-figures, the trading halt check and both seven-year calendars from those returns.
+charts and an illustrated glossary of 24 terms. On the page for film 17 the viewer can fly the
+falcon from the film. The guide packages `works/starlings/` with its font and notices in
+`17-selbst-fliegen.html`. This offline copy uses the selected language and needs WebGL 2.
+`Daten/Kaufkraft.csv` compares the dollar and bitcoin over the same ten years using the
+December 31 Bitstamp close and the December US CPI-U in 2015 and 2025. The numerical tests
+reconstruct the price ratio from 3,653 daily log returns in `Daten/Tagesbewegungen.csv`.
+`Daten/Rechenwege.xlsx` keeps this historical comparison separate from Ida’s example in euros.
 `--covers` on the guide command repaints both covers. The paper test compares every line of
 both transcripts with the scripts and verifies page geometry in the two PDF editions. The audit joins the native session, the print and every
 mono recording, and checks the file digests. With the continuous cuts it also prints

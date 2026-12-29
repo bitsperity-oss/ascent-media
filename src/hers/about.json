@@ -5,12 +5,12 @@
     "de": "Welche war ihre?"
   },
   "summary": {
-    "en": "Twelve genuine stamps. Which slip did Ida get? Behind the counter of a Cashu mint one crucial clue is missing.",
-    "de": "Zwölf echte Stempel. Welchen Zettel bekam Ida? Hinter dem Tresen einer Cashu-Mint fehlt ein entscheidender Hinweis."
+    "en": "A heart clinic, a debt advice centre, baby shoes. What do three lines on Ida’s bank statement tell us? What are we making up?",
+    "de": "Eine Herzklinik, eine Schuldnerberatung, Babyschuhe. Was erzählen drei Zeilen auf Idas Kontoauszug? Was dichten wir dazu?"
   },
   "description": {
-    "en": "Ida pays at the bakery. A hidden number and a stamp become digital cash. The mint can check authenticity without requiring a personal account.\n\nA second look separates privacy at issuance, checking for duplicates, shared backing and the trust involved in a single swap.",
-    "de": "Ida bezahlt beim Bäcker. Aus einer geheimen Nummer und einem Stempel wird digitales Bargeld. Die Mint kann seine Echtheit prüfen, auch ohne persönliches Konto.\n\nEin zweiter Blick unterscheidet den Schutz bei der Ausgabe, die Prüfung auf Kopien, die gemeinsame Deckung und das Vertrauen beim einzelnen Tausch."
+    "en": "Ida wants paying by phone to feel like paying with a coin. A sealed envelope holds a secret number. A stamp goes through. The issuer sees the number only at the swap.\n\nTwelve notes of equal value. Can you pick out Ida’s? A winter evening about digital cash, privacy and the role of the mint in Cashu.",
+    "de": "Ida möchte mit ihrem Handy so bezahlen wie mit einer Münze. In einem geschlossenen Umschlag liegt eine geheime Nummer. Der Stempel geht durch. Die Ausgabestelle sieht die Nummer erst beim Tausch.\n\nZwölf Scheine, alle gleich viel wert. Findest du Idas Schein wieder? Ein Winterabend über digitales Bargeld, Privatsphäre und die Rolle der Mint bei Cashu."
   },
   "kind": "film",
   "place": [
@@ -33,7 +33,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 4,
+  "minutes": 3.1,
   "devices": [
     "phone",
     "desktop"

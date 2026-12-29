@@ -5,12 +5,12 @@
     "de": "Wer hat das geplant?"
   },
   "summary": {
-    "en": "Two boards stay on the shelf. A thousand pencils lie on the table. A price changed the workshop. Who hears the pump?",
-    "de": "Zwei Bretter bleiben im Regal. Tausend Stifte liegen auf dem Tisch. Ein Preis hat die Werkstatt verändert. Und wer hört die Pumpe?"
+    "en": "A village pays for a pencil it never ordered. What can the price tell us? What does the workshop only learn through Wave?",
+    "de": "Für Noras Bleistift zahlt ein Dorf mit, das keinen bestellt hat. Was verrät der Preis? Und was erfährt die Werkstatt erst über Wave?"
   },
   "description": {
-    "en": "How does a distant workshop learn about scarcity at a mine? One pencil takes us into Hayek’s question about dispersed knowledge.\n\nTwo cutting patterns let us compare timber, labour and cost. A walk along the river reveals whose expenses are missing from the bill.",
-    "de": "Wie erreichen Nachrichten über Knappheit eine Werkstatt, die weit von der Mine entfernt ist? Ein Bleistift führt zu Hayeks Wissensproblem.\n\nBei zwei Zuschnitten rechnen wir in Brettern, Arbeitskosten und Euro. Ein Weg am Fluss macht sichtbar, wessen Kosten bisher in der Rechnung fehlen."
+    "en": "Wood, graphite, glue and coffee. One pencil comes apart and leads to people around the world. A mine closes. A tree blocks the road. Now a different way of cutting wood pays.\n\nDownstream the village gets a bill. A neighbour wants to know what happens to her objection. With a preview of Wave.",
+    "de": "Holz, Graphit, Leim und Kaffee. Ein Bleistift zerfällt in seine Einzelteile und führt zu Menschen auf der ganzen Welt. Eine Mine fällt aus. Dann versperrt ein Baum den Weg. Jetzt lohnt sich ein anderer Schnitt.\n\nUnten am Fluss bekommt das Dorf eine Rechnung. Eine Nachbarin will wissen, was aus ihrem Einwand wird. Mit einer Vorschau auf Wave."
   },
   "kind": "film",
   "place": [
@@ -25,14 +25,16 @@
     "trade",
     "division of labour",
     "hayek",
-    "i pencil"
+    "i pencil",
+    "wave",
+    "bitsperity"
   ],
   "languages": [
     "en",
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 4,
+  "minutes": 4.2,
   "devices": [
     "phone",
     "desktop"

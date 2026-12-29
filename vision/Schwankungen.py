@@ -2,7 +2,8 @@
 Aufruf aus dem Repo mit python3 vision/Schwankungen.py. Nur Standardbibliothek.
 Öffentliche Tageskerzen von Bitstamp, keine Zugangsdaten erforderlich.
 --daily schreibt die abgeleiteten Tagesrenditen in die Datei Tagesbewegungen.csv.
---film erzeugt die Tagesbewegungen für das Lichterbild in Film 11.
+--film erzeugt die Tagesbewegungen für das Lichterbild der früheren Fassung von Film 11.
+Im aktuellen Film veranschaulichen Brot und Preisschild die drei Funktionen des Geldes.
 Für die Gegenprobe entfallen alle Vergleiche mit umsatzlosen Tagen.
 Die Handelspause ist unter https://blog.bitstamp.net/post/relaunch-faq/ dokumentiert.
 """

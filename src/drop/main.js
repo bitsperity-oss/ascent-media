@@ -1,4 +1,4 @@
-// The Last Drop. How many there are: a tower without a top, and a river that gets thinner by a plan until one drop is left.
+// The Last Drop. How many there are: a river that gets thinner by a plan until one drop is left.
 import * as THREE from "three";
 import { clamp, createFilm, follow, isCalm, mix, outCubic, smooth, smoother } from "../../shared/together/film.js";
 import { sound } from "../../shared/together/sound.js";
@@ -8,10 +8,9 @@ import { createWords } from "../../shared/together/words.js";
 import { ALL, dayOf, issued, LAST, PERIOD, share, subsidy } from "./clock.js";
 import { blink, label, layLabels, quiet, relabel } from "./labels.js";
 import { lines } from "./lines.js";
-import { BANK, bank, DOOR, GROUND, heightOf, lend, moveBank, showBank, TOWER } from "./night/bank.js";
 import { bead, overWorld } from "./night/bead.js";
 import { carry, forget, letGo, moveFall, pearlsInTheAir, reached, river } from "./night/fall.js";
-import { crowd, HERE, moveWatcher, nearest, watcher } from "./night/folk.js";
+import { crowd, moveWatcher, watcher } from "./night/folk.js";
 import { great, moveLake, ring, water, write } from "./night/lake.js";
 import { layMills, mills, moveMills, pay, showMills } from "./night/mills.js";
 import { DEPTH, motes, showMotes } from "./night/motes.js";
@@ -23,7 +22,6 @@ import { voice } from "./voice.js";
 
 import { seasons } from "./winter.js";
 
-const drawn = document.querySelector("#drawn");
 const sum = document.querySelector("#sum");
 
 const state = {
@@ -38,7 +36,6 @@ const state = {
   splits: 0,
   isNear: false,
   kick: 0,
-  lent: 0,
   inShop: false,
 };
 const swing = { at: 0, go: 0 };
@@ -51,8 +48,6 @@ const isStill = () => state.epoch >= LAST;
 const view = { eye: new THREE.Vector3(), to: new THREE.Vector3(), fov: 44 };
 const isLow = () => film.H < 500 && !film.isTall;
 const poses = {
-  bank: () => (film.isTall ? { eye: [-0.8, GROUND + 2.6, 669], to: [-0.8, GROUND + 6.4, 612], fov: 52 } : { eye: [4, GROUND + 2.4, 651], to: [3.4, GROUND + (isLow() ? 2.6 : 4.6), 612], fov: isLow() ? 50 : 44 }),
-  tower: () => (film.isTall ? { eye: [5, GROUND + 2.4, 652], to: [8, GROUND + 38, 612], fov: 62 } : { eye: [2, GROUND + 2.2, 648], to: [6.2, GROUND + 32, 612], fov: 56 }),
   shore: () => (film.isTall ? { eye: [-7.5, 14, 1000], to: [6, 285, -1066], fov: 53 } : { eye: [0, 14, 1000], to: [0, isLow() ? 235 : 266, -1066], fov: isLow() ? 52 : 44 }),
   mills: () => (film.isTall ? { eye: [0, -36, 262], to: [0, 104, -1066], fov: 62 } : { eye: [0, -38, 238], to: [0, isLow() ? -8 : 128, -1066], fov: isLow() ? 60 : 55 }),
   people: () => (film.isTall ? { eye: [-7, 22, 1008], to: [6, 205, -1066], fov: 60 } : { eye: [0, 22, 1008], to: [0, isLow() ? 170 : 196, -1066], fov: isLow() ? 56 : 50 }),
@@ -66,7 +61,7 @@ const at = (name) => {
   const { eye, to, fov } = poses[name]();
   return { eye: new THREE.Vector3(...eye), to: new THREE.Vector3(...to), fov };
 };
-let pose = "bank";
+let pose = "shore";
 let flight;
 function cut(name) {
   pose = name;
@@ -95,12 +90,6 @@ async function fly(names, seconds, ease = smoother) {
     view.fov = mix(fovs[i], fovs[i + 1], smooth(e * (fovs.length - 1) - i));
   });
   if (mine === flight) cut(names.at(-1));
-}
-/** It gets dark for a moment, and the world is another one. */
-async function change(fn, { out = 0.6, back = 0.8 } = {}) {
-  await film.during(out, (k) => (lens.light.value = 1 - smooth(k)));
-  fn();
-  void film.during(back, (k) => (lens.light.value = smooth(k)));
 }
 const spare = new THREE.Vector3();
 function look(time) {
@@ -143,7 +132,7 @@ function step(dt, time) {
   state.kick *= Math.exp(-dt * 5);
 
   // Somebody wants more than the rule gives.
-  const wanted = (act === "check" || act === "next") && !state.isShut ? state.forced : 0;
+  const wanted = act === "check" && !state.isShut ? state.forced : 0;
   voice.grind = follow(voice.grind, state.isShut ? 0 : Math.min(1, Math.abs(wanted - river.forced) * 6 + (wanted > 0 ? 0.25 : 0)), dt, 6);
   river.forced = follow(river.forced, wanted, dt, state.isShut ? 7 : 3);
   const n = Math.min(halvings, LAST);
@@ -197,7 +186,6 @@ function step(dt, time) {
     bead.shake.value = clamp(swing.at, -0.16, 0.16);
   }
   if (act === "parts") motes.step.value = follow(motes.step.value, Math.min(state.splits, DEPTH), dt, 5);
-  moveBank(dt);
   moveMills(dt);
   movePillar();
   moveFall(dt);
@@ -205,11 +193,8 @@ function step(dt, time) {
   moveWatcher(time);
   voice.step(dt);
   look(time);
-  sketch?.();
   layLabels();
 }
-/** What is drawn into the picture with lines, moved with it in every step. */
-let sketch;
 
 function halve(n) {
   if (state.isNear) return;
@@ -236,7 +221,6 @@ function named() {
 /** Waits until the narrator comes to a word of the line that begins now. */
 const atPhrase = (line, name) => teller.at(line, words.of("cues")[name]);
 const cue = (line, name) => film.wait(atPhrase(line, name));
-const cueFrom = (line, first, then) => film.wait(atPhrase(line, then) - atPhrase(line, first));
 const say = (key) => () => [words.of(key)];
 const mark = (put, lines, className) => label(film, put, lines, className);
 const number = (value, digits = 0) => value.toLocaleString(words.language, { maximumFractionDigits: 8, minimumFractionDigits: digits });
@@ -248,161 +232,11 @@ let level;
 let lastOne;
 let falling; // the last drop
 
-// ---------------------------------------------------------------- a tower without a top
-async function euros() {
-  act("bank");
-  const tall = film.isTall;
-  const chapel = BANK.y + 12.4;
-  const sign = mark(() => pointOf(BANK.x, chapel, BANK.z + 4), say("bank"));
-  const year = new Date().getFullYear() + 10;
-  let isCounting = false;
-  const aside = () => (film.isTall ? { x: film.W / 2, y: film.H * 0.13 } : { x: film.W * 0.815, y: film.H * 0.3 });
-  const counter = mark(aside, () => (isCounting ? [number(state.lent), words.of("newEuros")] : ["?", words.of("inYear")({ year })]), "big");
-  counter.isLive = true;
-  const said = tell("who", { rest: 1.2 });
-  const count = (by, seconds) => {
-    let done = 0;
-    return film.during(seconds, (k) => {
-      const now = Math.round(by * smooth(k));
-      state.lent += now - done;
-      done = now;
-    });
-  };
-  const atDoor = () => ({ ...pointOf(BANK.x - (tall ? 1.4 : 5.2), GROUND + 4.1, BANK.z + 8.2) });
-  /** Somebody gets a loan, and the money for it is new. */
-  const loan = (i, seconds) => {
-    const much = [300_000, 20_000, 12_000, 4_000_000, 90_000][i % 5];
-    lend(isSmall ? 26 : 34);
-    bank.glow.value = 1.5;
-    void film.during(0.9, (k) => (bank.glow.value = 1 + 0.5 * (1 - k)));
-    sound.note("wood", 62 + [0, 4, 7, 2, 9][i % 5], { loud: 0.2 });
-    sound.air({ from: 2600, to: 1300, seconds: 0.6, loud: 0.05, attack: 0.05, pan: 0.2 });
-    void film.wait(0.25).then(() => count(much, 0.7));
-    if (!seconds) return;
-    const one = mark(atDoor, () => [`${words.of("loan")}: ${number(much)} €`, words.of("loans")[i % 5]], "gold");
-    void film.wait(seconds).then(() => quiet(one));
-  };
-  const back = cue("who", "back");
-  const limit = cue("who", "limit");
-  const grow = (to, seconds, ease = smooth) => {
-    const from = bank.grown.value;
-    return film.during(seconds, (k) => (bank.grown.value = mix(from, to, ease(k))));
-  };
-  await cue("who", "made");
-  isCounting = true;
-  blink(counter);
-  sound.mood("open", { loud: 0.3, open: 600 });
-  void grow(26, 2.6);
-  loan(0, 1.3);
-  await film.wait(1.6);
-  loan(1, 1.05);
-  await back;
-  // A loan comes back, and the euros that were made for it are gone.
-  const atTower = () => (tall ? { x: film.W / 2, y: film.H * 0.27 } : isLow() ? atDoor() : { ...pointOf(TOWER.x + 2.4, GROUND + 5, TOWER.z), side: 1 });
-  const returned = mark(atTower, () => [`${words.of("paidBack")}: ${number(300_000)} €`, words.of("gone")], "mid gone");
-  lend(isSmall ? 40 : 60, true);
-  sound.mood("alone", { loud: 0.2, open: 420 });
-  sound.air({ from: 1300, to: 2600, seconds: 1.4, loud: 0.05, attack: 0.9, pan: -0.2 });
-  for (const [i, note] of [69, 66, 62, 57].entries()) void film.wait(0.2 + i * 0.3).then(() => sound.note("wood", note, { loud: 0.13 }));
-  void count(-300_000, 1.7);
-  void grow(8, 1.9);
-  await limit;
-  quiet(returned, sign);
-  // Others borrow more than that, and the tower gets higher than it ever was.
-  sound.mood("open", { loud: 0.3, open: 700 });
-  void grow(520, 5.2, (k) => k ** 1.9);
-  void fly(["tower"], 2.8, smooth);
-  let i = 2;
-  let isOn = true;
-  void (async () => {
-    while (isOn) {
-      loan(i++);
-      await film.wait(Math.max(0.16, 0.6 * 0.86 ** i));
-    }
-  })();
-  await film.wait(1.5);
-  const noTop = mark(() => {
-    const p = pointOf(TOWER.x, GROUND + Math.min(heightOf(), film.isTall ? 46 : 31), TOWER.z);
-    return film.isTall ? { x: film.W * 0.5, y: film.H * 0.245 } : { x: Math.min(p.x - 70, film.W * 0.6), y: Math.max(film.H * 0.16, p.y), side: -1 };
-  }, say("noLimit"), "gold mid");
-  await said;
-  isOn = false;
-  quiet(counter, noTop);
-}
-
-// ---------------------------------------------------------------- the plan, and the river that keeps to it
-const NS = "http://www.w3.org/2000/svg";
-const shape = (kind, set, className = "") => {
-  const one = document.createElementNS(NS, kind);
-  if (className) one.setAttribute("class", className);
-  for (const [key, value] of Object.entries(set)) one.setAttribute(key, value);
-  drawn.append(one);
-  return one;
-};
-/** The plan stands before the dry rock, large enough for a phone. */
-function plan() {
-  const ground = shape("rect", { rx: 18 }, "ground");
-  const head = shape("text", { "text-anchor": "middle" }, "head");
-  const under = shape("text", { "text-anchor": "middle" }, "under");
-  const rows = [0, 1, 2, undefined].map((i) => ({
-    wide: i === undefined ? 0 : 1 / 2 ** i,
-    year: i === undefined ? 2140 : dayOf(i).getUTCFullYear(),
-    much: i === undefined ? 0n : subsidy(i),
-    k: 0,
-    bar: shape("rect", { rx: 5 }, "bar"),
-    left: shape("text", { "text-anchor": "end", "dominant-baseline": "middle" }),
-    right: shape("text", { "dominant-baseline": "middle" }, "much"),
-  }));
-  const dots = shape("text", { "text-anchor": "middle", "dominant-baseline": "middle" });
-  dots.textContent = "· · ·";
-  const all = { rows, light: 1, head: 0 };
-  sketch = () => {
-    const [x, tall] = [film.W / 2, film.isTall];
-    const full = tall ? film.W * 0.4 : film.W * 0.26;
-    const [top, line] = [film.H * (tall ? 0.17 : isLow() ? 0.09 : 0.12), film.H * (tall ? 0.066 : isLow() ? 0.1 : 0.088)];
-    const put = (one, set) => { for (const [key, value] of Object.entries(set)) one.setAttribute(key, value); };
-    const out = full / 2 + (tall ? 76 : 120);
-    put(ground, { x: x - out, y: top - line * 0.62, width: out * 2, height: line * 6.3, opacity: all.head * all.light });
-    head.textContent = words.of("plan");
-    under.textContent = words.of("planHead");
-    put(head, { x, y: top, opacity: all.head * all.light });
-    put(under, { x, y: top + (tall ? 25 : isLow() ? 20 : 30), opacity: all.head * all.light });
-    for (const [i, { wide, year, much, k, bar, left, right }] of rows.entries()) {
-      const y = top + line * (1.25 + i + (i === 3 ? 0.75 : 0));
-      const half = Math.max(1.5, (full / 2) * wide * k);
-      const light = smooth(k * 2 - 0.4) * all.light;
-      put(bar, { x: x - half, y: y - line * 0.33, width: half * 2, height: line * 0.66, opacity: smooth(k * 3) * all.light });
-      put(left, { x: x - full / 2 - 14, y: y + 1, opacity: light });
-      put(right, { x: x + full / 2 + 14, y: y + 1, opacity: light });
-      left.textContent = year;
-      right.textContent = coins(much);
-    }
-    put(dots, { x, y: top + line * 4.1, opacity: smooth(rows[3].k * 2) * all.light });
-  };
-  return all;
-}
-const erase = () => {
-  sketch = undefined;
-  drawn.replaceChildren();
-};
+// The cascade, the mills and the lake. Start where the star meets the water.
 async function idea() {
-  await change(() => {
-    act("plan");
-    showBank(false);
-    nearest.at = undefined;
-    cut("shore");
-  });
+  act("cascade");
   sound.mood("night", { loud: 0.35, open: 520 });
-  const all = plan();
-  const said = tell("idea", { rest: 0.4 });
-  const picture = cue("idea", "picture");
-  void film.during(0.5, (k) => (all.head = k));
-  for (const [i, row] of all.rows.entries()) {
-    void film.during(0.7, (k) => (row.k = outCubic(k)));
-    sound.note("glass", [74, 69, 66, 50][i], { loud: 0.12, wet: 0.8 });
-    await film.wait(0.5);
-  }
-  await picture;
+  const said = tell("idea", { rest: 0.9 });
   // The first one, on the third of January 2009.
   state.isDry = false;
   sound.thump({ note: 26, loud: 0.8, seconds: 2.4 });
@@ -411,15 +245,12 @@ async function idea() {
   if (!isCalm) state.kick = 0.4;
   const { value: star } = world.star;
   void film.during(4, (k) => (star.w = smooth(k)));
-  // The water comes down over the plan and takes its place.
-  void film.wait(0.9).then(() => film.during(1, (k) => (all.light = 1 - smooth(k))));
   await film.wait(1.9);
   fresh = mark(() => {
     const { x, y } = pointOf(film.isTall ? 0 : 205, 690, WALL + 30);
     return film.isTall ? { x: film.W * 0.5, y: film.H * 0.245 } : { x: x + 22, y, side: 1 };
   }, say("fresh"), "mid");
   await said;
-  erase();
 }
 
 // ---------------------------------------------------------------- step one: who gets them
@@ -471,6 +302,11 @@ async function wages() {
   }
   await said;
   quiet(names, fresh, ...tags);
+  // Fees move between people. Let the falling amounts finish first.
+  await film.wait(0.45);
+  const fees = mark(() => ({ x: film.W * 0.5, y: film.H * 0.32 }), say("paidFees"), "gold mid");
+  await tell("fees", { rest: 0.7 });
+  quiet(fees);
 }
 
 // ---------------------------------------------------------------- step two: time runs
@@ -721,7 +557,7 @@ function split() {
 }
 async function parts() {
   act("parts");
-  teller.ready("honest", "young", "save", "bread");
+  teller.ready("sumup", "honest", "young", "save", "bread");
   void fly(["quiet"], 2.6);
   const { from, light, away, scale } = motes;
   from.value.set(0, film.isTall ? 86 : 74, film.isTall ? 480 : 520);
@@ -769,19 +605,19 @@ async function honest() {
   const total = row(["+ …", "", "", "=", number(Number(ALL) / 1e8, 4)], "all");
   sum.replaceChildren(Object.assign(document.createElement("caption"), { textContent: words.of("fourYears")({ many: number(PERIOD) }) }), row([words.of("pages"), "×", words.of("onEach"), "=", words.of("together")], "shown", "th"), ...rows, total);
   sum.hidden = false;
+  const count = tell("sumup", { rest: 0.5 });
   for (const [i, one] of [...rows, total].entries()) {
     await film.wait(i === 4 ? 0.55 : 0.36);
     one.classList.add("shown");
     sound.note("glass", [62, 66, 69, 71, 74][i], { loud: 0.14, wet: 0.9 });
   }
   sound.mood("home", { loud: 0.4, open: 900, seconds: 2 });
-  await film.wait(2.2);
-  const said = tell("honest", { rest: 0.7 });
-  await film.wait(teller.at("honest", words.language === "de" ? "Der Preis" : "The price"));
+  await count;
   for (const one of [...rows, total]) one.classList.remove("shown");
   await film.wait(0.5);
   sum.hidden = true;
-  await seasons(film, words, teller, sound, said);
+  teller.ready("unit", "path", "take", "next");
+  await seasons(film, words, teller, sound);
 }
 
 async function home() {
@@ -801,21 +637,9 @@ async function home() {
   void film.during(1.2, (k) => (pillar.shown.value = 1 - smoother(k)));
   void film.during(1.6, (k) => (motes.light.value = 1 - k)).then(() => showMotes(false));
   void fly(["people"], 3, smooth);
-  const said = tell("next", { rest: 1.3 });
-  const over = () => (film.isTall ? { x: film.W / 2, y: film.H * 0.17 } : { ...pointOf(0, 690, WALL + 30) });
-  await cue("next", "little");
-  const little = mark(over, say("little"), "gold mid");
-  await cueFrom("next", "little", "much");
-  quiet(little);
-  // The rock opens once more, and the water comes as nobody planned it.
-  Object.assign(state, { forced: 0.72, isShut: false });
-  voice.many(0.5);
-  const much = mark(over, say("much"), "bad mid");
-  await said;
-  await film.wait(1.4);
-  quiet(much);
-  Object.assign(state, { forced: 0, isShut: true });
-  await film.wait(0.3);
+  // One last echo in the lake. The supply is closed.
+  ring(0, FOOT, { strong: 0.48, pace: 58, reach: 710, broad: 9 });
+  await tell("next", { rest: 1.65 });
   // The light goes home out of the lantern.
   sound.note("glass", 62, { loud: 0.16, wet: 1.2 });
   await words.end({ from: () => pointOf(world.lamp.value.x, world.lamp.value.y, world.lamp.value.z, 30) });
@@ -824,20 +648,18 @@ async function home() {
 
 async function start() {
   film.isReady = true;
-  showBank(true);
-  Object.assign(nearest, { at: DOOR, strong: 5.5 });
-  bank.grown.value = 3;
   river.halved = 40;
   forget();
+  cut("shore");
   look(0);
-  teller.ready("who", "idea", "stepOne", "stepTwo");
-  await opening(film, { to: () => pointOf(DOOR.x, DOOR.y, DOOR.z, Math.max(20, film.H * 0.05)), hold: 0.7, seconds: 1.3 });
+  teller.ready("idea", "stepOne", "fees", "stepTwo");
+  await opening(film, { to: () => pointOf(0, HIGH - 32, WALL + 30, Math.max(24, film.H * 0.09)), hold: 0.54, seconds: 1.26 });
   sound.mood("alone", { loud: 0.3, open: 420 });
-  for (const act of [euros, idea, wages, halving, last, silence, check, parts, honest, home]) await act();
+  for (const act of [idea, wages, halving, last, silence, check, parts, honest, home]) await act();
 }
 
 Object.assign(film, {
-  sound, state, world, water, river, crowd, motes, bead, pillar, bank, camera, pointOf, words, voice, pearlsInTheAir,
+  sound, state, world, water, river, crowd, motes, bead, pillar, camera, pointOf, words, voice, pearlsInTheAir,
   /** For the tour: runs until something is so. */
   async to(test, most = 240) {
     film.isBlind = true;

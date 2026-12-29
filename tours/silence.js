@@ -41,6 +41,9 @@ export default async function ({ page, work, snap, size }) {
   await run(0.9, "11-step-three");
   await when("!film.people.some((one) => one.is === 'walks') && film.people.filter((one) => one.is === 'listens').every((one) => one.has)");
   await run(0.3, "12-found-again");
+  await when("film.state.hasList && film.act === 'steps'");
+  if (!(await ask("document.querySelector('[data-print=addresses]')?.style.opacity === '1'"))) throw new Error("Missing address list before the blackout");
+  await run(0.85, "12-list-saved");
   await when("film.act === 'fight'");
   await run(1.3, "13-windows");
   await when("film.lit().length < film.early.length * 0.6");
@@ -52,10 +55,14 @@ export default async function ({ page, work, snap, size }) {
   await when("film.act === 'search' && film.state.route");
   if (!(await ask("film.lit().length === 0 && film.near.isOpen && film.state.isMute"))) throw new Error("Ida must be missing a route, not a copy");
   await run(1.4, "16-hidden");
-  await when("film.state.route.see === 1");
-  await run(0.2, "16-revealed");
-  await when("film.state.route.mark === 1");
+  await when("film.state.route.list === 1");
+  if (!(await ask("film.state.route.see === 0 && film.state.route.mark === 0"))) throw new Error("Ida must check the list before we see the house");
   await run(0.2, "16-list");
+  await when("film.state.route.mark === 1");
+  await run(0.1, "16-address");
+  await when("film.state.route.see === 1");
+  if (!(await ask("film.state.route.find === 0"))) throw new Error("Wait for the house before asking it");
+  await run(0.2, "16-revealed");
   await when("film.state.route.receive > 0.35");
   await run(0.2, "16-delivery");
   await when("!film.state.isMute && film.state.route.receive === 1");

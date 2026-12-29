@@ -1,25 +1,30 @@
 // Illustrated summaries of a fictional Horizon project. Labels, texture,
 // spoken deal and signatures all use the same local edition of the story.
 import { colors, glow, line, oval, spark, tooth } from "../../shared/together/print.js";
+import { spoken } from "./words.js";
 
+// The brief names the question. The offer introduces the deadline.
+// Put the fee on the agreement, when the narrator explains a sat.
+const days = { de: "21 Tage", en: "21 days" };
+const fee = language => spoken[language].money[0] + " (Bitcoin) · " + days[language];
 const edition = {
   de: {
-    idea: ["Idee", "Ein Steg über die Schlucht", "Nora Lind", "Der lange Weg zur Backstube"],
-    job: ["Auftrag", "Digitales Modell des Stegs", "84.000 Sats", "Ansicht · Maße · Hochwasserlinie"],
-    offer: ["Angebot", "Mira Aydın", "84.000 Sats", "21 Tage · Lightning"],
-    contract: ["Vereinbarung", "Ein prüfbares Modell", "Nora  ×  Mira", "Version 01"],
-    rated: ["Noras Bewertung", "Mira Aydın", "Positiv", "Sie hat die Wasserlinie berücksichtigt."],
+    idea: ["Idee", "Ein Steg über die Schlucht", "Nora Lind", "Zu Fuß in einer Minute zur Backstube"],
+    job: ["Auftrag", "Digitales Modell des Stegs", "Wie viel Platz bleibt?", "Seitenansicht · Maße · letztes Hochwasser"],
+    offer: ["Angebot", "Mira Aydın", days.de, "Digitales Modell des Stegs"],
+    contract: ["Vereinbarung", "Digitales Modell des Stegs", "Nora  ×  Mira", fee("de")],
+    rated: ["Noras Bewertung", "Mira Aydın", "Positiv", "Auf meine Bitte hat Mira den Pegel der Flut ergänzt."],
   },
   en: {
-    idea: ["Idea", "A bridge across the gorge", "Nora Lind", "The long way to the bakery"],
-    job: ["Job", "A digital bridge model", "84,000 sats", "Elevation · Dimensions · Flood line"],
-    offer: ["Offer", "Mira Aydın", "84,000 sats", "21 days · Lightning"],
-    contract: ["Agreement", "A model we can check", "Nora  ×  Mira", "Version 01"],
-    rated: ["Nora’s review", "Mira Aydın", "Positive", "She took the high-water mark into account."],
+    idea: ["Idea", "A bridge across the gorge", "Nora Lind", "A one-minute walk to the bakery"],
+    job: ["Job", "A digital bridge model", "How much room is left?", "Side view · Dimensions · Last flood level"],
+    offer: ["Offer", "Mira Aydın", days.en, "A digital bridge model"],
+    contract: ["Agreement", "A digital bridge model", "Nora  ×  Mira", fee("en")],
+    rated: ["Nora’s review", "Mira Aydın", "Positive", "Mira added the flood level when I asked."],
   },
 };
 export const posting = (language) => edition[language].job.slice(1).join(" · ");
-export const terms = (language) => [posting(language), edition[language].offer[3]].join(" · ");
+export const terms = (language) => [posting(language), edition[language].contract[3]].join(" · ");
 
 export function sheetFor(key, language, tall) {
   const [chapter, heading, value, note] = edition[language][key];
@@ -78,7 +83,7 @@ export function sheetFor(key, language, tall) {
   c.textAlign = "left";
   label(heading, 259, "465 79px Fraunces", warm);
   if (signed) {
-    label(edition[language].offer.slice(2).join(" · "), 588, "500 46px Plex Sans", sun);
+    label(note, 588, "500 46px Plex Sans", sun);
   } else {
     label(value, 433, "530 80px Plex Sans", sun);
     label(note, 559, "500 46px Plex Sans", warm);

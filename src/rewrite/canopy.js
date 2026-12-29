@@ -255,10 +255,11 @@ export function branches(film, words) {
     cache("branches", (g) => bough(g, w, h));
     motes(c, w, h, t);
     const upper = h * 0.11;
-    const explain = again > 0.55 ? text("Später wieder dabei", "Included later")
+    const explain = again > 0.55 ? text("Wieder eine Bestätigung", "One confirmation again")
       : select > 0.6 ? text("Beide folgen Zweig B", "Both follow branch B")
       : valid > 0 ? text("Mehr Arbeit in B", "More work in B")
       : a > 0.25 ? text("Bestätigungen", "Confirmations")
+      : fork < 0.45 ? text("Am Tag des Verkaufs", "On the day of the sale")
       : text("Zwei gültige Blöcke", "Two valid blocks");
     letter(c, explain, x, upper, font * 1.17, pearl, width);
     if (seal && !a) {

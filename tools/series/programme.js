@@ -59,7 +59,7 @@ export async function makeProgramme(report, cuts, opening) {
   const directory = dirname(file);
   const title = either("Die 39 Minuten", "The 39 Minutes");
   const audio = either("Deutsch", "English");
-  const light = either("In Kapitel 13 und 18 sind helle Blitze zu sehen.", "Chapters 13 and 18 contain bright flashes.");
+  const light = either("In Kapitel 13 sind helle Blitze zu sehen.", "Chapter 13 contains bright flashes.");
   const parts = [either("Deine Stimme", "Your voice"), either("Dein Geld", "Your money"), either("Was wir gemeinsam bauen", "What we build together")];
   const numbers = ["I", "II", "III"];
   const items = parts.map(() => []);

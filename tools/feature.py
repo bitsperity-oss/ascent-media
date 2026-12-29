@@ -225,7 +225,7 @@ DETAIL = {
     "sand": [("yours", 2, 11)],
     "seabed": [("idea", 2, 24)],
     "drop": [("stepThree", 4, 4), ("honest", 5, 4)],
-    "breaks": [("crash", 2.4, 15)],
+    "breaks": [("stepOne", 1, 15)],
     "pencil": [("boards", 12, 1)],
 }
 
@@ -239,11 +239,10 @@ def spans(cut):
         for cue, before, after in DETAIL[name]:
             a = max(cut["first"], starts[cue] - round(FPS * before))
             finish = starts[cue] + round(FPS * after)
-            if name == "breaks" and cue == "crash":
-                # Keep the grain through the last carousel lights. In
-                # German, the fade reaches black six frames later than
-                # the nominal end of the detail shot.
-                finish = max(finish, starts["how"])
+            if name == "breaks" and cue == "stepOne":
+                # The flying chairs and the first five seconds of the
+                # descent need the same detail, in both languages.
+                finish = max(finish, starts["stepTwo"] + 5 * FPS)
             b = min(stop, finish)
             assert first <= a < b and b - a >= FPS, (name, cue)
             if a > first:

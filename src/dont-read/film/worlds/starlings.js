@@ -92,6 +92,7 @@ void main(){ if (isShadow > .5) { gl_FragColor = vec4(at.z, 0., 0., 1.); return;
   let turnOf = 0;
   let taken = 0;
   let isOver = false;
+  const centre = new THREE.Vector2();
   const [q, e] = [new THREE.Quaternion(), new THREE.Euler()];
   const list = new Float32Array(7);
 
@@ -116,8 +117,8 @@ void main(){ if (isShadow > .5) { gl_FragColor = vec4(at.z, 0., 0., 1.); return;
     parts: [mesh, birds],
     light: [1.25, 0.5, 0.24],
     get taken() { return taken; },
+    centre,
     onTake: () => {},
-    /** Where the middle of the flock wants to be; a hand can move it. */
     /** `home` 0: they play over the page, 1: they go back into the evening. */
     tick(dt, open, home) {
       const isHere = open > 0.3 && !isOver;
@@ -137,6 +138,7 @@ void main(){ if (isShadow > .5) { gl_FragColor = vec4(at.z, 0., 0., 1.); return;
         3.9 + Math.sin(t * 0.7) * 1.4,
       ];
       let away = 0;
+      centre.set(0, 0);
       for (let k = 0; k < MANY; k++) {
         const j = k * 3;
         let [ax, ay, az] = [0, 0, 0];
@@ -201,6 +203,8 @@ void main(){ if (isShadow > .5) { gl_FragColor = vec4(at.z, 0., 0., 1.); return;
         lean[k] += (Math.max(-1.25, Math.min(1.25, side * 0.22)) - lean[k]) * Math.min(1, dt * 7);
         at[j] += go[j] * dt; at[j + 1] += go[j + 1] * dt; at[j + 2] += go[j + 2] * dt;
         if (home > 0.5 && at[j + 2] < -70) away++;
+        centre.x += at[j];
+        centre.y += at[j + 1];
         placeA.setXYZW(k, at[j], at[j + 1], at[j + 2], born[k]);
         wayA.setXYZW(k, go[j], go[j + 1], go[j + 2], lean[k]);
         if (k < wanted.length && has[k]) {
@@ -208,6 +212,7 @@ void main(){ if (isShadow > .5) { gl_FragColor = vec4(at.z, 0., 0., 1.); return;
           loose.set(first + k, at[j] - go[j] * 0.012, at[j + 1] - 0.62, at[j + 2] - 0.25, 1, q.setFromEuler(e), wanted[k].letter.cell, 0, at[j + 2] < -40 ? 0 : 1);
         }
       }
+      centre.multiplyScalar(1 / MANY);
       placeA.needsUpdate = wayA.needsUpdate = true;
       if (home > 0.5 && away > MANY * 0.97) isOver = true;
       void world;

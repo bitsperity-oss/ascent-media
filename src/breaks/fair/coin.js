@@ -86,7 +86,7 @@ function relief() {
   Object.assign(map, { minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, generateMipmaps: true, anisotropy: 4, needsUpdate: true });
   return map;
 }
-const METAL = `vec3 metal(float silver, float worn){ vec3 s = vec3(.83, .85, .86), c = vec3(.80, .29, .13); return mix(c, s, clamp(silver + (worn - .5) * .5 * silver * (1. - silver) * 4., 0., 1.)); }`;
+const METAL = `vec3 metal(float silver, float worn){ if (silver > 1.5) return vec3(1., .72, .28); vec3 s = vec3(.83, .85, .86), c = vec3(.80, .29, .13); return mix(c, s, clamp(silver + (worn - .5) * .5 * silver * (1. - silver) * 4., 0., 1.)); }`;
 const SHINE = `vec3 shineOf(vec3 n, vec3 p, vec3 base){ vec3 eye = normalize(cameraPosition - p); vec3 r = reflect(-eye, n); vec3 l = sky * (1.1 + .7 * n.y) * 1.4 + moonIs * (max(dot(n, moonTo), 0.) * .8);
   vec3 seen = heaven(normalize(vec3(r.x, abs(r.y) * .8 + .05, r.z))) * 2.4 + moonIs * pow(max(dot(r, moonTo), 0.), 18.) * 7. + WARM * smoothstep(.2, 1., dot(r, normalize(vec3(-.75, .15, .65)))) * .7 + vec3(.55, .62, .66) * smoothstep(.55, 1., dot(r, normalize(vec3(.35, .75, .55)))) * .9;
   vec3 all_ = l + seen; return base * mix(vec3(dot(all_, vec3(.3, .5, .2))), all_, .25) * 1.15; }`;
@@ -114,7 +114,7 @@ export function createCoins(many) {
   shape.setAttribute("silver", new THREE.InstancedBufferAttribute(silver, 1).setUsage(THREE.DynamicDrawUsage));
   const mesh = new THREE.InstancedMesh(shape, own({
     vertexShader: "attribute float silver; varying float s_; varying vec3 at_, up_; void main(){ s_ = silver; mat4 m = modelMatrix * instanceMatrix; up_ = mat3(m) * normal; at_ = (m * vec4(position, 1.)).xyz; gl_Position = projectionMatrix * viewMatrix * vec4(at_, 1.); }",
-    fragmentShader: `varying float s_; varying vec3 at_, up_; ${METAL} ${SHINE} void main(){ vec3 c = metal(s_, .5); if (s_ > 1.5) c = vec3(1., .72, .28); vec3 l = vec3(0.); for (int i = 0; i < 6; i++) { vec3 to = lamps[i].xyz - at_; l += WARM * lamps[i].w * .5 / (1.2 + dot(to, to) * .55); } gl_FragColor = vec4(shineOf(normalize(up_), at_, c) + c * l, 1.); }`,
+    fragmentShader: `varying float s_; varying vec3 at_, up_; ${METAL} ${SHINE} void main(){ vec3 c = metal(s_, .5); vec3 l = vec3(0.); for (int i = 0; i < 6; i++) { vec3 to = lamps[i].xyz - at_; l += WARM * lamps[i].w * .5 / (1.2 + dot(to, to) * .55); } gl_FragColor = vec4(shineOf(normalize(up_), at_, c) + c * l, 1.); }`,
   }), many);
   mesh.frustumCulled = false;
   mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);

@@ -1,52 +1,76 @@
 {
  "en": {
-  "crash": {
-   "line": "America, nineteen twenty-nine. Wheat in the silo. The factory is still there. By the spring of nineteen thirty-three the money stock shrinks by about a third. What happened to the money?",
-   "seconds": 12.39
+  "cutPrice": {
+   "line": "Bread goes from ten euros a loaf to eight. In one story Tomás takes in just as much as before. In the other, he’s short half his loan payment. Why?",
+   "seconds": 9.04
+  },
+  "yesterday": {
+   "line": "Yesterday Tomás sold a hundred loaves. Ten euros each. A thousand euros in the till.",
+   "seconds": 5.99
+  },
+  "oven": {
+   "line": "Today he has a better oven. With more flour and in the same time he bakes a hundred and twenty-five loaves.",
+   "seconds": 5.88
+  },
+  "sold": {
+   "line": "Sold out. Eight euros each. The same thousand euros in the till. And Ida gets an extra loaf for her forty euros.",
+   "seconds": 9.3
+  },
+  "shock": {
+   "line": "Now replay the day with the old oven. Customers have less money to spend. To sell his hundred loaves Tomás has to drop the price to eight euros.",
+   "seconds": 10.24
+  },
+  "turn": {
+   "line": "Once again Ida gets five loaves. Look on the other side of the counter. Only eight hundred euros.",
+   "seconds": 5.95
+  },
+  "cost": {
+   "line": "Rent, wages, supplies. Seven hundred and fifty euros are already spoken for. Another hundred is due at the bank today.",
+   "seconds": 8.18
+  },
+  "short": {
+   "line": "Yesterday he had a hundred and fifty euros left after the payment. Today he has just fifty before the payment. He’s short by half.",
+   "seconds": 8.06
+  },
+  "cancel": {
+   "line": "Without savings or more time, Tomás can’t pay the full instalment. He cancels his next order with Nora. Now she’s missing that income.",
+   "seconds": 9.08
   },
   "how": {
-   "line": "Imagine standing outside this locked door. Is the bank short of cash today? Or has it promised more than its assets are worth?",
-   "seconds": 7.95
+   "line": "What if orders dry up all over the village? Watch what sets this carousel in motion.",
+   "seconds": 5.43
+  },
+  "fiat": {
+   "line": "The euro is fiat money. A ten-euro note carries no promise of a fixed weight of gold. So who can create new euros?",
+   "seconds": 8.72
   },
   "idea": {
-   "line": "Let’s start with a loan. A bank lends a shop a hundred euros. It records a claim on the shop. At the same time it credits the shop’s account with a hundred euros.",
-   "seconds": 10.2
+   "line": "A bank lends a shop a hundred euros. It records two things. The shop owes the bank a hundred euros. And there’s a new hundred-euro deposit in the shop’s account.",
+   "seconds": 10.87
   },
   "stepOne": {
-   "line": "The shop uses the new deposit to pay Nora for the shelves. She pays the sawmill. And the carousel turns.",
-   "seconds": 7.58
+   "line": "The shop uses the new deposit to pay Nora for the shelves. She pays the sawmill. Customers buy things at the shop. The carousel turns.",
+   "seconds": 9.18
   },
   "stepTwo": {
-   "line": "When the shop repays the principal from its account, both the deposit and the loan shrink. What if many people want cash at the same time?",
-   "seconds": 8.93
+   "line": "When the shop repays the loan from its account, the deposit and the loan both shrink. What if many borrowers pay down loans at once and few new loans are made?",
+   "seconds": 9.55
+  },
+  "default": {
+   "line": "There may be less money to spend. A default is different. The bank takes a loss. The money Nora earned for those shelves doesn’t vanish.",
+   "seconds": 8.8
   },
   "crunch": {
-   "line": "Nora needs the money today. But the bank has to wait till next winter for the next payment on another loan. There’s a whole year in between.",
-   "seconds": 8.92
+   "line": "When prices and incomes fall across the economy, fixed debts weigh more heavily. More loans can go bad. Banks grow cautious. Even more orders dry up.",
+   "seconds": 11.51
   },
-  "liquid": {
-   "line": "Our bank has twenty euros in cash. It needs to pay out thirty right now. It’s ten short, even though its loans are worth enough. That’s a liquidity problem.",
-   "seconds": 10.37
-  },
-  "solvent": {
-   "line": "Same bank, a different winter. A borrower defaults on part of a loan. Now all the assets together are worth a hundred. The bank owes depositors a hundred and ten. That’s insolvency.",
-   "seconds": 12.69
+  "spiral": {
+   "line": "That’s the danger of debt deflation. In an economy built on credit, one business after another can fail this way.",
+   "seconds": 7.14
   },
   "push": {
-   "line": "A central bank loan can buy time. It provides fresh funds. But it’s also a debt. And more money alone can’t bake bread.",
-   "seconds": 8.82
-  },
-  "aggregate": {
-   "line": "Money includes bank deposits. One measure in the United States is called M two. It includes cash, checking accounts and savings deposits.",
-   "seconds": 9.97
-  },
-  "series": {
-   "line": "What did we actually observe? In the United States, the money supply called M two grew by a little over forty-five percent from December twenty nineteen to December twenty twenty-five.",
-   "seconds": 10.99
-  },
-  "dip": {
-   "line": "That dip matters too. Between these two December readings the money supply fell. The total alone can’t tell us what happened to any one price.",
-   "seconds": 9.27
+   "line": "A loan from the central bank can buy a bank some time. The bank gets new reserves. It still has to repay the loan. And more money doesn’t bake more bread.",
+   "seconds": 9.03
   },
   "early": {
    "line": "Two workshops. The same work. A hundred euros each from new orders financed by bank loans. One gets paid on Monday. The other on Friday.",
@@ -57,76 +81,84 @@
    "seconds": 10.22
   },
   "reverse": {
-   "line": "Once more. All we change is who gets paid first. Now the machine stands in the other workshop. Both received a hundred. Only one could buy the machine with it.",
-   "seconds": 10.35
+   "line": "One more time. We change only the order.",
+   "seconds": 2.83
+  },
+  "result": {
+   "line": "Now the lathe is on the right. Both workshops received a hundred euros. Only one could buy the machine.",
+   "seconds": 7.0
   },
   "cantillon": {
-   "line": "New money enters at particular points. It can change relative prices before everyone sees any of it. That’s the Cantillon effect.",
-   "seconds": 8.0
-  },
-  "power": {
-   "line": "The owner can offer the machine as collateral for the next loan. An advantage can become entrenched, even when both did equally good work.",
-   "seconds": 9.05
-  },
-  "keys": {
-   "line": "If the workshop with the machine buys the other one, both keys can end up in one hand. How much does hard work count if early access alone can make such a difference?",
-   "seconds": 9.59
+   "line": "Here the first to spend the new money still pays the old price. That’s an example of the Cantillon effect.",
+   "seconds": 6.67
   },
   "reply": {
    "line": "If ten more machines can be delivered tomorrow, the price might stay at a hundred. Then both workshops can afford one.",
    "seconds": 8.23
   },
   "rate": {
-   "line": "The Austrian school asks another question. If cheap credit starts many building projects at once, have people also freed up enough materials and time?",
-   "seconds": 9.32
+   "line": "Interest rates fall. The village does the sums again. Now it can afford both loans. One for the shed. One for the footbridge.",
+   "seconds": 9.16
   },
   "beam": {
-   "line": "Two building plans. A single beam. This theory helps explain how apparently profitable projects can fail.",
-   "seconds": 7.87
+   "line": "Each needs one last beam. What’s left in the yard? A single beam. It fits either plan. It can’t go into both at once.",
+   "seconds": 9.45
+  },
+  "save": {
+   "line": "What if the shed could wait? Then the beam would be free for the footbridge. A lower rate makes borrowing cheaper. Someone still has to cut the next beam.",
+   "seconds": 11.13
   },
   "stone": {
-   "line": "What if money itself weren’t a loan? A piece of silver is still there when nobody lends.",
-   "seconds": 6.14
+   "line": "What protects Ida’s savings? She’s put away some gold. Hard money, she calls it, because producing more gold takes real effort.",
+   "seconds": 9.4
   },
   "stepThree": {
-   "line": "In ancient Rome this coin was initially about half silver. Later the mints mixed in more base metal. The same silver could go into more coins.",
-   "seconds": 10.12
+   "line": "Suppose tomorrow any workshop could turn ordinary rock into real gold for a few cents. As much as it wanted.",
+   "seconds": 7.53
   },
   "trust": {
-   "line": "The coin looks familiar. Its silver content has changed. Who actually enforces the rules?",
-   "seconds": 6.53
+   "line": "Every coin is genuine. Where gold is money, anyone can now inflate the money supply. If demand for gold can’t keep up, Ida’s coin buys less. What breaks? Scarcity.",
+   "seconds": 14.07
   },
-  "limits": {
-   "line": "The Maastricht Treaty gives two reference values. Three percent for the annual government deficit. Sixty for public debt. Both are shares of gross domestic product.",
-   "seconds": 10.49
+  "vault": {
+   "line": "Now gold is hard to produce again. Ten grams in a vault. The government issues ten notes and promises one gram of gold for each.",
+   "seconds": 9.46
   },
-  "council": {
-   "line": "Germany and France exceeded the deficit threshold. In two thousand and three, the Council put proceedings on hold. The following year the European Court of Justice annulled that part of its conclusions.",
-   "seconds": 12.35
+  "print": {
+   "line": "It prints ten more notes. How much gold has been added?",
+   "seconds": 3.68
   },
-  "law": {
-   "line": "Crossing the threshold alone triggers no automatic penalty. In this case a court even had to rule on the procedure.",
-   "seconds": 8.02
+  "eleven": {
+   "line": "Not a gram. Everyone wants to exchange their notes at once. Ten get their gold. What does the eleventh person get?",
+   "seconds": 8.44
+  },
+  "promise": {
+   "line": "His note is genuine. But the vault is empty. This time gold is still scarce. It’s the promise that broke.",
+   "seconds": 7.72
+  },
+  "fault": {
+   "line": "And Bitcoin? Suppose a software bug allowed more than 21 million bitcoin to be issued. The limit would break only if people kept accepting those extra bitcoin.",
+   "seconds": 11.11
   },
   "bitcoin": {
-   "line": "Bitcoin lets Nora enforce a different kind of rule herself. If a miner claims one satoshi more than allowed, her computer rejects the block.",
-   "seconds": 8.53
+   "line": "With Bitcoin, Ida can check the limit herself. Her computer receives a new page of the payment record. The miner who wrote it claims one sat more than the new bitcoin and fees allowed.",
+   "seconds": 10.84
   },
-  "custody": {
-   "line": "What if everyone keeps their bitcoin with a single provider? One company can control access again. People who hold their own keys and verify the rules spread that power among more hands.",
-   "seconds": 11.85
+  "reject": {
+   "line": "Just one sat. The smallest unit of bitcoin. Her computer rejects the whole page. The entire block.",
+   "seconds": 8.25
   },
   "productivity": {
-   "line": "Remember the fifth loaf? Falling prices can share the gains from an invention with people a long way away. Provided the technology reaches them and the savings are passed on.",
-   "seconds": 11.05
+   "line": "Why does a limit matter? If we make more goods and the money supply stays the same, our savings can buy more. Even a long way from the bakery.",
+   "seconds": 9.69
   },
-  "honest": {
-   "line": "People can still lend bitcoin. And debts can weigh more heavily if incomes fall while payments stay the same.",
-   "seconds": 7.34
+  "share": {
+   "line": "The better oven gave Ida a fifth loaf. When prices fall this way across the economy, people who saved money share in the progress.",
+   "seconds": 8.47
   },
   "take": {
-   "line": "When money is created, ask who gets it first. And for any rule, ask who can check and enforce it.",
-   "seconds": 7.24
+   "line": "Tomás owes money. Will he earn enough tomorrow to make his payment? Ida has savings. How much new money can be issued? Can she check the limit herself?",
+   "seconds": 10.75
   },
   "next": {
    "line": "Tomás has wrapped the bread already. Does he have to wait for the next Bitcoin block?",
@@ -134,53 +166,77 @@
   }
  },
  "de": {
-  "crash": {
-   "line": "USA, neunzehnhundertneunundzwanzig. Weizen liegt im Speicher. Die Fabrik steht noch. Bis zum Frühjahr neunzehnhundertdreiunddreißig schrumpft die Geldmenge um rund ein Drittel. Was ist mit dem Geld passiert?",
-   "seconds": 12.96
+  "cutPrice": {
+   "line": "Zweimal fällt der Brotpreis von zehn Euro auf acht. Einmal hat Tomás genauso viel in der Kasse wie vorher. Einmal fehlt ihm die halbe Kreditrate. Wieso?",
+   "seconds": 9.0
+  },
+  "yesterday": {
+   "line": "Gestern hat Tomás hundert Brote verkauft. Zehn Euro pro Stück. Tausend Euro in der Kasse.",
+   "seconds": 5.61
+  },
+  "oven": {
+   "line": "Heute hat er einen besseren Ofen. Mit mehr Mehl und in derselben Zeit backt er hundertfünfundzwanzig Brote.",
+   "seconds": 6.65
+  },
+  "sold": {
+   "line": "Alle verkauft. Acht Euro das Stück. In der Kasse liegen wieder tausend Euro. Und Ida bekommt für vierzig Euro ein Brot mehr.",
+   "seconds": 7.69
+  },
+  "shock": {
+   "line": "Jetzt derselbe Tag mit dem alten Ofen. Die Kunden haben weniger Geld zum Ausgeben. Tomás wird seine hundert Brote nur noch für acht Euro das Stück los.",
+   "seconds": 8.22
+  },
+  "turn": {
+   "line": "Auch diesmal bekommt Ida fünf Brote. Schau auf die andere Seite der Theke. Nur achthundert Euro.",
+   "seconds": 6.26
+  },
+  "cost": {
+   "line": "Miete, Löhne, Lieferungen. Siebenhundertfünfzig Euro sind fest verplant. Hundert gehen heute noch an die Bank.",
+   "seconds": 7.17
+  },
+  "short": {
+   "line": "Gestern blieben ihm nach der Rate hundertfünfzig Euro. Heute hat er vor der Rate noch fünfzig. Genau die Hälfte fehlt.",
+   "seconds": 7.2
+  },
+  "cancel": {
+   "line": "Ohne Rücklage oder Aufschub kann Tomás die Rate nicht voll bezahlen. Er sagt Nora den nächsten Auftrag ab. Jetzt fehlt ihr die Einnahme.",
+   "seconds": 7.89
   },
   "how": {
-   "line": "Stell dir vor, du stehst vor dieser verschlossenen Tür. Hat die Bank heute zu wenig Bargeld? Oder hat sie mehr versprochen, als sie besitzt?",
-   "seconds": 6.95
+   "line": "Was passiert, wenn im ganzen Dorf Aufträge ausbleiben? Schau, was dieses Karussell in Schwung bringt.",
+   "seconds": 5.28
+  },
+  "fiat": {
+   "line": "Der Euro ist Fiatgeld. Wer dir einen Zehn-Euro-Schein gibt, verspricht dir dafür keine feste Menge Gold. Aber wer kann neue Euro schaffen?",
+   "seconds": 8.76
   },
   "idea": {
-   "line": "Fangen wir beim Kredit an. Eine Bank leiht einem Laden hundert Euro. Sie bucht eine Forderung. Gleichzeitig schreibt sie dem Laden hundert Euro gut.",
-   "seconds": 8.37
+   "line": "Die Bank leiht einem Laden hundert Euro. Sie bucht zwei Dinge. Der Laden schuldet ihr hundert Euro. Und auf seinem Konto sind hundert Euro neues Guthaben.",
+   "seconds": 9.21
   },
   "stepOne": {
-   "line": "Mit diesem neuen Guthaben bezahlt der Laden Nora für die Regale. Sie bezahlt das Sägewerk. Und das Karussell dreht sich.",
-   "seconds": 7.6
+   "line": "Mit dem neuen Guthaben bezahlt der Laden Nora für die Regale. Sie bezahlt das Sägewerk. Kunden kaufen im Laden ein. Das Karussell dreht sich.",
+   "seconds": 8.7
   },
   "stepTwo": {
-   "line": "Wenn der Laden den Kredit aus seinem Guthaben tilgt, schrumpfen Guthaben und Kredit zugleich. Was passiert, wenn viele Menschen gleichzeitig Bargeld wollen?",
-   "seconds": 8.55
+   "line": "Zahlt der Laden den Kredit aus seinem Guthaben zurück, schrumpfen Guthaben und Kredit zugleich. Was, wenn viele gleichzeitig tilgen und kaum neue Kredite dazukommen?",
+   "seconds": 9.62
+  },
+  "default": {
+   "line": "Dann kann Geld zum Ausgeben fehlen. Ein Kreditausfall wirkt anders. Er trifft die Bank. Das Geld, das Nora verdient hat, verschwindet dadurch nicht.",
+   "seconds": 8.78
   },
   "crunch": {
-   "line": "Nora braucht das Geld heute. Doch die Bank bekommt die nächste Rate aus einem anderen Kredit erst im nächsten Winter. Dazwischen liegt ein ganzes Jahr.",
-   "seconds": 8.23
+   "line": "Fallen nun viele Preise und Einkommen, wiegen feste Schulden schwerer. Weitere Kredite können ausfallen. Die Banken werden vorsichtiger. Noch mehr Aufträge bleiben aus.",
+   "seconds": 10.13
   },
-  "liquid": {
-   "line": "In unserer Bank liegen zwanzig Euro bereit. Dreißig soll sie sofort auszahlen. Zehn fehlen, obwohl die Kredite noch genug wert sind. Das ist ein Liquiditätsproblem.",
-   "seconds": 9.77
-  },
-  "solvent": {
-   "line": "Dieselbe Bank, ein anderer Winter. Ein Kredit fällt teilweise aus. Jetzt sind alle Vermögenswerte zusammen hundert Euro wert. Die Bank schuldet ihren Kunden hundertzehn. Das ist Überschuldung.",
-   "seconds": 12.18
+  "spiral": {
+   "line": "Das ist die Gefahr der Schuldendeflation. In einer Wirtschaft mit viel Kredit kann so ein Betrieb nach dem anderen kippen.",
+   "seconds": 6.46
   },
   "push": {
-   "line": "Ein Kredit von der Zentralbank kann Zeit kaufen. Er bringt frisches Geld. Aber er ist selbst eine Schuld. Und mehr Geld backt noch kein Brot.",
-   "seconds": 8.51
-  },
-  "aggregate": {
-   "line": "Zum Geld zählen auch Guthaben bei Banken. Ein Maß dafür heißt in den USA M zwei. Es umfasst zum Beispiel Bargeld, Giroguthaben und Sparguthaben.",
-   "seconds": 9.3
-  },
-  "series": {
-   "line": "Was hat sich tatsächlich bewegt? In den USA stieg die Geldmenge M zwei von Dezember zweitausendneunzehn bis Dezember zweitausendfünfundzwanzig um gut fünfundvierzig Prozent.",
-   "seconds": 10.55
-  },
-  "dip": {
-   "line": "Auch der Knick gehört dazu. Zwischen diesen beiden Dezemberwerten sank sie. Wie sich ein bestimmter Preis ändert, verrät uns die Summe allein noch nicht.",
-   "seconds": 8.34
+   "line": "Ein Kredit von der Zentralbank kann einer Bank Zeit verschaffen. Sie bekommt frisches Zentralbankgeld. Auch diesen Kredit muss sie zurückzahlen. Und mehr Geld backt noch kein Brot.",
+   "seconds": 10.1
   },
   "early": {
    "line": "Zwei Werkstätten. Gleiche Arbeit. Je hundert Euro aus neuen, kreditfinanzierten Aufträgen. Aber die erste wird am Montag bezahlt. Die zweite am Freitag.",
@@ -191,76 +247,84 @@
    "seconds": 9.08
   },
   "reverse": {
-   "line": "Noch einmal. Wir tauschen nur die Reihenfolge. Jetzt steht die Maschine in der anderen Werkstatt. Beide haben hundert bekommen. Nur eine konnte davon die Maschine kaufen.",
-   "seconds": 9.53
+   "line": "Noch einmal. Wir tauschen nur die Reihenfolge.",
+   "seconds": 2.65
+  },
+  "result": {
+   "line": "Jetzt steht die Maschine rechts. Beide Werkstätten haben hundert Euro bekommen. Nur eine konnte davon die Drehbank kaufen.",
+   "seconds": 6.51
   },
   "cantillon": {
-   "line": "Neues Geld kommt an bestimmten Stellen an. Es kann relative Preise verändern, bevor alle davon etwas sehen. Das ist der Cantillon-Effekt.",
-   "seconds": 7.29
-  },
-  "power": {
-   "line": "Wer die Maschine besitzt, kann sie als Sicherheit für den nächsten Kredit anbieten. Das kann den Vorsprung festigen, selbst bei gleicher Leistung.",
-   "seconds": 7.99
-  },
-  "keys": {
-   "line": "Kauft die Werkstatt mit der Maschine später die andere auf, landen beide Schlüssel in einer Hand. Wo bleibt das Leistungsprinzip, wenn schon der frühere Zugang so viel ausmacht?",
-   "seconds": 9.3
+   "line": "Wer das neue Geld zuerst ausgibt, zahlt hier noch den alten Preis. Das ist ein Beispiel für den Cantillon-Effekt.",
+   "seconds": 6.71
   },
   "reply": {
    "line": "Können morgen zehn weitere Maschinen geliefert werden, bleibt der Preis vielleicht bei hundert. Dann schaffen es beide.",
    "seconds": 6.24
   },
   "rate": {
-   "line": "Die österreichische Schule stellt noch eine Frage. Wenn besonders günstige Kredite viele Bauvorhaben zugleich anstoßen, haben die Menschen dafür auch genug Material und Zeit freigemacht?",
-   "seconds": 9.53
+   "line": "Die Zinsen sinken. Das Dorf rechnet noch mal nach. Jetzt kann es sich beide Kredite leisten. Einen für den Schuppen. Einen für den Steg.",
+   "seconds": 8.57
   },
   "beam": {
-   "line": "Zwei Baupläne. Ein einziger Balken. So erklärt diese Theorie, wie scheinbar lohnende Projekte scheitern können.",
-   "seconds": 7.55
+   "line": "Für jeden Bau fehlt noch ein Balken. Wie viele sind auf Lager? Ein einziger. Er passt in beide Pläne. In beide Bauten gleichzeitig passt er nicht.",
+   "seconds": 9.0
+  },
+  "save": {
+   "line": "Was, wenn der Schuppen warten kann? Dann wäre der Balken für den Steg frei. Niedrige Zinsen machen den Kredit billiger. Den nächsten Balken muss trotzdem jemand sägen.",
+   "seconds": 9.43
   },
   "stone": {
-   "line": "Und wie ist das bei einem Geld, das unabhängig von Krediten besteht? Ein Stück Silber bleibt auch dann, wenn niemand etwas verleiht.",
-   "seconds": 6.56
+   "line": "Und wer schützt Idas Ersparnisse? Ida hat Gold zurückgelegt. Hartes Geld, sagt sie. Denn neues Gold ist schwer zu gewinnen.",
+   "seconds": 8.7
   },
   "stepThree": {
-   "line": "Im alten Rom bestand diese Münze anfangs fast zur Hälfte aus Silber. Später mischten die Münzstätten mehr unedles Metall bei. Aus derselben Menge Silber ließen sich so mehr Münzen prägen.",
-   "seconds": 10.7
+   "line": "Stell dir vor, morgen könnte jede Werkstatt aus gewöhnlichem Stein für ein paar Cent echtes Gold machen. So viel sie will.",
+   "seconds": 5.92
   },
   "trust": {
-   "line": "Die Münze sieht vertraut aus. Aber ihr Silbergehalt ist ein anderer. Wer setzt eigentlich die Regeln durch?",
-   "seconds": 6.57
+   "line": "Jede Münze ist echt. Wo Gold das Geld ist, kann jetzt jeder die Geldmenge aufblähen. Hält die Nachfrage nach Gold nicht mit, verliert Idas Münze an Kaufkraft. Was zerbricht, ist die Knappheit.",
+   "seconds": 10.98
   },
-  "limits": {
-   "line": "Im Vertrag von Maastricht finden wir zwei Referenzwerte. Drei Prozent für das jährliche Staatsdefizit. Sechzig für die Staatsschulden. Beide Werte beziehen sich auf das Bruttoinlandsprodukt.",
-   "seconds": 10.38
+  "vault": {
+   "line": "Jetzt ist Gold wieder schwer zu gewinnen. Zehn Gramm liegen im Tresor. Der Staat gibt zehn Scheine aus. Für jeden verspricht er ein Gramm Gold.",
+   "seconds": 8.34
   },
-  "council": {
-   "line": "Deutschland und Frankreich überschritten die Defizitgrenze. Im Jahr zweitausenddrei setzte der Rat die Verfahren aus. Im Jahr darauf hob der Europäische Gerichtshof diesen Teil der Beschlüsse auf.",
-   "seconds": 10.02
+  "print": {
+   "line": "Er druckt zehn weitere Scheine. Wie viel Gold ist dazugekommen?",
+   "seconds": 3.6
   },
-  "law": {
-   "line": "Eine Überschreitung allein löst keine automatische Strafe aus. Hier musste sogar ein Gericht über das Verfahren entscheiden.",
-   "seconds": 6.1
+  "eleven": {
+   "line": "Kein Gramm. Alle wollen gleichzeitig einlösen. Zehn bekommen ihr Gold. Was bekommt der Elfte?",
+   "seconds": 6.11
+  },
+  "promise": {
+   "line": "Sein Schein ist echt. Aber der Tresor ist leer. Diesmal bleibt das Gold knapp. Das Versprechen ist gebrochen.",
+   "seconds": 6.98
+  },
+  "fault": {
+   "line": "Und bei Bitcoin? Angenommen, durch einen Softwarefehler würden mehr als 21 Millionen Bitcoin ausgegeben. Erst wenn die Menschen das dauerhaft akzeptierten, wäre die Grenze gebrochen.",
+   "seconds": 10.2
   },
   "bitcoin": {
-   "line": "Bei Bitcoin kann Nora eine andere Art von Regel selbst durchsetzen. Verlangt ein Miner einen Satoshi mehr, als ihm zusteht, verwirft ihr Rechner den Block.",
-   "seconds": 8.54
+   "line": "Bei Bitcoin kann Ida die Grenze selbst prüfen. Ihr Rechner erhält eine neue Seite aus dem Zahlungsbuch. Der Miner, der sie vorschlägt, verlangt einen Sat mehr, als ihm mit neuen Bitcoin und Gebühren zusteht.",
+   "seconds": 10.95
   },
-  "custody": {
-   "line": "Und wenn alle ihre Bitcoin bei einem einzigen Anbieter verwahren? Dann kann wieder einer den Zugang sperren. Wer selbst verwahrt und prüft, verteilt diese Macht auf mehr Hände.",
-   "seconds": 9.8
+  "reject": {
+   "line": "Ein einziger Sat. Die kleinste Einheit von Bitcoin. Idas Rechner lehnt die ganze Seite ab. Den ganzen Block.",
+   "seconds": 8.02
   },
   "productivity": {
-   "line": "Erinnerst du dich an das fünfte Brot? Sinkende Preise können Menschen auch weit weg an einer Erfindung beteiligen. Wenn die neue Technik sie erreicht und der Preisvorteil bei ihnen ankommt.",
-   "seconds": 10.58
+   "line": "Wozu eine feste Grenze? Wenn wir mehr herstellen, die Geldmenge aber gleich bleibt, kann das Ersparte mehr kaufen. Sogar weit weg von der Backstube.",
+   "seconds": 9.11
   },
-  "honest": {
-   "line": "Auch mit Bitcoin können Menschen Kredite vergeben. Und Schulden können schwerer wiegen, wenn die Einnahmen fallen und die Raten gleich bleiben.",
-   "seconds": 6.9
+  "share": {
+   "line": "Der bessere Ofen hat Ida ein fünftes Brot gebracht. Wenn viele Preise auf diese Weise fallen, kommt ein Teil des Fortschritts auch bei den Sparern an.",
+   "seconds": 7.62
   },
   "take": {
-   "line": "Wenn Geld entsteht, frag zuerst, wer es bekommt. Und bei jeder Regel, wer sie prüfen und durchsetzen kann.",
-   "seconds": 6.51
+   "line": "Tomás hat Schulden. Reichen seine Einnahmen morgen noch für die Rate? Ida spart. Wie viel neues Geld darf entstehen? Und kann sie die Grenze selbst prüfen?",
+   "seconds": 10.17
   },
   "next": {
    "line": "Tomás hat das Brot schon eingepackt. Muss er jetzt auf den nächsten Bitcoin-Block warten?",

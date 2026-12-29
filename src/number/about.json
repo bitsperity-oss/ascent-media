@@ -6,11 +6,11 @@
   },
   "summary": {
     "en": "Two Noras, one photo. How can Amara recognise the friend who sat across from her at breakfast?",
-    "de": "Zwei Noras, dasselbe Foto. Was verrät Amara, welche von beiden ihr morgens am Tisch gegenübersaß?"
+    "de": "Zwei Noras, dasselbe Foto. Woran erkennt Amara die Freundin, mit der sie heute gefrühstückt hat?"
   },
   "description": {
-    "en": "A single grain becomes a planet. Nora’s device makes a key pair for Nostr. One half lets her sign a message. Amara can keep the other half and recognise it in a different app.\n\nTwo identical photos and a chance meeting over breakfast show why knowing a key and knowing a person are different things.",
-    "de": "Aus einem Sandkorn wird ein ganzer Planet. Noras Gerät erzeugt ein Schlüsselpaar für Nostr. Eine Hälfte braucht sie zum Unterschreiben. Die andere kann Amara mitnehmen und später in einer anderen App wiederfinden.\n\nEine kurze Begegnung am Frühstückstisch erklärt, weshalb selbst ein öffentlicher Schlüssel noch keine persönliche Vorstellung ersetzt."
+    "en": "A single grain becomes a planet. Nora’s device makes a key pair for Nostr. Nora signs messages with her private key. Amara can keep the public key and recognise it in a different app.\n\nTwo identical photos and a conversation over breakfast show why knowing a key and knowing a person are different things.",
+    "de": "Aus einem Sandkorn wird ein ganzer Planet. Noras Gerät erzeugt ein Schlüsselpaar für Nostr. Mit dem privaten Schlüssel unterschreibt Nora. Den öffentlichen kann Amara mitnehmen und später in einer anderen App wiederfinden.\n\nEine kurze Begegnung am Frühstückstisch erklärt, weshalb selbst ein öffentlicher Schlüssel noch keine persönliche Vorstellung ersetzt."
   },
   "kind": "film",
   "place": [
@@ -35,7 +35,7 @@
     "de"
   ],
   "preview": "preview.webp",
-  "minutes": 2,
+  "minutes": 2.6,
   "devices": [
     "phone",
     "desktop"

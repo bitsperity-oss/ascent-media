@@ -20,7 +20,7 @@ export function night(c, w, h, dice = random(442)) {
   tooth(c, w, h, 0.063);
 }
 
-function notebook(c, x, y, w, h, paper, turn) {
+export function notebook(c, x, y, w, h, paper, turn) {
   c.translate(x, y);
   c.rotate(turn);
   c.shadowBlur = 20;
@@ -48,7 +48,7 @@ function ring(c, x, y, size, reveal, ink) {
 }
 
 let photo;
-function photograph(c, width, height, zoom, discovery) {
+export function photograph(c, width, height, zoom, discovery) {
   photo ??= summerPhoto();
   const geo = waterline(photo.width, photo.height);
   const focus = geo.tide / photo.height;
@@ -91,7 +91,7 @@ export function evidence({ c, w, h, tall, cache }, s, de) {
 
 // A scaled elevation from the very same list used to make the timber
 // bridge in 3D. A photo alone can't give a survey height in metres.
-function elevation(c, width, height, reveal, zoom, de) {
+export function elevation(c, width, height, reveal, zoom, de, space = 0) {
   c.save();
   c.beginPath();
   c.rect(0, 0, width, height);
@@ -155,6 +155,20 @@ function elevation(c, width, height, reveal, zoom, de) {
     letter(c, label, middle, tide + 27, 24, "#973a2b", 186, sans);
     c.restore();
   }
+  if (space) {
+    // At midspan, between the timber and the level marked in the model.
+    // The photograph supplies no absolute measurement in metres.
+    c.save();
+    c.globalAlpha *= space;
+    const high = y + 6, low = tide - 5;
+    const ink = "#126165";
+    line(c, [middle, high, middle, low], ink, 3.2);
+    for (const [at, dir] of [[high, 1], [low, -1]]) {
+      plane(c, [middle, at, middle - 7, at + dir * 12, middle + 7, at + dir * 12], ink);
+    }
+    letter(c, de ? "Abstand" : "Clearance", middle + 17, (high + low) / 2, 23, ink, 126, sans, "left", 590);
+    c.restore();
+  }
   ring(c, left - 11, tide, 27, zoom, "#af4329");
   c.restore();
 }
@@ -164,7 +178,8 @@ export function compare({ c, w, h, tall, cache }, s, de) {
   const width = min(w * (tall ? 0.812 : 0.427), h * (tall ? 0.408 : 0.84));
   const height = width * 0.564;
   const mid = w / 2, dy = height / 2;
-  const heading = s.accept ? de ? "Nora prüft Fassung 2" : "Nora checks version 2"
+  const heading = s.memory ? de ? "Wie hoch stand das Wasser?" : "How high did the water rise?"
+    : s.accept ? de ? "Nora prüft Fassung 2" : "Nora checks version 2"
     : de ? "Öffentlicher Änderungsvorschlag" : "Public change proposal";
   letter(c, heading, mid, h * (tall ? 0.077 : 0.095), tall ? 47 : 46, s.accept ? moss : cream, w * 0.884);
   const source = de ? "Foto vom Ufer" : "Photo of the bank";
@@ -175,16 +190,17 @@ export function compare({ c, w, h, tall, cache }, s, de) {
   for (let i = 0; i < 2; i++) {
     const [x, y] = position(i);
     const v = i && s.draw === 1 ? 1 : 0;
-    const label = i || s.first ? (de ? "Fassung " : "Version ") + (v + 1) + "  ·  " + s.versions[v].slice(0, 7) : source;
+    const label = s.memory && i ? de ? "Miras Entwurf" : "Mira’s drawing"
+      : i || s.first ? (de ? "Fassung " : "Version ") + (v + 1) + "  ·  " + s.versions[v].slice(0, 7) : source;
     const opacity = i ? s.proposal : s.reference;
     if (!opacity) continue;
     c.save();
     c.globalAlpha *= opacity;
     const place = !isCalm ? x + 37 * (1 - opacity) * (i ? 1 : -1) : x;
-    letter(c, label, place, y - dy - (tall ? 49 : 42), tall ? 36 : 29, v ? moss : sun, width, i || s.first ? mono : sans);
+    letter(c, label, place, y - dy - (tall ? 49 : 42), tall ? 36 : 29, v ? moss : sun, width, !s.memory && (i || s.first) ? mono : sans);
     notebook(c, place, y, width, height, "#ffefd2", 0);
     if (!i && !s.first) photograph(c, width, height, s.photo, s.match);
-    else elevation(c, width, height, i ? s.draw : 0, i ? s.look * (1 - s.draw) : s.first, de);
+    else elevation(c, width, height, i ? s.draw : 0, i ? s.look * (1 - s.draw) : s.first, de, s.space);
     c.restore();
   }
   if (s.look || s.accept) {

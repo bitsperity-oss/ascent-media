@@ -1,6 +1,7 @@
 // From one change in cutting patterns to a different question about
 // the same factory. The quantities change only when the narrator says so.
-import { print, smooth } from "../../shared/together/print.js";
+import { dissolve, illustration } from "../../shared/together/dissolve.js";
+import { smooth } from "../../shared/together/print.js";
 import { performanceOf } from "../../shared/together/typeset.js";
 import { trays, cuttingPlan } from "./boards.js";
 import { gale, banks } from "./water.js";
@@ -9,18 +10,23 @@ export async function sawmill({ film, sound, words, teller, action }) {
   const say = performanceOf(film, teller, words);
   const scene = film.mill = {
     rack: 0, output: 0, recut: 0, bill: 0, dearer: 0, saving: 0, work: 0, gain: 0, percent: 0,
-    tree: 0, sign: 0, ask: 0, plume: 0, receipt: 0, external: 0, shared: 0, filter: 0, clean: 0,
+    tree: 0, sign: 0, ask: 0, plume: 0, receipt: 0, external: 0, filter: 0, clean: 0,
+    map: 0, post: 0, link: 0, reply: 0, possible: 0, status: 0,
     before: cuttingPlan(10), after: cuttingPlan(18),
   };
   let last;
   async function cut(name, paint, duration = 0.88) {
-    const shot = print(film, name, (frame) => paint(frame, scene, words.language === "de"));
-    await shot.fade(1, duration);
+    const shot = illustration(film, name, (frame, ink) => paint(frame, scene, words.language === "de", ink));
+    if (last) await dissolve(film, last, shot, duration);
+    else await shot.fade(1, duration);
     last?.remove();
     last = shot;
     film.reading = true;
   }
-  const draw = (field, duration) => film.during(duration, (k) => (scene[field] = smooth(k)));
+  const draw = (field, duration, target = 1) => {
+    const from = scene[field];
+    return film.during(duration, (k) => (scene[field] = from + (target - from) * smooth(k)));
+  };
   const cue = (soundName, level, more = {}) => void sound.cue(soundName, { level, ...more });
   sound.mood("warm", { loud: 0.13, open: 340, seconds: 1.8 });
   teller.ready("boards", "cost", "storm");
@@ -55,7 +61,7 @@ export async function sawmill({ film, sound, words, teller, action }) {
   action("storm");
   cue("bough", 1.12);
   await cut("wind", gale);
-  const storm = say("storm", [["Sturm", "storm"], ["achtzehn", "eighteen"], ["Wie viel", "What are"]], 1.45);
+  const storm = say("storm", [["Sturm", "storm"], ["achtzehn", "eighteen"], ["Wie viel", "What are"]], 2.47);
   await storm.until(0, 0.35);
   await draw("tree", 1.14);
   sound.note("wood", 34, { loud: 0.32, wet: 0.8 });
@@ -69,8 +75,8 @@ export async function sawmill({ film, sound, words, teller, action }) {
   Object.assign(scene, { dearer: 1, saving: 0, gain: 0, work: 0 });
   cue("page", 0.65);
   await cut("same-wood", trays, 0.59);
-  scene.saving = 1;
   const second = say("yield", [["zusätzliche Arbeit", "extra work"], ["Jetzt spart", "Now the"], ["zwanzig Prozent", "twenty percent"]], 1.23);
+  await draw("saving", 0.72);
   await second.until(0);
   await draw("work", 0.61);
   await second.until(1);
@@ -96,15 +102,50 @@ export async function sawmill({ film, sound, words, teller, action }) {
   await Promise.all([water.done, drift]);
 
   action("common");
-  const shared = say("common", [["externe Kosten", "external costs"], ["Messwerte", "measurements"], ["Filter", "filter"]], 1.38);
-  await shared.until(0);
   scene.named = true;
-  await shared.until(1);
-  await draw("shared", 1.01);
-  await shared.until(2, 0.42);
-  cue("nib", 0.56);
-  await draw("filter", 0.87);
-  await Promise.all([draw("clean", 3.25), shared.done]);
+  teller.ready("wave", "answer", "possible", "status");
+  await say("common", [], 0.98).done;
+
+  action("wave");
+  const wave = say("wave", [["Vorschau", "preview"], ["Wir zahlen", "We pay"]], 1.04);
+  await draw("map", 1.16);
+  await wave.until(0);
+  cue("page", 0.48, { pan: 0.35 });
+  await wave.until(1, 0.9);
+  cue("nib", 0.46, { pan: 0.35 });
+  await draw("post", 0.97);
+  await wave.done;
+
+  action("answer");
+  const sentence = say("answer", [["Satz", "sentence"], ["Wir testen", "We’ll test"]], 1.43);
+  await sentence.until(0, 1.17);
+  sound.note("pluck", 65, { loud: 0.18, pan: 0.37, wet: 1.1 });
+  await draw("link", 1.92);
+  await sentence.until(1, 0.8);
+  cue("nib", 0.54, { pan: -0.36 });
+  await draw("reply", 0.95);
+  sound.note("pluck", 69, { loud: 0.15, pan: -0.33, wet: 1 });
+  await sentence.done;
+
+  // Frame the test as a possibility before a single speck disappears.
+  // Leave the actual water unchanged once we return to the public post.
+  action("possible");
+  await draw("possible", 0.62);
+  const trial = say("possible", [["Messung", "measurement"]], 1.04);
+  cue("stream", 0.45);
+  await draw("filter", 0.73);
+  await draw("clean", 2.96);
+  await trial.until(0, 0.6);
+  await trial.done;
+  await Promise.all([draw("clean", 1.02, 0), draw("filter", 0.77, 0)]);
+  await draw("possible", 0.49, 0);
+
+  action("status");
+  const returnToPost = say("status", [["zugesagt", "promised"]], 1.27);
+  await returnToPost.until(0, 0.55);
+  cue("page", 0.46);
+  await draw("status", 0.61);
+  await returnToPost.done;
   film.reading = false;
   await last.fade(0, 1.14);
   document.body.classList.remove("evening");

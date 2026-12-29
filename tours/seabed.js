@@ -39,17 +39,10 @@ export default async function ({ page, work, snap, size }) {
   // Only film.run moves the film from here on: a picture takes longer than many a label stays
   await ask("{ const real = requestAnimationFrame, now = performance.now(); globalThis.requestAnimationFrame = (fn) => real(() => fn(now)); }");
   await ask(`film.sharpen(${size === "desktop" ? 1.2 : 1.5})`);
-  if (isOn("bank")) {
-    await when(says("bank"));
-    await run(1.2, "01-account");
-    await when(says("empty"));
-    await run(0.1, "02-empty");
-    await when("film.bank.state.open === 1");
-    await run(1.2, "03-one-line");
-    await when("film.bank.state.written > 0.5");
-    await run(0.2, "04-the-pen");
-    await when("film.bank.state.open < 0.01 && film.state.act === 'trust'");
-    await run(0.1, "05-closed");
+  if (isOn("stone")) {
+    await when("document.querySelector('#together-line.shown')?.dataset.key === 'line'");
+    await run(1.2, "01-stone");
+    if (!await ask("film.reef.stone.visible && !film.bank.group.visible")) throw Error("The film must open on the sunken stone");
   }
   if (isOn("stone")) {
     await when(says("worth"));
@@ -89,10 +82,21 @@ export default async function ({ page, work, snap, size }) {
     await run(0.6, "16-own-books");
     await when("film.state.isRefused", 14);
     await run(0.3, "17-refused");
+    if (!(await ask("film.state.lied > 0 && film.state.lied < 1"))) throw Error("The altered copy must still disagree");
+  }
+  if (isOn("bank")) {
+    await when(says("bank"), 110);
+    await run(0.55, "17b-account");
+    await when("film.bank.state.open === 1");
+    await run(0.42, "17c-one-line");
+    await when("film.bank.state.written > 0.5");
+    await run(0.2, "17d-the-pen");
+    await when("film.bank.state.open < 0.01 && film.state.act === 'trust'");
+    await run(0.1, "17e-closed");
   }
   if (isOn("world")) {
     // Even in an isolated tour, give the step indicator a paint before it leaves.
-    if (!isOn("lie")) await when(act("lie"), 90);
+    if (!isOn("lie") && !isOn("bank")) await when(act("lie"), 90);
     await when(says("oneBook"), 90);
     await run(1.2, "18-one-book");
     if (await ask("document.querySelector('#together-steps').classList.contains('shown')")) {
@@ -120,6 +124,8 @@ export default async function ({ page, work, snap, size }) {
     if (!await ask("film.ledgerExample.balance === 6800 && film.ledgerExample.fee === 200 && film.ledgerExample.available.size === 2 && film.ledgerExample.available.get('B:0') === 3000 && film.ledgerExample.history.length === 3 && !film.ledgerExample.available.has('A:0') && !film.ledgerExample.spend()")) throw new Error("Spent output, change or implicit fee is incorrect");
     await when(act("take"));
     await run(5.4, "21-take-home");
+    await when(act("again"));
+    await run(2.25, "21b-still-there");
   }
   if (isOn("old")) {
     await when("film.state.act === 'old' && film.bank.state.written > 0.45", 30);

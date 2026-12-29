@@ -133,15 +133,20 @@ export function direct({ c, w, h, tall, cache, t }, s, de) {
   const [left, right] = s.channel;
   const { price } = s;
   const total = left + right;
+  // A second balance belongs to another channel. Keep the first
+  // twelve lights still. Only the proposed route changes.
+  const second = smooth(s.other);
+  const proposing = s.direction * (1 - smooth(s.detour * 2)) * (1 - second);
   const mid = w / 2, level = h * 0.549;
   const ends = [w * 0.135, w * 0.865];
   const unit = min(w / 860, h / 801);
   const still = isCalm ? 3.6 : t;
   const r = min(23 * unit, w * 0.024);
   cache("bay", (g) => strand(g, w, h, false));
-  const title = s.liquidity >= 0.64 ? de ? "Liquidität" : "Liquidity" : de ? "Ein Kanal" : "One channel";
+  const title = s.other > 0.5 ? de ? "Idas zwei Kanäle" : "Ida’s two channels"
+    : s.liquidity >= 0.64 ? de ? "Liquidität" : "Liquidity" : de ? "Ein Kanal" : "One channel";
   letter(c, title, mid, h * 0.102, tall ? 68 : 51, milk, w * 0.93);
-  const count = total + (de ? " Lichtpunkte" : " points of light");
+  const count = total + (s.other > 0.5 ? de ? " je Kanal" : " per channel" : de ? " Lichtpunkte" : " points of light");
   letter(c, count, mid, h * 0.187, tall ? 35 : 28, cloud, w * 0.81, sans);
   const half = min(w * 0.403, 499);
   const a = mid - half, b = mid + half;
@@ -163,7 +168,7 @@ export function direct({ c, w, h, tall, cache, t }, s, de) {
     c.save();
     c.globalAlpha *= 0.16 + fill * 0.84;
     const color = i < left ? sun : ice;
-    const pulse = i < left ? 0 : s.direction * (i >= total - price ? 0.97 : 0.14);
+    const pulse = i < left ? 0 : proposing * (i >= total - price ? 0.97 : 0.14);
     light(c, x, y, r, color, still * 1.1 + i * 0.52, pulse);
     c.restore();
   }
@@ -171,7 +176,16 @@ export function direct({ c, w, h, tall, cache, t }, s, de) {
     const x = ends[k], wide = w * 0.227;
     const who = k ? "Tomás" : "Ida";
     const ink = k ? ice : sun;
-    tag(c, who, x, h * (tall ? 0.391 : 0.315), (tall ? 51 : 38) * unit, milk, wide);
+    c.save();
+    c.globalAlpha *= 1 - smooth(2 * second);
+    tag(c, who, x, h * (tall ? 0.385 : 0.302), (tall ? 51 : 38) * unit, milk, wide);
+    c.restore();
+    c.save();
+    c.globalAlpha *= smooth(2 * second - 1);
+    // Keep the names off the front of the houses, beside the amounts.
+    const beside = x + (k ? -1 : 1) * min(w * 0.149, 112);
+    tag(c, who, beside, level + 0.023 * h, tall ? 38 : 32, milk, w * 0.169);
+    c.restore();
     c.save();
     c.globalAlpha = k ? s.right : s.left;
     tag(c, String(s.channel[k]), x, level + 0.023 * h, tall ? 57 : 48, ink, wide);
@@ -193,7 +207,7 @@ export function direct({ c, w, h, tall, cache, t }, s, de) {
     const answer = de ? "Tomás kann 5 senden" : "Tomás can send 5";
     const miss = de ? "Ida fehlen " + (price - left) : "Ida needs " + (price - left) + " more";
     c.save();
-    c.globalAlpha *= s.direction;
+    c.globalAlpha *= s.direction * (1 - smooth(second * 2));
     letter(c, answer, w * 0.714, h * 0.742, tall ? 33 : 31, ice, w * 0.44, sans);
     c.globalAlpha *= s.short;
     letter(c, miss, w * 0.226, h * 0.742, tall ? 33 : 31, sun, w * 0.368, sans);
@@ -204,7 +218,7 @@ export function direct({ c, w, h, tall, cache, t }, s, de) {
     // next picture will show who lives in those two houses.
     const u = s.detour;
     c.save();
-    c.globalAlpha = u;
+    c.globalAlpha = u * (1 - smooth(second * 2));
     const fy = h * 0.522;
     const lift = h * 0.232;
     const path = [[w * 0.175, fy], [w * 0.29, fy - lift], [w * 0.71, fy - lift], [w * 0.825, fy]];
@@ -215,12 +229,37 @@ export function direct({ c, w, h, tall, cache, t }, s, de) {
       line(c, [x0, y0, x, y], sun + "54", 8);
       line(c, [x0, y0, x, y], milk, 2);
       if (amount > 0) light(c, x, y, i === 2 ? 8 : 15, sun, still, amount);
+      if (i < 2 && amount === 1) {
+        // The labels introduce the same two strangers as the street scene.
+        const name = (de ? "Station " : "Stop ") + (i ? "B" : "A");
+        tag(c, name, x, y - h * 0.049, tall ? 35 : 28, milk, w * 0.285);
+      }
     }
+    c.restore();
+  }
+  if (s.other > 0) {
+    // Stay on the same inlet. The bottom rail and its 2 + 10 lights
+    // are untouched when the separate 9 + 3 rail lights up above it.
+    const { before, amounts, fees } = s.data;
+    // Keep the 9 and the 3 clear of the two chimneys on a wide screen.
+    // The bakery still belongs to Tomás when Ida looks towards A.
+    const span = min(w * 0.636, h * 0.90);
+    const y = h * (tall ? 0.336 : 0.299);
+    c.save();
+    c.globalAlpha = s.other;
+    rail(c, mid, y, span, tall, "Ida", "A", before[0], before[0], 0, 0, 0, still, s.send * amounts[0]);
+    c.globalAlpha *= smooth(second * 2 - 1);
+    const direct = de ? "Direkt fehlen Ida 3" : "Ida is 3 short on the direct route";
+    letter(c, direct, mid, h * 0.746, tall ? 33 : 29, cloud, w * 0.854, sans);
+    c.globalAlpha *= s.send;
+    const sum = amounts[0] + " = " + price + " + " + (fees[0] + fees[1]);
+    tag(c, sum, mid, h * 0.422, tall ? 47 : 36, milk, w * 0.44);
+    tag(c, de ? "Brot + Gebühren" : "Bread + fees", mid, h * 0.478, tall ? 34 : 29, milk, w * 0.413);
     c.restore();
   }
 }
 
-function rail(c, mid, y, width, tall, from, to, start, end, amount, i, u, t) {
+function rail(c, mid, y, width, tall, from, to, start, end, amount, i, u, t, proposed = 0) {
   const count = start[0] + start[1];
   const pitch = width / (count + 1);
   const r = min(19, pitch * 0.39);
@@ -244,7 +283,8 @@ function rail(c, mid, y, width, tall, from, to, start, end, amount, i, u, t) {
     const lift = sin(q * PI);
     const py = y - r * lift * (isCalm ? 0 : 1.74);
     const color = j < end[0] || q < 0.5 ? ink : next;
-    light(c, px, py, r, color, t * 1.5 + j, lift);
+    const selected = j < start[0] ? smooth(proposed - (start[0] - j - 1)) : 0;
+    light(c, px, py, r, color, t * 1.5 + j, max(lift, selected));
   }
   c.save();
   c.globalAlpha *= smooth(u * 3 - 1.98);

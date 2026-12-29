@@ -3,14 +3,16 @@ export const PERIOD = 210_000;
 export const LAST = 33; // from here on there is nothing new
 const COIN = 100_000_000n;
 export const subsidy = (halvings) => (halvings >= 64 ? 0n : (50n * COIN) >> BigInt(halvings));
-/** All satoshi there are before the block of this height. */
+/** Total permitted subsidy in satoshis before the block at this height. */
 export function issued(height) {
   let sum = 0n;
   for (let n = 0, from = 0; from < height && n < 64; n++, from += PERIOD) sum += subsidy(n) * BigInt(Math.min(PERIOD, Math.floor(height) - from));
   return sum;
 }
 export const ALL = issued(LAST * PERIOD);
-export const share = (epoch) => Number((issued(epoch * PERIOD) * 1_000_000_000n) / ALL) / 1e9;
+// Both counts fit exactly in a Number. Rounding the fraction to nine
+// decimal places would show the same level for the last three eras.
+export const share = (epoch) => Number(issued(epoch * PERIOD)) / Number(ALL);
 
 // Days that are known, then ten minutes a block.
 const KNOWN = [[0, Date.UTC(2009, 0, 3)], [210_000, Date.UTC(2012, 10, 28)], [420_000, Date.UTC(2016, 6, 9)], [630_000, Date.UTC(2020, 4, 11)], [840_000, Date.UTC(2024, 3, 20)]];

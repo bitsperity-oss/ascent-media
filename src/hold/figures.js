@@ -2,6 +2,7 @@
 // Prices here are in cents. No rounding of the number of letters.
 export const postage = { cents: 1520, first: 80, later: 95 };
 export const letters = (rate) => Math.floor(postage.cents / rate);
+export const missingCents = letters(postage.first) * postage.later - postage.cents;
 
 // Destatis, GENESIS 61111-0001, Germany, annual averages 2002–2025,
 // 2020 = 100. Show each actual year. No extrapolation or smoothing.

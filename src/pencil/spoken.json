@@ -1,8 +1,8 @@
 {
  "en": {
   "pencil": {
-   "line": "This is Nora’s pencil. An ordinary pencil. If we take it apart, where does the workshop that made it actually end?",
-   "seconds": 7.88
+   "line": "A whole village helps pay for Nora’s pencil. Nobody there ordered one. A woman marks her village on a map called Wave and asks, “Why are we paying for this?”",
+   "seconds": 11.03
   },
   "apart": {
    "line": "One person fells a tree. Someone else mines graphite. A third makes glue. And who made the saw, built the ship or grew the coffee for the crew?",
@@ -13,8 +13,8 @@
    "seconds": 4.29
   },
   "nobody": {
-   "line": "The workshop has a plan. So does the shipping company. But nobody needed to hold all those plans in their head.",
-   "seconds": 7.18
+   "line": "Each of them has a plan. Nobody needed to know all the plans.",
+   "seconds": 4.18
   },
   "stepOne": {
    "line": "The miners know the rock. The woman in the workshop knows her machines. How does a message from the mine reach her?",
@@ -25,50 +25,66 @@
    "seconds": 7.91
   },
   "stepThree": {
-   "line": "Now it may pay to waste less graphite. Somewhere else it may pay to mine more. The workshop can react without knowing why the first mine closed.",
-   "seconds": 9.42
+   "line": "Now it pays to waste less graphite. Somewhere else it pays to mine more. And watch the price.",
+   "seconds": 6.96
   },
   "prices": {
-   "line": "The price conveyed something about scarcity. Friedrich Hayek asked how people could use knowledge scattered among strangers.",
-   "seconds": 7.53
+   "line": "It falls again. More graphite reaches the market and the workshop needs less. The price reached both sides. The workshop could act without even knowing why the mine closed.",
+   "seconds": 11.17
   },
   "boards": {
-   "line": "Now look at the wood. Making a thousand pencils of equal quality takes ten boards. A different cut would take eight. Why aren’t they doing that already?",
-   "seconds": 10.79
+   "line": "Now look at the wood. A thousand pencils take ten boards at ten euros each. A different cut takes only eight. What would you do?",
+   "seconds": 9.59
   },
   "cost": {
-   "line": "Saving two boards saves twenty euros here. The extra work costs twenty-four. Four euros more for the same pencils.",
-   "seconds": 7.81
+   "line": "Two boards save twenty euros. The extra work costs twenty-four. Four euros more for the same pencils. They stick with the old cut.",
+   "seconds": 9.86
   },
   "storm": {
    "line": "A storm blocks the road. The next shipment of wood costs more. A board now costs eighteen euros. What are those two boards worth now?",
    "seconds": 10.23
   },
   "yield": {
-   "line": "Thirty-six euros. The extra work still costs twenty-four. Now the workshop saves twelve euros. And the same number of pencils takes twenty percent less wood.",
-   "seconds": 11.49
+   "line": "Thirty-six euros. The extra work still costs twenty-four. Now the new cut saves twelve euros over the old one. The same number of pencils with twenty percent less wood.",
+   "seconds": 11.32
   },
   "pump": {
-   "line": "Hear the pump? In our example another part of production pollutes the water. People downstream pay to clean it. That expense never appears on the workshop’s bill.",
-   "seconds": 10.03
+   "line": "Hear the pump? In our story another part of production pollutes the water. People downstream pay to clean it. That expense never appears on the workshop’s bill.",
+   "seconds": 9.86
   },
   "common": {
-   "line": "Economists call these external costs. The neighbours share measurements and bills. Now everyone can compare. What would a filter cost up here? How much would it save down there?",
-   "seconds": 12.93
+   "line": "These are external costs. Now you know why the village pays too. How does that news reach the workshop?",
+   "seconds": 7.41
+  },
+  "wave": {
+   "line": "There’s that dot by the river. Wave lets people raise an issue in public, right on the map. In this preview, our neighbour writes, “We pay to clean up your wastewater.”",
+   "seconds": 11.29
+  },
+  "answer": {
+   "line": "The workshop picks up that very sentence. Its reply stays linked to it. We’ll test a filter.",
+   "seconds": 6.36
+  },
+  "possible": {
+   "line": "This is how the water might look afterwards. Only a measurement in the village can tell us if the filter really helps.",
+   "seconds": 6.92
+  },
+  "status": {
+   "line": "The neighbour goes back to her sentence. The test is promised. The measurement is still to come. Tomorrow she’ll know where to look.",
+   "seconds": 8.38
   },
   "take": {
    "line": "The price told them about the wood. It said nothing about the water.",
    "seconds": 4.07
   },
   "next": {
-   "line": "And this very pencil draws the first line of Nora’s bridge. Who could help her with it?",
-   "seconds": 5.8
+   "line": "With this pencil Nora revises her sketch of a footbridge. Who can turn it into a model?",
+   "seconds": 5.32
   }
  },
  "de": {
   "pencil": {
-   "line": "Dieser Bleistift gehört Nora. Ein ganz gewöhnlicher Stift. Wenn wir ihn in seine Einzelteile zerlegen, wo hört seine Werkstatt eigentlich auf?",
-   "seconds": 8.65
+   "line": "Für Noras Bleistift zahlt ein ganzes Dorf mit. Dabei hat dort niemand einen bestellt. Eine Frau markiert ihr Dorf auf der Karte von Wave. „Warum zahlen wir dafür?“",
+   "seconds": 9.64
   },
   "apart": {
    "line": "Jemand fällt einen Baum. Jemand anders fördert Graphit. Eine dritte Person kocht Leim. Und wer baute die Säge, wer das Schiff? Wer hat den Kaffee für die Mannschaft angebaut?",
@@ -79,8 +95,8 @@
    "seconds": 5.44
   },
   "nobody": {
-   "line": "Die Werkstatt hat einen Plan. Die Reederei auch. Aber niemand musste all diese Pläne im Kopf haben.",
-   "seconds": 5.73
+   "line": "Jeder von ihnen hat einen Plan. Keiner musste alle Pläne kennen.",
+   "seconds": 3.78
   },
   "stepOne": {
    "line": "Die Bergleute kennen das Gestein. Die Frau in der Werkstatt kennt ihre Maschinen. Wie erreicht sie eine Nachricht aus der Mine?",
@@ -91,44 +107,60 @@
    "seconds": 6.97
   },
   "stepThree": {
-   "line": "Jetzt lohnt es sich vielleicht, weniger Graphit zu verschwenden. Woanders lohnt sich mehr Förderung. Warum die erste Mine ausfiel, muss dafür niemand in der Werkstatt wissen.",
-   "seconds": 10.36
+   "line": "Jetzt lohnt es sich, weniger Graphit zu verschwenden. Woanders lohnt sich mehr Förderung. Und schau auf den Preis.",
+   "seconds": 6.19
   },
   "prices": {
-   "line": "Der Preis hat etwas über die Knappheit verraten. Friedrich Hayek fragte, wie Menschen so ihr verstreutes Wissen füreinander nutzbar machen.",
-   "seconds": 7.11
+   "line": "Er fällt wieder. Mehr Graphit kommt auf den Markt, die Werkstatt braucht weniger. Der Preis hat beide Seiten erreicht. Ohne dass jemand in der Werkstatt wissen musste, warum die Mine ausfiel.",
+   "seconds": 11.89
   },
   "boards": {
-   "line": "Schauen wir auf das Holz. Für tausend gleich gute Stifte braucht die Werkstatt zehn Bretter. Mit einem anderen Schnitt reichen acht. Warum macht sie das nicht längst?",
-   "seconds": 9.75
+   "line": "Schauen wir auf das Holz. Für tausend Stifte braucht die Werkstatt zehn Bretter zu je zehn Euro. Mit einem anderen Schnitt reichen acht. Was würdest du tun?",
+   "seconds": 8.86
   },
   "cost": {
-   "line": "Zwei Bretter sparen hier zwanzig Euro. Die zusätzliche Arbeit kostet vierundzwanzig. Vier Euro mehr für dieselben Stifte.",
-   "seconds": 7.7
+   "line": "Zwei Bretter sparen hier zwanzig Euro. Die zusätzliche Arbeit kostet vierundzwanzig. Vier Euro mehr für dieselben Stifte. Also bleibt es beim alten Schnitt.",
+   "seconds": 9.22
   },
   "storm": {
    "line": "Dann blockiert ein Sturm die Straße. Die nächste Holzlieferung wird teurer. Ein Brett kostet jetzt achtzehn Euro. Wie viel sind die beiden Bretter jetzt wert?",
    "seconds": 9.14
   },
   "yield": {
-   "line": "Sechsunddreißig Euro. Die zusätzliche Arbeit kostet weiter vierundzwanzig. Jetzt spart die Werkstatt zwölf Euro. Und für die gleiche Zahl Stifte braucht sie zwanzig Prozent weniger Holz.",
-   "seconds": 11.55
+   "line": "Sechsunddreißig Euro. Die zusätzliche Arbeit kostet weiter vierundzwanzig. Jetzt spart der neue Schnitt zwölf Euro gegenüber dem alten. Bei gleicher Stückzahl zwanzig Prozent weniger Holz.",
+   "seconds": 11.95
   },
   "pump": {
-   "line": "Hörst du die Pumpe? In unserem Beispiel verschmutzt ein anderer Arbeitsschritt das Wasser. Die Nachbarn flussabwärts zahlen für die Reinigung. Auf der Rechnung der Werkstatt fehlt dieser Betrag.",
-   "seconds": 10.88
+   "line": "Hörst du die Pumpe? In unserer Geschichte verschmutzt ein anderer Arbeitsschritt das Wasser. Die Nachbarn flussabwärts zahlen für die Reinigung. Auf der Rechnung der Werkstatt fehlt dieser Betrag.",
+   "seconds": 10.4
   },
   "common": {
-   "line": "Ökonomen nennen das externe Kosten. Die Nachbarn teilen Messwerte und Rechnungen. Jetzt können alle vergleichen. Was kostet ein Filter hier oben? Und was spart er dort unten?",
-   "seconds": 10.96
+   "line": "Das sind externe Kosten. Jetzt weißt du, warum das Dorf mitbezahlt. Wie erreicht diese Nachricht die Werkstatt?",
+   "seconds": 6.57
+  },
+  "wave": {
+   "line": "Wieder der Punkt am Fluss. Auf Wave kann man ein Anliegen direkt am Ort veröffentlichen. In dieser Vorschau schreibt die Nachbarin. „Wir zahlen für euer Abwasser.“",
+   "seconds": 9.91
+  },
+  "answer": {
+   "line": "Die Werkstatt greift genau diesen Satz auf. Ihre Antwort bleibt mit ihm verbunden. Wir testen einen Filter.",
+   "seconds": 6.8
+  },
+  "possible": {
+   "line": "So könnte das Wasser danach aussehen. Ob der Filter wirklich hilft, zeigt erst die Messung im Dorf.",
+   "seconds": 5.95
+  },
+  "status": {
+   "line": "Die Nachbarin öffnet ihren Satz wieder. Der Filtertest ist zugesagt. Die Messung steht noch aus. Morgen weiß sie, wo sie nachsehen kann.",
+   "seconds": 8.18
   },
   "take": {
    "line": "Der Preis hat ihnen etwas über das Holz erzählt. Vom Wasser hat er geschwiegen.",
    "seconds": 4.23
   },
   "next": {
-   "line": "Und mit genau diesem Stift zeichnet Nora jetzt ihren Steg. Wer könnte ihr dabei helfen?",
-   "seconds": 5.48
+   "line": "Mit diesem Stift überarbeitet Nora ihre Skizze für einen Steg. Wer kann daraus ein Modell machen?",
+   "seconds": 5.76
   }
  }
 }

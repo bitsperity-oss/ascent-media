@@ -1,11 +1,11 @@
-// Both dials have the same scale. The outer track is the provider, the
-// inner one Ida’s wallet. Compare the readings, never two track lengths.
-import { colors, glow, isCalm, line, mix, oval, plane, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
+// The faces both show minutes still to work. One is for the euro
+// savings, one for the very same amount set aside in bitcoin.
+import { colors, glow, isCalm, line, oval, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
 import { letter, sans } from "../../shared/together/typeset.js";
-import { bezel, gold, moss, paper, track } from "./bench.js";
-import { provider, self, smoothPath, saved } from "./measure.js";
+import { bezel, carpenter, gold, moss, pairLayout, paper, track } from "./bench.js";
+import { bitcoin, dialMinutes, euro, euros, saved } from "./measure.js";
 
-const { sin, cos, PI, min } = Math;
+const { sin, cos, PI } = Math;
 function enamel(c, w, h, tall, faces, r) {
   c.fillStyle = colors(c.createLinearGradient(0, 0, w * 0.21, h), [
     [0, "#102226"], [0.45, "#265257"], [1, "#101d26"]]);
@@ -23,8 +23,8 @@ function enamel(c, w, h, tall, faces, r) {
   }
   for (const [x, y] of faces) {
     glow(c, x, y, r * 1.5, "#061423c7");
-    bezel(c, x, y, r, 60, 4);
-    for (const rad of [235, 169]) track(c, x, y, r * rad / 280, 0, 1, "#10262eeb", r * 0.054);
+    bezel(c, x, y, r, dialMinutes, 6, dialMinutes);
+    track(c, x, y, r * 235 / 280, 0, 1, "#10262eeb", r * 0.054);
   }
   tooth(c, w, h, 0.047);
 }
@@ -50,77 +50,108 @@ function reflection(c, x, y, r, angle, light) {
   c.restore();
 }
 
-export function twoClocks({ c, w, h, tall, cache, t = 0 }, s, de) {
-  const cy = h * (tall ? 0.45 : 0.457);
-  const r = min(w * (tall ? 0.228 : 0.172), h * (tall ? 0.147 : 0.212));
-  const apart = tall ? w * 0.246 : min(w * 0.202, r * 1.52);
-  const faces = [[w / 2 - apart, cy], [w / 2 + apart, cy]];
+// The last drop from the previous film reflected in the brass. It falls
+// once, then the ripples give way to the value at the time of purchase.
+function drop(c, x, y, r, u) {
+  if (u <= 0 || u >= 1) return;
+  c.save();
+  c.translate(x, y);
+  c.scale(r / 280, r / 280);
+  const pulse = smooth(u / 0.14) * smooth((1 - u) / 0.28);
+  c.globalAlpha *= pulse;
+  const height = isCalm ? -34 : -116 + 140 * Math.min(1, u / 0.4) ** 2;
+  for (let i = 0; i < 3; i++) {
+    const k = isCalm ? 0.85 - i * 0.29 : u * 1.64 - 0.64 - i * 0.132;
+    if (k <= 0) continue;
+    c.beginPath();
+    c.ellipse(0, 50, 158 * k, 36 * k, 0, 0, tau);
+    c.strokeStyle = i ? "#a3f9ddad" : "#fcdd90ad";
+    c.lineWidth = 3;
+    c.stroke();
+  }
+  if (u < 0.4 || isCalm) {
+    glow(c, 0, height, 74, "#ffb94b77");
+    oval(c, 0, height, 16, 23, gold);
+    oval(c, -6, height - 6, 4, 8, paper);
+  }
+  c.restore();
+}
+
+export function twoClocks({ c, w, h, tall, cache, t = 0 }, s, de, letters = 1) {
+  const { cy, r, apart, faces } = pairLayout(w, h, tall);
   cache("enamel", (g) => enamel(g, w, h, tall, faces, r));
   const now = isCalm ? 0 : t;
   const sun = sin(now * 0.38 + 0.2);
   glow(c, w * (0.32 + 0.27 * sun), cy - r * 1.24, r * 2.45, "#ceeeab14");
-  const first = s.easy ? smoothPath : provider;
-  const title = de ? "BEISPIEL   ·   84.000 SATS BEIM EMPFÄNGER" : "EXAMPLE   ·   84,000 SATS RECEIVED";
-  letter(c, title, w / 2, h * (tall ? 0.11 : 0.061), tall ? 27 : 21, paper, w * 0.89, sans);
-  const route = s.easy ? de ? "Anbieter bereit" : "Provider ready" : de ? "Anbieter ruft an" : "Provider calls";
-  const direct = de ? "Eigene Wallet" : "Own wallet";
-  const mark = (x, y, q, j) => {
-    if (j) oval(c, x, y, q, q, moss);
-    else plane(c, [x, y - q, x + q, y, x, y + q, x - q, y], gold);
-  };
-  if (s.a) {
-    const y = h * (tall ? 0.177 : 0.129), gap = min(w * 0.05, 54);
-    const x = w / 2, max = w * 0.377;
-    c.save();
-    c.globalAlpha *= s.a;
-    letter(c, route, x - gap, y, tall ? 33 : 25, gold, max, sans, "right");
-    mark(x - gap + 20, y, tall ? 10 : 8, false);
-    letter(c, direct, x + gap, y, tall ? 33 : 25, moss, max, sans, "left");
-    mark(x + gap - 20, y, tall ? 8.3 : 6.7, true);
-    c.restore();
-  }
+  c.globalAlpha *= letters;
+  const cash = n => euro(n, de);
+  const caption = de ? "BEISPIEL   ·   HOBEL " + cash(euros.price) + "   ·   20 €/STD."
+    : "EXAMPLE   ·   " + cash(euros.price) + " PLANE   ·   €20/H";
+  letter(c, caption, w / 2, h * (tall ? 0.08 : 0.053), tall ? 29 : 21, paper, w * 0.89, sans);
+  letter(c, de ? "Noch zu arbeiten" : "Extra work needed", w / 2, h * (tall ? 0.147 : 0.116), tall ? 57 : 43, gold, w * 0.9);
   for (const [i, [x, y]] of faces.entries()) {
     const angle = -2.02 + 0.47 * sin(now * 0.48 - i * 0.27) - 0.23 * i;
     reflection(c, x, y, r, angle, 0.79 + sun * 0.18);
     reflection(c, x, y, r, angle + PI, 0.45 - sun * 0.15);
-    const k = i ? "active" : "elapsed";
-    const seen = s[k];
-    const name = i ? de ? "Idas eigener Aufwand" : "Ida’s own time" : de ? "Bis zum Empfang" : "Until receipt";
+    const tint = i ? moss : gold;
+    const value = i ? bitcoin : euros;
     const size = r / 280;
+    const width = 1.88 * apart;
+    const name = i ? "Bitcoin" : de ? "Euro ohne Zins" : "Euros, no interest";
+    const seen = i ? s.btc : s.cash;
+    const priced = i ? s.proceeds : s.cash;
+    const timed = i ? s.covered : s.work;
+    const initial = cash(value.initial);
     c.save();
-    c.globalAlpha *= 0.31 + 0.69 * smooth(seen * 4);
-    letter(c, name, x, y - r - (tall ? 64 : 34), tall ? 36 : 28, paper, 1.88 * apart);
+    c.globalAlpha *= seen;
+    letter(c, name, x, y - r - (tall ? 111 : 54), tall ? 41 : 31, tint, width);
     c.restore();
-    // Two tracks and two readings, one per route.
-    for (let j = 0; j < 2; j++) {
-      const tint = j ? moss : gold;
-      const visible = j ? s.own : s.a;
-      if (!seen || !visible) continue;
-      const rad = size * (j ? 169 : 235);
-      const value = j ? self[k] : mix(first[k], provider[k], 1 - s.changed);
-      const minutes = value * smooth(seen) * smooth(visible);
-      const angle = minutes / 60 * tau - PI / 2;
+    // Display the capital in the same position throughout the comparison.
+    const holding = priced ? initial + "  →  " + cash(value.savings) : initial;
+    letter(c, holding, x, y - r - (tall ? 53 : 20), tall ? 36 : 26, paper, width, sans);
+    // Repeat the same plane from the bench in both faces. Each of the
+    // two purchases replaces its miniature with the time still owed.
+    const fade = i ? s.btc : s.cash;
+    if (fade < 1) {
       c.save();
-      c.globalAlpha *= smooth(seen * 3) * smooth(visible * 3);
-      c.lineCap = "round";
-      track(c, x, y, rad, 0, minutes / 60, tint, 12 * size);
-      const px = x + rad * cos(angle), py = y + rad * sin(angle);
-      glow(c, px, py, 26 * size, j ? "#88ffbebe" : "#fcc565c1");
-      spark(c, px, py, 8.6 * size, paper);
-      mark(x - size * 109, y + (j ? 51 : -51) * size, 12 * size, j);
-      letter(c, String(Math.round(minutes)) + " min", x + size * 17, y + (j ? 51 : -51) * size, 56 * size, tint, r * 0.73, sans, "center", 570);
+      c.globalAlpha *= 1 - fade;
+      const cut = isCalm || i === 0 ? 1 : smooth(t / 1.9);
+      carpenter(c, x, y, size * 0.96, cut, (1 - cut) * r * 0.09);
       c.restore();
     }
-    line(c, [x - r * 0.36, y, x + r * 0.36, y], "#fae5a165", 1.3);
+    if (i) drop(c, x, y, r, s.drop);
+    if (timed) {
+      const fraction = value.minutes / dialMinutes * timed;
+      const phi = fraction * tau - PI / 2;
+      c.save();
+      c.globalAlpha *= smooth(timed * 5);
+      c.lineCap = "round";
+      track(c, x, y, size * 235, 0, fraction, tint, 11 * size);
+      const px = x + size * 235 * cos(phi), py = y + size * 235 * sin(phi);
+      glow(c, px, py, size * 39, i ? "#88ffbebe" : "#fcc565c1");
+      spark(c, px, py, size * 11, paper);
+      if (timed === 1) {
+        letter(c, String(value.minutes), x, y - size * 30, size * 146, tint, r * 0.95);
+        letter(c, de ? "Minuten" : "minutes", x, y + size * 76, size * 46, paper, r * 1.04, sans);
+      }
+      c.restore();
+    }
+    const balance = i ? s.reserve : s.short;
+    if (balance) {
+      const amount = i ? cash(value.left) + (de ? " übrig" : " left") : cash(value.short) + (de ? " fehlen" : " short");
+      c.save();
+      c.globalAlpha *= balance;
+      letter(c, amount, x, y + r + (tall ? 64 : 32), tall ? 41 : 31, tint, width, sans);
+      c.restore();
+    }
   }
   if (s.delta) {
-    const note = (s.easy ? de ? "Anbieter spart Ida 2 Minuten" : "Provider saves Ida 2 minutes"
-      : de ? "Ida gewinnt " + saved + " Minuten" : "Ida gets " + saved + " minutes back");
+    const note = de ? saved + " Minuten weniger Arbeit" : saved + " fewer minutes of work";
     c.save();
     c.globalAlpha *= s.delta;
     c.shadowColor = "#0e1c2a";
     c.shadowBlur = 12;
-    letter(c, note, w / 2, h * (tall ? 0.67 : 0.747), tall ? 50 : 38, s.easy ? gold : moss, w * 0.815);
+    letter(c, note, w / 2, h * (tall ? 0.714 : 0.776), tall ? 51 : 38, moss, w * 0.89);
     c.restore();
   }
 }

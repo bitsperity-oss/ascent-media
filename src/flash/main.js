@@ -502,46 +502,64 @@ const wordOfTomas = () => words.of("wordForBread");
 const coinSound = (i) => (k) => hear.coin(k, onScreen(path.at(i)).x / film.W);
 
 // ---------------------------------------------------------------- the film
-/** Bread now, and a book that takes its time. */
+// Meet the two people at the counter first. Revisit this exact framing,
+// down to the angle of the phone, after the flash has travelled back.
+function counter() {
+  path.visit(true);
+  people[IDA].turnTo = -0.55;
+  people[TOMAS].turnTo = 0.5;
+  look(IDA, TOMAS);
+  look(TOMAS, IDA);
+  path.code.visible = true;
+  void frame("counter");
+}
+const screen = () => phoneOf(() => {
+  const at = path.at(TOMAS, path.half + (film.isTall ? 0.95 : 1.02), film.isTall ? 2.1 : 1.52, 0.3);
+  return { ...onScreen(at), k: film.H < 480 ? 0.56 : film.isTall ? 0.78 : 1 };
+}, words);
+
 async function slow() {
   act = "slow";
   people[FIRST].group.visible = people[SECOND].group.visible = false;
   lanterns[IDA].wanted = lanterns[TOMAS].wanted = 1;
   path.deal([amounts[0], 0, 0, 0]);
-  look(IDA, TOMAS);
-  look(TOMAS, IDA);
+  counter();
   void growFlash().catch(failed);
-  teller.ready("slow", "idea", "bank");
-  await opening(film, { to: () => ({ ...onScreen(lanterns[IDA].light.getWorldPosition(new THREE.Vector3())), size: 34 }) });
+  teller.ready("slow", "idea", "network");
+  await opening(film, { to: () => ({ ...onScreen(path.loaf()), size: 37 }) });
   sound.mood("night", { loud: 0.45, open: 560, seconds: 2 });
+  const phone = screen();
+  phone.show("done");
+  hear.right(3, 0.6);
+  people[IDA].pose("reach", 0.72);
   const said = tell("slow", { rest: 0.7 });
-  nameOf(IDA);
   void sound.cue("crust", { level: 0.6, pan: 0.37 });
   void sound.cue("drizzle", { level: 0.87 });
-  void film.wait(0.7).then(() => nameOf(TOMAS));
-  await cue("slow", "page");
-  const middle = () => ({ x: film.W * (film.isTall ? 0.62 : 0.52), y: film.H * (film.isTall ? 0.26 : film.H < 480 ? 0.35 : 0.33), k: film.isTall ? 0.86 : film.H < 480 ? 0.68 : 1 });
+  await cue("slow", "page", 0.78);
+  takeDown(phone);
+  people[IDA].pose("stand");
+  await film.wait(0.55);
+  const middle = () => ({ x: film.W * 0.5, y: film.H * (film.isTall ? 0.3 : 0.34), k: film.isTall ? 0.92 : film.H < 480 ? 0.72 : 1.07 });
   const page = pageOf(middle, words);
   hear.paper(0.5);
   await cue("slow", "room", 0.53);
   let last = 0;
   await film.during(1.7, (k) => {
-    page.fillUp(k);
+    page.fillUp(k * 0.8);
     if (Math.floor(k * 14) !== last) (last = Math.floor(k * 14)), hear.scratch(last);
   });
-  hear.stamp();
-  await film.wait(0.5);
-  // Hers comes too late for this page.
-  const under = () => {
-    const { x, y, k } = middle();
-    return { x, y: y + 152 * k, k: k * 1.1 };
-  };
-  const late = [note(under, "bread", "", { lean: -1 }), note(() => ({ ...under(), y: under().y + 32 * under().k }), "waits", "bad", { lean: 1, late: 0.5 })];
-  hear.no(0.5);
-  people[IDA].pose("look", 0.4);
   await said;
-  takeDown(page, ...late);
-  people[IDA].pose("stand");
+  // Rewind the example. There is only one purchase, and its payment
+  // is never in the queue for a place on this page of the book.
+  hear.rewind();
+  takeDown(page);
+  path.visit(false);
+  path.code.visible = false;
+  for (const i of [IDA, TOMAS]) people[i].turnTo = people[i].turn;
+  frame("all");
+  nameOf(IDA);
+  nameOf(TOMAS);
+  await film.wait(0.75);
 }
 /** From hand to hand. */
 async function idea() {
@@ -567,15 +585,17 @@ async function idea() {
   page.fillUp(0.1);
   const later = note(() => { const { x, y, k } = book(); return { x, y: y + k * 128, k: film.H < 480 ? 0.8 : 1 }; }, "written", "", { lean: 1 });
   hear.paper(0.5);
-  await cue("idea", "name");
+  await said;
+  const network = tell("network", { rest: 0.59 });
+  await cue("network", "name");
   takeDown(page, later);
   // And so does everybody around the bay.
   quietNames(true);
   rate = isSmall ? 9 : 15;
   void frame("bay", 3.2);
   sound.mood("lift", { loud: 0.65, open: 1200, seconds: 2 });
-  await said;
-  await film.wait(1.38);
+  await network;
+  await film.wait(0.42);
   rate = 0;
   await pictureOf("direct", payment.receipt());
 }
@@ -692,7 +712,7 @@ async function stepThree() {
   act = "three";
   teller.steps(["s1", "s2", "s3"], 3);
   sound.mood("warm", { loud: 0.5, open: 900, seconds: 1.5 });
-  teller.ready("fees", "safe", "time");
+  teller.ready("fees", "safe", "quick");
   const said = tell("stepThree", { rest: 0.4 });
   quietNames(true);
   card.brief();
@@ -809,7 +829,6 @@ async function safe() {
   await film.wait(0.4);
   takeDown(returned, gone);
   quietNames(true);
-  await pictureOf("deadlines", { ends: retry.steps.map(({ until }) => until) });
 }
 /** What you see of it. */
 async function quick() {
@@ -820,14 +839,8 @@ async function quick() {
   await film.wait(0.2);
   quietNames(true);
   for (const i of [IDA, FIRST, SECOND]) path.box(i, { isThere: false });
-  path.visit(true);
-  people[IDA].turnTo = -0.55;
-  look(IDA, TOMAS);
-  look(TOMAS, IDA);
-  people[TOMAS].turnTo = 0.5;
   comeOut(SECOND);
-  path.code.visible = true;
-  void frame("counter", 0);
+  counter();
   rate = isSmall ? 2 : 4;
   const said = tell("quick", { rest: 0.9 });
   await film.wait(0.5);
@@ -838,10 +851,7 @@ async function quick() {
     return { ...onScreen(at), k: clamp(metreAt(at) / 128, 0.78, 1.25) };
   }, { text: () => words.of("ida"), lean: -1 });
   nameOf(TOMAS);
-  const phone = phoneOf(() => {
-    const at = path.at(TOMAS, path.half + (film.isTall ? 0.95 : 1.02), film.isTall ? 2.1 : 1.52, 0.3);
-    return { ...onScreen(at), k: film.H < 480 ? 0.56 : film.isTall ? 0.78 : 1 };
-  }, words);
+  const phone = screen();
   people[IDA].pose("reach", 0.8);
   await cue("quick", "few");
   phone.show("waits");

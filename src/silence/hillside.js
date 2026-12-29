@@ -57,6 +57,17 @@ function cottage(g, x, y, scale, paint, lit) {
   g.translate(x, y);
   g.scale(scale, scale);
   g.rotate(-0.04);
+  if (lit) {
+    // Match the outline of the paper house. Two folds left of the
+    // chimney, one to its right, before Ida has an address to follow.
+    for (const [at, tip] of [[-43, -92], [-64, -60], [48, -74]]) {
+      g.fillStyle = "#34203e";
+      g.fillRect(at - 1.4, -26, 2.8, 34);
+      plane(g, [at - 19, -9, at, tip, at + 18, -9], "#51345a");
+      plane(g, [at, -9, at, tip, at + 18, -9], "#331e41");
+      line(g, [at - 19, -9, at, tip], "#f2ae8099", 1.2);
+    }
+  }
   g.shadowOffsetX = 6;
   g.shadowColor = "#24153784";
   g.shadowBlur = 4;
@@ -66,8 +77,23 @@ function cottage(g, x, y, scale, paint, lit) {
   plane(g, [15, -47, 15, -79, 24, -77, 25, -44], "#261d39");
   plane(g, [-44, -33, -7, -86, 45, -49, 37, -37, -4, -71, -35, -31], "#301d49");
   line(g, [-42, -32, -6, -85, 43, -49], "#ffca9279", 2);
-  g.fillStyle = lit ? "#ffeebe" : "#1d1b3c";
-  for (let i = 0; i < 4; i++) g.fillRect(i % 2 ? 0 : -14, i < 2 ? -42 : -27, 11, 12);
+  if (lit) {
+    g.beginPath();
+    g.moveTo(-17, -16);
+    g.lineTo(-17, -39);
+    g.quadraticCurveTo(-3, -62, 12, -39);
+    g.lineTo(12, -16);
+    g.closePath();
+    g.fillStyle = "#ffeebe";
+    g.fill();
+    g.strokeStyle = "#fcb87e";
+    g.lineWidth = 2.5;
+    g.stroke();
+    g.fillRect(-21, -16, 37, 3.5);
+  } else {
+    g.fillStyle = "#1d1b3c";
+    for (let i = 0; i < 4; i++) g.fillRect(i % 2 ? 0 : -14, i < 2 ? -42 : -27, 11, 12);
+  }
   g.restore();
 }
 
@@ -139,7 +165,7 @@ function list(c, x, y, scale, de, show, mark) {
   c.textAlign = "center";
   c.font = "500 32px Fraunces";
   c.fillText(de ? "Amaras Relays" : "Amara’s relays", 0, -50);
-  c.font = "500 24px Plex Sans";
+  c.font = "500 26px Plex Sans";
   line(c, [-205, -32, 205, -32], "#9e504860");
   const addresses = de ? ["tal", "wald"] : ["dale", "woods"];
   for (const [i, host] of addresses.entries()) {
@@ -154,6 +180,14 @@ function list(c, x, y, scale, de, show, mark) {
     c.stroke();
   }
   c.restore();
+}
+
+// This is the same unmarked piece of paper she will take out at the
+// next festival. The house in the forest is present before the blackout.
+export function addressBook(film, words) {
+  return print(film, "addresses", ({ c, w, h, tall }) => {
+    list(c, w * 0.51, h * (tall ? 0.23 : 0.21), Math.min(w * 0.85 / 520, tall ? 1.42 : 1.06), words.language === "de", 1, 0);
+  });
 }
 
 export function hillside(film, words) {

@@ -1,5 +1,6 @@
-// The sand: grains with weight that push, rub, roll and come to rest. One unit is one grain. It lies in a hollow that is part of a ball.
-export const HOLLOW = 56.25;
+// The sand: grains with weight that push, rub, roll and come to rest. One unit is one grain. One grain measures 0.8 mm. The barely cupped palm carries them all the way from the close-up to the beach.
+export const GRAIN_CM = 0.08;
+export const PALM_RADIUS = 18 / GRAIN_CM;
 const PULL = 150; // much less than real grains of this size would feel, so that the eye can follow
 const RUB = 0.16;
 const CELL = 1.16;
@@ -96,7 +97,7 @@ export function createHeap(count) {
     },
     /** What lies above a place, and how high the sand is there. */
     top(x, z, wide = 0.9) {
-      let best = -1, high = (x * x + z * z) / (2 * HOLLOW);
+      let best = -1, high = (x * x + z * z) / (2 * PALM_RADIUS);
       for (let i = 0; i < count; i++) {
         if (!isIn[i] || isHeld[i]) continue;
         const d = Math.hypot(at[i * 3] - x, at[i * 3 + 2] - z);
@@ -177,14 +178,14 @@ export function createHeap(count) {
               if (round === 0 && deep > 0.05) heap.knocks++;
             }
             // The floor.
-            const x = at[o], z = at[o + 2], low = (x * x + z * z) / (2 * HOLLOW) + r * 0.93;
+            const x = at[o], z = at[o + 2], low = (x * x + z * z) / (2 * PALM_RADIUS) + r * 0.93;
             if (at[o + 1] < low) {
-              const deep = low - at[o + 1], l = Math.hypot(x / HOLLOW, 1, z / HOLLOW);
+              const deep = low - at[o + 1], l = Math.hypot(x / PALM_RADIUS, 1, z / PALM_RADIUS);
               const tx = at[o] - before[o], tz = at[o + 2] - before[o + 2], slides = Math.hypot(tx, tz);
               const back = slides > 1e-6 ? Math.min(1, (0.75 * deep) / slides) : 0;
-              at[o] += (-x / HOLLOW / l) * deep - tx * back;
+              at[o] += (-x / PALM_RADIUS / l) * deep - tx * back;
               at[o + 1] += deep;
-              at[o + 2] += (-z / HOLLOW / l) * deep - tz * back;
+              at[o + 2] += (-z / PALM_RADIUS / l) * deep - tz * back;
             }
             if (hand.r > 0) {
               const dx = at[o] - hand.x, dy = at[o + 1] - hand.y, dz = at[o + 2] - hand.z, far = Math.hypot(dx, dy, dz), touch = hand.r + r;

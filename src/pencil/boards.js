@@ -1,6 +1,7 @@
 // A cross-section stands for 25 finished pencils throughout. The picture
 // rearranges the same forty lots onto eight boards, leaving two untouched.
 import { colors, glow, isCalm, line, mix, oval, plane, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
+import { letteringAt } from "../../shared/together/dissolve.js";
 import { arc, box, letter, sans } from "../../shared/together/typeset.js";
 import { plank } from "../../shared/together/bread.js";
 
@@ -93,7 +94,24 @@ function pencil(c, x, y, u, angle) {
   c.restore();
 }
 
-export function trays({ c, w, h, tall, cache }, s, de) {
+// Make room on the slate before writing the answer. With reduced
+// motion, let the old line fade and show both parts in their final places.
+function makeRoom(c, progress, first, second) {
+  const [leaving, entering] = letteringAt(progress);
+  const position = isCalm ? Number(progress >= 0.5) : 1 - leaving;
+  c.save();
+  if (isCalm) c.globalAlpha *= leaving + entering;
+  first(position);
+  c.restore();
+  if (entering) {
+    c.save();
+    c.globalAlpha *= entering;
+    second();
+    c.restore();
+  }
+}
+
+export function trays({ c, w, h, tall, cache }, s, de, ink = 1) {
   const mid = w / 2;
   const y = h * (tall ? 0.439 : 0.425);
   const u = min(w / 881, h / 810);
@@ -102,10 +120,14 @@ export function trays({ c, w, h, tall, cache }, s, de) {
   const account = cuttingPlan(s.dearer ? 18 : 10);
   const { count, perLot, before, after, price, labour, saved, net, percent } = account;
   const wood = de ? " Bretter" : " boards";
-  const name = de ? "GLEICHE QUALITÄT" : "SAME QUALITY";
+  const name = s.dearer
+    ? de ? "VERGLEICH BEI 18 € JE BRETT" : "BOTH CUTS AT €18 PER BOARD"
+    : de ? "GLEICHE QUALITÄT" : "SAME QUALITY";
   cache("bench", (g) => slate(g, w, h));
   const size = min(w / 900, h / 940);
   pencil(c, mid - min(w * 0.321, size * 421), h * 0.135, 0.96 * size, -0.15);
+  c.save();
+  c.globalAlpha *= ink;
   letter(c, name, mid + w * 0.041, h * 0.086, tall ? 29 : 21, sun, w * 0.56, sans);
   letter(c, de ? "1.000 Bleistifte" : "1,000 pencils", mid + w * 0.041, h * 0.155, tall ? 55 : 48, cream, w * 0.595);
   const pitch = u * 78;
@@ -121,9 +143,13 @@ export function trays({ c, w, h, tall, cache }, s, de) {
     letter(c, formula, mid, pos, tall ? 44 : 33, cream, w * 0.89, sans);
   } else {
     const p = (n) => de ? n + " €" : "€" + n;
-    const bill = (before - after) + " × " + p(price) + (s.saving ? "   =   " + p(saved) : "");
-    letter(c, bill, mid, pos, tall ? 48 : 36, sun, w * 0.89, sans);
+    const bill = (before - after) + " × " + p(price);
+    const size = tall ? 48 : 36;
+    makeRoom(c, s.saving,
+      place => letter(c, bill, mid - 1.95 * size * place, pos, size, sun, w * 0.4, sans),
+      () => letter(c, "=   " + p(saved), mid + 1.95 * size, pos, size, sun, w * 0.4, sans));
   }
+  c.restore();
   // The ten blanks and their visible end grain.
   for (let i = 0; i < before; i++) {
     const savedBoard = i >= after;
@@ -169,14 +195,14 @@ export function trays({ c, w, h, tall, cache }, s, de) {
   }
   if (s.work) {
     c.save();
-    c.globalAlpha *= s.work;
+    c.globalAlpha *= s.work * ink;
     const label = de ? "Zusätzliche Arbeit   " + labour + " €" : "Extra labour   €" + labour;
     letter(c, label, mid, baseline, tall ? 37 : 31, cream, w * 0.86, sans);
     c.restore();
   }
   if (s.gain) {
     c.save();
-    c.globalAlpha *= s.gain;
+    c.globalAlpha *= s.gain * ink;
     const extra = de ? -net + " € teurer" : "€" + -net + " dearer";
     const saved = de ? net + " € gespart" : "€" + net + " saved";
     const timber = de ? percent + " % weniger Holz" : percent + "% less timber";
@@ -185,11 +211,9 @@ export function trays({ c, w, h, tall, cache }, s, de) {
     const size = tall ? 44 : 39;
     const journey = Math.min(w * 0.192, 162);
     if (!s.percent) letter(c, result, mid, point, size, net > 0 ? moss : coral, w - 4 * offset);
-    else {
-      letter(c, result, mid - journey * s.percent - offset * s.percent, point, size, moss, 1.9 * journey);
-      c.globalAlpha *= s.percent;
-      letter(c, timber, mid + journey, point, size, moss, 1.97 * journey);
-    }
+    else makeRoom(c, s.percent,
+      place => letter(c, result, mid - (journey + offset) * place, point, size, moss, 1.9 * journey),
+      () => letter(c, timber, mid + journey, point, size, moss, 1.97 * journey));
     c.restore();
   }
 }

@@ -4,10 +4,11 @@
 // Rehearse on the 25 fps clock. Give the performers time to arrive on
 // their cues in the wide score. Never move a voice or splice out frames.
 export function direction(name, language) {
+  if (name === "switch" && language === "en") return { hold: "messages" };
   if (name === "dont-read") return { hold: "page" };
   if (name === "number") return { fall: 4, hold: "pick" };
+  if (name === "sand" && language === "en") return { hold: "writing" };
   if (name === "seabed" && language === "de") return { hold: "news" };
-  if (name === "sand") return { hold: "tide", writing: language === "en" };
 }
 
 export function stagePortrait({ fps, lines, plan }) {
@@ -28,41 +29,16 @@ export function stagePortrait({ fps, lines, plan }) {
       return during((length - .5) / fps, action);
     };
   }
-  if (plan.hold === "tide") {
-    // The short English inscription finishes two frames earlier in portrait.
-    // Give those frames to the hand lifting away from the sand.
-    if (plan.writing) {
-      const until = film.until;
-      film.until = (test, seconds) => {
-        if (film.act.name !== "write" || seconds !== 8) return until(test, seconds);
-        const end = cue("tide");
-        let waiting = false;
-        return until(() => {
-          if (!test()) return false;
-          if (!waiting) {
-            const start = here();
-            if (start > end || end - start > .25 * fps) throw new Error("Rehearse the writing in the sand");
-            notes.push({ shot: "writing", start, end, correction: end - start });
-            waiting = true;
-          }
-          return here() >= end;
-        }, seconds);
-      };
-    }
-    // Letters wrap differently on the narrow beach. They stay underwater
-    // for the original 1.1 s. Let the tide recede once the writing is gone.
-    // The following pause is wait(.4) in sand/main. Count it using the
-    // same incremental clock as the film (0.04 × 10 rounds differently).
-    let beats = 0;
-    for (let t = 0; t < .4; t += 1 / fps) beats++;
+  if (plan.hold === "writing") {
+    // “High water” takes one extra frame on the narrow beach. Start a
+    // frame earlier. Leave the last stroke, the lift and the wave intact.
     const during = film.during;
     film.during = (seconds, action) => {
-      if (film.act.name !== "tide" || action || seconds !== .9 || !film.written.isGone) return during(seconds, action);
-      const stop = cue("yours") - beats;
-      const length = stop - here();
-      if (length < .46 * fps || length > 1.42 * fps) throw new Error("Rehearse the receding tide");
-      notes.push({ shot: "tide", start: here(), end: stop, correction: length - Math.ceil(seconds * fps) });
-      return during((length - .5) / fps);
+      if (film.act.name !== "open" || action || seconds !== 2) return during(seconds, action);
+      const start = here(), end = start + 2 * fps - 1;
+      if (start !== cue("photos")) throw new Error("Rehearse the writing in the sand");
+      notes.push({ shot: plan.hold, start, end, correction: -1 });
+      return during((end - start - .5) / fps);
     };
   }
   if (plan.fall) {
@@ -70,7 +46,7 @@ export function stagePortrait({ fps, lines, plan }) {
     // The animation's native gravity, paths and resting places still
     // govern each grain. All velocities meet the original clock at
     // both ends. At most six percent faster for a 4-frame correction.
-    const end = cue("idea") - 2;
+    const end = cue("wish") - 2;
     const start = end - 4 * fps;
     let applied = 0;
     void film.during(end / fps + 1 / fps, () => {
@@ -87,6 +63,16 @@ export function stagePortrait({ fps, lines, plan }) {
   // Time the quiet hold on the masked number or the open ledgers.
   const wait = film.wait;
   film.wait = seconds => {
+    // A tall valley has two speech bubbles. On the wide stage the third
+    // arrives on the last wooden note. Let the last visible message in
+    // portrait land on that same note, just as the first question begins.
+    if (plan.hold === "messages" && globalThis.stage?.state.act === "outage" && seconds === 4.2) {
+      const stop = cue("question");
+      const length = stop - here();
+      if (length < 4.2 * fps || length > 5.2 * fps) throw new Error("Rehearse the lights in the valley");
+      notes.push({ shot: plan.hold, start: here(), end: stop, correction: length - Math.round(seconds * fps) });
+      return wait((length - .5) / fps);
+    }
     const pick = plan.hold === "pick" && film.act === "pick" && seconds === 2.2;
     const news = plan.hold === "news" && film.state?.act === "news" && seconds === 2.4;
     if (!pick && !news) return wait(seconds);

@@ -1,4 +1,4 @@
-// The Stone at the Bottom of the Sea: the bank's book, a stone that nobody can reach, a village in which everybody has a book, and a village as large as the world.
+// The Stone at the Bottom of the Sea: a stone that nobody can reach, the bank’s book, a village in which everybody has a book, and a village as large as the world.
 import * as THREE from "three";
 import { clamp, createFilm, follow, isCalm, mix, smooth, smoother } from "../../shared/together/film.js";
 import { sound } from "../../shared/together/sound.js";
@@ -320,8 +320,32 @@ const fade = (from, to, seconds) => film.during(seconds, (k) => (lens.dark.value
 
 // ---------------------------------------------------------------- the film
 
-/** The thing everybody has: an account. */
+/** Before the storm or the books, let the audience find the stone.
+ * Return to the same view at the end. Only the right to spend has moved. */
+async function seabed(last = false) {
+  await village(true);
+  state.act = last ? "again" : "line";
+  music.under(0.8);
+  if (last) {
+    shore.ledger.write(CAST.amara);
+    void fade(1, 0, 0.65);
+    await film.wait(0.62);
+  } else {
+    teller.ready("line", "idea", "stepOne");
+    sound.mood("open", { loud: 0.35, open: 460 });
+    await opening(film, { to: () => ({ ...onPage(REST.x, REST.y, REST.z), size: Math.min(film.W, film.H) * 0.16 }), hold: 0.68, seconds: 1.35 });
+  }
+  music.stone(0.41);
+  ring(world.stoneAt.value, 0.9);
+  void film.during(4, k => (tellStone.value = 0.8 * (1 - smooth(k))));
+  await tell(last ? "again" : "line", { rest: 0.86 });
+  if (last) await fade(0, 1, 0.65);
+  else await veil(0, 1, 0.65);
+}
+
+/** One institution holds the pen. */
 async function account() {
+  await fade(0, 1, 0.4);
   state.act = "bank";
   show("bank");
   bank.lay(DESK);
@@ -335,25 +359,18 @@ async function account() {
   look(shots.desk);
   music.shore(0.8);
   sound.mood("open", { loud: 0.36, open: 620 });
-  teller.ready("line", "trust", "idea");
-  await opening(film, { to: () => ({ ...bank.at(0, 0.5, 0.24), size: tall(film.H * 0.2, film.W * 0.24) }), hold: 0.7, seconds: 1.4 });
+  teller.ready("name", "small");
+  void fade(1, 0, 0.4);
   const book = label("bank", () => bank.at(0, -0.13));
-  const said = tell("line", { rest: 0.5 });
-  await sentence("line", 1, 0.5);
-  const none = label("empty", () => { const p = bank.dish.getWorldPosition(front); const at = onPage(p.x, p.y + 0.1, p.z); return { x: at.x, y: at.y - at.metre * tall(0.34, -0.48) }; });
+  const said = tell("trust", { rest: 0.6 });
   sound.note("bowl", 74, { loud: 0.12, wet: 0.7, pan: -0.4 });
-  await film.wait(1.35);
-  // Your money: one line in it
   void film.during(2.6, (k) => (state.near = k));
-  await film.wait(0.45);
+  await film.wait(0.55);
   music.leaf(0.3);
   await film.during(1.3, (k) => (bank.state.open = smoother(k)));
-  quiet(none);
   sound.note("glass", 74, { loud: 0.14, wet: 0.9 });
-  await said;
-
+  await sentence("trust", 1, 0.7);
   state.act = "trust";
-  const said2 = tell("trust", { rest: 0.5 });
   Object.assign(bank.state, { tip: [0.13, ROW.after], lift: 1 });
   quiet(book);
   const pen = label("pen", () => bank.at(0, -0.13));
@@ -371,8 +388,8 @@ async function account() {
   quiet(pen);
   await film.during(1.15, (k) => (bank.state.open = 1 - smoother(k)));
   music.shut();
-  await said2;
-  await veil(0, 1, 0.45);
+  await said;
+  await fade(0, 1, 0.45);
 }
 
 /** A stone that is worth a lot, until it lies where nobody can reach it. And even then. */
@@ -615,7 +632,8 @@ async function lie() {
   look(shots.cast, 1.7);
   sound.mood("tense", { loud: 0.36, open: 480, seconds: 0.8 });
   await film.wait(0.7);
-  const said = tell("stepThree", { rest: 0.6 });
+  teller.ready("trust");
+  const said = tell("stepThree", { rest: 0.85 });
   await film.wait(0.5);
   music.lie();
   const note = ledger.lie(CAST.liar);
@@ -647,13 +665,18 @@ function setHour(k) {
 }
 /** From the island to the world: the same book on thousands of computers. */
 async function everywhere() {
+  if (!shore.folk.mesh.visible) {
+    await village(true);
+    shore.open(CAST.amara);
+    void fade(1, 0, 0.4);
+  }
   state.act = "rise";
   teller.ready("name", "small", "piece", "whole");
   const said = tell("name", { rest: 0.8 });
   sound.mood("open", { loud: 0.36, open: 700, seconds: 1 });
   look(shots.rise);
   sound.air({ from: 200, to: 2400, seconds: 2.6, loud: 0.2, attack: 2, wet: 0.8 });
-  await sentence("name", 1, 0.75);
+  await film.wait(2.08);
   await veil(0, 1, 0.5);
   state.act = "world";
   show("high");
@@ -666,7 +689,7 @@ async function everywhere() {
   const [x, y, z] = high.alone();
   void veil(1, 0, 0.6);
   const one = label("oneBook", () => { const at = onPage(x, y + 0.32, z); return { x: at.x, y: at.y - tall(isLow() ? 40 : 66, 60) }; });
-  await sentence("name", 2, 0.2);
+  await sentence("name", 2, 0.05);
   quiet(one);
   high.tell(true);
   music.theme();
@@ -691,6 +714,7 @@ async function everywhere() {
   quiet(each);
   await wallet();
   await fade(0, 1, 0.6);
+  await seabed(true);
 }
 
 /** One payment received, one consumed output, two new outputs.
@@ -711,13 +735,13 @@ async function wallet() {
   await small.done;
   state.act = "piece";
   const piece = read("piece", [["Dreitausend", "three thousand"]]);
-  teller.ready("change", "fee", "take", "next");
+  teller.ready("change", "fee", "take", "again", "next");
   await piece.until(0, 0.34);
   glint(69, -0.27);
   await move("shop", 0.96);
   await piece.done;
   state.act = "whole";
-  const whole = read("whole", [["ganze", "whole"], ["zwei neue", "Two new"]]);
+  const whole = read("whole", [["ganze", "whole"], ["Zwei neue", "Two new"]]);
   ledger.spend();
   await whole.until(0, 1.3);
   void sound.cue("page", { level: 0.7 });
@@ -787,16 +811,17 @@ async function differentTips() {
   state.isOver = true;
 }
 
-const acts = { bank: account, stone, books, news, lie, world: everywhere, old: differentTips };
+const acts = { seabed, stone, books, news, lie, bank: account, world: everywhere, old: differentTips };
 const order = Object.keys(acts);
-async function play(from = "bank") {
+async function play(from = "seabed") {
   for (const name of order.slice(order.indexOf(from))) {
-    if (name !== "bank") globalThis.ascent?.bookmark(name).catch(() => {});
+    if (name !== "seabed") globalThis.ascent?.bookmark(name).catch(() => {});
     await acts[name]();
   }
 }
 /** What has to be true before an act when the film does not come to it by itself. */
 async function prepare(name) {
+  if (name === "seabed") return;
   skip();
   if (["books", "news", "lie", "world"].includes(name)) await village(true);
   if (["news", "lie", "world"].includes(name)) {

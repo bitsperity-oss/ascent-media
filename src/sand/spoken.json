@@ -5,114 +5,130 @@
    "seconds": 3.88
   },
   "tide": {
-   "line": "Nora took a picture of the river after the flood. A year ago her post was still there. Today it’s gone.",
-   "seconds": 7.32
+   "line": "Last summer Nora shared a photo of the flood. Today her post is gone from the service she used.",
+   "seconds": 6.99
   },
   "yours": {
-   "line": "A relay can discard older posts. Or maybe Nora just can’t reach it at the moment.",
-   "seconds": 5.69
+   "line": "Nora still has a copy of the post on her phone. Where can she put it before that one goes too?",
+   "seconds": 5.89
   },
   "idea": {
-   "line": "How could she keep the things that matter to her?",
-   "seconds": 2.9
+   "line": "At home. On her own computer.",
+   "seconds": 2.44
   },
   "stepOne": {
-   "line": "This is where Nora lives. The lighthouse stands for Beacon, a Nostr relay she runs at home.",
-   "seconds": 6.3
+   "line": "The lighthouse stands for Beacon, a program Nora uses to keep posts from a network called Nostr.",
+   "seconds": 6.43
+  },
+  "sendHome": {
+   "line": "Nora adds her home computer’s address to the app.",
+   "seconds": 3.54
   },
   "stepTwo": {
-   "line": "Nora sends a copy there too. Then she asks for the post back. Now she knows it got there.",
-   "seconds": 6.1
+   "line": "Now she sends the post to Beacon. Then she asks for it back. There it is.",
+   "seconds": 5.45
   },
   "stepThree": {
-   "line": "She can send the signed message out to other relays again. Read what it says.",
-   "seconds": 5.19
+   "line": "From home, Nora can share the post again. Let’s open it.",
+   "seconds": 4.18
   },
   "missing": {
-   "line": "You can see the high-water mark in the photo. But where’s the photo?",
-   "seconds": 3.99
+   "line": "The water rose this high.",
+   "seconds": 1.89
+  },
+  "where": {
+   "line": "Where’s the photo?",
+   "seconds": 1.15
   },
   "link": {
-   "line": "She saved the words and the address of the picture. That address leads nowhere now.",
-   "seconds": 5.73
+   "line": "That’s the address where the picture used to be. The link leads nowhere.",
+   "seconds": 4.33
   },
   "neighbour": {
-   "line": "Luckily Jonas kept the file itself. See that pale line on the rock? That’s how high the water came.",
-   "seconds": 6.9
+   "line": "Jonas saved the photo itself. That’s how high the water came last summer.",
+   "seconds": 5.38
   },
   "match": {
-   "line": "Nora also has the digital fingerprint of that picture. She can check whether Jonas sent her the very same file.",
-   "seconds": 8.1
+   "line": "The post includes a digital fingerprint of the photo. The fingerprint of Jonas’s copy matches. It’s the same file.",
+   "seconds": 7.09
   },
   "honest": {
-   "line": "A computer at home can fail too. Nora keeps another backup somewhere separate, and tries opening it.",
-   "seconds": 7.61
+   "line": "Nora’s computer could fail too. She makes a separate backup. This time she includes both the post and the image file.",
+   "seconds": 8.16
+  },
+  "open": {
+   "line": "The internet is off. Nora opens her backup. There’s the text. And there’s the photo.",
+   "seconds": 6.34
   },
   "take": {
-   "line": "If all you have tomorrow is the link, do you still have your picture?",
-   "seconds": 4.06
-  },
-  "next": {
-   "line": "Jonas kept something valuable for Nora. To see where value comes from, let’s follow a loaf of bread.",
-   "seconds": 7.15
+   "line": "If you went offline right now, which of your pictures could you still open?",
+   "seconds": 4.64
   }
  },
  "de": {
   "photos": {
-   "line": "Was war das letzte Foto, das du jemandem geschickt hast? Wer hat es jetzt noch?",
-   "seconds": 4.47
+   "line": "Denk an das letzte Foto, das du verschickt hast. Wer hat es jetzt noch?",
+   "seconds": 3.83
   },
   "tide": {
-   "line": "Nora hat den Fluss nach dem Hochwasser fotografiert. Vor einem Jahr war ihr Beitrag noch da. Heute ist er weg.",
-   "seconds": 6.63
+   "line": "Letzten Sommer hat Nora ein Foto vom Hochwasser geteilt. Heute ist ihr Beitrag beim alten Dienst verschwunden.",
+   "seconds": 5.76
   },
   "yours": {
-   "line": "Ein Relay kann alte Nachrichten löschen. Vielleicht erreicht Nora den Rechner auch einfach gerade nicht.",
-   "seconds": 5.38
+   "line": "Auf ihrem Handy hat Nora noch eine Kopie des Beitrags. Wohin damit, bevor die auch weg ist?",
+   "seconds": 4.88
   },
   "idea": {
-   "line": "Wie könnte sie das, was ihr wichtig ist, selbst aufheben?",
-   "seconds": 2.93
+   "line": "Nach Hause. Auf ihren eigenen Rechner.",
+   "seconds": 2.77
   },
   "stepOne": {
-   "line": "Hier wohnt Nora. Dieser Leuchtturm steht für Beacon. Ein Nostr-Relay, das sie zu Hause betreibt.",
-   "seconds": 5.91
+   "line": "Das ist Beacon. Auf Deutsch „Leuchtfeuer“. Mit diesem Programm bewahrt Nora Beiträge aus dem Nachrichtennetz Nostr auf.",
+   "seconds": 7.54
+  },
+  "sendHome": {
+   "line": "Nora trägt die Adresse ihres Rechners in der App ein.",
+   "seconds": 2.55
   },
   "stepTwo": {
-   "line": "Nora schickt auch dorthin eine Kopie. Dann ruft sie die Nachricht noch einmal ab. Jetzt weiß sie, dass sie angekommen ist.",
-   "seconds": 7.19
+   "line": "Jetzt schickt sie den Beitrag an Beacon. Und ruft ihn wieder ab. Da ist er.",
+   "seconds": 4.81
   },
   "stepThree": {
-   "line": "Sie kann die unterschriebene Nachricht noch einmal an andere Relays schicken. Lies mal, was da steht.",
-   "seconds": 5.17
+   "line": "Von zu Hause aus kann Nora den Beitrag erneut teilen. Schauen wir mal rein.",
+   "seconds": 3.89
   },
   "missing": {
-   "line": "Auf dem Foto sieht man die höchste Wasserlinie. Aber wo ist das Foto?",
-   "seconds": 3.49
+   "line": "Hier stand das Wasser.",
+   "seconds": 1.24
+  },
+  "where": {
+   "line": "Wo ist das Foto?",
+   "seconds": 0.87
   },
   "link": {
-   "line": "Gesichert ist der Text, mitsamt der Adresse des Bildes. Die Adresse führt inzwischen ins Leere.",
-   "seconds": 5.05
+   "line": "Da steht die Adresse, unter der das Bild einmal lag. Der Link führt ins Leere.",
+   "seconds": 4.24
   },
   "neighbour": {
-   "line": "Zum Glück hat Jonas die Datei selbst aufgehoben. Siehst du den hellen Strich am Fels? Bis dorthin stand das Wasser.",
-   "seconds": 6.76
+   "line": "Jonas hat damals das Foto selbst gespeichert. So hoch stand das Wasser letzten Sommer.",
+   "seconds": 5.11
   },
   "match": {
-   "line": "Nora hat auch den digitalen Fingerabdruck des Bildes. Damit kann sie prüfen, ob Jonas ihr genau dieselbe Datei geschickt hat.",
-   "seconds": 6.79
+   "line": "Zum Beitrag gehört ein digitaler Fingerabdruck des Fotos. Er stimmt mit dem von Jonas’ Kopie überein. Es ist dieselbe Datei.",
+   "seconds": 7.7
   },
   "honest": {
-   "line": "Auch ein Rechner zu Hause kann ausfallen. Deshalb macht Nora eine zweite, getrennte Sicherung. Und probiert aus, ob sie sie öffnen kann.",
-   "seconds": 7.86
+   "line": "Auch Noras Rechner kann ausfallen. Sie legt eine getrennte Sicherung an. Diesmal mit dem Beitrag und der Bilddatei.",
+   "seconds": 6.66
+  },
+  "open": {
+   "line": "Das Internet ist aus. Nora öffnet die Sicherung. Der Text ist da. Und das Foto auch.",
+   "seconds": 6.3
   },
   "take": {
-   "line": "Wenn du morgen nur noch den Link hast, hast du dann noch dein Bild?",
-   "seconds": 3.52
-  },
-  "next": {
-   "line": "Jonas hat für Nora etwas Wertvolles aufgehoben. Was etwas wert ist, lässt sich an einem Laib Brot zeigen.",
-   "seconds": 6.39
+   "line": "Wenn du jetzt das Netz abschaltest, welche deiner Bilder kannst du noch öffnen?",
+   "seconds": 3.9
   }
  }
 }

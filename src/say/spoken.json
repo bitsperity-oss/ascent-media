@@ -1,28 +1,32 @@
 {
  "en": {
-  "fake": {
-   "line": "This morning Ida showed me a post from Jonas. Somebody’s changed just the last character.",
-   "seconds": 6.12
+  "claim": {
+   "line": "The bridge is up.",
+   "seconds": 1.36
+  },
+  "doubt": {
+   "line": "The bridge is up?",
+   "seconds": 0.95
   },
   "trust": {
-   "line": "A statement becomes a question. On a screenshot they look equally convincing.",
-   "seconds": 5.73
+   "line": "Which one did Jonas sign?",
+   "seconds": 1.58
   },
   "idea": {
-   "line": "What if you could tell exactly what Jonas wrote?",
-   "seconds": 3.16
+   "line": "Ida has two screenshots. What she needs is the actual post, with the signature.",
+   "seconds": 5.27
   },
   "stepOne": {
-   "line": "Here are his words. The bridge is up. Jonas signs that exact sentence with his private key. Watch the signature take shape as a knot.",
-   "seconds": 9.23
+   "line": "The bridge is up. With a full stop. Jonas uses his private key to sign the entire post. The knot is his signature.",
+   "seconds": 8.52
   },
   "empty": {
    "line": "Wait a moment. Can you see a bridge anywhere?",
    "seconds": 3.13
   },
   "lie": {
-   "line": "There’s only water. The knot still holds. A false statement can carry a perfectly good signature.",
-   "seconds": 6.71
+   "line": "There’s only water. The knot holds. Jonas really did sign that false statement.",
+   "seconds": 5.48
   },
   "stepTwo": {
    "line": "Now we’ll change the full stop to a question mark.",
@@ -32,51 +36,51 @@
    "line": "Every letter is the same. Yet the signature no longer fits. Even the full stop counts.",
    "seconds": 6.71
   },
-  "stepThree": {
-   "line": "Ida’s phone can check for itself. It needs the message, the signature, and the public key Ida knows belongs to Jonas.",
-   "seconds": 8.73
+  "known": {
+   "line": "Ida knows Jonas’s public key. It’s his address on Nostr, a language that different apps share.",
+   "seconds": 6.87
   },
-  "clock": {
-   "line": "On Nostr, even the time is signed. What if Jonas set his clock wrong yesterday?",
-   "seconds": 6.17
+  "stepThree": {
+   "line": "Her app uses it to check the signature against the post. Two copies have the full stop. One has the question mark.",
+   "seconds": 7.41
   },
   "name": {
-   "line": "The key connects the two. Ida changes apps. She finds the same post again. And she can check it there too.",
-   "seconds": 8.51
+   "line": "Anyone can do this check. Even in another app. Ida opens the same post there. The signature still checks out.",
+   "seconds": 8.39
   },
   "take": {
-   "line": "A signature tells Ida if someone changed the message. For the truth, she’ll have to walk down to the river.",
-   "seconds": 6.78
-  },
-  "next": {
-   "line": "Does Jonas have to trust every app with his private key just to write a message?",
-   "seconds": 4.61
+   "line": "To check the signature, Ida just needs her phone. To check the story, she walks down to the river.",
+   "seconds": 5.79
   }
  },
  "de": {
-  "fake": {
-   "line": "Heute Morgen zeigt Ida mir diesen Beitrag von Jonas. Nur das letzte Zeichen hat jemand ausgetauscht.",
-   "seconds": 5.05
+  "claim": {
+   "line": "Der Steg steht.",
+   "seconds": 0.82
+  },
+  "doubt": {
+   "line": "Der Steg steht?",
+   "seconds": 0.81
   },
   "trust": {
-   "line": "Aus einer Behauptung wird eine Frage. Auf einem Bildschirmfoto sieht beides gleich echt aus.",
-   "seconds": 5.05
+   "line": "Welchen der beiden Sätze hat Jonas unterschrieben?",
+   "seconds": 2.36
   },
   "idea": {
-   "line": "Wie wäre es, wenn jedes Wort seine eigene Spur hinterließe?",
-   "seconds": 3.02
+   "line": "Ida hat zwei Bildschirmfotos. Was sie braucht, ist der Beitrag selbst. Mit seiner Unterschrift.",
+   "seconds": 5.7
   },
   "stepOne": {
-   "line": "Hier sind seine Worte. Der Steg steht. Mit seinem privaten Schlüssel unterschreibt Jonas genau diesen Satz. Wir machen die Unterschrift als Knoten sichtbar.",
-   "seconds": 8.22
+   "line": "Der Steg steht. Mit Punkt. Jonas unterschreibt mit seinem privaten Schlüssel den ganzen Beitrag. Der Knoten zeigt seine Unterschrift.",
+   "seconds": 7.62
   },
   "empty": {
    "line": "Einen Augenblick. Siehst du den Steg irgendwo?",
    "seconds": 2.82
   },
   "lie": {
-   "line": "Da ist nur Wasser. Der Knoten hält trotzdem. Auch eine falsche Nachricht kann eine gültige Unterschrift tragen.",
-   "seconds": 6.73
+   "line": "Da ist nur Wasser. Der Knoten hält. Genau diesen falschen Satz hat Jonas unterschrieben.",
+   "seconds": 5.49
   },
   "stepTwo": {
    "line": "Und jetzt machen wir aus dem Punkt ein Fragezeichen.",
@@ -86,25 +90,21 @@
    "line": "Kein einziger Buchstabe hat sich geändert. Trotzdem passt die Unterschrift nicht mehr. Selbst der Punkt gehört dazu.",
    "seconds": 6.19
   },
-  "stepThree": {
-   "line": "Idas Gerät kann das selbst prüfen. Es braucht die Nachricht, die Unterschrift und den öffentlichen Schlüssel, den Ida von Jonas kennt.",
-   "seconds": 7.3
+  "known": {
+   "line": "Ida kennt Jonas’ öffentlichen Schlüssel. Er ist seine Adresse bei Nostr, einer gemeinsamen Sprache für Apps.",
+   "seconds": 6.31
   },
-  "clock": {
-   "line": "Bei Nostr gehört sogar die Uhrzeit zum unterschriebenen Text. Aber was, wenn Jonas die Uhr gestern schon falsch gestellt hat?",
-   "seconds": 6.34
+  "stepThree": {
+   "line": "Damit prüft ihre App, ob die Unterschrift zum Beitrag passt. Zwei Kopien haben den Punkt. Eine hat das Fragezeichen.",
+   "seconds": 7.11
   },
   "name": {
-   "line": "Der Schlüssel ist die Verbindung. Ida wechselt die App. Sie findet denselben Beitrag wieder. Und kann ihn dort genauso prüfen.",
-   "seconds": 7.06
+   "line": "Jeder kann das selbst prüfen. Auch in einer anderen App. Ida öffnet dort denselben Beitrag. Die Unterschrift passt auch hier.",
+   "seconds": 7.85
   },
   "take": {
-   "line": "Die Unterschrift verrät, ob jemand die Nachricht verändert hat. Für die Wahrheit muss Ida selbst zum Fluss.",
-   "seconds": 5.04
-  },
-  "next": {
-   "line": "Muss Jonas jeder App seinen privaten Schlüssel anvertrauen, wenn er etwas schreiben will?",
-   "seconds": 4.23
+   "line": "Für die Unterschrift reicht Ida ihr Handy. Für die Wahrheit geht sie ans Ufer.",
+   "seconds": 4.12
   }
  }
 }

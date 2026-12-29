@@ -45,6 +45,14 @@ body.evening { --line: #fbf0d9; --line-glow: 0 0 18px rgb(28 22 18 / .9), 0 0 6p
 .tag small { font-size: .9em; color: #6b5638; }
 .tag.file b, .tag.file small { font-size: 1em; font-weight: 520; color: #2c2620; }
 .tag.file small:last-child { font-weight: 680; color: #a3360f; }
+.tag.village span { grid-template-columns: auto auto; column-gap: .62em; align-items: center; }
+.tag.village b { white-space: normal; max-width: min(13.3em, 47vw); text-wrap: balance; }
+.tag.village canvas {
+  grid-row: 1 / 3;
+  width: min(5.25em, 23vw);
+  outline: 1px solid #684d3170;
+  outline-offset: 1px;
+}
 .tag.ask span { font-size: clamp(20px, 1.9vw, 27px); }
 .tag.news small { font-weight: 620; color: #a3360f; }
 .tag.no b { color: #a3360f; }

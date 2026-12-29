@@ -1,15 +1,15 @@
 import { print, mix, smooth } from "../../shared/together/print.js";
 import { performanceOf } from "../../shared/together/typeset.js";
-import { direct, shares, deadlines } from "./harbour.js";
+import { direct, shares } from "./harbour.js";
 import { LOAF } from "./loaf.js";
 
-const scenes = { direct, shares, deadlines };
+const scenes = { direct, shares };
 export async function inlet(which, { film, sound, teller, words, data, here }) {
   const view = scenes[which];
   const state = {
     price: LOAF, data, channel: data.channel, ends: data.ends,
-    left: 0, right: 0, loaf: 0, direction: 0, short: 0, liquidity: 0, detour: 0,
-    same: 0, fee: 0, show: 0, move: 0, lives: 0, buffer: 0,
+    left: 0, right: 0, loaf: 0, direction: 0, short: 0, liquidity: 0, detour: 0, other: 0, send: 0,
+    same: 0, fee: 0, show: 0, move: 0,
   };
   const page = print(film, which, (frame) => view(frame, state, words.language === "de"));
   const move = (property, seconds, to = 1, ease = smooth) => {
@@ -37,18 +37,27 @@ export async function inlet(which, { film, sound, teller, words, data, here }) {
     await move("loaf", 0.95);
     await loaf.done;
     here("route");
-    const turn = say("route", [["Ida fehlen", "Ida is"], ["Liquidität", "liquidity"], ["Aber da", "But there"]], 1.28);
+    const turn = say("route", [["Ida fehlen", "Ida is"], ["Liquidität", "liquidity"]], 1.28);
     await move("direction", 0.98);
     await turn.until(0, 0.32);
     await move("short", 0.8);
     await turn.until(1, 0.31);
     await move("liquidity", 0.64);
-    await turn.until(2, 0.85);
+    await turn.done;
+    here("second");
+    const route = say("second", [["neun Punkte", "nine points"], ["sieben", "seven"]], 1.12);
     await move("loaf", 0.49, 0);
     for (let j = 0; j < 3; j++) pluck([69, 71, 78][j], (j - 1) * 0.33, (j + 0.85) * 0.65);
     await move("detour", 2, 1, (k) => k);
-    await turn.done;
-  } else if (which === "shares") {
+    await route.until(0, 0.89);
+    // Give the viewer time to find A before its balance lights up.
+    await film.wait(0.66);
+    await move("other", 0.79);
+    state.detour = 0;
+    await route.until(1, 0.6);
+    await move("send", 0.91);
+    await route.done;
+  } else {
     here("fees");
     const report = say("fees", [["einen Punkt", "one more"], ["Die Anteile", "balances"], ["Summe", "total"]], 1.68);
     await move("show", 1.33);
@@ -64,16 +73,6 @@ export async function inlet(which, { film, sound, teller, words, data, here }) {
     await report.until(2);
     await move("same", 0.82);
     await report.done;
-  } else {
-    here("time");
-    const order = say("time", [["Station davor", "previous stop"]], 1.1);
-    for (let j = 0; j < 3; j++) {
-      sound.note("wood", [78, 71, 66][j], { late: (j + 1) * 0.8, pan: (1 - j) * 0.35, loud: 0.13 });
-    }
-    await move("lives", 2.75, 1, (k) => k);
-    await order.until(0, 0.46);
-    await move("buffer", 2.31);
-    await order.done;
   }
   film.reading = false;
   await page.fade(0, 0.88);

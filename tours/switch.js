@@ -25,7 +25,7 @@ export default async function ({ page, work, snap, size }) {
     await ahead(1.7);
     await look("00-bakery");
     await until("The long way", act("detour"), 15);
-    await ahead(4.5);
+    await ahead(4.35);
     await look("00-trail");
     await until("The plan", act("plan"), 14);
     await ahead(3.2);
@@ -40,8 +40,10 @@ export default async function ({ page, work, snap, size }) {
     await page.waitForTimeout(700);
     return void (await snap("preview", { style: ".label, #together-line, #together-steps, #together-sound, #together-tools { visibility: hidden !important }" }));
   }
-  await ahead(6.5);
+  await until("The three apps", "document.querySelector('#together-line.shown')?.dataset.key === 'appsThree'", 4);
+  await ahead(3.2);
   await look("01-outage");
+  if (await work.evaluate(() => [...document.querySelectorAll(".label.shown")].some((item) => item.textContent.includes(stage.words.of("apps"))))) throw new Error("The shared company was revealed before the pull");
   await until("The wrong command", label("wrong"), 12);
   await ahead(1);
   await look("02-command");
@@ -49,7 +51,11 @@ export default async function ({ page, work, snap, size }) {
   await until("The dark", "stage.state.isDark", 4);
   await ahead(0.5);
   await look("03-dark");
-  await until("What hangs on it", act("hang"), 6);
+  if (await work.locator("#together-line.shown").count()) throw new Error("The narrator spoke over the blackout");
+  await until("The historical outage", label("date"), 12);
+  await ahead(0.65);
+  await look("03b-october");
+  await until("What hangs on it", act("hang"), 16);
   await ahead(4.2);
   await look("04-hang");
   await until("Whose cord it is", label("somebody"), 8);
@@ -71,6 +77,10 @@ export default async function ({ page, work, snap, size }) {
   await until("One that goes out", label("out"), 12);
   await ahead(0.7);
   await look("10-out");
+  await until("Amara can still read", label("neighbour"), 5);
+  if (!await work.evaluate(() => stage.cast.amara.wanted === 1 && stage.cast.row[0].wanted === 0)) throw new Error("The independent copy needs light");
+  await ahead(1);
+  await look("10b-available");
   await until("The three", act("three"), 24);
   await ahead(1.9);
   await look("11-three");

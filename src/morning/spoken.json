@@ -1,72 +1,92 @@
 {
  "en": {
-  "valley": {
-   "line": "Remember when the big lamp in the valley went out? A few windows are dark again this morning. Across the river a light is already on.",
-   "seconds": 9.31
-  },
-  "voice": {
-   "line": "An account can be locked. Nora can still sign with her own key. Moonstone helps her do that. Keeping a safe backup of that key is up to her.",
-   "seconds": 10.04
-  },
-  "words": {
-   "line": "What about the message with the drawing? A neighbour has a copy. Another lives on Nora’s own relay, on Beacon. One available copy is enough to read it.",
-   "seconds": 11.02
-  },
-  "money": {
-   "line": "Nora can check Bitcoin’s rules herself. Lightning helps her pay. For small amounts Ida also uses Cashu with a mint she trusts.",
-   "seconds": 9.37
-  },
-  "work": {
-   "line": "On Horizon, Nora and Mira found each other. Their agreement spells out which model Mira will deliver. The photo of the river changed the drawing.",
-   "seconds": 10.71
-  },
-  "learn": {
-   "line": "And the man by the river? On Ascent he shows what happens behind the rock. A leaf floats a little way upstream.",
-   "seconds": 8.56
-  },
-  "question": {
-   "line": "Bitcoin gives you time back. It’s a lovely idea. Where exactly would we find that time?",
-   "seconds": 6.28
+  "opening": {
+   "line": "Ida worked five hours for this hand plane. She put the money aside. Today it won’t buy the plane.",
+   "seconds": 7.23
   },
   "tool": {
-   "line": "Ida needs a tool. A hundred euros. She keeps twenty euros for every hour she works. For her that tool costs five hours.",
-   "seconds": 9.35
+   "line": "Back then, it cost a hundred euros. Ida could put twenty euros towards it for every hour she worked.",
+   "seconds": 6.98
   },
   "price": {
-   "line": "Later the tool costs a hundred and twenty-five euros. At the same wage she works another hour and fifteen minutes. If her wage rises to twenty-five, she’s back to five hours.",
-   "seconds": 11.07
+   "line": "Years later, the same plane costs a hundred and twenty-five euros. Starting from scratch at the same wage, it takes six hours and fifteen minutes.",
+   "seconds": 9.11
+  },
+  "raise": {
+   "line": "What if she can now set aside twenty-five euros an hour? Then it’s back to five hours.",
+   "seconds": 5.83
+  },
+  "past": {
+   "line": "But that raise is for her next hour of work. Who’s going to pay her more for those five hours years ago?",
+   "seconds": 6.3
+  },
+  "inflation": {
+   "line": "That’s how inflation can hurt twice. When prices rise faster than her pay, Ida has to work longer. And her savings buy less.",
+   "seconds": 8.26
+  },
+  "compare": {
+   "line": "Go back to her hundred euros. Two ways to save, over the same years, for the same plane. And we’re back to twenty euros an hour.",
+   "seconds": 8.82
+  },
+  "euros": {
+   "line": "On the left, Ida kept the euros and earned no interest. She still has a hundred. She’s twenty-five short.",
+   "seconds": 7.81
+  },
+  "catchup": {
+   "line": "An extra hour and fifteen minutes of work. Just to be able to afford what she could already afford back then.",
+   "seconds": 6.77
+  },
+  "bitcoin": {
+   "line": "On the right, she used that same hundred euros to buy bitcoin.",
+   "seconds": 4.34
+  },
+  "scarcity": {
+   "line": "In our example, more people want to hold bitcoin. The rules limit how much new bitcoin enters circulation roughly every ten minutes.",
+   "seconds": 8.92
   },
   "saving": {
-   "line": "And if she saved in bitcoin? After costs her savings might be worth a hundred and fifty euros when she buys. Or seventy-five. Then she’s two and a half hours short at her old wage.",
-   "seconds": 11.49
+   "line": "Over the years, the value of her bitcoin rises faster than the price of the plane. After costs, Ida gets a hundred and fifty euros.",
+   "seconds": 8.43
   },
   "clocks": {
-   "line": "There are two clocks when she pays. How long until the money arrives? And how much of her own time does Ida spend?",
-   "seconds": 8.38
+   "line": "The plane costs a hundred and twenty-five. No extra work. And she has twenty-five euros left.",
+   "seconds": 6.07
   },
-  "direct": {
-   "line": "Paying directly can save a call to a provider. In this example Ida gets twelve minutes back. If the other way is already set up, it can be faster too.",
-   "seconds": 9.4
+  "choice": {
+   "line": "If Ida sets her own hours, she can go home seventy-five minutes early today. Or she can keep working and put more aside for retirement.",
+   "seconds": 8.46
+  },
+  "gift": {
+   "line": "That’s what I mean when I say Bitcoin can give you time back.",
+   "seconds": 3.54
+  },
+  "plans": {
+   "line": "If you can live off your savings, you have time to build something that will only pay off years from now. Sometimes a whole valley benefits.",
+   "seconds": 8.95
+  },
+  "beam": {
+   "line": "Here, people had two plans for the same timber. A shed. Or a footbridge across the river.",
+   "seconds": 6.11
+  },
+  "work": {
+   "line": "Nora wanted to get to the bakery across the river. How much room would there have been under the bridge in the last flood?",
+   "seconds": 7.03
+  },
+  "photo": {
+   "line": "Nora’s photo shows the mark on the rock. Mira draws in the flood level. In the model, there’s room below the beams.",
+   "seconds": 7.74
   },
   "bridge": {
-   "line": "And Nora’s bridge? There it is. Local specialists have checked it. Dew is still clinging to the first plank.",
-   "seconds": 8.09
+   "line": "There it is. Local specialists have checked the bridge. There’s still dew on the first plank.",
+   "seconds": 5.72
   },
   "nobody": {
    "line": "Some helped build it. Others supplied timber and got paid. A few said no. The bridge carries them all.",
    "seconds": 8.13
   },
-  "name": {
-   "line": "That’s the idea behind bitsperity. People choose to work together. They make their agreements clear and decide for themselves whom to trust.",
-   "seconds": 8.98
-  },
-  "start": {
-   "line": "What’s left to do? Keep the key safe. Save the drawing. And after winter, check the planks.",
-   "seconds": 7.07
-  },
   "tray": {
-   "line": "Hear that tray? Today it takes Nora one minute. It used to take forty.",
-   "seconds": 4.95
+   "line": "Hear that baking tray? Now it takes Nora one minute to get to the bakery. It used to take forty.",
+   "seconds": 7.16
   },
   "hour": {
    "line": "Ten crossings save her six and a half hours. For the whole valley we also have to count the time spent planning, building and caring for the bridge.",
@@ -82,73 +102,93 @@
   }
  },
  "de": {
-  "valley": {
-   "line": "Weißt du noch, als im Tal die große Lampe ausging? Heute Morgen sind wieder ein paar Fenster dunkel. Und drüben brennt schon Licht.",
-   "seconds": 6.87
-  },
-  "voice": {
-   "line": "Ein Konto kann gesperrt werden. Mit ihrem eigenen Schlüssel kann Nora weiter unterschreiben. Moonstone hilft ihr dabei. Für eine sichere Kopie des Schlüssels muss sie selbst sorgen.",
-   "seconds": 9.47
-  },
-  "words": {
-   "line": "Und die Nachricht mit der Zeichnung? Eine Kopie liegt bei einem Nachbarn. Eine weitere auf Noras eigenem Relay, auf Beacon. Eine erreichbare Kopie reicht zum Lesen.",
-   "seconds": 9.73
-  },
-  "money": {
-   "line": "Bei Bitcoin kann Nora die Regeln selbst prüfen. Lightning hilft ihr beim Bezahlen. Für kleine Beträge nutzt Ida auch Cashu, bei einer Mint, der sie vertraut.",
-   "seconds": 9.11
-  },
-  "work": {
-   "line": "Auf Horizon haben Nora und Mira sich gefunden. In ihrer Vereinbarung steht genau, welches Modell Mira liefert. Das Foto vom Fluss hat die Zeichnung verändert.",
-   "seconds": 8.5
-  },
-  "learn": {
-   "line": "Und der Mann vom Fluss? Auf Ascent zeigt er, was hinter dem Felsen passiert. Ein Blatt schwimmt dort ein Stück gegen die Strömung.",
-   "seconds": 7.72
-  },
-  "question": {
-   "line": "Bitcoin schenkt Lebenszeit. Ein schöner Gedanke. Aber wo genau wäre die Zeit zu finden?",
-   "seconds": 5.25
+  "opening": {
+   "line": "Fünf Stunden hat Ida für diesen Hobel gearbeitet. Sie hat das Geld zurückgelegt. Heute reicht es nicht mehr.",
+   "seconds": 6.39
   },
   "tool": {
-   "line": "Ida braucht ein Werkzeug. Hundert Euro. Von jeder Arbeitsstunde bleiben ihr zwanzig. In diesem Werkzeug stecken für sie fünf Stunden.",
-   "seconds": 9.37
+   "line": "Damals kostete er hundert Euro. Von jeder Arbeitsstunde konnte Ida zwanzig Euro dafür zurücklegen.",
+   "seconds": 5.77
   },
   "price": {
-   "line": "Später kostet es hundertfünfundzwanzig Euro. Beim selben Lohn arbeitet sie eine Stunde und fünfzehn Minuten länger. Steigt auch ihr Stundenlohn auf fünfundzwanzig, sind es wieder fünf Stunden.",
-   "seconds": 11.19
+   "line": "Jahre später kostet derselbe Hobel hundertfünfundzwanzig Euro. Wer heute bei null anfängt, braucht bei gleichem Lohn sechs Stunden und fünfzehn Minuten.",
+   "seconds": 8.47
+  },
+  "raise": {
+   "line": "Und wenn ihr jetzt fünfundzwanzig Euro pro Stunde bleiben? Dann sind es wieder fünf Stunden.",
+   "seconds": 4.44
+  },
+  "past": {
+   "line": "Aber die Gehaltserhöhung gilt für die nächste Stunde. Wer zahlt ihr die fünf Stunden von damals nach?",
+   "seconds": 5.33
+  },
+  "inflation": {
+   "line": "So kann Inflation doppelt treffen. Steigen die Preise schneller als ihr Lohn, muss Ida länger arbeiten. Und ihr Erspartes kauft weniger.",
+   "seconds": 8.35
+  },
+  "compare": {
+   "line": "Gehen wir zurück zu ihren hundert Euro. Zwei Möglichkeiten, dieselben Jahre, derselbe Hobel. Und wieder zwanzig Euro pro Stunde.",
+   "seconds": 7.8
+  },
+  "euros": {
+   "line": "Links hat Ida die Euro unverzinst aufgehoben. Hundert hat sie noch. Fünfundzwanzig fehlen.",
+   "seconds": 5.54
+  },
+  "catchup": {
+   "line": "Eine Stunde und fünfzehn Minuten extra. Nur damit sie sich wieder leisten kann, was sie sich damals schon leisten konnte.",
+   "seconds": 6.18
+  },
+  "bitcoin": {
+   "line": "Rechts hat sie damals für dieselben hundert Euro Bitcoin gekauft.",
+   "seconds": 2.96
+  },
+  "scarcity": {
+   "line": "In unserem Beispiel wollen mehr Menschen Bitcoin halten. Doch die Regeln begrenzen, wie viele neue Bitcoin etwa alle zehn Minuten dazukommen.",
+   "seconds": 7.5
   },
   "saving": {
-   "line": "Und wenn sie in Bitcoin gespart hat? Nach allen Kosten könnten ihre Ersparnisse beim Kauf hundertfünfzig Euro wert sein. Oder fünfundsiebzig. Dann fehlen ihr zweieinhalb Stunden zum alten Lohn.",
-   "seconds": 11.64
+   "line": "Ihre Bitcoin gewinnen über die Jahre an Kaufkraft. Nach Abzug der Kosten bekommt Ida hundertfünfzig Euro.",
+   "seconds": 5.88
   },
   "clocks": {
-   "line": "Beim Bezahlen laufen zwei Uhren. Wie lange dauert es, bis das Geld ankommt? Und wie lange muss Ida selbst etwas tun?",
-   "seconds": 6.96
+   "line": "Der Hobel kostet hundertfünfundzwanzig. Sie muss keine Minute nacharbeiten. Und fünfundzwanzig Euro bleiben übrig.",
+   "seconds": 6.8
   },
-  "direct": {
-   "line": "Wer selbst bezahlt, kann sich Rückfragen bei einem Anbieter sparen. Im Beispiel gewinnt Ida zwölf Minuten. Ist der andere Weg schon eingerichtet, kann der auch schneller sein.",
-   "seconds": 9.49
+  "choice": {
+   "line": "Wenn Ida ihre Stunden frei einteilen kann, geht sie heute fünfundsiebzig Minuten früher nach Hause. Oder sie arbeitet weiter und legt mehr fürs Alter zurück.",
+   "seconds": 8.31
+  },
+  "gift": {
+   "line": "Das meine ich, wenn ich sage, Bitcoin kann dir Zeit schenken.",
+   "seconds": 3.29
+  },
+  "plans": {
+   "line": "Wer von seinen Rücklagen leben kann, hat Zeit für etwas, das sich erst später auszahlt. Manchmal profitiert davon ein ganzes Tal.",
+   "seconds": 6.71
+  },
+  "beam": {
+   "line": "Hier hatten sie zwei Pläne für dasselbe Holz. Einen Schuppen. Oder einen Steg über den Fluss.",
+   "seconds": 5.52
+  },
+  "work": {
+   "line": "Nora wollte zur Backstube am anderen Ufer. Wie viel Platz wäre beim letzten Hochwasser unter dem Steg geblieben?",
+   "seconds": 5.83
+  },
+  "photo": {
+   "line": "Noras Foto zeigt die Spur am Fels. Mira zeichnet den damaligen Wasserstand ein. Im Modell bleibt Platz unter den Balken.",
+   "seconds": 7.67
   },
   "bridge": {
-   "line": "Und Noras Steg? Da steht er. Fachleute haben ihn geprüft. Die erste Bohle ist noch feucht vom Tau.",
-   "seconds": 7.28
+   "line": "Da steht er. Fachleute haben den Steg vor Ort geprüft. Auf der ersten Bohle liegt noch Tau.",
+   "seconds": 5.46
   },
   "nobody": {
    "line": "Manche haben mitgebaut. Andere haben Holz geliefert, gegen Bezahlung. Ein paar haben Nein gesagt. Der Steg trägt sie alle.",
    "seconds": 7.22
   },
-  "name": {
-   "line": "Das ist die Idee von bitsperity. Menschen arbeiten freiwillig zusammen. Sie legen offen, was sie vereinbaren, und entscheiden selbst, wem sie vertrauen.",
-   "seconds": 8.63
-  },
-  "start": {
-   "line": "Was bleibt zu tun? Den Schlüssel aufbewahren. Die Zeichnung sichern. Und nach dem Winter die Bohlen prüfen.",
-   "seconds": 6.71
-  },
   "tray": {
-   "line": "Hörst du das Blech? Heute braucht Nora eine Minute. Früher waren es vierzig.",
-   "seconds": 5.47
+   "line": "Hörst du das Blech? Bis zur Backstube braucht Nora jetzt eine Minute. Früher waren es vierzig.",
+   "seconds": 6.24
   },
   "hour": {
    "line": "Bei zehn Wegen gewinnt sie sechseinhalb Stunden. Für das ganze Tal zählen auch die Stunden für Planung, Bau und Pflege.",

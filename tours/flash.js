@@ -26,10 +26,13 @@ export default async function ({ page, work, snap, size }) {
     await run(0.02);
     return snap("preview", { style: "#together-line, #together-steps, #together-sound { visibility: hidden !important }" });
   }
+  await when("film.act === 'slow' && document.querySelector('.phone[data-is=done]')");
+  await run(0.94, "00-paid");
   await when("film.act === 'slow' && document.querySelector('.page')");
   await run(1.6, "01-next-page");
-  await when("document.querySelector('.page.isFull')");
-  await run(1.2, "02-full");
+  await when("document.querySelectorAll('.page .on').length >= 45");
+  await run(0.31, "02-ten-minutes");
+  if (await ask("Boolean(document.querySelector('.page.isFull'))")) throw new Error("This payment never waited for block space");
   await when("film.act === 'idea' && document.querySelector('.note.good')");
   await run(1.4, "03-set-aside");
   await when("document.querySelector('.page.later')");
@@ -43,6 +46,11 @@ export default async function ({ page, work, snap, size }) {
   await run(0.25, "05b-short");
   await when("film.canal.detour === 1");
   await run(0.2, "05c-way");
+  await when("film.act === 'second' && film.canal.other === 1");
+  await run(0.22, "05d-nine");
+  await when("film.canal.send === 1");
+  if (!(await ask("film.canal.data.before[0].join() === '9,3' && film.canal.data.amounts[0] === 7 && film.canal.channel[0] === 2"))) throw new Error("Seven must come from Ida’s second channel");
+  await run(0.5, "05e-five-plus-two");
   await when("film.act === 'problem' && film.shot.k >= 1");
   await run(0.4, "06-strangers");
   await when("document.querySelector('.note.bad')");
@@ -101,9 +109,9 @@ export default async function ({ page, work, snap, size }) {
   await when("document.querySelector('.note.good')");
   await run(0.4, "26-back-with-ida");
   await piles("7,6,5,0,0,0,0", "When somebody drops out");
-  await when("film.act === 'time' && film.canal.buffer === 1");
-  if (!(await ask("film.attempt.bank.all === 48 && film.attempt.retry.steps.every(s => s.box.state === 'returned') && film.canal.ends.join() === '120,80,40'"))) throw new Error("The timeout or returned balances are wrong");
-  await run(0.34, "26a-stagger");
+
+  if (!(await ask("film.attempt.bank.all === 48 && film.attempt.retry.steps.every(s => s.box.state === 'returned') && film.attempt.retry.steps.map(step => step.until).join() === '120,80,40'"))) throw new Error("The timeout or returned balances are wrong");
+
   await when("film.act === 'quick' && document.querySelector('.phone')");
   await run(1.6, "27-scan");
   await when("document.querySelector('.phone[data-is=done]')");

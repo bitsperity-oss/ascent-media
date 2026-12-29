@@ -366,10 +366,8 @@ function layTags() {
 }
 function name() {
   if (!words.of) return;
-  const mark = words.language === "de" ? "." : ",";
-  gold.set.mark.value = mark === "." ? 16 : 17;
-  yard.desk.draw.mark = mark;
-  yard.desk.draw(0);
+  yard.desk.draw.note = words.of("carNote");
+  yard.desk.draw(S.crossed ?? 0);
   tags.forEach(fill);
 }
 /** Waits until the narrator comes to a word of the line that begins now. */
@@ -432,10 +430,12 @@ const standOn = (level) => yard.group.position.set(0, level * HIGH + (HIGH - 0.0
 
 // ---------------------------------------------------------------- the film
 
-/** What everybody can imagine: something is sold, and a week later the payment is said to have never happened. */
+/** The buyer has the car. A week later he wants to cancel the payment. */
 async function deal() {
   act = "deal";
   const { you, buyer, car } = yard;
+  gold.set.isPlain.value = 1;
+  yard.desk.draw.note = words.of("carNote");
   standOn(-1);
   yard.show("you", "buyer", "car");
   car.group.position.set(-0.7, 0, -1.25);
@@ -454,7 +454,7 @@ async function deal() {
   loose(his, size);
   yard.glow.intensity = 1.6;
   sound.mood("open", { loud: 0.45, open: 700, seconds: 2 });
-  teller.ready("paid", "book", "stepOne");
+  teller.ready("paid", "call", "book", "stepOne");
   await opening(film, { to: () => ({ ...atBar()(), size: 70 }), hold: 0.8, seconds: 1.4 });
   const names = [
     tag(inYard(2.25, 1.75, 0.7), "you", "up"),
@@ -493,7 +493,7 @@ async function deal() {
   buyer.lookAt(you);
   buyer.pose("lift", 0.55);
   sound.mood("tense", { loud: 0.45, open: 420, seconds: 0.8 });
-  retag(paid, "never", "dead");
+  retag(paid, "cancel", "dead");
   sound.air({ from: 900, to: 240, seconds: 1, loud: 0.1 });
   you.lookAt(gold);
   await film.during(0.9, (k) => loose(mine, size, { heat: 1 - smooth(k), ghost: 0.62 * smooth(k) }));
@@ -507,8 +507,17 @@ async function deal() {
   sound.note("horn", 62, { loud: 0.1, long: 0.18, late: 0.3 });
   buyer.pose("wave");
   await said;
-  await film.wait(0.9);
   quiet(paid, theirs);
+  const answer = read("call", [["Keine", "Not a single"]]);
+  await answer.until(0, 0.2);
+  await film.during(0.48, (k) => {
+    loose(mine, size, { heat: smooth(k), ghost: 0.62 * (1 - smooth(k)) });
+    yard.glow.intensity = 1.6 * smooth(k);
+  });
+  const held = tag(inYard(tall(1.1, 1.2), 1.1, 1.05), "payment", "down", "fire");
+  await answer.done;
+  quiet(held);
+  yard.glow.intensity = 0;
 }
 
 /** One person with a pen could be talked into it. Then it turns out that this was only one tower of thousands. */
@@ -628,6 +637,7 @@ async function seals() {
   })();
   voice.slide(0.9);
   await film.during(1, (k) => (S.pull = 0.66 * smoother(k)));
+  gold.set.isPlain.value = 0;
   const old = tag(atBar(0.45, -0.34, 0.78), "old", "down", "fire");
   await film.wait(0.82);
   await change(old);
@@ -655,6 +665,7 @@ async function change(old) {
   });
   await film.wait(0.7);
   quiet(lock, old);
+  gold.set.isPlain.value = 1;
   await go({ x: 0.4, y: 17, pitch: isCalm ? -0.2 : -0.45, far: tall(1.35, 1.5) }, 2);
   const after = tag(() => seen(tall(-0.9, -2.1), 17.6, 2), "after", tall("down", "left"), "dead");
   await film.wait(2);
@@ -690,15 +701,9 @@ async function work() {
   S.latest.delete(TOP);
   S.glow.set(TOP, 2.4);
   voice.thud(0.5);
-  // And whoever has changed an old page stands in front of all these open locks.
-  await cue("stepThree", "again", begun + 0.36);
-  quiet(clock);
-  await through(() => Object.assign(S, { broken: TOP + 99, heat: 0 }), { x: tall(0, 0.3), y: 5, yaw: 0.5, pitch: 0.05, far: tall(1.05, 1.1), open: 0 });
-  sound.mood("tense", { loud: 0.5, open: 420, seconds: 0.6 });
-  const above = tag(() => ({ x: film.W * 0.5, y: Math.max(88, film.H * tall(0.24, 0.17)) }), () => words.of("above")(number(last - PIZZA)), "none", "dead");
-  await fly(FIELD(TOP), 3.05);
+  // Keep the closed lock in sight until the result has been explained.
   await said;
-  quiet(above);
+  quiet(clock);
 }
 
 /** Five illustrative intervals. Their arithmetic mean is ten minutes. */
@@ -717,8 +722,31 @@ async function pace() {
   }
   await film.during(0.86, (k) => (shot.state.mean = smooth(k)));
   await saying.done;
+  // Under the clock, return to the very same altered digit. The example
+  // on the clock is over. Now the viewer can see which copy failed.
+  way++;
+  Object.assign(S, { broken: TOP + 99, heat: 0 });
+  Object.assign(eye, { x: tall(0.95, 1.25), y: 0.1, yaw: 0.56, pitch: 0.13, far: tall(1.06, 1), open: 0 });
+  gold.set.isPlain.value = 0;
+  sound.mood("tense", { loud: 0.5, open: 420, seconds: 0.6 });
   await shot.fade(0);
   shot.remove();
+}
+
+async function altered() {
+  act = "altered";
+  const digit = tag(atBar(0.45, -0.34, 0.78), "changed", "down", "fire");
+  await film.wait(1.96);
+  quiet(digit);
+  gold.set.isPlain.value = 1;
+  const place = () => ({ x: film.W * 0.5, y: Math.max(88, film.H * tall(0.24, 0.17)) });
+  // The unbroken ascent carries the eye to the last affected page.
+  // With reduced motion let the mist open first so the tag is readable.
+  if (isCalm) await fly(FIELD(TOP), 3.05);
+  const above = tag(place, "above", "none", "dead");
+  if (isCalm) await film.wait(3.05);
+  else await fly(FIELD(TOP), 3.05);
+  quiet(above);
 }
 
 /** The others do not wait. Three pictures: they build, they are far ahead, and what counts is what they have. */
@@ -806,11 +834,10 @@ async function deeper() {
   sound.mood("warm", { loud: 0.55, open: 900, seconds: 1.4 });
   const mine = tag(() => seen(2, tall(-0.4, 0), tall(0, -0.9)), "yours", tall("down", "right"), "fire");
   const said = tell("deeper", { rest: 1.2 });
-  await film.wait(0.4);
-  await land(0.4, { tries: 0.18 });
-  const depth = tag(() => seen(-2, (S.ownTop * HIGH) / 2 + 0.6, 2), () => words.of("depth")(Math.max(1, Math.floor(S.ownTop + 0.01))), tall("up", "left"));
+  const depth = tag(() => seen(-2, (S.ownTop * HIGH) / 2 + 0.6, 2), () => words.of("depth")(Math.max(0, Math.floor(S.ownTop + 0.01))), tall("up", "left"));
   if (film.isTall) depth.at = () => seen(-0.6, S.ownTop * HIGH + 0.7, 2);
-  for (let i = 0; i < 4; i++) {
+  await film.wait(0.5);
+  for (let i = 0; i < 5; i++) {
     await film.wait(0.15);
     await land(0.4, { loud: 0.5, tries: 0.18 });
     fill(depth);
@@ -846,8 +873,10 @@ async function take() {
   await film.wait(0.7);
   void news(0.6);
   await film.wait(0.7);
+  const later = tag(() => ({ x: film.W * 0.5, y: film.H * 0.14 }), "returned", "none");
   const said = tell("take", { rest: 1.8 });
   await fly({ x: tall(0.6, 0.75), y: 0.05, yaw: 0.56, pitch: 0.13, far: tall(1.05, 1.02) }, times[words.language].take * 0.72);
+  quiet(later);
   S.shake = 0.5;
   S.glow.set(0, 2.6);
   for (let i = 0; i < 40; i++) dust.throw([2.1, (Math.random() - 0.5) * 0.8, (Math.random() - 0.5) * 1.6], [2 + Math.random() * 4, Math.random() * 3.4, (Math.random() - 0.5) * 5], 1, 1.1);
@@ -910,6 +939,7 @@ await pages();
 await seals();
 await work();
 await pace();
+await altered();
 await race();
 await competing();
 await deeper();

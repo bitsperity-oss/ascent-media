@@ -1,118 +1,142 @@
 {
  "en": {
   "idea": {
-   "line": "Nora has been drawing this footbridge for eleven years. She can make a shop sign in her workshop. For a song she knows Amara. The bridge needs people she’s never met.",
-   "seconds": 11.49
+   "line": "It takes Nora forty minutes to walk to the bakery. With this footbridge it would take one. She’s been sketching it for eleven years.",
+   "seconds": 8.23
   },
-  "sites": {
-   "line": "Some job sites charge a share of the fee. When Mira changes platforms, her reviews often stay in the old profile. How would Nora find them there?",
-   "seconds": 10.29
+  "help": {
+   "line": "How would the bridge fit into the valley? Nora needs someone to turn her sketch into a model.",
+   "seconds": 5.46
   },
   "pull": {
-   "line": "Nora describes the gorge on Horizon. Mira searches for bridges, finds the idea and replies. Others join in. A good idea can draw people together. Almost like gravity.",
-   "seconds": 12.62
+   "line": "Nora shares her idea on Horizon. She can hire people there too. Mira is an engineer looking for a project. She types in “bridge”, finds Nora’s sketch and replies.",
+   "seconds": 12.23
+  },
+  "join": {
+   "line": "Others join in. A good idea can draw people together. Almost like gravity.",
+   "seconds": 5.71
+  },
+  "ask": {
+   "line": "Mira asks. “What do you want to see in the model?”",
+   "seconds": 3.62
+  },
+  "weather": {
+   "line": "Nora looks at her sketch. “I always draw the river on sunny days. How much room would there have been under the bridge during the last flood?”",
+   "seconds": 9.0
   },
   "river": {
-   "line": "One of them lives by the river. He recognises the pale line in the photo they saved. That’s how high the water rose last summer.",
-   "seconds": 8.68
+   "line": "Nora took a photo that summer. See the pale band on the rock? That’s how high the water rose.",
+   "seconds": 7.07
   },
   "stepOne": {
-   "line": "Nora posts a small job. A digital model showing an elevation, dimensions and the high-water mark. She signs it with her key. Anyone who receives the post can check that signature.",
-   "seconds": 11.97
+   "line": "Nora posts a job. A digital model with a side view, dimensions and the water level at the last flood. She signs it with her digital key. Mira can check the signature.",
+   "seconds": 11.56
   },
   "stepTwo": {
-   "line": "Mira is an engineer. She offers to deliver the model in twenty-one days. They agree on eighty-four thousand sats. Both sign the agreement.",
-   "seconds": 10.42
+   "line": "Mira offers to deliver the model in twenty-one days. They agree on eighty-four thousand sats. Those are tiny fractions of a bitcoin. Both sign.",
+   "seconds": 10.18
   },
   "deliver": {
-   "line": "Mira submits the drawing as a public proposal to change the project files. Nora can compare the versions side by side. Look at the rock by the river. What’s missing?",
-   "seconds": 12.28
+   "line": "Mira’s first draft. There’s the bridge. And the dimensions. Compare the photo with the drawing. Where would the water have been?",
+   "seconds": 8.34
+  },
+  "request": {
+   "line": "Nora writes back. “All I see is the river as it is today. Can you show me how high the water rose last summer?”",
+   "seconds": 7.4
   },
   "revise": {
-   "line": "The high-water mark. Nora shows her the photo. Mira adds the line. Now Nora can check the exact version she wants to accept.",
-   "seconds": 9.11
+   "line": "Mira marks the level from the photo on the drawing. Now, for the first time, Nora can see roughly how much room there would have been.",
+   "seconds": 8.23
+  },
+  "version": {
+   "line": "Here are both versions. Nora checks the second one. That’s the one she accepts.",
+   "seconds": 5.37
   },
   "stepThree": {
-   "line": "Nora approves the work. She pays Mira over Lightning. Afterwards her review describes how Mira incorporated the feedback.",
-   "seconds": 8.04
+   "line": "Now Nora gets the finished model. She pays Mira in bitcoin over a payment network called Lightning. In her review she describes what Mira added at her request.",
+   "seconds": 10.85
   },
   "name": {
    "line": "The review is signed too. Change one word and the signature no longer matches. Another app can check it as well, if it has a copy.",
    "seconds": 9.6
   },
-  "honest": {
-   "line": "Whose word would carry more weight? Ten short recommendations for the same job? Or one person who checked a similar piece of work? A signature alone can’t settle that.",
-   "seconds": 11.69
-  },
   "build": {
-   "line": "The job was a model. Construction still needs local expertise, checked calculations and many hands. Everyone can choose to take part or say no.",
-   "seconds": 11.18
+   "line": "The job was a model. Local experts still need to survey the site and check the calculations. Construction takes many hands. Nora wants to help build it. Mira stops at the model.",
+   "seconds": 13.56
   },
   "take": {
-   "line": "An idea, a promise both can check and a small first job. That’s how cooperation begins.",
-   "seconds": 7.78
-  },
-  "next": {
-   "line": "How can the man by the river show others what he sees there every day?",
-   "seconds": 4.18
+   "line": "This is how the bridge might look one day. For eleven years Nora had a sketch. Now two people have something they can check together.",
+   "seconds": 8.57
   }
  },
  "de": {
   "idea": {
-   "line": "Elf Jahre lang zeichnet Nora diesen Steg. Für ein Ladenschild reicht ihre Werkstatt. Für ein Lied kennt sie Amara. Für den Steg braucht sie Hilfe von Menschen, die sie noch gar nicht kennt.",
-   "seconds": 10.13
+   "line": "Vierzig Minuten braucht Nora zu Fuß zur Backstube. Mit diesem Steg wäre sie in einer Minute dort. Seit elf Jahren zeichnet sie ihn.",
+   "seconds": 7.58
   },
-  "sites": {
-   "line": "Manche Auftragsbörsen verlangen einen Anteil am Honorar. Wechselt Mira die Plattform, bleiben ihre Bewertungen oft im alten Profil. Wie soll Nora sie dort finden?",
-   "seconds": 9.22
+  "help": {
+   "line": "Aber wie passt der Steg ins Tal? Nora sucht jemanden, der aus ihrer Skizze ein Modell macht.",
+   "seconds": 5.39
   },
   "pull": {
-   "line": "Nora beschreibt die Schlucht auf Horizon. Mira sucht nach Brücken, findet die Idee und antwortet. Und dann melden sich noch andere. Eine gute Idee kann Menschen anziehen. Fast wie Schwerkraft.",
-   "seconds": 11.03
+   "line": "Nora zeigt ihre Idee auf Horizon. Dort kann sie auch Aufträge vergeben. Mira ist Ingenieurin und sucht ein Projekt. Sie tippt „Steg“ ein, findet Noras Skizze und antwortet.",
+   "seconds": 11.43
+  },
+  "join": {
+   "line": "Dann melden sich andere. Eine gute Idee kann Menschen anziehen. Fast wie Schwerkraft.",
+   "seconds": 5.19
+  },
+  "ask": {
+   "line": "Mira fragt. „Was willst du im Modell sehen?“",
+   "seconds": 3.11
+  },
+  "weather": {
+   "line": "Nora schaut auf ihre Skizze. „Ich zeichne den Fluss immer bei schönem Wetter. Wie viel Platz wäre beim letzten Hochwasser noch unter dem Steg gewesen?“",
+   "seconds": 7.91
   },
   "river": {
-   "line": "Einer wohnt unten am Fluss. Er erkennt die helle Linie auf dem geretteten Foto. Bis hierher stand letzten Sommer das Wasser.",
-   "seconds": 7.14
+   "line": "Nora hat damals ein Foto gemacht. Siehst du den hellen Streifen am Felsen? Bis hierher kam das Wasser.",
+   "seconds": 6.47
   },
   "stepOne": {
-   "line": "Nora schreibt einen kleinen Auftrag aus. Ein digitales Modell mit Ansicht, Maßen und Hochwasserlinie. Sie signiert ihn mit ihrem Schlüssel. Wer den Auftrag sieht, kann die Signatur prüfen.",
+   "line": "Nora schreibt den Auftrag aus. Ein digitales Modell mit Ansicht, Maßen und dem Wasserstand bei der letzten Flut. Sie unterschreibt mit ihrem digitalen Schlüssel. Mira kann die Unterschrift prüfen.",
    "seconds": 11.43
   },
   "stepTwo": {
-   "line": "Mira, eine Ingenieurin, bietet an, das Modell in einundzwanzig Tagen zu liefern. Sie einigen sich auf vierundachtzigtausend Sats. Beide unterschreiben die Vereinbarung.",
-   "seconds": 9.43
+   "line": "Mira bietet an, das Modell in einundzwanzig Tagen zu liefern. Die beiden einigen sich auf vierundachtzigtausend Sats. Das sind kleine Teile eines Bitcoin. Beide unterschreiben.",
+   "seconds": 10.46
   },
   "deliver": {
-   "line": "Mira reicht ihre Zeichnung als öffentlichen Änderungsvorschlag ein. Nora kann die Fassungen nebeneinanderlegen. Schau auf den Uferstein. Was fehlt?",
-   "seconds": 8.46
+   "line": "Miras erster Entwurf. Der Steg ist da. Die Maße auch. Vergleich mal das Foto mit der Zeichnung. Wo wäre damals das Wasser gewesen?",
+   "seconds": 9.11
+  },
+  "request": {
+   "line": "Nora fragt nach. „Ich sehe nur den Fluss von heute. Kannst du mir zeigen, wie hoch das Wasser letzten Sommer stand?“",
+   "seconds": 7.27
   },
   "revise": {
-   "line": "Die Wasserlinie. Nora zeigt ihr das Foto. Mira trägt die Linie nach. Jetzt kann Nora genau die Fassung prüfen, die sie übernehmen will.",
-   "seconds": 8.48
+   "line": "Mira überträgt die Höhe aus dem Foto in die Zeichnung. Jetzt sieht Nora zum ersten Mal, wie viel Platz ungefähr geblieben wäre.",
+   "seconds": 6.71
+  },
+  "version": {
+   "line": "Hier sind beide Entwürfe. Nora prüft den zweiten. Genau den nimmt sie an.",
+   "seconds": 5.0
   },
   "stepThree": {
-   "line": "Nora bestätigt die Arbeit. Sie bezahlt Mira über Lightning. Danach beschreibt sie in ihrer Bewertung, wie Mira die Rückmeldung eingearbeitet hat.",
-   "seconds": 8.47
+   "line": "Jetzt bekommt Nora das fertige Modell. Sie bezahlt Mira mit Bitcoin über das Zahlungsnetz Lightning. In ihrer Bewertung schreibt sie, was Mira auf ihre Bitte hin ergänzt hat.",
+   "seconds": 9.7
   },
   "name": {
    "line": "Auch die Bewertung ist signiert. Ändert jemand ein Wort, passt die Signatur nicht mehr. Eine andere Anwendung kann das ebenfalls prüfen, wenn sie die Nachricht bekommt.",
    "seconds": 8.74
   },
-  "honest": {
-   "line": "Wem glaubst du mehr? Zehn kurzen Empfehlungen zum selben Auftrag? Oder einem Menschen, der eine ähnliche Arbeit selbst geprüft hat? Eine Unterschrift allein klärt das kaum.",
-   "seconds": 9.49
-  },
   "build": {
-   "line": "Der Auftrag war ein Modell. Für den Bau brauchen sie noch Fachleute vor Ort, geprüfte Berechnungen und viele Hände. Jede und jeder kann sich beteiligen oder Nein sagen.",
-   "seconds": 9.35
+   "line": "Der Auftrag war ein Modell. Für den Bau müssen Fachleute vor Ort nachmessen und rechnen. Und es braucht viele Hände. Nora will mitbauen. Mira bleibt beim Modell.",
+   "seconds": 10.33
   },
   "take": {
-   "line": "Eine Idee, eine überprüfbare Zusage und ein kleiner erster Auftrag. So fängt die Zusammenarbeit an.",
-   "seconds": 6.5
-  },
-  "next": {
-   "line": "Wie kann der Mann vom Fluss den anderen zeigen, was er dort jeden Tag beobachtet?",
-   "seconds": 4.58
+   "line": "So könnte der Steg eines Tages aussehen. Elf Jahre lang hatte Nora eine Skizze. Jetzt haben zwei Menschen etwas, das sie zusammen prüfen können.",
+   "seconds": 8.19
   }
  }
 }

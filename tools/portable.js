@@ -5,6 +5,7 @@ import { copyFile, mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { fieldnotes } from "../shared/together/fieldnotes.js";
 import { screening } from "./series/screening.js";
+import { flight } from "./series/falcon.js";
 import { makeCredits, makeNotices } from "./series/credits.js";
 
 const proof = process.argv.includes("--proof");
@@ -71,16 +72,21 @@ async function edition(name, language, number) {
 }
 
 for (const [i, name] of all.entries()) {
-  const { title } = await json("works/" + name + "/work.json");
-  const editions = {}, question = {};
+  const { title, summary } = await json("works/" + name + "/work.json");
+  const editions = {};
   const number = String(i + 1).padStart(2, "0");
   for (const language of ["de", "en"]) {
-    question[language] = fieldnotes[name][language].question;
     editions[language] = await edition(name, language, number);
   }
   if (proof && !editions.de) continue;
   assert.equal(editions.de.times.length, editions.en?.times.length ?? editions.de.times.length);
-  films.push({ name, number, title, question, editions });
+  const card = { name, number, title, summary, editions };
+  if (name === "dont-read") {
+    const ready = existsSync(folder + "/" + flight);
+    assert(proof || ready, "Run node tools/guide.js to include the game in the screening folder.");
+    if (ready) card.flight = flight;
+  }
+  films.push(card);
 }
 assert(films.length && (proof || films.length === 18));
 const available = ["de", "en"].filter(lang => films.every(film => film.editions[lang]));

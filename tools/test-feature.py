@@ -56,13 +56,23 @@ class Feature(unittest.TestCase):
         plain = dict(self.cut, name="number")
         self.assertEqual(list(feature.spans(plain)), [(7, 410, feature.RATES["number"])])
 
-    def test_carousel_until_the_next_line(self):
+    def test_detail_cues_belong_to_the_films(self):
+        for name, spans in feature.DETAIL.items():
+            speech = feature.read(Path("src") / name, "voice.json")
+            for language in ("de", "en"):
+                for key, _, _ in spans:
+                    self.assertIn(key, speech[language], (name, language))
+                if name == "breaks":
+                    self.assertIn("stepTwo", speech[language])
+
+    def test_carousel_in_flight_and_on_its_way_down(self):
         cut = dict(self.cut, name="breaks", first=21, stop=600, frames=579)
-        for entrance, end in [(17.60, 440), (17.04, 434)]:
+        rate = feature.RATES["breaks"]
+        for entrance, end in [(13.60, 465), (11.04, 434)]:
             feature.write(self.folder / "cues.json", dict(lines=[
-                dict(key="crash", begin=2.36), dict(key="how", begin=entrance)]))
+                dict(key="stepOne", begin=2.36), dict(key="stepTwo", begin=entrance)]))
             self.assertEqual(list(feature.spans(cut)), [
-                (21, end, None), (end, 600, feature.RATES["breaks"])])
+                (21, 34, rate), (34, end, None), (end, 600, rate)])
 
     def test_overlapping_inserts(self):
         with patch.dict(feature.DETAIL, sand=[("yours", 2, 1), ("yours", 1, 2)]):

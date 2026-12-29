@@ -129,9 +129,9 @@ Sie schickt eine Zeichnung ins Tal. Dann geht das Licht aus.
 | --- | --- |
 | [01–06 · Deine Stimme](vision/Stand.md#deine-stimme) | Wer hat noch eine Kopie der Zeichnung? Woran erkennt man, wer sie unterschrieben hat? |
 | [07–14 · Dein Geld](vision/Stand.md#dein-geld) | Was verrät der Preis eines Brotes? Wer trägt das Risiko, wenn jemand für andere Geld verwahrt? |
-| [15–18 · Was wir gemeinsam bauen](vision/Stand.md#was-wir-gemeinsam-bauen) | Wer kennt die Hochwasserlinie? Und wem gehören die 39 Minuten, die Nora jeden Morgen gewinnt? |
+| [15–18 · Was wir gemeinsam bauen](vision/Stand.md#was-wir-gemeinsam-bauen) | Wie viel Platz wäre beim Hochwasser unter dem Steg geblieben? Was macht Nora mit 39 Minuten eigener Zeit? |
 
-[Alle Filme und Quellen](vision/Stand.md) · [Rechenwege](vision/Rechenwege.xlsx) · [Regiebuch](vision/Pass-It-On.md)
+[Alle Filme und Quellen](vision/Stand.md) · [Rechenwege](vision/Rechenwege.xlsx) · [Ursprüngliches Regiebuch](vision/Pass-It-On.md)
 
 ## Ansehen
 
@@ -143,10 +143,10 @@ npm run series
 ```
 
 Öffne die angezeigte Adresse im Browser. Mit `?language=de` oder `?language=en` wählst du
-die Sprache. Die Filme laufen nach dem Start der Reihe von selbst weiter. Für einen einzelnen
-Film genügt zum Beispiel `npm run show works/drop`.
+die Sprache. Die Filme laufen von selbst weiter. Über **Den Falken selbst steuern** unter Film 17
+kommst du direkt ins Spiel. Für einen einzelnen Film genügt zum Beispiel `npm run show works/drop`.
 
-**In den Filmen 13 und 18 sind helle Blitze zu sehen.** Wenn du auf deinem Gerät vor dem Start
+**In Film 13 sind helle Blitze zu sehen.** Wenn du auf deinem Gerät vor dem Start
 die Einstellung für reduzierte Bewegung aktivierst, zeigt Ascent ein langsames Leuchten.
 
 ## Watch in English
@@ -155,7 +155,8 @@ Nora can see the bakery across the gorge. Walking there takes forty minutes.
 A footbridge could shorten the trip to one. Follow her drawing as it passes from hand to hand.
 
 Run the commands above. Open the printed address and choose **EN**. The films play in order
-with English narration, transcripts and sources. Films 13 and 18 contain bright flashes.
+with English narration, transcripts and sources. Select **Fly the falcon yourself** under film 17
+to play the game. Film 13 contains bright flashes.
 The Ascent edition uses a gradual glow when your device requests reduced motion.
 
 ## Elf weitere Werke · Eleven more works

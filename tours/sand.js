@@ -16,7 +16,7 @@ export default async function ({ page, work, snap, size }) {
   };
   const tag = (key) => `[...document.querySelectorAll('.tag')].some((one) => one.firstChild.textContent === film.words.of('${key}')[0])`;
   await when("film.act.name === 'write'");
-  await run(1.4, "01-waterline");
+  await run(1.4, "01-flood");
   await when("film.act.name === 'tide'");
   if (!(await ask("film.written.long > 1.5"))) throw new Error("Missing inscription");
   await run(1.6, "02-something-you-wrote");
@@ -25,7 +25,7 @@ export default async function ({ page, work, snap, size }) {
   await when(tag("gone"));
   await run(1.2, "04-gone");
   await when(tag("somebody"));
-  await run(3.4, "05-somebody-elses-computer");
+  await run(3.4, "05-still-on-phone");
   await when("film.act.name === 'tower'");
   await run(2, "06-it-rises");
   await when(tag("own"));
@@ -42,7 +42,10 @@ export default async function ({ page, work, snap, size }) {
   await when(tag("post"));
   await run(1, "12-your-post");
   await when("film.act.name === 'copy'");
-  await run(1.7, "13-a-copy-goes-up");
+  await run(1.9, "13-a-copy-goes-up");
+  if (!(await ask("film.archive.stored && !film.archive.retrieved"))) throw new Error("Read must follow storage");
+  await when("film.archive.retrieved");
+  await run(0.7, "13-read-it-back");
   await when("film.act.name === 'storm'");
   await run(1.7, "14-the-wave");
   await when("document.querySelector('.card.kept')");
@@ -54,7 +57,7 @@ export default async function ({ page, work, snap, size }) {
   await run(2.4, "17-no-file");
   await when("document.querySelector('#together-line.shown')?.dataset.key === 'link'");
   await run(3.9, "17-link");
-  if (!(await ask("film.archive.saved && !film.archive.recovered"))) throw new Error("A link is not a file");
+  if (!(await ask("film.archive.retrieved && !film.archive.recovered"))) throw new Error("A link is not a file");
   await when("film.archive.recovered");
   await run(2.9, "17-photo");
   await when("film.archive.match");
@@ -64,11 +67,12 @@ export default async function ({ page, work, snap, size }) {
   await run(0.8, "18-power");
   await when(tag("backup"));
   await run(0.7, "19-a-backup");
-  await when("film.act.name === 'take'");
-  await run(3.2, "20-take-home");
-  await when("film.act.name === 'next'");
-  await run(3.4, "21-your-words");
-  await run(4.4, "22-a-loaf");
+  await when("film.act.name === 'offline' && film.archive.backup");
+  await run(1.3, "20-offline");
+  await when("film.archive.opened");
+  await run(0.5, "21-open-both");
+  await when("document.querySelector('#together-line.shown')?.dataset.key === 'take'");
+  await run(4.5, "22-your-photo");
   await when("film.words.isOver", 40);
   console.log(size, Math.round(await ask("film.time")), "seconds, original and recovered digests match");
   await run(0.5, "23-end");

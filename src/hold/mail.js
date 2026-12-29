@@ -1,8 +1,8 @@
 // Ida's desk by the window. Nineteen recipients, two postal rates.
-// Stamp prices are in cents, the other two observations are price indices.
+// All arithmetic is in cents, including the cost of the missing stamps.
 import { colors, glow, isCalm, line, mix, oval, plane, print, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
 import { arc, box, letter, sans } from "../../shared/together/typeset.js";
-import { foods, letters, postage, prices } from "./figures.js";
+import { letters, missingCents, postage } from "./figures.js";
 
 const paper = "#fff1d2", gold = "#ffc586", mint = "#a0dfcc";
 const addresses = [
@@ -105,48 +105,14 @@ function stationery(name, price) {
   return page;
 }
 
-function changes(c, w, h, de, food) {
-  const vertical = w < h;
-  const width = Math.min(0.82 * w, h * 1.3);
-  const unit = Math.min(width * 0.058, h * 0.053);
-  const a = w / 2 - width / 2;
-  const y = h * (vertical ? 0.25 : 0.17);
-  const space = Math.min(h * 0.158, width * 0.31);
-  const rise = (first, last) => (last / first - 1) * 100;
-  const data = [
-    [de ? "Verbraucherpreise insgesamt" : "All consumer prices", rise(prices.at(-5), prices.at(-1)), mint, 1],
-    [de ? "Standardbrief Inland" : "Domestic standard letter", rise(postage.first, postage.later), paper, 1],
-    [de ? "Essen und alkoholfreie Getränke" : "Food and non-alcoholic drinks", rise(...foods), gold, food],
-  ];
-  letter(c, (de ? "Deutschland" : "Germany") + "   ·   2021 – 2025", w / 2, y - 1.14 * unit, unit * 1.07, paper, width);
-  const start = y + 0.6 * space;
-  for (const [i, [name, value, ink, factor]] of data.entries()) {
-    if (!factor) continue;
-    const at = start + i * space;
-    const total = width * 0.701;
-    c.save();
-    c.globalAlpha *= Math.min(1, factor * 1.5);
-    letter(c, name, a, at, unit * 0.84, ink, width, sans, "left");
-    line(c, [a, at + unit, a + total, at + unit], "#0c1d2459", unit * 0.42);
-    const end = a + total * value * factor / 35;
-    line(c, [a, at + unit, end, at + unit], ink, unit * 0.42);
-    if (i === 2) spark(c, end, at + unit, unit * 0.31, paper);
-    // Round half up at the displayed precision. 95/80 = 1.1875.
-    const n = (Math.round(value * 10) / 10).toFixed(1);
-    letter(c, "+" + (de ? n.replace(".", ",") : n) + " %", a + width, at + unit * 0.97, unit, ink, width * 0.245, "Fraunces", "right");
-    c.restore();
-  }
-  letter(c, "Destatis   ·   Deutsche Post", w / 2, start + space * 2.91, unit * 0.58, "#d4e4de", width, sans);
-}
-
 export function mail(film, words) {
-  const state = { open: 0, amount: 0, stamps: 0, change: 0, left: 0, graph: 0, food: 0 };
+  const state = { open: 0, amount: 0, stamps: 0, change: 0, left: 0, short: 0 };
   const sheets = new Map();
   const original = letters(postage.first);
   const now = letters(postage.later);
   const shot = print(film, "letters", ({ c, w, h, t, cache }) => {
     const de = words.language === "de";
-    const { open, amount, stamps, change, left, graph, food } = state;
+    const { open, amount, stamps, change, left, short } = state;
     const side = w / h >= 1.24;
     const middle = h * (side ? 0.45 : 0.42);
     const cols = side ? 5 : 4;
@@ -161,9 +127,8 @@ export function mail(film, words) {
     const price = change > 0.42 ? postage.later : postage.first;
     const currency = (cents) => (de ? (cents / 100).toFixed(2).replace(".", ",") + " €" : "€" + (cents / 100).toFixed(2));
     cache("desk", (g) => desk(g, w, h));
-    if (graph < 1) {
+    {
       c.save();
-      c.globalAlpha = 1 - graph;
       if (open === 1) c.imageSmoothingQuality = "high";
       const number = de ? "Briefe" : "letters";
       if (amount > 0) {
@@ -188,7 +153,12 @@ export function mail(film, words) {
         const y = side ? middle + size * 4.12 : middle + gap * (rows * 0.32 + 0.46);
         c.save();
         c.globalAlpha *= left;
-        letter(c, de ? "3 ohne Marke" : "3 unstamped", info, y, size * 0.86, gold, side ? width * 0.4 : width, sans);
+        const extra = currency(missingCents);
+        const leftOver = original - now;
+        const line = short > 0.5 ? (de ? extra + " fehlen" : extra + " short")
+          : leftOver + (de ? " ohne Marke" : " unstamped");
+        c.globalAlpha *= 1 - Math.sin(Math.PI * short);
+        letter(c, line, info, y, size * (short > 0.5 ? 1 : 0.86), gold, side ? width * 0.43 : width, sans);
         c.restore();
       }
       for (let i = 0; i < original; i++) {
@@ -216,17 +186,16 @@ export function mail(film, words) {
         if (end) glow(c, 0, 0, 420, "#ffb95fd3", "transparent", 314);
         box(c, -221, -124, 458, 278, 14, "#10182055");
         c.drawImage(sheets.get(key), -264, -164);
-        if (end) box(c, -232, -139, 464, 278, 6, "#ffae63", 7);
+        if (end) {
+          box(c, -232, -139, 464, 278, 6, "#ffae63", 7);
+          if (short > 0.5) {
+            c.globalAlpha = smooth(short * 2 - 1);
+            box(c, 56, -111, 150, 70, 7, "#8d402c");
+            letter(c, currency(price), 131, -76, 35, "#fff3c9", 136, sans);
+          }
+        }
         c.restore();
       }
-      c.restore();
-    }
-    if (graph) {
-      c.save();
-      c.globalAlpha = graph;
-      c.fillStyle = "#1025339a";
-      c.fillRect(0, 0, w, h);
-      changes(c, w, h, de, food);
       c.restore();
     }
     if (!isCalm) {

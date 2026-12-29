@@ -68,28 +68,8 @@ export default async function ({ page, work, snap, size }) {
     return;
   }
 
-  await when("film.act === 'bank' && film.line");
-  await run(2);
-  await look("01-how-many");
-  await when(shows("loan"));
-  await run(0.8);
-  await look("02-a-loan");
-  const lent = async () => await ask("film.state.lent");
-  await when(shows("paidBack"));
-  const [high, much] = [await ask("film.bank.grown.value"), await lent()];
-  await run(0.8);
-  await look("03-paid-back");
-  await run(1.2);
-  await look("03-vanished");
-  if ((await ask("film.bank.grown.value")) > high / 2 || (await lent()) > much / 2) throw new Error("Nothing vanished when it was paid back");
-  await when(shows("noLimit"));
-  await run(1.2);
-  if ((await ask("film.bank.grown.value")) < high * 2) throw new Error("The tower does not get higher than before");
-  await look("04-no-limit");
-  if ((await ask("film.state.lent")) < 1_000_000) throw new Error("Hardly any new euros came");
-  await when("film.act === 'plan' && document.querySelectorAll('#drawn text').length === 11");
-  await run(2.6);
-  await look("05-plan");
+  await when("film.act === 'cascade' && film.line");
+  if (!(await ask("film.time < 4"))) throw Error("The film should open at the lake");
   await when("!film.state.isDry");
   await run(1.6);
   await look("06-first-water");
@@ -102,6 +82,9 @@ export default async function ({ page, work, snap, size }) {
   await when(shows("wage"));
   await run(0.5);
   await look("09-wage");
+  await when(shows("paidFees"));
+  await run(1.4);
+  await look("09b-fees");
   await when("film.act === 'run' && document.querySelector('.ask.big')");
   await run(1.2);
   await look("10-flow");
@@ -171,54 +154,21 @@ export default async function ({ page, work, snap, size }) {
   await look("27-sum");
   for (const [name, test] of [
     ["winter", "winter > 0.93"], ["saving", "save > 0.95"], ["payment", "pay > 0.99"],
-    ["in-euros", "convert > 0.9"], ["in-sats", "unit > 0.92"], ["roles", "overlap > 0.95"],
-    ["return", "passes > 1.05"], ["two-people", "people > 0.96"], ["bids", "bids > 0.96"], ["sale", "depth > 0.95"],
-    ["annual", "years > 0.99"], ["long-view", "compare > 0.95"], ["reversal", "rise > 0.96"],
-    ["each-day", "days > 0.98"], ["bright-days", "later > 0.98"], ["sorting", "order > 0.46"],
-    ["centre", "centre > 0.96"], ["median", "second > 0.97"],
+    ["in-euros", "convert > 0.9"], ["in-sats", "unit > 0.92"],
+    ["board-fades", "roles > 0.045"], ["paths", "roles > 0.35"], ["roles", "overlap > 0.95"],
   ]) {
     await when("film.shop?." + test);
     await run(0.24);
-    if (name === "return") {
-      // The short return trip used to brush through both names. Inspect
-      // the actual ellipse and the font the viewer's canvas is using.
-      const room = await work.evaluate(async () => {
-        const c = document.querySelector('[data-print="seasons"]').getContext("2d");
-        const { ellipse, fillText } = c;
-        let bottom = 0;
-        const top = [];
-        c.ellipse = function (x, y, rx, ry, ...rest) {
-          if (rx > 200 && rx > ry) bottom = Math.max(bottom, y + ry);
-          ellipse.call(this, x, y, rx, ry, ...rest);
-        };
-        c.fillText = function (word, x, y, ...rest) {
-          if (word === "Nora" || word === "Tomás") top.push(y - this.measureText(word).actualBoundingBoxAscent);
-          fillText.call(this, word, x, y, ...rest);
-        };
-        try {
-          await film.run(.001);
-        } finally {
-          delete c.ellipse;
-          delete c.fillText;
-        }
-        return bottom && top.length === 2 ? Math.min(...top) - bottom : 0;
-      });
-      if (!(room >= 10)) throw new Error("The return orbit reaches the names, space " + room);
-    }
     await look("28-" + name);
   }
-  if (!(await ask("film.shop.passes === 10 && film.shop.people > 0.99"))) throw new Error("Ten payments must end with the same two people");
-  if (!(await ask("film.shop.lastPrices.join() === '98,81' && film.shop.annual.length === 14 && film.shop.annual[12] > film.shop.annual[11] && film.shop.annual[13] < film.shop.annual[1]"))) throw new Error("The last trade or the volatility sample is wrong");
-  if (!(await ask("film.shop.jumps.join() === '126,43' && film.shop.medians.join() === '1.59,1.42'"))) throw new Error("The daily moves changed");
+  if (!(await ask("film.shop.pay === 1 && film.shop.unit === 1 && film.shop.convert === 1 && film.shop.calculate === 1"))) throw Error("All three roles need to play out");
   await when("film.act === 'take' && film.line");
   await run(2.4);
   await look("29-take-home");
-  await when(shows("little"));
-  await run(0.5);
-  await look("30-too-little");
-  await when(shows("much"));
+  await when("film.act === 'next' && film.line");
   await run(2.4);
-  await look("30b-too-much");
+  await look("30-rate");
+  if (!(await ask("film.state.isShut && film.river.forced < 0.001"))) throw Error("No more subsidy may reach the lake");
   await when("film.act === 'over' || film.words.isOver", 40);
   await run(0.5);
   await look("31-end");

@@ -3,6 +3,7 @@
 import { clamp, colors, glow, isCalm, line, mix, oval, plane, random, smooth, spark, tau, tooth } from "../../shared/together/print.js";
 import { arc, box, letter, sans, serif } from "../../shared/together/typeset.js";
 import { fir, lodge, skyline } from "../../shared/together/reach.js";
+import { tag as price, converted, quoted } from "./price.js";
 import { loaf, plank, steam } from "../../shared/together/bread.js";
 
 const { sin, cos, min, max, PI } = Math;
@@ -171,6 +172,7 @@ function bake(c, x, y, t) {
 
 function tag(c, x, y, state, de, t) {
   const { unit, pay, convert, calculate } = state;
+  const sats = n => n.toLocaleString(de ? "de" : "en") + (de ? " Sats" : " sats");
   const turn = smooth(calculate * 1.7);
   const other = turn > 0.5;
   c.save();
@@ -187,11 +189,11 @@ function tag(c, x, y, state, de, t) {
   const color = other ? "#f5e3b1" : ink;
   box(c, 8 - w / 2, 8 - h / 2, w - 16, h - 16, 5, other ? "#d4af789f" : "#ac6d39a1", 1.6);
   if (!other) {
-    letter(c, de ? "3,00 €" : "€3.00", 0, -33, 72, color, 255);
+    letter(c, de ? price.euros + ",00 €" : "€" + price.euros + ".00", 0, -33, 72, color, 255);
     c.globalAlpha *= smooth(convert * 4);
-    letter(c, de ? "Mo     3.000 Sats" : "Mon     3,000 sats", 0, 24, 30, color, 288, sans);
+    letter(c, (de ? "1 € = " : "€1 = ") + sats(price.satsPerEuro), 0, 24, 30, color, 288, sans);
     c.globalAlpha *= smooth((convert - 0.4) * 2.4);
-    letter(c, de ? "Di       2.400 Sats" : "Tue      2,400 sats", 0, 58, 30, color, 288, sans);
+    letter(c, (de ? price.euros + " € = " : "€" + price.euros + " = ") + sats(converted), 0, 58, 30, color, 288, sans);
   } else {
     const cols = de ? ["Mehl", "Arbeit", "Rest", "Brotpreis"] : ["Flour", "Labour", "Other", "Price"];
     for (const [i, label] of cols.entries()) {
@@ -200,7 +202,7 @@ function tag(c, x, y, state, de, t) {
       const py = -64 + i * 40 + (i === 3 ? 10 : 0);
       if (i === 3) line(c, [-180, py - 27, 180, py - 27], "#e1c98c", 1.8);
       letter(c, label, -176, py, i === 3 ? 35 : 28, color, 154, i === 3 ? serif : sans, "left");
-      letter(c, ["500", de ? "1.200" : "1,200", "800", de ? "2.500" : "2,500"][i] + " Sats", 176, py, i === 3 ? 35 : 28, i === 3 ? ivory : color, 183, sans, "right");
+      letter(c, sats([price.flour, price.labour, price.other, quoted][i]), 176, py, i === 3 ? 35 : 28, i === 3 ? ivory : color, 183, sans, "right");
       c.restore();
     }
     if (unit) spark(c, 207, -99, 16 * unit);
@@ -229,7 +231,7 @@ export function throughGlass({ c, w, h, tall, cache, t }, state, de) {
     c.globalAlpha *= 1 - winter;
     const yp = h * 0.4;
     glow(c, mid, yp, min(w * 0.48, 475), "#061a30f1", "transparent", 192);
-    letter(c, de ? "1 Bitcoin = wie viele Brote?" : "1 bitcoin = how many loaves?", mid, yp, 54, ivory, w * 0.8);
+    letter(c, de ? "Worin rechnet der Bäcker?" : "How does the baker set his price?", mid, yp, 54, ivory, w * 0.8);
     c.restore();
   }
   if (winter > 0 && save < 0.2) {
@@ -286,7 +288,7 @@ export function throughGlass({ c, w, h, tall, cache, t }, state, de) {
     const which = unit ? 2 : pay > 0.69 ? 1 : 0;
     const top = h * (tall ? 0.155 : 0.087);
     const phrase = [
-      de ? "Nora · für den Winter" : "Nora · for next winter",
+      de ? "Nora legt Sats zurück" : "Nora saves sats",
       de ? "Nora bezahlt in Sats" : "Nora pays in sats",
       de ? "Tomás kalkuliert in Sats" : "Tomás plans in sats",
     ][which];

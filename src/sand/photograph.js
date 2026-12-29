@@ -28,20 +28,26 @@ export function archive() {
   panel.width = panel.height = 1;
   const copy = file.slice();
   const ready = createImageBitmap(new Blob([copy], { type: "image/png" }));
-  const proof = { available: false, saved: false, match: false, recovered: false, bytes: 0 };
+  const proof = { stored: false, retrieved: false, match: false, recovered: false, bytes: 0, backup: false, opened: false };
+  const onRelay = {};
   const originals = {};
   return {
     proof,
     originals,
-    save() {
+    store() {
+      Object.assign(onRelay, kept);
+      proof.stored = true;
+    },
+    read() {
+      if (!proof.stored) throw new Error("Missing copy in Beacon");
       // The serialized event contains no image bytes. Re-read the event
       // before showing the acknowledgement, even for the other language.
-      for (const [language, stored] of Object.entries(kept)) {
+      for (const [language, stored] of Object.entries(onRelay)) {
         const event = JSON.parse(stored);
         if (!holds(event) || event.id !== idOf(event) || !event.content.includes(url)) throw new Error("Missing signed post");
         originals[language] = event;
       }
-      proof.saved = true;
+      proof.retrieved = true;
     },
     async recover() {
       const bitmap = await ready;
@@ -53,8 +59,27 @@ export function archive() {
     compare() {
       const received = fingerprint(copy);
       const expected = originals.de.tags[0].find((item) => item.startsWith("x ")).slice(2);
-      proof.match = proof.saved && proof.recovered && expected === received;
+      proof.match = proof.retrieved && proof.recovered && expected === received;
       return { expected, received };
+    },
+    // The test at the end reads only the two things Nora copied. Decode
+    // again, without the original bitmap, relay, URL or Jonas’s copy.
+    async backup() {
+      if (!proof.match) throw new Error("Unverified file");
+      const bytes = copy.slice();
+      const texts = Object.fromEntries(Object.entries(originals).map(([lang, post]) => [lang, JSON.stringify(post)]));
+      proof.backup = true;
+      const posts = {};
+      for (const [lang, text] of Object.entries(texts)) {
+        const post = JSON.parse(text);
+        if (!holds(post) || post.id !== idOf(post) || !post.tags.some(items => items.includes("x " + fingerprint(bytes)))) {
+          throw new Error("Backup failed verification");
+        }
+        posts[lang] = post.content;
+      }
+      const image = await createImageBitmap(new Blob([bytes], { type: "image/png" }));
+      if (image.width !== w || image.height !== h) throw new Error("Backup failed to open");
+      return { posts, image };
     },
   };
 }
@@ -163,4 +188,61 @@ export function printPhoto(film, words, saved) {
     state[name + "At"] = film.time;
     return film.during(seconds, (k) => (state[name] = k));
   } };
+}
+
+// Back on the same table, open each item in turn. Neither needs a server.
+export function openBackup(film, words, { posts, image }) {
+  const state = { post: 0, picture: 0 };
+  const sheet = print(film, "backup", ({ c, w, h, tall, cache, t }) => {
+    cache("walnut", (g) => cloth(g, w, h));
+    windowLight(c, w, h, t);
+    const de = words.language === "de";
+    const [title, address] = posts[words.language].split("\n");
+    const scale = Math.min(1.48, h / (tall ? 1335 : 800), w / (tall ? 752 : 1240));
+    c.translate(w * 0.5, h * 0.435);
+    c.scale(scale, scale);
+    c.textAlign = "center";
+    c.textBaseline = "middle";
+    c.fillStyle = "#ffedd3";
+    c.font = "500 40px Fraunces";
+    c.fillText(de ? "Noras Sicherung" : "Nora’s backup", 0, tall ? -475 : -230);
+    c.fillStyle = "#d8d1b3";
+    c.font = "500 29px Plex Sans";
+    c.fillText(de ? "Ohne Internet" : "Offline", 0, tall ? -421 : -178);
+    const card = (which, amount, angle, draw) => {
+      const k = smooth(amount);
+      if (k <= 0) return;
+      c.save();
+      c.globalAlpha = k;
+      c.translate(tall ? 0 : which ? 293 : -292, (tall ? which ? 212 : -176 : 60) + (isCalm ? 0 : 44 * (1 - k)));
+      c.rotate(angle * (isCalm ? 1 : 1 + 1.5 * (1 - k)));
+      c.save();
+      c.shadowBlur = 34;
+      c.shadowOffsetY = 17;
+      c.shadowColor = "#040d12d7";
+      c.fillStyle = "#f5ecd8";
+      c.fillRect(-267, -169, 534, 338);
+      c.restore();
+      draw();
+      c.font = "500 30px Plex Sans";
+      c.fillStyle = "#273030";
+      c.fillText(which ? (de ? "Bilddatei" : "Image file") : (de ? "Beitrag" : "Post"), 0, 130);
+      c.restore();
+    };
+    card(false, state.post, -0.035, () => {
+      c.fillStyle = "#273030";
+      c.font = "500 39px Fraunces";
+      c.fillText(title, 0, -57, 482);
+      c.font = "500 24px Plex Mono";
+      c.fillStyle = "#625b4b";
+      c.fillText(address, 0, 0, 465);
+      line(c, [-212, 90, 212, 90], "#ae957d99", 2);
+    });
+    card(true, state.picture, 0.043, () => {
+      const width = Math.min(502, (249 * image.width) / image.height);
+      const height = width * image.height / image.width;
+      c.drawImage(image, -width * 0.5, -29 - height * 0.5, width, height);
+    });
+  });
+  return { ...sheet, state, move: (name) => film.during(0.82, (k) => (state[name] = k)) };
 }

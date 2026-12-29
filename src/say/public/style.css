@@ -72,62 +72,37 @@
 .face.lit::after, .name.lit b::after { opacity: 1; scale: 1; }
 .dots { margin-left: auto; align-self: start; width: 5px; height: 5px; margin-top: 12px; margin-right: 12px; border-radius: 50%; background: #6d5c52; box-shadow: -9px 0 #6d5c52, 9px 0 #6d5c52; }
 .sheet .words { margin: 14px 0 12px; font-size: clamp(27px, 2.5vw, 33px); line-height: 1.2; font-weight: 440; letter-spacing: -.01em; }
-.words .forged { display: inline-block; color: #a3260f; font-weight: 640; animation: forged .5s cubic-bezier(.2, 1.4, .4, 1); }
-@keyframes forged { from { scale: 1.9; opacity: 0; } }
-.post.trusted .forged { color: inherit; font-weight: inherit; transition: color 1.2s; }
+.post { --pair: 0; }
+.post .sheet { translate: calc(-53% * var(--pair)) 0; }
+.post .sheet + .sheet {
+  position: absolute;
+  inset: 0;
+  opacity: var(--pair);
+  translate: calc(53% * var(--pair)) 0;
+}
+.words .mark { display: inline-block; font-weight: 640; }
+.post.compare .mark { color: #92380e; scale: 1.35; transform-origin: 50% 70%; }
+@media (min-aspect-ratio: 1/1) {
+  .post { --wide: min(43vw, 460px); }
+}
+@media (max-aspect-ratio: 1/1) {
+  .post .sheet { translate: 0 calc(-12% * var(--pair)); }
+  .post .sheet + .sheet { translate: 0 calc(97% * var(--pair)); }
+}
+@media (max-height: 640px), (max-width: 580px) {
+  .post .sheet footer { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .post .sheet { translate: -53% 0; }
+  .post .sheet + .sheet { translate: 53% 0; }
+}
+@media (prefers-reduced-motion: reduce) and (max-aspect-ratio: 1/1) {
+  .post .sheet { translate: 0 -12%; }
+  .post .sheet + .sheet { translate: 0 97%; }
+}
 .sheet footer { display: flex; align-items: center; gap: 7px; font-size: 17px; color: #6d5c52; }
 .sheet footer b { font-weight: 460; margin-right: 14px; min-width: 2ch; }
 .sheet svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
-/* It lies behind the sheet until it is spoken of. */
-.record {
-  position: absolute;
-  inset: auto 1% 100%;
-  z-index: -1;
-  margin: 0;
-  padding: 10px 16px 24px;
-  color: #ffe2b4;
-  background: #15224a;
-  border-radius: 12px 12px 0 0;
-  font-size: clamp(17px, 1.45vw, 20px);
-  line-height: 1.25;
-  text-align: center;
-  text-wrap: balance;
-  box-shadow: 0 0 0 1px rgb(255 207 130 / .35);
-  opacity: 0;
-  translate: 0 100%;
-  transition: translate .7s cubic-bezier(.2, .8, .2, 1), opacity .3s;
-}
-.record.out { translate: 0 14px; opacity: 1; }
-.replies { position: absolute; inset: 0; }
-.reply {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: max-content;
-  max-width: 290px;
-  margin: 0;
-  padding: 9px 18px 9px 10px;
-  color: #221814;
-  font-size: 19px;
-  line-height: 1.22;
-  background: linear-gradient(rgb(96 112 158 / .26), rgb(255 206 140 / .3)), var(--paper);
-  border-radius: 26px;
-  box-shadow: 0 12px 30px rgb(2 6 20 / .5);
-  opacity: 0;
-  scale: .8;
-  transition: opacity .35s, scale .5s cubic-bezier(.2, 1.5, .4, 1);
-}
-.reply.out { opacity: 1; scale: 1; }
-.reply img { width: 46px; height: 46px; border-radius: 50%; }
-.reply b { display: block; font-size: 16px; font-weight: 600; color: #6d4a30; }
-.reply:first-child { left: calc(100% - 34px); top: 50%; transform-origin: 0 50%; }
-.reply:last-child { right: calc(100% - 14px); top: 22%; transform-origin: 100% 50%; }
-@media (max-aspect-ratio: 95/100) {
-  .reply:first-child { left: 14%; top: calc(100% + 14px); }
-  .reply:last-child { right: 12%; top: calc(100% + 88px); }
-}
-
 .pointer { position: fixed; z-index: 18; left: 0; top: 0; transform-origin: 0 0; opacity: 0; transition: opacity .35s; pointer-events: none; }
 .pointer.shown { opacity: 1; }
 .pointer svg { display: block; width: 30px; margin: -3px 0 0 -4px; fill: #fff; stroke: #101a38; stroke-width: 1.8; stroke-linejoin: round; filter: drop-shadow(0 4px 6px rgb(0 0 0 / .5)); }
@@ -169,7 +144,6 @@
   .sheet { padding: 12px 18px 10px; }
   .sheet .words { margin: 8px 0; font-size: 26px; }
   .face { width: 46px; height: 46px; }
-  .post { --wide: 380px; }
-  .reply { max-width: 205px; }
+  .post { --wide: min(43vw, 380px); }
 }
-@media (prefers-reduced-motion: reduce) { .words .forged, .pulse::before { animation: none; } .pulse::after { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pulse::before { animation: none; } .pulse::after { display: none; } }

@@ -120,6 +120,16 @@ export function createPage(sheet) {
   // The sheet
   const plane = new THREE.PlaneGeometry(170, 150, 480, 420);
   plane.translate(0, sheet.low / 2, 0);
+  // A phone has more lines of type and looks further down the paper.
+  // Extend only the unprinted margin. Keep every vertex around the six
+  // tears, the shadows on the letters and the curl of the edges in place.
+  const margin = sheet.low - 8;
+  const grid = plane.attributes.position;
+  const stretch = Math.max(1, 100 / (margin + 75 - sheet.low / 2));
+  for (let i = 0; i < grid.count; i++) {
+    const y = grid.getY(i);
+    if (y < margin) grid.setY(i, margin + (y - margin) * stretch);
+  }
   const page = new THREE.Mesh(plane, new THREE.ShaderMaterial({
     uniforms: { ...uniforms, ...folio },
     alphaToCoverage: true,

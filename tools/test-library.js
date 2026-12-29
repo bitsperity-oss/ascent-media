@@ -3,7 +3,7 @@
 import { strict as assert } from "node:assert";
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
-import { mkdir } from "node:fs/promises";
+import { mkdir, readFile } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { chromium } from "playwright";
 
@@ -79,8 +79,23 @@ try {
       const cards = page.locator("a[data-film]");
       const count = await cards.count();
       assert(proof ? count > 0 : count === 18);
-      assert.equal(await page.getAttribute("html", "lang"), "de");
-      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      const checkCards = async (language) => {
+        assert.equal(await page.getAttribute("html", "lang"), language);
+        const shown = await cards.evaluateAll(links => links.map(link => [link.dataset.film, link.querySelector("p").textContent]));
+        for (const [name, text] of shown) {
+          assert(/^[a-z-]+$/.test(name));
+          const { summary } = JSON.parse(await readFile("works/" + name + "/work.json", "utf8"));
+          assert.equal(text, summary[language], name + " · " + language);
+        }
+        if (!proof) {
+          const game = page.locator("a[data-film=dont-read] + a.flight");
+          assert.equal(await game.getAttribute("href"), (copy ? "17-selbst-fliegen.html?language=" : "?film=starlings&language=") + language);
+          assert.equal(await game.innerText(), language === "de" ? "Den Falken selbst steuern" : "Fly the falcon yourself");
+          assert((await game.boundingBox()).height >= 44);
+        }
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      };
+      await checkCards("de");
       await page.waitForTimeout(600);
       await snap("01-start");
       if (!proof) {
@@ -94,9 +109,26 @@ try {
       if (cinema) assert.equal(await page.getAttribute("#cinema", "href"), "Kino/Die-39-Minuten.html");
       if (bilingual) {
         await page.click("#language");
-        assert.equal(await page.getAttribute("html", "lang"), "en");
+        await checkCards("en");
         if (cinema) assert.equal(await page.getAttribute("#cinema", "href"), "Kino/The-39-Minutes.html");
         await page.click("#language");
+      }
+      if (!copy) {
+        const flight = page.locator("a[data-game=starlings]");
+        await flight.click();
+        const game = page.frameLocator("#stage iframe");
+        await game.locator('html[lang=de] canvas[aria-label]').waitFor({ timeout: 60000 });
+        assert(await page.isHidden("#next") && await page.isHidden("#previous") && await page.isHidden("#position"));
+        assert.equal(await page.title(), "Such dir einen aus · bitsperity Ascent");
+        await snap("02-flight");
+        await page.click("#language");
+        await game.locator('html[lang=en] canvas').waitFor();
+        assert.equal(await page.title(), "Pick One · bitsperity Ascent");
+        await page.click("#all");
+        await page.locator("#library").waitFor();
+        await checkCards("de");
+        assert(await flight.evaluate(link => document.activeElement === link));
+        assert.equal(await cards.count(), 18);
       }
       await cards.first().scrollIntoViewIfNeeded();
       // Do not block on lazy thumbnails many rows below a phone viewport.
@@ -228,6 +260,19 @@ try {
       await page.click("#all");
       await page.locator("#library").waitFor();
       assert(await page.isHidden("#player"));
+      // The game is optional. Ending 17 advances to 18 and that is the last film.
+      if (!copy && !phone) {
+        await page.locator("a[data-film=dont-read]").click();
+        await ready();
+        const view = await (await page.waitForSelector("#stage iframe")).contentFrame();
+        await view.evaluate(() => { void ascent.finished(); });
+        await page.waitForFunction(() => new URLSearchParams(location.search).get("film") === "morning");
+        await ready();
+        assert.equal(await page.innerText("#position"), "18 / 18");
+        assert(await page.isDisabled("#next"));
+        await page.click("#all");
+        await page.locator("#library").waitFor();
+      }
       if (copy) {
         const path = file => new URL(file, address).href;
         if (!proof) {
@@ -281,6 +326,21 @@ try {
         // Open a later sentence directly from the book. Play() may have
         // succeeded before loadedmetadata. Seeking has to survive that race.
         const book = proof ? "Leseprobe.html" : "Begleitbuch.html";
+        await page.goto(path(book + "?language=de#de-" + firstName));
+        // Open the mountain's first window offline, in the chosen language.
+        const locale = phone ? "en" : "de";
+        const play = page.locator("#" + locale + "-dont-read .cross a");
+        const flight = await play.getAttribute("href");
+        assert.equal(flight, "17-selbst-fliegen.html?language=" + locale);
+        await page.goto(path(flight));
+        await page.locator("canvas[aria-label]").waitFor();
+        assert.equal(await page.title(), phone ? "Pick One" : "Such dir einen aus");
+        assert.equal(await page.getAttribute("html", "lang"), locale);
+        assert.equal(await page.evaluate(() => typeof globalThis.ascent), "undefined");
+        if (phone) await page.tap("canvas");
+        else await page.mouse.move(370, 390);
+        await page.waitForTimeout(1400);
+        await snap("05-flight");
         await page.goto(path(book + "?language=de#de-" + firstName));
         const jump = page.locator("#de-" + firstName + ' .markers a[href*="passage="]').nth(2);
         const passage = Number(new URLSearchParams(new URL(await jump.getAttribute("href"), address).hash.slice(1)).get("passage"));

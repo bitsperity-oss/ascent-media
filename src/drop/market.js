@@ -44,9 +44,15 @@ function strands({ c, w, h, tall, t }, s, de) {
   const height = min(860, h * 0.4);
   const time = isCalm ? 1 : t;
   const f = s.overlap;
-  letter(c, de ? "Ein möglicher Weg" : "One possible path", x, top, tall ? 68 : 60, foam, band);
-  const label = de ? "Monetarisierung" : "Monetisation";
+  // The paths start moving over the counter. Let the water cover
+  // the old price board before any new lettering appears.
+  const ink = smooth((s.roles - 0.25) * 8);
+  c.save();
+  c.globalAlpha *= ink;
+  letter(c, de ? "Drei Rollen" : "Three roles", x, top, tall ? 68 : 60, foam, band);
+  const label = de ? "Sparen · Bezahlen · Preise festlegen" : "Saving · Paying · Setting prices";
   letter(c, label, x, top + (tall ? 84 : 62), tall ? 45 : 30, sun, band, sans);
+  c.restore();
   for (let i = 0; i < 3; i++) {
     const base = h * 0.5 + (i - 1) * height * 0.43;
     const u = smooth(s.roles * 4.5 - i * 0.95);
@@ -75,11 +81,25 @@ function strands({ c, w, h, tall, t }, s, de) {
     const title = roles[i][de ? 0 : 1];
     const m = tall ? band * 0.57 : min(band * 0.44, 435);
     const center = min(w - a - m * 0.5, max(a + m * 0.5, (x1 + stop) * 0.5));
+    c.globalAlpha *= ink;
     letter(c, title, center, base - (tall ? 38 : 28), tall ? 51 : 41, is, m);
     c.restore();
   }
 }
 
+export function moneyRoles(frame, s, de) {
+  const { c, w, h, cache } = frame;
+  c.save();
+  c.globalAlpha *= smooth(s.roles * 4);
+  cache("water", (g) => water(g, w, h));
+  c.restore();
+  c.save();
+  c.globalAlpha *= s.roles;
+  strands(frame, s, de);
+  c.restore();
+}
+
+// The separate market study keeps the original charts, out of the film.
 function circulation({ c, w, h, tall, t }, s, de) {
   const { passes, people } = s;
   const count = floor(passes);

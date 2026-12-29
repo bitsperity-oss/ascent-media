@@ -220,16 +220,16 @@ void main() {
   return { group, shared, spots };
 }
 
-/** A payment: a bar of glowing metal that fits into its block. On the one that counts stands its amount, and the first digit can roll. */
+/** A payment: a bar of glowing metal that fits into its block. A magnified digit rolls only during the comparison. */
 export function bar(glyphs) {
-  const uniforms = { ...air, glyphs: { value: glyphs }, heat: { value: 1 }, roll: { value: 0 }, slide: { value: 0 }, isPlain: { value: glyphs ? 0 : 1 }, mark: { value: 17 }, ghost: { value: 0 } };
+  const uniforms = { ...air, glyphs: { value: glyphs }, heat: { value: 1 }, roll: { value: 0 }, slide: { value: 0 }, isPlain: { value: glyphs ? 0 : 1 }, ghost: { value: 0 } };
   const material = new THREE.ShaderMaterial({
     uniforms,
     vertexShader: `varying vec3 at, n, on, own; void main() { on = position; own = normal; vec4 p = modelMatrix * vec4(position, 1.); at = p.xyz; n = mat3(modelMatrix) * normal; gl_Position = projectionMatrix * viewMatrix * p; }`,
     fragmentShader: `${AIR}${STONE}
-varying vec3 at, n, on, own; uniform sampler2D glyphs; uniform float heat, roll, slide, isPlain, mark, ghost;
+varying vec3 at, n, on, own; uniform sampler2D glyphs; uniform float heat, roll, slide, isPlain, ghost;
 void main() {
-  // A payment that is said to have never happened has holes.
+  // Imagine the buyer could make the payment disappear.
   if (ghost > 0. && rand(floor(on.xy * 26.) + floor(on.z * 26.)) < ghost) discard;
   vec3 v = normalize(cameraPosition - at), m = normalize(n); float to = max(dot(m, sun), 0.);
   float ripple = noise(on.xy * vec2(1.6, 4.) + time * .35) * .5 + noise(on.xz * 3. - time * .5) * .5;
@@ -237,11 +237,17 @@ void main() {
   c += vec3(1.,.72,.38) * pow(1. - clamp(dot(m, v), 0., 1.), 2.4) * .45 + vec3(1.) * pow(max(dot(normalize(sun + v), m), 0.), 40.) * .5;
   c = mix(stone(m, v, on, 3.) + EMBER * .16, c, heat);
   if (own.z > .7 && isPlain < .5) {
-    float text[6] = float[6](1., 0., mark, 0., 0., 0.);
-    vec2 p = vec2((on.x - slide + 1.02) / 2.04 * 6., (.27 - on.y) / .54);
-    if (p.x > 0. && p.x < 6. && p.y > 0. && p.y < 1.) {
-      float which = text[int(p.x)], y = p.y;
-      if (p.x < 1.) { y += roll; which = y > 1. ? 0. : 1.; y = fract(y); }
+    // A detail from the historical example, never a price tag for the car.
+    // The points on the right stand for digits outside this close-up.
+    vec2 p = vec2((on.x - slide + .54) / .34, (.27 - on.y) / .54);
+    if (p.y > 0. && p.y < 1. && p.x >= 1. && p.x < 3.2) {
+      float d = length(vec2((fract((p.x - 1.) / .72) - .5) * .46, p.y - .77));
+      c = mix(c, vec3(.16,.035,.01), .88 * (1. - smoothstep(.042,.065,d)));
+    }
+    if (p.x > 0. && p.x < 1. && p.y > 0. && p.y < 1.) {
+      float y = p.y + roll;
+      float which = y > 1. ? 0. : 1.;
+      y = fract(y);
       vec2 cell = vec2(mod(which, 8.), floor(which / 8.)); float ink = textureLod(glyphs, (cell + vec2(clamp((fract(p.x) - .04) / .92, .02, .98), clamp(y, .02, .98))) / vec2(8., 4.), 1.).r;
       c = mix(c, vec3(.16,.035,.01), ink * .92); }
   }
