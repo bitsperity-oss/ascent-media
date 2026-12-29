@@ -19,6 +19,12 @@ Zwei Kinder bekommen jeweils die Hälfte. Eines hält viel mehr in der Hand. Wer
 | 6K · Wer wurde mitgezählt? | Zwei Gruppen melden verschieden viele gekeimte Samen. | Eine Erhebung planen, Daten darstellen, typische Werte berechnen und irreführende Vergleiche erkennen. |
 | 6L · Ein Quadrat im Regen | Eine waagerechte Scheibe von einem Quadratmeter. | Erklären, wie aus einer Regenhöhe eine Wassermenge wird, und einen Gießplan gegen Messwerte prüfen. |
 
+### Vom Schulheft ins Tal
+
+Wer in der Schule schon mitten im Jahr ist, kann über `#suche` einsteigen. Die Auswahl **Wörter aus dem Matheheft** enthält 140 Begriffe. Jeder führt zu einer kurzen Erklärung, einer eigenen Frage und einem aufklappbaren Vergleich. Bei „Brüche addieren“ kommt zuerst der Film über gleich große Stücke. Danach folgen der Wechsel der Einteilung, das Übungsblatt und die Probe. Für die spätere Anwendung mit negativen Zahlen führt „Rationale Zahlen addieren“ zu 6F. Man kann den Suchbegriff, den Titel eines Werks oder sein Kürzel eingeben.
+
+Die kurzen Texte und die vier Ausblicke gehören zur Lernumgebung. Die Playlist zählt weiterhin 163 eigenständige Werke. Der Wortschatz verweist auf jedes davon mindestens einmal.
+
 ## Ein möglicher Wochenplan
 
 Im lokalen Player öffnet `#wochen/6` das Jahr. Die 36 Wochen sind ein Vorschlag für vier Unterrichtsstunden pro Woche. Die Zeitangaben im Player betreffen allein die Medien. Die Filme haben eine feste Länge, die Minuten für interaktive Werke sind Schätzungen. Ein eigener Versuch, das Gespräch darüber und das Üben auf Papier dürfen länger dauern.
@@ -118,6 +124,19 @@ Für jeden der zwölf Gedanken gibt es im lokalen Player einen neuen Fall. Die A
 | 6J09 · Ein Würfel voll Wasser | Zwei verschieden große Kästen enthalten 40 und 80 ml. Warum können beide Messungen 4 mm Regen bedeuten? | `#vorwissen/7J/6J` |
 | 6K09 · Welcher Samen wird es? | Eine einzige Bohne bleibt draußen. Welche Möglichkeiten gibt es beim nächsten Zug noch? | `#vorwissen/7K/6K` |
 | 6L03 · Hundert Plättchen werden ein Liter | Die Bewegung läuft umgekehrt. Vier dünne Platten liegen zuletzt nebeneinander. Was wird aus der Höhe, wenn die Menge gleich bleibt? | `#vorwissen/7L/6L` |
+
+### Vier Ausblicke nach einer Pause
+
+Im Player und in der Jahresdatei führt `#ausblick/6` zu vier freiwilligen Runden. Sie sind auch vom Jahresbeweis und aus Woche 36 erreichbar. Jede verknüpft drei der Vorwissensfragen oben mit einem neuen Fall. Über das Bild beginnt die Runde mit den drei Fragen. Über „Schlussaufgabe“ kommt man ohne Vorbereitung in den neuen Fall.
+
+| Runde | Drei Ideen | Was man am Ende erklären kann | Direkt zur Schlussaufgabe |
+|---|---|---|---|
+| Die Verlosung am Samentisch | 6A, 6E, 6K | Warum dieselben Bohnen für zwei verschiedene Gewinnchancen stehen können. | `#ausblick/6/saat/4` |
+| Der Nachtfalter aus Papier | 6B, 6C, 6H | Warum die Richtungen beim Falten aufeinanderfallen, obwohl sich die Enden verfehlen. | `#ausblick/6/falter/4` |
+| Farbe fürs Laternenfest | 6F, 6G, 6D | Wie der Morgenwert die Zahl der Tische bestimmt und wie sich aus dem Rest der ursprüngliche Vorrat rekonstruieren lässt. | `#ausblick/6/frost/4` |
+| Ein Regensegel für den Schulgarten | 6I, 6J, 6L | Wie eine kleine Messung zum Überlauf an einem großen Dach führt und welche Verschiebung die Menge gleich lässt. | `#ausblick/6/segel/4` |
+
+Eine Schlussaufgabe hat drei prüfbare Antworten, eine kurze Bildauflösung zum Anhalten und Zurückspulen und eine offene Frage mit veränderter Bedingung. Die offene Erklärung bleibt beim Kind und seiner Begleitung. Wer im Player vom Ausblick zum Vorwissen in Klasse 7 wechselt, sieht im selben Tab denselben Versuch. Eine schon gelöste Frage zählt dort also kein zweites Mal als neuer Nachweis.
 
 ## Auswahl und Reihenfolge
 

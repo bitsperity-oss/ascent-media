@@ -30,6 +30,8 @@ Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, mess
 
 **Wenn ihr regelmäßig weitermacht**, findet ihr unter `#wochen/6` einen möglichen Jahresverlauf. `#wochen/6/1` geht von der besonderen Bohne zum Packzettel in Fünferbündeln. Die Schlussfrage lässt sich auch zeichnen. Frag dabei, wie man erkennt, dass kein loses Päckchen da ist. In Woche 6 kehrt die Idee mit Honiggläsern zurück. Wenn ihr eine Woche auslasst, steigt in Ruhe dort wieder ein, wo ihr aufgehört habt.
 
+**Wenn in der Schule schon etwas anderes dran ist**, legt das Schulheft neben die Jahresdatei. Lass das Kind ein Wort von der letzten Aufgabe wählen und selbst in der Suche eingeben. Unter „Wörter aus dem Matheheft“ lässt sich auch stöbern. Ein Beispiel ist „Brüche vergleichen“. Lest zuerst nur die kurze Erklärung und die Frage. Lasst die Begründung zugeklappt, bis das Kind eine eigene Idee gezeigt hat. Falls es an der Darstellung hängt, führt der erste Treffer zu zwei Bändern. Kehrt über „Suche“ zurück und schaut, ob die Erklärung jetzt auch ohne Bänder gelingt.
+
 **Ein Werk wiederfinden.** Die Kürzel in dieser Anleitung sind feste Werkcodes. `6A13` steht auf der Karte „Wie viel passt in den Rucksack?“. Ein zusätzlicher Film kann seine Position in der Liste verschieben. Gib das Kürzel in die Suche ein oder hänge `#6A13` an die lokale Playeradresse. Über diesen Direktlink endet die Wiedergabe nach dem gewählten Werk.
 
 **Für eine Runde mit Zirkel und Papier** öffnet `#6H13` die Lichtung. Lass die Schülerin zuerst zeigen, ob es außer der Mitte weitere Plätze gibt, und zwei gleich lange Fäden zwischen den Händen spannen. Dann auf Papier A und B mit genau 8 cm Abstand zeichnen. Bei 4 cm Zirkelöffnung berühren sich die Kreislinien. Bei 5 cm entstehen zwei Schnittpunkte. Falte A auf B und prüfe, ob beide Schnittpunkte auf der Falte bleiben. Zuletzt zwei Punkte wählen, die schräg zueinander liegen. Erklären lassen, weshalb der direkte Weg zum näheren Baum kürzer ist als der Weg über die Falte.
@@ -330,6 +332,16 @@ Geht **6L09** mit sechs leeren Kreisen auf einem Blatt und zehn Bohnen durch. Ei
 
 **An einem anderen Tag, ohne Gerät**
 „Eine waagerechte Öffnung von 1,5 m² sammelt bei 4 mm Regen Wasser. Im zunächst leeren Fass sind hinterher 4,5 l. Es ist nichts übergelaufen. Welche Menge fehlt? Welcher Teil des erwarteten Wassers ist das?“ Erwartet sind 6 l. Es fehlen 1,5 l, also ein Viertel der erwarteten Menge. Fragt, worauf sich das Wort „Viertel“ bezieht. Bei **6L10** lohnt sich zum Schluss ein Blick auf die längeren Dachschrägen. Welcher Streifen zwischen den Tropfen bleibt auch bei steilerem Dach gleich breit?
+
+## Nach einer Pause · Was wandert mit in die Siebte?
+
+Wählt unter `#ausblick/6` eine der [vier Runden](Klasse-6.md#vier-ausblicke-nach-einer-pause). Das passt später im Jahr, wenn die drei beteiligten Themen schon bekannt sind. Für den ersten Versuch mit den Bohnen ist dieser Schritt noch zu früh.
+
+- **Wenn ihr gemeinsam lernen wollt**, öffnet das Bild. Auf die drei kürzeren Fragen folgt eine Aufgabe, in der mehrere Ideen zusammenkommen. Wenn eine Frage schwerfällt, öffnet das angebotene frühere Werk. Beim Zurückkehren steht der Entwurf noch da.
+- **Wenn ihr den ersten eigenen Ansatz sehen wollt**, öffnet gleich „Schlussaufgabe“. Lass das Kind die gesuchte Größe benennen oder den ersten Strich auf einem leeren Blatt machen. Eine passende Rückfrage ist „Welche Angabe hast du zuerst gebraucht?“ Die Schaltflächen oben führen bei Bedarf zu den drei Vorfragen.
+- **Wenn eine Rechnung stimmt**, verändert eine Bedingung, bevor ihr das Beispiel aufklappt. Beim Papierfalter etwa kann das Kind mit Papierstreifen zeigen, was eine Änderung der Länge mit der Richtung macht. Entscheidend ist, ob es sein Bild und seine Rechnung aufeinander beziehen kann.
+
+„Selbstständig gelöst“ bezieht sich auf die betreffende Eingabe im offenen Tab. Die Anwendung zeichnet keine Gespräche auf. Wie viel eine frühere Aufgabe geholfen hat, lässt sich an der Eingabe allein nicht erkennen. Die zwölf kurzen Fragen sind dieselben wie beim Vorwissen in Klasse 7. Wer sie kennt, hat bei einer Wiederholung einen Vorteil. Haltet bei einer Beobachtung deshalb fest, ob die Schlussaufgabe zuerst kam.
 
 ## Kleine Beobachtungsnotiz
 
