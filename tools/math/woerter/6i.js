@@ -40,5 +40,9 @@ export const areas=[
   term("6I13 6I09 6I10","Zusammengesetzte Figuren",["Zusammengesetzte Flächen","Flächen zerlegen","Zusammengesetzte Fläche","Zerlegen und Ergänzen","Flächen ergänzen","Halbkreis"],
     "Zerlege die Figur in bekannte Stücke ohne Lücken oder Überschneidungen. Für die Fläche addierst du ihre Flächeninhalte. Geht es um den äußeren Rand, lass die inneren Nähte weg.",
     "Zwei gleich große rechtwinklige Dreiecke mit Seiten 3 cm, 4 cm und 5 cm bilden ein Rechteck. Was geschieht mit den beiden langen Seiten?",
-    "Die beiden Seiten von 5 cm liegen auf der gemeinsamen Diagonale. Sie gehören nicht zum Außenrand. Vom doppelten Umfang 24 cm bleiben 24 cm − 10 cm = 14 cm. Das Rechteck misst 3 cm mal 4 cm.")
+    "Die beiden Seiten von 5 cm liegen auf der gemeinsamen Diagonale. Sie gehören nicht zum Außenrand. Vom doppelten Umfang 24 cm bleiben 24 cm − 10 cm = 14 cm. Das Rechteck misst 3 cm mal 4 cm."),
+  term("6I12 6I13 6I02","Neue Ränder beim Schneiden",["Schnittlänge","Postkarte","Flächengleichheit","Gleiche Fläche anderer Umfang","Fläche und Umfang","Umfang nach dem Schneiden"],
+    "Teilst du ein Blatt ohne Materialverlust und behältst alle Stücke, bleibt die Summe ihrer Flächen gleich. An jeder Seite des Schnitts entsteht eine neue Kante. Die beiden neuen Kanten verlängern die Summe der Umfänge.",
+    "Eine Karte von 10 cm mal 15 cm wird der Länge nach in zwei Rechtecke von 5 cm mal 15 cm geteilt. Wie viel Rand kommt hinzu?",
+    "Auf beiden Seiten des Schnitts entstehen je 15 cm Rand. Aus einmal 50 cm Umfang werden zweimal 40 cm, zusammen 80 cm. Die 30 cm mehr sind genau zwei Schnittlängen. Beide Teile zusammen bedecken weiterhin 150 cm².")
 ];
