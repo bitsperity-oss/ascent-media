@@ -1,3 +1,5 @@
+import {position,gauges} from "../../../tools/math/heft/gauge.js";
+import {decimalStaff} from "../models/decimal-staff.js";
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {mosaic,tiles,basins} from "../../../tools/math/heft/mosaic.js";
@@ -22,4 +24,17 @@ test("Tiles are physically interchangeable with each basin and match the repair 
   }
   assert.equal(count,49);
   assert.equal(mosaic.first.id,"brunnen");
+});
+
+test("Only the expected inner ticks coincide on the equal-length paper scales",()=>{
+  assert.equal(position(12,5)-position(12,0),70);
+  assert.equal(position(100,25),position(12,3));
+  assert.ok(position(100,41)<position(12,5)&&position(12,5)<position(100,42));
+  assert.equal(gauges([12,28,30,18]).match(/<circle /g),null);
+  const ticks=n=>Array.from({length:n-1},(_,i)=>position(n,i+1));
+  assert.deepEqual(ticks(12).filter(n=>ticks(28).includes(n)),[44,86,128]);
+  for(const [n,k] of [[12,3],[28,3],[30,9],[18,1],[36,3],[44,3]]){
+    assert.equal(decimalStaff(n).count,k);
+    assert.equal(gauges([n],true).match(/<circle /g).length,k);
+  }
 });
