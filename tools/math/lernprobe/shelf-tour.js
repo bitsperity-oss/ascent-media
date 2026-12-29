@@ -1,6 +1,7 @@
 // Check the overview through both real entry points. The offline exercise
 // book must work with the browser's network disabled and no player running.
 import assert from "node:assert/strict";
+import {gestures} from "../../../shared/math/audio/six/gestures.js";
 import { mkdir } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { chromium } from "playwright";
@@ -33,14 +34,14 @@ async function tour(width,locale,calm,key){
     });
     p.setDefaultTimeout(20000);
     const el=sel=>p.locator(sel);
-    if(offline)await p.addInitScript(()=>{
+    if(offline)await p.addInitScript(rewards=>{
       window.heard=0;
       const start=AudioBufferSourceNode.prototype.start;
       AudioBufferSourceNode.prototype.start=function(...args){
         start.apply(this,args);
-        if(this.buffer?.getChannelData(0).some(sample=>Math.abs(sample)>.001))window.heard++;
+        if(rewards.includes(args[1])&&this.buffer?.numberOfChannels===2)window.heard++;
       };
-    });
+    },[gestures.check[0],gestures.check2[0],gestures.check3[0]]);
     async function check(name){
       await p.evaluate(async()=>{
         await document.fonts.ready;
@@ -109,6 +110,7 @@ async function tour(width,locale,calm,key){
         assert.equal(await el(".warm-result h4").first().innerText(),"Selbstständig gelöst",id);
         await p.waitForFunction(alt=>document.querySelector(".drawing-ink").getAttribute("aria-label")===alt,picture.explain);
         assert.equal(await el(".drawing-playback").isVisible(),!calm);
+        if(audible)await p.waitForFunction(count=>window.heard>count,previous);
         assert.equal(await p.evaluate(()=>window.heard),previous+Number(audible));
         if(!audible)assert.equal(previous,0);
         const follow=el(".warm-result details");

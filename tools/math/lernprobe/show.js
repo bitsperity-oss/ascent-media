@@ -1,5 +1,5 @@
 import { el } from "../../../shared/math/stage/dom.js";
-import { listening } from "../../../shared/math/stage/orientation.js";
+import {listenToSix} from "../six-sound.js";
 import { briefCheck } from "../../../shared/math/tasks/brief-check.js";
 import { responseForm } from "../response-form.js";
 import { workCode } from "../work-code.js";
@@ -98,7 +98,7 @@ export function showWalk(root,route,preference,{standalone=false}={}){
   section.append(top);
   let heading,desk,response;
   if(route.card){
-    desk=listening(preference);
+    desk=listenToSix(preference);
     top.append(desk.ear);
     ({heading,response}=laterCard(section,route,desk,standalone));
   }else heading=route.rest?rest(section,route,walk):question(section,route,walk);

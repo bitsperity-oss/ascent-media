@@ -1,5 +1,5 @@
 import {el} from "../../../shared/math/stage/dom.js";
-import {listening} from "../../../shared/math/stage/orientation.js";
+import {listenToSix} from "../six-sound.js";
 import {paintShot} from "../../../shared/math/view/picture.js";
 import {primerClip} from "../primer/clip.js";
 import {states,responseForm} from "../response-form.js";
@@ -41,7 +41,7 @@ function shelf(root,gate,get){
 export function showOutlook(root,topics,gate,returning,preference,{get,reference}){
   if(!gate.trip)return shelf(root,gate,get);
   const {trip,index:i,path}=gate,round=rounds[trip.id];
-  const desk=listening(preference);
+  const desk=listenToSix(preference);
   const section=el("section",{class:"primer try outlook","data-episode":trip.id,"data-step":i+1});
   const top=el("div",{class:"warm-home"},link("← Alle Runden",home),desk.ear);
   const title=el("h2",{tabindex:"-1"},round.name);

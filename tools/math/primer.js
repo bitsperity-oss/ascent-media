@@ -1,3 +1,4 @@
+import {listenToSix} from "./six-sound.js";
 import {showOutlook} from "./ausblick/show.js";
 import { listening } from "../../shared/math/stage/orientation.js";
 import { el } from "../../shared/math/stage/dom.js";
@@ -42,8 +43,8 @@ function reference(previous,gate){
 }
 
 function showPrimer(probes,trial,root,topics,gate,returning,preference){
-  const desk=listening(preference);
   const {topic,path}=gate;
+  const desk=topic.id.startsWith("6")?listenToSix(preference):listening(preference);
   const list=topic.prepare,number=list.indexOf(path),next=list[number+1];
   const state=trial(gate),spec=probes[keyOf(topic,path)];
   const previous=topics.find(t=>t.id===path.from);

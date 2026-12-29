@@ -17,6 +17,7 @@ const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
 const root=fileURLToPath(new URL("../../works/",import.meta.url));
 const staticFiles=new Map([
   ["/",["text/html","./player.html"]],
+  ["/klasse-6/tal.ogg",["audio/ogg","../../shared/math/audio/six/tal.ogg"]],
   ["/walk-route.js",["text/javascript","./lernprobe/route.js"]],
   ["/walk.css",["text/css","./lernprobe/walk.css"]],
   ["/wochen.css",["text/css","./wochen/weeks.css"]],

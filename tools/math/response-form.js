@@ -95,6 +95,7 @@ export function responseForm({spec,state,desk,proceed,follow,step=false,report=(
     sync();
     if(state.solved){desk.sound.act("check");return showResult();}
     const i=verdict.pending;
+    if(verdict.evidence[i].state==="retry")desk.retry?.();
     fields[i].focus();
     announce(live,verdict.evidence[i].message);
   };

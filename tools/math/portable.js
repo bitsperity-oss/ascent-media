@@ -17,6 +17,7 @@ export async function portableBook({contents,title,help,extra=[]}){
     bundle:true,format:"iife",write:false,target:"es2022",minify:true,charset:"utf8"
   });
   const script=normalize(outputFiles[0].text);
+  const bank=await readFile(new URL("../../shared/math/audio/six/tal.ogg",import.meta.url),"base64");
   const cssFiles=["./player.css","./guide.css","../../shared/math/stage/illustration.css",
     "../../shared/math/stage/detail.css","../../shared/math/stage/formula-reader.css","./primer.css","./lernprobe/walk.css",...extra];
   const styles=(await Promise.all(cssFiles.map(read))).join("\n");
@@ -42,6 +43,7 @@ export async function portableBook({contents,title,help,extra=[]}){
 </main>
 <!-- https://github.com/bitsperity-oss/ascent-media · https://creativecommons.org/licenses/by/4.0/
 ${license}-->
+<script id="audio-tal" type="application/octet-stream">${bank}</script>
 <script>${script}</script>
 </html>
 `;

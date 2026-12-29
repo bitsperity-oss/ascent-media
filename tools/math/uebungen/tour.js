@@ -2,6 +2,7 @@
 // browser that has no network access, without a running player or storage.
 import {mkdir,readFile} from "node:fs/promises";
 import assert from "node:assert/strict";
+import {gestures} from "../../../shared/math/audio/six/gestures.js";
 import {parseArgs} from "node:util";
 import {chromium} from "playwright";
 import {player} from "../server.js";
@@ -53,17 +54,17 @@ async function trial(key){
   p.on("pageerror",err=>errors.push(String(err)));
   p.on("console",m=>{if(m.type()==="error")errors.push(m.text());});
   p.on("request",r=>{if(!r.url().startsWith(local.href)&&!r.url().startsWith("data:"))errors.push(r.url().slice(0,120));});
-  await p.addInitScript(()=>{
+  await p.addInitScript(rewards=>{
     window.heard=0;
     const start=AudioBufferSourceNode.prototype.start;
     AudioBufferSourceNode.prototype.start=function(...args){
       start.apply(this,args);
-      if(this.buffer?.getChannelData(0).some(sample=>Math.abs(sample)>.001))window.heard++;
+      if(rewards.includes(args[1])&&this.buffer?.numberOfChannels===2)window.heard++;
     };
     for(const name of ["sessionStorage","localStorage"])Object.defineProperty(window,name,{get(){
       throw Error("Kein Speicher");
     }});
-  });
+  },[gestures.check[0],gestures.check2[0],gestures.check3[0]]);
   const button=text=>p.getByRole("button",{name:text,exact:true});
   const ready=selector=>el(selector).waitFor();
   const at=hash=>ready('[data-card="'+hash+'"] .drawing-ink[aria-label]');
@@ -104,6 +105,7 @@ async function trial(key){
     await ready(".warm-result:visible");
     assert.equal(await el(".warm-result h4").first().innerText(),assisted?"Mit Hilfe gelöst":"Selbstständig gelöst");
     await p.waitForFunction(show=>document.querySelector(".drawing-playback").hidden!==show,!calm);
+    if(!muted)await p.waitForFunction(count=>window.heard>count,count);
     assert.equal(await p.evaluate(()=>window.heard),count+Number(!muted));
     assert.equal(await el(".warm-result h4+p").last().innerText(),further[card.step.idea][2]);
     assert.equal(await el(".warm-result details").evaluate(n=>n.open),false);

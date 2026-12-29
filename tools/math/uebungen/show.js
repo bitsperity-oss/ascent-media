@@ -1,5 +1,5 @@
 import {el} from "../../../shared/math/stage/dom.js";
-import {listening} from "../../../shared/math/stage/orientation.js";
+import {listenToSix} from "../six-sound.js";
 import {responseForm,states} from "../response-form.js";
 import {exercises} from "./plan.js";
 import {further} from "./further.js";
@@ -159,7 +159,7 @@ export function workbookSession(titles,preference,{linked=false}={}){
     if(!item&&raw!==overview)return;
     const recall=item&&further[item.card.step.idea][0];
     return {recall,show(root){
-      const desk=item&&!end?listening(preference):undefined;
+      const desk=item&&!end?listenToSix(preference):undefined;
       let page;
       if(!item)page=shelf(root,model,titles,art);
       else if(end)review(root,model,item);
