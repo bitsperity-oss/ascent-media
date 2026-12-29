@@ -128,6 +128,7 @@ export function variations({sheets}){
         sync(true);
       }else{
         sync();
+        if(import.meta.six&&answer.evidence[answer.pending].state==="retry")ui.sound.act("again");
         inputs[answer.pending].focus();
         announce(live,answer.evidence[answer.pending].message);
       }

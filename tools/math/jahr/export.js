@@ -27,7 +27,7 @@ async function style(){
   const text=(await Promise.all(files.map(read))).join("\n").replace(/@font-face\{[^}]*\}/g,"");
   return (await transform(text,{loader:"css",minify:true,charset:"utf8"})).code;
 }
-export async function edition({entries,hashes}){
+export async function edition({entries,hashes,recordings=new Map()}){
   const [script,reader,css,map,press,paper,license,apache]=await Promise.all([
     bundle("./boot.js","iife"),bundle("./reader.js","iife"),style(),bundle("../guide-map.js","esm"),read("../heft/press.js"),
     read("../heft/book.css"),read("../../../LICENSE"),read(new URL("../LICENSE",sdk))
@@ -37,6 +37,12 @@ export async function edition({entries,hashes}){
   entries.set("reader",Buffer.from(reader));
   entries.set("paper",Buffer.from(JSON.stringify({css:paper,press})));
   const data=archive(entries,{group:id=>/^m(?:\d\d[a-l]|v)\d\d$|^heft\//.test(id)});
+  // Opus is compressed already. Store each recording as inert data outside
+  // the gzip stream, so a phone never has to inflate a year of audio on load.
+  const audio=Array.from(recordings,([id,bytes])=>{
+    if(!/^(?:tal|m06[a-l]\d\d)$/.test(id))throw Error("Tonspur unbekannt.");
+    return '<script id="audio-'+id+'" type="application/octet-stream">'+bytes.toString("base64")+'</script>';
+  }).join("\n");
   const shim=SHELL.match(/<script>([\s\S]+?)<\/script>/)[1];
   // Blob documents inherit the host policy. The SDK's own bootstrap needs
   // indirect eval and its work.invalid base. Its sandbox stays unchanged.
@@ -77,6 +83,7 @@ export async function edition({entries,hashes}){
 <!-- https://github.com/bitsperity-oss/ascent-media · https://creativecommons.org/licenses/by/4.0/
 ${credits}-->
 <script id="data" type="application/octet-stream">${data.toString("base64")}</script>
+${audio}
 <script>${script}</script>
 </html>
 `;

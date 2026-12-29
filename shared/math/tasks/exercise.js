@@ -36,6 +36,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
 
   function visit(index,focus=true) {
     if(index<0||index>=steps.length||n===index) return;
+    if(import.meta.six&&n>=0)ui.sound.stop();
     if(n>=0) panels[n].form.hidden=true;
     view?.destroy?.();
     view=undefined;
@@ -177,6 +178,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       if(step.validate){
         const issue=step.validate(record.values,record);
         if(issue){
+          if(import.meta.six)ui.sound.act("again");
           note.classList.add("issue");
           record.assisted=true;
           note.replaceChildren(issue);
@@ -193,6 +195,7 @@ export function exercise({lead,steps,decoration=true,ending,layout=""}) {
       const err=result.evidence[result.pending];
       // Focus goes to the first issue. Feedback is visible for every field.
       if(result.evidence.some(v=>v.state==="retry")) record.assisted=true;
+      if(import.meta.six&&err.state==="retry")ui.sound.act("again");
       compare.hidden=err.state==="empty" || (record.attempts<2 && err.state!=="unsupported");
       inputs[result.pending].focus();
       announce(live,err.message);

@@ -32,7 +32,8 @@ export function openShelf(data){
   return {bytes,json:id=>JSON.parse(text.decode(bytes(id)))};
 }
 
-function decode(base64){
+export function decode(base64){
+  if(typeof Uint8Array.fromBase64==="function")return Uint8Array.fromBase64(base64);
   const raw=atob(base64),bytes=new Uint8Array(raw.length);
   for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
   return bytes;
@@ -40,7 +41,7 @@ function decode(base64){
 
 export async function expand(base64){
   if(typeof DecompressionStream!=="function")throw Error("Bitte öffne die HTML-Datei in einem aktuellen Browser, der gzip entpacken kann.");
-  const bytes=typeof Uint8Array.fromBase64==="function"?Uint8Array.fromBase64(base64):decode(base64);
+  const bytes=decode(base64);
   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
   return openShelf(new Uint8Array(await new Response(stream).arrayBuffer()));
 }

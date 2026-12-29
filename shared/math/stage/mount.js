@@ -23,6 +23,7 @@ export function mount({ lead, layout = "", decoration = true }) {
   const aim=orientation(root.dataset.intent);
   const utility=el("div",{class:"utility"},aim.recall,ear);
   head.firstChild.append(utility);
+  if(import.meta.six&&!layout.startsWith("cinema"))sound.attach(root,ear,false);
   head.append(aim.intent);
   if (lead) head.append(el("p", { class: "lead" },lead));
   const content = el("div", { class: "content" });

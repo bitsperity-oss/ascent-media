@@ -18,7 +18,7 @@ function button(text,handler,active) {
 }
 let handle,sequence=0,map,finder,primer,returnTo;
 // Only the audio switch carries across titles, and only in this tab.
-let soundOn=true;
+let soundOn=true,voiceOn=true;
 const listening={get:()=>soundOn,set:value=>{soundOn=value;}};
 function page(active){
   get("show").hidden=true;
@@ -375,10 +375,12 @@ async function render() {
   handle=openWork(get("mount"),parcel,{
     shell:"/shell",title:work.title,languages:[params.get("language")||"de"],
     spot:params.get("spot")??undefined,
-    stored:{"math-sound":soundOn?"on":"off"},
+    stored:{"math-sound":soundOn?"on":"off",...(id.startsWith("m06")?{"math-voice6":voiceOn?"on":"off"}:{})},
     onStore(data){
       const on=data["math-sound"];
       if(on==="off"||on==="on")soundOn=on==="on";
+      const voice=data["math-voice6"];
+      if(id.startsWith("m06")&&(voice==="off"||voice==="on"))voiceOn=voice==="on";
     },
     onfinished(){
       document.body.dataset.finished=work.id;

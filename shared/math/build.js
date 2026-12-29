@@ -1,4 +1,5 @@
 // Math works share code at build time only. Every finished folder plays by itself.
+import {existsSync} from "node:fs";
 import { readFile,writeFile,mkdir } from "node:fs/promises";
 import { dirname,join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,12 +26,28 @@ export const fontFiles=["fraunces.woff2","plex-sans.woff2","OFL-Fraunces.txt","O
 
 // The identical sound engine and recordings are a separate module. Git
 // needs one blob, and an individual folder still plays without a server.
-let engine;
-function soundtrackModule(){
-  engine??=build({absWorkingDir:root,entryPoints:["shared/math/stage/sound.js"],
-    format:"esm",target:"es2022",minify:true,bundle:true,write:false});
-  return engine;
+const engines=new Map();
+const studio="shared/math/audio/six/";
+function soundtrackModule(voiced){
+  const entry=voiced?studio+"desk.js":"shared/math/stage/sound.js";
+  if(!engines.has(entry))engines.set(entry,build({absWorkingDir:root,entryPoints:[entry],
+    format:"esm",target:"es2022",minify:true,bundle:true,write:false}));
+  return engines.get(entry);
 }
+// esbuild's minifier counts even unreachable identifiers when choosing
+// variable names. Exclude the one-line grade-six hooks before parsing so
+// that publishing audio cannot repackage the other 670 works.
+const quietEdition={
+  name:"without-narrator",
+  setup({onLoad}){
+    onLoad({filter:/[/\\]math[/\\](?:stage[/\\](?:film|mount)|tasks[/\\](?:exercise|variations))\.js$/},async({path})=>{
+      const source=await readFile(path,"utf8");
+      const contents=source.replace(/^ *if\(import\.meta\.six(?:&&.*)?\).*;\r?\n/gm,"");
+      if(contents.includes("import.meta.six"))throw Error("Mehrzeiliger Tonanschluss in "+path);
+      return {contents,loader:"js"};
+    });
+  }
+};
 const localSound={
   name:"local-sound",
   setup({onResolve}){
@@ -80,6 +97,9 @@ export async function bundle(id,{draft=false}={}) {
     throw new Error(id+" widerspricht dem Werkplan");
   }
   const opening={intent:JSON.parse(about).summary.de,...direction(id)};
+  const six=id.startsWith("m06");
+  const voiced=six&&existsSync(join(from,"stimme.json"));
+  if(voiced)opening.voice=JSON.stringify(JSON.parse(await readFile(join(from,"stimme.json"),"utf8")));
   const attrs=Object.entries({...info,...opening}).map(([k,v])=>'data-'+k+'="'+escape(v)+'"').join(" ");
   const html=[
     "<!doctype html>",'<html lang="de">','<meta charset="utf-8">',
@@ -89,13 +109,18 @@ export async function bundle(id,{draft=false}={}) {
     "<main "+attrs+"></main>",'<script src="main.js" type="module"></script>','</html>',''
   ].join("\n");
   const options={absWorkingDir:root,entryPoints:[join(from,"main.js")],bundle:true,format:"esm",target:"es2022",
-    minify:true,write:false,plugins:[localSound],outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"};
+    define:{"import.meta.six":String(six)},minify:true,write:false,plugins:six?[localSound]:[localSound,quietEdition],outfile:join(to,"main.js"),external:["*.woff2"],legalComments:"eof"};
   const result=await standalone(options);
   const script=result.outputFiles.find(f=>f.path.endsWith("main.js"));
   const css=result.outputFiles.find(f=>f.path.endsWith("main.css"));
   const style=await readFile(join(root,commonStyle),"utf8");
   const files=new Map([["index.html",html],["work.json",about],["main.js",script.contents],["style.css",style+(css?.text??"")]]);
-  files.set("sound.js",(await soundtrackModule()).outputFiles[0].contents);
+  files.set("sound.js",(await soundtrackModule(six)).outputFiles[0].contents);
+  if(six)files.set("tal.ogg",await readFile(join(root,studio,"tal.ogg")));
+  if(voiced){
+    files.set("style.css",files.get("style.css")+await readFile(join(root,studio,"voice.css"),"utf8"));
+    files.set("stimme.ogg",await readFile(join(from,"stimme.ogg")));
+  }
   for(const path of fontFiles) files.set("fonts/"+path.split("/").at(-1),await readFile(join(root,path)));
   if(!draft) files.set(checked.preview,await readFile(join(from,checked.preview)));
   for(const [name,data] of files) {

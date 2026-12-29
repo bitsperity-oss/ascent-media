@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { scripts,direction } from "../../../vision/mathematik/einstiege/index.js";
 import { load } from "../../../vision/mathematik/plan.mjs";
 import { voices } from "../audio/material.js";
+import {gestures} from "../audio/six/gestures.js";
 
 test("each composed entry names a real lesson, every effect a moment in that film",()=>{
   const plan=load(),lessons=new Map([...plan.bridges,...plan.years.flatMap(t=>t.topics)]
@@ -27,7 +28,7 @@ test("each composed entry names a real lesson, every effect a moment in that fil
       assert.ok(entry.length>=2&&entry.length<=6,where);
       assert.ok([t,from,to,level,pitch].every(Number.isFinite),where);
       assert.ok(t>=0&&t>=at&&t<w.seconds,where);
-      assert.ok(voices.includes(name),where);
+      assert.ok(id.startsWith("m06")?Object.hasOwn(gestures,name):voices.includes(name),where);
       assert.ok(Math.abs(from)<=1&&Math.abs(to)<=1,where);
       assert.ok(level>0&&level<=1&&pitch>=.4&&pitch<=2,where);
       at=t;

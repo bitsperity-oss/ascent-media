@@ -1,0 +1,98 @@
+[
+  [
+    0,
+    0.34,
+    6.52,
+    "Wir verpacken zweihundertvierunddreißig Körner in Zweiertüten. Geht das ohne Rest?"
+  ],
+  [
+    7,
+    7.34,
+    12.92,
+    "Schau auf die Zehner. Dreiundzwanzig ganze Zehner und vier einzelne Körner."
+  ],
+  [
+    15,
+    15.34,
+    22.47,
+    "Jeder Zehner ergibt fünf Paare. Wir müssen nur die vier Einzelnen prüfen. Zwei Paare. Es passt."
+  ],
+  [
+    24,
+    24.34,
+    30.61,
+    "Bei null, zwei, vier, sechs oder acht am Ende geht das immer. Die Zahl ist gerade."
+  ],
+  [
+    32,
+    32.34,
+    38.72,
+    "Ein Korn dazu. Jetzt steht hinten eine Fünf. Wie viele Fünfertüten füllt ein Zehner?"
+  ],
+  [
+    40,
+    40.34,
+    46.48,
+    "Zwei. Und wenn wir die fünf einzelnen Körner wegnehmen, passen sogar Zehnertüten."
+  ],
+  [
+    48,
+    48.34,
+    55.03,
+    "Zurück zum Anfang. Was ist mit Neunertüten? Bei jedem Zehner bleibt genau ein Korn übrig."
+  ],
+  [
+    57,
+    57.34,
+    62.21,
+    "Bei hundert auch. Entdeckst du die elfte Neunertüte ganz rechts?"
+  ],
+  [
+    66,
+    66.34,
+    72.61,
+    "Sammle die Reste ein. Zwei von den Hundertern, drei von den Zehnern, vier einzelne."
+  ],
+  [
+    75,
+    75.34,
+    82.91,
+    "Zwei plus drei plus vier. Die Summe der Ziffern heißt Quersumme. Sie füllt hier genau eine Neunertüte."
+  ],
+  [
+    84,
+    84.34,
+    91.34,
+    "Und jeder Neuner besteht aus drei Dreiern. Darum hilft die Quersumme auch beim Teilen durch drei."
+  ],
+  [
+    92,
+    92.34,
+    98.4,
+    "Selbst bei tausend bleibt eins übrig. Zieh eins ab. Siehst du die vielen Neunen?"
+  ],
+  [
+    100,
+    100.34,
+    107.23,
+    "Versuch es mit hundertzweiunddreißig. Quersumme sechs. Durch drei geht das, durch neun nicht."
+  ],
+  [
+    109,
+    109.34,
+    114.09,
+    "Und durch sechs? Wir brauchen immer zwei Dreiertüten zusammen."
+  ],
+  [
+    117,
+    117.34,
+    122.94,
+    "Die Zahl ist gerade. Eine Dreiertüte allein kann also nicht übrig bleiben."
+  ],
+  [
+    124,
+    124.128,
+    131.838,
+    "Bei hundertfünfunddreißig schon. Hier passt die Quersumme. Welche Ziffer verrät uns, was schiefgeht?"
+  ]
+]

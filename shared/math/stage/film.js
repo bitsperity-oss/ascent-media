@@ -67,6 +67,7 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
   },"theatre","cinema-mode round");
   theatre.setAttribute("aria-pressed","false");
   foot.replaceChildren(nav,el("div",{class:"film-options"},ui.ear,theatre,enlarge,script),status);
+  if(import.meta.six)ui.voice=ui.sound.attach(root,ui.ear,true);
   ui.aim.recall.addEventListener("click",()=>{
     if(!ui.aim.intent.hidden&&player.playing)toggle();
   });
@@ -87,6 +88,7 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
     if(opening)pause.append("Film starten");
     root.dataset.playing=String(player.playing);
     if(!player.playing)score.reset();
+    if(import.meta.six)ui.voice.follow(player.read(performance.now()),player.playing,player.rate);
   }
   function finish() {
     if(sent) return;
@@ -130,6 +132,7 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
   const screen=picture(frame,now=>{
     const t=player.read(now);
     score.update(t,player.playing,player.rate);
+    if(import.meta.six)ui.voice.follow(t,player.playing,player.rate);
     const shot=pictureAt(opening?Number(root.dataset.still??0):t);
     const {index,cue}=shot.model;
     if(index!==chapter){
@@ -174,6 +177,7 @@ export function film({cues,paint,paper="linen",lead,wide=false}) {
       jump(c.at,false);
       block.scrollIntoView({block:"nearest"});
     }},el("time",{},clock(c.at)),el("span",{},c.say,c.math?el("strong",{},c.spoken??c.math):""));
+    if(import.meta.six)ui.voice.quote(c,part);
     script.append(part);
     parts.push(part);
   }

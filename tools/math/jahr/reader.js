@@ -1,3 +1,4 @@
+import {decode} from "./open.js";
 import {decodeParcel,openWork,SHELL} from "@bitsperity/ascent-work/window";
 import {showValley,finderFor} from "../guide.js";
 import {showWalk,showVisits,thumbnail} from "../lernprobe/show.js";
@@ -33,7 +34,7 @@ async function begin(store){
   }
   await print.ready;
   const root=get("guide");
-  let sound=true,active,recent,handle,view,closing;
+  let sound=true,voice=true,active,recent,handle,view,closing;
   const preference={get:()=>sound,set:value=>{sound=value;}};
   let lab,find;
   const book={open(raw){
@@ -64,11 +65,19 @@ async function begin(store){
     get("leave").onclick=()=>go(route.back);
     get("skip").onclick=()=>go(route.skip);
     window.scrollTo(0,0);
-    handle=openWork(get("mount"),decodeParcel(store.bytes(work.id)),{
-      shell,title:work.title,languages:["de"],stored:{"math-sound":sound?"on":"off"},
+    const parcel=decodeParcel(store.bytes(work.id));
+    const speech=get("audio-"+work.id);
+    if(work.id.startsWith("m06")){
+      parcel.files.set("tal.ogg",{type:"audio/ogg",bytes:decode(get("audio-tal").textContent)});
+      if(speech)parcel.files.set("stimme.ogg",{type:"audio/ogg",bytes:decode(speech.textContent)});
+    }
+    handle=openWork(get("mount"),parcel,{
+      shell,title:work.title,languages:["de"],stored:{"math-sound":sound?"on":"off",...(speech?{"math-voice6":voice?"on":"off"}:{})},
       onStore(data){
         const value=data["math-sound"];
         if(value==="off"||value==="on")sound=value==="on";
+        const narration=data["math-voice6"];
+        if(speech&&(narration==="off"||narration==="on"))voice=narration==="on";
       },
       onfinished:()=>go(route.next),onclose:()=>go(route.back),
       onerror(message){if(route===active)fail(message);}

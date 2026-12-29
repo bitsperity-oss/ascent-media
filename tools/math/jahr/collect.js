@@ -28,7 +28,12 @@ export function forReading({pages,files}){
     if(!files.has(name)||refs.includes(name))throw Error("Eine Ressource wird separat benötigt · "+name);
     keep.delete(name);
   }
-  for(const path of keep.keys())if(!path.startsWith("fonts/"))throw Error("Weitere Ressource · "+path);
+  for(const [path,file] of keep){
+    if(path.startsWith("fonts/"))continue;
+    if((path==="stimme.ogg"||path==="tal.ogg")&&file.type==="audio/ogg"&&
+      keep.has("tal.ogg"))continue;
+    throw Error("Weitere Ressource · "+path);
+  }
   return {pages,files:keep};
 }
 
@@ -58,7 +63,7 @@ export function school(plan){
 
 export async function collect(plan){
   const course=school(plan);
-  const entries=new Map(),hashes=new Set();
+  const entries=new Map(),hashes=new Set(),recordings=new Map();
   for(const {id} of course.topics.flatMap(t=>t.works)){
     const dir=source(id);
     const info=JSON.parse(await readFile(new URL("work.json",dir),"utf8"));
@@ -68,6 +73,14 @@ export async function collect(plan){
     const scripts=parcel.pages.get("index.html").match(/'sha256-[a-zA-Z0-9+/=]+'/g);
     if(!scripts?.length)throw Error("Fehlende Prüfsummen · "+id);
     for(const s of scripts)hashes.add(s);
+    if(parcel.files.has("tal.ogg")){
+      if(!id.startsWith("m06"))throw Error("Unerwartete Stimme · "+id);
+      const bank=Buffer.from(parcel.files.get("tal.ogg").bytes);
+      if(recordings.has("tal")&&!bank.equals(recordings.get("tal")))throw Error("Andere Geräusche · "+id);
+      recordings.set("tal",bank);
+      if(parcel.files.has("stimme.ogg"))recordings.set(id,Buffer.from(parcel.files.get("stimme.ogg").bytes));
+      parcel.files.delete("tal.ogg");parcel.files.delete("stimme.ogg");
+    }
     entries.set(id,encodeParcel(parcel));
   }
   const paper=printCatalogue(plan);
@@ -78,5 +91,5 @@ export async function collect(plan){
     entries.set("heft/"+id,Buffer.from(documentOf(book,"<!--STYLE-->",nav)));
   }
   entries.set("course",Buffer.from(JSON.stringify(course)));
-  return {entries,hashes};
+  return {entries,hashes,recordings};
 }

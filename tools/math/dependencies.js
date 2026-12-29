@@ -40,7 +40,19 @@ export async function dependencies() {
   for(const w of works){
     const opening=scriptPath(w.id);
     files[opening]??={imports:[],exports:[]};
-    files[entry(w.id)].imports.push(commonStyle,...fontFiles,opening);
+    const main=files[entry(w.id)];
+    main.imports.push(commonStyle,...fontFiles,opening);
+    const book="src/"+w.id+"/stimme.json";
+    if(w.id.startsWith("m06")){
+      const studio="shared/math/audio/six/";
+      const audio=[studio+"tal.ogg"];
+      if(existsSync(join(root,book)))audio.push(book,book.replace(".json",".ogg"),studio+"voice.css");
+      for(const path of audio){
+        files[path]??={imports:[],exports:[]};
+        main.imports.push(path);
+      }
+      main.imports.push(studio+"desk.js");
+    }
   }
   return {files,works,modules};
 }
