@@ -56,9 +56,13 @@ async function tour(width,locale,calm,key){
     if(!offline)await el('.intro a[href="#'+directory+'"]').click();
     for(const cards of offline?[true]:[false,true]){
       if(!offline&&cards)await el(".try-tabs a").last().click();
+      // Both tabs have a list. A list left over from the previous route
+      // does not mean the requested tab has finished rendering.
+      const current=root+(cards?"/karten":"");
+      if(!offline)await el('.try-tabs a[aria-current][href="'+current+'"]').waitFor();
       const anchors=el(".try-list a");
       await anchors.first().waitFor();
-      if(!offline)assert.equal(await el(".try-tabs [aria-current]").getAttribute("href"),root+(cards?"/karten":""));
+      if(!offline)assert.equal(await el(".try-tabs [aria-current]").getAttribute("href"),current);
       assert.deepEqual(await anchors.evaluateAll(list=>list.map(node=>node.getAttribute("href"))),
         ids.map(id=>"#"+home(id)+(cards?"/karte":"")));
       for(let i=0;i<ids.length;i++){

@@ -22,7 +22,9 @@ const {outputFiles}=await build({entryPoints:["shared/math/audio/six/mix.js"],bu
 const browser=await chromium.launch();
 const bytes=path=>read(path).toString("base64");
 const rate=48000;
-try{
+// Each offline render allocates several full-length PCM buffers. Retire
+// the renderer regularly instead of retaining a whole year in Chromium.
+async function printBatch(batch){
   const page=await browser.newPage({offline:true});
   await page.addScriptTag({content:outputFiles[0].text});
   await page.evaluate(async data=>{
@@ -31,7 +33,7 @@ try{
   },bytes("shared/math/audio/six/tal.ogg"));
   const pcm=[];
   await page.exposeFunction("saveBlock",s=>{pcm.push(Buffer.from(s,"base64"));});
-  for(const {id,seconds,format} of works){
+  for(const {id,seconds,format} of batch){
     const base="src/"+id+"/stimme";
     const voice=existsSync(base+".ogg")?bytes(base+".ogg"):null;
     const lines=voice?JSON.parse(read(base+".json")):[];
@@ -83,4 +85,8 @@ try{
     if(result.status!==0)throw Error(result.stderr?.toString()||String(result.error));
     pcm.length=0;
   }
+  await page.close();
+}
+try{
+  for(let i=0;i<works.length;i+=6)await printBatch(works.slice(i,i+6));
 }finally{await browser.close();}

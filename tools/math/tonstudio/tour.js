@@ -63,21 +63,35 @@ try{
         };
       });
     }
-    async function layout(name){
+    async function layout(name,capture=true){
       await frame.evaluate(()=>document.fonts.ready);
       const issues=await frame.evaluate(()=>{
         const shown=Array.from(document.querySelectorAll(".film-options>button,.film-options summary,.utility button"))
           .map(n=>n.getBoundingClientRect()).filter(r=>r.width>0);
         const overlap=shown.filter((r,i)=>shown.some((a,j)=>j>i&&
           Math.min(a.right,r.right)>Math.max(a.left,r.left)+2&&Math.min(a.bottom,r.bottom)>Math.max(a.top,r.top)+2));
-        return [Math.max(0,document.documentElement.scrollWidth-innerWidth-1),overlap.length];
+        const voice=document.querySelector(".voice");
+        const visible=parseFloat(getComputedStyle(voice).fontSize)>=14&&
+          voice.scrollWidth<=voice.clientWidth+1&&voice.getBoundingClientRect().height>=44;
+        return [Math.max(0,document.documentElement.scrollWidth-innerWidth-1),overlap.length,visible];
       });
-      if(engine!=="webkit")await page.screenshot({path:out+"/"+label+"-"+name+".png"});
-      assert.deepEqual(issues,[0,0],label+" · "+name);
+      if(capture&&engine!=="webkit")await page.screenshot({path:out+"/"+label+"-"+name+".png"});
+      assert.deepEqual(issues,[0,0,true],label+" · "+name);
       assert.deepEqual(errors,[]);
+    }
+    async function sizes(state){
+      if(!args.includes("--widths")||width!==390)return;
+      for(const size of [320,330,348,349,360,375,376,377,380,390,426,427,462,463,488,530,531,540,700,780,981,1024,1280]){
+        await page.setViewportSize({width:size,height});
+        await frame.waitForFunction(w=>Math.abs(innerWidth-w)<=16,size);
+        await layout(state+" "+size,false);
+      }
+      await page.setViewportSize({width,height});
+      console.log(engine,state,"· 23 Fenster von 320 bis 1280");
     }
     await enter("m06a02");
     await layout("start");
+    await sizes("Start");
     assert.equal((await audit()).plays,0);
     await press("Film starten");
     await frame.waitForFunction(()=>window.track?.currentTime>.42&&window.events.length);
@@ -113,6 +127,7 @@ try{
     await find(".script summary").click();
     assert.ok(await find(".spoken").count()>6);
     await layout("schrift");
+    await sizes("Mitlesen");
     await press("Erzählstimme");
     await enter("m06a01");
     await press("Einstieg anhören");

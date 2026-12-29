@@ -18,28 +18,36 @@
  .cinema footer{flex-direction:column}
  .cinema .film-nav{width:100%}
 }
+/* Name the voice even on a phone. Keep its label distinct from the
+   speaker which switches off both tracks. All targets stay 44 px tall. */
 @media(max-width:530px){
- .film-options .voice{padding:0;gap:0;font-size:0}
- .cinema footer:has(.script[open]) .cinema-mode{left:108px}
- .cinema footer:has(.script[open]) .film-options .still-open{left:162px}
+ .cinema .film-options{gap:4px;--voice-width:92px}
+ .film-options .voice{width:var(--voice-width);padding:0 6px;gap:6px;font-size:14px}
+ .film-options summary{padding-inline:8px;gap:6px;font-size:14px}
+ .cinema footer:has(.script[open]) .voice{left:48px}
+ .cinema footer:has(.script[open]) .cinema-mode{left:calc(52px + var(--voice-width))}
+ .cinema footer:has(.script[open]) .film-options .still-open{left:calc(100px + var(--voice-width))}
+}
+@media(max-width:462px){
+ .film-options .still-open{padding:0;gap:0;font-size:0}
+}
+@media(max-width:376px){
+ .film-options summary .icon{display:none}
+}
+@media(max-width:348px){
+ .cinema .film-options{--voice-width:66px}
+ .film-options .voice .icon{display:none}
 }
 /* Keep long exercise headings inside the same width as the listen button. */
 .exercise .path{flex-wrap:wrap;row-gap:9px}
 @media(max-width:426px){
  .exercise .path:has(li:nth-child(5)) li{flex-basis:30%}
  .exercise .path:has(li:nth-child(7)) li{flex-basis:22%}
- .film-options .still-open{padding:0;gap:0;font-size:0}
- .cinema .film-options{gap:4px}
- .cinema footer:has(.script[open]) .voice{left:48px}
- .cinema footer:has(.script[open]) .cinema-mode{left:96px}
- .cinema footer:has(.script[open]) .film-options .still-open{left:144px}
  .stage:not(.cinema) .mast{gap:8px 14px}
  .stage:not(.cinema) .brand-sub{display:none}
  .utility .voice{padding-inline:9px;min-width:102px}
  .utility .recall-intent{font-size:13px;padding:5px 8px}
 }
 @media(max-width:365px){
- .film-options summary .icon{display:none}
- .film-options summary{padding-inline:8px;font-size:14px}
  .stage:not(.cinema) .mast:has(.recall-intent:not([hidden])) .meta{display:none}
 }

@@ -22,6 +22,10 @@
 
 Die [Lehrplanbegründung](Klasse-6.md) und die [Arbeitsmappe](../Mathematik.xlsx) enthalten den Abgleich. Im Wochenplan gehören die Papiersorten **6F14** in Woche 17, die Zeitungsmeldung **6G14–15** in Woche 21 und die Schilfbucht **6I14–15** in Woche 26. Bei allen drei Themen gibt es Zeichen- oder Messaufgaben im Feldheft. In Woche 35 greift **6L12** die beiden Ernten vom Jahresanfang wieder auf. Die Schülerin stellt die Trennwand eines Regenkastens ein und prüft, welche Information ihr der Messbecher allein geben kann. Danach folgt der Schlussfilm **6L10**.
 
+## Hören und Mitlesen
+
+Alle 164 Werke von Klasse 6 verwenden denselben Vorrat aus 37 Klängen. 65 Filme haben deutsche Erzählpassagen, davon 22 mit längeren Abschnitten ohne Stimme. In 94 interaktiven Werken lässt sich die Einstiegsfrage anhören. Die [Aufnahmeliste](../../tools/math/tonstudio/README.md#umfang) nennt die fünf Werke ohne Sprache und die genauen Einsatzzeiten bei Teilvertonungen. Die Brücke V1 hat ihren bisherigen Ton behalten.
+
 ## Dateien erzeugen
 
 Im Medien-Repository nach `npm ci` mit installiertem Playwright-Chromium ausführen. Die Ausgaben liegen unter `.look/math/Klasse6/` und bleiben außerhalb von Git.

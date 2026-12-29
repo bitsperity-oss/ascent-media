@@ -7,6 +7,10 @@ Versteht ein Kind vor dem ersten Klick das Problem? Kann es hinterher mit andere
 
 **Zum Weitergeben mit Druckseiten** könnt ihr auch `Mathematik-6.zip` nehmen. Erst entpacken und dann `Klasse-6.html` öffnen. Im Ordner `Papier` liegen die erste Runde, das Werkheft, die Karten und das Feldheft. Die Datei „Zum Einstieg“ richtet sich direkt an die Schülerin. Das Lösungsheft bleibt bei der Begleitung.
 
+**Für die erste Hörprobe** lass die Schülerin in 6A01 selbst entscheiden, ob sie die Einstiegsfrage mit „Anhören“ hören möchte. War die helle Bohne nach der Frage leichter zu finden? In 6A02 kann sie mit „Stimme“ die Erzählerin abschalten, während man das Bündeln weiter hört. Über „Mitlesen“ findet ihr die Sätze und könnt zum passenden Bild springen. Der Lautsprecher schaltet den gesamten Ton aus.
+
+**Für einen späteren Vergleich** eignet sich 6D11. Haltet vor dem zweiten Anschlag an. „Die Saite ist jetzt halb so lang. Was glaubst du, was du gleich hörst?“ Lasst die Vermutung erst stehen. Spielt danach beide Anschläge noch einmal und bittet sie, die Länge zum tieferen Ton zu zeigen. Eine Verwechslung von „höher“ und „lauter“ lohnt eine eigene kleine Untersuchung.
+
 **Ein guter Haltepunkt** ist schon erreicht, wenn das Kind zeigen kann, warum die helle Bohne beim Umordnen zur selben Menge gehört. Fragt, wie jemand anders die Anzahl rasch prüfen könnte. Erst bei Interesse zur nächsten Station wechseln. Notiert am Ende das Kürzel des nächsten Werks auf dem Blatt. Beim Wiederöffnen führt die Suche etwa über `6A02` dorthin. Die Jahresdatei merkt sich das zuletzt geöffnete Werk, die Toneinstellung und angefangene Antworten in der Werkstatt und beim Vorwissen nur im offenen Fenster. Nach dem Neuladen oder Schließen beginnt eine neue Sitzung. Die einzelnen Ascent-Werke starten bei jedem Öffnen neu.
 
 Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, messen**. Die Werke lassen sich einzeln anwählen. Nimm Papier, Stift und ein paar trockene Bohnen oder kleine Steine dazu. Beim ersten Mal genügt eine kurze Strecke. Das Kind darf überspringen, pausieren oder aufhören.
