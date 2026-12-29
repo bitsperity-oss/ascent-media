@@ -171,6 +171,10 @@ Am See hängt die Lampe beim letzten Foto 1,25 m unter dem Ring. Haltet die Erkl
 
 ## Zwei rote, drei helle · 6G
 
+**Sechs neue Plätze im Schatten? · 6G14**
+
+Schreibt sechs kleine Zettel mit je acht Punkten. Markiert auf jedem zwei Punkte für die Schattenplätze im Vorjahr. Haltet den Film bei 52 Sekunden an. „Wenn jetzt drei von acht Plätzen im Schatten liegen, sitzen dann mehr Kinder bei voller Besetzung im Schatten als früher?“ Lasst das Kind zuerst die sechs Zettel behalten und jeweils einen weiteren Punkt markieren. Dann kann es ganze Zettel zur Seite legen. „Schaffst du genau so viele Schattenplätze wie vorher? Schaffst du sogar weniger, während der Anteil gleich bleibt?“ Bei vier Zetteln sind es wieder zwölf, bei dreien nur noch neun. Das erklärt auch, warum der Bericht allein die neue Anzahl offenlässt.
+
 **Mit Samen oder Knöpfen, etwa acht Minuten**
 Legt zwei dunkle und drei helle Knöpfe auf einen Teller. „Auf wie viele helle kommen die beiden dunklen? Wie viele von allen sind dunkel?“ Lasst das Kind bei jeder Frage auf die Gruppe zeigen, mit der es vergleicht. In **6G01 · Ein roter Samen, zwei goldene** ist das Rezept anders. Auf einen roten Samen kommen zwei goldene. Kann das Kind die freie Mischung mit genau einem zusätzlichen Samen passend machen? Es startet mit zwei roten und drei goldenen. Ein weiterer goldener reicht. Unter „Portionen“ lassen sich nun fünf Schalen legen. Bei „Vergleich“ stehen dann zwei von sechs neben fünf von fünfzehn. Beide Male ist ein Drittel rot.
 

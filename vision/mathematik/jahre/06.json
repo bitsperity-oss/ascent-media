@@ -846,6 +846,14 @@
           "brief": "Prozentwert, Prozentsatz und Grundwert durch eine gemeinsame Leiste ermitteln. Eine Preisänderung und ihre Umkehr bei verschiedenen Grundwerten vergleichen."
         },
         {
+          "id": "m06g14",
+          "title": "Sechs neue Plätze im Schatten?",
+          "format": "E",
+          "seconds": 172,
+          "field": "percent",
+          "brief": "Eine Meldung der Schülerzeitung prüfen. Aus einem Viertel und drei Achteln werden 25 und 37,5 Prozent. Den Abstand von 12,5 Prozentpunkten und den relativen Anstieg um die Hälfte unterscheiden. An drei Sitzplänen nachweisen, warum daraus keine eindeutige neue Anzahl folgt."
+        },
+        {
           "id": "m06g11",
           "title": "Die Saat für zwölf Reihen",
           "format": "P",
