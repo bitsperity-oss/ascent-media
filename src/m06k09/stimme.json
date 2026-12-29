@@ -1,0 +1,98 @@
+[
+  [
+    0,
+    0.34,
+    3.83,
+    "Rot oder hell. Ist das wie Kopf oder Zahl?"
+  ],
+  [
+    7,
+    7.34,
+    9.2,
+    "Du fühlst keinen Unterschied."
+  ],
+  [
+    15,
+    15.34,
+    18.66,
+    "Wie viele Möglichkeiten hast du jetzt insgesamt?"
+  ],
+  [
+    22,
+    22.34,
+    26.95,
+    "Vier. Drei davon führen zu Rot. Nur eine führt zu Hell."
+  ],
+  [
+    30,
+    30.132,
+    36.832,
+    "Die Chance für Rot ist also drei Viertel. Für Hell ein Viertel. Zusammen genau ein Ganzes."
+  ],
+  [
+    37,
+    37.34,
+    42.12,
+    "Wir legen nach jedem Zug den Samen zurück. Und mischen wieder."
+  ],
+  [
+    44,
+    44.34,
+    50.97,
+    "Wir schreiben jede Farbe auf eine Karte. Beobachte mal, wann der erste helle Samen kommt."
+  ],
+  [
+    53,
+    53.34,
+    58.4,
+    "Könnte auch zweimal hintereinander genau derselbe Samen herauskommen?"
+  ],
+  [
+    62,
+    62.34,
+    69.33,
+    "Ja, er liegt ja wieder drin. Sogar nach der hellen Karte könnte gleich wieder eine helle kommen."
+  ],
+  [
+    71,
+    71.34,
+    75.47,
+    "Zähl mal die roten Karten. Wie oft war es diesmal Rot?"
+  ],
+  [
+    80,
+    80.34,
+    86.17,
+    "Sieben von acht. Sieben Achtel ist die relative Häufigkeit in unserem Versuch."
+  ],
+  [
+    88,
+    88.251,
+    96.681,
+    "Dabei sind drei Viertel doch sechs Achtel. Warum haben wir keine sechs roten Karten? Eine Chance ist keine Garantie."
+  ],
+  [
+    97,
+    97.34,
+    104.07,
+    "Ist jetzt endlich Hell dran? Schau in den Beutel. Immer noch sind drei von vier Samen rot."
+  ],
+  [
+    105,
+    105.34,
+    110.85,
+    "Und wenn wir einen roten Samen herausnehmen und behalten? Zähl noch mal nach."
+  ],
+  [
+    112,
+    112.34,
+    119.46,
+    "Von den drei übrigen sind zwei rot. Jetzt ist die Wahrscheinlichkeit für Rot nur noch zwei Drittel."
+  ],
+  [
+    120,
+    120.34,
+    124.69,
+    "Für den nächsten Zug zählen der Beutel und die Spielregel."
+  ]
+]
