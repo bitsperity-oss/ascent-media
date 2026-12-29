@@ -1,0 +1,110 @@
+[
+  [
+    0,
+    0.34,
+    7.38,
+    "Stell dir vor, du warst die ganze Woche weg. Du fragst mich, wie viel es hier so geregnet hat."
+  ],
+  [
+    8,
+    8.34,
+    15.29,
+    "Ich zeige dir fünf Gläser. Zwei Millimeter, null, vier, zwei und am Freitag ganze siebzehn."
+  ],
+  [
+    17,
+    17.34,
+    24.27,
+    "Würdest du den Dienstag weglassen? Wir haben an dem Tag gemessen. Die Null gehört also dazu."
+  ],
+  [
+    25,
+    25.216,
+    32.726,
+    "Der kleinste Wert heißt Minimum. Hier die Null. Und der größte? Das Maximum. Siebzehn Millimeter."
+  ],
+  [
+    33,
+    33.34,
+    39.97,
+    "Vom kleinsten bis zum größten Wert sind es siebzehn Millimeter. Das ist unsere Spannweite."
+  ],
+  [
+    41,
+    41.34,
+    47.8,
+    "Wir stellen die Gläser nach der Regenhöhe auf. Welche Regenhöhe kommt am häufigsten vor?"
+  ],
+  [
+    49,
+    49.34,
+    55.33,
+    "Zwei Millimeter. Das ist der Modalwert. Jeder andere Wert kommt nur einmal vor."
+  ],
+  [
+    57,
+    57.185,
+    64.765,
+    "Und welches Glas steht jetzt genau in der Mitte? Zwei links, zwei rechts. In der Mitte steht der Median."
+  ],
+  [
+    65,
+    65.34,
+    72.07,
+    "Auch zwei Millimeter. Diesmal haben wir auf den Platz geschaut. Vorher auf die Häufigkeit."
+  ],
+  [
+    73,
+    73.34,
+    81.04,
+    "Und wenn du wissen willst, wie hoch der Regen insgesamt stand? Zusammen sind es fünfundzwanzig Millimeter."
+  ],
+  [
+    82,
+    82.34,
+    88.68,
+    "Lass uns den Regen gleich verteilen. Auf welche Höhe müssten wir in jedem Glas kommen?"
+  ],
+  [
+    90,
+    90.211,
+    97.731,
+    "Die Gläser sind gleich breit. Vom Freitag gehen drei Millimeter an den Montag. Und fünf an den Dienstag."
+  ],
+  [
+    98,
+    98.34,
+    104.98,
+    "Ein Millimeter für Mittwoch. Und noch drei für Donnerstag. Ist am Freitag noch genug da?"
+  ],
+  [
+    106,
+    106.34,
+    108.37,
+    "Überall fünf Millimeter."
+  ],
+  [
+    115,
+    115.198,
+    122.748,
+    "Tatsächlich hat es an keinem der fünf Tage genau so viel geregnet. Schau, wie stark der Freitag ins Gewicht fällt."
+  ],
+  [
+    123,
+    123.34,
+    129.92,
+    "Was wäre, wenn am Freitag zehn Millimeter weniger gefallen wären? Verteilt auf fünf Tage."
+  ],
+  [
+    131,
+    131.34,
+    137.74,
+    "Der Mittelwert sinkt um zwei. Und der Median? In der Mitte steht immer noch die Zwei."
+  ],
+  [
+    139,
+    139.34,
+    145.82,
+    "Welches Glas würdest du mir zeigen, wenn ich nach einem typischen Tag frage? Und warum?"
+  ]
+]
