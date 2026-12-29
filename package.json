@@ -27,6 +27,7 @@
     "math:karten": "node tools/math/lernprobe/export.js",
     "math:werkstatt": "node tools/math/uebungen/export.js",
     "math:jahr": "node tools/math/jahr/export.js",
+    "math:paket": "npm run math:heft && npm run math:jahr && python3 tools/math/jahr/pack.py",
     "math:answers": "node tools/math/check-answers.js",
     "math:drawings": "node tools/math/inspect-drawings.js",
     "math:primer": "node tools/math/primer-fields.js",

@@ -28,6 +28,7 @@ Im Medien-Repository nach `npm ci` mit installiertem Playwright-Chromium ausfüh
 
 | Befehl | Ausgabe |
 |---|---|
+| `npm run math:paket` | Erzeugt beide folgenden Ausgaben neu und packt `Mathematik-6.zip` zum Weitergeben. Dafür wird zusätzlich Python 3 mit seiner Standardbibliothek gebraucht. Die Lösungswege bleiben separat. |
 | `npm run math:jahr` | `Klasse-6.html` mit V1, allen zwölf Themen, Wochen, Wortschatz, Ausblicken, Werkstatt und den Druckseiten für Lernende. Im lokalen Player unter `#6A` auch als Download. |
 | `npm run math:heft` | Erste Runde, Werkheft mit 77 Aufgaben, zwölf Karten, Feldheft mit 13 Untersuchungen und getrennte Lösungswege für die Begleitung. |
 | `npm run math:karten` und `npm run math:werkstatt` | Zwei kleine Einzeldateien für die Karten und die Werkstatt. |

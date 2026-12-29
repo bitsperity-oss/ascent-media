@@ -5,6 +5,8 @@ Versteht ein Kind vor dem ersten Klick das Problem? Kann es hinterher mit andere
 
 **Für die erste Begegnung** genügt die Datei `Klasse-6.html` aus dem [lokalen Player](README.md) oder aus `.look/math/Klasse6/` nach `npm run math:jahr`. Auf das Gerät kopieren, in einem aktuellen Browser öffnen und „Mit den Bohnen beginnen“ wählen. Falls die Mail-App nur eine Vorschau zeigt, speichere die Datei zuerst und öffne sie im Browser. Zum Üben braucht das Gerät weder Netz noch Konto. Für Papier unter „Hefte“ die erste Runde öffnen. Die gesonderten Lösungswege bleiben bei dir.
 
+**Zum Weitergeben mit Druckseiten** könnt ihr auch `Mathematik-6.zip` nehmen. Erst entpacken und dann `Klasse-6.html` öffnen. Im Ordner `Papier` liegen die erste Runde, das Werkheft, die Karten und das Feldheft. Die Datei „Zum Einstieg“ richtet sich direkt an die Schülerin. Das Lösungsheft bleibt bei der Begleitung.
+
 **Ein guter Haltepunkt** ist schon erreicht, wenn das Kind zeigen kann, warum die helle Bohne beim Umordnen zur selben Menge gehört. Fragt, wie jemand anders die Anzahl rasch prüfen könnte. Erst bei Interesse zur nächsten Station wechseln. Notiert am Ende das Kürzel des nächsten Werks auf dem Blatt. Beim Wiederöffnen führt die Suche etwa über `6A02` dorthin. Die Jahresdatei merkt sich das zuletzt geöffnete Werk, die Toneinstellung und angefangene Antworten in der Werkstatt und beim Vorwissen nur im offenen Fenster. Nach dem Neuladen oder Schließen beginnt eine neue Sitzung. Die einzelnen Ascent-Werke starten bei jedem Öffnen neu.
 
 Im [lokalen Player](README.md) öffnet `#6A` das Thema **Zählen, bündeln, messen**. Die Werke lassen sich einzeln anwählen. Nimm Papier, Stift und ein paar trockene Bohnen oder kleine Steine dazu. Beim ersten Mal genügt eine kurze Strecke. Das Kind darf überspringen, pausieren oder aufhören.
@@ -70,7 +72,7 @@ Die Zahl bei „Begleitung“ ist die Seitenzahl in **Lösungswege 6**. Zur Vorb
 | 32 | 6K13 | 3–4 | 29 | Regenmesser oder die Beispieldaten. Bei eigener Messung fünf Tage einplanen. Wo liegt der Unterschied zwischen einem trockenen Tag und einem verpassten Termin? |
 | 34 | 6L04 | 25–26 | 40 | Lineal, bei Bedarf Messbecher und durchsichtiges Gefäß. Wann bedeutet ein doppelt so hoher Wasserstand denselben Regen? |
 
-**Für die Redaktion** erzeugt `npm run math:heft` nach `npm ci` mit installiertem Playwright-Chromium fünf eigenständig lesbare HTML-Dateien und fünf PDFs in `.look/math/Klasse6/`. Keine dieser Dateien gehört in Git. Der Generator prüft Schriften, Maßstab, Bildgrenzen, Überläufe und Seitenzahl. `node tools/math/heft/tour.js` testet die Themenblätter über den lokalen Player.
+**Für die Redaktion** erzeugt `npm run math:heft` nach `npm ci` mit installiertem Playwright-Chromium fünf eigenständig lesbare HTML-Dateien und fünf PDFs in `.look/math/Klasse6/`. Mit `npm run math:paket` werden Hefte und Jahresdatei neu erzeugt. Für das ZIP wird zusätzlich Python 3 mit seiner Standardbibliothek gebraucht. Nur die Jahresdatei, die kurze Anleitung und die vier genannten PDFs kommen hinein. Keine dieser Dateien gehört in Git. Der Generator prüft Schriften, Maßstab, Bildgrenzen, Überläufe und Seitenzahl. `node tools/math/heft/tour.js` testet die Themenblätter über den lokalen Player.
 
 ## Zehn Minuten am Bohnentisch
 
