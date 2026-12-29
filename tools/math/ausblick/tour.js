@@ -59,6 +59,13 @@ try{
     assert.equal(await el(".outlook li").count(),full.length);
     await check("liste",true);
     for(const {id,steps} of selected){
+      const jump=el('.outlook .try-jump[href="#ausblick/6/'+id+'/4"]');
+      assert.equal(await jump.getAttribute("data-state"),"open");
+      await jump.click();
+      await el('.outlook[data-step="4"]').waitFor();
+      assert.equal(await el(".outlook nav [data-state=open]").count(),4);
+      assert.equal(await el(".warm-result").innerText(),"");
+      await el('.warm-home a[href="#ausblick/6"]').click();
       await el('[href="#ausblick/6/'+id+'/1"]').first().click();
       const round=rounds[id];
       for(const [i,path] of steps.entries()){
@@ -111,6 +118,8 @@ try{
         await el(".warm-next").click();
       }
       await el(".outlook .try-list").waitFor();
+      assert.equal(await jump.getAttribute("data-state"),"assisted");
+      await check(id+"-rückkehr");
       if(!offline){
         const path=steps[0];
         await p.evaluate(hash=>{location.hash=hash;},"vorwissen/"+path.key);
@@ -121,9 +130,21 @@ try{
       }
     }
     await p.reload();
-    await el('[href="#ausblick/6/'+selected[0].id+'/1"]').first().click();
-    await el(".outlook .warm-form").waitFor();
-    assert.equal(await el(".outlook [data-state=open]").count(),4);
+    // A cold start goes straight to the transfer task. Earlier prompts
+    // must not be required, marked done or shown as assisted by doing so.
+    for(const {id} of selected){
+      const jump=el('.outlook .try-jump[href="#ausblick/6/'+id+'/4"]');
+      await jump.click();
+      await el('.outlook[data-step="4"] .warm-form').waitFor();
+      assert.equal(await el(".outlook nav [data-state=open]").count(),4);
+      await p.evaluate(submit,rounds[id].fields.map(f=>[f.id,f.answer]));
+      await el(".warm-result:visible").waitFor();
+      assert.equal(await el(".outlook nav [data-state=open]").count(),3);
+      assert.equal(await el(".warm-result h4").first().innerText(),"Selbstständig gelöst");
+      await el(".warm-next").click();
+      assert.equal(await jump.getAttribute("data-state"),"solo");
+      await check(id+"-direkt");
+    }
     assert.deepEqual(errors,[]);
     console.log(offline?"Datei":"Player",key,selected.length,"Runden geprüft");
     await p.close();

@@ -9,23 +9,28 @@ const link=(text,hash,cls="")=>el("a",{href:"#"+hash,class:cls},text);
 const address=(id,index)=>"ausblick/6/"+id+"/"+(index+1);
 const home="ausblick/6";
 const small=text=>el("small",{},text);
-function shelf(root,gate){
+function shelf(root,gate,get){
   const title=el("h2",{tabindex:"-1"},"Was nimmst du mit?");
   const list=el("ul",{class:"try-list"});
   const section=el("section",{class:"primer try try-shelf outlook"},
     link("← Zum Regenmesser","6L","warm-quiz"),
     small("Vom sechsten ins siebte Schuljahr"),title,
-    el("p",{},"Such dir eine Runde aus. Drei kurze Fragen wecken Ideen aus verschiedenen Themen. In der Schlussaufgabe brauchst du mehrere davon zugleich. Du kannst auch direkt dort beginnen und bei Bedarf zurückgehen."),list,
-    el("p",{class:"warm-source"},"Die drei Fragen begegnen dir in Klasse 7 wieder. Deine Eingaben und benutzten Hilfen bleiben nur in diesem offenen Fenster erhalten."));
+    el("p",{},"Wähle ein Bild für drei kurze Fragen und eine Schlussaufgabe, die mehrere Ideen verbindet. Willst du es gleich selbst versuchen? Starte unten auf der Karte mit der Schlussaufgabe. Die drei Fragen kannst du jederzeit nachholen."),list,
+    el("p",{class:"warm-source"},"Die drei Fragen jeder Runde begegnen dir in Klasse 7 wieder. Deine Antworten und benutzten Hilfen bleiben bis zum Neuladen in diesem Tab."));
   const art=[];
-  for(const {id} of gate.trips){
+  for(const {id,steps} of gate.trips){
     const round=rounds[id],a=link("",address(id,0));
     const shot=primerClip(round.picture).frame({done:false},0,true);
-    const canvas=el("canvas",{"aria-hidden":"true",width:684,height:Math.round(684*shot.height/shot.width)});
+    const canvas=el("canvas",{"aria-hidden":"true",width:684,height:459});
     art.push(()=>{if(canvas.isConnected)paintShot(canvas.getContext("2d"),shot,canvas.width,canvas.height);});
     a.append(el("div",{class:"try-art"},canvas),el("div",{class:"try-caption"},small(round.from.join(" · ")),
       el("h3",{},round.name),el("span",{},round.invite)));
-    list.append(el("li",{},a));
+    const end=steps.at(-1),status=get(end.key,round).state.status();
+    const jump=link("Schlussaufgabe →",address(id,steps.length-1),"try-jump");
+    jump.dataset.state=status;
+    if(status!=="open")jump.append(el("span",{class:"warm-mark"},states[status]));
+    jump.setAttribute("aria-label",round.name+" · Schlussaufgabe · "+states[status]);
+    list.append(el("li",{},a,jump));
   }
   root.replaceChildren(section);
   document.fonts.ready.then(()=>art.forEach(draw=>draw()));
@@ -34,7 +39,7 @@ function shelf(root,gate){
 }
 
 export function showOutlook(root,topics,gate,returning,preference,{get,reference}){
-  if(!gate.trip)return shelf(root,gate);
+  if(!gate.trip)return shelf(root,gate,get);
   const {trip,index:i,path}=gate,round=rounds[trip.id];
   const desk=listening(preference);
   const section=el("section",{class:"primer try outlook","data-episode":trip.id,"data-step":i+1});
@@ -64,7 +69,7 @@ export function showOutlook(root,topics,gate,returning,preference,{get,reference
     }});
   const side=el("div",{class:"warm-side"},response.figure);
   if(path.from)side.append(reference(gate.topic,gate));
-  else side.append(el("p",{class:"warm-reference"},"Welche der drei Ideen hast du benutzt? Zeige an der Zeichnung, warum dein Weg funktioniert."));
+  else side.append(el("p",{class:"warm-reference"},"Zeige an der Zeichnung, warum dein Weg funktioniert. Wenn du feststeckst, probiere eine der drei Fragen oben."));
   const {field}=path;
   section.append(top,el("header",{},small("Ausblick · Klasse 6 und 7"),title),nav,
     el("div",{class:"warm-layout"},task,side,response.form),
