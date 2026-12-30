@@ -113,7 +113,7 @@ Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year m
 
 # Die 39 Minuten · The 39 Minutes
 
-**18 Kurzfilme von bitsperity für Ascent · Deutsch und Englisch · Pass It On**
+**19 Kurzfilme von bitsperity für Ascent · Deutsch und Englisch · Pass It On**
 
 Nora sieht die Backstube von ihrem Fenster aus. Zu Fuß braucht sie vierzig Minuten.
 Ein Steg über die Schlucht würde den Weg auf eine Minute verkürzen.
@@ -129,7 +129,7 @@ Sie schickt eine Zeichnung ins Tal. Dann geht das Licht aus.
 | --- | --- |
 | [01–06 · Deine Stimme](vision/Stand.md#deine-stimme) | Wer hat noch eine Kopie der Zeichnung? Woran erkennt man, wer sie unterschrieben hat? |
 | [07–14 · Dein Geld](vision/Stand.md#dein-geld) | Was verrät der Preis eines Brotes? Wer trägt das Risiko, wenn jemand für andere Geld verwahrt? |
-| [15–18 · Was wir gemeinsam bauen](vision/Stand.md#was-wir-gemeinsam-bauen) | Wie viel Platz wäre beim Hochwasser unter dem Steg geblieben? Was macht Nora mit 39 Minuten eigener Zeit? |
+| [15–19 · Was wir gemeinsam bauen](vision/Stand.md#was-wir-gemeinsam-bauen) | Wie kann sich ein Viertel auf eine Nacht für die Sterne einigen? Wie viel Platz wäre beim Hochwasser unter dem Steg geblieben? Was macht Nora mit 39 Minuten eigener Zeit? |
 
 [Alle Filme und Quellen](vision/Stand.md) · [Rechenwege](vision/Rechenwege.xlsx) · [Ursprüngliches Regiebuch](vision/Pass-It-On.md)
 
@@ -143,8 +143,8 @@ npm run series
 ```
 
 Öffne die angezeigte Adresse im Browser. Mit `?language=de` oder `?language=en` wählst du
-die Sprache. Die Filme laufen von selbst weiter. Über **Den Falken selbst steuern** unter Film 17
-kommst du direkt ins Spiel. Für einen einzelnen Film genügt zum Beispiel `npm run show works/drop`.
+die Sprache. Die Filme laufen von selbst weiter. Über **Den Falken selbst steuern** unter Film 18
+kommst du direkt ins Spiel. Für einen einzelnen Film genügt zum Beispiel `npm run show works/wave`.
 
 **In Film 13 sind helle Blitze zu sehen.** Wenn du auf deinem Gerät vor dem Start
 die Einstellung für reduzierte Bewegung aktivierst, zeigt Ascent ein langsames Leuchten.
@@ -155,8 +155,8 @@ Nora can see the bakery across the gorge. Walking there takes forty minutes.
 A footbridge could shorten the trip to one. Follow her drawing as it passes from hand to hand.
 
 Run the commands above. Open the printed address and choose **EN**. The films play in order
-with English narration, transcripts and sources. Select **Fly the falcon yourself** under film 17
-to play the game. Film 13 contains bright flashes.
+with English narration, transcripts and sources. Select **Fly the falcon yourself** under film 18
+to play the game. To start at [A Night for the Stars](src/wave), append `?film=wave&language=en` to the address. Film 13 contains bright flashes.
 The Ascent edition uses a gradual glow when your device requests reduced motion.
 
 ## Elf weitere Werke · Eleven more works

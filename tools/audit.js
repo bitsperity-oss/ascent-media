@@ -47,7 +47,7 @@ const master = await json(".look/voice-check.json");
 const voices = new Map(master.map(row => [row.file, row]));
 assert.equal(voices.size, master.length);
 const list = Object.keys(fieldnotes);
-assert.equal(list.length, 18);
+assert.equal(list.length, 19);
 const cuts = [], takes = [], analysed = new Set();
 
 for (const language of ["de", "en"]) {
@@ -365,7 +365,7 @@ if (process.argv.includes("--pdf")) {
       // Check the fit with the remaining rows reserved but blank.
       await page.evaluate(() => {
         for (const body of document.querySelectorAll("tbody")) {
-          for (let i = body.rows.length; i < 18; i++) {
+          for (let i = body.rows.length; i < 19; i++) {
             const row = body.rows[0].cloneNode(true);
             row.setAttribute("data-reserved", "");
             row.style.visibility = "hidden";

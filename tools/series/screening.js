@@ -17,7 +17,7 @@ export async function continuous(language, names) {
   assert.equal(report.size, (await stat(report.file)).size);
   assert.deepEqual(report.warnings, []);
   assert(Math.abs(report.integrated + 16) <= 1 && report.peak <= -2);
-  assert.equal(names.length, 18);
+  assert.equal(names.length, 19);
   assert.equal(cuts.length, names.length);
   assert.equal(report.shots.length, cuts.length);
   assert.equal(report.chapters.length, cuts.length);

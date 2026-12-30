@@ -268,6 +268,28 @@ export const fieldnotes = {
       ["Cashu · NUT-21", "https://github.com/cashubtc/nuts/blob/main/21.md"],
     ],
   },
+  wave: {
+    de: {
+      question: "Was ist aus der Frage nach den Stufen geworden?",
+      simple: "Auf Wave können Menschen einen Vorschlag für ihren Ort machen. Das Theater markiert „alle Außenlichter“. Jetzt lässt sich direkt am Satz nachlesen, warum die Nachbarn ihren Plan ändern.",
+      detail: "Zwei Gruppen unterstützen die neue Fassung. Erst danach verspricht das Theater, die Schrift auszuschalten. Am Morgen berichtet es, was es getan hat. Zustimmung, Zusage und Bericht lassen sich getrennt prüfen.",
+      tryIt: "Du hast nur das Foto der beleuchteten Treppe. Was weißt du jetzt über diese Nacht? Was müsstest du noch fragen?",
+    },
+    en: {
+      question: "What happened to the question about the steps?",
+      simple: "On Wave, people can make a proposal for a place. The theatre picks out “all outdoor lights”. Go back to those words to see why the neighbours changed the plan.",
+      detail: "Two groups back the new version. Then the theatre promises to turn off its sign. The next morning it reports what it did. You can check the support, the promise and the report separately.",
+      tryIt: "All you have is a photo of the lit steps. What do you know about that night? What would you still need to ask?",
+    },
+    sources: [
+      ["bitsperity · Wave", "https://github.com/Bitsperitybtc/umbrel-community-app-store/blob/master/bitsperity-wave/umbrel-app.yml"],
+      ["National Park Service · Light pollution", "https://www.nps.gov/subjects/nightskies/lightpollution.htm"],
+      ["NASA · Orion", "https://science.nasa.gov/asset/hubble/orion-constellation/"],
+      ["NASA · Blue Marble", "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/"],
+      ["Solar System Scope · Clouds", "https://www.solarsystemscope.com/textures/"],
+      ["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"],
+    ],
+  },
   pencil: {
     de: {
       question: "Warum zahlen für Noras Stift auch Leute, die keinen bestellt haben?",

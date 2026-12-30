@@ -31,16 +31,20 @@ export function filmmakers(language, notice = local) {
     <p>${either("Eine Bleistiftlinie wird zum Steg. Ein gerettetes Hochwasserfoto bringt Mira auf eine fehlende Linie im Entwurf. Nora, Mira, Ida und Tomás sind erfundene Personen. Ihre Konten, Verträge und Bewertungen gehören zur Geschichte.",
       "A pencil line becomes a bridge. A photograph saved after a flood helps Mira add a missing line to her drawing. Nora, Mira, Ida and Tomás are fictional. Their accounts, agreements and reviews are part of the story.")}</p>
     <dl>
-      ${row(either("Bild", "Picture"), either("Die Filme entstehen in Ascent mit gezeichneten Landschaften, räumlichen Modellen und Simulationen. Für diese Ausgabe wurde jedes Bild in fester zeitlicher Folge berechnet. Die Ansichten von Horizon sind Illustrationen.",
-        "Ascent draws the landscapes, renders 3D models and runs simulations. For this edition, each frame was rendered at a fixed time step. The Horizon views are illustrations."))}
+      ${row(either("Bild", "Picture"), either("Die Filme entstehen in Ascent mit gezeichneten Landschaften, räumlichen Modellen und Simulationen. Für diese Ausgabe wurde jedes Bild in fester zeitlicher Folge berechnet. Die Ansichten von Wave und Horizon sind Illustrationen.",
+        "Ascent draws the landscapes, renders 3D models and runs simulations. For this edition, each frame was rendered at a fixed time step. The Wave and Horizon views are illustrations."))}
       ${row(either("Schulbuch", "Schoolbook"), either(
-        "Die Zeichnung des Stars auf der linken Seite in Film 17 entstand mit OpenAI ImageGen. Ascent berechnet den Vogelschwarm und die Schatten am Fenster.",
-        "The starling illustration printed on the left page in film 17 was made with OpenAI ImageGen. Ascent simulates the flock and draws the shadows at the window."))}
+        "Die Zeichnung des Stars auf der linken Seite in Film 18 entstand mit OpenAI ImageGen. Ascent berechnet den Vogelschwarm und die Schatten am Fenster.",
+        "The starling illustration printed on the left page in film 18 was made with OpenAI ImageGen. Ascent simulates the flock and draws the shadows at the window."))}
       ${row(either("Stimmen", "Voices"), either("Für jede Sprache wurde eine eigene fiktive Erzählstimme mit Qwen3-TTS entworfen. Die Aufnahmen wurden lokal synthetisiert, geschnitten und einzeln aufeinander abgestimmt.",
         "Each language has its own fictional narrator, designed with Qwen3-TTS. Speech was synthesised locally, edited and balanced passage by passage."))}
       ${row(either("Klang", "Sound"), either("Das gemeinsame Thema wandert von Instrument zu Instrument. Im Browser gespielte Klänge treffen auf Musik und Geräusche, die mit OpenAI Sound für diese Filme erzeugt wurden.",
         "A shared theme passes from instrument to instrument. Sounds performed in the browser meet original music and effects generated for these films with OpenAI Sound."))}
       ${row(either("Stern", "Star"), "bitsperity · " + either("Ausschnitt aus dem Signet", "Detail of the mark") + " · " + creative("BY-SA"))}
+      ${row("Wave", "bitsperity · " + either("App-Symbol", "App icon") + " · " + creative("BY-SA"))}
+      ${row(either("Erde", "Earth"), outside("https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/", "Blue Marble") +
+        " · Reto Stöckli, NASA Earth Observatory. " + outside("https://www.solarsystemscope.com/textures/", "Solar System Scope") +
+        " · " + either("Wolken, für den Film beleuchtet und animiert", "Clouds, lit and animated for the film") + " · " + creative("BY"))}
       ${row(either("Nachthimmel", "Night sky"), outside("https://svs.gsfc.nasa.gov/4851", "Deep Star Maps 2020") +
         " · NASA/Goddard Space Flight Center Scientific Visualization Studio, Gaia DR2, ESA/Gaia/DPAC. " +
         outside("https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50", "Bright Star Catalogue") + " · Hoffleit &amp; Warren, 1991.")}
@@ -98,8 +102,8 @@ function credits(films, language, proof, cinema, stereo) {
         "Open the library and start at the beginning or pick any film. The following films play in order. To take the collection with you, copy the entire <b>Filme</b> folder. You can also play each MP4 on its own."))}
       ${cut ? row(either("Kinofassung", "Continuous cut"), links([[cut.programme, edition + " · " + clock(cut.seconds)]]) + " &nbsp; · &nbsp; " +
         links([[cut.file, either("MP4 direkt öffnen", "Open MP4")]]) + "<br>" +
-        either("Am See gehen die 18 Kapitel ineinander über. Für unterwegs genügen zwei Dateien aus dem Ordner <b>Kino</b>. Nimm die MP4 und die gleichnamige HTML-Datei mit. Darin stehen Zeitmarken, Untertitel und Quellen. Im Druck passen alle Kapitel auf eine Seite. In Kapitel 13 sind helle Blitze zu sehen.",
-          "The lake connects all 18 chapters. To take the screening with you, copy just the MP4 and the matching HTML file from <b>Kino</b>. The page includes timestamps, captions and sources. Print it for a one-page programme. Chapter 13 contains bright flashes.")) : ""}
+        either("Am See gehen die 19 Kapitel ineinander über. Für unterwegs genügen zwei Dateien aus dem Ordner <b>Kino</b>. Nimm die MP4 und die gleichnamige HTML-Datei mit. Darin stehen Zeitmarken, Untertitel und Quellen. Im Druck passen alle Kapitel auf eine Seite. In Kapitel 13 sind helle Blitze zu sehen.",
+          "The lake connects all 19 chapters. To take the screening with you, copy just the MP4 and the matching HTML file from <b>Kino</b>. The page includes timestamps, captions and sources. Print it for a one-page programme. Chapter 13 contains bright flashes.")) : ""}
       ${films.every(film => film.editions[language]?.portrait) ? row(either("Telefon", "Phone"), either(
         "Falls du dein Telefon aufrecht hältst, öffnet sich die eigene Hochformatfassung. Die Tonspur ist in beiden Aufnahmen identisch. Beim Drehen läuft der Film weiter. Die Bildauswahl wechselt erst beim nächsten Film.",
         "Hold your phone upright to open the portrait composition. Both formats carry the same audio. Rotate during playback and the picture keeps moving. The next film will use the new orientation.")) : ""}
@@ -118,8 +122,8 @@ function credits(films, language, proof, cinema, stereo) {
   </section>
   <section>
     <h2>${either("Hinter den Zahlen", "Behind the numbers")}</h2>
-    <p>${either("Für Film 8 zählen deutsche Verbraucherpreise. Für die historische Rechnung zu Film 18 vergleichen wir zwei Stichtage am Handelsplatz Bitstamp mit dem US-Preisindex für den jeweiligen Dezember. Die Geldmenge M2 ist eine eigene Datenreihe.",
-      "Film 8 follows German consumer prices. For the historical example in film 18 we compare two year-end bitcoin prices on Bitstamp with the US consumer price index for each December. The M2 money supply is a separate series.")}</p>
+    <p>${either("Für Film 8 zählen deutsche Verbraucherpreise. Für die historische Rechnung zu Film 19 vergleichen wir zwei Stichtage am Handelsplatz Bitstamp mit dem US-Preisindex für den jeweiligen Dezember. Die Geldmenge M2 ist eine eigene Datenreihe.",
+      "Film 8 follows German consumer prices. For the historical example in film 19 we compare two year-end bitcoin prices on Bitstamp with the US consumer price index for each December. The M2 money supply is a separate series.")}</p>
     <div class="links">${links([
       ["Daten/Rechenwege.xlsx", either("Rechenwege", "Worked examples in German") + " · XLSX"],
       ["Daten/VPI.csv", either("Verbraucherpreise", "Consumer prices") + " · CSV"],
@@ -191,15 +195,15 @@ Die 39 Minuten   /   The 39 Minutes
 DEUTSCH
 
 Öffne index.html im Browser und wähle „Reihe starten“ oder einen Film.
-Die 18 Filme laufen der Reihe nach. Untertitel findest du im Videoplayer.
+Die 19 Filme laufen der Reihe nach. Untertitel findest du im Videoplayer.
 In Film 13 sind helle Blitze zu sehen.
 
-Kinofassung mit 18 Kapiteln  ·  ${clock(cinema.de.seconds)}
+Kinofassung mit 19 Kapiteln  ·  ${clock(cinema.de.seconds)}
     ${cinema.de.programme}
     ${cinema.de.file}
 Für eine Vorführung unterwegs genügen diese beiden Dateien im selben
 Ordner. Öffne die HTML-Datei für Kapitel und Quellen oder die MP4 direkt.
-In Kino/Programm-DE.pdf stehen alle 18 Fragen und Anfangszeiten.
+In Kino/Programm-DE.pdf stehen alle 19 Fragen und Anfangszeiten.
 
 ENGLISH
 
@@ -207,14 +211,14 @@ Open index.html in your browser and choose EN. Start the series or pick
 a film. The films play in order. Turn on captions in the video player.
 Film 13 contains bright flashes.
 
-Continuous cut with 18 chapters  ·  ${clock(cinema.en.seconds)}
+Continuous cut with 19 chapters  ·  ${clock(cinema.en.seconds)}
     ${cinema.en.programme}
     ${cinema.en.file}
 For a screening, take just these two files and keep them together.
 Open the HTML file for chapters and sources, or play the MP4 directly.
-Kino/Programme-EN.pdf lists all 18 questions and start times.
+Kino/Programme-EN.pdf lists all 19 questions and start times.
 
-17-selbst-fliegen.html Den Falken aus Film 17 steuern  /  Fly the falcon from film 17
+18-selbst-fliegen.html Den Falken aus Film 18 steuern  /  Fly the falcon from film 18
 Begleitbuch.html       Szenen und Quellen  /  Scenes and sources
 Abspann.html           Mitwirkende und Daten  /  Credits and data
 `;

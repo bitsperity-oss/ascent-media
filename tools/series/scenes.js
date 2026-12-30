@@ -234,6 +234,24 @@ export const scenes = {
       "Tomás successfully swaps the note. The copy has the same valid stamp but its number is spent. The mint holds the bitcoin. Timing and amounts can give clues.",
     ],
   },
+  wave: {
+    moments: [
+      ["turn", "Ein Stern biegt ab", "A star turns left"],
+      ["first", "Der erste Vorschlag", "The first proposal"],
+      ["steps", "Vor dem Theater", "On the steps"],
+      ["midnight", "Freitag um Mitternacht", "Midnight on Friday"],
+      ["three", "Der Gürtel des Orion", "Orion’s Belt"],
+    ],
+    title: ["Wer macht das Licht aus?", "Who turns out the light?"],
+    detail: [
+      "Die Nachbarn wollen die Sterne sehen. Das Theater will die Treppe beleuchten. Am Satz mit den Außenlichtern bleibt die Frage des Theaters erhalten. Wer später dazukommt, kann beide Entwürfe vergleichen und nachsehen, welche Fassung die Beteiligten unterstützen.",
+      "The neighbours want to see the stars. The theatre wants to light its steps. The question stays with the words about outdoor lights. A newcomer can compare both drafts and see which one the groups support.",
+    ],
+    note: [
+      "Die Nacht ist erfunden. Die leuchtenden Punkte auf der Karte zeigen Beiträge zur Geschichte. Ein Foto der Treppe hält einen Augenblick fest. Wie lange die Reklame dunkel blieb, erzählt die Theatercrew.",
+      "The night is imagined. Lights on the map stand for posts in this story. The photograph captures a moment on the steps. The theatre crew tell us how long the sign was dark.",
+    ],
+  },
   pencil: {
     moments: [
       ["apart", "Bis zur Kaffeepflanze", "All the way to the coffee plant"],

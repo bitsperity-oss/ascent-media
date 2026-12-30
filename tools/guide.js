@@ -23,7 +23,7 @@ const clock = seconds => two(Math.floor(seconds / 60)) + ":" + two(Math.floor(se
 const escape = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const films = Object.keys(fieldnotes);
 assert.deepEqual(Object.keys(scenes), films);
-assert.equal(films.length, 18);
+assert.equal(films.length, 19);
 await mkdir(directory, { recursive: true });
 await packFlight(root);
 if (!["Steg", "Tal"].every(name => existsSync(directory + "/" + name + ".webp")) || process.argv.includes("--covers")) {
@@ -90,12 +90,12 @@ const book = language => {
   const cover = `<section class="cover page" id="${language}-front">
     <img class="vista" alt="" src="Bilder/Tal.webp">
     ${brand}
-    <div><p>${de ? "Begleitbuch zu 18 Kurzfilmen" : "Field notes for 18 short films"}</p><h1>${title}</h1></div>
+    <div><p>${de ? `Begleitbuch zu ${films.length} Kurzfilmen` : `Field notes for ${films.length} short films`}</p><h1>${title}</h1></div>
     <p>${de ? "Was würdest du mit einem Morgen anfangen,<br>der dir wieder gehört?" : "What would you do with a morning<br>that belonged to you again?"}</p>
   </section>`;
   const total = records.every(f => f.editions[language])
     ? Math.round(records.reduce((sum, f) => sum + f.editions[language].duration, 0) / 60) : null;
-  const index = page("toc", 2, heading("18", de ? "Kurzfilme" : "Short films", total ? total + " min" : title) + `
+  const index = page("toc", 2, heading(String(films.length), de ? "Kurzfilme" : "Short films", total ? total + " min" : title) + `
     <h2>${de ? "Ein Weg durch das Tal" : "A path through the valley"}</h2>
     <p class="lead">${de
       ? "Nora kann die Backstube von ihrer Haustür aus sehen. Was würde sie mit den 39 Minuten anfangen, die sie mit dem Steg sparen könnte?"
@@ -104,8 +104,8 @@ const book = language => {
       ${records.filter(f => group(f.i) === label).map(({ i, number, work, name }) => link(name, `<span>${number}</span><b>${escape(work.title[language])}</b><span>${two(i + 3)}</span>`)).join("")}
       </div>`).join("")}
       <div><h3>${de ? "Zum Nachschlagen" : "For reference"}</h3>
-      ${extras.map((label, i) => link(extraKeys[i], `<span>${["A", "B", "C"][i]}</span><b>${label}</b><span>${21 + i}</span>`)).join("")}
-      ${link(firstPlate, `<span>D</span><b>${de ? "Bilderwörterbuch" : "Illustrated glossary"}</b><span>24</span>`)}</div>
+      ${extras.map((label, i) => link(extraKeys[i], `<span>${["A", "B", "C"][i]}</span><b>${label}</b><span>${films.length + 3 + i}</span>`)).join("")}
+      ${link(firstPlate, `<span>D</span><b>${de ? "Bilderwörterbuch" : "Illustrated glossary"}</b><span>${films.length + 6}</span>`)}</div>
     </div>
     <p class="imprint">${de ? "Nora, Mira und die Menschen im Tal sind erfunden. Die Figuren und ihre Rechnungen helfen, reale Zusammenhänge zu prüfen. Historische Daten und Modelle sind getrennt ausgewiesen. Die Reihe verwendet eigens gestaltete synthetische Stimmen. In Film 13 sind helle Blitze zu sehen."
       : "Nora, Mira and the people of the valley are fictional. Their choices and calculations help us test ideas. Historical data and models are identified separately. Original synthetic voices were designed for the German and English narrations. Film 13 contains bright flashes."}</p>`, "index");
@@ -124,7 +124,7 @@ const book = language => {
     const transcript = Object.entries(spoken[language]).map(([key, { line }]) =>
       `<p>${timed(key, escape(written(line, language)))}</p>`).join("");
     const back = ["morning", "gravity", "drop"].includes(name) ? 2 : name === "breaks" ? 1 : name === "hold" ? 0 : -1;
-    const aside = back < 0 ? "" : `<p class="cross">${link(extraKeys[back], extras[back] + " &nbsp; → &nbsp; " + (21 + back))}</p>`;
+    const aside = back < 0 ? "" : `<p class="cross">${link(extraKeys[back], extras[back] + " &nbsp; → &nbsp; " + (films.length + 3 + back))}</p>`;
     const play = name !== "dont-read" ? "" :
       `<p class="cross"><a href="${flight}?language=${language}">${de ? "Den Falken jetzt selbst steuern" : "Fly the falcon yourself"} &nbsp; →</a></p>`;
     const light = work.warning ? (de ? " · Enthält helle Blitze" : " · Contains bright flashes") : "";
@@ -143,7 +143,7 @@ const book = language => {
       <details class="transcript"><summary>${de ? "Gesprochenen Text lesen" : "Read the narration"}</summary>${transcript}</details>
       ${sources([...data.sources, ...(scene.sources ?? [])])}`, "film");
   }
-  const more = appendix({ de, extras, extraKeys, page, heading, link, passage });
+  const more = appendix({ de, extras, extraKeys, page, heading, link, passage, count: records.length });
   const lexicon = glossary({ de, records, page, heading, link, escape });
   const back = `<section class="cover page back" id="${language}-back">
     <img class="vista" alt="" src="Bilder/Steg.webp">

@@ -1,4 +1,4 @@
-"""One uninterrupted, chaptered screening of the 18 approved prints.
+"""One uninterrupted, chaptered screening of the 19 approved prints.
 
     node tools/prologue.js
     python3 tools/feature.py de --study say moonstone
@@ -66,7 +66,7 @@ def landing(previous, film):
 def series_names():
     script = "import {fieldnotes} from './shared/together/fieldnotes.js'; console.log(Object.keys(fieldnotes).join(' '))"
     names = sp.check_output(["node", "--input-type=module", "-e", script], text=True).split()
-    assert len(set(names)) == len(names) == 18
+    assert len(set(names)) == len(names) == 19
     return names
 
 

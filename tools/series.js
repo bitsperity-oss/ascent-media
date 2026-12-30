@@ -20,7 +20,7 @@ const assets = new Map([
   ["/parcel.js", ["text/javascript", new URL("parcel.js", sdk)]],
 ]);
 for (const font of ["fraunces", "plex-sans"]) assets.set(`/${font}.woff2`, ["font/woff2", `shared/together/public/fonts/${font}.woff2`]);
-// Only film 17 has a playable companion. It is not a chapter of the series.
+// The falcon game accompanies the Ascent film and has no chapter number.
 const { title: gameTitle } = JSON.parse(await readFile(new URL("works/starlings/work.json", root), "utf8"));
 const game = { name: "starlings", title: gameTitle };
 const films = [];

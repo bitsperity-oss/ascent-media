@@ -88,7 +88,7 @@ for (const [i, name] of all.entries()) {
   }
   films.push(card);
 }
-assert(films.length && (proof || films.length === 18));
+assert(films.length && (proof || films.length === 19));
 const available = ["de", "en"].filter(lang => films.every(film => film.editions[lang]));
 assert(proof || available.length === 2);
 await mkdir(images, { recursive: true });

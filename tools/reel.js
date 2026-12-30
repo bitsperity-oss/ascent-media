@@ -61,7 +61,7 @@ const video = "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yu
 const fade = "afade=t=out:st=" + (duration - 0.94).toFixed(3) + ":d=0.90";
 const soft = subs === "soft";
 const metadata = {
-  title, album, artist: "bitsperity", album_artist: "bitsperity", track: order + "/18",
+  title, album, artist: "bitsperity", album_artist: "bitsperity", track: order + "/19",
   description: work.summary[language], comment: fieldnotes[name][language].question, genre: "Education",
 };
 // Keep closed-GOP cuts. A resumed export reuses only complete encodes of

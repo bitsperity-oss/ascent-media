@@ -119,7 +119,7 @@ def check():
     print(len(pages), "pages,", sum(page.links for page in pages), "local links")
     index = (ROOT / "index.html").read_text(encoding="utf-8")
     shelf = json.loads(index.split('id="programme">', 1)[1].split("</script>", 1)[0])
-    assert len(shelf["films"]) == 18 and set(shelf["available"]) == {"de", "en"}
+    assert len(shelf["films"]) == 19 and set(shelf["available"]) == {"de", "en"}
     check_passages(pages, shelf)
     entry = (ROOT / "START.txt").read_text(encoding="utf-8")
     assert all(name in entry for name in ("index.html", "Begleitbuch.html", "Abspann.html"))

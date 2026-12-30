@@ -1,6 +1,6 @@
 # Screening and printing the series
 
-The master edition is the set of 18 offline Ascent works under `works/`. The renderer plays
+The master edition is the set of 19 offline Ascent works under `works/`. The renderer plays
 those same works to make optional, self-contained film copies. The source recordings, timing
 marks, code and artwork all live in the checkout. See [Credits](../ASSETS.md) for the voices,
 instruments, fonts and other materials. The film scripts are in `src/<name>/`, the second
@@ -18,7 +18,7 @@ npm run series
 Open the printed loopback address. Add `?language=de` or `?language=en` to select the language.
 The control bar, optional text, footnotes and reduced motion belong to the native edition. The
 films play through without an exercise or a required tap. A browser may need an initial gesture
-for sound. The link under film 17 opens the original falcon game in its own Ascent frame. It
+for sound. The link under film 18 opens the original falcon game in its own Ascent frame. It
 does not interrupt a continuous screening. Episode 13 contains bright flashes. Use the system’s reduced motion setting to see
 the gentler native version.
 
@@ -54,7 +54,7 @@ node tools/test-library.js
 
 ### Check phone audio
 
-`npm run test:series -- --phone` plays all 18 works in the locked window with the host
+`npm run test:series -- --phone` plays all 19 works in the locked window with the host
 retaining its audio session. The browser plays the finished stereo mix through a local
 audio element. Each sentence in the transcript plays from the original MP3 while the
 film is paused. `npm run test:series -- --desktop` checks the direct Web Audio path.
@@ -257,7 +257,7 @@ The stick sets down one frame earlier, leaving every stroke and the tide intact.
 The German shore follows the native clock. In both languages the camera waits
 for the PNG to be decoded from the backup before advancing a frame.
 In German film 9 the camera watches a different neighbour. The moment of agreement
-comes two frames later, so we shorten the following hold. In film 17 the taller page
+comes two frames later, so we shorten the following hold. In film 18 the taller page
 takes three more frames to turn. Its final refocus takes 20 frames instead of 23.
 [Portrait direction](portrait.js)
 runs only during those mobile prints. Each take records the changed intervals in
@@ -296,7 +296,7 @@ The title animation has 224 frames. `node tools/prologue.js --poster` updates ju
 programme's still for an existing title. The MP4 carries its own light warning. The
 programme shows the same warning as accessible text below the player.
 
-Eighteen reflected lights rise from the same
+Nineteen reflected lights rise from the same
 painted lake as in Ascent. Each chapter returns to the star before the next takes
 its place. The editor compares the whole shore, the light and its movement on the
 following frame. All time codes remain on the 25 fps clock. A short equal-power
@@ -327,7 +327,7 @@ calls for review. These are editing thresholds for this series.
 
 ## Assemble the portable edition
 
-After printing both languages for all 18 films, run
+After printing both languages for all 19 films, run
 
 ```sh
 node tools/guide.js
@@ -386,9 +386,9 @@ With `--print` it also puts the checked handouts in `Kino/Programm-DE.pdf` and
 embedded chapter markers in the final MP4s.
 
 The guide includes a spoken transcript, timed chapter links, readings, source notes, three
-charts and an illustrated glossary of 24 terms. On the page for film 17 the viewer can fly the
+charts and an illustrated glossary of 24 terms. On the page for film 18 the viewer can fly the
 falcon from the film. The guide packages `works/starlings/` with its font and notices in
-`17-selbst-fliegen.html`. This offline copy uses the selected language and needs WebGL 2.
+`18-selbst-fliegen.html`. This offline copy uses the selected language and needs WebGL 2.
 `Daten/Kaufkraft.csv` compares the dollar and bitcoin over the same ten years using the
 December 31 Bitstamp close and the December US CPI-U in 2015 and 2025. The numerical tests
 reconstruct the price ratio from 3,653 daily log returns in `Daten/Tagesbewegungen.csv`.
@@ -406,7 +406,7 @@ spoken passage. The library test opens the portable shelf directly from disk on 
 The playthrough test starts the series once per language and screen. It seeks to a long caption
 and the ending of every film. Each real end must carry the volume, playback speed and subtitle
 choice through to the next film. In fullscreen a single video element must stay in
-fullscreen across all 17 cuts. Some browsers expose both the MP4 subtitle stream
+fullscreen across all 18 cuts. Some browsers expose both the MP4 subtitle stream
 and the portable WebVTT track. The library test simulates a viewer choosing the
 embedded track, followed by the browser clearing both when it opens a new file.
 It also simulates a failed file read and two language changes before the first file loads. The reader's link must still

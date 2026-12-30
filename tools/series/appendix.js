@@ -3,7 +3,7 @@ import { prices, oven, inBasket, postage, letters, missingCents } from "../../sr
 import { cashbook, days } from "../../src/breaks/figures.js";
 import { baskets, bitcoin, crossing, decade, euros, saved, tools } from "../../src/morning/measure.js";
 
-export function appendix({ de, extras, extraKeys, page, heading, link, passage }) {
+export function appendix({ de, extras, extraKeys, page, heading, link, passage, count }) {
   const num = (n, digits = 1) => n.toLocaleString(de ? "de-DE" : "en-GB", { minimumFractionDigits: digits, maximumFractionDigits: digits });
   const diagram = (id, label, values, start, top, tags, unit, step = 1) => {
     const w = 720, h = 234, left = 54, width = 632, base = 193, height = 145;
@@ -34,7 +34,7 @@ export function appendix({ de, extras, extraKeys, page, heading, link, passage }
         }).join("")}
       </svg></figure>`;
   };
-  const make = (i, intro, picture, paragraphs, references) => page(extraKeys[i], 21 + i,
+  const make = (i, intro, picture, paragraphs, references) => page(extraKeys[i], count + 3 + i,
     heading("ABC"[i], de ? "Rechenwege" : "The numbers") +
     `<h2>${extras[i]}</h2><p class="lead">${intro}</p>${picture}
       <div class="explain">${paragraphs.map(([title, text]) => `<div><h3>${title}</h3><p>${text}</p></div>`).join("")}</div>
@@ -110,6 +110,6 @@ export function appendix({ de, extras, extraKeys, page, heading, link, passage }
       ["Two separate paths", `At €${euros.wage} an hour, Ida needs another ${saved} minutes to earn the missing €${euros.short}. In the bitcoin example, she has €${bitcoin.savings} after costs. She saves that extra work and has €${bitcoin.left} left. The reserve does not count as a second saving of working time.`],
       ["One observed decade", `At year-end 2015 and 2025, one bitcoin cost US$${num(start.usd, 2)} and US$${num(end.usd, 2)} on Bitstamp. US CPI rose from ${num(start.cpi, 3)} to ${num(end.cpi, 3)}. In terms of that basket a dollar retained ${num(power.dollar * 100)}% of its purchasing power. A bitcoin bought ${num(power.btc, 2)} times as much. These are two dates before costs and tax. Ida’s euro amounts are fictional.`],
       ["Whose morning?", `Ten crossings save Nora ${crossing(10).saved} minutes. For the village we must also count design, construction and upkeep. Nora decides whether to sleep in, care for someone or build something of her own.`],
-    ], at("morning", "18") + passage("morning", "choice", de ? "Idas Wahl" : "Ida’s choice") + passage("drop", "unit", de ? "Das Preisschild" : "The price tag"));
+    ], at("morning", "19") + passage("morning", "choice", de ? "Idas Wahl" : "Ida’s choice") + passage("drop", "unit", de ? "Das Preisschild" : "The price tag"));
   return a + b + c;
 }

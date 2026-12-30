@@ -1,6 +1,6 @@
 # Die 39 Minuten
 
-**Eine Filmreihe von bitsperity für Ascent · 18 Kurzfilme auf Deutsch und Englisch**
+**Eine Filmreihe von bitsperity für Ascent · 19 Kurzfilme auf Deutsch und Englisch**
 
 Vom Küchenfenster aus kann Nora die Backstube sehen. Der Weg dorthin dauert vierzig Minuten.
 Zwischen beiden liegt eine Schlucht. Nora zeichnet einen Steg und schickt die Skizze an ihre Nachbarn.
@@ -15,9 +15,9 @@ Für die lokale Vorführung mit Ascent im Inhaltsrepository einmal `npm ci` mit 
 ausführen. Dann `npm run series` starten und die angezeigte lokale Adresse öffnen. Die Reihe läuft
 in der geschützten Ascent-Ansicht. Sie folgt der Sprache des Browsers. Mit `?language=de` oder
 `?language=en` lässt sich die Sprache vorgeben. Für einen einzelnen Film genügt zum Beispiel
-`npm run show works/drop`.
+`npm run show works/wave`. Über `?film=wave&language=de` beginnt die Reihe bei Film 15.
 
-Die 18 Filme laufen nach dem Start ohne Aufgabe, Abstimmung oder Eingabe weiter. Wer möchte, kann
+Die 19 Filme laufen nach dem Start ohne Aufgabe, Abstimmung oder Eingabe weiter. Wer möchte, kann
 anhalten, den gesprochenen Text nachlesen, einzelne Stellen nachhören und eine Quelle öffnen.
 Die Einstellung für reduzierte Bewegung im Betriebssystem gilt auch für die Ascent-Filme. In
 Film 13 wird der Lichtblitz dann zu einem langsameren Leuchten.
@@ -29,10 +29,10 @@ man das Gerät während des Films, läuft die Aufnahme ununterbrochen weiter. Im
 wählt Ascent die Kamera und setzt die Beschriftung für ein schmales Bild neu. Beide Aufnahmen
 haben dieselbe Tonspur und dieselben zuschaltbaren Untertitel.
 Im Ordner `Filme/Kino` liegt die Geschichte je Sprache in einer durchgehenden Fassung.
-Über dem See vereinen sich 18 Lichter zum Stern. Jedes Kapitel kehrt zu ihm zurück.
+Über dem See vereinen sich 19 Lichter zum Stern. Jedes Kapitel kehrt zu ihm zurück.
 An diesen Stellen verbinden sich die Ufergeräusche. Die Stimmen bleiben in ihrer
 ursprünglichen Lautstärke. Mit einem Videoplayer, der Kapitel unterstützt, kann man
-direkt zu jeder der 18 Geschichten springen. Die 39 Minuten im Titel sind Noras
+direkt zu jeder der 19 Geschichten springen. Die 39 Minuten im Titel sind Noras
 gewonnene Wegzeit. Im Programm der jeweiligen Sprache steht die tatsächliche Spielzeit.
 
 Für eine Vorführung unterwegs reichen zwei Dateien aus `Filme/Kino`. Kopiere
@@ -40,15 +40,15 @@ Für eine Vorführung unterwegs reichen zwei Dateien aus `Filme/Kino`. Kopiere
 HTML-Datei. Sie enthält ein Programmblatt mit Kapiteln, Untertiteln, Quellen und Abspann.
 Der Film läuft bis zum Ende durch. Die englischen Dateien heißen `The-39-Minutes.mp4`
 und `The-39-Minutes.html`. Für eine gemeinsame Vorführung liegen `Programm-DE.pdf` und
-`Programme-EN.pdf` bereit. Auf einem Blatt stehen alle 18 Fragen und die Anfangszeiten
+`Programme-EN.pdf` bereit. Auf einem Blatt stehen alle 19 Fragen und die Anfangszeiten
 in der jeweiligen Kinofassung.
 
 In Film 13 sind helle Blitze zu sehen. Die HTML-Fassung des Begleitbuchs führt direkt an die besprochenen
-Stellen. In der Filmübersicht und im Begleitbuch findest du bei Film 17 den Link „Den Falken
+Stellen. In der Filmübersicht und im Begleitbuch findest du bei Film 18 den Link „Den Falken
 selbst steuern“. Er öffnet das Ascent-Spiel „Such dir einen aus“ auch ohne Netz.
 Im Bilderwörterbuch führen 24 Begriffe zurück
 zu den entsprechenden Kapiteln.
-Für den Druck gibt es je Sprache ein eigenes Buch mit 28 Seiten. Die Produktionsunterlagen im
+Für den Druck gibt es je Sprache ein eigenes Buch mit 29 Seiten. Die Produktionsunterlagen im
 Abspann enthalten ein Tonprotokoll und vier Bilder zu jeder Sprechpassage. Der Ordner `Filme` wird lokal aus den
 Werken [hergestellt und geprüft](../tools/PRINTS.md). Im Git-Repository liegen die Ascent-Werke
 mit allen für die Wiedergabe erforderlichen Medien.
@@ -81,10 +81,11 @@ mit allen für die Wiedergabe erforderlichen Medien.
 
 | Film | Was sichtbar wird |
 | --- | --- |
-| [15 · Wer hat das geplant?](../src/pencil) | Eine Werkstatt spart zwei Bretter pro 1.000 Stifte. Eine Nachbarin macht über Wave die fehlende Rechnung des Dorfs sichtbar. |
-| [16 · Gib ihr Gewicht](../src/gravity) | Wie viel Platz wäre beim letzten Hochwasser unter dem Steg geblieben? Mira findet Noras Idee auf Horizon und liefert ein Modell. Die zweite Zeichnung zeigt den Abstand. |
-| [17 · Greif hinein](../src/dont-read) | Wie würdest du als Falke durch den Schwarm fliegen? Das Papier wird zum Berg. Hinter jedem Licht lässt sich auf Ascent ein anderes Werk entdecken. |
-| [18 · Am Morgen](../src/morning) | Fünf Stunden arbeiten, Geld zurücklegen und später noch einmal 75 Minuten arbeiten. Zwei Uhren zeigen, wann Bitcoin Ida Zeit schenken kann. Nora gewinnt 39 Minuten pro Weg. |
+| [15 · Eine Nacht für die Sterne](../src/wave) | Wie verabredet man sich mit einer Stadt? Auf Wave markiert das Theater Orion zwei Wörter im Vorschlag der Nachbarn. Um Mitternacht zeigt sich an der Treppe, was der Einwand bewirkt hat. |
+| [16 · Wer hat das geplant?](../src/pencil) | Eine Werkstatt spart zwei Bretter pro 1.000 Stifte. Eine Nachbarin macht über Wave die fehlende Rechnung des Dorfs sichtbar. |
+| [17 · Gib ihr Gewicht](../src/gravity) | Wie viel Platz wäre beim letzten Hochwasser unter dem Steg geblieben? Mira findet Noras Idee auf Horizon und liefert ein Modell. Die zweite Zeichnung zeigt den Abstand. |
+| [18 · Greif hinein](../src/dont-read) | Wie würdest du als Falke durch den Schwarm fliegen? Das Papier wird zum Berg. Hinter jedem Licht lässt sich auf Ascent ein anderes Werk entdecken. |
+| [19 · Am Morgen](../src/morning) | Fünf Stunden arbeiten, Geld zurücklegen und später noch einmal 75 Minuten arbeiten. Zwei Uhren zeigen, wann Bitcoin Ida Zeit schenken kann. Nora gewinnt 39 Minuten pro Weg. |
 
 ## Vom Regiebuch zu den Filmen
 
@@ -96,12 +97,25 @@ oder für einen Spaziergang verwenden. Sie muss niemandem erklären, warum sie h
 
 - [**Moonstone**](https://github.com/Bitsperitybtc/umbrel-community-app-store/blob/master/bitsperity-moonstone/umbrel-app.yml) · Nora behält ihren geheimen Schlüssel zu Hause. Sie erlaubt einer Schreib-App, kurze Beiträge unterschreiben zu lassen. Wer diese Erlaubnis nach dem Gruß zurücknimmt, verhindert die nächste Unterschrift. Der erste Gruß bleibt gültig.
 - [**Beacon**](https://github.com/Bitsperitybtc/umbrel-community-app-store/blob/master/bitsperity-beacon/umbrel-app.yml) · Nora bringt die Kopie eines Beitrags von ihrem Telefon auf einen eigenen Rechner. Erst als Jonas das Foto selbst beisteuert, kann sie beides sichern und später offline öffnen.
-- **Wave** · Eine Nachbarin will wissen, wer die Kosten für schmutziges Wasser trägt. In dieser Vorschau kann sie von ihrem Einwand zur Zusage der Werkstatt zurückkehren. Die Werkstatt will einen Filter testen. Das Ergebnis steht aus.
+- [**Wave**](https://github.com/Bitsperitybtc/umbrel-community-app-store/blob/master/bitsperity-wave/umbrel-app.yml) · In Manhattan wollen Nachbarn für eine Stunde die Sterne sehen. Wenn alle Außenlichter ausgehen, liegt auch die Theatertreppe im Dunkeln. Auf der Karte kann eine Gruppe in London nachlesen, wie sich der Vorschlag durch diese Frage geändert hat, wer welche Aufgabe übernommen hat und was das Theater am Morgen berichtet. Zurück im Tal stellt eine Nachbarin im nächsten Film eine Frage zur Rechnung der Werkstatt. Die Werkstatt sagt einen Filtertest zu. Das Ergebnis steht noch aus.
 - [**Horizon**](https://github.com/Bitsperitybtc/umbrel-community-app-store/blob/master/bitsperity-horizon/umbrel-app.yml) · Auf Noras Skizze scheint immer die Sonne. Beim letzten Hochwasser wäre der Fluss viel näher am Steg gewesen. Auf Horizon findet die Ingenieurin Mira die Idee und bietet ein digitales Modell an. Erst der zweite Entwurf zeigt den ungefähren Abstand. Die beiden können diese Fassung prüfen. Für den Bau braucht es eigene Messungen und Berechnungen vor Ort.
 - [**Ascent**](https://github.com/Bitsperitybtc/umbrel-community-app-store/blob/master/bitsperity-ascent/umbrel-app.yml) · Ein Schwarm weicht einem Falken aus. Du willst wissen, wie die Vögel auf dich reagieren. Die Buchseite wird zum Berg. Hinter einem Licht liegt das [Spiel mit den Staren](../works/starlings). Dort steuerst du den Falken. Das Spiel kannst du über einen Link weitergeben.
 
 Die Oberflächen der Anwendungen sind für die Geschichte gezeichnet. Die Filme erteilen
 keine echten Berechtigungen, vergeben keine Aufträge und lösen keine Zahlungen aus.
+
+### Eine Nacht in Manhattan
+
+Das Theater Orion, die Nacht und die Beiträge auf der Karte sind erfunden. Die Gruppe spricht für sich.
+Jedes Haus entscheidet selbst, welche Beleuchtung es ausschaltet. Das Foto im Bericht zeigt genau
+einen Augenblick. Wie lange der Schriftzug dunkel blieb, erfahren wir vom Theater.
+
+Der Himmel über der Stadt wird durch [Streulicht](https://www.nps.gov/subjects/nightskies/lightpollution.htm)
+heller. Wie viele Sterne tatsächlich sichtbar wären, hängt unter anderem von Wetter, anderen Lichtquellen
+und der Anpassung der Augen an die Dunkelheit ab. Für den Blick vom Dach berechnet der Film aus dem
+[Bright Star Catalogue](https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50) einen Winterhimmel über New York.
+Die drei Sterne im [Gürtel des Orion](https://science.nasa.gov/asset/hubble/orion-constellation/) heißen
+Alnitak, Alnilam und Mintaka.
 
 ### Wann wird aus Bitcoin Geld?
 
@@ -226,7 +240,7 @@ ist? Die Blätter „Kreditrate“ und „Lebenszeit“ rechnen diese Fragen get
 
 Zeit kann auch anderen zugutekommen. Wer Rücklagen hat, kann an einem längeren Vorhaben
 arbeiten. Für das Tal zählen neben den 39 Minuten pro Überquerung auch die Stunden für
-Planung, Bau und Pflege. In Film 15 hat die Rechnung der Werkstatt ebenfalls eine Grenze.
+Planung, Bau und Pflege. In Film 16 hat die Rechnung der Werkstatt ebenfalls eine Grenze.
 Das Sägewerk spart zwei Bretter zu je 18 € und braucht 24 € zusätzliche Arbeit. Die Ersparnis
 gegenüber dem bisherigen Zuschnitt beträgt 12 €. Die Reinigung des Flusses bezahlt das Dorf.
 

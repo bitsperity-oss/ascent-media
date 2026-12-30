@@ -27,9 +27,9 @@ try {
     const active = page.locator("main:visible");
     assert.equal(await active.count(), 1);
     assert.equal(await active.getAttribute("lang"), language);
-    assert.equal(await active.locator(".page").count(), 28);
+    assert.equal(await active.locator(".page").count(), 29);
     assert.equal(await active.locator(".lexicon dt").count(), 24);
-    assert.equal(await active.locator(".film").count(), 18);
+    assert.equal(await active.locator(".film").count(), 19);
     const markers = Object.values(scenes).flatMap(scene => scene.moments.map(row => row[language === "de" ? 1 : 2]));
     const labels = await active.locator(".markers > *").evaluateAll(items => items.map(item => {
       const copy = item.cloneNode(true);
@@ -150,7 +150,7 @@ try {
     });
     const data = await page.pdf({ path: `${output}/${title}.pdf`, printBackground: true, tagged: true, preferCSSPageSize: true, outline: true });
     const pages = data.toString("latin1").match(/\/Type\s*\/Page\b/g)?.length;
-    if (pages !== 28) faults.push([language, pages, "pages"]);
+    if (pages !== 29) faults.push([language, pages, "pages"]);
     console.log(title, pages, "pages", Math.ceil(data.length / 1e3), "KB");
     await page.close();
   }

@@ -26,7 +26,7 @@ try {
     if (print) assert.equal(report.compared, report.frames);
     const video = pathToFileURL(report.file).href;
     const pageURL = video.replace(/\.mp4$/, ".html");
-    assert(study || report.chapters.length === 18);
+    assert(study || report.chapters.length === 19);
     for (const phone of [false, true]) {
       const viewport = phone ? { width: 360, height: 800 } : { width: 1360, height: 850 };
       const prefix = output + "/" + language + (phone ? "-phone" : "-wide");
@@ -88,7 +88,7 @@ try {
           [...e.track.cues].map(cue => [cue.startTime, cue.endTime, cue.text])));
         assert.equal(stamps[0].length, report.captions.count);
         assert.deepEqual(stamps[1], report.chapters.map(row => [+row.start_time, +row.end_time, row.tags.title]));
-        const samples = study ? [1, 0] : phone ? [11, 0, 13, 17, 10] : at.map((_, n) => n);
+        const samples = study ? [1, 0] : phone ? [11, 0, 13, 14, 18, 10] : at.map((_, n) => n);
         for (const index of samples) {
           await jump.nth(index).click();
           await page.waitForFunction(t => {

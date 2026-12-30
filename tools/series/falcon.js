@@ -1,11 +1,11 @@
-// The link in film 17 opens the very work shown on the mountain. Bundle
+// The link in film 18 opens the very work shown on the mountain. Bundle
 // its existing module tree for file:// screenings, including font and notices.
 // There is no Ascent host here. Only pass along the reader's chosen language.
 import assert from "node:assert/strict";
 import { readFile, writeFile } from "node:fs/promises";
 import { build } from "esbuild";
 
-export const flight = "17-selbst-fliegen.html";
+export const flight = "18-selbst-fliegen.html";
 
 export async function packFlight(folder) {
   const src = "works/starlings/";
@@ -21,7 +21,7 @@ const readerLanguages = language === "de" || language === "en" ? [language] : na
   const credits = [
     "Such dir einen aus · Pick One · © 2026 bitsperity",
     "https://github.com/bitsperity-oss/ascent-media/tree/main/works/starlings",
-    "For film 17, scripts and font bundled for offline use with language selection from the reader.",
+    "For film 18, scripts and font bundled for offline use with language selection from the reader.",
     await read("LICENSE"), await read("LICENSE-CONTENTS"),
     "Young Serif · The Young Serif Project", await read(src + "fonts/OFL.txt"),
   ].join("\n\n");

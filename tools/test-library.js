@@ -78,7 +78,7 @@ try {
       await page.evaluate(() => document.fonts.ready);
       const cards = page.locator("a[data-film]");
       const count = await cards.count();
-      assert(proof ? count > 0 : count === 18);
+      assert(proof ? count > 0 : count === 19);
       const checkCards = async (language) => {
         assert.equal(await page.getAttribute("html", "lang"), language);
         const shown = await cards.evaluateAll(links => links.map(link => [link.dataset.film, link.querySelector("p").textContent]));
@@ -88,8 +88,9 @@ try {
           assert.equal(text, summary[language], name + " · " + language);
         }
         if (!proof) {
+          assert.deepEqual(shown.slice(13).map(([name]) => name), ["hers", "wave", "pencil", "gravity", "dont-read", "morning"]);
           const game = page.locator("a[data-film=dont-read] + a.flight");
-          assert.equal(await game.getAttribute("href"), (copy ? "17-selbst-fliegen.html?language=" : "?film=starlings&language=") + language);
+          assert.equal(await game.getAttribute("href"), (copy ? "18-selbst-fliegen.html?language=" : "?film=starlings&language=") + language);
           assert.equal(await game.innerText(), language === "de" ? "Den Falken selbst steuern" : "Fly the falcon yourself");
           assert((await game.boundingBox()).height >= 44);
         }
@@ -99,7 +100,7 @@ try {
       await page.waitForTimeout(600);
       await snap("01-start");
       if (!proof) {
-        for (const [i, total] of [[1, 6], [2, 8], [3, 4], [0, 18]]) {
+        for (const [i, total] of [[1, 6], [2, 8], [3, 5], [0, 19]]) {
           await page.locator("#filters button").nth(i).click();
           assert.equal(await cards.count(), total);
         }
@@ -128,7 +129,7 @@ try {
         await page.locator("#library").waitFor();
         await checkCards("de");
         assert(await flight.evaluate(link => document.activeElement === link));
-        assert.equal(await cards.count(), 18);
+        assert.equal(await cards.count(), 19);
       }
       await cards.first().scrollIntoViewIfNeeded();
       // Do not block on lazy thumbnails many rows below a phone viewport.
@@ -248,7 +249,7 @@ try {
         }
         await page.waitForFunction(({ number, name, local }) => {
           const selected = new URLSearchParams(local ? location.hash.slice(1) : location.search);
-          return document.querySelector("#position").textContent === number + " / 18" && selected.get("film") === name;
+          return document.querySelector("#position").textContent === number + " / 19" && selected.get("film") === name;
         }, { number: nextNumber, name: nextName, local: !!copy });
         await ready(true);
         if (copy && bilingual) assert.deepEqual(await page.locator("video").evaluate(video =>
@@ -260,7 +261,23 @@ try {
       await page.click("#all");
       await page.locator("#library").waitFor();
       assert(await page.isHidden("#player"));
-      // The game is optional. Ending 17 advances to 18 and that is the last film.
+      // Check the two cuts surrounding the first film of the third part,
+      // including a fresh audio context for each new Ascent window.
+      if (!copy) {
+        await page.locator("a[data-film=hers]").click();
+        await ready();
+        for (const [number, name] of [["15", "wave"], ["16", "pencil"]]) {
+          const view = await (await page.waitForSelector("#stage iframe")).contentFrame();
+          await view.evaluate(() => { void ascent.finished(); });
+          await page.waitForFunction(name => new URLSearchParams(location.search).get("film") === name, name);
+          await ready();
+          assert.equal(await page.innerText("#position"), number + " / 19");
+          await snap("05-" + name);
+        }
+        await page.click("#all");
+        await page.locator("#library").waitFor();
+      }
+      // The game is optional. Ending 18 advances to 19 and that is the last film.
       if (!copy && !phone) {
         await page.locator("a[data-film=dont-read]").click();
         await ready();
@@ -268,7 +285,7 @@ try {
         await view.evaluate(() => { void ascent.finished(); });
         await page.waitForFunction(() => new URLSearchParams(location.search).get("film") === "morning");
         await ready();
-        assert.equal(await page.innerText("#position"), "18 / 18");
+        assert.equal(await page.innerText("#position"), "19 / 19");
         assert(await page.isDisabled("#next"));
         await page.click("#all");
         await page.locator("#library").waitFor();
@@ -331,7 +348,7 @@ try {
         const locale = phone ? "en" : "de";
         const play = page.locator("#" + locale + "-dont-read .cross a");
         const flight = await play.getAttribute("href");
-        assert.equal(flight, "17-selbst-fliegen.html?language=" + locale);
+        assert.equal(flight, "18-selbst-fliegen.html?language=" + locale);
         await page.goto(path(flight));
         await page.locator("canvas[aria-label]").waitFor();
         assert.equal(await page.title(), phone ? "Pick One" : "Such dir einen aus");

@@ -11,7 +11,8 @@ import { scenes } from "./series/scenes.js";
 
 const json = async file => JSON.parse(await readFile(file, "utf8"));
 const names = Object.keys(fieldnotes);
-assert.equal(names.length, 18);
+assert.equal(names.length, 19);
+assert.deepEqual(names.slice(13), ["hers", "wave", "pencil", "gravity", "dont-read", "morning"]);
 assert.deepEqual(Object.keys(scenes), names);
 assert.deepEqual(Object.keys(direction), names);
 

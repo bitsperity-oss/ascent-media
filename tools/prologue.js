@@ -1,4 +1,4 @@
-// The continuous screening opens on the same lake as the 18 films.
+// The continuous screening opens on the same lake as the 19 films.
 // Draw this one short passage at the film clock. The star settles where
 // the first film will pick it up. No page, font or image is read online.
 import { chromium } from "playwright";
@@ -38,8 +38,8 @@ try {
     const centre = 960, summit = 1080 * .42, water = 1080 * .599;
     const veil = c.createLinearGradient(0, 0, 0, 1080);
     for (const [a, b] of [[0, "#03101eb3"], [.34,"#0719299c"], [.56,"#09162417"], [.73, "#05192c33"], [1, "#03101eb3"]]) veil.addColorStop(a,b);
-    const sparks = Array.from({ length: 18 }, (_, i) => {
-      const x = (i - 8.5) / 8.5;
+    const sparks = Array.from({ length: 19 }, (_, i) => {
+      const x = (i - 9) / 9;
       return { x, phase: i * 4.183, size: 6 + 4 * sin(i * 5.3) ** 2, delay: 1.16 * Math.abs(x) + .25 * sin(i), depth: .23 + .66 * cos(8 * i) ** 2 };
     });
     function fleck(x, y, r, a, reflected) {
@@ -116,9 +116,9 @@ try {
       // The programme has a live, accessible warning below the player.
       // Keep the text in the film itself when it travels without that page.
       if (poster) {
-        words(de ? "18 KAPITEL" : "18 CHAPTERS", 880, "500 36px Plex", "#ffe5b6", 6.5, note);
+        words(de ? "19 KAPITEL" : "19 CHAPTERS", 880, "500 36px Plex", "#ffe5b6", 6.5, note);
       } else {
-        words(de ? "18 KAPITEL" : "18 CHAPTERS", 847, "500 27px Plex", "#ffe5b6", 5.7, note);
+        words(de ? "19 KAPITEL" : "19 CHAPTERS", 847, "500 27px Plex", "#ffe5b6", 5.7, note);
         words(de ? "In Kapitel 13 sind helle Blitze zu sehen." : "Chapter 13 contains bright flashes.",
           914, "420 29px Plex", "#d4e5e2", .1, note);
       }

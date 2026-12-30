@@ -81,7 +81,7 @@ const entries = [
       [12, "Schuldendeflation", "Debt deflation",
         "Fallen Preise und Einnahmen, können feste Raten schwerer zu bezahlen sein. Um zu zahlen, verkaufen viele gleichzeitig oder bestellen weniger. Das kann die Preise weiter drücken.",
         "Falling prices and income can make fixed payments harder to cover. Many people may sell at once or cut spending to pay their debts. That can push prices down further."],
-      [18, "Kaufkraft", "Purchasing power",
+      [19, "Kaufkraft", "Purchasing power",
         "Wie viel Arbeit steckt im Hobel? Bei 20 Euro je Stunde sind es erst fünf Stunden. Ein neuer Preis von 125 Euro macht daraus sechs Stunden und eine Viertelstunde.",
         "How many hours of work does the plane cost? At €20 an hour it takes five hours at first. The new price of €125 takes six and a quarter hours."],
     ],
@@ -120,7 +120,7 @@ export const firstPlate = entries[0].key;
 export function glossary({ de, records, page, heading, link, escape }) {
   const language = de ? "de" : "en", j = de ? 0 : 1;
   const title = de ? "Bilderwörterbuch" : "Illustrated glossary";
-  const nav = entries.map(({ key }, i) => link(key, String(24 + i))).join(" &nbsp; ");
+  const nav = entries.map(({ key }, i) => link(key, String(records.length + 6 + i))).join(" &nbsp; ");
   return entries.map(({ key, title: question, lead, terms }, index) => {
     assert.equal(terms.length, 6);
     const list = terms.map(([n, name, enName, meaning, enMeaning]) => {
@@ -129,7 +129,7 @@ export function glossary({ de, records, page, heading, link, escape }) {
       const ref = `<a href="#${language}-${item.name}" aria-label="Film ${item.number} · ${escape(item.work.title[language])}">${item.number}</a>`;
       return `<div><dt>${de ? name : enName} ${ref}</dt><dd>${escape(de ? meaning : enMeaning)}</dd></div>`;
     });
-    return page(key, 24 + index,
+    return page(key, records.length + 6 + index,
       heading("D", title, nav) + `<h2>${question[j]}</h2><p class="lead">${lead[j]}</p>`
         + plate(key, language)
         + `<dl>${list.join("")}</dl><p class="legend">${de

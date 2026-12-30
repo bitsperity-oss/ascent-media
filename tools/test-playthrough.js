@@ -53,7 +53,7 @@ async function run(language, phone) {
           && video.querySelector("track") && document.querySelector("#loading").hidden;
       }, new URL(path, url).href, { timeout: 45000 });
       assert.equal(await page.getAttribute("video", "title"), item.title);
-      assert.equal(await page.textContent("#position"), item.number + " / 18");
+      assert.equal(await page.textContent("#position"), item.number + " / 19");
       assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get("film"), item.name);
       if (i === 0) {
         if (fullscreen) {

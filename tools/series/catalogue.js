@@ -21,7 +21,7 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
     },
   };
 
-  // Navigation also knows the game from film 17. Only films count toward
+  // Navigation also knows the falcon game. Only films count toward
   // chapter numbers and running time. Autoplay stays on the film list.
   const works = [...films, ...films.flatMap(film => film.game ? [film.game] : [])];
   const $ = (selector) => document.querySelector(selector);
@@ -117,7 +117,7 @@ export function startSeries({ films, openFilm, paint, total = films.length, port
         const complete = $("#cinema");
         complete.hidden = false;
         complete.href = cinema[language].programme;
-        complete.textContent = language === "de" ? "Alle 18 Kapitel als ein Film" : "All 18 chapters in one film";
+        complete.textContent = language === "de" ? `Alle ${films.length} Kapitel als ein Film` : `All ${films.length} chapters in one film`;
         complete.setAttribute("aria-describedby", "light");
       }
       credits.href = "Abspann.html?language=" + language;

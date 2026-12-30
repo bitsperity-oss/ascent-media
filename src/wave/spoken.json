@@ -1,0 +1,182 @@
+{
+ "de": {
+  "stars": {
+   "line": "Wann hast du zum letzten Mal die Sterne gesehen?",
+   "seconds": 2.75
+  },
+  "turn": {
+   "line": "Schau mal, der da. Der biegt gerade links ab.",
+   "seconds": 3.06
+  },
+  "cab": {
+   "line": "Das ist ein Taxi. Wir schauen von oben auf Manhattan.",
+   "seconds": 2.73
+  },
+  "up": {
+   "line": "Und jetzt schau nach oben. Das Licht der Stadt hellt den Himmel so auf, dass man die Sterne kaum noch sieht.",
+   "seconds": 5.88
+  },
+  "city": {
+   "line": "Dein eigenes Licht kannst du ausmachen. Aber wie verabredet man sich dazu mit einer ganzen Stadt?",
+   "seconds": 5.8
+  },
+  "plan": {
+   "line": "Stell dir vor, ein paar Nachbarn in New York würden gern von ihren Dächern aus die Sterne sehen. Sie haben eine Idee und stellen sie auf Wave vor.",
+   "seconds": 8.19
+  },
+  "wave": {
+   "line": "Wave ist eine App, mit der Menschen gemeinsam Lösungen finden. Du wählst auf der Karte einen Ort. Wer dort nachschaut, findet deinen Vorschlag.",
+   "seconds": 9.0
+  },
+  "first": {
+   "line": "Der hier lautet so. „Lasst uns am Freitag um Mitternacht für eine Stunde alle Außenlichter ausschalten.“",
+   "seconds": 5.6
+  },
+  "door": {
+   "line": "Ein paar Straßen weiter markiert das Team vom Theater Orion zwei Wörter. „Alle Außenlichter.“",
+   "seconds": 5.26
+  },
+  "steps": {
+   "line": "„Um die Zeit kommt unser Publikum aus dem Saal. Wie sollen die Leute die Stufen sehen?“",
+   "seconds": 5.18
+  },
+  "anchor": {
+   "line": "Die Frage bleibt an diesen Wörtern hängen. Auch nach hundert Antworten siehst du noch genau, was das Theater ändern möchte.",
+   "seconds": 6.05
+  },
+  "edit": {
+   "line": "Die Nachbarn schreiben eine neue Fassung. „Wir schalten die Leuchtreklame und die Fassadenbeleuchtung aus. Wege und Eingänge bleiben hell.“",
+   "seconds": 8.15
+  },
+  "agree": {
+   "line": "Das Theater und die Nachbarn stimmen dieser Fassung zu. Jedes Haus entscheidet selbst, ob es mitmacht.",
+   "seconds": 5.29
+  },
+  "promise": {
+   "line": "Aber auch tausend Leute, die Ja sagen, machen noch kein einziges Licht aus.",
+   "seconds": 4.81
+  },
+  "hands": {
+   "line": "Auf Wave siehst du, wer was übernimmt. Die Läden in der Straße kümmern sich um ihre Reklame. Das Theater verspricht, die Buchstaben über dem Eingang auszuschalten.",
+   "seconds": 9.07
+  },
+  "midnight": {
+   "line": "Freitag. Mitternacht.",
+   "seconds": 1.87
+  },
+  "report": {
+   "line": "Am Morgen hängt das Theater ein Foto an seine Zusage. Die Schrift war eine Stunde lang aus. Jede einzelne Stufe blieb beleuchtet.",
+   "seconds": 7.72
+  },
+  "elsewhere": {
+   "line": "Jetzt entdeckt jemand in London den Vorschlag auf der Karte. Dort stehen beide Fassungen, die Frage nach den Stufen und was das Theater daraus gemacht hat.",
+   "seconds": 8.43
+  },
+  "choice": {
+   "line": "In London will eine Gruppe es am Fluss versuchen. In Sydney erst mal in einer einzigen Straße. Jeder Ort kann die Idee für sich abwandeln.",
+   "seconds": 8.27
+  },
+  "back": {
+   "line": "Komm noch mal mit auf das Dach in New York. Kurz nach Mitternacht.",
+   "seconds": 3.44
+  },
+  "three": {
+   "line": "Siehst du die drei Sterne in einer Reihe? Das ist der Gürtel des Orion.",
+   "seconds": 4.29
+  },
+  "again": {
+   "line": "Diesmal schauen wir nach oben.",
+   "seconds": 1.21
+  }
+ },
+ "en": {
+  "stars": {
+   "line": "When was the last time you saw the stars?",
+   "seconds": 2.55
+  },
+  "turn": {
+   "line": "Watch that one. It just turned left.",
+   "seconds": 2.76
+  },
+  "cab": {
+   "line": "It’s a taxi. We’re looking down at Manhattan.",
+   "seconds": 2.8
+  },
+  "up": {
+   "line": "Now look up. So much light spills into the sky that the stars are hard to see.",
+   "seconds": 6.42
+  },
+  "city": {
+   "line": "You can turn off your own light. How do you get a whole city to join you?",
+   "seconds": 5.15
+  },
+  "plan": {
+   "line": "Imagine a few neighbours in New York who’d love to see the stars from their rooftops. They put an idea on Wave.",
+   "seconds": 6.96
+  },
+  "wave": {
+   "line": "Wave is an app for working out what to do together. Pick a place on the map and people there can find your proposal.",
+   "seconds": 7.03
+  },
+  "first": {
+   "line": "Here’s theirs. “This Friday, let’s turn off all outdoor lights for an hour at midnight.”",
+   "seconds": 6.45
+  },
+  "door": {
+   "line": "A few blocks away, the crew at the Orion Theatre pick out three words. “All outdoor lights.”",
+   "seconds": 6.9
+  },
+  "steps": {
+   "line": "“That’s when our audience leaves. How will they see the steps?”",
+   "seconds": 4.15
+  },
+  "anchor": {
+   "line": "Their question stays with those words. Even after a hundred replies, you can still see exactly what the theatre wants to change.",
+   "seconds": 7.7
+  },
+  "edit": {
+   "line": "The neighbours write a new version. “Let’s switch off the signs and the lights on building fronts. Leave paths and entrances lit.”",
+   "seconds": 7.94
+  },
+  "agree": {
+   "line": "The theatre and the neighbours both back this version. Each building decides for itself whether to join in.",
+   "seconds": 6.66
+  },
+  "promise": {
+   "line": "But a thousand people saying yes won’t turn off a single light.",
+   "seconds": 4.53
+  },
+  "hands": {
+   "line": "On Wave, you can see who’s taking care of what. The shops along the street take on their signs. The crew at the Orion will turn off the letters above the door.",
+   "seconds": 9.7
+  },
+  "midnight": {
+   "line": "Friday. Midnight.",
+   "seconds": 1.36
+  },
+  "report": {
+   "line": "In the morning, the theatre posts a photo with its promise. The sign was dark for an hour. Every step stayed lit.",
+   "seconds": 8.45
+  },
+  "elsewhere": {
+   "line": "Now someone in London finds the proposal on the map. They can read both versions, the question about the steps and what the theatre did.",
+   "seconds": 8.47
+  },
+  "choice": {
+   "line": "In London a group wants to try it along the river. In Sydney, just one street. Each can change the plan to suit their own place.",
+   "seconds": 9.01
+  },
+  "back": {
+   "line": "Come back to that rooftop in New York. Just after midnight.",
+   "seconds": 4.61
+  },
+  "three": {
+   "line": "See those three stars in a row? That’s Orion’s Belt.",
+   "seconds": 4.6
+  },
+  "again": {
+   "line": "This time, we’re looking up.",
+   "seconds": 2.2
+  }
+ }
+}

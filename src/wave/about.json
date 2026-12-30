@@ -1,0 +1,20 @@
+{
+  "name": "wave",
+  "title": { "en": "A Night for the Stars", "de": "Eine Nacht für die Sterne" },
+  "summary": {
+    "en": "Could New York switch off its lights for an hour? A theatre has a question. On Wave, three words can change a whole neighbourhood’s plans.",
+    "de": "Kann New York für eine Stunde das Licht ausmachen? Ein Theater hat eine Frage. Auf Wave ändern zwei Wörter den Plan für ein ganzes Viertel."
+  },
+  "description": {
+    "en": "One of the stars takes a left turn. Far below us, the last show is about to end. What happens to the people on the steps if all the outdoor lights go out at midnight?\n\nAn imagined night in Manhattan. Follow one proposal on Wave from the first objection to a photograph the next morning. A film about how people can make a plan together and choose their own part in it.",
+    "de": "Einer der Sterne biegt links ab. Tief unter uns geht die letzte Vorstellung zu Ende. Was passiert auf der Theatertreppe, wenn um Mitternacht alle Außenlichter ausgehen?\n\nEine erfundene Nacht in Manhattan. Auf Wave folgen wir einem Vorschlag vom ersten Einwand bis zu einem Foto am nächsten Morgen. Wie können Menschen gemeinsam etwas planen und dabei selbst entscheiden, was sie beitragen?"
+  },
+  "kind": "film",
+  "place": ["Society", "Cooperation"],
+  "tags": ["wave", "bitsperity", "cooperation", "cities", "light pollution", "community", "New York", "Orion", "night sky", "three.js"],
+  "languages": ["en", "de"],
+  "preview": "preview.webp",
+  "minutes": 3.2,
+  "devices": ["phone", "desktop"],
+  "license": "MIT AND CC-BY-SA-4.0"
+}
