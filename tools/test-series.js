@@ -1,6 +1,6 @@
 // node tools/test-series.js [switch trade ...] after building. One locked window at a time, even on a small GPU.
 import assert from "node:assert/strict";
-import { spawn } from "node:child_process";
+import { showWork } from "./engine.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { chromium } from "playwright";
 import { written } from "../shared/together/figures.js";
@@ -219,7 +219,7 @@ try {
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });
-    const server = spawn(process.execPath, ["node_modules/@bitsperity/ascent-work/dist/cli.js", `works/${name}`, "--show", "--port", "0"], { stdio: ["ignore", "pipe", "inherit"] });
+    const server = showWork(`works/${name}`, { stdio: ["ignore", "pipe", "inherit"] });
     try {
       const address = await addressOf(server);
       await play(page, address, name, ["en", "de"]);

@@ -562,7 +562,7 @@ Die Klangkulisse bekommt mit Sound eigens erzeugte, einzeln mischbare Atmosphär
 
 ## Was aus dem bisherigen Stand wird
 
-**Aufgabenverteilung** · [ascent-work](https://github.com/bitsperity-oss/ascent-work/tree/57132930800fb4022da21a9ab1f8e43679849f42) ist das Werkzeug zum Prüfen und Anzeigen. Der untersuchte Stand ist `5713293`. Die Ausgangsfassung lag in [ascent-content](https://github.com/bitsperity-oss/ascent-content/tree/0603b8cd469c1d81c214863a007b10c1c72643b3) bei `0603b8c`. In beiden Repositories ergab die GitHub-Abfrage keine offenen Pull Requests. Vor Produktionsstart erneut prüfen.
+**Aufgabenverteilung** · Die [Ascent Engine](https://github.com/bitsperity-oss/ascent-template/tree/main/vendor) prüft und zeigt die Werke. Für die damalige Untersuchung wurde der Export `5713293` verwendet. Die [Ausgangsfassung der Filme](https://github.com/bitsperity-oss/ascent-template/tree/0603b8cd469c1d81c214863a007b10c1c72643b3) liegt im Verlauf von Ascent Template bei `0603b8c`.
 
 Alle 18 Titel von „Pass It On“ sind vorhanden. Drei sind intern als `story` klassifiziert. Die Metadaten ergeben rund 49 Minuten. Die endgültige Laufzeit ergibt sich nach dem Schnitt. Die übrigen elf Werke bleiben außerhalb dieser Überarbeitung.
 

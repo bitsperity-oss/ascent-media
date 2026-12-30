@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
 import { readWork } from "./read-work.js";
-import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-work/window";
+import { SHELL,SHELL_HEADERS,encodeParcel } from "@bitsperity/ascent-engine/window";
 import { load } from "../../vision/mathematik/plan.mjs";
 import { paper } from "./paper.js";
 import { localSheets,materials } from "./heft/serve.js";
@@ -13,7 +13,7 @@ import { yearInfo } from "./years.js";
 import { prepareTrials } from "./lernprobe/walks.js";
 import { prepare as prepareProbes } from "./primer/index.js";
 
-const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
+const sdk=import.meta.resolve("@bitsperity/ascent-engine/window");
 const root=fileURLToPath(new URL("../../works/",import.meta.url));
 const staticFiles=new Map([
   ["/",["text/html","./player.html"]],

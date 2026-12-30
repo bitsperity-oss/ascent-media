@@ -12,7 +12,7 @@
     "build": "node tools/build.js",
     "ci": "npm run build && npm run check && npm run test:dialogue && npm run test:examples && npm run test:sync",
     "check": "node tools/check.js works/*",
-    "show": "ascent-work --show",
+    "show": "ascent-engine --show",
     "look": "node tools/look.js",
     "preview": "node tools/preview.js",
     "series": "node tools/series.js",
@@ -41,7 +41,7 @@
     "math:tour": "node tools/math/studio-tour.js"
   },
   "devDependencies": {
-    "@bitsperity/ascent-work": "git+https://github.com/bitsperity-oss/ascent-work.git",
+    "@bitsperity/ascent-engine": "file:vendor/bitsperity-ascent-engine-0.1.1.tgz",
     "acorn": "8.19.2",
     "esbuild": "0.28.2",
     "playwright": "1.65.1"

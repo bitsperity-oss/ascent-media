@@ -3,12 +3,12 @@ import { readdir, readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { isWorkFile, pack } from "@bitsperity/ascent-work";
-import { encodeParcel, SHELL, SHELL_HEADERS } from "@bitsperity/ascent-work/window";
+import { isWorkFile, pack } from "@bitsperity/ascent-engine";
+import { encodeParcel, SHELL, SHELL_HEADERS } from "@bitsperity/ascent-engine/window";
 import { fieldnotes } from "../shared/together/fieldnotes.js";
 
 const root = new URL("../", import.meta.url);
-const sdk = import.meta.resolve("@bitsperity/ascent-work/window");
+const sdk = import.meta.resolve("@bitsperity/ascent-engine/window");
 const assets = new Map([
   ["/", ["text/html", "tools/series/index.html"]],
   ["/main.js", ["text/javascript", "tools/series/main.js"]],

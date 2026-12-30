@@ -1,6 +1,6 @@
 // Opens a work in the locked window, on a desktop and on a phone, and takes pictures of it into .look/.
 // Whatever the browser complains about fails it. `tours/<folder of the work>.js` can play the work on the way.
-import { spawn } from "node:child_process";
+import { showWork } from "./engine.js";
 import { existsSync, mkdirSync } from "node:fs";
 import { basename, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -54,7 +54,7 @@ function dragger(page, isTouch) {
 
 mkdirSync(`.look/${name}`, { recursive: true });
 
-const window = spawn(process.execPath, ["node_modules/@bitsperity/ascent-work/dist/cli.js", folder, "--show", "--port", "0"]);
+const window = showWork(folder);
 const problems = [];
 let browser;
 try {

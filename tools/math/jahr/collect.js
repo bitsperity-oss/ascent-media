@@ -1,6 +1,6 @@
 import {readFile} from "node:fs/promises";
 import {fileURLToPath} from "node:url";
-import {encodeParcel} from "@bitsperity/ascent-work/window";
+import {encodeParcel} from "@bitsperity/ascent-engine/window";
 import {readWork} from "../read-work.js";
 import {paper} from "../paper.js";
 import {yearInfo} from "../years.js";

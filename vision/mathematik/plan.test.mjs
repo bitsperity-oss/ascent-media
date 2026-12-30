@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { readWorkJson } from '@bitsperity/ascent-work'
+import { readWorkJson } from '@bitsperity/ascent-engine'
 import { load, validate, catalog, queue, overview } from './plan.mjs'
 
 const source = load()

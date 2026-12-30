@@ -584,7 +584,7 @@ Bei **5 % von 80** meldet ein Kind 16. Ascent lässt ein Fünftel und fünf Hund
 - **Selbständig gelöst** verlangt eine korrekte Lösung mit passend gewähltem Verfahren und nachvollziehbarem Grund.
 - **Übertragen** verlangt später denselben Gedanken in anderer Darstellung oder Umgebung, ohne Lösungshinweis.
 
-Die Kategorien beschreiben einzelne Kompetenzen. Freies Zuschauen bleibt möglich. In der [Ascent-Schnittstelle](https://github.com/bitsperity-oss/ascent-work/blob/main/src/maker.ts) können Lesezeichen auch in Kommentaren auftauchen. Sie eignen sich für eine neutrale Stelle in der Geschichte. Persönliche Diagnosewerte gehören dort nicht hinein. Die Lernfolge muss auch ohne dauerhaftes Profil funktionieren.
+Die Kategorien beschreiben einzelne Kompetenzen. Freies Zuschauen bleibt möglich. In der [Ascent-Schnittstelle](https://github.com/bitsperity-oss/ascent-template#work-api) können Lesezeichen auch in Kommentaren auftauchen. Sie eignen sich für eine neutrale Stelle in der Geschichte. Persönliche Diagnosewerte gehören dort nicht hinein. Die Lernfolge muss auch ohne dauerhaftes Profil funktionieren.
 
 ---
 

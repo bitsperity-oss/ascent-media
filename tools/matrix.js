@@ -2,7 +2,7 @@
 // covers geometry, order, captions and the ending. Use listen.js at real speed
 // and tours/*.js for the specific claims made by each film.
 import assert from "node:assert/strict";
-import { spawn } from "node:child_process";
+import { showWork } from "./engine.js";
 import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { chromium } from "playwright";
@@ -206,7 +206,7 @@ try {
         const archive = pictures.test(label);
         if (process.env.RECHECK !== "1" && previous?.hash === hash && (!archive || previous.images)) continue;
         if (!host) {
-          host = spawn(process.execPath, ["node_modules/@bitsperity/ascent-work/dist/cli.js", "works/" + name, "--show", "--port", "0"]);
+          host = showWork("works/" + name);
           address = await addressOf(host);
         }
         console.log("checking", label);

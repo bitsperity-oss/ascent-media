@@ -1,5 +1,5 @@
 import {decode,unzip} from "./open.js";
-import {decodeParcel,openWork,SHELL} from "@bitsperity/ascent-work/window";
+import {decodeParcel,openWork,SHELL} from "@bitsperity/ascent-engine/window";
 import {showValley,finderFor} from "../guide.js";
 import {showWalk,showVisits,thumbnail} from "../lernprobe/show.js";
 import {showWeeks} from "../wochen/show.js";

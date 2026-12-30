@@ -4,7 +4,7 @@ import { readFile,writeFile,mkdir } from "node:fs/promises";
 import { dirname,join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
-import { readWorkJson } from "@bitsperity/ascent-work";
+import { readWorkJson } from "@bitsperity/ascent-engine";
 import { load,catalog } from "../../vision/mathematik/plan.mjs";
 import { direction } from "../../vision/mathematik/einstiege/index.js";
 

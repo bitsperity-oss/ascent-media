@@ -4,7 +4,7 @@ import {fileURLToPath} from "node:url";
 import {createHash} from "node:crypto";
 import {gzipSync} from "node:zlib";
 import {build,transform} from "esbuild";
-import {SHELL} from "@bitsperity/ascent-work/window";
+import {SHELL} from "@bitsperity/ascent-engine/window";
 import {load} from "../../../vision/mathematik/plan.mjs";
 import {saveBook} from "../portable.js";
 import {collect} from "./collect.js";
@@ -13,7 +13,7 @@ import {archive} from "./archive.js";
 
 export const filename="Klasse-6.html";
 const read=path=>readFile(new URL(path,import.meta.url),"utf8").then(s=>s.replaceAll("\r\n","\n"));
-const sdk=import.meta.resolve("@bitsperity/ascent-work/window");
+const sdk=import.meta.resolve("@bitsperity/ascent-engine/window");
 const hash=text=>"'sha256-"+createHash("sha256").update(text).digest("base64")+"'";
 async function bundle(path,format){
   const built=await build({entryPoints:[fileURLToPath(new URL(path,import.meta.url))],
@@ -54,7 +54,7 @@ export async function edition({entries,hashes,recordings=new Map()}){
   const csp="default-src 'none'; script-src "+scripts.join(" ")+" 'unsafe-eval' blob:; "+
     "style-src 'unsafe-inline' blob:; img-src data: blob:; media-src data: blob:; font-src data: blob:; "+
     "connect-src data: blob:; worker-src blob:; base-uri https://work.invalid/; form-action 'none'; frame-src blob:";
-  const credits=(license+"\n@bitsperity/ascent-work · Apache-2.0\n"+apache).replaceAll("--","—");
+  const credits=(license+"\n@bitsperity/ascent-engine · Apache-2.0\n"+apache).replaceAll("--","—");
   return `<!doctype html>
 <html lang="de">
 <meta charset="utf-8">

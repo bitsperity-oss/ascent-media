@@ -9,7 +9,8 @@ import { setup } from "./camera.js";
 import { captureVersion } from "./capture-version.js";
 import { printCaptions } from "./captions.js";
 import assert from "node:assert/strict";
-import { spawn, execFileSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
+import { showWork } from "./engine.js";
 import { mkdir, readFile, writeFile, readdir, rename } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -94,7 +95,7 @@ if (plan && !rehearse) {
 }
 const expected = JSON.parse(await readFile("src/" + name + "/spoken.json", "utf8"))[language];
 const seconds = Math.min(620, Math.ceil(100 + Object.values(expected).reduce((s, row) => s + row.seconds * 1.24, 0)));
-const host = spawn(process.execPath, ["node_modules/@bitsperity/ascent-work/dist/cli.js", "works/" + name, "--show", "--port", "0"]);
+const host = showWork("works/" + name);
 const browser = await chromium.launch({ channel: clocked ? undefined : "chromium", args: [
   ...(clocked ? ["--enable-begin-frame-control", "--run-all-compositor-stages-before-draw", "--disable-threaded-animation"] : []),
   "--autoplay-policy=no-user-gesture-required", "--disable-features=IsolateSandboxedIframes",

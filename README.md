@@ -185,8 +185,9 @@ Open one with `npm run show works/rain`.
 
 After `npm ci`, run `npm run ci` to rebuild and verify all works and to test the series.
 Each folder in `works/` contains a complete Ascent work. The separate MP4 editions and
-the two continuous cuts are local exports. The [template for making your own works](https://github.com/bitsperity-oss/ascent-content)
-and the [Ascent checker and player](https://github.com/bitsperity-oss/ascent-work) live in their own repositories.
+the two continuous cuts are local exports. Both this repository and the
+[template for making your own works](https://github.com/bitsperity-oss/ascent-template) include a versioned
+[Ascent Engine package](vendor/) for checking and playing works. It includes its Apache-2.0 license.
 
 [Code license](LICENSE) · [Content license](LICENSE-CONTENTS). Each work lists its licenses in
 `work.json`. Film 10, the mathematics collection and the eleven other works specify CC BY 4.0 for their content. The other seventeen films specify CC BY-SA 4.0.

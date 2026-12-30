@@ -5,7 +5,8 @@
 import { NARRATION } from "../shared/together/balance.js";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { spawn, execFileSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
+import { showWork } from "./engine.js";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { chromium } from "playwright";
 
@@ -121,7 +122,7 @@ function probe({ gain, compare }) {
 async function play(browser, name) {
   const revision = async () => createHash("sha256").update(await readFile("works/" + name + "/main.js")).digest("hex");
   const player = await revision();
-  const host = spawn(process.execPath, ["node_modules/@bitsperity/ascent-work/dist/cli.js", "works/" + name, "--show", "--port", "0"]);
+  const host = showWork("works/" + name);
   const context = await browser.newContext({ locale: language, viewport: { width: 896, height: 560 }, deviceScaleFactor: 1 });
   try {
     const address = await new Promise((resolve, reject) => {

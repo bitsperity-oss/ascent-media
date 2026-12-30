@@ -1,6 +1,6 @@
 import {readFile,readdir} from "node:fs/promises";
 import {relative,join,sep} from "node:path";
-import {pack,isWorkFile} from "@bitsperity/ascent-work";
+import {pack,isWorkFile} from "@bitsperity/ascent-engine";
 
 // Both local editions use the same SDK packer. Directory order varies by
 // filesystem, so read in lexical order for byte-for-byte repeatable output.

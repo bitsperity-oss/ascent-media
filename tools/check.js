@@ -1,10 +1,10 @@
 // Run the official strict checker on disjoint groups. The CLI remembers
 // names within one invocation, so all copies of a name must stay together.
-import { spawn } from "node:child_process";
+import { runEngine } from "./engine.js";
 import { readFile } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import { join } from "node:path";
-import { DESCRIPTION,readWorkJson } from "@bitsperity/ascent-work";
+import { DESCRIPTION,readWorkJson } from "@bitsperity/ascent-engine";
 import { checkerGroups } from "./checker-groups.js";
 
 const paths=process.argv.slice(2);
@@ -18,7 +18,7 @@ for(const folder of paths){
 }
 const batches=checkerGroups(inputs,Math.min(3,availableParallelism()));
 const results=await Promise.all(batches.map(batch=>new Promise((resolve,reject)=>{
-  const child=spawn("ascent-work",["--strict",...batch],{stdio:"inherit"});
+  const child=runEngine(["--strict",...batch],{stdio:"inherit"});
   child.on("error",reject);
   child.on("close",code=>{
     if(code!==0)console.error("Strict check failed in batch beginning with "+batch[0]);
