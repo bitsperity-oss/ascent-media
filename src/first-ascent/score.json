@@ -1,0 +1,288 @@
+{
+  "duration": 48.666667,
+  "shots": [
+    {
+      "key": "thrower",
+      "at": 0,
+      "first": 0.359,
+      "off": 3.81,
+      "until": 4.82,
+      "words": [
+        0.359,
+        0.6,
+        1.04,
+        1.22,
+        1.38,
+        1.54,
+        1.72,
+        1.92,
+        2.08,
+        2.32,
+        2.66,
+        2.84,
+        2.96,
+        3.06,
+        3.16
+      ]
+    },
+    {
+      "key": "drop",
+      "at": 4.82,
+      "first": 4.92,
+      "off": 5.96,
+      "until": 8.06,
+      "words": [
+        4.92,
+        5.18
+      ]
+    },
+    {
+      "key": "escape",
+      "at": 8.06,
+      "first": 8.16,
+      "off": 9.276,
+      "until": 11.136,
+      "words": [
+        8.16,
+        8.4
+      ]
+    },
+    {
+      "key": "hold",
+      "at": 11.136,
+      "first": 11.236,
+      "off": 16.055,
+      "until": 16.655,
+      "words": [
+        11.236,
+        11.556,
+        12.516,
+        12.796,
+        13.056,
+        14.056,
+        14.256,
+        14.476,
+        14.856,
+        15.196,
+        15.456
+      ]
+    },
+    {
+      "key": "learn",
+      "at": 16.655,
+      "first": 16.755,
+      "off": 20.143,
+      "until": 20.723,
+      "words": [
+        16.755,
+        16.926,
+        17.146,
+        17.326,
+        18.206,
+        18.386,
+        18.666,
+        18.906,
+        19.066,
+        19.306
+      ]
+    },
+    {
+      "key": "world",
+      "at": 20.723,
+      "first": 20.823,
+      "off": 26.815,
+      "until": 27.045,
+      "words": [
+        20.823,
+        21.363,
+        22.343,
+        22.963,
+        23.543,
+        24.423,
+        24.923,
+        25.643,
+        25.723
+      ]
+    },
+    {
+      "key": "pick",
+      "at": 27.045,
+      "first": 27.145,
+      "off": 30.954,
+      "until": 31.294,
+      "words": [
+        27.145,
+        27.487,
+        27.667,
+        28.447,
+        28.727,
+        29.007,
+        29.787,
+        30.047,
+        30.207
+      ]
+    },
+    {
+      "key": "share",
+      "at": 31.294,
+      "first": 31.394,
+      "off": 34.674,
+      "until": 34.944,
+      "words": [
+        31.394,
+        31.694,
+        32.094,
+        32.374,
+        33.374,
+        33.634,
+        33.774,
+        33.934,
+        34.034
+      ]
+    },
+    {
+      "key": "create",
+      "at": 34.944,
+      "first": 35.044,
+      "off": 41.008,
+      "until": 41.558,
+      "words": [
+        35.044,
+        35.264,
+        35.644,
+        35.984,
+        37.044,
+        37.364,
+        37.544,
+        38.464,
+        38.624,
+        38.824,
+        39.104,
+        39.504,
+        39.944,
+        40.184,
+        40.304
+      ]
+    },
+    {
+      "key": "turn",
+      "at": 41.558,
+      "first": 41.658,
+      "off": 44.794,
+      "until": 48.644,
+      "words": [
+        41.658,
+        41.898,
+        42.758,
+        42.998,
+        43.158,
+        43.378,
+        43.578,
+        43.818,
+        44.118
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.304,
+      "end": 2.242,
+      "text": "How fast would you have to throw a moon"
+    },
+    {
+      "start": 2.265,
+      "end": 4.29,
+      "text": "to keep it in the sky?"
+    },
+    {
+      "start": 4.865,
+      "end": 6.44,
+      "text": "Too slow."
+    },
+    {
+      "start": 8.105,
+      "end": 9.756,
+      "text": "Too fast."
+    },
+    {
+      "start": 11.181,
+      "end": 13.978,
+      "text": "Right there. It’s still falling."
+    },
+    {
+      "start": 14.001,
+      "end": 16.535,
+      "text": "It just keeps missing the planet."
+    },
+    {
+      "start": 16.7,
+      "end": 18.128,
+      "text": "You came to play."
+    },
+    {
+      "start": 18.151,
+      "end": 20.623,
+      "text": "You learned how an orbit works."
+    },
+    {
+      "start": 20.768,
+      "end": 22.265,
+      "text": "That’s Ascent."
+    },
+    {
+      "start": 22.288,
+      "end": 24.845,
+      "text": "Explore interactive films, games,"
+    },
+    {
+      "start": 24.868,
+      "end": 27.027,
+      "text": "instruments and simulations."
+    },
+    {
+      "start": 27.09,
+      "end": 29.709,
+      "text": "Open a world. Change one thing."
+    },
+    {
+      "start": 29.732,
+      "end": 31.276,
+      "text": "See what happens."
+    },
+    {
+      "start": 31.339,
+      "end": 33.296,
+      "text": "Found something worth sharing?"
+    },
+    {
+      "start": 33.319,
+      "end": 34.926,
+      "text": "Put it in a playlist."
+    },
+    {
+      "start": 34.989,
+      "end": 36.966,
+      "text": "Or build your own."
+    },
+    {
+      "start": 36.989,
+      "end": 39.026,
+      "text": "Share the source, sign your work"
+    },
+    {
+      "start": 39.049,
+      "end": 41.488,
+      "text": "and publish it on Ascent."
+    },
+    {
+      "start": 41.603,
+      "end": 42.68,
+      "text": "Your turn."
+    },
+    {
+      "start": 42.703,
+      "end": 45.274,
+      "text": "Can you keep your moon in orbit?"
+    }
+  ]
+}

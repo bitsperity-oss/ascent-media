@@ -1,0 +1,322 @@
+{
+  "duration": 54.958333,
+  "shots": [
+    {
+      "key": "time",
+      "at": 0,
+      "first": 0.27,
+      "off": 3.456,
+      "until": 4.066,
+      "words": [
+        0.27,
+        0.59,
+        0.87,
+        1.31,
+        1.65,
+        2.03,
+        2.19,
+        2.49,
+        2.75,
+        2.93
+      ]
+    },
+    {
+      "key": "six",
+      "at": 4.066,
+      "first": 4.166,
+      "off": 8.064,
+      "until": 8.684,
+      "words": [
+        4.166,
+        4.423,
+        4.603,
+        5.083,
+        5.523,
+        5.803,
+        6.243,
+        6.663,
+        7.023,
+        7.483
+      ]
+    },
+    {
+      "key": "raise",
+      "at": 8.684,
+      "first": 8.784,
+      "off": 16.687,
+      "until": 17.027,
+      "words": [
+        8.784,
+        9.384,
+        9.704,
+        10.064,
+        10.264,
+        10.544,
+        10.824,
+        11.804,
+        11.904,
+        12.564,
+        12.924,
+        13.144,
+        13.324,
+        14.444,
+        14.584,
+        14.984,
+        15.244,
+        15.384,
+        15.684,
+        16.024
+      ]
+    },
+    {
+      "key": "home",
+      "at": 17.027,
+      "first": 17.127,
+      "off": 22.783,
+      "until": 23.223,
+      "words": [
+        17.127,
+        17.576,
+        17.716,
+        18.356,
+        18.636,
+        19.476,
+        20.036,
+        20.456,
+        20.836,
+        21.336,
+        21.656,
+        21.816,
+        22.136
+      ]
+    },
+    {
+      "key": "public",
+      "at": 23.223,
+      "first": 23.323,
+      "off": 29.154,
+      "until": 29.434,
+      "words": [
+        23.323,
+        23.803,
+        24.023,
+        24.723,
+        25.243,
+        25.703,
+        26.323,
+        27.483,
+        27.803,
+        28.063,
+        28.283,
+        28.443
+      ]
+    },
+    {
+      "key": "block",
+      "at": 29.434,
+      "first": 29.534,
+      "off": 37.335,
+      "until": 37.835,
+      "words": [
+        29.534,
+        29.869,
+        30.469,
+        30.809,
+        31.049,
+        32.109,
+        32.629,
+        32.989,
+        33.289,
+        33.469,
+        33.629,
+        33.909,
+        34.189,
+        34.389,
+        35.589,
+        35.969,
+        36.249,
+        36.469,
+        36.709
+      ]
+    },
+    {
+      "key": "judge",
+      "at": 37.835,
+      "first": 37.935,
+      "off": 41.37,
+      "until": 41.87,
+      "words": [
+        37.935,
+        38.104,
+        38.324,
+        38.724,
+        39.044,
+        39.164,
+        39.944,
+        40.104,
+        40.364,
+        40.664,
+        40.844
+      ]
+    },
+    {
+      "key": "you",
+      "at": 41.87,
+      "first": 41.97,
+      "off": 42.974,
+      "until": 44.224,
+      "words": [
+        41.97,
+        42.212
+      ]
+    },
+    {
+      "key": "send",
+      "at": 44.224,
+      "first": 44.324,
+      "off": 47.369,
+      "until": 48.209,
+      "words": [
+        44.324,
+        44.464,
+        44.764,
+        44.964,
+        45.764,
+        45.944,
+        46.544,
+        46.884
+      ]
+    },
+    {
+      "key": "far",
+      "at": 48.209,
+      "first": 48.309,
+      "off": 50.857,
+      "until": 54.957,
+      "words": [
+        48.309,
+        49.268,
+        49.528,
+        49.788,
+        50.168
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.215,
+      "end": 1.232,
+      "text": "Light from Saturn"
+    },
+    {
+      "start": 1.255,
+      "end": 3.936,
+      "text": "takes over an hour to reach Earth."
+    },
+    {
+      "start": 4.111,
+      "end": 6.585,
+      "text": "Getting a telescope onto this library roof"
+    },
+    {
+      "start": 6.608,
+      "end": 8.544,
+      "text": "took six months."
+    },
+    {
+      "start": 8.729,
+      "end": 11.726,
+      "text": "Neighbors chose when to release the tickets."
+    },
+    {
+      "start": 11.749,
+      "end": 14.366,
+      "text": "A machinist shared her gear design."
+    },
+    {
+      "start": 14.389,
+      "end": 17.009,
+      "text": "A teacher made a game about orbits."
+    },
+    {
+      "start": 17.072,
+      "end": 19.398,
+      "text": "That’s what bitsperity is for."
+    },
+    {
+      "start": 19.421,
+      "end": 21.258,
+      "text": "People building something together,"
+    },
+    {
+      "start": 21.281,
+      "end": 23.205,
+      "text": "on their own terms."
+    },
+    {
+      "start": 23.268,
+      "end": 25.165,
+      "text": "Nostr lets independent apps"
+    },
+    {
+      "start": 25.188,
+      "end": 27.405,
+      "text": "exchange signed messages."
+    },
+    {
+      "start": 27.428,
+      "end": 29.416,
+      "text": "Anyone can check a signature."
+    },
+    {
+      "start": 29.479,
+      "end": 32.031,
+      "text": "Bitcoin uses proof of work."
+    },
+    {
+      "start": 32.054,
+      "end": 33.551,
+      "text": "Miners compete to add the"
+    },
+    {
+      "start": 33.574,
+      "end": 35.511,
+      "text": "next block of transactions."
+    },
+    {
+      "start": 35.534,
+      "end": 37.815,
+      "text": "Anyone can check their work."
+    },
+    {
+      "start": 37.88,
+      "end": 40.026,
+      "text": "But who decides what the machinist’s drawing"
+    },
+    {
+      "start": 40.049,
+      "end": 41.85,
+      "text": "was worth to you?"
+    },
+    {
+      "start": 41.915,
+      "end": 43.454,
+      "text": "You do."
+    },
+    {
+      "start": 44.269,
+      "end": 45.686,
+      "text": "The plans are open."
+    },
+    {
+      "start": 45.709,
+      "end": 47.849,
+      "text": "Take them. Improve them."
+    },
+    {
+      "start": 48.254,
+      "end": 51.337,
+      "text": "Somewhere, there’s another empty roof."
+    }
+  ]
+}

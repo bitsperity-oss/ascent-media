@@ -1,0 +1,287 @@
+{
+  "duration": 47.791667,
+  "shots": [
+    {
+      "key": "gear",
+      "at": 0,
+      "first": 0.315,
+      "off": 3.761,
+      "until": 4.281,
+      "words": [
+        0.315,
+        0.5,
+        0.8,
+        1.16,
+        1.58,
+        1.9,
+        2.16,
+        2.36,
+        2.56,
+        3.06
+      ]
+    },
+    {
+      "key": "drift",
+      "at": 4.281,
+      "first": 4.381,
+      "off": 8.635,
+      "until": 9.205,
+      "words": [
+        4.381,
+        4.601,
+        4.901,
+        5.821,
+        5.981,
+        6.241,
+        6.561,
+        6.781,
+        7.221,
+        7.741,
+        7.941
+      ]
+    },
+    {
+      "key": "work",
+      "at": 9.205,
+      "first": 9.305,
+      "off": 13.242,
+      "until": 13.692,
+      "words": [
+        9.305,
+        9.51,
+        9.73,
+        9.85,
+        10.05,
+        11.01,
+        11.35,
+        11.49,
+        11.75,
+        11.91,
+        12.15,
+        12.41
+      ]
+    },
+    {
+      "key": "fund",
+      "at": 13.692,
+      "first": 13.792,
+      "off": 18.37,
+      "until": 18.77,
+      "words": [
+        13.792,
+        14.072,
+        14.272,
+        14.512,
+        14.952,
+        15.152,
+        15.332,
+        16.512,
+        16.712,
+        17.412,
+        17.632,
+        17.812
+      ]
+    },
+    {
+      "key": "deal",
+      "at": 18.77,
+      "first": 18.87,
+      "off": 23.849,
+      "until": 24.549,
+      "words": [
+        18.87,
+        19.37,
+        19.99,
+        20.23,
+        21.11,
+        21.41,
+        21.59,
+        22.35,
+        22.61,
+        22.87,
+        23.05
+      ]
+    },
+    {
+      "key": "build",
+      "at": 24.549,
+      "first": 24.649,
+      "off": 25.689,
+      "until": 26.929,
+      "words": [
+        24.649,
+        24.969
+      ]
+    },
+    {
+      "key": "later",
+      "at": 26.929,
+      "first": 27.029,
+      "off": 31.14,
+      "until": 31.56,
+      "words": [
+        27.029,
+        27.169,
+        27.389,
+        28.129,
+        28.389,
+        29.189,
+        29.529,
+        29.789,
+        30.169,
+        30.449
+      ]
+    },
+    {
+      "key": "value",
+      "at": 31.56,
+      "first": 31.66,
+      "off": 38.004,
+      "until": 38.574,
+      "words": [
+        31.66,
+        31.84,
+        32.18,
+        32.4,
+        32.78,
+        33.72,
+        33.86,
+        34.12,
+        34.36,
+        34.72,
+        35.72,
+        35.82,
+        36.1,
+        36.36,
+        36.68,
+        37.2
+      ]
+    },
+    {
+      "key": "give",
+      "at": 38.574,
+      "first": 38.674,
+      "off": 43.788,
+      "until": 47.788,
+      "words": [
+        38.674,
+        39.124,
+        39.464,
+        39.704,
+        40.464,
+        40.764,
+        41.064,
+        41.344,
+        41.624,
+        42.004,
+        42.244,
+        42.504,
+        42.764,
+        42.964,
+        43.104
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.26,
+      "end": 1.822,
+      "text": "It takes one broken gear"
+    },
+    {
+      "start": 1.845,
+      "end": 4.241,
+      "text": "to lose an entire planet."
+    },
+    {
+      "start": 4.326,
+      "end": 5.743,
+      "text": "As Earth turns,"
+    },
+    {
+      "start": 5.766,
+      "end": 9.115,
+      "text": "this gear keeps the telescope pointed at Saturn."
+    },
+    {
+      "start": 9.25,
+      "end": 10.932,
+      "text": "We need a new gear."
+    },
+    {
+      "start": 10.955,
+      "end": 13.674,
+      "text": "So we post a job on Horizon."
+    },
+    {
+      "start": 13.737,
+      "end": 16.434,
+      "text": "People can help fund the work together."
+    },
+    {
+      "start": 16.457,
+      "end": 18.752,
+      "text": "A machinist makes an offer."
+    },
+    {
+      "start": 18.815,
+      "end": 21.032,
+      "text": "Exchange offers in private."
+    },
+    {
+      "start": 21.055,
+      "end": 22.272,
+      "text": "Sign the deal."
+    },
+    {
+      "start": 22.295,
+      "end": 24.329,
+      "text": "Check what she delivers."
+    },
+    {
+      "start": 24.594,
+      "end": 26.169,
+      "text": "There’s Saturn."
+    },
+    {
+      "start": 26.974,
+      "end": 28.051,
+      "text": "A month later,"
+    },
+    {
+      "start": 28.074,
+      "end": 31.542,
+      "text": "another observatory uses the drawing she shared."
+    },
+    {
+      "start": 31.605,
+      "end": 33.642,
+      "text": "They find her original post,"
+    },
+    {
+      "start": 33.665,
+      "end": 35.642,
+      "text": "check the name and amount,"
+    },
+    {
+      "start": 35.665,
+      "end": 38.484,
+      "text": "and send her bitcoin over Lightning."
+    },
+    {
+      "start": 38.619,
+      "end": 40.386,
+      "text": "That’s value for value."
+    },
+    {
+      "start": 40.409,
+      "end": 42.166,
+      "text": "You choose whose work helped you,"
+    },
+    {
+      "start": 42.189,
+      "end": 44.268,
+      "text": "and what to give back."
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "duration": 49.083333,
+  "shots": [
+    {
+      "key": "free",
+      "at": 0,
+      "first": 0.27,
+      "off": 4.816,
+      "until": 5.366,
+      "words": [
+        0.27,
+        0.33,
+        0.79,
+        1.17,
+        1.55,
+        1.93,
+        2.15,
+        2.61,
+        3.55,
+        3.83,
+        4.19
+      ]
+    },
+    {
+      "key": "clock",
+      "at": 5.366,
+      "first": 5.466,
+      "off": 8.902,
+      "until": 9.322,
+      "words": [
+        5.466,
+        5.686,
+        5.806,
+        6.066,
+        6.326,
+        7.206,
+        7.306,
+        7.646,
+        7.966,
+        8.166,
+        8.266
+      ]
+    },
+    {
+      "key": "issue",
+      "at": 9.322,
+      "first": 9.422,
+      "off": 15.604,
+      "until": 15.834,
+      "words": [
+        9.422,
+        9.777,
+        10.097,
+        10.457,
+        10.597,
+        10.837,
+        11.077,
+        11.237,
+        11.457,
+        11.877,
+        12.757,
+        13.317,
+        13.537,
+        13.637,
+        14.297,
+        14.457,
+        14.657,
+        14.737
+      ]
+    },
+    {
+      "key": "draft",
+      "at": 15.834,
+      "first": 15.934,
+      "off": 19.366,
+      "until": 19.676,
+      "words": [
+        15.934,
+        16.379,
+        16.499,
+        17.659,
+        18.019,
+        18.359,
+        18.679,
+        18.899
+      ]
+    },
+    {
+      "key": "words",
+      "at": 19.676,
+      "first": 19.776,
+      "off": 23.999,
+      "until": 24.359,
+      "words": [
+        19.776,
+        20.243,
+        20.443,
+        20.663,
+        21.083,
+        22.063,
+        22.323,
+        22.543,
+        22.883,
+        23.083,
+        23.203,
+        23.403
+      ]
+    },
+    {
+      "key": "split",
+      "at": 24.359,
+      "first": 24.459,
+      "off": 30.095,
+      "until": 30.285,
+      "words": [
+        24.459,
+        24.933,
+        25.353,
+        25.713,
+        26.753,
+        26.953,
+        27.313,
+        28.033,
+        28.533,
+        28.853,
+        29.093,
+        29.353,
+        29.453
+      ]
+    },
+    {
+      "key": "agree",
+      "at": 30.285,
+      "first": 30.385,
+      "off": 34.649,
+      "until": 34.869,
+      "words": [
+        30.385,
+        30.845,
+        31.085,
+        31.285,
+        32.445,
+        32.765,
+        33.065,
+        33.305,
+        33.465,
+        33.965
+      ]
+    },
+    {
+      "key": "offer",
+      "at": 34.869,
+      "first": 34.969,
+      "off": 40.682,
+      "until": 41.192,
+      "words": [
+        34.969,
+        35.099,
+        35.539,
+        36.059,
+        36.299,
+        36.519,
+        36.819,
+        37.919,
+        38.519,
+        38.739,
+        39.139,
+        39.559,
+        39.739,
+        39.899,
+        40.039,
+        40.139
+      ]
+    },
+    {
+      "key": "seat",
+      "at": 41.192,
+      "first": 41.292,
+      "off": 45.195,
+      "until": 49.045,
+      "words": [
+        41.292,
+        41.468,
+        41.748,
+        42.148,
+        42.398,
+        42.908,
+        43.108,
+        43.408,
+        43.868,
+        44.128,
+        44.308,
+        44.548,
+        44.808
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.215,
+      "end": 2.532,
+      "text": "A hundred free tickets to see Saturn."
+    },
+    {
+      "start": 2.555,
+      "end": 5.296,
+      "text": "Gone in four seconds."
+    },
+    {
+      "start": 5.411,
+      "end": 7.128,
+      "text": "If you work through lunch,"
+    },
+    {
+      "start": 7.151,
+      "end": 9.304,
+      "text": "you never even had a chance."
+    },
+    {
+      "start": 9.367,
+      "end": 10.759,
+      "text": "Wave gives people a place"
+    },
+    {
+      "start": 10.782,
+      "end": 12.679,
+      "text": "to work out changes together."
+    },
+    {
+      "start": 12.702,
+      "end": 15.816,
+      "text": "Start on the map, right at the library."
+    },
+    {
+      "start": 15.879,
+      "end": 17.581,
+      "text": "Here’s the proposal."
+    },
+    {
+      "start": 17.604,
+      "end": 19.658,
+      "text": "Release all tickets at noon."
+    },
+    {
+      "start": 19.721,
+      "end": 21.985,
+      "text": "Highlight the words “at noon.”"
+    },
+    {
+      "start": 22.008,
+      "end": 24.341,
+      "text": "What about people on the day shift?"
+    },
+    {
+      "start": 24.404,
+      "end": 26.675,
+      "text": "Someone suggests a change."
+    },
+    {
+      "start": 26.698,
+      "end": 27.955,
+      "text": "Half at noon."
+    },
+    {
+      "start": 27.978,
+      "end": 30.267,
+      "text": "Half at eight in the evening."
+    },
+    {
+      "start": 30.33,
+      "end": 32.367,
+      "text": "Compare the two versions."
+    },
+    {
+      "start": 32.39,
+      "end": 34.851,
+      "text": "See which one your neighbors support."
+    },
+    {
+      "start": 34.914,
+      "end": 37.841,
+      "text": "The library offers a one week trial."
+    },
+    {
+      "start": 37.864,
+      "end": 41.162,
+      "text": "Follow that promise all the way to the report."
+    },
+    {
+      "start": 41.237,
+      "end": 43.33,
+      "text": "The next Friday, at eight oh one,"
+    },
+    {
+      "start": 43.353,
+      "end": 45.675,
+      "text": "there’s still a place for you."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "first-light",
+  "title": {
+    "en": "bitsperity · First Light"
+  },
+  "summary": {
+    "en": "How do you put Saturn within reach of a whole neighborhood? Five apps, one empty roof and a view worth building together."
+  },
+  "description": {
+    "en": "A library roof becomes a public observatory. Follow a plan through Wave, Horizon and Ascent, and see how Moonstone, Beacon, Nostr and Bitcoin connect the people who make it happen.\n\nbitsperity · First Light · An imagined opening night in New York. The people and examples in this film are fictional."
+  },
+  "kind": "film",
+  "place": [
+    "Technology",
+    "Society"
+  ],
+  "tags": [
+    "bitsperity",
+    "First Light",
+    "open protocols",
+    "community",
+    "observatory",
+    "Bitcoin",
+    "Nostr"
+  ],
+  "languages": [
+    "en"
+  ],
+  "preview": "preview.webp",
+  "minutes": 0.81667,
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0"
+}

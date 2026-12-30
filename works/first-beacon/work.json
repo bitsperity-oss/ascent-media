@@ -1,0 +1,36 @@
+{
+  "name": "first-beacon",
+  "title": {
+    "en": "Beacon · Four Words"
+  },
+  "summary": {
+    "en": "A public announcement lives on one server. Watch it go dark, and discover where the words can still be found."
+  },
+  "description": {
+    "en": "Run your own Nostr relay. Use Beacon to see which relays have a message, trace a thread on a canvas and send a signed copy to a relay you choose.\n\nbitsperity · First Light · An imagined opening night in New York. The people and examples in this film are fictional."
+  },
+  "kind": "film",
+  "place": [
+    "Technology",
+    "Networks"
+  ],
+  "tags": [
+    "bitsperity",
+    "First Light",
+    "Beacon",
+    "Nostr",
+    "relays",
+    "decentralization",
+    "public messages"
+  ],
+  "languages": [
+    "en"
+  ],
+  "preview": "preview.webp",
+  "minutes": 0.74931,
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0"
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#030819">
+  <title>Moonstone · Which Maya?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main aria-label="Moonstone · Which Maya?">
+    <canvas id="picture" aria-hidden="true"></canvas>
+    <canvas id="ink" aria-hidden="true"></canvas>
+    <section id="house" aria-live="polite">
+      <img alt="" draggable="false">
+      <p>Moonstone · Which Maya?</p>
+      <span id="opening">Loading the film…</span>
+      <button id="begin" hidden>Play with sound</button>
+    </section>
+    <button id="try" hidden>Try a launch</button>
+    <div id="lab" hidden></div>
+    <nav id="controls" aria-label="Film controls" class="hide">
+      <button id="toggle" accesskey="k">Play</button>
+      <label id="track"><input type="range" min="0" max="60" step=".05" value="0" aria-label="Playback position"></label>
+      <output id="time">0:00</output>
+      <button id="sound" aria-pressed="true" aria-label="Sound">Sound</button>
+      <button id="cc" aria-label="English captions" aria-pressed="true">CC</button>
+      <button id="text">Script</button>
+    </nav>
+    <dialog aria-label="Transcript and film notes">
+      <form method="dialog"><button>Close</button></form>
+      <h1>Moonstone · Which Maya?</h1>
+      <article></article>
+    </dialog>
+  </main>
+  <script>document.querySelector("#house img").src="star.webp"</script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

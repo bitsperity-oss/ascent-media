@@ -1,0 +1,36 @@
+{
+  "name": "first-key",
+  "title": {
+    "en": "Moonstone · Which Maya?"
+  },
+  "summary": {
+    "en": "Two identical profiles disagree about opening night. How can you tell which Maya you followed?"
+  },
+  "description": {
+    "en": "Meet Moonstone, a home for your Nostr identity. See how a public key identifies the author, how an app can ask for a signature and what happens when you revoke access.\n\nbitsperity · First Light · An imagined opening night in New York. The people and examples in this film are fictional."
+  },
+  "kind": "film",
+  "place": [
+    "Technology",
+    "Identity"
+  ],
+  "tags": [
+    "bitsperity",
+    "First Light",
+    "Moonstone",
+    "Nostr",
+    "identity",
+    "signatures",
+    "keys"
+  ],
+  "languages": [
+    "en"
+  ],
+  "preview": "preview.webp",
+  "minutes": 0.85625,
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0"
+}

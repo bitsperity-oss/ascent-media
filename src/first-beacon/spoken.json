@@ -1,0 +1,48 @@
+{
+ "en": {
+  "four": {
+   "line": "The roof is open.",
+   "seconds": 1.62
+  },
+  "only": {
+   "line": "Four words. One server. What happens if it goes dark?",
+   "seconds": 4.83
+  },
+  "host": {
+   "line": "With Beacon, you can run a Nostr relay on your own computer.",
+   "seconds": 4.05
+  },
+  "relay": {
+   "line": "A relay is where apps send and find signed messages.",
+   "seconds": 4.14
+  },
+  "find": {
+   "line": "Search several relays at once. See which ones have the announcement.",
+   "seconds": 5.01
+  },
+  "canvas": {
+   "line": "Put it on a canvas and follow the replies.",
+   "seconds": 3.19
+  },
+  "route": {
+   "line": "Here’s the new entrance. And here’s the map.",
+   "seconds": 3.43
+  },
+  "copy": {
+   "line": "Select what matters and send a copy to your Beacon.",
+   "seconds": 3.89
+  },
+  "night": {
+   "line": "Now let that first server go dark.",
+   "seconds": 3.24
+  },
+  "dawn": {
+   "line": "Anyone reading from yours can still find the message, with the original signature.",
+   "seconds": 4.72
+  },
+  "echo": {
+   "line": "The roof is open.",
+   "seconds": 1.88
+  }
+ }
+}

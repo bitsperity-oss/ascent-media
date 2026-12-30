@@ -1,0 +1,36 @@
+{
+  "name": "first-roof",
+  "title": {
+    "en": "bitsperity · The Next Roof"
+  },
+  "summary": {
+    "en": "Light from Saturn takes over an hour to reach Earth. The last few feet took this neighborhood six months."
+  },
+  "description": {
+    "en": "What does it take to build something in the open? Come to opening night for a story about signed messages, Bitcoin’s proof of work and the difference between checking a proof and deciding what something is worth to you.\n\nbitsperity · First Light · An imagined opening night in New York. The people and examples in this film are fictional."
+  },
+  "kind": "film",
+  "place": [
+    "Technology",
+    "Society"
+  ],
+  "tags": [
+    "bitsperity",
+    "First Light",
+    "Bitcoin",
+    "Nostr",
+    "proof of work",
+    "value for value",
+    "open source"
+  ],
+  "languages": [
+    "en"
+  ],
+  "preview": "preview.webp",
+  "minutes": 0.91597,
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0"
+}

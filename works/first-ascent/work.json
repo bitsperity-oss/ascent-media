@@ -1,0 +1,37 @@
+{
+  "name": "first-ascent",
+  "title": {
+    "en": "Ascent · Throw a Moon"
+  },
+  "summary": {
+    "en": "Could you throw a moon fast enough to keep it in orbit? Watch three attempts, then try it yourself."
+  },
+  "description": {
+    "en": "A short film and a playable experiment in the same work. See how Ascent brings interactive films, simulations, instruments and games together. Choose Try a launch at the end.\n\nbitsperity · First Light · An imagined opening night in New York. The people and examples in this film are fictional."
+  },
+  "kind": "film",
+  "place": [
+    "Technology",
+    "Education"
+  ],
+  "tags": [
+    "bitsperity",
+    "First Light",
+    "Ascent",
+    "education",
+    "entertainment",
+    "interactive film",
+    "orbits",
+    "game"
+  ],
+  "languages": [
+    "en"
+  ],
+  "preview": "preview.webp",
+  "minutes": 0.81111,
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0"
+}

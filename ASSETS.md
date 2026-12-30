@@ -69,6 +69,29 @@ Playback needs no network access.
 
 They hold no sound files: every sound is made by the code while the work runs. The previews are pictures of the works.
 
+## First Light
+
+The seven work names are `first-light`, `first-key`, `first-beacon`, `first-wave`,
+`first-horizon`, `first-ascent` and `first-roof`. The table uses `<film>` for each one.
+
+| What | Where | Source | License |
+|---|---|---|---|
+| Fraunces | `works/<film>/fonts/fraunces.woff2` | [The Fraunces Project](https://github.com/undercasetype/Fraunces), the film edition in `shared/together/public/fonts` | [OFL 1.1](shared/together/public/fonts/OFL-Fraunces.txt) |
+| IBM Plex Sans and IBM Plex Mono | `works/<film>/fonts/plex-sans.woff2` and `plex-mono.woff2` | [IBM Plex](https://github.com/IBM/plex), the same film edition | [OFL 1.1](shared/together/public/fonts/OFL-IBM-Plex.txt) |
+| bitsperity star | `works/<film>/star.webp` | bitsperity, from `shared/together/public/star.webp` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| App icons | `shared/light/assets/{moonstone,beacon,wave,horizon,ascent}.png`, all five in the prologue and finale, each app’s own mark in its film, Wave and Ascent also in `works/first-key/` | bitsperity, original [app store artwork](https://github.com/Bitsperitybtc/umbrel-community-app-store) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Trademarks are separate. |
+| three.js 0.188, including RoundedBoxGeometry | Bundled into `works/<film>/main.js` | [three.js](https://github.com/mrdoob/three) | MIT, with the notice in each bundle |
+
+The narrator is a fictional English voice designed for the films using
+[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0). The short recordings in
+`src/<film>/public/voice/en` use the English reference in `shared/together/narrator`.
+The original instrumental recordings and effects in `shared/light/music` were made for
+First Light with OpenAI Sound. The edit in [mix.py](tools/light/mix.py) places seven scores
+and selected sounds from two effects sessions against the narration. Each work ships a
+single local stereo soundtrack. The WebGL sets, painted ticket, map, cameo, handwriting
+and animated diagrams were made for these films. The skyline, lens and instruments build
+on the earlier films in this repository. [The covers](tools/light/keys.js) use the same sets.
+
 ## Pass It On
 
 The narrator is fictional. [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) designed a

@@ -1,0 +1,14 @@
+{
+ "en": {
+  "thrower": 3.81,
+  "drop": 1.04,
+  "escape": 1.2,
+  "hold": 4.82,
+  "learn": 4.11,
+  "world": 6.03,
+  "pick": 4.25,
+  "share": 3.28,
+  "create": 5.96,
+  "turn": 3.14
+ }
+}

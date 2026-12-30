@@ -1,0 +1,324 @@
+{
+  "duration": 51.375,
+  "shots": [
+    {
+      "key": "twins",
+      "at": 0,
+      "first": 0.27,
+      "off": 4.082,
+      "until": 4.302,
+      "words": [
+        0.27,
+        0.51,
+        0.85,
+        1.27,
+        2.13,
+        2.41,
+        3.19,
+        3.41
+      ]
+    },
+    {
+      "key": "which",
+      "at": 4.302,
+      "first": 4.402,
+      "off": 9.126,
+      "until": 9.296,
+      "words": [
+        4.402,
+        4.632,
+        5.012,
+        5.332,
+        6.012,
+        6.372,
+        7.472,
+        7.672,
+        7.872,
+        8.132,
+        8.452
+      ]
+    },
+    {
+      "key": "trust",
+      "at": 9.296,
+      "first": 9.396,
+      "off": 11.342,
+      "until": 11.822,
+      "words": [
+        9.396,
+        9.656,
+        9.856,
+        10.036,
+        10.156,
+        10.416
+      ]
+    },
+    {
+      "key": "name",
+      "at": 11.822,
+      "first": 11.922,
+      "off": 18.694,
+      "until": 18.874,
+      "words": [
+        11.922,
+        12.142,
+        12.902,
+        13.042,
+        13.502,
+        13.882,
+        14.282,
+        14.782,
+        15.662,
+        15.762,
+        15.982,
+        16.362,
+        16.702,
+        17.282,
+        17.662,
+        17.822,
+        18.062
+      ]
+    },
+    {
+      "key": "key",
+      "at": 18.874,
+      "first": 18.974,
+      "off": 23.466,
+      "until": 23.726,
+      "words": [
+        18.974,
+        19.134,
+        19.474,
+        20.414,
+        20.634,
+        21.834,
+        22.094,
+        22.174,
+        22.554,
+        22.794,
+        22.954
+      ]
+    },
+    {
+      "key": "opal",
+      "at": 23.726,
+      "first": 23.826,
+      "off": 27.779,
+      "until": 28.009,
+      "words": [
+        23.826,
+        24.466,
+        24.786,
+        25.086,
+        25.466,
+        25.786,
+        26.066,
+        26.206,
+        26.426,
+        26.906,
+        27.106
+      ]
+    },
+    {
+      "key": "choose",
+      "at": 28.009,
+      "first": 28.109,
+      "off": 34.176,
+      "until": 34.346,
+      "words": [
+        28.109,
+        28.529,
+        28.949,
+        30.229,
+        30.709,
+        31.089,
+        31.509,
+        31.749,
+        32.149,
+        32.789,
+        33.069,
+        33.389,
+        33.629
+      ]
+    },
+    {
+      "key": "seal",
+      "at": 34.346,
+      "first": 34.446,
+      "off": 38.038,
+      "until": 38.348,
+      "words": [
+        34.446,
+        34.586,
+        34.886,
+        35.106,
+        35.326,
+        36.486,
+        36.586,
+        36.866,
+        37.226
+      ]
+    },
+    {
+      "key": "close",
+      "at": 38.348,
+      "first": 38.448,
+      "off": 41.3,
+      "until": 41.56,
+      "words": [
+        38.448,
+        38.748,
+        38.988,
+        39.808,
+        40.008,
+        40.168,
+        40.588
+      ]
+    },
+    {
+      "key": "check",
+      "at": 41.56,
+      "first": 41.66,
+      "off": 45.26,
+      "until": 45.72,
+      "words": [
+        41.66,
+        41.94,
+        42.38,
+        42.62,
+        43.12,
+        43.48,
+        43.78,
+        44.0,
+        44.28,
+        44.64
+      ]
+    },
+    {
+      "key": "yes",
+      "at": 45.72,
+      "first": 45.82,
+      "off": 47.498,
+      "until": 51.348,
+      "words": [
+        45.82,
+        46.2,
+        46.42,
+        46.72,
+        47.02
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.215,
+      "end": 2.052,
+      "text": "Two people called Maya."
+    },
+    {
+      "start": 2.075,
+      "end": 4.284,
+      "text": "Same picture. Same name."
+    },
+    {
+      "start": 4.347,
+      "end": 7.394,
+      "text": "One says the observatory opens tonight."
+    },
+    {
+      "start": 7.417,
+      "end": 9.278,
+      "text": "The other says it’s closed."
+    },
+    {
+      "start": 9.341,
+      "end": 11.804,
+      "text": "Which one did you follow yesterday?"
+    },
+    {
+      "start": 11.867,
+      "end": 13.804,
+      "text": "On Nostr, one identity works"
+    },
+    {
+      "start": 13.827,
+      "end": 15.584,
+      "text": "across different apps."
+    },
+    {
+      "start": 15.607,
+      "end": 18.856,
+      "text": "The same public key identifies you in each one."
+    },
+    {
+      "start": 18.919,
+      "end": 21.756,
+      "text": "A second key, kept secret,"
+    },
+    {
+      "start": 21.779,
+      "end": 23.708,
+      "text": "lets you sign what you write."
+    },
+    {
+      "start": 23.771,
+      "end": 25.708,
+      "text": "Moonstone keeps that secret key"
+    },
+    {
+      "start": 25.731,
+      "end": 27.991,
+      "text": "on your own computer at home."
+    },
+    {
+      "start": 28.054,
+      "end": 30.151,
+      "text": "Create an identity."
+    },
+    {
+      "start": 30.174,
+      "end": 32.711,
+      "text": "Choose which apps can ask Moonstone"
+    },
+    {
+      "start": 32.734,
+      "end": 34.328,
+      "text": "to sign for you."
+    },
+    {
+      "start": 34.391,
+      "end": 36.408,
+      "text": "The app gets the signature."
+    },
+    {
+      "start": 36.431,
+      "end": 38.33,
+      "text": "Your key stays home."
+    },
+    {
+      "start": 38.393,
+      "end": 39.73,
+      "text": "Change your mind?"
+    },
+    {
+      "start": 39.753,
+      "end": 41.542,
+      "text": "You can revoke access."
+    },
+    {
+      "start": 41.605,
+      "end": 43.042,
+      "text": "Now check the signature"
+    },
+    {
+      "start": 43.065,
+      "end": 45.702,
+      "text": "against the key you already know."
+    },
+    {
+      "start": 45.765,
+      "end": 47.978,
+      "text": "Looks like we’re going up."
+    }
+  ]
+}

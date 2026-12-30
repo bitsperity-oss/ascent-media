@@ -1,0 +1,299 @@
+{
+  "duration": 44.958333,
+  "shots": [
+    {
+      "key": "four",
+      "at": 0,
+      "first": 0.27,
+      "off": 1.889,
+      "until": 2.269,
+      "words": [
+        0.27,
+        0.43,
+        0.79,
+        1.13
+      ]
+    },
+    {
+      "key": "only",
+      "at": 2.269,
+      "first": 2.369,
+      "off": 6.716,
+      "until": 7.566,
+      "words": [
+        2.369,
+        2.649,
+        3.569,
+        3.769,
+        4.789,
+        5.149,
+        5.489,
+        5.669,
+        5.809,
+        5.989
+      ]
+    },
+    {
+      "key": "host",
+      "at": 7.566,
+      "first": 7.666,
+      "off": 11.44,
+      "until": 11.71,
+      "words": [
+        7.666,
+        7.906,
+        8.606,
+        8.666,
+        8.826,
+        9.026,
+        9.186,
+        9.586,
+        10.086,
+        10.246,
+        10.406,
+        10.626
+      ]
+    },
+    {
+      "key": "relay",
+      "at": 11.71,
+      "first": 11.81,
+      "off": 15.731,
+      "until": 15.981,
+      "words": [
+        11.81,
+        11.97,
+        12.39,
+        12.75,
+        12.97,
+        13.27,
+        13.71,
+        13.99,
+        14.41,
+        14.85
+      ]
+    },
+    {
+      "key": "find",
+      "at": 15.981,
+      "first": 16.081,
+      "off": 20.6,
+      "until": 20.76,
+      "words": [
+        16.081,
+        16.491,
+        16.971,
+        17.531,
+        17.671,
+        18.571,
+        18.891,
+        19.151,
+        19.391,
+        19.591,
+        19.771
+      ]
+    },
+    {
+      "key": "canvas",
+      "at": 20.76,
+      "first": 20.86,
+      "off": 23.643,
+      "until": 23.923,
+      "words": [
+        20.86,
+        21.06,
+        21.22,
+        21.4,
+        21.54,
+        21.9,
+        22.28,
+        22.64,
+        22.84
+      ]
+    },
+    {
+      "key": "route",
+      "at": 23.923,
+      "first": 24.023,
+      "off": 27.03,
+      "until": 27.19,
+      "words": [
+        24.023,
+        24.423,
+        24.543,
+        24.763,
+        25.803,
+        25.983,
+        26.383,
+        26.483
+      ]
+    },
+    {
+      "key": "copy",
+      "at": 27.19,
+      "first": 27.29,
+      "off": 30.648,
+      "until": 30.978,
+      "words": [
+        27.29,
+        27.7,
+        28.0,
+        28.36,
+        28.76,
+        29.04,
+        29.2,
+        29.56,
+        29.82,
+        29.98
+      ]
+    },
+    {
+      "key": "night",
+      "at": 30.978,
+      "first": 31.078,
+      "off": 33.759,
+      "until": 34.839,
+      "words": [
+        31.078,
+        31.328,
+        31.628,
+        31.888,
+        32.288,
+        32.828,
+        33.108
+      ]
+    },
+    {
+      "key": "dawn",
+      "at": 34.839,
+      "first": 34.939,
+      "off": 39.351,
+      "until": 39.761,
+      "words": [
+        34.939,
+        35.359,
+        35.739,
+        35.959,
+        36.299,
+        36.599,
+        36.899,
+        37.199,
+        37.339,
+        37.699,
+        37.979,
+        38.119,
+        38.519
+      ]
+    },
+    {
+      "key": "echo",
+      "at": 39.761,
+      "first": 39.861,
+      "off": 41.279,
+      "until": 44.919,
+      "words": [
+        39.861,
+        40.001,
+        40.321,
+        40.581
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.215,
+      "end": 2.251,
+      "text": "The roof is open."
+    },
+    {
+      "start": 2.314,
+      "end": 4.711,
+      "text": "Four words. One server."
+    },
+    {
+      "start": 4.734,
+      "end": 7.196,
+      "text": "What happens if it goes dark?"
+    },
+    {
+      "start": 7.611,
+      "end": 8.948,
+      "text": "With Beacon, you can run"
+    },
+    {
+      "start": 8.971,
+      "end": 11.692,
+      "text": "a Nostr relay on your own computer."
+    },
+    {
+      "start": 11.755,
+      "end": 12.672,
+      "text": "A relay is"
+    },
+    {
+      "start": 12.695,
+      "end": 15.963,
+      "text": "where apps send and find signed messages."
+    },
+    {
+      "start": 16.026,
+      "end": 18.493,
+      "text": "Search several relays at once."
+    },
+    {
+      "start": 18.516,
+      "end": 20.742,
+      "text": "See which ones have the announcement."
+    },
+    {
+      "start": 20.805,
+      "end": 23.905,
+      "text": "Put it on a canvas and follow the replies."
+    },
+    {
+      "start": 23.968,
+      "end": 25.725,
+      "text": "Here’s the new entrance."
+    },
+    {
+      "start": 25.748,
+      "end": 27.172,
+      "text": "And here’s the map."
+    },
+    {
+      "start": 27.235,
+      "end": 28.282,
+      "text": "Select what matters"
+    },
+    {
+      "start": 28.305,
+      "end": 30.96,
+      "text": "and send a copy to your Beacon."
+    },
+    {
+      "start": 31.023,
+      "end": 34.239,
+      "text": "Now let that first server go dark."
+    },
+    {
+      "start": 34.884,
+      "end": 36.221,
+      "text": "Anyone reading from yours"
+    },
+    {
+      "start": 36.244,
+      "end": 37.621,
+      "text": "can still find the message,"
+    },
+    {
+      "start": 37.644,
+      "end": 39.743,
+      "text": "with the original signature."
+    },
+    {
+      "start": 39.806,
+      "end": 41.759,
+      "text": "The roof is open."
+    }
+  ]
+}

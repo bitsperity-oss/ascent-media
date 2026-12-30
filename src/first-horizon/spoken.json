@@ -1,0 +1,40 @@
+{
+ "en": {
+  "gear": {
+   "line": "It takes one broken gear to lose an entire planet.",
+   "seconds": 3.96
+  },
+  "drift": {
+   "line": "As Earth turns, this gear keeps the telescope pointed at Saturn.",
+   "seconds": 4.63
+  },
+  "work": {
+   "line": "We need a new gear. So we post a job on Horizon.",
+   "seconds": 4.35
+  },
+  "fund": {
+   "line": "People can help fund the work together. A machinist makes an offer.",
+   "seconds": 4.58
+  },
+  "deal": {
+   "line": "Exchange offers in private. Sign the deal. Check what she delivers.",
+   "seconds": 4.98
+  },
+  "build": {
+   "line": "There’s Saturn.",
+   "seconds": 1.04
+  },
+  "later": {
+   "line": "A month later, another observatory uses the drawing she shared.",
+   "seconds": 4.46
+  },
+  "value": {
+   "line": "They find her original post, check the name and amount, and send her bitcoin over Lightning.",
+   "seconds": 6.34
+  },
+  "give": {
+   "line": "That’s value for value. You choose whose work helped you, and what to give back.",
+   "seconds": 5.42
+  }
+ }
+}

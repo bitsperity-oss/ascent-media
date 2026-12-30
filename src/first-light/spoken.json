@@ -1,0 +1,48 @@
+{
+ "en": {
+  "saturn": {
+   "line": "Imagine seeing the rings of Saturn from the roof of your local library.",
+   "seconds": 4.51
+  },
+  "roof": {
+   "line": "There’s just one problem. This is the roof.",
+   "seconds": 3.64
+  },
+  "ask": {
+   "line": "How do strangers turn that empty space into a public observatory?",
+   "seconds": 4.78
+  },
+  "family": {
+   "line": "Meet bitsperity. Five apps you can run at home.",
+   "seconds": 3.89
+  },
+  "society": {
+   "line": "Use Wave to work out a plan with your neighbors.",
+   "seconds": 3.08
+  },
+  "economy": {
+   "line": "Horizon helps you find the makers and fund their work.",
+   "seconds": 3.52
+  },
+  "learn": {
+   "line": "Ascent turns learning into play.",
+   "seconds": 2.16
+  },
+  "nostr": {
+   "line": "What connects them? Nostr. An open way for apps to share signed messages.",
+   "seconds": 5.55
+  },
+  "home": {
+   "line": "Moonstone keeps your signing key at home. Beacon stores the messages you choose.",
+   "seconds": 5.55
+  },
+  "pay": {
+   "line": "With Bitcoin, you can pay the people who make it happen.",
+   "seconds": 2.88
+  },
+  "open": {
+   "line": "Ready for first light?",
+   "seconds": 1.6
+  }
+ }
+}

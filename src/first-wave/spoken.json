@@ -1,0 +1,40 @@
+{
+ "en": {
+  "free": {
+   "line": "A hundred free tickets to see Saturn. Gone in four seconds.",
+   "seconds": 4.55
+  },
+  "clock": {
+   "line": "If you work through lunch, you never even had a chance.",
+   "seconds": 3.44
+  },
+  "issue": {
+   "line": "Wave gives people a place to work out changes together. Start on the map, right at the library.",
+   "seconds": 6.59
+  },
+  "draft": {
+   "line": "Here’s the proposal. Release all tickets at noon.",
+   "seconds": 3.95
+  },
+  "words": {
+   "line": "Highlight the words “at noon.” What about people on the day shift?",
+   "seconds": 4.83
+  },
+  "split": {
+   "line": "Someone suggests a change. Half at noon. Half at eight in the evening.",
+   "seconds": 6.04
+  },
+  "agree": {
+   "line": "Compare the two versions. See which one your neighbors support.",
+   "seconds": 4.26
+  },
+  "offer": {
+   "line": "The library offers a one week trial. Follow that promise all the way to the report.",
+   "seconds": 6.1
+  },
+  "seat": {
+   "line": "The next Friday, at eight oh one, there’s still a place for you.",
+   "seconds": 4.35
+  }
+ }
+}

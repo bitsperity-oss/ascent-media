@@ -1,0 +1,36 @@
+{
+  "name": "first-wave",
+  "title": {
+    "en": "Wave · Gone in Four Seconds"
+  },
+  "summary": {
+    "en": "A hundred free tickets disappear in four seconds. Who gets to see Saturn?"
+  },
+  "description": {
+    "en": "Start with a place on Wave. Raise an objection to the exact words of a public proposal, compare versions and follow one concrete promise to its outcome.\n\nbitsperity · First Light · An imagined opening night in New York. The people and examples in this film are fictional."
+  },
+  "kind": "film",
+  "place": [
+    "Technology",
+    "Society"
+  ],
+  "tags": [
+    "bitsperity",
+    "First Light",
+    "Wave",
+    "society",
+    "public proposals",
+    "communities",
+    "map"
+  ],
+  "languages": [
+    "en"
+  ],
+  "preview": "preview.webp",
+  "minutes": 0.81806,
+  "devices": [
+    "phone",
+    "desktop"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0"
+}

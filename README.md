@@ -111,6 +111,20 @@ weißen Fläche und zwei genau aufeinander gesetzte Wörter.
 Run `npm ci` and `npm run mathematics` to explore the completed German works locally.
 Open the printed address with `#7F` for the pilot, `#tal/7` for the seven-year map or `#suche` to search by subject.
 
+## bitsperity · First Light
+
+What would it take to see Saturn from the roof of your local library?
+Seven English short films follow one neighborhood from an empty roof to opening night.
+Meet Moonstone, Beacon, Wave, Horizon and Ascent. In *Throw a Moon*, you can take the controls.
+
+<p>
+  <a href="src/first-light"><img src="works/first-light/preview.webp" width="32%" alt="Sunlight on Saturn’s rings."></a>
+  <a href="src/first-wave"><img src="works/first-wave/preview.webp" width="32%" alt="A wave breaks into stars."></a>
+  <a href="src/first-roof"><img src="works/first-roof/preview.webp" width="32%" alt="A telescope above the New York skyline."></a>
+</p>
+
+[Film guide, sources and production notes](vision/First-Light.md) · [Programme](shared/light/catalogue.js)
+
 # Die 39 Minuten · The 39 Minutes
 
 **19 Kurzfilme von bitsperity für Ascent · Deutsch und Englisch · Pass It On**

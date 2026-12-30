@@ -1,0 +1,48 @@
+{
+ "en": {
+  "twins": {
+   "line": "Two people called Maya. Same picture. Same name.",
+   "seconds": 4.03
+  },
+  "which": {
+   "line": "One says the observatory opens tonight. The other says it’s closed.",
+   "seconds": 5.31
+  },
+  "trust": {
+   "line": "Which one did you follow yesterday?",
+   "seconds": 1.95
+  },
+  "name": {
+   "line": "On Nostr, one identity works across different apps. The same public key identifies you in each one.",
+   "seconds": 6.99
+  },
+  "key": {
+   "line": "A second key, kept secret, lets you sign what you write.",
+   "seconds": 4.49
+  },
+  "opal": {
+   "line": "Moonstone keeps that secret key on your own computer at home.",
+   "seconds": 4.31
+  },
+  "choose": {
+   "line": "Create an identity. Choose which apps can ask Moonstone to sign for you.",
+   "seconds": 6.07
+  },
+  "seal": {
+   "line": "The app gets the signature. Your key stays home.",
+   "seconds": 3.95
+  },
+  "close": {
+   "line": "Change your mind? You can revoke access.",
+   "seconds": 3.39
+  },
+  "check": {
+   "line": "Now check the signature against the key you already know.",
+   "seconds": 3.6
+  },
+  "yes": {
+   "line": "Looks like we’re going up.",
+   "seconds": 1.68
+  }
+ }
+}
